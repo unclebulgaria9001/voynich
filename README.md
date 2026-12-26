@@ -27,7 +27,7 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,216 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,408 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -241,7 +241,7 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
 
 | Document | What it is |
 |---|---|
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,216), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,408), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (339 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
