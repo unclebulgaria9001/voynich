@@ -56,7 +56,10 @@ measures), but it still misses, and coming close does not tell us whether the bo
   page-to-page variation goes with the section of the book; the rest is unexplained. Section cannot be told apart from place in the book, and there is a weak sign that the two leaves of one
   folded sheet agree ([SHEETS.md](SHEETS.md)). They are also not padding
   for cramped writing: inside a page, lines with narrower letters do not use more long forms ([WIDTH.md](WIDTH.md)).
-- **Whether Currier A works the same way.** Most results are for Currier B. Our stroke counter does not work in A.
+- **How far Currier A works the same way.** The line habits are the same in A, but three things differ: A has no
+  page setting for `-ain` / `-aiin`, no extra near copies from the lines above, and its `m` words are less tied to
+  the line end ([CURRIER-A.md](CURRIER-A.md)). Several tests are too small to tell in A, and our stroke counter does
+  not work there.
 - **Whether AI readers can judge this text blind.** In two tries they could not pick out the real text
   ([BLIND2.md](BLIND2.md), [BLIND4.md](BLIND4.md)), though the differences they listed were accurate.
 - **How much is chance.** We ran many tests and have not yet corrected for that, and most numbers have no
@@ -320,6 +323,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [WIDTH.md](WIDTH.md) | Are long spellings padding for cramped writing? No: inside a page narrow lines do not use more long forms; `sh` sits early in a line and `t` late |
 | [PLACE.md](PLACE.md) | `sh` early and `t` late in a line: first reported by Feaster in 2022; it survives matched words, holds in every section, and none of our text-makers has it |
 | [SHEETS.md](SHEETS.md) | Section, place in the book or folded sheet? Section and place cannot be told apart; a weak sign that the two leaves of one sheet agree |
+| [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

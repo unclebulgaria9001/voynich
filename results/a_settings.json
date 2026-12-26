@@ -1,0 +1,234 @@
+{
+ "-ain / -aiin": {
+  "pages": 29,
+  "pages by section": {
+   "text only": 1,
+   "herbal": 19,
+   "stars": 2,
+   "pharmaceutical": 7
+  },
+  "share of page variation between sections": {
+   "share": 0.127,
+   "if dealt at random": 0.106,
+   "p": 0.2969
+  },
+  "section means": {
+   "text only": [
+    1,
+    0.65
+   ],
+   "herbal": [
+    19,
+    0.84
+   ],
+   "stars": [
+    2,
+    0.81
+   ],
+   "pharmaceutical": [
+    7,
+    0.84
+   ]
+  },
+  "two sides of one leaf": {
+   "pairs": 9,
+   "r": -0.606,
+   "p": 0.964
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 3
+  },
+  "two pages apart": {
+   "pairs": 10,
+   "r": 0.055,
+   "p": 0.4038
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 9,
+   "r": -0.705,
+   "p": 0.9905
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 3
+  },
+  "section taken out: two pages apart": {
+   "pairs": 10,
+   "r": -0.005,
+   "p": 0.4633
+  }
+ },
+ "one e / two e": {
+  "pages": 13,
+  "pages by section": {
+   "text only": 1,
+   "herbal": 5,
+   "stars": 2,
+   "pharmaceutical": 5
+  },
+  "share of page variation between sections": {
+   "share": 0.48,
+   "if dealt at random": 0.25,
+   "p": 0.097
+  },
+  "section means": {
+   "text only": [
+    1,
+    0.28
+   ],
+   "herbal": [
+    5,
+    0.32
+   ],
+   "stars": [
+    2,
+    0.31
+   ],
+   "pharmaceutical": [
+    5,
+    0.52
+   ]
+  },
+  "two sides of one leaf": {
+   "pairs": 3
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 0
+  },
+  "two pages apart": {
+   "pairs": 2
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 3
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 0
+  },
+  "section taken out: two pages apart": {
+   "pairs": 2
+  }
+ },
+ "k / t": {
+  "pages": 81,
+  "pages by section": {
+   "text only": 1,
+   "herbal": 68,
+   "stars": 2,
+   "pharmaceutical": 10
+  },
+  "share of page variation between sections": {
+   "share": 0.246,
+   "if dealt at random": 0.038,
+   "p": 0.0005
+  },
+  "section means": {
+   "text only": [
+    1,
+    0.34
+   ],
+   "herbal": [
+    68,
+    0.48
+   ],
+   "stars": [
+    2,
+    0.39
+   ],
+   "pharmaceutical": [
+    10,
+    0.25
+   ]
+  },
+  "two sides of one leaf": {
+   "pairs": 40,
+   "r": 0.397,
+   "p": 0.0045
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 31,
+   "r": -0.213,
+   "p": 0.8686
+  },
+  "two pages apart": {
+   "pairs": 64,
+   "r": 0.263,
+   "p": 0.0125
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 40,
+   "r": 0.128,
+   "p": 0.1959
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 31,
+   "r": -0.456,
+   "p": 0.995
+  },
+  "section taken out: two pages apart": {
+   "pairs": 64,
+   "r": 0.06,
+   "p": 0.2859
+  }
+ },
+ "ch / sh": {
+  "pages": 83,
+  "pages by section": {
+   "text only": 1,
+   "herbal": 70,
+   "stars": 2,
+   "pharmaceutical": 10
+  },
+  "share of page variation between sections": {
+   "share": 0.082,
+   "if dealt at random": 0.037,
+   "p": 0.078
+  },
+  "section means": {
+   "text only": [
+    1,
+    0.5
+   ],
+   "herbal": [
+    70,
+    0.26
+   ],
+   "stars": [
+    2,
+    0.33
+   ],
+   "pharmaceutical": [
+    10,
+    0.24
+   ]
+  },
+  "two sides of one leaf": {
+   "pairs": 42,
+   "r": -0.047,
+   "p": 0.6322
+  },
+  "back of one leaf and front of the next": {
+   "pairs": 32,
+   "r": 0.357,
+   "p": 0.0185
+  },
+  "two pages apart": {
+   "pairs": 66,
+   "r": -0.122,
+   "p": 0.8226
+  },
+  "section taken out: two sides of one leaf": {
+   "pairs": 42,
+   "r": -0.049,
+   "p": 0.6082
+  },
+  "section taken out: back of one leaf and front of the next": {
+   "pairs": 32,
+   "r": 0.358,
+   "p": 0.023
+  },
+  "section taken out: two pages apart": {
+   "pairs": 66,
+   "r": -0.16,
+   "p": 0.8996
+  }
+ }
+}

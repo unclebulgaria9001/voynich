@@ -1,0 +1,209 @@
+{
+ "settings": {
+  "seed": 20261230,
+  "cuts": 30,
+  "cross shuffles": 200,
+  "within draws": 40,
+  "shuffles per within draw": 30,
+  "breaks per cut": 1015
+ },
+ "share of cuts where the line-break loss is found (5% rule)": 0.5,
+ "share of cuts where it is found at a looser 10% rule": 0.6,
+ "within-line value at A's size, 10% / middle / 90% of cuts": [
+  0.0319,
+  0.0371,
+  0.0459
+ ],
+ "across-break value, 10% / middle / 90% of cuts": [
+  -0.0081,
+  0.0122,
+  0.0273
+ ],
+ "A (linebreak_matched.json)": {
+  "cross": 0.0072,
+  "within mean": 0.0155,
+  "share of within draws at or below cross": 0.305
+ },
+ "cuts": [
+  {
+   "cross": 0.0213,
+   "cross z": 1.3359,
+   "within mean": 0.0363,
+   "share of within draws at or below cross": 0.175
+  },
+  {
+   "cross": -0.0029,
+   "cross z": -0.1722,
+   "within mean": 0.0379,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": 0.0323,
+   "cross z": 2.0821,
+   "within mean": 0.0322,
+   "share of within draws at or below cross": 0.525
+  },
+  {
+   "cross": 0.0097,
+   "cross z": 0.6258,
+   "within mean": 0.0319,
+   "share of within draws at or below cross": 0.1
+  },
+  {
+   "cross": 0.0213,
+   "cross z": 1.3715,
+   "within mean": 0.0387,
+   "share of within draws at or below cross": 0.2
+  },
+  {
+   "cross": -0.0075,
+   "cross z": -0.5038,
+   "within mean": 0.0302,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": -0.004,
+   "cross z": -0.2443,
+   "within mean": 0.0337,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": 0.0011,
+   "cross z": 0.0662,
+   "within mean": 0.0307,
+   "share of within draws at or below cross": 0.075
+  },
+  {
+   "cross": 0.0032,
+   "cross z": 0.2026,
+   "within mean": 0.0467,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": -0.0097,
+   "cross z": -0.5779,
+   "within mean": 0.0351,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": 0.0273,
+   "cross z": 1.5908,
+   "within mean": 0.0367,
+   "share of within draws at or below cross": 0.325
+  },
+  {
+   "cross": 0.024,
+   "cross z": 1.6336,
+   "within mean": 0.0359,
+   "share of within draws at or below cross": 0.225
+  },
+  {
+   "cross": 0.0182,
+   "cross z": 1.1617,
+   "within mean": 0.0337,
+   "share of within draws at or below cross": 0.175
+  },
+  {
+   "cross": -0.0081,
+   "cross z": -0.5619,
+   "within mean": 0.0391,
+   "share of within draws at or below cross": 0.025
+  },
+  {
+   "cross": 0.0163,
+   "cross z": 1.0904,
+   "within mean": 0.0385,
+   "share of within draws at or below cross": 0.15
+  },
+  {
+   "cross": 0.0039,
+   "cross z": 0.2402,
+   "within mean": 0.0366,
+   "share of within draws at or below cross": 0.025
+  },
+  {
+   "cross": 0.0087,
+   "cross z": 0.5879,
+   "within mean": 0.0451,
+   "share of within draws at or below cross": 0.05
+  },
+  {
+   "cross": 0.0158,
+   "cross z": 0.9679,
+   "within mean": 0.0405,
+   "share of within draws at or below cross": 0.05
+  },
+  {
+   "cross": 0.0171,
+   "cross z": 1.0456,
+   "within mean": 0.0386,
+   "share of within draws at or below cross": 0.1
+  },
+  {
+   "cross": 0.0184,
+   "cross z": 1.2405,
+   "within mean": 0.035,
+   "share of within draws at or below cross": 0.225
+  },
+  {
+   "cross": -0.0167,
+   "cross z": -1.0888,
+   "within mean": 0.0371,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": 0.0094,
+   "cross z": 0.5807,
+   "within mean": 0.0402,
+   "share of within draws at or below cross": 0.15
+  },
+  {
+   "cross": 0.0102,
+   "cross z": 0.5819,
+   "within mean": 0.0481,
+   "share of within draws at or below cross": 0.025
+  },
+  {
+   "cross": 0.0308,
+   "cross z": 1.8862,
+   "within mean": 0.0459,
+   "share of within draws at or below cross": 0.3
+  },
+  {
+   "cross": -0.0121,
+   "cross z": -0.7046,
+   "within mean": 0.0365,
+   "share of within draws at or below cross": 0.0
+  },
+  {
+   "cross": 0.0264,
+   "cross z": 1.5284,
+   "within mean": 0.0419,
+   "share of within draws at or below cross": 0.225
+  },
+  {
+   "cross": 0.0122,
+   "cross z": 0.8193,
+   "within mean": 0.0402,
+   "share of within draws at or below cross": 0.025
+  },
+  {
+   "cross": 0.0122,
+   "cross z": 0.7835,
+   "within mean": 0.0385,
+   "share of within draws at or below cross": 0.05
+  },
+  {
+   "cross": -0.0028,
+   "cross z": -0.1679,
+   "within mean": 0.029,
+   "share of within draws at or below cross": 0.025
+  },
+  {
+   "cross": 0.0182,
+   "cross z": 1.1551,
+   "within mean": 0.0344,
+   "share of within draws at or below cross": 0.125
+  }
+ ]
+}

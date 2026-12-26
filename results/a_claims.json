@@ -1,0 +1,519 @@
+{
+ "sizes": {
+  "A words": 8227,
+  "A pages": 84,
+  "B words": 18714,
+  "B pages": 66,
+  "herbal: A words": 5752,
+  "herbal: A pages": 71,
+  "herbal: B words": 2579,
+  "herbal: B pages": 24,
+  "herbal: size both were cut to": 2063
+ },
+ "claims": {
+  "q not at the start of its word (per 1000 words)": {
+   "A": 0.729,
+   "B (all)": 0.908,
+   "B cut to A's size: low, mean, high": [
+    0.486,
+    0.916,
+    1.458
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.0,
+    0.491,
+    1.449
+   ],
+   "herbal only: B low, mean, high": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "herbal ranges": "overlap"
+  },
+  "share of q signs that start their word": {
+   "A": 0.993,
+   "B (all)": 0.995,
+   "B cut to A's size: low, mean, high": [
+    0.992,
+    0.995,
+    0.998
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.986,
+    0.995,
+    1.0
+   ],
+   "herbal only: B low, mean, high": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "herbal ranges": "overlap"
+  },
+  "q not followed by o (per 1000 words)": {
+   "A": 2.674,
+   "B (all)": 3.954,
+   "B cut to A's size: low, mean, high": [
+    2.915,
+    3.922,
+    4.984
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.484,
+    2.055,
+    3.87
+   ],
+   "herbal only: B low, mean, high": [
+    0.967,
+    1.894,
+    2.422
+   ],
+   "herbal ranges": "overlap"
+  },
+  "p or f words outside a paragraph's first line (per 1000)": {
+   "A": 5.881,
+   "B (all)": 11.737,
+   "B cut to A's size: low, mean, high": [
+    9.074,
+    11.718,
+    14.385
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    2.342,
+    4.744,
+    7.634
+   ],
+   "herbal only: B low, mean, high": [
+    15.569,
+    19.87,
+    23.283
+   ],
+   "herbal ranges": "no overlap"
+  },
+  "p or f words on a paragraph's first line (per 1000)": {
+   "A": 176.842,
+   "B (all)": 198.251,
+   "B cut to A's size: low, mean, high": [
+    180.48,
+    199.331,
+    222.298
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    140.584,
+    183.127,
+    219.839
+   ],
+   "herbal only: B low, mean, high": [
+    230.159,
+    250.783,
+    270.557
+   ],
+   "herbal ranges": "no overlap"
+  },
+  "two tall signs side by side in a word (per 1000)": {
+   "A": 0.0,
+   "B (all)": 0.053,
+   "B cut to A's size: low, mean, high": [
+    0.0,
+    0.052,
+    0.122
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "herbal only: B low, mean, high": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "herbal ranges": "overlap"
+  },
+  "line-first word starts with two of y, d, s (per 1000 line starts)": {
+   "A": 14.612,
+   "B (all)": 3.018,
+   "B cut to A's size: low, mean, high": [
+    0.0,
+    3.042,
+    5.787
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    3.289,
+    14.182,
+    25.641
+   ],
+   "herbal only: B low, mean, high": [
+    4.329,
+    7.257,
+    9.217
+   ],
+   "herbal ranges": "overlap"
+  },
+  "same word twice in a row (per 1000 pairs)": {
+   "A": 7.856,
+   "B (all)": 9.873,
+   "B cut to A's size: low, mean, high": [
+    7.742,
+    9.772,
+    11.557
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    5.105,
+    8.53,
+    12.069
+   ],
+   "herbal only: B low, mean, high": [
+    5.982,
+    7.815,
+    9.249
+   ],
+   "herbal ranges": "overlap"
+  },
+  "  of those, one of the ten commonest words (share)": {
+   "A": 0.571,
+   "B (all)": 0.491,
+   "B cut to A's size: low, mean, high": [
+    0.31,
+    0.448,
+    0.568
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.429,
+    0.668,
+    0.875
+   ],
+   "herbal only: B low, mean, high": [
+    0.267,
+    0.404,
+    0.538
+   ],
+   "herbal ranges": "overlap"
+  },
+  "  of those, a rare word, 3 uses or fewer (share)": {
+   "A": 0.036,
+   "B (all)": 0.006,
+   "B cut to A's size: low, mean, high": [
+    0.0,
+    0.015,
+    0.038
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.0,
+    0.023,
+    0.125
+   ],
+   "herbal only: B low, mean, high": [
+    0.0,
+    0.086,
+    0.2
+   ],
+   "herbal ranges": "overlap"
+  },
+  "same word three times in a row (per 1000 words)": {
+   "A": 0.122,
+   "B (all)": 0.427,
+   "B cut to A's size: low, mean, high": [
+    0.121,
+    0.419,
+    0.729
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.0,
+    0.194,
+    0.485
+   ],
+   "herbal only: B low, mean, high": [
+    0.0,
+    0.399,
+    0.485
+   ],
+   "herbal ranges": "overlap"
+  },
+  "neighbours one sign apart (per 1000 pairs)": {
+   "A": 51.066,
+   "B (all)": 40.39,
+   "B cut to A's size: low, mean, high": [
+    36.292,
+    40.42,
+    43.856
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    50.992,
+    58.215,
+    66.705
+   ],
+   "herbal only: B low, mean, high": [
+    38.064,
+    42.242,
+    45.702
+   ],
+   "herbal ranges": "no overlap"
+  },
+  "two lines in a row end with the same word (per 1000 line pairs)": {
+   "A": 12.808,
+   "B (all)": 6.715,
+   "B cut to A's size: low, mean, high": [
+    2.342,
+    6.523,
+    11.364
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    3.436,
+    14.842,
+    28.369
+   ],
+   "herbal only: B low, mean, high": [
+    0.0,
+    8.044,
+    9.804
+   ],
+   "herbal ranges": "overlap"
+  },
+  "two lines in a row start with the same word (per 1000 line pairs)": {
+   "A": 0.985,
+   "B (all)": 5.682,
+   "B cut to A's size: low, mean, high": [
+    2.24,
+    5.719,
+    9.592
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.0,
+    1.298,
+    3.676
+   ],
+   "herbal only: B low, mean, high": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "herbal ranges": "overlap"
+  },
+  "share of a line's words also in the line above": {
+   "A": 0.056,
+   "B (all)": 0.065,
+   "B cut to A's size: low, mean, high": [
+    0.057,
+    0.064,
+    0.073
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.044,
+    0.055,
+    0.069
+   ],
+   "herbal only: B low, mean, high": [
+    0.054,
+    0.059,
+    0.064
+   ],
+   "herbal ranges": "overlap"
+  },
+  "a word comes back later in its line, not next to itself (per 1000 words)": {
+   "A": 28.686,
+   "B (all)": 33.023,
+   "B cut to A's size: low, mean, high": [
+    29.047,
+    32.98,
+    36.907
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    17.442,
+    23.511,
+    30.024
+   ],
+   "herbal only: B low, mean, high": [
+    23.66,
+    28.959,
+    32.414
+   ],
+   "herbal ranges": "overlap"
+  },
+  "different words per 1000 words": {
+   "A": 326.972,
+   "B (all)": 222.187,
+   "B cut to A's size: low, mean, high": [
+    269.535,
+    286.56,
+    303.682
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    426.841,
+    457.159,
+    488.17
+   ],
+   "herbal only: B low, mean, high": [
+    429.744,
+    442.143,
+    454.942
+   ],
+   "herbal ranges": "overlap"
+  },
+  "share of words used once": {
+   "A": 0.232,
+   "B (all)": 0.152,
+   "B cut to A's size: low, mean, high": [
+    0.185,
+    0.198,
+    0.213
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.308,
+    0.339,
+    0.371
+   ],
+   "herbal only: B low, mean, high": [
+    0.312,
+    0.325,
+    0.338
+   ],
+   "herbal ranges": "overlap"
+  },
+  "different words in the first 80 words of a page (pages that long)": {
+   "A": 66.702,
+   "B (all)": 65.322,
+   "B cut to A's size: low, mean, high": [
+    63.667,
+    65.344,
+    67.069
+   ],
+   "verdict": "same",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    65.077,
+    66.694,
+    68.846
+   ],
+   "herbal only: B low, mean, high": [
+    65.667,
+    66.701,
+    67.733
+   ],
+   "herbal ranges": "overlap"
+  },
+  "words ending in m that are not last in the line (share)": {
+   "A": 0.539,
+   "B (all)": 0.193,
+   "B cut to A's size: low, mean, high": [
+    0.134,
+    0.193,
+    0.252
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.344,
+    0.525,
+    0.642
+   ],
+   "herbal only: B low, mean, high": [
+    0.246,
+    0.311,
+    0.367
+   ],
+   "herbal ranges": "overlap"
+  },
+  "words ending in m (per 1000)": {
+   "A": 30.874,
+   "B (all)": 23.565,
+   "B cut to A's size: low, mean, high": [
+    19.441,
+    23.569,
+    27.464
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    15.005,
+    28.268,
+    44.993
+   ],
+   "herbal only: B low, mean, high": [
+    27.483,
+    30.346,
+    33.366
+   ],
+   "herbal ranges": "overlap"
+  },
+  "m words last in the line, times the share of all words that are last": {
+   "A": 3.448,
+   "B (all)": 7.546,
+   "B cut to A's size: low, mean, high": [
+    7.024,
+    7.558,
+    8.092
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    2.35,
+    3.181,
+    4.509
+   ],
+   "herbal only: B low, mean, high": [
+    5.791,
+    6.326,
+    6.891
+   ],
+   "herbal ranges": "no overlap"
+  },
+  "words with three e in a row (per 1000)": {
+   "A": 8.265,
+   "B (all)": 11.435,
+   "B cut to A's size: low, mean, high": [
+    8.748,
+    11.529,
+    14.202
+   ],
+   "verdict": "A lower",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    5.314,
+    9.053,
+    13.075
+   ],
+   "herbal only: B low, mean, high": [
+    3.863,
+    5.016,
+    5.817
+   ],
+   "herbal ranges": "overlap"
+  },
+  "words of 1 to 3 signs (share)": {
+   "A": 0.363,
+   "B (all)": 0.244,
+   "B cut to A's size: low, mean, high": [
+    0.227,
+    0.244,
+    0.261
+   ],
+   "verdict": "A higher",
+   "herbal only, both cut to the same size: A low, mean, high": [
+    0.366,
+    0.392,
+    0.419
+   ],
+   "herbal only: B low, mean, high": [
+    0.279,
+    0.294,
+    0.31
+   ],
+   "herbal ranges": "no overlap"
+  }
+ }
+}

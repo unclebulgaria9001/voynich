@@ -1,0 +1,105 @@
+{
+ "settings": {
+  "seed": 20261229,
+  "shuffles per cut": 100,
+  "cuts": 100,
+  "near-copy shuffles per page": 200,
+  "near-copy draws": 2000
+ },
+ "page settings": {
+  "-ain / -aiin": {
+   "A pages used": 29,
+   "A tokens": 654,
+   "B pages per cut": 29,
+   "B cuts": 100,
+   "B cut to A's size: share of cuts with spread z 3 or more": 1.0,
+   "B cut to A's size: share of cuts with together z 3 or more": 0.65,
+   "B cut to A's size: together r, 2.5% / middle / 97.5%": [
+    0.245,
+    0.508,
+    0.687
+   ],
+   "B cut to A's size: together z, middle": 3.349,
+   "A herbal pages only": {
+    "spread z": 1.403,
+    "together r": 0.081,
+    "together z": 0.448
+   },
+   "A herbal pages used": 19
+  },
+  "one e / two e": {
+   "A pages used": 13,
+   "A tokens": 306,
+   "B pages per cut": 13,
+   "B cuts": 100,
+   "B cut to A's size: share of cuts with spread z 3 or more": 0.32,
+   "B cut to A's size: share of cuts with together z 3 or more": 0.0,
+   "B cut to A's size: together r, 2.5% / middle / 97.5%": [
+    -0.376,
+    0.243,
+    0.585
+   ],
+   "B cut to A's size: together z, middle": 0.966,
+   "A herbal pages only": null,
+   "A herbal pages used": 5
+  },
+  "k / t": {
+   "A pages used": 81,
+   "A tokens": 2728,
+   "B pages per cut": 65,
+   "B cuts": 100,
+   "B cut to A's size: share of cuts with spread z 3 or more": 0.99,
+   "B cut to A's size: share of cuts with together z 3 or more": 0.41,
+   "B cut to A's size: together r, 2.5% / middle / 97.5%": [
+    0.105,
+    0.31,
+    0.495
+   ],
+   "B cut to A's size: together z, middle": 2.779,
+   "A herbal pages only": {
+    "spread z": 5.743,
+    "together r": 0.081,
+    "together z": 0.287
+   },
+   "A herbal pages used": 68
+  },
+  "ch / sh": {
+   "A pages used": 83,
+   "A tokens": 3600,
+   "B pages per cut": 65,
+   "B cuts": 100,
+   "B cut to A's size: share of cuts with spread z 3 or more": 1.0,
+   "B cut to A's size: share of cuts with together z 3 or more": 0.6,
+   "B cut to A's size: together r, 2.5% / middle / 97.5%": [
+    0.181,
+    0.345,
+    0.497
+   ],
+   "B cut to A's size: together z, middle": 3.114,
+   "A herbal pages only": {
+    "spread z": 5.326,
+    "together r": 0.28,
+    "together z": 2.761
+   },
+   "A herbal pages used": 70
+  }
+ },
+ "near copies": {
+  "A whole: excess near-twins per word in reach": 0.0052,
+  "A whole: z": 1.27,
+  "B whole: excess near-twins per word in reach": 0.0167,
+  "B whole: z": 5.7,
+  "B cut to A's word count: share of draws with z 2 or more": 0.995,
+  "B cut to A's word count: z, 2.5% / middle / 97.5%": [
+   2.424,
+   3.824,
+   5.139
+  ],
+  "B cut to A's word count: excess per word, 2.5% / middle / 97.5%": [
+   0.011,
+   0.017,
+   0.023
+  ],
+  "B draws whose excess per word is at or below A's": 0.0
+ }
+}
