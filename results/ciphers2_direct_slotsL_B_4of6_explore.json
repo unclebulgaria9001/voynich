@@ -1,0 +1,50 @@
+[
+ {
+  "pages": "B",
+  "name": "published_copy_sample",
+  "group": "nonsense",
+  "kind": "",
+  "variant": "",
+  "signs": 21,
+  "different words": 2050,
+  "gain": 0.17611698378120272,
+  "gain, lowest fold": 0.160390243902439,
+  "gain, highest fold": 0.17717073170731706
+ },
+ {
+  "pages": "B",
+  "name": "running_key.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "running_key",
+  "variant": "keep",
+  "signs": 26,
+  "different words": 8343,
+  "gain": 0.010170875827010435,
+  "gain, lowest fold": -0.0005754015823543485,
+  "gain, highest fold": 0.008724832214765096
+ },
+ {
+  "pages": "B",
+  "name": "trifid.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "trifid",
+  "variant": "keep",
+  "signs": 27,
+  "different words": 7944,
+  "gain": 0.0098181630405869,
+  "gain, lowest fold": 0.003474320241691836,
+  "gain, highest fold": 0.009667673716012092
+ },
+ {
+  "pages": "B",
+  "name": "autokey_line.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "autokey_line",
+  "variant": "keep",
+  "signs": 26,
+  "different words": 7846,
+  "gain": 0.009371196497939167,
+  "gain, lowest fold": 0.004792250828447621,
+  "gain, highest fold": 0.005760897272495541
+ }
+]

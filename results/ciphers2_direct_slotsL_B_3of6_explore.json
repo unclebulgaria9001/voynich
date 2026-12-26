@@ -1,0 +1,50 @@
+[
+ {
+  "pages": "B",
+  "name": "german_1464_building.plain",
+  "group": "language",
+  "kind": "",
+  "variant": "",
+  "signs": 22,
+  "different words": 1312,
+  "gain": 0.07842786445827246,
+  "gain, lowest fold": 0.03963414634146342,
+  "gain, highest fold": 0.04542682926829268
+ },
+ {
+  "pages": "B",
+  "name": "autokey_cipher.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "autokey_cipher",
+  "variant": "recut",
+  "signs": 26,
+  "different words": 8912,
+  "gain": -0.002643601588477401,
+  "gain, lowest fold": -0.0063734290843806135,
+  "gain, highest fold": -0.0027827648114901182
+ },
+ {
+  "pages": "B",
+  "name": "bifid.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "bifid",
+  "variant": "recut",
+  "signs": 25,
+  "different words": 8657,
+  "gain": 0.0113194560203385,
+  "gain, lowest fold": 0.009609609609609618,
+  "gain, highest fold": 0.0117837338262477
+ },
+ {
+  "pages": "B",
+  "name": "nomenclator.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "nomenclator",
+  "variant": "recut",
+  "signs": 39,
+  "different words": 8548,
+  "gain": 0.011030375650110634,
+  "gain, lowest fold": 0.00664482919981281,
+  "gain, highest fold": 0.012306972391202625
+ }
+]

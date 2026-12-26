@@ -1,0 +1,50 @@
+{
+ "main, uncertain spaces split, Currier A": {
+  "neighbour pairs": 4875,
+  "repeats": 33,
+  "rate": 0.00676923076923077,
+  "shuffle mean": 39.739,
+  "observed / shuffle": 0.8304184805858226,
+  "share of shuffles at or below observed": 0.163
+ },
+ "main, uncertain spaces split, Currier B": {
+  "neighbour pairs": 9380,
+  "repeats": 82,
+  "rate": 0.008742004264392323,
+  "shuffle mean": 62.102,
+  "observed / shuffle": 1.3204083604392773,
+  "share of shuffles at or below observed": 0.995
+ },
+ "main, uncertain spaces joined, Currier A": {
+  "neighbour pairs": 4508,
+  "repeats": 28,
+  "rate": 0.006211180124223602,
+  "shuffle mean": 33.0,
+  "observed / shuffle": 0.8484848484848485,
+  "share of shuffles at or below observed": 0.191
+ },
+ "main, uncertain spaces joined, Currier B": {
+  "neighbour pairs": 8700,
+  "repeats": 75,
+  "rate": 0.008620689655172414,
+  "shuffle mean": 50.749,
+  "observed / shuffle": 1.4778616327415317,
+  "share of shuffles at or below observed": 0.999
+ },
+ "second transliteration (IT), Currier A": {
+  "neighbour pairs": 4787,
+  "repeats": 37,
+  "rate": 0.007729266764152914,
+  "shuffle mean": 40.144,
+  "observed / shuffle": 0.9216819449980073,
+  "share of shuffles at or below observed": 0.34
+ },
+ "second transliteration (IT), Currier B": {
+  "neighbour pairs": 9255,
+  "repeats": 83,
+  "rate": 0.00896812533765532,
+  "shuffle mean": 60.892,
+  "observed / shuffle": 1.3630690402680155,
+  "share of shuffles at or below observed": 0.997
+ }
+}

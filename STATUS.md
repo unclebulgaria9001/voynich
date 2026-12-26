@@ -89,6 +89,8 @@ The results of 26 December:
 | Could it be a list? | Mostly no, for a list with one entry a line; first half of the pages only ([LISTS.md](LISTS.md)) |
 | Who has named which plant? | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data only ([PLANTS-SOURCES.md](PLANTS-SOURCES.md)) |
 | Text-maker version 4 | 5 of 7 on the first half, no better than versions 2 and 3 ([LINEMAKER.md](LINEMAKER.md)) |
+| Ciphers with a memory, and ciphers that mix letters in pairs (26 December 2026) | None looks like the book; first half only ([CIPHERS2.md](CIPHERS2.md)) |
+| One Voynich word for one dictionary word? (26 December 2026) | Mostly cannot tell; Currier B repeats words in a row more than chance, real prose does not; first half only ([WORDCODE.md](WORDCODE.md)) |
 
 ## How the panel's predictions did
 

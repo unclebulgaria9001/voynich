@@ -1,0 +1,50 @@
+[
+ {
+  "pages": "B",
+  "name": "the book",
+  "group": "book",
+  "kind": "",
+  "variant": "",
+  "signs": 21,
+  "different words": 2597,
+  "gain": 0.2658994032198503,
+  "gain, lowest fold": 0.22835130970724193,
+  "gain, highest fold": 0.26943802925327176
+ },
+ {
+  "pages": "B",
+  "name": "autokey_plain.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "autokey_plain",
+  "variant": "keep",
+  "signs": 26,
+  "different words": 7990,
+  "gain": 0.008448274779318157,
+  "gain, lowest fold": 0.0030538172715894804,
+  "gain, highest fold": 0.0034042553191489244
+ },
+ {
+  "pages": "B",
+  "name": "playfair.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "playfair",
+  "variant": "keep",
+  "signs": 25,
+  "different words": 5893,
+  "gain": 0.0495673004478819,
+  "gain, lowest fold": 0.021045485403937546,
+  "gain, highest fold": 0.02144553783508653
+ },
+ {
+  "pages": "B",
+  "name": "alberti.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "alberti",
+  "variant": "keep",
+  "signs": 30,
+  "different words": 7581,
+  "gain": -0.0020177259486615917,
+  "gain, lowest fold": -0.0017937219730941728,
+  "gain, highest fold": -0.0009498680738786319
+ }
+]

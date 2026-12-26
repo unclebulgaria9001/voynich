@@ -1,0 +1,38 @@
+[
+ {
+  "pages": "B",
+  "name": "self_copy.1",
+  "group": "nonsense",
+  "kind": "",
+  "variant": "",
+  "signs": 17,
+  "different words": 5921,
+  "gain": 0.02654461216040048,
+  "gain, lowest fold": 0.019317798041202303,
+  "gain, highest fold": 0.02540540540540541
+ },
+ {
+  "pages": "B",
+  "name": "running_key.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "running_key",
+  "variant": "recut",
+  "signs": 26,
+  "different words": 8896,
+  "gain": -0.00038025508286099186,
+  "gain, lowest fold": -0.004541366906474817,
+  "gain, highest fold": 0.00017985611510791533
+ },
+ {
+  "pages": "B",
+  "name": "trifid.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "trifid",
+  "variant": "recut",
+  "signs": 27,
+  "different words": 8737,
+  "gain": 0.009233221860955806,
+  "gain, lowest fold": 0.0007324330510414256,
+  "gain, highest fold": 0.011446886446886448
+ }
+]

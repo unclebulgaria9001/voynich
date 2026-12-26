@@ -1,0 +1,50 @@
+[
+ {
+  "pages": "B",
+  "name": "italian_1350s_chronicle.plain",
+  "group": "language",
+  "kind": "",
+  "variant": "",
+  "signs": 21,
+  "different words": 2234,
+  "gain": 0.04490806836379316,
+  "gain, lowest fold": 0.011817367949865713,
+  "gain, highest fold": 0.024529991047448525
+ },
+ {
+  "pages": "B",
+  "name": "autokey_cipher.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "autokey_cipher",
+  "variant": "keep",
+  "signs": 26,
+  "different words": 8509,
+  "gain": 0.007819055898550364,
+  "gain, lowest fold": 0.000893276915843913,
+  "gain, highest fold": 0.002068155111633385
+ },
+ {
+  "pages": "B",
+  "name": "bifid.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "bifid",
+  "variant": "keep",
+  "signs": 25,
+  "different words": 7718,
+  "gain": 0.011697310272441336,
+  "gain, lowest fold": 0.004146151852811614,
+  "gain, highest fold": 0.004716247732573203
+ },
+ {
+  "pages": "B",
+  "name": "nomenclator.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "nomenclator",
+  "variant": "keep",
+  "signs": 29,
+  "different words": 6028,
+  "gain": 0.04127954827280906,
+  "gain, lowest fold": 0.01605839416058394,
+  "gain, highest fold": 0.01831453218314532
+ }
+]

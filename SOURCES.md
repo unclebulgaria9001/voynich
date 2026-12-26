@@ -179,3 +179,28 @@ Project Gutenberg licence.
 Used in [PLANTS-SOURCES.md](PLANTS-SOURCES.md). Every source, with its address and terms, is listed in
 [data/plants/README.md](data/plants/README.md); each row of `data/plants/candidates.tsv` names who proposed it and
 links to where. Only the names and links are published, not the sources' text.
+
+## Ciphers with a memory (26 December 2026)
+
+Used in [CIPHERS2.md](CIPHERS2.md). Nothing was downloaded; the plain texts are the comparison books in
+`data/compare` listed above. The dates of the ciphers and of the vellum come from these pages:
+
+| What | Source |
+|---|---|
+| Radiocarbon date of the vellum, 1404 to 1438 (University of Arizona, 2009) | Wikipedia, "Voynich manuscript", https://en.wikipedia.org/wiki/Voynich_manuscript |
+| Homophonic cipher, Mantua 1401, and the nomenclator era | Wikipedia, "Substitution cipher", https://en.wikipedia.org/wiki/Substitution_cipher |
+| Codebook of 1379 for the court of the Antipope Clement VII | Wikipedia, "Codebook", https://en.wikipedia.org/wiki/Codebook |
+| Alberti's cipher disk, about 1467 | Wikipedia, "Alberti cipher", https://en.wikipedia.org/wiki/Alberti_cipher |
+| Autokey, Vigenère 1586 | Wikipedia, "Autokey cipher", https://en.wikipedia.org/wiki/Autokey_cipher ; "Vigenère cipher", https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher |
+| Running key, first described 1892 | Wikipedia, "Running key cipher", https://en.wikipedia.org/wiki/Running_key_cipher |
+| Playfair, 1854 | Wikipedia, "Playfair cipher", https://en.wikipedia.org/wiki/Playfair_cipher |
+| Bifid, about 1901, and Trifid, 1902 | Wikipedia, "Bifid cipher", https://en.wikipedia.org/wiki/Bifid_cipher ; "Trifid cipher", https://en.wikipedia.org/wiki/Trifid_cipher |
+| Two-key nomenclator | Zhang and Sheng 2026, https://arxiv.org/abs/2610.34499 |
+| Copy-and-change sample | Timm and Schinner 2019, https://doi.org/10.1080/01611194.2019.1596999 (their program, above) |
+
+## One Voynich word for one dictionary word (26 December 2026)
+
+Used in [WORDCODE.md](WORDCODE.md). Nothing was downloaded. It uses the main transliteration and the IT
+transliteration from https://www.voynich.nu/transcr.html , the comparison books in `data/compare` (Fabri, Villani,
+Tucher, the Kalevala, Linnaeus and the Guide for the Perplexed in Hebrew, all listed above), and the sample made with
+Timm and Schinner's program (`data/timm_schinner/`, above).

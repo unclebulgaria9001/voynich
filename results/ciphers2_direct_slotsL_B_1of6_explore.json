@@ -1,0 +1,50 @@
+[
+ {
+  "pages": "B",
+  "name": "latin_1484_travel.plain",
+  "group": "language",
+  "kind": "",
+  "variant": "",
+  "signs": 22,
+  "different words": 3848,
+  "gain": 0.05855183625126508,
+  "gain, lowest fold": 0.012058212058212059,
+  "gain, highest fold": 0.018711018711018712
+ },
+ {
+  "pages": "B",
+  "name": "autokey_plain.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "autokey_plain",
+  "variant": "recut",
+  "signs": 26,
+  "different words": 8784,
+  "gain": 0.0028286185007677864,
+  "gain, lowest fold": 0.0013661202185792365,
+  "gain, highest fold": 0.0016848816029143843
+ },
+ {
+  "pages": "B",
+  "name": "playfair.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "playfair",
+  "variant": "recut",
+  "signs": 25,
+  "different words": 8223,
+  "gain": 0.01191782085551913,
+  "gain, lowest fold": 0.0059839455120408586,
+  "gain, highest fold": 0.012500000000000004
+ },
+ {
+  "pages": "B",
+  "name": "alberti.recut.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "alberti",
+  "variant": "recut",
+  "signs": 26,
+  "different words": 8902,
+  "gain": -0.0004816062402652199,
+  "gain, lowest fold": -0.0014828128510447139,
+  "gain, highest fold": -0.0006290721186250278
+ }
+]

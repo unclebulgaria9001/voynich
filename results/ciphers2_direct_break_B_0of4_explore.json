@@ -1,0 +1,272 @@
+[
+ {
+  "pages": "B",
+  "name": "the book",
+  "group": "book",
+  "kind": "",
+  "variant": "",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0207,
+  "cross_z": 1.24,
+  "within_matched_mean": 0.0343,
+  "within_matched_95": [
+   -0.0093,
+   0.0649
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.2,
+  "ratio": 0.602
+ },
+ {
+  "pages": "B",
+  "name": "published_copy_sample",
+  "group": "nonsense",
+  "kind": "",
+  "variant": "",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0089,
+  "cross_z": 0.45,
+  "within_matched_mean": 0.0083,
+  "within_matched_95": [
+   -0.031,
+   0.0455
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.53,
+  "ratio": 1.063
+ },
+ {
+  "pages": "B",
+  "name": "autokey_plain.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "autokey_plain",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.087,
+  "cross_z": 10.75,
+  "within_matched_mean": 0.1014,
+  "within_matched_95": [
+   0.0766,
+   0.1272
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.09,
+  "ratio": 0.858
+ },
+ {
+  "pages": "B",
+  "name": "autokey_cipher.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "autokey_cipher",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": -0.0013,
+  "cross_z": -0.88,
+  "within_matched_mean": -0.0002,
+  "within_matched_95": [
+   -0.0024,
+   0.002
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.16,
+  "ratio": 7.415
+ },
+ {
+  "pages": "B",
+  "name": "autokey_cipher.recut.italian_1350s_chronicle.1",
+  "group": "cipher2",
+  "kind": "autokey_cipher",
+  "variant": "recut",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": -0.0002,
+  "cross_z": -0.34,
+  "within_matched_mean": -0.0002,
+  "within_matched_95": [
+   -0.0023,
+   0.0022
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.53,
+  "ratio": 1.361
+ },
+ {
+  "pages": "B",
+  "name": "running_key.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "running_key",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0005,
+  "cross_z": 0.39,
+  "within_matched_mean": 0.0004,
+  "within_matched_95": [
+   -0.0026,
+   0.0042
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.57,
+  "ratio": 1.256
+ },
+ {
+  "pages": "B",
+  "name": "playfair.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "playfair",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0321,
+  "cross_z": 3.49,
+  "within_matched_mean": 0.0193,
+  "within_matched_95": [
+   0.0033,
+   0.0368
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.95,
+  "ratio": 1.661
+ },
+ {
+  "pages": "B",
+  "name": "playfair.recut.italian_1350s_chronicle.1",
+  "group": "cipher2",
+  "kind": "playfair",
+  "variant": "recut",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0044,
+  "cross_z": 1.7,
+  "within_matched_mean": 0.0032,
+  "within_matched_95": [
+   -0.0032,
+   0.0106
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.67,
+  "ratio": 1.365
+ },
+ {
+  "pages": "B",
+  "name": "bifid.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "bifid",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0825,
+  "cross_z": 13.12,
+  "within_matched_mean": 0.0755,
+  "within_matched_95": [
+   0.0518,
+   0.0979
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.71,
+  "ratio": 1.092
+ },
+ {
+  "pages": "B",
+  "name": "trifid.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "trifid",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0047,
+  "cross_z": 3.0,
+  "within_matched_mean": 0.0066,
+  "within_matched_95": [
+   -0.0002,
+   0.0145
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.34,
+  "ratio": 0.71
+ },
+ {
+  "pages": "B",
+  "name": "trifid.recut.italian_1350s_chronicle.1",
+  "group": "cipher2",
+  "kind": "trifid",
+  "variant": "recut",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0031,
+  "cross_z": 1.41,
+  "within_matched_mean": 0.0007,
+  "within_matched_95": [
+   -0.0018,
+   0.0044
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.91,
+  "ratio": 4.418
+ },
+ {
+  "pages": "B",
+  "name": "alberti.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "alberti",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0238,
+  "cross_z": 4.59,
+  "within_matched_mean": 0.0207,
+  "within_matched_95": [
+   0.0062,
+   0.0344
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.73,
+  "ratio": 1.148
+ },
+ {
+  "pages": "B",
+  "name": "nomenclator.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "nomenclator",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0136,
+  "cross_z": 2.65,
+  "within_matched_mean": 0.0056,
+  "within_matched_95": [
+   -0.0069,
+   0.0184
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.92,
+  "ratio": 2.406
+ },
+ {
+  "pages": "B",
+  "name": "nomenclator.recut.italian_1350s_chronicle.1",
+  "group": "cipher2",
+  "kind": "nomenclator",
+  "variant": "recut",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0069,
+  "cross_z": 2.48,
+  "within_matched_mean": 0.0027,
+  "within_matched_95": [
+   -0.0025,
+   0.0081
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.92,
+  "ratio": 2.527
+ },
+ {
+  "pages": "B",
+  "name": "autokey_line.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "autokey_line",
+  "variant": "keep",
+  "within pairs": 8404,
+  "cross pairs": 976,
+  "cross": 0.0679,
+  "cross_z": 9.97,
+  "within_matched_mean": 0.0587,
+  "within_matched_95": [
+   0.0356,
+   0.0764
+  ],
+  "share_of_within_draws_at_or_below_cross": 0.81,
+  "ratio": 1.156
+ }
+]

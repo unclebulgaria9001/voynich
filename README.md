@@ -110,6 +110,8 @@ in a cipher with many spellings per word. Full list: [SUMMARY.md](SUMMARY.md).
 
 - Whether the text carries meaning.
 - Ciphers that carry a running state (Playfair, Bifid, Trifid, autokey), never built.
+  Now built: none fits, first half only ([CIPHERS2.md](CIPHERS2.md)).
+- A one-to-one word code: Currier B looks unlikely on the repeat count, first half only ([WORDCODE.md](WORDCODE.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Whether the two leaves of one folded sheet share their settings (a weak lead, [SHEETS.md](SHEETS.md)).
@@ -407,6 +409,8 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end |
 | [LISTS.md](LISTS.md) | Could it be a list, a dictionary or an inventory? Mostly no: lines are not sorted, line-first words are not unique, and there is no marker word |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 plant pages; unrelated sources agree on the species for only 24 pages. Data gathering only |
+| [CIPHERS2.md](CIPHERS2.md) | Ciphers with a memory (autokey, running key, Alberti disk) and ciphers that mix letters in pairs (Playfair, Bifid, Trifid), plus a nomenclator: none looks like the book, first half only |
+| [WORDCODE.md](WORDCODE.md) | Could each Voynich word stand for one dictionary word? Mostly cannot tell; Currier B repeats a word twice in a row more often than chance, which real prose does not. First half only |
 | [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |

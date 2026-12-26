@@ -1,0 +1,74 @@
+[
+ {
+  "pages": "B",
+  "name": "the book",
+  "group": "book",
+  "kind": "",
+  "variant": "",
+  "signs": 21,
+  "different words": 2597,
+  "gain": 0.2658994032198503,
+  "gain, lowest fold": 0.22835130970724193,
+  "gain, highest fold": 0.26943802925327176
+ },
+ {
+  "pages": "B",
+  "name": "autokey_plain.recut.italian_1350s_chronicle.1",
+  "group": "cipher2",
+  "kind": "autokey_plain",
+  "variant": "recut",
+  "signs": 26,
+  "different words": 8684,
+  "gain": 0.0031404605975875258,
+  "gain, lowest fold": -0.004606172270842923,
+  "gain, highest fold": 0.0050207277752187945
+ },
+ {
+  "pages": "B",
+  "name": "running_key.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "running_key",
+  "variant": "keep",
+  "signs": 26,
+  "different words": 8329,
+  "gain": 0.013179493931353675,
+  "gain, lowest fold": 0.015078031212484994,
+  "gain, highest fold": 0.018731988472622474
+ },
+ {
+  "pages": "B",
+  "name": "bifid.keep.latin_1484_travel.1",
+  "group": "cipher2",
+  "kind": "bifid",
+  "variant": "keep",
+  "signs": 25,
+  "different words": 7718,
+  "gain": 0.011697310272441336,
+  "gain, lowest fold": 0.004146151852811614,
+  "gain, highest fold": 0.004716247732573203
+ },
+ {
+  "pages": "B",
+  "name": "trifid.recut.italian_1350s_chronicle.1",
+  "group": "cipher2",
+  "kind": "trifid",
+  "variant": "recut",
+  "signs": 27,
+  "different words": 8777,
+  "gain": 0.008806282551199189,
+  "gain, lowest fold": 0.008566871724766473,
+  "gain, highest fold": 0.009070191431175934
+ },
+ {
+  "pages": "B",
+  "name": "nomenclator.keep.german_1464_building.1",
+  "group": "cipher2",
+  "kind": "nomenclator",
+  "variant": "keep",
+  "signs": 29,
+  "different words": 3200,
+  "gain": 0.07241398946045127,
+  "gain, lowest fold": 0.033875,
+  "gain, highest fold": 0.04725
+ }
+]
