@@ -253,6 +253,7 @@ Open:
   sections, so the scribe alone does not set them; whether the scribe adds anything on top of place cannot be tested
   here. The method finds a planted scribe effect only 10 to 25% of the time in Currier B, so "no clear scribe effect"
   is weak evidence, not a no. Exploratory, first half only; 682 tests, 22 after Holm ([HANDS2.md](HANDS2.md)).
+- Music notation: cannot tell. Gregorian chant written as signs looks no more like the book than ordinary prose does, and the random-key test was blind even to real chant. One planted check failed, the pass mark was looser than meant, only Gregorian chant was tried, the forum poster's own keys could not be read or tested, first half only ([MUSIC.md](MUSIC.md)).
 
 ## What's next
 
@@ -536,6 +537,8 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it was run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Now run once; see CRIB-RESULT.md |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
+| [MUSIC.md](MUSIC.md) | Is the text music notation? Cannot tell. Gregorian chant written as signs looks no more like the book than ordinary prose does, and the random-key test was blind even to real chant. The forum poster's own keys were not tested (the posts could not be read). First half only |
+| [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, planned and frozen before it was run: six ways of writing chant, a random-keys control, planted checks and the marks for each verdict |
 | [HANDS2.md](HANDS2.md) | Who sets a page's spelling habits, the scribe or the place in the book? These pages cannot separate them: in Currier B each scribe writes in their own quires. Inside one scribe's work the habits change between sections. The method finds a planted scribe effect only 10 to 25% of the time in Currier B. Exploratory, first half only; 682 tests, 22 after Holm |
 | [UNDER2.md](UNDER2.md) | Does a near copy sit directly under the word it copies? No. Look-alikes line up a little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07). Settles UNDER.md against GEOMETRY.md. Exploratory, first half only |
 | [FAVOURITES.md](FAVOURITES.md) | Do pages lean on their own favourite words? Nothing special: about as much as prose (1.26 against 1.04 to 1.56). Unusual: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does; not yet compared with verbose-cipher or code-book texts. First half only |

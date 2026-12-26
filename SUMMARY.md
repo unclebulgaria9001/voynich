@@ -15,6 +15,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94). This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts have not been tried yet. First half only ([FAVOURITES.md](FAVOURITES.md)).
 
+26 December 2026: is the text music notation? "Cannot tell" on both parts: Gregorian chant written as signs looks no more like the book than ordinary prose does, and the random-key test was blind even to real chant. The poster's own keys were not tested, because the forum posts could not be read. First half only ([MUSIC.md](MUSIC.md)).
+
 ## How to read the verdict
 
 - **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept

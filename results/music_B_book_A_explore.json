@@ -1,0 +1,37 @@
+{
+ "text": "book A",
+ "results": {
+  "B1 range": {
+   "real": 12.77780072754949,
+   "shuffled mean": 12.409079482393679,
+   "shuffled lowest": 11.516666666666666,
+   "shuffled highest": 13.578695083635887,
+   "p": 0.8,
+   "passes Holm over 4": false
+  },
+  "B2 return": {
+   "real": 0.029225908372827805,
+   "shuffled mean": 0.03484433133668676,
+   "shuffled lowest": 0.027005577005577007,
+   "shuffled highest": 0.04120443740095087,
+   "p": 0.98,
+   "passes Holm over 4": false
+  },
+  "B3 gap fill": {
+   "real": 0.45393093545383423,
+   "shuffled mean": 0.4567300928597598,
+   "shuffled lowest": 0.4183570131579028,
+   "shuffled highest": 0.4868736326779989,
+   "p": 0.595,
+   "passes Holm over 4": false
+  },
+  "B4 cadence": {
+   "real": 0.5146242026116343,
+   "shuffled mean": 0.5056214518141082,
+   "shuffled lowest": 0.43687605357990045,
+   "shuffled highest": 0.5651843126946253,
+   "p": 0.385,
+   "passes Holm over 4": false
+  }
+ }
+}

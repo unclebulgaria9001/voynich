@@ -14,6 +14,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94). This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts have not been tried yet. First half only ([FAVOURITES.md](FAVOURITES.md)).
 
+26 December 2026: is the text music notation? "Cannot tell" on both parts. Gregorian chant written as signs looks no more like the book than ordinary prose does (Currier B layout 1.66 to 1.84 against prose at 1.63; Currier A layout 2.8 to 4.9 against 2.71), and the random-key test was blind even to real chant, so its "no" is worth nothing. The forum posts behind the idea could not be read, so the poster's own keys were not tested. First half only ([MUSIC.md](MUSIC.md)).
+
 26 December 2026: on a real solved cipher (Copiale) the workflow as it stood said only "cannot tell"; a solving step written for the test partly read it ([COPIALE.md](COPIALE.md)).
 
 ## The picture so far

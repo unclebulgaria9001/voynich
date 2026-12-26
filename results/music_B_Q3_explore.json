@@ -1,0 +1,37 @@
+{
+ "text": "Q3 Latin",
+ "results": {
+  "B1 range": {
+   "real": 18.87481368314873,
+   "shuffled mean": 16.89871262639098,
+   "shuffled lowest": 15.224383027995565,
+   "shuffled highest": 19.40059347181009,
+   "p": 0.995,
+   "passes Holm over 4": false
+  },
+  "B2 return": {
+   "real": 0.01385453085367884,
+   "shuffled mean": 0.01942083552336325,
+   "shuffled lowest": 0.010895995446918329,
+   "shuffled highest": 0.02821782178217822,
+   "p": 0.945,
+   "passes Holm over 4": false
+  },
+  "B3 gap fill": {
+   "real": 0.4646329889144637,
+   "shuffled mean": 0.4893643745200203,
+   "shuffled lowest": 0.4637828245965148,
+   "shuffled highest": 0.5094499111974924,
+   "p": 0.995,
+   "passes Holm over 4": false
+  },
+  "B4 cadence": {
+   "real": 0.46660496910225147,
+   "shuffled mean": 0.493140062233111,
+   "shuffled lowest": 0.45054401582591497,
+   "shuffled highest": 0.5415841584158416,
+   "p": 0.925,
+   "passes Holm over 4": false
+  }
+ }
+}

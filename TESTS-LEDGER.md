@@ -18,6 +18,8 @@ Update, 26 December 2026: the scribe-or-place test adds 682 tests, 217 under 0.0
 
 Update, 26 December 2026: the second known-answer test of the fixed workflow, a method test on 39 sealed texts with its pass mark fixed in advance, failed: 14 right, 21 of 78 points ([BENCH2-SCORE.md](BENCH2-SCORE.md)). It ran nothing on the manuscript, so the floor above does not change.
 
+Update, 26 December 2026: the music test adds 8 counted tests on the book (4 tune measures in 2 Currier layouts, Holm at 0.05 over the 8; none passes); its part A is a fixed rule with no p-values, and its planted checks are not counted ([MUSIC.md](MUSIC.md)). So the floor rises to at least about 5,216 (4,980 stated + 8 = 4,988 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.

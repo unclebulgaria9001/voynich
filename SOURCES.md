@@ -275,3 +275,12 @@ Used in [BENCHMARK2.md](BENCHMARK2.md), [BENCH2-RUN.md](BENCH2-RUN.md) and [BENC
 | Word lists used by the fixed workflow (`data/shelf3/`) | Latin, Italian, Hebrew and Finnish come from the public-domain texts already in `data/compare` (see the first table on this page). The German list is the decoded Copiale text, which has no stated licence, so `data/shelf3/german.txt` is not in this repository; fetch the source with the steps in [data/copiale/README.md](data/copiale/README.md) |
 
 The Project Gutenberg licence header and footer were cut off when the test texts were made. The downloaded files, with the licence text kept, are in `data/benchmark2_key/raw/`; download links, sizes and SHA-256 checks are in `data/benchmark2_key/bench2_make.log`.
+
+## Chant for the music test (26 December 2026)
+
+Used in [MUSIC-PLAN.md](MUSIC-PLAN.md) and [MUSIC.md](MUSIC.md).
+
+| What | Source |
+|---|---|
+| GregoBase Corpus v0.4 (Gregorian chant in gabc) | https://github.com/bacor/gregobasecorpus/releases/download/v0.4/gregobasecorpus-v0.4.zip (32,532,498 bytes, SHA-256 `d417a98471ba7dfdf988c27ced8a6cf3ef95110d82b6f05b11296e935e9b5bf4`), from https://github.com/bacor/gregobasecorpus , a research copy of GregoBase, https://gregobase.selapa.net/ . Licence CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . Not in this repository; fetch steps in [data/music/README.md](data/music/README.md) |
+| The idea tested: two r/voynich posts by a forum poster | https://www.reddit.com/r/voynich/s/unFqhD7YGw and https://www.reddit.com/r/voynich/s/JJN9M7HguU . Their licence is not stated (forum posts, no text copied). They could not be read (access refused), so the poster's keys were not used |

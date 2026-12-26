@@ -1,0 +1,37 @@
+{
+ "text": "Q1 chant steps, random keys",
+ "results": {
+  "B1 range": {
+   "real": 9.366845866867873,
+   "shuffled mean": 9.268488442884031,
+   "shuffled lowest": 8.436039919034048,
+   "shuffled highest": 10.14235412474849,
+   "p": 0.68,
+   "passes Holm over 4": false
+  },
+  "B2 return": {
+   "real": 0.03621730382293763,
+   "shuffled mean": 0.0377824992725637,
+   "shuffled lowest": 0.028084365772807984,
+   "shuffled highest": 0.05282109435486586,
+   "p": 0.54,
+   "passes Holm over 4": false
+  },
+  "B3 gap fill": {
+   "real": 0.3791932278291953,
+   "shuffled mean": 0.38878493962847244,
+   "shuffled lowest": 0.3312757664271288,
+   "shuffled highest": 0.4512482916526153,
+   "p": 0.615,
+   "passes Holm over 4": false
+  },
+  "B4 cadence": {
+   "real": 0.5446906416161406,
+   "shuffled mean": 0.49482997848267296,
+   "shuffled lowest": 0.3962521994432303,
+   "shuffled highest": 0.568752855185016,
+   "p": 0.085,
+   "passes Holm over 4": false
+  }
+ }
+}

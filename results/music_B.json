@@ -1,0 +1,269 @@
+{
+ "half": "explore (first) only",
+ "tests": 8,
+ "correction": "Holm at 0.05 over 8",
+ "book": [
+  {
+   "language": "A",
+   "measure": "B1 range",
+   "p": 0.8,
+   "passes Holm": false,
+   "real": 12.77780072754949,
+   "shuffled mean": 12.409079482393679,
+   "shuffled lowest": 11.516666666666666,
+   "shuffled highest": 13.578695083635887,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "A",
+   "measure": "B2 return",
+   "p": 0.98,
+   "passes Holm": false,
+   "real": 0.029225908372827805,
+   "shuffled mean": 0.03484433133668676,
+   "shuffled lowest": 0.027005577005577007,
+   "shuffled highest": 0.04120443740095087,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "A",
+   "measure": "B3 gap fill",
+   "p": 0.595,
+   "passes Holm": false,
+   "real": 0.45393093545383423,
+   "shuffled mean": 0.4567300928597598,
+   "shuffled lowest": 0.4183570131579028,
+   "shuffled highest": 0.4868736326779989,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "A",
+   "measure": "B4 cadence",
+   "p": 0.385,
+   "passes Holm": false,
+   "real": 0.5146242026116343,
+   "shuffled mean": 0.5056214518141082,
+   "shuffled lowest": 0.43687605357990045,
+   "shuffled highest": 0.5651843126946253,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "B",
+   "measure": "B1 range",
+   "p": 0.32,
+   "passes Holm": false,
+   "real": 14.792876676714247,
+   "shuffled mean": 15.096026070680187,
+   "shuffled lowest": 13.527996545938043,
+   "shuffled highest": 17.003960396039602,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "B",
+   "measure": "B2 return",
+   "p": 0.43,
+   "passes Holm": false,
+   "real": 0.02472801627988886,
+   "shuffled mean": 0.02404060500461309,
+   "shuffled lowest": 0.01731840839870337,
+   "shuffled highest": 0.03277060575968222,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "B",
+   "measure": "B3 gap fill",
+   "p": 0.87,
+   "passes Holm": false,
+   "real": 0.4476919104058925,
+   "shuffled mean": 0.4632925514129599,
+   "shuffled lowest": 0.42267039750901114,
+   "shuffled highest": 0.5000794824180952,
+   "passes Holm over 4": false
+  },
+  {
+   "language": "B",
+   "measure": "B4 cadence",
+   "p": 0.505,
+   "passes Holm": false,
+   "real": 0.4893713616620338,
+   "shuffled mean": 0.48524364612886745,
+   "shuffled lowest": 0.38434878175627274,
+   "shuffled highest": 0.564356988880491,
+   "passes Holm over 4": false
+  }
+ ],
+ "planted": {
+  "Q0": {
+   "results": {
+    "B1 range": {
+     "real": 4.31062124248497,
+     "shuffled mean": 5.914060770926789,
+     "shuffled lowest": 5.759072580645161,
+     "shuffled highest": 6.090817356205853,
+     "p": 0.005,
+     "passes Holm over 4": true
+    },
+    "B2 return": {
+     "real": 0.22044088176352705,
+     "shuffled mean": 0.09650072489337504,
+     "shuffled lowest": 0.07236180904522613,
+     "shuffled highest": 0.12248995983935743,
+     "p": 0.005,
+     "passes Holm over 4": true
+    },
+    "B3 gap fill": {
+     "real": 0.6645399597044996,
+     "shuffled mean": 0.5920756764531102,
+     "shuffled lowest": 0.573612495845796,
+     "shuffled highest": 0.6072386058981233,
+     "p": 0.005,
+     "passes Holm over 4": true
+    },
+    "B4 cadence": {
+     "real": 0.47738693467336685,
+     "shuffled mean": 0.5330252148447328,
+     "shuffled lowest": 0.501004016064257,
+     "shuffled highest": 0.5675675675675675,
+     "p": 1.0,
+     "passes Holm over 4": false
+    }
+   },
+   "Holm passes (8-test layout)": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  "Q1": {
+   "results": {
+    "B1 range": {
+     "real": 9.366845866867873,
+     "shuffled mean": 9.268488442884031,
+     "shuffled lowest": 8.436039919034048,
+     "shuffled highest": 10.14235412474849,
+     "p": 0.68,
+     "passes Holm over 4": false
+    },
+    "B2 return": {
+     "real": 0.03621730382293763,
+     "shuffled mean": 0.0377824992725637,
+     "shuffled lowest": 0.028084365772807984,
+     "shuffled highest": 0.05282109435486586,
+     "p": 0.54,
+     "passes Holm over 4": false
+    },
+    "B3 gap fill": {
+     "real": 0.3791932278291953,
+     "shuffled mean": 0.38878493962847244,
+     "shuffled lowest": 0.3312757664271288,
+     "shuffled highest": 0.4512482916526153,
+     "p": 0.615,
+     "passes Holm over 4": false
+    },
+    "B4 cadence": {
+     "real": 0.5446906416161406,
+     "shuffled mean": 0.49482997848267296,
+     "shuffled lowest": 0.3962521994432303,
+     "shuffled highest": 0.568752855185016,
+     "p": 0.085,
+     "passes Holm over 4": false
+    }
+   },
+   "Holm passes (8-test layout)": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "Q2": {
+   "results": {
+    "B1 range": {
+     "real": 15.573625564365159,
+     "shuffled mean": 14.63544562690228,
+     "shuffled lowest": 13.232443616740188,
+     "shuffled highest": 15.998027202440063,
+     "p": 0.95,
+     "passes Holm over 4": false
+    },
+    "B2 return": {
+     "real": 0.024824342114994895,
+     "shuffled mean": 0.025730548380057637,
+     "shuffled lowest": 0.017821799648857613,
+     "shuffled highest": 0.03318450774710771,
+     "p": 0.6,
+     "passes Holm over 4": false
+    },
+    "B3 gap fill": {
+     "real": 0.461591516510044,
+     "shuffled mean": 0.46516590427876736,
+     "shuffled lowest": 0.4289436947417403,
+     "shuffled highest": 0.5002206206795117,
+     "p": 0.62,
+     "passes Holm over 4": false
+    },
+    "B4 cadence": {
+     "real": 0.5163690637293159,
+     "shuffled mean": 0.4967642681637248,
+     "shuffled lowest": 0.43725296442687744,
+     "shuffled highest": 0.5581391818707093,
+     "p": 0.2,
+     "passes Holm over 4": false
+    }
+   },
+   "Holm passes (8-test layout)": [
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "Q3": {
+   "results": {
+    "B1 range": {
+     "real": 18.87481368314873,
+     "shuffled mean": 16.89871262639098,
+     "shuffled lowest": 15.224383027995565,
+     "shuffled highest": 19.40059347181009,
+     "p": 0.995,
+     "passes Holm over 4": false
+    },
+    "B2 return": {
+     "real": 0.01385453085367884,
+     "shuffled mean": 0.01942083552336325,
+     "shuffled lowest": 0.010895995446918329,
+     "shuffled highest": 0.02821782178217822,
+     "p": 0.945,
+     "passes Holm over 4": false
+    },
+    "B3 gap fill": {
+     "real": 0.4646329889144637,
+     "shuffled mean": 0.4893643745200203,
+     "shuffled lowest": 0.4637828245965148,
+     "shuffled highest": 0.5094499111974924,
+     "p": 0.995,
+     "passes Holm over 4": false
+    },
+    "B4 cadence": {
+     "real": 0.46660496910225147,
+     "shuffled mean": 0.493140062233111,
+     "shuffled lowest": 0.45054401582591497,
+     "shuffled highest": 0.5415841584158416,
+     "p": 0.925,
+     "passes Holm over 4": false
+    }
+   },
+   "Holm passes (8-test layout)": [
+    false,
+    false,
+    false,
+    false
+   ]
+  }
+ },
+ "Q0 ok": true,
+ "Q1 sees a step notation": false,
+ "Q2 and Q3 quiet": true,
+ "verdict": "cannot tell"
+}

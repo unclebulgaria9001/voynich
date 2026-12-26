@@ -1,0 +1,37 @@
+{
+ "text": "Q2 copy sample",
+ "results": {
+  "B1 range": {
+   "real": 15.573625564365159,
+   "shuffled mean": 14.63544562690228,
+   "shuffled lowest": 13.232443616740188,
+   "shuffled highest": 15.998027202440063,
+   "p": 0.95,
+   "passes Holm over 4": false
+  },
+  "B2 return": {
+   "real": 0.024824342114994895,
+   "shuffled mean": 0.025730548380057637,
+   "shuffled lowest": 0.017821799648857613,
+   "shuffled highest": 0.03318450774710771,
+   "p": 0.6,
+   "passes Holm over 4": false
+  },
+  "B3 gap fill": {
+   "real": 0.461591516510044,
+   "shuffled mean": 0.46516590427876736,
+   "shuffled lowest": 0.4289436947417403,
+   "shuffled highest": 0.5002206206795117,
+   "p": 0.62,
+   "passes Holm over 4": false
+  },
+  "B4 cadence": {
+   "real": 0.5163690637293159,
+   "shuffled mean": 0.4967642681637248,
+   "shuffled lowest": 0.43725296442687744,
+   "shuffled highest": 0.5581391818707093,
+   "p": 0.2,
+   "passes Holm over 4": false
+  }
+ }
+}
