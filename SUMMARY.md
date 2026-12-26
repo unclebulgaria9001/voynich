@@ -9,7 +9,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
-26 December 2026: the plan and pass marks for the plant-name test are published in [CRIB-PLAN.md](CRIB-PLAN.md), fixed before the run; the test has not yet been run on the manuscript.
+26 December 2026: the plan and pass marks for the plant-name test are published in [CRIB-PLAN.md](CRIB-PLAN.md), fixed before the run. The run on the manuscript is under way, and the result is not yet known.
 
 ## How to read the verdict
 
@@ -37,6 +37,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | A sorted list, a glossary or an inventory, one entry a line | Line starts, repeated headwords, marker words, and list texts we built, on the first half of the pages | Mostly ruled out, first half of the pages only. A list hidden by a cipher, or with entries longer than a line, is open | [LISTS.md](LISTS.md) |
 | Ciphers with a memory or that mix letters in pairs (autokey, running key, Alberti disk, Playfair, Bifid, Trifid, nomenclator), 26 December 2026 | Built 306 cipher texts and scored them on the ten measures and three direct tests | None fits; ruled out as built, first half only | [CIPHERS2.md](CIPHERS2.md) |
 | Each Voynich word stands for one dictionary word, 26 December 2026 | 14 counts that a one-to-one word code cannot change, against five real texts; merging words into families | Mostly cannot tell; Currier B repeats words in a row more than chance, which real prose does not. First half only | [WORDCODE.md](WORDCODE.md) |
+| Text-maker version 5 copies the book more closely, 26 December 2026 | Five additions to version 2, each tried alone and stacked, 20 seeds each, scored on the ten measures of CIPHERS2.md and NUMBERS.md; first half only | No. Further from the book than versions 2 to 4 (distance 0.53 against 0.24). The never-repeat rule alone helps a little; the slide of `sh` and `t` across a line is copied for the first time, at about 80 to 85% of the book's size; split words, near copies and the repeat of the word just before are still missed | [LINEMAKER5.md](LINEMAKER5.md) |
+| The workflow works on a real cipher with a known answer (the Copiale cipher), 26 December 2026 | Blind pass, then a solving attempt with three seeds and a shuffled-sign null, both saved before the answer was opened; scored on a held-back quarter of pages | Partly. As it stood the workflow said only "cannot tell"; a check written for the test named the wrong kind. A new solving step read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order, so "not like a homophonic cipher" holds for the Voynich; nothing is learnt about verbose ciphers | [COPIALE.md](COPIALE.md) |
 
 ## How was it written?
 
@@ -86,10 +88,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Petals and leaves can be counted | A ten-page trial says yes for leaves | [counts/](counts/README.md) |
 | Who has named which plant | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data gathering only | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
 | Plant names from three AI models, 26 December 2026 | Agreement far above chance (39 of 88 pages share a species, about 3 by chance), but each name is a guess from a stylised drawing and the models may remember published names; candidates for a later test only | [PLANTS-AI.md](PLANTS-AI.md) |
-| The zodiac and bathing pages keep a count of 28, 29 or 30 days, 26 December 2026 | Rhythm scans of labels and lines, against shuffles, with made-up patterns planted first to check the tests | Nothing found. The zodiac tests could see a strong pattern; the bathing tests were weak (they missed a pattern planted at half strength); six zodiac pages are held back | [CYCLES.md](CYCLES.md) |
-| A bathing-page word comes back every second line, 26 December 2026 | Line-to-line shuffles on half the bathing pages, then one confirming run on the other half, with made-up patterns planted first | One word, `qokedy`, comes back two lines down, not one or three. Unexplained, but not a lead: the middle-of-the-line check failed on the exploring half, and real texts give single words like this now and then | [ALTLINES.md](ALTLINES.md) |
-| The workflow works on a real cipher with a known answer (the Copiale cipher), 26 December 2026 | Blind pass, then a solving attempt with three seeds and a shuffled-sign null, both saved before the answer was opened; scored on a held-back quarter of pages | Partly. As it stood the workflow said only "cannot tell"; a check written for the test named the wrong kind. A new solving step read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order, so "not like a homophonic cipher" holds for the Voynich; nothing is learnt about verbose ciphers | [COPIALE.md](COPIALE.md) |
-| Text-maker version 5 copies the book more closely, 26 December 2026 | Five additions to version 2, each tried alone and stacked, 20 seeds each, scored on the ten measures of CIPHERS2.md and NUMBERS.md; first half only | No. Further from the book than versions 2 to 4 (distance 0.53 against 0.24). The never-repeat rule alone helps a little; the slide of `sh` and `t` across a line is copied for the first time, at about 80 to 85% of the book's size; split words, near copies and the repeat of the word just before are still missed | [LINEMAKER5.md](LINEMAKER5.md) |
+| The zodiac and bathing pages keep a count of 28, 29 or 30 days, 26 December 2026 | Nothing found. The zodiac tests could see a strong pattern; the bathing tests were weak (they missed a pattern planted at half strength); six zodiac pages are held back. How: rhythm scans of labels and lines, against shuffles, with made-up patterns planted first to check the tests | [CYCLES.md](CYCLES.md) |
+| A bathing-page word comes back every second line, 26 December 2026 | One word, `qokedy`, comes back two lines down, not one or three. Unexplained, but not a lead: the middle-of-the-line check failed on the exploring half, and real texts give single words like this now and then. How: line-to-line shuffles on half the bathing pages, then one confirming run on the other half, with made-up patterns planted first | [ALTLINES.md](ALTLINES.md) |
 
 ## Still open
 
@@ -118,7 +118,12 @@ analysis and a large independent audit, and converged on testing whether the lin
 - What makes the tie so strong, and what makes the line-start habit.
 - ~~Whether the tie is even real, or an accident of where the spaces fall (see [CROSS-MODEL.md](CROSS-MODEL.md)).~~
   *Answered:* clear spaces are real, and the tie is stronger where words stand closer ([GAPS.md](GAPS.md)).
-- Stateful ciphers we never built as controls: Playfair, Bifid, Trifid, autokey.
+- ~~Stateful ciphers we never built as controls: Playfair, Bifid, Trifid, autokey.~~
+  *Answered 26 December 2026:* built now, and none fits, first half only ([CIPHERS2.md](CIPHERS2.md)).
+- Code books and other designs of the many-spellings cipher: our workflow could not detect either kind in its
+  known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
+- The word `qokedy` coming back two lines down on the bathing pages: unexplained, not a lead ([ALTLINES.md](ALTLINES.md)).
+- The plant-name test: plan published, run under way, result not yet known ([CRIB-PLAN.md](CRIB-PLAN.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Every untested idea from the panel rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).

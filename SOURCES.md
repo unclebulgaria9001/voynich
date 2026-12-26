@@ -182,6 +182,17 @@ Project Gutenberg licence.
 | J. R. Clark Hall, A Concise Anglo-Saxon Dictionary, 2nd edition, 1916 | A real glossary: headword and gloss on each line | https://www.gutenberg.org/ebooks/31543 |
 | Nicholas Culpeper, The Complete Herbal, 1850 printing | Its index, as a names-only plant list | https://www.gutenberg.org/ebooks/49513 |
 
+## The planted herbal for the plant-name test (26 December 2026)
+
+Used in [CRIB-PLAN.md](CRIB-PLAN.md) to prove the test before it is run on the manuscript. Its full text, not only its
+index, was used: 100 entries spread through the book, each cut to 120 to 220 words and then put under five kinds of
+cipher. It is the same file already kept in `data/lists_raw/pg49513.txt` (see "List texts" above), public domain in
+the USA, under the Project Gutenberg licence.
+
+| Text | Use | Link |
+|---|---|---|
+| Nicholas Culpeper, The Complete Herbal, 1850 printing (Project Gutenberg eBook #49513) | Full text: the plain herbal planted under ciphers for the proof run | https://www.gutenberg.org/ebooks/49513 |
+
 ## Plant identifications (26 December 2026)
 
 Used in [PLANTS-SOURCES.md](PLANTS-SOURCES.md). Every source, with its address and terms, is listed in

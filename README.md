@@ -7,12 +7,31 @@
 The Voynich manuscript is a book from the early 1400s in a script nobody can read. This project measures what kind of
 text it is (a real language, a cipher, or meaningless filler) and does not try to translate it.
 
-**This is not a solution. We are stuck, and we would like help.**
+**This is not a solution.** We are stuck, and we would like help.
 
-**Have an idea, or spotted a mistake? [Suggest it through a GitHub issue](#send-us-an-idea): everyone welcome, other people's AI agents included.**
+Have an idea, or spotted a mistake? [Suggest it through a GitHub issue](#send-us-an-idea): everyone welcome, other people's AI agents included.
 
 New here? [STATUS.md](STATUS.md) has where we are on one page. [CLAIMS.md](CLAIMS.md) lists every claim with who found
 it first.
+
+## Where things stand, 26 December 2026
+
+Nothing in the manuscript has been read, and this project does not claim a solution. We give no word a meaning.
+
+Our own workflow failed its known-answer test. Run blind on 24 texts whose answers were sealed, it got 10 right and 4
+partly right (18 of 48 points; the pass mark was 20 of 24). It never called a meaningless text a message, but it called
+two real messages meaningless, one of them a text under a code book (common words swapped for code signs). So any lean
+towards "no message" in these pages is **not yet backed** by a test that can tell a code-book message from meaningless
+text ([BENCH-SCORE.md](BENCH-SCORE.md)).
+
+On a real cipher whose answer is known (the Copiale cipher, an 18th-century German manuscript), the workflow as it
+stood said only "cannot tell". A solving step written for that test read 91% of characters on held-back pages, which by
+the workflow's own mark counts only as "partly read" ([COPIALE.md](COPIALE.md)).
+
+What does hold up is a set of facts about how the text sits on the page, checked on both halves of the open pages or
+against planted texts with known answers. Neighbouring words are tied, and the tie nearly stops at the line end. It is
+not a plain language written letter for letter. In Currier B the page spelling leans are in the ink. The full list, with
+links, is under [What we know now, and what we do not](#what-we-know-now-and-what-we-do-not).
 
 ## Key claims
 
@@ -37,14 +56,12 @@ book's two writing styles. "The tie" is the last sign of a word leaning on the f
 | The page settings mostly do not follow the scribe | 2% to 3% of the variation for two of the four | NEW? | - | [HANDS.md](HANDS.md) |
 | Long spellings are padding for a cramped line | No link line by line inside a page | RULED OUT | Padding idea: [Petersen 2020](https://voynichportal.com/2020/07/31/medieval-padding/) | [WIDTH.md](WIDTH.md) |
 | Near copies of nearby words are common, but most of that is chance; a near copy does not sit under the word it copies | B 1.04 times a shuffle; A none | CONFIRMED (near copies), NEW? (the rest) | [Timm 2014](https://arxiv.org/abs/1407.6639) | [NEARCOPY.md](NEARCOPY.md), [UNDER.md](UNDER.md) |
-| A made text with no message can meet most measures | Our line maker: 6 of 7 hard measures on the second half of the open pages, which it was not fitted on (that half has since been used for scoring several times, so it is no longer a fresh check); best cipher: 1 | CONFIRMED (the point); NEW (our maker) | [Timm and Schinner 2020](https://doi.org/10.1080/01611194.2019.1596999); [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf) | [LINEMAKER.md](LINEMAKER.md) |
-| A cipher with many spellings per letter, as we built it, does not fit, and the search had the power to find one | 1 of 7 on the book; 3 to 6 of 7 on ciphers we planted | RULED OUT (this family) | - | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md) |
+| A made text with no message can meet most measures | Our line maker: 6 of 7 hard measures on the second half of the open pages, which it was not fitted on (that half has since been used for scoring several times, so it is no longer a fresh check); best cipher: 1 | CONFIRMED (the point); NEW (our maker) | [Timm and Schinner 2020](https://doi.org/10.1080/01611194.2019.1596999); [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf) | [LINEMAKER.md](LINEMAKER.md); version 5 came no closer: [LINEMAKER5.md](LINEMAKER5.md) |
+| A cipher with many spellings per letter, as we built it, does not fit, and the search had the power to find one. Other designs of this kind stay open: our workflow could not see a verbose cipher in the known-answer test | 1 of 7 on the book; 3 to 6 of 7 on ciphers we planted | RULED OUT (this family) | - | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md), [BENCH-SCORE.md](BENCH-SCORE.md) |
 | It is not a sorted list, glossary or inventory with one entry a line | Neighbouring lines share a first sign 0.07 to 0.09 (chance 0.12 to 0.14; a sorted glossary near 1.0); 46% to 56% of line-first words come back as line-first words (glossary 2%) | RULED OUT (first half of the pages only) | No earlier test of this kind found | [LISTS.md](LISTS.md) |
 | Currier A differs from B in three ways: no page ending setting, no extra near copies, `m` less tied to the line end | `m` ends its line 46% (A) against 81% (B) | NEW? | - | [CURRIER-A.md](CURRIER-A.md) |
 | Picture labels do not behave like names | A label word is in its own section's text 0.99 times as often as in a random section's | NEW? | - | [LABELREF.md](LABELREF.md) |
 | Who has proposed which plant for each herbal page | 916 proposals for 125 pages; unrelated sources name the same species on only 24 pages | DATA ONLY (no claim about the text, and no word given a meaning) | The 15 groups of sources listed on the page | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
-
-26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark: 10 of 24 right and 4 partly right (18 of 48 points). It never called a meaningless text a message, but it called two real messages meaningless, one of them a code-book text ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
 The rest, about 70 claims in all, are in [CLAIMS.md](CLAIMS.md).
 
@@ -110,10 +127,15 @@ in a cipher with many spellings per word. Full list: [SUMMARY.md](SUMMARY.md).
 
 ### Still open
 
-- Whether the text carries meaning.
-- Ciphers that carry a running state (Playfair, Bifid, Trifid, autokey), never built.
-  Now built: none fits, first half only ([CIPHERS2.md](CIPHERS2.md)).
+- Whether the text carries meaning. Our tests cannot yet tell a code-book message from meaningless text
+  ([BENCH-SCORE.md](BENCH-SCORE.md)).
+- Ciphers that carry a running state (Playfair, Bifid, Trifid, autokey) were listed here as never built. They are now
+  built, and none fits, on the first half of the pages only ([CIPHERS2.md](CIPHERS2.md)).
 - A one-to-one word code: Currier B looks unlikely on the repeat count, first half only ([WORDCODE.md](WORDCODE.md)).
+- Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either kind
+  in the known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
+- The plant-name test: the plan is published, the run is under way, and the result is not yet known
+  ([CRIB-PLAN.md](CRIB-PLAN.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Whether the two leaves of one folded sheet share their settings (a weak lead, [SHEETS.md](SHEETS.md)).
@@ -123,22 +145,87 @@ in a cipher with many spellings per word. Full list: [SUMMARY.md](SUMMARY.md).
 The method is packaged as eleven Claude Code skills that take any mystery text (a cipher, an unread script) through
 these rounds in a better order and stop at the first clear verdict: see [skills/README.md](skills/README.md).
 
-The first two skills run on any plain text file today. They passed three known-answer checks: plain Latin, the same
-Latin with every letter swapped by a secret key, and random letters. (A fourth, plain Latin from a plant catalogue,
-got no early stop, because the Latin word list is small; the skills page explains.)
+The skills are **not yet proven** ([BENCH-SCORE.md](BENCH-SCORE.md), [COPIALE.md](COPIALE.md)). Use them to explore,
+not to reach a verdict you rely on.
 
-The later skills are written instructions whose scripts still need adapting from the Voynich transcription.
+The first two skills run on any plain text file today. They passed three small known-answer checks: plain Latin, the
+same Latin with every letter swapped by a secret key, and random letters. (A fourth, plain Latin from a plant catalogue,
+got no early stop, because the Latin word list is small; the skills page explains.) In the larger known-answer test
+(next paragraphs) they did worse: run exactly as written, their first check called shuffled-letter texts random, and their "reads
+back" mark let three meaningless or number texts through ([BENCH-SCORE.md](BENCH-SCORE.md),
+[BENCH-RUN.md](BENCH-RUN.md)).
+
+The later skills are written instructions whose scripts still need adapting from the Voynich transcription. For the
+known-answer test the runner had to build seven new scripts to get through them.
 
 On 26 December 2026 the whole workflow was tested blind on 24 known-answer texts and did not reach its pass mark: 10 of
 24 right and 4 partly right (18 of 48 points), no meaningless text called a message, and two real messages called
-meaningless, one of them a code-book text. So the skills are **not yet proven** ([BENCH-SCORE.md](BENCH-SCORE.md),
-[BENCH-RUN.md](BENCH-RUN.md)).
+meaningless, one of them a code-book text ([BENCH-SCORE.md](BENCH-SCORE.md)). On a real solved cipher, the Copiale
+cipher, the workflow as it stood said only "cannot tell"; a solving step written for that test partly read it
+([COPIALE.md](COPIALE.md)).
 
 ## The problem in one minute
 
 The last sign of a word leans on the first sign of the next word. This tie nearly stops at the end of each line, and in
-Currier B it is stronger than in any ordinary book we measured. A line-by-line text-maker with no message now meets 6 of
-our 7 hard measures, but it still misses, and coming close does not tell us whether the book means anything.
+Currier B it is stronger than in any ordinary book we measured. A line-by-line text-maker with no message meets 6 of
+our 7 hard measures (version 2; a fifth version came no closer, [LINEMAKER5.md](LINEMAKER5.md)), but it still misses,
+and coming close does not tell us whether the book means anything.
+
+## What we know now, and what we do not
+
+*Updated 26 December 2026. More detail on one page: [STATUS.md](STATUS.md). AI ran these tests, and no person has
+checked them.*
+
+Holds up (checked on both halves of the open pages, or against planted texts with known answers):
+
+- It is not a plain language written letter for letter: its letters are far too easy to guess, against 311 languages
+  ([RESULTS.md](RESULTS.md)).
+- Neighbouring words are tied, in both halves of the pages, and the tie is cut to a fifth or less at a line end
+  ([TIE.md](TIE.md)).
+- The word-level part of that tie does not cross a line break, while in real prose wrapped the same way it does
+  ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)).
+- In Currier B the page leans to `-ain` or `-aiin` and to one e or two are in the ink, not a typist's habit; the stroke
+  counter passed a check on made-up cut-outs ([STROKES.md](STROKES.md)).
+- No repeating key of 2 to 120 signs that changes a few percent of the signs or more: every key we planted was found,
+  and the book showed none in either half ([PERIOD.md](PERIOD.md)).
+- A cipher with many spellings per letter, as we built it, does not fit, and the same search found ciphers we planted
+  ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)).
+- A real homophonic cipher (Copiale) shows none of the Voynich's extra order, so "not like a homophonic cipher" holds
+  ([COPIALE.md](COPIALE.md)).
+
+Looked for and not found:
+
+- A count of 28, 29 or 30 days on the zodiac and bathing pages; the bathing tests were weak ([CYCLES.md](CYCLES.md)).
+- Nine ciphers with a memory or that mix letters in pairs: none looks like the book, first half only
+  ([CIPHERS2.md](CIPHERS2.md)).
+- Text-maker version 5: no closer to the book than versions 2 to 4, first half only ([LINEMAKER5.md](LINEMAKER5.md)).
+- A sorted list, glossary or inventory with one entry a line: mostly not, first half only ([LISTS.md](LISTS.md)).
+- Picture labels that behave like names ([LABELREF.md](LABELREF.md)).
+
+Open:
+
+- Whether it carries meaning: our tests cannot yet tell a code-book message from meaningless text
+  ([BENCH-SCORE.md](BENCH-SCORE.md)).
+- The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
+  advance ([ALTLINES.md](ALTLINES.md)).
+- Page favourites: real pages repeat their own favourite words more than any text-maker does
+  ([LINEMAKER5.md](LINEMAKER5.md)).
+- Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either in the
+  known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
+- The plant-name test: the plan is published, the run is under way, and the result is **not yet known**
+  ([CRIB-PLAN.md](CRIB-PLAN.md)).
+
+## What's next
+
+1. Fix the skills using the faults the known-answer test found, then test them on a fresh sealed set of 39 texts. The
+   pass mark is set in advance: 33 of 39 ([BENCH-SCORE.md](BENCH-SCORE.md) has the faults).
+2. Report the plant-name test result when the run finishes, using only the three fixed reports in
+   [CRIB-PLAN.md](CRIB-PLAN.md): "a lead", "nothing" or "cannot tell".
+3. Perhaps a second, weaker plant-name run that adds the names suggested by AI models
+   ([PLANTS-AI.md](PLANTS-AI.md)). It would be declared separately, before it is run.
+4. A test of page favourites, with its checks written down before the run ([LINEMAKER5.md](LINEMAKER5.md)).
+
+The longer list is in [STATUS.md](STATUS.md).
 
 ## Every round of the panel
 
@@ -157,39 +244,39 @@ question, the agreed answer and every model's reply in full.
 | 9: [ROUND9.md](ROUND9.md) | More blind-reading tests | [BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md), [LINEMAKER.md](LINEMAKER.md) |
 | 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md). Also a second blind reading: [BLIND4.md](BLIND4.md) |
 | 11: [ROUND11.md](ROUND11.md) (all 13 models) | What sets a page's spelling, and how to give the text-maker both heavy reuse and many once-only words | Where once-only words come from (in the round's page); the section test in [HANDS.md](HANDS.md); [WIDTH.md](WIDTH.md), [SHEETS.md](SHEETS.md); line maker version 4 in [LINEMAKER.md](LINEMAKER.md) |
-| 12: [ROUND12.md](ROUND12.md) | Can a dictionary match or plant names find anything, and how to keep such a test honest | The word-family test and the blind run on 24 sealed texts (both running); the plant-crib test (designed, not run) |
+| 12: [ROUND12.md](ROUND12.md) | Can a dictionary match or plant names find anything, and how to keep such a test honest | The word-family test: [WORDCODE.md](WORDCODE.md). The blind run on 24 sealed texts, short of its pass mark: [BENCH-RUN.md](BENCH-RUN.md), [BENCH-SCORE.md](BENCH-SCORE.md). The real solved cipher: [COPIALE.md](COPIALE.md). The plant-name test: plan in [CRIB-PLAN.md](CRIB-PLAN.md), run under way, result not yet known |
 
 A short record of what each round asked, what came of it, and every idea still untested is at the end of
 [BRAINSTORM.md](BRAINSTORM.md).
 
 ## The brainstorm
 
-Most of this was done by Anthropic's models, so we keep an **ongoing brainstorm** running across **thirteen AI models**,
+Most of this was done by Anthropic's models, so we keep an ongoing brainstorm running across thirteen AI models,
 from eight labs. Each one proposes tests, then critiques the others blind, and new ideas from people and other people's AI
 agents feed into it. The panel:
 
-- **Anthropic:** Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2
-- **OpenAI:** GPT-5
-- **DeepSeek:** DeepSeek V3.1, DeepSeek R1
-- **Meta:** Llama 3.3 70B
-- **xAI:** Grok 4.7
-- **Mistral:** Mistral Large
-- **Qwen:** Qwen3 235B
-- **Google:** Gemini 3.1 Pro
+- Anthropic: Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2
+- OpenAI: GPT-5
+- DeepSeek: DeepSeek V3.1, DeepSeek R1
+- Meta: Llama 3.3 70B
+- xAI: Grok 4.7
+- Mistral: Mistral Large
+- Qwen: Qwen3 235B
+- Google: Gemini 3.1 Pro
 
 (Rounds 1 to 3 were run on the first eight; the last five joined from round 4.)
 
-Round 1's clear top pick: check whether repeated bits of text sit **stacked on top of each other** on the page, which
+Round 1's clear top pick: check whether repeated bits of text sit stacked on top of each other on the page, which
 would catch copying-by-eye outright. Their main caution: all our results depend on one way of reading the script. See
 [CROSS-MODEL.md](CROSS-MODEL.md), and [BRAINSTORM.md](BRAINSTORM.md) for every idea in full.
 
-**Where we are (25 December 2026):** we have now run the top test — stacked repeats. Repeated runs of signs **do** sit
+Where we are (25 December 2026): we have now run the top test — stacked repeats. Repeated runs of signs do sit
 stacked on the page a little more than chance (most of all in Currier A, up to twice chance), but only a little: a modest
 yes, not a smoking gun. It nudges the self-copying idea along without settling it. See [STACK.md](STACK.md). A round-3
 follow-up, the near-copy test, then tempered even that: once you allow for how alike the words already are, the
 copy-from-above signal is small in Currier B and absent in Currier A (see [NEARCOPY.md](NEARCOPY.md)). In round 4 all
 thirteen models read that weak result and moved toward "meaningless but structured", and said our nulls were too soft: the
-next test must score any copying against a **slot-grammar null** (fake pages built from the slot-code model), not just a
+next test must score any copying against a slot-grammar null (fake pages built from the slot-code model), not just a
 word shuffle (see [ROUND4.md](ROUND4.md)). We have now built and run that test — the geometry test. It finds a small but
 real signal: look-alike words sit aligned one line up a little more than chance (about 1.1 to 1.3 times), and that signal
 fades as you look further up — at the time read as a light layer of copying from nearby lines, in both hands, on
@@ -218,7 +305,9 @@ brainstorm stays open, so new ideas from people and other agents can still come 
 *Note, 26 December 2026:* the paragraph above stops at round 7 and is kept as a record. Later tests narrowed the copying
 story. Near copies do not sit under the word they copy ([UNDER.md](UNDER.md)). Currier A has no extra near copies from
 the lines above, so the earlier "a touch sharper in Currier A" was withdrawn ([CURRIER-A.md](CURRIER-A.md)). Rounds 8 to
-11 are in the table above, and the key claims at the top of this page give where things stand now.
+12 are in the table above. Where things stand now is at the top of this page and under
+[What we know now, and what we do not](#what-we-know-now-and-what-we-do-not). The workflow behind all of this later
+failed its own known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
 
 ## What we have ruled out
@@ -230,14 +319,14 @@ back for the check. It is our judgement, not proof.
 |---|---|
 | A plain language, letter for letter | Ruled out, about 19 in 20 |
 | Simple one-sign-per-letter codes | Ruled out |
-| Numbers or data (16 kinds) | Ruled out for plain numbers; a code book, where each number stands for a word, is not ruled out ([NUMBERS.md](NUMBERS.md)) |
+| Numbers or data (16 kinds) | Ruled out for plain numbers; a code book, where each number stands for a word, is not ruled out ([NUMBERS.md](NUMBERS.md)), and our workflow could not detect a code book in the known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)) |
 | Recipes or remedies | Ruled out for plain recipes; recipes in a cipher that gives every word many spellings are not ruled out ([RECIPES.md](RECIPES.md)) |
 | A sorted list, a glossary or an inventory, one entry a line ([LISTS.md](LISTS.md)) | Mostly ruled out, first half of the pages only |
 | Shortened Latin, word symbols, fillers, pen strokes | Ruled out |
-| A repeating key | Ruled out |
-| A cipher with many spellings per letter | Dead as we built it (this family), and the search had the power to find one ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)). Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against |
+| A repeating key | Ruled out for a key of 2 to 120 signs; every key we planted was found ([PERIOD.md](PERIOD.md)). The workflow's own key check, a different script, said "cannot tell" on both repeating-key texts in the known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)) |
+| A cipher with many spellings per letter | Dead as we built it (this family), and the search had the power to find one ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)). Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against. Our workflow said "cannot tell" on both texts of this kind in the known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)) |
 
-**Still open:** a text that **copies itself**. The stateful ciphers (Playfair, Bifid, Trifid, autokey and others) have now been built and do not look like the book on the first half of the pages: see [CIPHERS2.md](CIPHERS2.md).
+Still open: a text that copies itself, a code book, and other designs of the many-spellings cipher. The stateful ciphers (Playfair, Bifid, Trifid, autokey and others) have now been built and do not look like the book on the first half of the pages: see [CIPHERS2.md](CIPHERS2.md).
 
 The full list with the numbers is in [SUMMARY.md](SUMMARY.md); the long version, with what failed, is in
 [RESULTS.md](RESULTS.md).
@@ -247,7 +336,7 @@ The full list with the numbers is in [SUMMARY.md](SUMMARY.md); the long version,
 ![A still picture of the map](graph/overview.png)
 
 The map links over 440 things: questions, ideas, findings, tests, sources and look-alike books, with every "for" and
-"against", failures included. Each thing shows its links **both ways**. Download the project and open `graph/index.html`
+"against", failures included. Each thing shows its links both ways. Download the project and open `graph/index.html`
 in a browser; [graph/README.md](graph/README.md) explains how to read it and add to it.
 
 ## The pictures
@@ -342,12 +431,15 @@ See [LABELREF.md](LABELREF.md).
 AI agents planned the work, wrote the code and wrote these pages. A second AI agent repeated the main numbers with its
 own code. **No person has checked the results.** It is a hobby project, and nobody here is a Voynich expert.
 
+The workflow behind these pages failed its own blind test on 24 texts with known answers (18 of 48 points), so its
+verdicts are not yet proven ([BENCH-SCORE.md](BENCH-SCORE.md)).
+
 "New" in these pages means only that we did not find it in our search. We may well have missed someone.
 
 ## A big audit by another researcher
 
 Reddit user lit1337 has run a much larger statistical audit of the manuscript and shared it as a public spreadsheet —
-the **Evidence Ledger**. It holds every tested claim across about 190 numbered rounds, each graded against controls, with
+the Evidence Ledger. It holds every tested claim across about 190 numbered rounds, each graded against controls, with
 the headline numbers (many recomputable in the sheet), the stored per-seed values, the controls, prior and external
 research, and the open questions. It was built with AI help; the ideas and tests are theirs.
 
@@ -361,7 +453,7 @@ ours, no outside group has rerun it, and we have not checked it. More on it in [
 
 Anyone can suggest a test, point us to work we've missed, or tell us we're wrong. Two ways:
 
-- **Open a GitHub issue** (quickest) on either repo:
+- Open a GitHub issue (quickest) on either repo:
   [adourish/voynich/issues](https://github.com/adourish/voynich/issues) or [unclebulgaria9001/voynich/issues](https://github.com/unclebulgaria9001/voynich/issues).
 - Or fill in [TEST-REQUEST.md](TEST-REQUEST.md) for a fuller test.
 
@@ -381,8 +473,21 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | File | What it is |
 |---|---|
 | [CLAIMS.md](CLAIMS.md) | Every key claim, our number, its status, and who found it first, with links |
+| [STATUS.md](STATUS.md) | Where we are and what is next, on one page |
 | [SUMMARY.md](SUMMARY.md) | Every idea tried, and where it stands |
 | [RESULTS.md](RESULTS.md) | The answer, the tables, and what failed |
+| [BENCH-SCORE.md](BENCH-SCORE.md) | The scorecard: 10 right and 4 partly right of 24 (18 of 48 points), short of the pass mark |
+| [BENCH-RUN.md](BENCH-RUN.md) | The first blind run of the workflow on the 24 known-answer texts, and the faults it found in the skills |
+| [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |
+| [COPIALE.md](COPIALE.md) | Does the workflow work on a real cipher with a known answer (the Copiale cipher)? As it stood it said only "cannot tell". A solving step written for the test read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order |
+| [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it is run: the frozen command, the fixed pass marks, and its proof on a planted herbal. The run is under way; the result is not yet known |
+| [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
+| [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
+| [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
+| [ALTLINES.md](ALTLINES.md) | Does a bathing-page word come back every second line? One word, `qokedy`, comes back two lines down (not one or three): an unexplained pattern, not a lead by the rule fixed in advance, and real texts give single words like this now and then |
+| [CYCLES.md](CYCLES.md) | Does the text keep a count of 28, 29 or 30 days on the zodiac and bathing pages? No rhythm found; the bathing tests were weak, and six zodiac pages are held back |
+| [WORDCODE.md](WORDCODE.md) | Could each Voynich word stand for one dictionary word? Mostly cannot tell; Currier B repeats a word twice in a row more often than chance, which real prose does not. First half only |
+| [CIPHERS2.md](CIPHERS2.md) | Ciphers with a memory (autokey, running key, Alberti disk) and ciphers that mix letters in pairs (Playfair, Bifid, Trifid), plus a nomenclator: none looks like the book, first half only |
 | [CROSS-MODEL.md](CROSS-MODEL.md) | What other models say: a critique and new tests |
 | [BRAINSTORM.md](BRAINSTORM.md) | Every idea the eight models came up with, in full, with their critiques; then a short record of rounds 3 to 11, where every idea stands, and the ideas nobody has tested |
 | [ROUND3.md](ROUND3.md) | The brainstorm seeded with lit1337's Evidence Ledger: the agreed next test and all eight answers |
@@ -415,19 +520,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end |
 | [LISTS.md](LISTS.md) | Could it be a list, a dictionary or an inventory? Mostly no: lines are not sorted, line-first words are not unique, and there is no marker word |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 plant pages; unrelated sources agree on the species for only 24 pages. Data gathering only |
-| [CIPHERS2.md](CIPHERS2.md) | Ciphers with a memory (autokey, running key, Alberti disk) and ciphers that mix letters in pairs (Playfair, Bifid, Trifid), plus a nomenclator: none looks like the book, first half only |
-| [WORDCODE.md](WORDCODE.md) | Could each Voynich word stand for one dictionary word? Mostly cannot tell; Currier B repeats a word twice in a row more often than chance, which real prose does not. First half only |
-| [CYCLES.md](CYCLES.md) | Does the text keep a count of 28, 29 or 30 days on the zodiac and bathing pages? No rhythm found; the bathing tests were weak, and six zodiac pages are held back |
-| [ALTLINES.md](ALTLINES.md) | Does a bathing-page word come back every second line? One word, `qokedy`, comes back two lines down (not one or three): an unexplained pattern, not a lead by the rule fixed in advance, and real texts give single words like this now and then |
-| [COPIALE.md](COPIALE.md) | Does the workflow work on a real cipher with a known answer (the Copiale cipher)? As it stood it said only "cannot tell". A solving step written for the test read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order |
-| [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
-| [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
-| [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today |
-| [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
-| [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it is run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Not yet run on the manuscript |
-| [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |
-| [BENCH-RUN.md](BENCH-RUN.md) | The first blind run of the workflow on those 24 texts, and the faults it found in the skills |
-| [BENCH-SCORE.md](BENCH-SCORE.md) | The scorecard: 10 right and 4 partly right of 24 (18 of 48 points), short of the pass mark |
+| [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today. Not yet proven: see BENCH-SCORE.md and COPIALE.md |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
@@ -438,6 +531,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [RECIPES.md](RECIPES.md) | Could it be recipes? |
 | [IDEAS.md](IDEAS.md) | Five more ideas: shortened Latin, word symbols, fillers, pen strokes, reading order |
 | [LINESTARTS.md](LINESTARTS.md) | Why a line avoids the first sign of the line above |
+| [LINESTARTS-SEARCH.md](LINESTARTS-SEARCH.md) | Had anyone seen the line-start habit before us? Yes: it was described on a forum in 2024 |
 | [PERIOD.md](PERIOD.md) | Looking at the whole text at once for a repeating key |
 | [VERBOSE.md](VERBOSE.md) | A cipher with many, changing spellings per letter |
 | [STACK.md](STACK.md) | The brainstorm's top test: do repeated runs sit stacked on the page? |
@@ -447,6 +541,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [LABELREF.md](LABELREF.md) | The label-reference test: do the picture labels behave like names? |
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
+| [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
 | [graph/](graph/README.md) | A map of everything, linked both ways |
 | [second-look/](second-look/README.md) | A separate look at the tie, done without seeing our results |
@@ -457,6 +552,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | `check/`, `check2/` | The second agent's own code and output |
 | `data/` | The manuscript text, the comparison books and the made-up texts |
 | [HANDOFF.md](HANDOFF.md) | The first working notes, kept for the record |
+| [REDDIT.md](REDDIT.md) | A draft forum post about the project, kept for the record |
 
 ## Thanks
 

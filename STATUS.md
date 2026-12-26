@@ -8,7 +8,9 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark (10 of 24 right, 4 partly right, 18 of 48 points); see [BENCH-SCORE.md](BENCH-SCORE.md).
 
-26 December 2026: the plan and pass marks for the plant-name test are published in [CRIB-PLAN.md](CRIB-PLAN.md); the test has not yet been run on the manuscript.
+26 December 2026: the plan and pass marks for the plant-name test are published in [CRIB-PLAN.md](CRIB-PLAN.md). The run on the manuscript is under way, and the result is not yet known.
+
+26 December 2026: on a real solved cipher (Copiale) the workflow as it stood said only "cannot tell"; a solving step written for the test partly read it ([COPIALE.md](COPIALE.md)).
 
 ## The picture so far
 
@@ -49,6 +51,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 Put together: **line-by-line, locally built text with page-level habits.** Not readable prose, and not noise. This does
 not tell us whether it carries meaning. Text made line by line (verse, entries) or a cipher that starts again on
 each line would look like this too. A plain list with one entry a line mostly does not fit ([LISTS.md](LISTS.md)).
+And our tests cannot yet tell a code-book message from meaningless text, so any lean towards "no message" is not
+yet backed by a test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
 ## What happened in the last few days (rounds 7 to 11)
 
@@ -118,6 +122,11 @@ take them. No finding was changed.*
 
 Done:
 
+- The known-answer test of the workflow ([BENCH-RUN.md](BENCH-RUN.md), [BENCH-SCORE.md](BENCH-SCORE.md)): 10 of
+  24 right and 4 partly right (18 of 48 points), short of the pass mark of 20 of 24. The real-cipher test is in
+  [COPIALE.md](COPIALE.md).
+- Text-maker version 5, with Grok 4.7's never-repeat rule: no closer to the book than versions 2 to 4, first half
+  only ([LINEMAKER5.md](LINEMAKER5.md)).
 - **Round 11** ([ROUND11.md](ROUND11.md)) is complete: all 13 models answered. Twelve say the writing process sets
   a page's spelling; one (DeepSeek R1) says the scribe copied from source sheets that drifted. The first seven agreed
   on a design for text-maker version 4 (reuse by count with a discount; new words made by changing one slot of an
@@ -153,21 +162,29 @@ Done:
 
 Still to do:
 
-1. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (that
+1. Fix the skills and test them again. Fix the faults the known-answer test found, then run a fresh sealed set of
+   39 texts. The pass mark is set in advance: 33 of 39.
+2. Report the plant-name test result when the run finishes, using only the fixed reports in
+   [CRIB-PLAN.md](CRIB-PLAN.md). Perhaps a second, weaker run with the names suggested by AI models
+   ([PLANTS-AI.md](PLANTS-AI.md)), declared separately before it is run.
+3. Page favourites: real pages repeat their own favourite words more than any text-maker does
+   ([LINEMAKER5.md](LINEMAKER5.md)). Test it, with the checks written down first.
+4. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (that
    half has since been used for scoring several times, so it is no longer a fresh check); our best cipher hit 1.
    Version 2 misses near copies; version 3 gets them but re-uses words too much; no version yet has the book's heavy
-   reuse, its many once-only words and its near copies all at once ([LINEMAKER.md](LINEMAKER.md)). Next: Grok 4.7's
-   rule that a built word may never repeat, tighter word shape, and the same maker for Currier A.
-2. **Run the page-setting test on a second transliteration.** `-ain` against `-aiin` rests on counting short strokes,
+   reuse, its many once-only words and its near copies all at once ([LINEMAKER.md](LINEMAKER.md)). Grok 4.7's
+   rule that a built word may never repeat was tried in version 5 and helps only a little
+   ([LINEMAKER5.md](LINEMAKER5.md)). Still to try: tighter word shape, and the same maker for Currier A.
+5. **Run the page-setting test on a second transliteration.** `-ain` against `-aiin` rests on counting short strokes,
    which transcribers find hard.
-3. **Does the front sign of a line-first word depend on the line above?** The undressing test hints that it does. This
+6. **Does the front sign of a line-first word depend on the line above?** The undressing test hints that it does. This
    would tie the dressing to the known habit that a line avoids the first sign of the line above
    ([LINESTARTS.md](LINESTARTS.md)).
-4. **Do near-copy pairs look alike as handwriting?**
-5. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
+7. **Do near-copy pairs look alike as handwriting?**
+8. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
    row, and hidden paragraph starts inside long bath-section paragraphs. Also the other blind tests from round 9:
    spot-the-fake-line and find-the-seam.
-6. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
+9. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
    check for the "not a plain language" claim.
 
 Every other untested idea from the rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).
