@@ -1,0 +1,60 @@
+{
+  "drawing": "The drawing shows a plant with a thick, horizontal branching root, two arching stems bearing nodding blue bell-shaped flowers, and unusual, deeply wavy or segmented green leaves cascading downwards.",
+  "candidates": [
+    {
+      "scientific_name": "Campanula",
+      "english": "Bellflower",
+      "confidence": "medium",
+      "why": "Distinctive blue, nodding, bell-shaped flowers with flaring lobes strongly suggest this widespread European genus.",
+      "period_names": {
+        "latin": ["campanula", "rapunculus"],
+        "italian": ["campanula", "raperonzolo"],
+        "german": ["Glockenblume"]
+      }
+    },
+    {
+      "scientific_name": "Symphytum officinale",
+      "english": "Comfrey",
+      "confidence": "low",
+      "why": "Nodding blue-purple tubular flowers and a thick, branching root system match, despite highly stylized leaves.",
+      "period_names": {
+        "latin": ["consolida major", "symphytum"],
+        "italian": ["consolida maggiore"],
+        "german": ["Beinwell", "Wallwurz"]
+      }
+    },
+    {
+      "scientific_name": "Polemonium caeruleum",
+      "english": "Jacob's ladder",
+      "confidence": "low",
+      "why": "Features blue flowers and segmented leaves that could be a highly stylized interpretation of pinnate foliage.",
+      "period_names": {
+        "latin": ["polemonium", "valeriana graeca"],
+        "italian": ["polemonio"],
+        "german": ["Jakobsleiter"]
+      }
+    },
+    {
+      "scientific_name": "Pulmonaria officinalis",
+      "english": "Lungwort",
+      "confidence": "low",
+      "why": "Shows nodding blue flowers and a creeping rhizome, though the stylized leaves lack characteristic spotting.",
+      "period_names": {
+        "latin": ["pulmonaria", "maculosa"],
+        "italian": ["polmonaria"],
+        "german": ["Lungenkraut"]
+      }
+    },
+    {
+      "scientific_name": "Polygonatum",
+      "english": "Solomon's seal",
+      "confidence": "low",
+      "why": "The horizontal branching rhizome and nodding bell flowers match its form, assuming anomalous blue flower coloration.",
+      "period_names": {
+        "latin": ["sigillum salomonis", "polygonatum"],
+        "italian": ["sigillo di salomone"],
+        "german": ["Weißwurz", "Salomonsiegel"]
+      }
+    }
+  ]
+}

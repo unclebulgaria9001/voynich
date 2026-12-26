@@ -1,0 +1,19 @@
+{
+"drawing": "A highly stylized plant with a red rhizomatous root, deeply lobed green leaves terminating in pale dangling appendages, two large blue urn-shaped pods, and a central radiating flower.",
+ "candidates": [
+   {"scientific_name": "Nigella damascena",
+    "english": "Love-in-a-mist",
+    "confidence": "low",
+    "why": "Large inflated blue pods resemble Nigella seed capsules; the radiating flower mimics its feathery bracts.",
+    "period_names": {"latin": ["nigella", "melanthium"], "italian": ["nigella", "fieno romano"], "german": ["Schwarzkümmel", "Nigelle"]}},
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "low",
+    "why": "The blue urn-shaped structures mimic the flower's involucre, while the central star resembles radiating florets.",
+    "period_names": {"latin": ["cyanum", "baptisecula"], "italian": ["fiordaliso"], "german": ["Kornblume"]}},
+   {"scientific_name": "Papaver somniferum",
+    "english": "Opium poppy",
+    "confidence": "low",
+    "why": "Features large, prominent swollen seed capsules and deeply lobed leaves, though the flower is inaccurate.",
+    "period_names": {"latin": ["papaver", "papaver album"], "italian": ["papavero"], "german": ["Schlafmohn", "Magsamen"]}}
+ ]}

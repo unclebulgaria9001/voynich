@@ -1,0 +1,30 @@
+{
+ "drawing": "The drawing shows two distinct plants with intertwining, thick brown roots: the left has spoon-shaped basal leaves and a single daisy-like flower, while the right has bipinnatifid leaves and stems holding flat-topped clusters of cup-shaped, red-rimmed white flowers.",
+ "candidates": [
+   {"scientific_name": "Filipendula vulgaris",
+    "english": "Dropwort",
+    "confidence": "medium",
+    "why": "Right plant features fern-like foliage, reddish-tipped white buds clustered at the top, and tuberous roots.",
+    "period_names": {"latin": ["Filipendula"], "italian": ["Filipendula"], "german": ["Rot Steinbrech"]}},
+   {"scientific_name": "Achillea millefolium",
+    "english": "Yarrow",
+    "confidence": "medium",
+    "why": "Right plant's deeply divided, feathery leaves and flat-topped inflorescence are classic visual markers for yarrow.",
+    "period_names": {"latin": ["Millefolium"], "italian": ["Millefoglio"], "german": ["Schafgarbe", "Garwe"]}},
+   {"scientific_name": "Bellis perennis",
+    "english": "Lawn Daisy",
+    "confidence": "medium",
+    "why": "Left plant clearly shows a basal rosette of spatulate leaves and a single leafless composite flower.",
+    "period_names": {"latin": ["Consolida minor", "Bellis"], "italian": ["Pratolina", "Margheritina"], "german": ["Gänseblümchen", "Masslieben"]}},
+   {"scientific_name": "Daucus carota",
+    "english": "Wild Carrot",
+    "confidence": "low",
+    "why": "Right plant's spreading umbel-like floral clusters, finely divided leaves, and thick prominent taproot resemble wild carrot.",
+    "period_names": {"latin": ["Daucus", "Pastinaca silvestris"], "italian": ["Carota selvatica"], "german": ["Wilde Möhre"]}},
+   {"scientific_name": "Mandragora officinarum",
+    "english": "Mandrake",
+    "confidence": "low",
+    "why": "The prominent intertwining roots drawn with leg-like bifurcations strongly evoke standard medieval mandrake iconography.",
+    "period_names": {"latin": ["Mandragora"], "italian": ["Mandragola"], "german": ["Alraune"]}}
+ ]
+}

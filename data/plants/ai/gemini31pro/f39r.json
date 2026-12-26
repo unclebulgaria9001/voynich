@@ -1,0 +1,49 @@
+{
+  "drawing": "The drawing shows a plant with a large, flat, disc-like root from which emerge multiple stems bearing spotted, lanceolate to ovate leaves and a single peculiar flower with a large, dark blue base and yellow star-like petals.",
+  "candidates": [
+    {
+      "scientific_name": "Cyclamen",
+      "english": "Sowbread",
+      "confidence": "medium",
+      "why": "The flat, disc-like tuber, stems arising directly from it, and spotted or mottled leaves strongly match.",
+      "period_names": {
+        "latin": ["panis porcinus", "cyclamen", "arthanita"],
+        "italian": ["pan porcino", "ciclamino"],
+        "german": ["Schweinbrot", "Erdscheibe"]
+      }
+    },
+    {
+      "scientific_name": "Pulmonaria officinalis",
+      "english": "Lungwort",
+      "confidence": "low",
+      "why": "Distinctive spotted leaves are a hallmark of this plant, though the root and flower differ significantly.",
+      "period_names": {
+        "latin": ["pulmonaria", "maculosa"],
+        "italian": ["polmonaria"],
+        "german": ["Lungenkraut"]
+      }
+    },
+    {
+      "scientific_name": "Arum maculatum",
+      "english": "Cuckoo-pint",
+      "confidence": "low",
+      "why": "Features spotted basal leaves and a tuberous root, commonly depicted in medieval medicinal herbals.",
+      "period_names": {
+        "latin": ["arum", "pes vituli", "dragantea"],
+        "italian": ["gigaro", "aro"],
+        "german": ["Aronstab", "Zehrwurz"]
+      }
+    },
+    {
+      "scientific_name": "Dactylorhiza",
+      "english": "Spotted Orchid",
+      "confidence": "low",
+      "why": "Has lanceolate spotted leaves growing from the base, though the root and flower are anomalous.",
+      "period_names": {
+        "latin": ["satyrion", "orchis", "testiculus vulpis"],
+        "italian": ["satirione", "orchide"],
+        "german": ["Knabenkraut"]
+      }
+    }
+  ]
+}

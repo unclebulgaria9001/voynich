@@ -1,0 +1,30 @@
+```json
+{"drawing": "A stylized plant featuring a main stem with very large, pointed, broad leaves and two dark, drooping bell-shaped flowers, accompanied by a distinct secondary basal shoot bearing small, kidney-shaped, scalloped leaves.",
+ "candidates": [
+   {"scientific_name": "Campanula",
+    "english": "Bellflower",
+    "confidence": "medium",
+    "why": "Dark drooping bell flowers and large broad leaves; some species feature distinct, rounder basal leaves.",
+    "period_names": {"latin": ["Campanula", "Trachelium"], "italian": ["Campanula"], "german": ["Glockenblume"]}},
+   {"scientific_name": "Symphytum officinale",
+    "english": "Comfrey",
+    "confidence": "low",
+    "why": "The very large, broad, pointed leaves and dark, drooping tubular flowers resemble comfrey.",
+    "period_names": {"latin": ["Consolida major", "Symphytum"], "italian": ["Consolida maggiore"], "german": ["Beinwell", "Wallwurz"]}},
+   {"scientific_name": "Gentiana",
+    "english": "Gentian",
+    "confidence": "low",
+    "why": "Features large, erect, broad leaves and dark, fringed, tubular-bell flowers typical of many gentians.",
+    "period_names": {"latin": ["Gentiana"], "italian": ["Genziana"], "german": ["Enzian"]}},
+   {"scientific_name": "Asarum europaeum",
+    "english": "Asarabacca",
+    "confidence": "low",
+    "why": "The creeping rhizome with kidney-shaped, scalloped leaves and dark bell flowers strongly match this plant.",
+    "period_names": {"latin": ["Asarum", "Vulgago"], "italian": ["Asaro"], "german": ["Haselwurz"]}},
+   {"scientific_name": "Atropa belladonna",
+    "english": "Deadly nightshade",
+    "confidence": "low",
+    "why": "Shows dark bell-shaped flowers and massive broad leaves, though the secondary reniform leaves are anomalous.",
+    "period_names": {"latin": ["Solanum lethale", "Bella donna"], "italian": ["Belladonna"], "german": ["Tollkirsche"]}}
+ ]}
+```

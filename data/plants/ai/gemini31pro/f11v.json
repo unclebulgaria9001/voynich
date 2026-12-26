@@ -1,0 +1,74 @@
+{
+  "drawing": "The drawing depicts a plant with stylized roots ending in hollow-looking cut tubes, a bare striated stem, and a massive head of alternating green and brown overlapping scales topped with a small blue and white tufted structure.",
+  "candidates": [
+    {
+      "scientific_name": "Cynara scolymus",
+      "english": "Globe artichoke",
+      "confidence": "medium",
+      "why": "Overlapping green and brown scales resemble artichoke bracts; the blue apical tuft matches the emerging thistle-like flower.",
+      "period_names": {
+        "latin": [
+          "Cynara",
+          "Articoccus",
+          "Carduus"
+        ],
+        "italian": [
+          "Carciofo",
+          "Articiocco"
+        ],
+        "german": [
+          "Artischocke"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Ananas comosus",
+      "english": "Pineapple",
+      "confidence": "low",
+      "why": "The scaly body and apical crown strongly resemble a pineapple, despite its post-15th-century introduction to Europe.",
+      "period_names": {
+        "latin": [],
+        "italian": [],
+        "german": []
+      }
+    },
+    {
+      "scientific_name": "Pinus",
+      "english": "Pine",
+      "confidence": "low",
+      "why": "The checkered mass of overlapping scales strongly mimics a mature pinecone, though the apical tuft is anomalous.",
+      "period_names": {
+        "latin": [
+          "Pinus",
+          "Conus pini"
+        ],
+        "italian": [
+          "Pino",
+          "Pigna"
+        ],
+        "german": [
+          "Kiefer",
+          "Tannenzapfen"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Humulus lupulus",
+      "english": "Hop",
+      "confidence": "low",
+      "why": "The overlapping green and brown scales somewhat resemble a hop strobile, highly stylized and placed on a single stem.",
+      "period_names": {
+        "latin": [
+          "Lupulus",
+          "Humulus"
+        ],
+        "italian": [
+          "Luppolo"
+        ],
+        "german": [
+          "Hopfen"
+        ]
+      }
+    }
+  ]
+}

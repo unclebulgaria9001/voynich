@@ -1,0 +1,81 @@
+{
+  "drawing": "The drawing shows a multi-stemmed plant with fibrous roots, small densely packed alternating red and green leaves, and terminal bell-shaped flowers or seed pods.",
+  "candidates": [
+    {
+      "scientific_name": "Vaccinium",
+      "english": "Bilberry or Cowberry",
+      "confidence": "medium",
+      "why": "Small packed leaves, reddish foliage, and terminal urn-shaped or bell-like flowers match Ericaceae.",
+      "period_names": {
+        "latin": [
+          "myrtillus",
+          "vaccinium"
+        ],
+        "italian": [
+          "mirtillo"
+        ],
+        "german": [
+          "Heidelbeere",
+          "Kronsbeere"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Erica",
+      "english": "Heath",
+      "confidence": "medium",
+      "why": "Upright branching stems, densely packed small leaves, and terminal clusters of bell-shaped flowers.",
+      "period_names": {
+        "latin": [
+          "erica"
+        ],
+        "italian": [
+          "erica",
+          "scopa"
+        ],
+        "german": [
+          "Heide",
+          "Heidekraut"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Sedum",
+      "english": "Stonecrop",
+      "confidence": "low",
+      "why": "Small, fleshy, overlapping leaves that often turn red, with terminal clusters of flowers or follicles.",
+      "period_names": {
+        "latin": [
+          "sedum",
+          "crassula",
+          "illecebra"
+        ],
+        "italian": [
+          "borracina",
+          "sedo"
+        ],
+        "german": [
+          "Mauerpfeffer",
+          "Fetthenne"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Arctostaphylos uva-ursi",
+      "english": "Bearberry",
+      "confidence": "low",
+      "why": "Small leaves, urn-shaped terminal flowers, and a tendency for foliage to develop red hues.",
+      "period_names": {
+        "latin": [
+          "uva ursi"
+        ],
+        "italian": [
+          "uva orsina"
+        ],
+        "german": [
+          "Bärentraube"
+        ]
+      }
+    }
+  ]
+}

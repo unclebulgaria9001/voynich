@@ -1,0 +1,82 @@
+{
+  "drawing": "A stylized plant with a thick branching taproot, a stout stem bearing broad, scalloped, clasping leaves, and three dark blue, urn-shaped apical structures topped with small red and white crowns.",
+  "candidates": [
+    {
+      "scientific_name": "Papaver somniferum",
+      "english": "Opium poppy",
+      "confidence": "medium",
+      "why": "Broad clasping leaves and blue, urn-shaped structures strongly resembling poppy capsules with stigmatic crowns.",
+      "period_names": {
+        "latin": [
+          "Papaver",
+          "Papaver album",
+          "Opium"
+        ],
+        "italian": [
+          "Papavero",
+          "Oppio"
+        ],
+        "german": [
+          "Mohn",
+          "Magsamen"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Cynara cardunculus",
+      "english": "Artichoke or Cardoon",
+      "confidence": "low",
+      "why": "Thick fleshy root, broad lobed leaves, and swollen blue heads resembling artichoke buds with emerging florets.",
+      "period_names": {
+        "latin": [
+          "Cynara",
+          "Carduus",
+          "Scolymus"
+        ],
+        "italian": [
+          "Carciofo",
+          "Cardo"
+        ],
+        "german": [
+          "Artischocke"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Brassica oleracea",
+      "english": "Wild cabbage",
+      "confidence": "low",
+      "why": "The fleshy, wavy, clasping leaves strongly resemble stylized cabbage, despite the fanciful blue apical structures.",
+      "period_names": {
+        "latin": [
+          "Brassica",
+          "Caulis"
+        ],
+        "italian": [
+          "Cavolo"
+        ],
+        "german": [
+          "Kohl"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Campanula medium",
+      "english": "Canterbury bells",
+      "confidence": "low",
+      "why": "Stout stem, thick root, and dark blue, urn-shaped structures that could represent stylized bell-shaped flowers.",
+      "period_names": {
+        "latin": [
+          "Campanula",
+          "Viola mariana"
+        ],
+        "italian": [
+          "Campanella"
+        ],
+        "german": [
+          "Glockenblume"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+```json
+{"drawing": "The drawing shows a herbaceous plant with a large, fleshy, bulbous root, a single main stem bearing opposite ovate leaves, and long sweeping terminal branches covered in clusters of small red round structures, resembling berries or tightly closed flower buds.",
+ "candidates": [
+   {"scientific_name": "Scrophularia nodosa",
+    "english": "common figwort",
+    "confidence": "medium",
+    "why": "Opposite ovate leaves, distinctively tuberous root, and terminal panicles of small, round, reddish-brown flowers.",
+    "period_names": {"latin": ["Scrophularia", "Ficaria", "Millemorbia"], "italian": ["Scrofularia"], "german": ["Braunwurz", "Kropfwurz"]}},
+   {"scientific_name": "Centranthus ruber",
+    "english": "red valerian",
+    "confidence": "medium",
+    "why": "Opposite entire leaves, a somewhat fleshy root base, and branching terminal clusters of small red flowers.",
+    "period_names": {"latin": ["Valeriana rubra", "Valeriana sylvestris"], "italian": ["Valeriana rossa"], "german": ["Rote Spornblume"]}},
+   {"scientific_name": "Phytolacca",
+    "english": "pokeweed",
+    "confidence": "low",
+    "why": "Fleshy taproot and distinct arching racemes of red berries, though true leaves are alternate, not opposite.",
+    "period_names": {"latin": ["Solanum racemosum", "Phytolacca"], "italian": ["Fitolacca", "Uva turca"], "german": ["Kermesbeere"]}},
+   {"scientific_name": "Cornus sanguinea",
+    "english": "common dogwood",
+    "confidence": "low",
+    "why": "Opposite ovate leaves with strong midveins and clusters of red berries, though the true root is woody.",
+    "period_names": {"latin": ["Cornus sanguinea", "Sanguinea"], "italian": ["Sanguinella", "Corniolo sanguigno"], "german": ["Blutroter Hartriegel"]}}
+ ]}
+```

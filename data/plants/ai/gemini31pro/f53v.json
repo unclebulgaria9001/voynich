@@ -1,0 +1,30 @@
+```json
+{"drawing": "A plant with a thick, brown lower stem or rootstock, opposite serrated green leaves on branching stems, and three composite-style flower heads featuring dotted pale centres, short red ray petals, and striking dark blue receptacles or involucres.",
+ "candidates": [
+   {"scientific_name": "Scabiosa",
+    "english": "Scabious",
+    "confidence": "medium",
+    "why": "Opposite leaves and capitulum heads with a prominent involucre fit Dipsacaceae, despite the arbitrary blue colouring.",
+    "period_names": {"latin": ["scabiosa", "morsus diaboli"], "italian": ["scabiosa"], "german": ["Skabiose", "Grindkraut"]}},
+   {"scientific_name": "Centaurea",
+    "english": "Knapweed",
+    "confidence": "low",
+    "why": "Asteraceae flower heads with a distinct, often dark or scaly involucre that might be stylised as the blue base.",
+    "period_names": {"latin": ["centaurea", "jacea", "scabiosa minor"], "italian": ["centaurea", "fiordaliso"], "german": ["Flockenblume"]}},
+   {"scientific_name": "Dianthus",
+    "english": "Pink or Carnation",
+    "confidence": "low",
+    "why": "Opposite leaves, flat reddish petals, and a prominent tubular calyx (drawn blue) resemble pinks, though leaves are atypical.",
+    "period_names": {"latin": ["dianthus", "caryophyllus", "tunica"], "italian": ["garofano"], "german": ["Nelke"]}},
+   {"scientific_name": "Bellis perennis",
+    "english": "Daisy",
+    "confidence": "low",
+    "why": "The flower heads are distinctly daisy-like with disc and ray florets, though the branched opposite leaves are botanically incorrect.",
+    "period_names": {"latin": ["bellis", "consolida minor", "margarita"], "italian": ["pratolina", "margheritina"], "german": ["Gänseblümchen", "Maßliebchen"]}},
+   {"scientific_name": "Aster",
+    "english": "Aster",
+    "confidence": "low",
+    "why": "Composite flowers with reddish/purplish rays and dotted discs; the blue could represent purplish bracts, though leaves should be alternate.",
+    "period_names": {"latin": ["aster", "amellus", "inguinalis"], "italian": ["astro"], "german": ["Sternblume", "Aster"]}}
+ ]}
+```

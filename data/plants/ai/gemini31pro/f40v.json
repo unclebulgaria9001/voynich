@@ -1,0 +1,24 @@
+{
+"drawing": "The drawing depicts two stylized plants with clustered tuberous roots, jagged fan-like basal leaves, and one enormous, flat-topped circular flower featuring concentric rings and hooks, sitting atop a tall, red, scaly, cone-shaped base.",
+ "candidates": [
+   {"scientific_name": "Cynara cardunculus",
+    "english": "Cardoon or Artichoke",
+    "confidence": "low",
+    "why": "The oversized, red, scaly, conical base strongly resembles the overlapping involucre bracts of an artichoke.",
+    "period_names": {"latin": ["cynara", "carduus"], "italian": ["carciofo", "cardo"], "german": ["artischocke"]}},
+   {"scientific_name": "Ranunculus",
+    "english": "Buttercup",
+    "confidence": "low",
+    "why": "The clustered tuberous roots and deeply lobed, palmate basal leaves are highly characteristic of this genus.",
+    "period_names": {"latin": ["ranunculus", "pes corvi"], "italian": ["ranuncolo", "pie di corvo"], "german": ["hahnenfuss"]}},
+   {"scientific_name": "Carlina acaulis",
+    "english": "Silver Thistle",
+    "confidence": "low",
+    "why": "A large flat composite flower disk with radiating bracts and deeply incised basal leaves suggest a thistle.",
+    "period_names": {"latin": ["carlina", "chameleon albus"], "italian": ["carlina"], "german": ["eberwurz"]}},
+   {"scientific_name": "Helianthus annuus",
+    "english": "Sunflower",
+    "confidence": "low",
+    "why": "The enormous flat disc with a dotted central pattern and radiating margins strongly mimics a sunflower head.",
+    "period_names": {"latin": [], "italian": [], "german": []}}
+ ]}

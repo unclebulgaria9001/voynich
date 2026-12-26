@@ -1,0 +1,20 @@
+```json
+{"drawing": "The drawing shows a stylized plant with a large, brown, irregularly shaped tuberous root topped by a collar of distinct white, pebble-like scales, a central stem bearing round, scalloped lower leaves and elongated, jagged upper leaves with brown margins, and a dense terminal cluster of blue and white bud-like structures.",
+ "candidates": [
+   {"scientific_name": "Saxifraga granulata",
+    "english": "Meadow Saxifrage",
+    "confidence": "medium",
+    "why": "The scalloped, kidney-shaped leaves and distinctive white 'pebbly' bulbils at the stem base closely match.",
+    "period_names": {"latin": ["Saxifraga alba", "Saxifraga"], "italian": ["Sassifraga"], "german": ["Steinbrech"]}},
+   {"scientific_name": "Petasites hybridus",
+    "english": "Butterbur",
+    "confidence": "low",
+    "why": "It features large, round basal leaves, a thick, fleshy rootstock, and a dense terminal spike inflorescence.",
+    "period_names": {"latin": ["Petasites"], "italian": ["Farfaraccio"], "german": ["Pestwurz"]}},
+   {"scientific_name": "Malva sylvestris",
+    "english": "Common Mallow",
+    "confidence": "low",
+    "why": "The round, lobed and deeply scalloped lower leaves along with a thick central taproot bear some resemblance.",
+    "period_names": {"latin": ["Malva"], "italian": ["Malva"], "german": ["Malve", "Pappel"]}}
+ ]}
+```

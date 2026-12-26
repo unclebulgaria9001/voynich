@@ -1,0 +1,25 @@
+```json
+{"drawing": "The drawing depicts a herbaceous plant with deeply palmately lobed, jagged leaves, branching stems bearing blue bell-like flowers, and a large, thick, bifurcated tuberous root.",
+ "candidates": [
+   {"scientific_name": "Aconitum napellus",
+    "english": "monkshood",
+    "confidence": "medium",
+    "why": "Palmately lobed leaves, blue flowers, and a thick, paired or bifurcated tuberous root strongly suggest monkshood.",
+    "period_names": {"latin": ["Aconitum", "Napellus"], "italian": ["aconito", "napello"], "german": ["Eisenhut", "Sturmhut"]}},
+   {"scientific_name": "Geranium pratense",
+    "english": "meadow cranesbill",
+    "confidence": "medium",
+    "why": "The jagged, palmately lobed leaves and blue flowers resemble cranesbill, though the bulbous root is exaggerated.",
+    "period_names": {"latin": ["Geranium", "Rostrum gruis"], "italian": ["geranio", "becco di gru"], "german": ["Storchschnabel"]}},
+   {"scientific_name": "Anemone apennina",
+    "english": "blue anemone",
+    "confidence": "low",
+    "why": "Combines a knobbly tuberous or rhizomatous root with deeply lobed leaves and blue cup-like flowers.",
+    "period_names": {"latin": ["Anemone"], "italian": ["anemone"], "german": ["Windröschen"]}},
+   {"scientific_name": "Campanula",
+    "english": "bellflower",
+    "confidence": "low",
+    "why": "Features distinctive blue bell-shaped flowers, though the palmately lobed leaves are highly atypical for the genus.",
+    "period_names": {"latin": ["Campanula"], "italian": ["campanula"], "german": ["Glockenblume"]}}
+ ]}
+```

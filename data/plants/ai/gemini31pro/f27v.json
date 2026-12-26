@@ -1,0 +1,60 @@
+{
+  "drawing": "A plant featuring a chunky, lobed tuberous or rhizomatous root, opposite or imparipinnate leaves with sharply serrate margins, small blue stipules or bracts at the upper nodes, and stylized flower or seed heads consisting of a central red ring with thin, straight, radiating lines.",
+  "candidates": [
+    {
+      "scientific_name": "Geum urbanum",
+      "english": "Wood Avens",
+      "confidence": "low",
+      "why": "Imparipinnate serrate leaves, stout root, and radiating lines resembling its spiky, burr-like seed heads.",
+      "period_names": {
+        "latin": ["Caryophyllata", "Geum", "Sanamunda"],
+        "italian": ["Cariofillata"],
+        "german": ["Nelkenwurz", "Benedictenkraut"]
+      }
+    },
+    {
+      "scientific_name": "Sanguisorba officinalis",
+      "english": "Great Burnet",
+      "confidence": "low",
+      "why": "Imparipinnate leaves and radiating lines that could represent stamens protruding from dense red flowerheads.",
+      "period_names": {
+        "latin": ["Sanguisorba", "Pimpinella"],
+        "italian": ["Salvastrella", "Pimpinella"],
+        "german": ["Wiesenknopf", "Blutkraut"]
+      }
+    },
+    {
+      "scientific_name": "Filipendula vulgaris",
+      "english": "Dropwort",
+      "confidence": "low",
+      "why": "Chunky, lobed root base strongly resembles its prominent tubers, alongside matching pinnate serrate leaves.",
+      "period_names": {
+        "latin": ["Filipendula"],
+        "italian": ["Filipendula"],
+        "german": ["Steinbrech", "Knolliges Mädesüß"]
+      }
+    },
+    {
+      "scientific_name": "Agrimonia eupatoria",
+      "english": "Agrimony",
+      "confidence": "low",
+      "why": "Pinnate serrate leaves, rhizomatous root, and radiating lines potentially representing its hooked, burr-like fruits.",
+      "period_names": {
+        "latin": ["Agrimonia", "Eupatorium"],
+        "italian": ["Agrimonia"],
+        "german": ["Odermennig"]
+      }
+    },
+    {
+      "scientific_name": "Scabiosa columbaria",
+      "english": "Small Scabious",
+      "confidence": "low",
+      "why": "Red circle with radiating lines visually resembles a stylized pincushion flower, with divided foliage.",
+      "period_names": {
+        "latin": ["Scabiosa"],
+        "italian": ["Scabiosa"],
+        "german": ["Skabiose", "Krätzkraut"]
+      }
+    }
+  ]
+}

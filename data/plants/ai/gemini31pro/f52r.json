@@ -1,0 +1,20 @@
+{
+"drawing": "The drawing shows a plant with a reddish, highly stylized looping root system, stems bearing broad, apically jagged green leaves, and a single blue flower head surrounded by prominent spiky green bracts.",
+ "candidates": [
+   {"scientific_name": "Centaurea species",
+    "english": "Cornflower or Knapweed",
+    "confidence": "medium",
+    "why": "Blue flower head emerging from a prominent, spiky involucre; basal leaves somewhat match cornflower variations.",
+    "period_names": {"latin": ["Cyanus", "Flos frumenti", "Baptisecula"], "italian": ["Fiordaliso", "Ciano"], "german": ["Kornblume", "Hafersporn"]}},
+   {"scientific_name": "Eryngium species",
+    "english": "Sea holly or Eryngo",
+    "confidence": "medium",
+    "why": "Features spiky bracts under a bluish flower, with broad, sharply toothed leaves characteristic of the genus.",
+    "period_names": {"latin": ["Eryngium", "Iringus", "Centum capita"], "italian": ["Eringio", "Calcatreppola"], "german": ["Mannstreu", "Brachdistel"]}},
+   {"scientific_name": "Succisa pratensis",
+    "english": "Devil's-bit scabious",
+    "confidence": "low",
+    "why": "Blue flower with prominent bracts; the bizarre looping root may stylize its famous 'bitten off' rhizome.",
+    "period_names": {"latin": ["Morsus diaboli", "Succisa"], "italian": ["Morso del diavolo"], "german": ["Teufelsabbiss"]}
+   }
+ ]}

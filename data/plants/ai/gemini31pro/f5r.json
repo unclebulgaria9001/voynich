@@ -1,0 +1,60 @@
+{
+  "drawing": "The drawing shows a stylized plant with a trailing root system ending in dotted pads, a massive, ribbed green canopy resembling fused peltate or kidney-shaped leaves, and a single stem terminating in a structure with a dark blue cap and drooping pale appendages.",
+  "candidates": [
+    {
+      "scientific_name": "Paris quadrifolia",
+      "english": "Herb Paris",
+      "confidence": "low",
+      "why": "The terminal structure strongly resembles its dark berry and reflexed tepals, though the leaf is highly distorted.",
+      "period_names": {
+        "latin": ["herba paris", "uva lupina"],
+        "italian": ["uva di volpe"],
+        "german": ["Einbeere", "Wolfsbeere"]
+      }
+    },
+    {
+      "scientific_name": "Nymphaea alba",
+      "english": "White water lily",
+      "confidence": "low",
+      "why": "The massive green leaf with a deep basal cleft and radiating veins strongly suggests a water lily pad.",
+      "period_names": {
+        "latin": ["nymphaea", "nenufar"],
+        "italian": ["ninfea"],
+        "german": ["Seerose", "Wasserlilie"]
+      }
+    },
+    {
+      "scientific_name": "Papaver somniferum",
+      "english": "Opium poppy",
+      "confidence": "low",
+      "why": "The terminal structure resembles a poppy seed capsule with a dark stigmatic disc and falling petals.",
+      "period_names": {
+        "latin": ["papaver"],
+        "italian": ["papavero"],
+        "german": ["Mohn"]
+      }
+    },
+    {
+      "scientific_name": "Colocasia esculenta",
+      "english": "Taro",
+      "confidence": "low",
+      "why": "The huge peltate leaf and bulbous rhizome with lateral offsets resemble taro, cultivated in the medieval Mediterranean.",
+      "period_names": {
+        "latin": ["colocasia", "arun aegyptium"],
+        "italian": ["colocasia"],
+        "german": ["Kolokasien"]
+      }
+    },
+    {
+      "scientific_name": "Petasites hybridus",
+      "english": "Butterbur",
+      "confidence": "low",
+      "why": "The plant features massive, umbrella-like basal leaves and thick creeping rhizomes, consistent with Butterbur.",
+      "period_names": {
+        "latin": ["petasites"],
+        "italian": ["farfaraccio"],
+        "german": ["Pestwurz"]
+      }
+    }
+  ]
+}

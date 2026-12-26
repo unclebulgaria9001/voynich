@@ -1,0 +1,20 @@
+```json
+{"drawing": "The drawing depicts a stylized plant with a cluster of brown tuberous roots, a pale branched stem, round green leaves featuring long, sweeping, tail-like tips, and bright blue fringed flowers emerging from swollen, white, balloon-like bases.",
+ "candidates": [
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "low",
+    "why": "Blue, fringed florets emerging from a bulbous, pale base strongly resemble cornflower involucres, despite highly stylised leaves.",
+    "period_names": {"latin": ["Cyanus", "Flos frumentorum", "Baptisecula"], "italian": ["Fiordaliso", "Ciano"], "german": ["Kornblume", "Zyane"]}},
+   {"scientific_name": "Silene vulgaris",
+    "english": "Bladder Campion",
+    "confidence": "low",
+    "why": "Features prominent swollen, balloon-like calyxes typical of bladder campion, though the blue fringed petals represent artistic license.",
+    "period_names": {"latin": ["Behen album", "Papaver spumeum"], "italian": ["Silene rigonfia", "Strigoli"], "german": ["Taubenkropf", "Klöpfel"]}},
+   {"scientific_name": "Symphytum officinale",
+    "english": "Comfrey",
+    "confidence": "low",
+    "why": "Thick branching roots, leaves with exaggerated pointed tips, and tubular blue flowers emerging from cup-like calyxes.",
+    "period_names": {"latin": ["Consolida major", "Symphytum"], "italian": ["Consolida maggiore"], "german": ["Beinwell", "Wallwurz"]}}
+ ]}
+```

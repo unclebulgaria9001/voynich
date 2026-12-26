@@ -1,0 +1,19 @@
+{
+"drawing": "A plant with a horizontal knobby root, an unbranched main stem yielding three pairs of opposite, prominently serrate leaves, and a terminal inflorescence with slender curved branches holding small, round, cup-like structures.",
+ "candidates": [
+   {"scientific_name": "Scrophularia nodosa",
+    "english": "Common figwort",
+    "confidence": "medium",
+    "why": "Matches the distinctly knobby rhizome, strictly opposite serrate leaves, and branching cymes with small cup-like capsules.",
+    "period_names": {"latin": ["scrophularia", "ficaria"], "italian": ["scrofolaria"], "german": ["Braunwurz"]}},
+   {"scientific_name": "Mercurialis perennis",
+    "english": "Dog's mercury",
+    "confidence": "low",
+    "why": "Shares the creeping rootstock, opposite serrate leaves, and small round stalked fruits found on female plants.",
+    "period_names": {"latin": ["mercurialis"], "italian": ["mercorella"], "german": ["Bingelkraut"]}},
+   {"scientific_name": "Circaea lutetiana",
+    "english": "Enchanter's nightshade",
+    "confidence": "low",
+    "why": "Spreading rootstock and opposite toothed leaves align, alongside small round fruits borne on branching terminal stalks.",
+    "period_names": {"latin": ["circaea", "herba sancti stephani"], "italian": ["erba maga"], "german": ["Hexenkraut"]}}
+ ]}

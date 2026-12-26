@@ -1,0 +1,20 @@
+```json
+{"drawing": "The drawing shows an upright plant featuring a bulbous, fleshy root system, simple opposite leaves with prominent unpainted midribs, and a terminal inflorescence with branches ending in multiple tightly packed, spherical clusters of small pinkish-red flowers or berries.",
+ "candidates": [
+   {"scientific_name": "Succisa pratensis",
+    "english": "Devil's-bit scabious",
+    "confidence": "medium",
+    "why": "Opposite simple leaves, spherical pinkish-red flower capitula, and a thick root system match its morphology.",
+    "period_names": {"latin": ["Morsus diaboli"], "italian": ["Morso del diavolo"], "german": ["Teufelsabbiss"]}},
+   {"scientific_name": "Centranthus ruber",
+    "english": "Red valerian",
+    "confidence": "low",
+    "why": "Features opposite entire leaves and dense terminal clusters of reddish flowers, though typically less spherical.",
+    "period_names": {"latin": ["Valeriana rubra"], "italian": ["Valeriana rossa"], "german": ["Rote Spornblume"]}},
+   {"scientific_name": "Saponaria officinalis",
+    "english": "Soapwort",
+    "confidence": "low",
+    "why": "Prominent opposite lanceolate leaves on a central stem and pinkish terminal cymes fit the drawing.",
+    "period_names": {"latin": ["Saponaria", "Herba saponaria"], "italian": ["Saponaria"], "german": ["Seifenkraut"]}}
+ ]}
+```

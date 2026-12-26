@@ -1,0 +1,64 @@
+{
+ "drawing": "A plant with deeply lobed lance-shaped leaves on reddish stems and three thistle-like flower heads with fringed florets above scaly, red-dotted bracts, over a small red root.",
+ "candidates": [
+  {
+   "scientific_name": "Centaurea",
+   "english": "knapweed / cornflower",
+   "confidence": "medium",
+   "why": "Brush-like fringed florets on an oval scaly involucre, several heads on long stems.",
+   "period_names": {
+    "latin": [
+     "centaurea maior",
+     "jacea",
+     "cyanus"
+    ],
+    "italian": [
+     "fiordaliso",
+     "centaurea"
+    ],
+    "german": [
+     "Flockenblume",
+     "Kornblume"
+    ]
+   }
+  },
+  {
+   "scientific_name": "Carthamus tinctorius",
+   "english": "safflower",
+   "confidence": "low",
+   "why": "Tufted florets on a bracted head; lobed pointed leaves.",
+   "period_names": {
+    "latin": [
+     "cnicus",
+     "crocus hortensis"
+    ],
+    "italian": [
+     "zafferanone",
+     "cartamo"
+    ],
+    "german": [
+     "Saflor",
+     "wilder Safran"
+    ]
+   }
+  },
+  {
+   "scientific_name": "Cnicus benedictus",
+   "english": "blessed thistle",
+   "confidence": "low",
+   "why": "Thistle-like heads and divided spiny-looking leaves.",
+   "period_names": {
+    "latin": [
+     "carduus benedictus"
+    ],
+    "italian": [
+     "cardo santo"
+    ],
+    "german": [
+     "Benediktenkraut",
+     "Kardobenedikt"
+    ]
+   }
+  }
+ ]
+}

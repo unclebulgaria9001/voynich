@@ -1,0 +1,25 @@
+{
+"drawing": "A herbaceous plant with wavy roots, crossed stems bearing distinct hairs on the upper stalks, unusual hood-like or downward-cupped green leaves, and two large daisy-like composite flowers, each backed by a prominent green leafy bract.",
+ "candidates": [
+   {"scientific_name": "Leucanthemum vulgare",
+    "english": "Ox-eye daisy",
+    "confidence": "low",
+    "why": "The flower heads strongly resemble classic daisies with distinct ray florets, though the leaves are highly stylized.",
+    "period_names": {"latin": ["Bellis major", "Oculus bovis", "Consolida media"], "italian": ["Margherita", "Occhio di bue"], "german": ["Wucherblume", "Grosse Masslieb"]}},
+   {"scientific_name": "Tussilago farfara",
+    "english": "Coltsfoot",
+    "confidence": "low",
+    "why": "Features composite flowers and downy/hairy stalks; the odd hanging 'leaves' might represent stylized stem scales.",
+    "period_names": {"latin": ["Tussilago", "Farfara", "Ungula caballina"], "italian": ["Tossilaggine", "Farfara"], "german": ["Huflattich"]}},
+   {"scientific_name": "Hieracium",
+    "english": "Hawkweed",
+    "confidence": "low",
+    "why": "Pronounced hairs on the peduncles and composite flower heads are characteristic of this genus.",
+    "period_names": {"latin": ["Hieracium", "Pilosella major"], "italian": ["Ieracio", "Pelosella"], "german": ["Habichtskraut"]}},
+   {"scientific_name": "Doronicum",
+    "english": "Leopard's bane",
+    "confidence": "low",
+    "why": "Daisy-like flowers on long stalks with cordate leaves that could be misinterpreted as these folded cup shapes.",
+    "period_names": {"latin": ["Doronicum"], "italian": ["Doronico"], "german": ["Gemswurz"]}}
+ ]
+}

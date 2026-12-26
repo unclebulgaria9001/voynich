@@ -1,0 +1,43 @@
+{
+ "drawing": "A leafy plant with pointed toothed leaves and three large bottle-shaped green pods each crowned with a rayed disc, on a thick orange root with small faces at the sides.",
+ "candidates": [
+  {
+   "scientific_name": "Papaver somniferum",
+   "english": "opium poppy",
+   "confidence": "medium",
+   "why": "Bottle-shaped capsule topped by a radiating disc.",
+   "period_names": {
+    "latin": [
+     "papaver",
+     "papaver somniferum",
+     "meconium"
+    ],
+    "italian": [
+     "papavero"
+    ],
+    "german": [
+     "Mohn",
+     "Schlafmohn"
+    ]
+   }
+  },
+  {
+   "scientific_name": "Hyoscyamus niger",
+   "english": "henbane",
+   "confidence": "low",
+   "why": "Urn-shaped capsule with a lid.",
+   "period_names": {
+    "latin": [
+     "iusquiamus",
+     "symphonica"
+    ],
+    "italian": [
+     "giusquiamo"
+    ],
+    "german": [
+     "Bilsenkraut"
+    ]
+   }
+  }
+ ]
+}

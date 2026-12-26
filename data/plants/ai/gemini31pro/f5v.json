@@ -1,0 +1,49 @@
+{
+  "drawing": "The drawing depicts a branching plant with deeply palmately lobed and prominently serrated leaves, a bulbous or bilobed tuberous root, and five-petaled red flowers with dark calyxes.",
+  "candidates": [
+    {
+      "scientific_name": "Geranium",
+      "english": "Cranesbill",
+      "confidence": "high",
+      "why": "Palmately lobed, serrated leaves, five-petaled red flowers, and a thickened root strongly match many Geranium species.",
+      "period_names": {
+        "latin": ["geranium", "rostrum gruis", "pes columbae"],
+        "italian": ["geranio", "becco di gru"],
+        "german": ["storchschnabel"]
+      }
+    },
+    {
+      "scientific_name": "Anemone coronaria",
+      "english": "Poppy anemone",
+      "confidence": "medium",
+      "why": "Features a distinct tuberous root, deeply lobed leaves, and red flowers with dark centers.",
+      "period_names": {
+        "latin": ["anemone", "herba venti"],
+        "italian": ["anemone"],
+        "german": ["windröschen"]
+      }
+    },
+    {
+      "scientific_name": "Aconitum napellus",
+      "english": "Monkshood",
+      "confidence": "low",
+      "why": "The palmately lobed leaves and bilobed tuberous root match perfectly, though the red flat flowers do not.",
+      "period_names": {
+        "latin": ["aconitum", "napellus"],
+        "italian": ["aconito", "napello"],
+        "german": ["eisenhut"]
+      }
+    },
+    {
+      "scientific_name": "Adonis annua",
+      "english": "Pheasant's eye",
+      "confidence": "low",
+      "why": "Red flowers with dark bases match, but the drawn leaves are broader and less finely dissected.",
+      "period_names": {
+        "latin": ["flos adonis", "adonis"],
+        "italian": ["fior d'adone"],
+        "german": ["adonisröschen", "blutströpfchen"]
+      }
+    }
+  ]
+}

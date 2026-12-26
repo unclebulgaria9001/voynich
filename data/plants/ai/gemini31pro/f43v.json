@@ -1,0 +1,78 @@
+{
+  "drawing": "The image depicts two stylized plants side-by-side: the left has palmate leaves and a snake-like root, and the right features crescent-shaped leaf segments, dotted sporangia-like stalks, and a massive fibrous root.",
+  "candidates": [
+    {
+      "scientific_name": "Botrychium lunaria",
+      "english": "Moonwort",
+      "confidence": "medium",
+      "why": "Right plant's crescent-shaped segments and separate stalks with dot-like clusters strongly resemble moonwort's fertile and sterile fronds.",
+      "period_names": {
+        "latin": [
+          "lunaria",
+          "lunaria minor"
+        ],
+        "italian": [
+          "lunaria"
+        ],
+        "german": [
+          "Mondraute"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Polygonum bistorta",
+      "english": "Bistort",
+      "confidence": "medium",
+      "why": "The left plant's root is drawn as a snake, aligning with bistort's twisted rhizome and 'snakeroot' lore.",
+      "period_names": {
+        "latin": [
+          "bistorta",
+          "colubrina",
+          "serpentaria"
+        ],
+        "italian": [
+          "bistorta"
+        ],
+        "german": [
+          "Natterwurz"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Aconitum napellus",
+      "english": "Monkshood",
+      "confidence": "low",
+      "why": "Left plant's deeply lobed, palmate green leaves and terminal cup-shaped flower visually match the monkshood plant.",
+      "period_names": {
+        "latin": [
+          "aconitum",
+          "napellus"
+        ],
+        "italian": [
+          "aconito"
+        ],
+        "german": [
+          "Eisenhut"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Scorpiurus muricatus",
+      "english": "Scorpion's tail",
+      "confidence": "low",
+      "why": "The thick, curled green structures on the right might represent the twisted, caterpillar-like seed pods of this legume.",
+      "period_names": {
+        "latin": [
+          "scorpioides",
+          "scorpiurus"
+        ],
+        "italian": [
+          "erba scorpione"
+        ],
+        "german": [
+          "Skorpionsschwanz"
+        ]
+      }
+    }
+  ]
+}

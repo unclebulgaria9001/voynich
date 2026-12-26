@@ -1,0 +1,49 @@
+{
+ "drawing": "The drawing shows an upright herbaceous plant with branching reddish roots, pale stems, dense clusters of scalloped green leaves, and blue flowers featuring highly complex, stylized centers.",
+ "candidates": [
+   {
+    "scientific_name": "Borago officinalis",
+    "english": "Borage",
+    "confidence": "medium",
+    "why": "Blue star-shaped lateral flowers, prominent floral centers, and jagged leaf edges suggesting a rough, bristly texture.",
+    "period_names": {
+      "latin": ["borago", "buglossa"],
+      "italian": ["borragine"],
+      "german": ["Boretsch", "Burretsch"]
+    }
+   },
+   {
+    "scientific_name": "Passiflora",
+    "english": "Passionflower",
+    "confidence": "low",
+    "why": "The top flower's central structure strikingly resembles the complex corona and radiating filaments of a passionflower.",
+    "period_names": {
+      "latin": ["flos passionis"],
+      "italian": ["fiore della passione"],
+      "german": ["Passionsblume"]
+    }
+   },
+   {
+    "scientific_name": "Malva sylvestris",
+    "english": "Common mallow",
+    "confidence": "low",
+    "why": "The dense clusters of rounded leaves with heavily scalloped margins strongly resemble typical mallow foliage.",
+    "period_names": {
+      "latin": ["malva"],
+      "italian": ["malva"],
+      "german": ["Malve", "Pappel"]
+    }
+   },
+   {
+    "scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "low",
+    "why": "The stylized blue central flower could be a top-down depiction of the plant's radiating tubular florets.",
+    "period_names": {
+      "latin": ["cyanus", "flos frumenti", "baptisecula"],
+      "italian": ["fiordaliso", "ciano"],
+      "german": ["Kornblume"]
+    }
+   }
+ ]
+}

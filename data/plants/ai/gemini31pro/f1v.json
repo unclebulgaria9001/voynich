@@ -1,0 +1,60 @@
+{
+  "drawing": "A stylized plant with branching stems, entire ovate leaves colored alternately green and yellow-brown, a lumpy bulbous root, and a single terminal structure resembling a dark berry or nut sitting in a ribbed white cup.",
+  "candidates": [
+    {
+      "scientific_name": "Atropa belladonna",
+      "english": "Deadly nightshade",
+      "confidence": "medium",
+      "why": "Features ovate entire leaves and a dark terminal dome resembling a shiny black berry in a prominent calyx.",
+      "period_names": {
+        "latin": [
+          "solanum lethale",
+          "bella donna"
+        ],
+        "italian": [
+          "belladonna"
+        ],
+        "german": [
+          "Tollkirsche",
+          "Nachtschatten"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Quercus ilex",
+      "english": "Holm oak",
+      "confidence": "low",
+      "why": "Shows entire elliptical leaves and a terminal structure visually identical to an acorn in a ribbed cupule.",
+      "period_names": {
+        "latin": [
+          "ilex"
+        ],
+        "italian": [
+          "leccio"
+        ],
+        "german": [
+          "Steineiche"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Hypericum androsaemum",
+      "english": "Tutsan",
+      "confidence": "low",
+      "why": "Branching stems with simple ovate leaves and a prominent dark berry-like structure resting in a large cup-like calyx.",
+      "period_names": {
+        "latin": [
+          "androsaemum",
+          "aglaophotis"
+        ],
+        "italian": [
+          "tutsano",
+          "erba siciliana"
+        ],
+        "german": [
+          "Blutkraut"
+        ]
+      }
+    }
+  ]
+}

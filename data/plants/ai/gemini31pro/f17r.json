@@ -1,0 +1,19 @@
+{
+"drawing": "A plant with a single stem, opposite lanceolate leaves, a fibrous root system featuring two prominent slit tubers, and three terminal dark blue flowers with jagged white edges.",
+ "candidates": [
+   {"scientific_name": "Gentiana",
+    "english": "Gentian",
+    "confidence": "medium",
+    "why": "Opposite lanceolate leaves and terminal blue flowers suggest a gentian, despite stylized roots and petal fringes.",
+    "period_names": {"latin": ["gentiana"], "italian": ["genziana"], "german": ["enzian"]}},
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "low",
+    "why": "The green involucre and blue, jagged-edged flowers resemble cornflowers, though the opposite leaves do not match.",
+    "period_names": {"latin": ["cyanus", "flos frumentorum", "baptisecula"], "italian": ["fiordaliso"], "german": ["kornblume"]}},
+   {"scientific_name": "Dianthus",
+    "english": "Pink",
+    "confidence": "low",
+    "why": "Features opposite leaves, a tubular green calyx, and jagged petals, though the dark blue color is atypical.",
+    "period_names": {"latin": ["dianthus", "caryophyllus", "vetonica"], "italian": ["garofano"], "german": ["nelke"]}}
+ ]}

@@ -1,0 +1,931 @@
+{
+ "seed": 20261226,
+ "shuffles": 10000,
+ "pages_asked": 88,
+ "pages_all_three_answered": 88,
+ "missing_pages": {
+  "opus55": [],
+  "sonnet55": [],
+  "gemini31pro": []
+ },
+ "per_model": {
+  "opus55": {
+   "pages_asked_and_answered": 88,
+   "pages_with_a_name": 63,
+   "pages_empty": 25,
+   "names_given": 112,
+   "species_level": 84,
+   "genus_only": 28,
+   "confidence": {
+    "low": 106,
+    "medium": 5,
+    "high": 1
+   },
+   "top_choice_confidence": {
+    "high": 1,
+    "medium": 5,
+    "low": 57
+   },
+   "answers_saying_they_recognised_the_manuscript": 0,
+   "parse_problems": []
+  },
+  "sonnet55": {
+   "pages_asked_and_answered": 88,
+   "pages_with_a_name": 44,
+   "pages_empty": 44,
+   "names_given": 85,
+   "species_level": 69,
+   "genus_only": 16,
+   "confidence": {
+    "low": 79,
+    "medium": 5,
+    "high": 1
+   },
+   "top_choice_confidence": {
+    "high": 1,
+    "medium": 4,
+    "low": 39
+   },
+   "answers_saying_they_recognised_the_manuscript": 0,
+   "parse_problems": []
+  },
+  "gemini31pro": {
+   "pages_asked_and_answered": 88,
+   "pages_with_a_name": 88,
+   "pages_empty": 0,
+   "names_given": 328,
+   "species_level": 265,
+   "genus_only": 63,
+   "confidence": {
+    "medium": 109,
+    "low": 216,
+    "high": 3
+   },
+   "top_choice_confidence": {
+    "high": 3,
+    "medium": 64,
+    "low": 21
+   },
+   "answers_saying_they_recognised_the_manuscript": 0,
+   "parse_problems": [
+    {
+     "model": "gemini31pro",
+     "page": "f13r",
+     "status": "ok after removing a code fence",
+     "n": 3
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f13v",
+     "status": "cut off; kept the complete candidates only",
+     "n": 4
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f14r",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f16v",
+     "status": "ok after removing a code fence",
+     "n": 3
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f17v",
+     "status": "ok after removing a code fence",
+     "n": 4
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f20r",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f21v",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f24v",
+     "status": "ok after removing a code fence",
+     "n": 3
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f25r",
+     "status": "ok after removing a code fence",
+     "n": 4
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f26r",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f26v",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f27r",
+     "status": "ok after removing a code fence",
+     "n": 5
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f35r",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f37r",
+     "status": "ok after removing a code fence",
+     "n": 3
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f41r",
+     "status": "ok after removing a code fence",
+     "n": 4
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f41v",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f53r",
+     "status": "ok after removing a code fence",
+     "n": 4
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f53v",
+     "status": "ok after removing a code fence",
+     "n": 5
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f54v",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f55r",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f57r",
+     "status": "ok after removing a code fence",
+     "n": 4
+    },
+    {
+     "model": "gemini31pro",
+     "page": "f93r",
+     "status": "cut off; kept the complete candidates only",
+     "n": 2
+    }
+   ]
+  }
+ },
+ "names": {
+  "distinct_ai_names": 236,
+  "distinct_ai_names_in_published_table": 117,
+  "distinct_ai_names_new": [
+   "Acanthus spinosus",
+   "Adonis annua",
+   "Allium",
+   "Allium nigrum",
+   "Ananas comosus",
+   "Anemone apennina",
+   "Anemone blanda",
+   "Arctostaphylos uva-ursi",
+   "Artemisia vulgaris",
+   "Arum maculatum",
+   "Asclepias quadrifolia",
+   "Asparagus officinalis",
+   "Asplenium ruta-muraria",
+   "Aster amellus",
+   "Astragalus",
+   "Beta vulgaris",
+   "Calluna vulgaris",
+   "Calystegia sepium",
+   "Campanula",
+   "Campanula medium",
+   "Carduus nutans",
+   "Carlina",
+   "Carlina acaulis",
+   "Centaurea benedicta",
+   "Centaurea scabiosa",
+   "Centranthus ruber",
+   "Cirsium vulgare",
+   "Convallaria majalis",
+   "Cornus sanguinea",
+   "Dactylorhiza",
+   "Dactylorhiza maculata",
+   "Daphne mezereum",
+   "Doronicum",
+   "Dracaena draco",
+   "Drosera rotundifolia",
+   "Dryopteris filix-mas",
+   "Ecballium elaterium",
+   "Echinops",
+   "Echium vulgare",
+   "Erica",
+   "Eryngium campestre",
+   "Euphorbia chamaesyce",
+   "Fagopyrum esculentum",
+   "Ferula communis",
+   "Galega officinalis",
+   "Galium odoratum",
+   "Gentiana cruciata",
+   "Gentiana lutea",
+   "Geranium pratense",
+   "Geranium sanguineum",
+   "Geranium tuberosum",
+   "Glechoma hederacea",
+   "Globularia vulgaris",
+   "Heliotropium",
+   "Herniaria glabra",
+   "Hieracium maculatum",
+   "Humulus lupulus",
+   "Hyacinthoides non-scripta",
+   "Hypericum androsaemum",
+   "Hypericum perforatum",
+   "Hyssopus officinalis",
+   "Iris pseudacorus",
+   "Knautia arvensis",
+   "Lactuca perennis",
+   "Lamium",
+   "Lilium bulbiferum",
+   "Lonicera xylosteum",
+   "Lythrum portula",
+   "Lythrum salicaria",
+   "Marchantia polymorpha",
+   "Medicago polymorpha",
+   "Nelumbo nucifera",
+   "Nigella",
+   "Nuphar lutea",
+   "Oenanthe",
+   "Oenanthe crocata",
+   "Oenanthe pimpinelloides",
+   "Onobrychis viciifolia",
+   "Orchis mascula",
+   "Orobanche",
+   "Parietaria officinalis",
+   "Pastinaca sativa",
+   "Phyteuma",
+   "Phytolacca",
+   "Pilosella officinarum",
+   "Pinus",
+   "Polygonatum",
+   "Polygonatum multiflorum",
+   "Primula elatior",
+   "Primula veris",
+   "Pteridium aquilinum",
+   "Quercus ilex",
+   "Rhaponticum coniferum",
+   "Ribes rubrum",
+   "Rubia tinctorum",
+   "Rumex alpinus",
+   "Rumex crispus",
+   "Sanguisorba minor",
+   "Sanguisorba officinalis",
+   "Saponaria officinalis",
+   "Saxifraga granulata",
+   "Saxifraga paniculata",
+   "Scabiosa columbaria",
+   "Scorpiurus muricatus",
+   "Scrophularia nodosa",
+   "Serratula tinctoria",
+   "Silybum marianum",
+   "Sium sisarum",
+   "Succisa pratensis",
+   "Symphytum",
+   "Taraxacum officinale",
+   "Thlaspi arvense",
+   "Tragopogon pratensis",
+   "Urginea maritima",
+   "Vaccinium",
+   "Veratrum album",
+   "Vicia",
+   "Vicia cracca",
+   "Vincetoxicum hirundinaria"
+  ],
+  "renamed": [
+   {
+    "model": "opus55",
+    "page": "f17v",
+    "wording": "Tamus communis",
+    "mapped_to": "Dioscorea communis"
+   },
+   {
+    "model": "opus55",
+    "page": "f7v",
+    "wording": "Hieracium pilosella",
+    "mapped_to": "Pilosella officinarum"
+   },
+   {
+    "model": "sonnet55",
+    "page": "f17v",
+    "wording": "Tamus communis",
+    "mapped_to": "Dioscorea communis"
+   },
+   {
+    "model": "sonnet55",
+    "page": "f96v",
+    "wording": "Tamus communis",
+    "mapped_to": "Dioscorea communis"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f11v",
+    "wording": "Cynara scolymus",
+    "mapped_to": "Cynara cardunculus"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f29r",
+    "wording": "Leuzea conifera",
+    "mapped_to": "Rhaponticum coniferum"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f38v",
+    "wording": "Cynara scolymus",
+    "mapped_to": "Cynara cardunculus"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f3v",
+    "wording": "Nymphaea caerulea",
+    "mapped_to": "Nymphaea nouchali"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f43v",
+    "wording": "Polygonum bistorta",
+    "mapped_to": "Bistorta officinalis"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f52r",
+    "wording": "Centaurea species",
+    "mapped_to": "Centaurea"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f52r",
+    "wording": "Eryngium species",
+    "mapped_to": "Eryngium"
+   }
+  ],
+  "unmapped": [
+   {
+    "model": "gemini31pro",
+    "page": "f56r",
+    "wording": "Boraginaceae",
+    "reason": "a family or larger group, not a genus"
+   },
+   {
+    "model": "gemini31pro",
+    "page": "f56r",
+    "wording": "Filicopsida",
+    "reason": "a family or larger group, not a genus"
+   }
+  ]
+ },
+ "model_agreement_three_models": {
+  "any_candidate_species_2_of_3": {
+   "real": 39,
+   "pages": 88,
+   "shuffle_mean": 3.41,
+   "shuffle_95th": 6,
+   "p": 0.0001
+  },
+  "any_candidate_species_3_of_3": {
+   "real": 16,
+   "pages": 88,
+   "shuffle_mean": 0.02,
+   "shuffle_95th": 0,
+   "p": 0.0001
+  },
+  "any_candidate_genus_2_of_3": {
+   "real": 50,
+   "pages": 88,
+   "shuffle_mean": 7.69,
+   "shuffle_95th": 12,
+   "p": 0.0001
+  },
+  "any_candidate_genus_3_of_3": {
+   "real": 27,
+   "pages": 88,
+   "shuffle_mean": 0.09,
+   "shuffle_95th": 1,
+   "p": 0.0001
+  },
+  "top_choice_species_2_of_3": {
+   "real": 23,
+   "pages": 88,
+   "shuffle_mean": 0.91,
+   "shuffle_95th": 3,
+   "p": 0.0001
+  },
+  "top_choice_species_3_of_3": {
+   "real": 8,
+   "pages": 88,
+   "shuffle_mean": 0.0,
+   "shuffle_95th": 0,
+   "p": 0.0001
+  },
+  "top_choice_genus_2_of_3": {
+   "real": 33,
+   "pages": 88,
+   "shuffle_mean": 2.54,
+   "shuffle_95th": 5,
+   "p": 0.0001
+  },
+  "top_choice_genus_3_of_3": {
+   "real": 13,
+   "pages": 88,
+   "shuffle_mean": 0.03,
+   "shuffle_95th": 0,
+   "p": 0.0001
+  }
+ },
+ "model_agreement_pairs": {
+  "opus55+sonnet55_any_candidate_species": {
+   "real": 23,
+   "pages": 88,
+   "shuffle_mean": 0.47,
+   "shuffle_95th": 2,
+   "p": 0.0001
+  },
+  "opus55+sonnet55_any_candidate_genus": {
+   "real": 32,
+   "pages": 88,
+   "shuffle_mean": 1.0,
+   "shuffle_95th": 3,
+   "p": 0.0001
+  },
+  "opus55+gemini31pro_any_candidate_species": {
+   "real": 30,
+   "pages": 88,
+   "shuffle_mean": 1.63,
+   "shuffle_95th": 4,
+   "p": 0.0001
+  },
+  "opus55+gemini31pro_any_candidate_genus": {
+   "real": 43,
+   "pages": 88,
+   "shuffle_mean": 3.92,
+   "shuffle_95th": 7,
+   "p": 0.0001
+  },
+  "sonnet55+gemini31pro_any_candidate_species": {
+   "real": 20,
+   "pages": 88,
+   "shuffle_mean": 1.39,
+   "shuffle_95th": 3,
+   "p": 0.0001
+  },
+  "sonnet55+gemini31pro_any_candidate_genus": {
+   "real": 32,
+   "pages": 88,
+   "shuffle_mean": 3.06,
+   "shuffle_95th": 6,
+   "p": 0.0001
+  }
+ },
+ "pages_with_published_candidates": 88,
+ "vs_published": {
+  "opus55_any_candidate_species": {
+   "real": 21,
+   "pages": 88,
+   "shuffle_mean": 0.76,
+   "shuffle_95th": 2,
+   "p": 0.0001
+  },
+  "opus55_top_choice_species": {
+   "real": 19,
+   "pages": 88,
+   "shuffle_mean": 0.52,
+   "shuffle_95th": 2,
+   "p": 0.0001
+  },
+  "opus55_any_candidate_genus": {
+   "real": 29,
+   "pages": 88,
+   "shuffle_mean": 1.73,
+   "shuffle_95th": 4,
+   "p": 0.0001
+  },
+  "opus55_top_choice_genus": {
+   "real": 26,
+   "pages": 88,
+   "shuffle_mean": 1.13,
+   "shuffle_95th": 3,
+   "p": 0.0001
+  },
+  "sonnet55_any_candidate_species": {
+   "real": 16,
+   "pages": 88,
+   "shuffle_mean": 0.54,
+   "shuffle_95th": 2,
+   "p": 0.0001
+  },
+  "sonnet55_top_choice_species": {
+   "real": 16,
+   "pages": 88,
+   "shuffle_mean": 0.46,
+   "shuffle_95th": 2,
+   "p": 0.0001
+  },
+  "sonnet55_any_candidate_genus": {
+   "real": 24,
+   "pages": 88,
+   "shuffle_mean": 1.33,
+   "shuffle_95th": 3,
+   "p": 0.0001
+  },
+  "sonnet55_top_choice_genus": {
+   "real": 23,
+   "pages": 88,
+   "shuffle_mean": 0.86,
+   "shuffle_95th": 3,
+   "p": 0.0001
+  },
+  "gemini31pro_any_candidate_species": {
+   "real": 29,
+   "pages": 88,
+   "shuffle_mean": 2.49,
+   "shuffle_95th": 5,
+   "p": 0.0001
+  },
+  "gemini31pro_top_choice_species": {
+   "real": 15,
+   "pages": 88,
+   "shuffle_mean": 0.79,
+   "shuffle_95th": 2,
+   "p": 0.0001
+  },
+  "gemini31pro_any_candidate_genus": {
+   "real": 45,
+   "pages": 88,
+   "shuffle_mean": 5.74,
+   "shuffle_95th": 10,
+   "p": 0.0001
+  },
+  "gemini31pro_top_choice_genus": {
+   "real": 23,
+   "pages": 88,
+   "shuffle_mean": 1.84,
+   "shuffle_95th": 4,
+   "p": 0.0001
+  },
+  "any_of_three_any_candidate_species": {
+   "real": 35,
+   "pages": 88,
+   "shuffle_mean": 3.7,
+   "shuffle_95th": 7,
+   "p": 0.0001
+  },
+  "any_of_three_top_choice_species": {
+   "real": 28,
+   "pages": 88,
+   "shuffle_mean": 1.73,
+   "shuffle_95th": 4,
+   "p": 0.0001
+  },
+  "any_of_three_any_candidate_genus": {
+   "real": 51,
+   "pages": 88,
+   "shuffle_mean": 8.36,
+   "shuffle_95th": 13,
+   "p": 0.0001
+  },
+  "any_of_three_top_choice_genus": {
+   "real": 36,
+   "pages": 88,
+   "shuffle_mean": 3.72,
+   "shuffle_95th": 7,
+   "p": 0.0001
+  }
+ },
+ "vs_published_second_way": {
+  "any_of_three_any_candidate_species_published_lists_shuffled": {
+   "real": 35,
+   "pages": 88,
+   "shuffle_mean": 2.82,
+   "shuffle_95th": 6,
+   "p": 0.0001
+  },
+  "any_of_three_any_candidate_genus_published_lists_shuffled": {
+   "real": 51,
+   "pages": 88,
+   "shuffle_mean": 6.56,
+   "shuffle_95th": 11,
+   "p": 0.0001
+  }
+ },
+ "tests_run": 32,
+ "strongest_ten": [
+  {
+   "page": "f9v",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Viola arvensis",
+    "Viola tricolor"
+   ],
+   "shared_genera": [
+    "Viola"
+   ],
+   "top_ranked": "Viola tricolor",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 8
+  },
+  {
+   "page": "f23v",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Borago officinalis"
+   ],
+   "shared_genera": [
+    "Borago"
+   ],
+   "top_ranked": "Borago officinalis",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 6
+  },
+  {
+   "page": "f16r",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Cannabis sativa",
+    "Vitex agnus-castus"
+   ],
+   "shared_genera": [
+    "Cannabis",
+    "Lupinus",
+    "Vitex"
+   ],
+   "top_ranked": "Cannabis sativa",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 5
+  },
+  {
+   "page": "f33r",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Hyoscyamus niger",
+    "Papaver somniferum"
+   ],
+   "shared_genera": [
+    "Hyoscyamus",
+    "Papaver"
+   ],
+   "top_ranked": "Papaver somniferum",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 5
+  },
+  {
+   "page": "f10r",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Centaurea cyanus",
+    "Cichorium intybus"
+   ],
+   "shared_genera": [
+    "Centaurea",
+    "Cichorium"
+   ],
+   "top_ranked": "Centaurea cyanus",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 4
+  },
+  {
+   "page": "f23r",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Aconitum napellus",
+    "Geranium pratense"
+   ],
+   "shared_genera": [
+    "Aconitum",
+    "Geranium",
+    "Helleborus"
+   ],
+   "top_ranked": "Geranium pratense",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 4
+  },
+  {
+   "page": "f35v",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Hedera helix",
+    "Vitis vinifera"
+   ],
+   "shared_genera": [
+    "Bryonia",
+    "Hedera",
+    "Vitis"
+   ],
+   "top_ranked": "Vitis vinifera",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 4
+  },
+  {
+   "page": "f39v",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Cichorium intybus"
+   ],
+   "shared_genera": [
+    "Cichorium"
+   ],
+   "top_ranked": "Cichorium intybus",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 4
+  },
+  {
+   "page": "f41v",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Daucus carota"
+   ],
+   "shared_genera": [
+    "Daucus"
+   ],
+   "top_ranked": "Daucus carota",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 4
+  },
+  {
+   "page": "f87v",
+   "best_species_models": 3,
+   "best_genus_models": 3,
+   "models_naming_something": 3,
+   "shared_species": [
+    "Achillea millefolium",
+    "Bellis perennis"
+   ],
+   "shared_genera": [
+    "Achillea",
+    "Bellis"
+   ],
+   "top_ranked": "Achillea millefolium",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 4
+  }
+ ],
+ "weakest_ten": [
+  {
+   "page": "f25r",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 3,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Mercurialis annua",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 1
+  },
+  {
+   "page": "f65v",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 3,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Centaurea cyanus",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 2
+  },
+  {
+   "page": "f11r",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Rosmarinus officinalis",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 1
+  },
+  {
+   "page": "f13v",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Cynara cardunculus",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 1
+  },
+  {
+   "page": "f14r",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Bistorta officinalis",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 2
+  },
+  {
+   "page": "f20v",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Cynara cardunculus",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 1
+  },
+  {
+   "page": "f22r",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Ribes rubrum",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 1
+  },
+  {
+   "page": "f25v",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Isatis tinctoria",
+   "top_ranked_in_published": true,
+   "ai_conf_sum_top": 1
+  },
+  {
+   "page": "f26v",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Scabiosa columbaria",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 2
+  },
+  {
+   "page": "f27v",
+   "best_species_models": 1,
+   "best_genus_models": 1,
+   "models_naming_something": 2,
+   "shared_species": [],
+   "shared_genera": [],
+   "top_ranked": "Geum urbanum",
+   "top_ranked_in_published": false,
+   "ai_conf_sum_top": 1
+  }
+ ],
+ "merged_rows": {
+  "published": 916,
+  "ai": 525
+ }
+}

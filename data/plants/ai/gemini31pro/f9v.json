@@ -1,0 +1,102 @@
+{
+  "drawing": "The drawing depicts an herbaceous plant with a simple root, lanceolate serrated lower leaves, deeply jagged palmate upper leaves, and five-petaled blue flowers, some with pale yellow lower petals, featuring prominent radiating veins.",
+  "candidates": [
+    {
+      "scientific_name": "Geranium pratense",
+      "english": "Meadow crane's-bill",
+      "confidence": "medium",
+      "why": "Five blue petals with radiating veins and deeply lobed upper leaves are characteristic of Geranium.",
+      "period_names": {
+        "latin": [
+          "Geranium",
+          "Rostrum gruis"
+        ],
+        "italian": [
+          "Geranio",
+          "Rostro di gru"
+        ],
+        "german": [
+          "Storchenschnabel"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Viola tricolor",
+      "english": "Heartsease",
+      "confidence": "medium",
+      "why": "Bicolored blue and yellow flowers, with divided upper structures possibly representing its large lobed stipules.",
+      "period_names": {
+        "latin": [
+          "Viola tricolor",
+          "Herba trinitatis"
+        ],
+        "italian": [
+          "Erba trinità",
+          "Viola"
+        ],
+        "german": [
+          "Stiefmütterchen",
+          "Dreifaltigkeitsblume"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Consolida regalis",
+      "english": "Forking larkspur",
+      "confidence": "low",
+      "why": "Deeply incised upper leaves and blue flowers match, though the drawing lacks the characteristic floral spur.",
+      "period_names": {
+        "latin": [
+          "Consolida regalis",
+          "Calcaris flos"
+        ],
+        "italian": [
+          "Speronella",
+          "Consolida reale"
+        ],
+        "german": [
+          "Rittersporn"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Malva sylvestris",
+      "english": "Common mallow",
+      "confidence": "low",
+      "why": "Features five-petaled blue flowers with dark veins, though its lobed leaves are typically much rounder.",
+      "period_names": {
+        "latin": [
+          "Malva",
+          "Malva agrestis"
+        ],
+        "italian": [
+          "Malva"
+        ],
+        "german": [
+          "Malve",
+          "Pappel"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Nigella damascena",
+      "english": "Love-in-a-mist",
+      "confidence": "low",
+      "why": "Possesses blue flowers and deeply divided leaves, though they are usually more finely thread-like than depicted.",
+      "period_names": {
+        "latin": [
+          "Nigella",
+          "Melanthium"
+        ],
+        "italian": [
+          "Nigella",
+          "Damigella"
+        ],
+        "german": [
+          "Jungfer im Grünen",
+          "Schwarzkümmel"
+        ]
+      }
+    }
+  ]
+}

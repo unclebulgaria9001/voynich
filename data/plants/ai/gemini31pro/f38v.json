@@ -1,0 +1,83 @@
+{
+  "drawing": "A stylized plant with sprawling roots, a straight ribbed stem, a dense inverted-cone mass of overlapping diamond-shaped leaves or bracts, and a single blue multi-petaled flower at the top.",
+  "candidates": [
+    {
+      "scientific_name": "Cynara scolymus",
+      "english": "Globe artichoke",
+      "confidence": "medium",
+      "why": "Overlapping diamond-shaped scales resemble an artichoke capitulum; ribbed stem and blue top flower match well.",
+      "period_names": {
+        "latin": [
+          "cynara",
+          "scolymus",
+          "articocalus"
+        ],
+        "italian": [
+          "carciofo",
+          "articiocco"
+        ],
+        "german": [
+          "Artischocke"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Centaurea cyanus",
+      "english": "Cornflower",
+      "confidence": "low",
+      "why": "Matches the blue multi-petaled flower; the scaly body might be a heavily stylized, exaggerated involucre.",
+      "period_names": {
+        "latin": [
+          "flos frumentorum",
+          "baptisecula",
+          "cyanus"
+        ],
+        "italian": [
+          "fiordaliso"
+        ],
+        "german": [
+          "Kornblume"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Eryngium maritimum",
+      "english": "Sea holly",
+      "confidence": "low",
+      "why": "Features angular, stiff, overlapping leaf-like structures combined with a bluish, thistle-like apical inflorescence.",
+      "period_names": {
+        "latin": [
+          "eryngium",
+          "iringus"
+        ],
+        "italian": [
+          "eringio",
+          "calcatreppola"
+        ],
+        "german": [
+          "Stranddistel",
+          "Mannstreu"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Sempervivum tectorum",
+      "english": "Common houseleek",
+      "confidence": "low",
+      "why": "The overlapping, pointed green and brownish leaves resemble a tight succulent rosette, despite the mismatched flower.",
+      "period_names": {
+        "latin": [
+          "sempervivum",
+          "sedum majus",
+          "barba jovis"
+        ],
+        "italian": [
+          "semprevivo"
+        ],
+        "german": [
+          "Hauswurz"
+        ]
+      }
+    }
+  ]
+}

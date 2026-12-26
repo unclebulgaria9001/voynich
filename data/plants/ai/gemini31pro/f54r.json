@@ -1,0 +1,25 @@
+{
+"drawing": "A plant with oppositely branched stems, sharply toothed or spiny pinnate leaves, scaly bulbous flower heads, and fringed tuberous roots.",
+ "candidates": [
+   {"scientific_name": "Centaurea scabiosa",
+    "english": "Greater knapweed",
+    "confidence": "medium",
+    "why": "Scaly, bulbous involucres with apical florets and deeply lobed, toothed leaves match knapweeds well.",
+    "period_names": {"latin": ["Jacea major", "Centaurea"], "italian": ["Centauria", "Fioraliso scabbioso"], "german": ["Flockenblume"]}},
+   {"scientific_name": "Cynara cardunculus",
+    "english": "Cardoon",
+    "confidence": "medium",
+    "why": "The large, overlapping scales on the flower heads strongly resemble artichoke or cardoon buds.",
+    "period_names": {"latin": ["Carduus", "Cynara"], "italian": ["Cardo", "Carciofo"], "german": ["Kardone", "Artischocke"]}},
+   {"scientific_name": "Serratula tinctoria",
+    "english": "Saw-wort",
+    "confidence": "low",
+    "why": "Features scaly flower heads and conspicuously serrated leaves, matching the spiky leaf margins drawn.",
+    "period_names": {"latin": ["Serratula"], "italian": ["Serratola"], "german": ["Färberscharte"]}},
+   {"scientific_name": "Silene vulgaris",
+    "english": "Bladder campion",
+    "confidence": "low",
+    "why": "The bulbous bases could represent inflated, veined calyces, though the spiky leaves do not match.",
+    "period_names": {"latin": ["Behen album", "Papaver spumeum"], "italian": ["Strigoli", "Bubbolini"], "german": ["Taubenkropf"]}}
+ ]
+}

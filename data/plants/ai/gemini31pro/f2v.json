@@ -1,0 +1,25 @@
+{
+"drawing": "The drawing shows a plant with a single massive, green, deeply cleft heart- or kidney-shaped leaf, a long slender stem, and a solitary, pale, bell-shaped flower with a prominent protruding style, emerging from a knobby, rhizome-like base.",
+ "candidates": [
+   {"scientific_name": "Nymphaea alba",
+    "english": "White water lily",
+    "confidence": "medium",
+    "why": "The massive cleft leaf and knobby base (rhizome) strongly suggest a water lily with a solitary flower.",
+    "period_names": {"latin": ["Nymphaea", "Nenuphar"], "italian": ["Ninfea"], "german": ["Seerose", "Wasserlilie"]}},
+   {"scientific_name": "Calystegia sepium",
+    "english": "Hedge bindweed",
+    "confidence": "low",
+    "why": "The bell-shaped white flower with a protruding stigma and the single cordate leaf shape somewhat resemble bindweed.",
+    "period_names": {"latin": ["Convolvulus", "Volubilis", "Campanula sylvestris"], "italian": ["Vilucchio maggiore"], "german": ["Zaunwinde"]}},
+   {"scientific_name": "Nuphar lutea",
+    "english": "Yellow water lily",
+    "confidence": "low",
+    "why": "Shares the distinctive deeply cleft lily-pad leaf and rhizome-like base, though the flower lacks yellow pigment here.",
+    "period_names": {"latin": ["Nymphaea lutea", "Nenuphar luteum"], "italian": ["Ninfea gialla"], "german": ["Teichrose", "Gelbe Seerose"]}},
+   {"scientific_name": "Caltha palustris",
+    "english": "Marsh marigold",
+    "confidence": "low",
+    "why": "Features a similar large reniform (kidney-shaped) leaf with a deep basal cleft, typical of marsh plants.",
+    "period_names": {"latin": ["Caltha", "Populago"], "italian": ["Calta palustre", "Farfaraccio"], "german": ["Sumpfdotterblume"]}}
+ ]
+}

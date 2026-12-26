@@ -1,0 +1,49 @@
+{
+  "drawing": "A plant with a thin root, a straight pale stem, a symmetrical whorl of four broad, green, acuminate leaves, and a striated bulbous top structure that splits into two curving, horn-like arms lined with small, cup-shaped yellow appendages.",
+  "candidates": [
+    {
+      "scientific_name": "Heliotropium europaeum",
+      "english": "European heliotrope",
+      "confidence": "medium",
+      "why": "Top resembles bifurcated scorpioid cymes with small flowers typical of Boraginaceae, with leaves stylized into a symmetrical whorl.",
+      "period_names": {
+        "latin": ["Heliotropium", "Herba cancri", "Scorpiurus"],
+        "italian": ["Eliotropio", "Verrucaria"],
+        "german": ["Sonnenwende", "Skorpionskraut"]
+      }
+    },
+    {
+      "scientific_name": "Vincetoxicum hirundinaria",
+      "english": "White swallow-wort",
+      "confidence": "medium",
+      "why": "Native European plant producing distinct twin curving follicles; its broad opposite leaves may have been stylized as a whorl.",
+      "period_names": {
+        "latin": ["Vincetoxicum", "Hirundinaria", "Asclepias"],
+        "italian": ["Vincetossico", "Erba seta"],
+        "german": ["Schwalbenwurz", "Giftwende"]
+      }
+    },
+    {
+      "scientific_name": "Asclepias quadrifolia",
+      "english": "Four-leaved milkweed",
+      "confidence": "low",
+      "why": "Striking morphological match with its four-leaved whorl and twin curving follicles, though it is a North American species.",
+      "period_names": {
+        "latin": [],
+        "italian": [],
+        "german": []
+      }
+    },
+    {
+      "scientific_name": "Paris quadrifolia",
+      "english": "Herb Paris",
+      "confidence": "low",
+      "why": "The very distinct whorl of exactly four broad, acuminate leaves is the classic vegetative hallmark of this species.",
+      "period_names": {
+        "latin": ["Herba paris", "Uva vulpis", "Solanum quadrifolium"],
+        "italian": ["Uva di volpe", "Erba crociona"],
+        "german": ["Einbeere", "Wolfsbeere"]
+      }
+    }
+  ]
+}

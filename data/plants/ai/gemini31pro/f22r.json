@@ -1,0 +1,49 @@
+{
+  "drawing": "A highly stylized plant with a split stem base, scalloped cupped leaves, an umbel of red bead-like spikes, and three prominent blue, cup-like structures.",
+  "candidates": [
+    {
+      "scientific_name": "Sanguisorba officinalis",
+      "english": "Great burnet",
+      "confidence": "low",
+      "why": "Radiating red, spike-like flower heads and leaves that could be stylized scalloped leaflets.",
+      "period_names": {
+        "latin": ["Sanguisorba", "Pimpinella"],
+        "italian": ["Salvastrella"],
+        "german": ["Wiesenknopf", "Blutkraut"]
+      }
+    },
+    {
+      "scientific_name": "Botrychium lunaria",
+      "english": "Moonwort",
+      "confidence": "low",
+      "why": "Distinct semi-circular, scalloped leaves and separate branching stalks resembling fertile sporangia.",
+      "period_names": {
+        "latin": ["Lunaria", "Lunaria minor"],
+        "italian": ["Lunaria"],
+        "german": ["Mondraute"]
+      }
+    },
+    {
+      "scientific_name": "Papaver somniferum",
+      "english": "Opium poppy",
+      "confidence": "low",
+      "why": "The three central, flat-topped blue structures strongly resemble poppy seed capsules.",
+      "period_names": {
+        "latin": ["Papaver", "Papaver album"],
+        "italian": ["Papavero"],
+        "german": ["Mohn"]
+      }
+    },
+    {
+      "scientific_name": "Alchemilla vulgaris",
+      "english": "Lady's mantle",
+      "confidence": "low",
+      "why": "Heavily scalloped, folded or cupped green leaves with visible pale undersides.",
+      "period_names": {
+        "latin": ["Alchemilla", "Pes leonis"],
+        "italian": ["Alchemilla", "Erba stella"],
+        "german": ["Frauenmantel", "Sinau"]
+      }
+    }
+  ]
+}

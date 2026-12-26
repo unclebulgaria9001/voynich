@@ -1,0 +1,20 @@
+{
+"drawing": "The drawing shows a highly stylized plant with spiky horizontal base structures, three thick hairy lower stems, and a dense, cloud-like white and green canopy dotted with small blue flowers.",
+ "candidates": [
+   {"scientific_name": "Brassica oleracea",
+    "english": "cauliflower",
+    "confidence": "low",
+    "why": "Dense, bumpy white canopy strongly resembles cauliflower curds, though the blue flowers and spiky roots are anomalous.",
+    "period_names": {"latin": ["brassica", "cauliflora"], "italian": ["cavolo fiore"], "german": ["Blumenkohl"]}},
+   {"scientific_name": "Echinops",
+    "english": "globe thistle",
+    "confidence": "low",
+    "why": "Spiky basal structures resemble spiny leaves; the dense round head with small blue flowers matches its inflorescence.",
+    "period_names": {"latin": ["echinopus", "crocodilion"], "italian": ["cardo pallottola"], "german": ["Kugeldistel"]}},
+   {"scientific_name": "Eryngium",
+    "english": "sea holly",
+    "confidence": "low",
+    "why": "Spiky horizontal base resembles stiff, spiny leaves; features a dense whitish head dotted with bluish flowers.",
+    "period_names": {"latin": ["eryngium", "iringus"], "italian": ["eringio", "calcatreppola"], "german": ["Brachdistel", "Männertreu"]}}
+ ]
+}

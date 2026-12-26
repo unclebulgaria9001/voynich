@@ -1,0 +1,44 @@
+{
+ "drawing": "Two plants with thick red forked roots: on the left a rosette of spoon-shaped leaves with one small white rayed flower on a stalk; on the right fern-like pinnately cut leaves and two dense heads of small red-tipped tubular flowers.",
+ "candidates": [
+  {
+   "scientific_name": "Bellis perennis",
+   "english": "daisy",
+   "confidence": "low",
+   "why": "Left plant: rosette of spoon-shaped leaves and a single small rayed flower on a bare stalk.",
+   "period_names": {
+    "latin": [
+     "bellis minor",
+     "consolida minor"
+    ],
+    "italian": [
+     "pratolina",
+     "margheritina"
+    ],
+    "german": [
+     "Maßliebchen",
+     "Gänseblümchen"
+    ]
+   }
+  },
+  {
+   "scientific_name": "Achillea millefolium",
+   "english": "yarrow",
+   "confidence": "low",
+   "why": "Right plant: finely cut leaves and flat dense heads of many small flowers.",
+   "period_names": {
+    "latin": [
+     "millefolium",
+     "supercilium Veneris"
+    ],
+    "italian": [
+     "millefoglio"
+    ],
+    "german": [
+     "Schafgarbe",
+     "Garbe"
+    ]
+   }
+  }
+ ]
+}

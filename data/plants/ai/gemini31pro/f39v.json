@@ -1,0 +1,78 @@
+{
+  "drawing": "A plant with a thick branching root, a basal rosette of deeply lobed green leaves, and two stalks bearing clusters of blue daisy-like flowers.",
+  "candidates": [
+    {
+      "scientific_name": "Lactuca perennis",
+      "english": "Perennial wild lettuce",
+      "confidence": "medium",
+      "why": "Deeply pinnatifid basal leaves, thick taproot, and terminal clusters of blue daisy-like flowers.",
+      "period_names": {
+        "latin": [
+          "Lactuca sylvestris",
+          "Lactuca agrestis"
+        ],
+        "italian": [
+          "Lattuga selvatica"
+        ],
+        "german": [
+          "Blauer Lattich"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Cichorium intybus",
+      "english": "Chicory",
+      "confidence": "medium",
+      "why": "Basal rosette of strongly lobed leaves, thick fleshy root, and bright blue composite flowers.",
+      "period_names": {
+        "latin": [
+          "Cichorium",
+          "Intybus",
+          "Sponsa solis"
+        ],
+        "italian": [
+          "Cicoria"
+        ],
+        "german": [
+          "Wegwarte"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Scabiosa columbaria",
+      "english": "Small scabious",
+      "confidence": "low",
+      "why": "Pinnately lobed basal leaves, robust root, and long stalks topped with blue-purple flower heads.",
+      "period_names": {
+        "latin": [
+          "Scabiosa"
+        ],
+        "italian": [
+          "Scabiosa",
+          "Vedovina colombaria"
+        ],
+        "german": [
+          "Skabiose",
+          "Tauben-Skabiose"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Anemone blanda",
+      "english": "Balkan anemone",
+      "confidence": "low",
+      "why": "Deeply divided foliage, thick rootstock, and blue flowers with numerous narrow petals.",
+      "period_names": {
+        "latin": [
+          "Anemone"
+        ],
+        "italian": [
+          "Anemone"
+        ],
+        "german": [
+          "Windröschen"
+        ]
+      }
+    }
+  ]
+}

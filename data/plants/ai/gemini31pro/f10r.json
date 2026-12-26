@@ -1,0 +1,23 @@
+{
+"drawing": "The drawing shows a plant with paired, oval red tubers, opposite broad serrated leaves with brownish margins, and a single drooping blue flower head with fringed petals.",
+ "candidates": [
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "medium",
+    "why": "The distinctive blue flower head with deeply fringed ray florets strongly resembles cornflowers.",
+    "period_names": {"latin": ["Cyanus", "Flos frumentorum", "Baptisecula"], "italian": ["Fiordaliso", "Centaurea"], "german": ["Kornblume"]}
+   },
+   {"scientific_name": "Cichorium intybus",
+    "english": "Chicory",
+    "confidence": "medium",
+    "why": "The blue flower with toothed petal ends and large, broadly toothed leaves suggest chicory.",
+    "period_names": {"latin": ["Cichorium", "Sponsa solis"], "italian": ["Cicoria"], "german": ["Wegwarte"]}
+   },
+   {"scientific_name": "Knautia arvensis",
+    "english": "Field Scabious",
+    "confidence": "low",
+    "why": "Matches the opposite leaf arrangement and features a bluish radiate flower head.",
+    "period_names": {"latin": ["Scabiosa", "Scabiosa arvensis"], "italian": ["Scabiosa", "Ambretta"], "german": ["Scabiose", "Acker-Witwenblume"]}
+   }
+ ]
+}

@@ -1,0 +1,20 @@
+```json
+{"drawing": "The drawing shows a plant with a fleshy, irregular tan root, pale unbranched stems, four jagged red leaf-like structures with white veined centers, and one spiky blue star-shaped flower with a patterned center.",
+ "candidates": [
+   {"scientific_name": "Eryngium",
+    "english": "Sea holly",
+    "confidence": "low",
+    "why": "The blue spiky terminal structure resembles Eryngium's characteristic bracts, and the jagged red structures resemble its deeply lobed leaves.",
+    "period_names": {"latin": ["eryngium", "secacul"], "italian": ["eringio"], "german": ["mannstreu"]}},
+   {"scientific_name": "Ricinus communis",
+    "english": "Castor oil plant",
+    "confidence": "low",
+    "why": "The red, jagged, star-shaped structures closely match stylized depictions of its deeply palmately lobed, serrated, and often reddish leaves.",
+    "period_names": {"latin": ["ricinus", "palma christi"], "italian": ["ricino"], "german": ["wunderbaum"]}},
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "low",
+    "why": "The top blue structure resembles a stylized composite flower head with prominently jagged ray florets typical of this species.",
+    "period_names": {"latin": ["cyanum", "baptisecula"], "italian": ["fiordaliso"], "german": ["kornblume"]}}
+ ]}
+```

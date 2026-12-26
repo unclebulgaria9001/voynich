@@ -1,0 +1,38 @@
+{
+ "drawing": "The drawing depicts a plant with a basal rosette and alternate stem leaves, all featuring distinct marginal hairs and central dots, with some stem leaves colored red, terminating in a slender branching stalk with two small dark buds or capsules.",
+ "candidates": [
+   {
+    "scientific_name": "Drosera rotundifolia",
+    "english": "Round-leaved sundew",
+    "confidence": "medium",
+    "why": "Spatulate leaves with marginal hairs, reddish coloration, and central dots strongly resemble sundew's sticky glandular traps.",
+    "period_names": {
+     "latin": ["ros solis", "rorida"],
+     "italian": ["rugiada del sole"],
+     "german": ["Sonnentau"]
+    }
+   },
+   {
+    "scientific_name": "Pulmonaria officinalis",
+    "english": "Lungwort",
+    "confidence": "low",
+    "why": "The distinct central dots on the leaves and general growth habit suggest the characteristic spotted foliage of lungwort.",
+    "period_names": {
+     "latin": ["pulmonaria", "maculosa"],
+     "italian": ["polmonaria"],
+     "german": ["Lungenkraut"]
+    }
+   },
+   {
+    "scientific_name": "Hieracium maculatum",
+    "english": "Spotted hawkweed",
+    "confidence": "low",
+    "why": "The basal rosette, distinctly hairy leaf margins, and stylized leaf spots align well with spotted hawkweed foliage.",
+    "period_names": {
+     "latin": ["hieracium", "pilocella"],
+     "italian": ["ieracio", "pelosella"],
+     "german": ["Habichtskraut"]
+    }
+   }
+ ]
+}

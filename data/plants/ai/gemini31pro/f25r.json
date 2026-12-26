@@ -1,0 +1,51 @@
+```json
+{
+  "drawing": "The drawing shows a plant with a straight, unbranched stem, opposite ovate leaves with distinct arcuate or longitudinal venation, and small, paired red structures in the leaf axils.",
+  "candidates": [
+    {
+      "scientific_name": "Cornus sanguinea",
+      "english": "Common dogwood",
+      "confidence": "medium",
+      "why": "Opposite leaves with characteristic arcuate venation and prominent reddish axillary winter buds.",
+      "period_names": {
+        "latin": ["cornus", "sanguinea"],
+        "italian": ["sanguinella", "corniolo"],
+        "german": ["Hartriegel", "Hornstrauch"]
+      }
+    },
+    {
+      "scientific_name": "Lonicera xylosteum",
+      "english": "Fly honeysuckle",
+      "confidence": "medium",
+      "why": "Opposite leaves and distinct paired red axillary structures strongly resembling its paired berries.",
+      "period_names": {
+        "latin": ["xylosteum", "chamaecerasus"],
+        "italian": ["ciliegio falso", "caprifoglio"],
+        "german": ["Heckenkirsche", "Beinholz"]
+      }
+    },
+    {
+      "scientific_name": "Gentiana cruciata",
+      "english": "Cross gentian",
+      "confidence": "low",
+      "why": "Opposite leaves with strong longitudinal veins and axillary clusters, though flowers are typically blue.",
+      "period_names": {
+        "latin": ["gentiana minor", "cruciata"],
+        "italian": ["genziana crociata"],
+        "german": ["Kreuzenzian"]
+      }
+    },
+    {
+      "scientific_name": "Saponaria officinalis",
+      "english": "Soapwort",
+      "confidence": "low",
+      "why": "Vegetative match with opposite, longitudinally veined leaves, though it lacks axillary red structures.",
+      "period_names": {
+        "latin": ["saponaria", "struthium"],
+        "italian": ["saponaria"],
+        "german": ["Seifenkraut"]
+      }
+    }
+  ]
+}
+```

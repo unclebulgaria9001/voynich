@@ -1,0 +1,24 @@
+{
+"drawing": "A stylized herbaceous plant with fibrous roots, branching stems bearing curled linear leaves, numerous terminal green scalloped discs, and one central blue flower.",
+"candidates": [
+  {"scientific_name": "Centaurea cyanus",
+   "english": "Cornflower",
+   "confidence": "medium",
+   "why": "Central blue flower, curled linear leaves, and green scalloped discs matching its characteristic fringed flower buds.",
+   "period_names": {"latin": ["Cyanus", "Flos frumenti", "Baptisecula"], "italian": ["Fiordaliso", "Ciano"], "german": ["Kornblume"]}},
+  {"scientific_name": "Astrantia major",
+   "english": "Great Masterwort",
+   "confidence": "low",
+   "why": "Green, scalloped terminal discs closely resemble its unique umbels surrounded by prominent, star-like radiating bracts.",
+   "period_names": {"latin": ["Astrantia", "Imperatoria nigra"], "italian": ["Astranzia"], "german": ["Sterndolde"]}},
+  {"scientific_name": "Carduus",
+   "english": "Thistle",
+   "confidence": "low",
+   "why": "The jagged green discs could represent stylized spiny flower heads (capitula) prior to the florets emerging.",
+   "period_names": {"latin": ["Carduus", "Spina"], "italian": ["Cardo"], "german": ["Distel"]}},
+  {"scientific_name": "Globularia vulgaris",
+   "english": "Globe Daisy",
+   "confidence": "low",
+   "why": "Terminal blue flower head; the green discs might represent stylized basal leaf rosettes displaced onto stems.",
+   "period_names": {"latin": ["Globularia", "Alypum"], "italian": ["Vedovella"], "german": ["Kugelblume"]}}
+]}

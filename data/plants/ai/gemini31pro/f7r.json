@@ -1,0 +1,19 @@
+{
+"drawing": "The drawing shows a plant with a bifurcated brown root, a straight pale stem, and a large star-shaped top composed of an outer whorl of eight green leaves and an inner whorl of eight white, pink-veined structures radiating from a small central cluster.",
+ "candidates": [
+   {"scientific_name": "Carlina acaulis",
+    "english": "Silver thistle",
+    "confidence": "medium",
+    "why": "The outer ring of green leaves and inner ring of pale, stiff radiating bracts strongly resemble its flower head.",
+    "period_names": {"latin": ["Carlina", "Carduus"], "italian": ["Carlina"], "german": ["Eberwurz"]}},
+   {"scientific_name": "Astrantia major",
+    "english": "Great masterwort",
+    "confidence": "medium",
+    "why": "The veined, petal-like inner white/pink structures look like its prominent star-shaped papery involucral bracts.",
+    "period_names": {"latin": ["Astrantia", "Sanicula femina"], "italian": ["Astranzia"], "german": ["Meisterwurz", "Astränze"]}},
+   {"scientific_name": "Paris quadrifolia",
+    "english": "Herb Paris",
+    "confidence": "low",
+    "why": "It features a single stem with a terminal whorl of leaves and a central radiating flower, though typically four-parted.",
+    "period_names": {"latin": ["Herba paris", "Uva lupina"], "italian": ["Uva di volpe"], "german": ["Einbeere", "Wolfsbeere"]}}
+ ]}

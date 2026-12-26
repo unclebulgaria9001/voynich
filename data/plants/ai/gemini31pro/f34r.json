@@ -1,0 +1,30 @@
+{
+ "drawing": "The drawing depicts an herbaceous plant with thick, fleshy, reddish branching roots, pale stems, broad fan-shaped leaves with deeply jagged or spiny tips, and domed inflorescences with blue florets seated inside green, downward-pointing involucral bracts.",
+ "candidates": [
+   {"scientific_name": "Eryngium maritimum",
+    "english": "Sea holly",
+    "confidence": "medium",
+    "why": "Fleshy branching roots, broad spiny-tipped leaves, and domed flower heads with basal bracts match this herb.",
+    "period_names": {"latin": ["Eryngium", "Yringus", "Centum capita"], "italian": ["Eringio"], "german": ["Mannstreu"]}},
+   {"scientific_name": "Cynara cardunculus",
+    "english": "Cardoon",
+    "confidence": "medium",
+    "why": "Thick roots, large stylized jagged leaves, and bracted blue flower heads strongly suggest a thistle-like plant.",
+    "period_names": {"latin": ["Cynara", "Carduus", "Scolymus"], "italian": ["Cardo", "Carciofo"], "german": ["Kardone", "Artischocke"]}},
+   {"scientific_name": "Scabiosa",
+    "english": "Scabious",
+    "confidence": "low",
+    "why": "Domed flower heads with prominent downward-pointing involucral bracts and packed florets are typical of scabious species.",
+    "period_names": {"latin": ["Scabiosa"], "italian": ["Scabiosa"], "german": ["Grindkraut", "Skabiose"]}},
+   {"scientific_name": "Centaurea",
+    "english": "Knapweed",
+    "confidence": "low",
+    "why": "Composite flower heads with a distinct cup-like green involucre and blue tubular florets emerging perfectly match.",
+    "period_names": {"latin": ["Centauria", "Jacea"], "italian": ["Centaurea"], "german": ["Flockenblume"]}},
+   {"scientific_name": "Carlina acaulis",
+    "english": "Stemless carline thistle",
+    "confidence": "low",
+    "why": "A thick taproot, sharply toothed leaves, and a large composite flower head with prominent outer bracts.",
+    "period_names": {"latin": ["Carlina", "Carduus panis"], "italian": ["Carlina"], "german": ["Eberwurz", "Silberdistel"]}}
+ ]
+}

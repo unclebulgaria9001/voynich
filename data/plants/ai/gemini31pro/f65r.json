@@ -1,0 +1,20 @@
+{
+"drawing": "A herbaceous plant featuring a chain of swollen, reddish-brown tuberous roots, deeply lobed or pinnatifid green leaves, and a branching inflorescence of unpainted, star-shaped flowers.",
+ "candidates": [
+   {"scientific_name": "Filipendula vulgaris",
+    "english": "Dropwort",
+    "confidence": "high",
+    "why": "Matches the drop-like tuberous roots, fern-like divided leaves, and star-shaped 6-petaled flowers in a branching cyme.",
+    "period_names": {"latin": ["Filipendula", "Saxifraga rubra"], "italian": ["Filipendula"], "german": ["Roter Steinbrech", "Filipendelwurz"]}},
+   {"scientific_name": "Oenanthe pimpinelloides",
+    "english": "Corky-fruited water-dropwort",
+    "confidence": "medium",
+    "why": "Shares the swollen tuberous roots and divided leaves, though its flowers typically form tight flat umbels.",
+    "period_names": {"latin": ["Oenanthe", "Filipendula aquatica"], "italian": ["Enante"], "german": ["Rebendolde", "Wasserfenchel"]}},
+   {"scientific_name": "Geranium tuberosum",
+    "english": "Tuberous cranesbill",
+    "confidence": "low",
+    "why": "Features tuberous roots and deeply divided leaves, but usually has solitary tubers rather than a chain.",
+    "period_names": {"latin": ["Geranium tuberosum"], "italian": ["Geranio tuberoso"], "german": ["Knolliger Storchschnabel"]}}
+ ]
+}

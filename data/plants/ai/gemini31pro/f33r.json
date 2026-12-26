@@ -1,0 +1,24 @@
+{
+"drawing": "The drawing shows a plant with hastate or sagittate leaves, a branching stem, roots terminating in human faces, and large bulbous, speckled structures topped with flat, radiating discs containing central dots.",
+ "candidates": [
+   {"scientific_name": "Papaver somniferum",
+    "english": "Opium poppy",
+    "confidence": "medium",
+    "why": "The bulbous structures topped with flat discs closely resemble poppy seed capsules and their radiating stigmatic discs.",
+    "period_names": {"latin": ["papaver", "papaver album"], "italian": ["papavero"], "german": ["Mohn", "Magsamen"]}},
+   {"scientific_name": "Silene vulgaris",
+    "english": "Bladder campion",
+    "confidence": "medium",
+    "why": "The large, balloon-like, speckled sub-floral structures strongly mirror the inflated calyces typical of bladder campion.",
+    "period_names": {"latin": ["papaver spumeum", "behen album"], "italian": ["strigoli", "bubbolini"], "german": ["Taubenkropf", "Klöpfel"]}},
+   {"scientific_name": "Helianthus annuus",
+    "english": "Sunflower",
+    "confidence": "low",
+    "why": "The flat, circular tops with striped margins and dotted centers look like stylized composite flower heads or sunflowers.",
+    "period_names": {"latin": ["flos solis", "corona solis"], "italian": ["girasole"], "german": ["Sonnenblume"]}},
+   {"scientific_name": "Sagittaria sagittifolia",
+    "english": "Arrowhead",
+    "confidence": "low",
+    "why": "The distinctively shaped leaves with pointed basal lobes are an excellent match for the foliage of arrowhead plants.",
+    "period_names": {"latin": ["sagittaria", "macuca"], "italian": ["saetta"], "german": ["Pfeilkraut"]}}
+ ]}

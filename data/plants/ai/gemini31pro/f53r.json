@@ -1,0 +1,25 @@
+```json
+{"drawing": "A highly stylized plant featuring a geometric pipe-like root, a curling stem bearing a large composite-style flower with several smaller ones, and unusual oval leaves bordered by prominent, regular spines.",
+ "candidates": [
+   {"scientific_name": "Centaurea benedicta",
+    "english": "blessed thistle",
+    "confidence": "medium",
+    "why": "Spiny-margined leaves and composite flower heads with prominent bases closely match stylized medieval depictions of thistles.",
+    "period_names": {"latin": ["Carduus benedictus", "Cnicus benedictus", "Cardo sanctus"], "italian": ["cardo benedetto"], "german": ["Benediktenkraut", "Kardobenedikte"]}},
+   {"scientific_name": "Cynara cardunculus",
+    "english": "cardoon",
+    "confidence": "medium",
+    "why": "The large composite flowers with a bulky, fleshy receptacle and deeply toothed, spiky leaves strongly suggest wild artichokes.",
+    "period_names": {"latin": ["Cynara", "Carduus sylvestris"], "italian": ["cardo", "carciofo selvatico"], "german": ["Kardone", "Artischocke"]}},
+   {"scientific_name": "Carlina",
+    "english": "carline thistle",
+    "confidence": "low",
+    "why": "Features very spiny leaves and daisy-like flower heads with a distinct outer ring of papery bracts.",
+    "period_names": {"latin": ["Carlina", "Carolina", "Carduus albus"], "italian": ["carlina"], "german": ["Eberwurz", "Silberdistel"]}},
+   {"scientific_name": "Silybum marianum",
+    "english": "milk thistle",
+    "confidence": "low",
+    "why": "Composite flowers and spiny leaves; the swollen reddish flower bases could represent bulbous, spiny involucral bracts.",
+    "period_names": {"latin": ["Carduus mariae", "Silybum", "Carduus lacteus"], "italian": ["cardo mariano"], "german": ["Mariendistel"]}}
+ ]}
+```

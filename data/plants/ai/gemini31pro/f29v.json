@@ -1,0 +1,107 @@
+{
+  "drawing": "A plant with a horizontal, knobby rhizome, two deeply lobed, recurving basal leaves, a branching stem, and terminal bulbous green structures with jagged rims, one bearing a dark blue flower.",
+  "candidates": [
+    {
+      "scientific_name": "Campanula",
+      "english": "Bellflower",
+      "confidence": "medium",
+      "why": "Swollen green structures resemble inferior ovaries or capsules with persistent calyx teeth; blue flower fits perfectly.",
+      "period_names": {
+        "latin": [
+          "Campanula",
+          "Rapunculus"
+        ],
+        "italian": [
+          "Campanula",
+          "Raperonzolo"
+        ],
+        "german": [
+          "Glockenblume",
+          "Rapunzel"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Cichorium intybus",
+      "english": "Chicory",
+      "confidence": "medium",
+      "why": "Deeply lobed basal leaves resemble chicory rosettes; terminal blue flower and prominent green involucres are consistent.",
+      "period_names": {
+        "latin": [
+          "Cichorium",
+          "Endivia",
+          "Sponsa solis"
+        ],
+        "italian": [
+          "Cicoria",
+          "Radicchio"
+        ],
+        "german": [
+          "Wegwarte",
+          "Zichorie"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Nigella",
+      "english": "Love-in-a-mist",
+      "confidence": "medium",
+      "why": "Swollen green structures with pointy tips are extremely similar to Nigella seed capsules; blue flower matches.",
+      "period_names": {
+        "latin": [
+          "Nigella",
+          "Melanthium",
+          "Gith"
+        ],
+        "italian": [
+          "Nigella",
+          "Damigella"
+        ],
+        "german": [
+          "Schwarzkümmel",
+          "Gretchenkraut"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Hyoscyamus niger",
+      "english": "Henbane",
+      "confidence": "low",
+      "why": "Urn-shaped fruiting calyces with jagged rims and deeply lobed leaves match well, despite atypical blue flower.",
+      "period_names": {
+        "latin": [
+          "Hyoscyamus",
+          "Jusquiamus",
+          "Apollinaris"
+        ],
+        "italian": [
+          "Giusquiamo"
+        ],
+        "german": [
+          "Bilsenkraut"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Centaurea",
+      "english": "Knapweed / Cornflower",
+      "confidence": "low",
+      "why": "Deeply lobed basal leaves and bulbous bases (involucres) below blue flowers match cornflowers or knapweeds.",
+      "period_names": {
+        "latin": [
+          "Cyanus",
+          "Flos frumenti",
+          "Centaurium"
+        ],
+        "italian": [
+          "Fiordaliso",
+          "Centaurea"
+        ],
+        "german": [
+          "Kornblume",
+          "Flockenblume"
+        ]
+      }
+    }
+  ]
+}

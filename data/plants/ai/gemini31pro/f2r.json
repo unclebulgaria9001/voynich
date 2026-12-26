@@ -1,0 +1,49 @@
+{
+ "drawing": "The drawing shows a plant with sprawling, claw-like roots, red-tinged branching stems, deeply lobed or palmate green leaves, and thistle-like flower heads with scaly, red-spotted bases and spiky florets.",
+ "candidates": [
+   {
+    "scientific_name": "Centaurea",
+    "english": "knapweed",
+    "confidence": "medium",
+    "why": "The scaly, spotted involucre and spreading spiky florets strongly resemble knapweed flower heads.",
+    "period_names": {
+     "latin": ["iacea", "centaurea", "scabiosa"],
+     "italian": ["iacea", "centaurea"],
+     "german": ["flockenblume"]
+    }
+   },
+   {
+    "scientific_name": "Carduus",
+    "english": "thistle",
+    "confidence": "medium",
+    "why": "Thistle-like flower heads with scaly bases and deeply lobed, spiky-looking leaves match thistle species.",
+    "period_names": {
+     "latin": ["carduus", "spina"],
+     "italian": ["cardo"],
+     "german": ["distel"]
+    }
+   },
+   {
+    "scientific_name": "Carthamus tinctorius",
+    "english": "safflower",
+    "confidence": "low",
+    "why": "Reddish stems, lobed leaves, and composite thistle-like flower heads are characteristic of safflower.",
+    "period_names": {
+     "latin": ["carthamus", "cnicus", "crocus agrestis"],
+     "italian": ["cartamo", "zafferanone"],
+     "german": ["saflor", "färberdistel"]
+    }
+   },
+   {
+    "scientific_name": "Eryngium",
+    "english": "sea holly",
+    "confidence": "low",
+    "why": "Compact umbel heads can look thistle-like, and the leaves are deeply lobed and sharp-pointed.",
+    "period_names": {
+     "latin": ["eryngium", "centum capita"],
+     "italian": ["eringio"],
+     "german": ["mannstreu"]
+    }
+   }
+ ]
+}

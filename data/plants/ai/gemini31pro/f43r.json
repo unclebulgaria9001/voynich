@@ -1,0 +1,30 @@
+{
+"drawing": "A massive, interconnected root system gives rise to a dense canopy of stalked, umbrella-like green leaves, above which emerge separate stalks bearing cup-shaped, flat-topped structures dotted with yellow.",
+ "candidates": [
+   {"scientific_name": "Nelumbo nucifera",
+    "english": "Sacred lotus",
+    "confidence": "medium",
+    "why": "Cup-shaped structures with dotted flat tops strongly resemble lotus seed pods; stalked umbrella leaves match peltate foliage.",
+    "period_names": {"latin": ["Faba aegyptiaca", "Nymphaea indica"], "italian": ["Fava egiziana"], "german": ["Aegyptische Bohne"]}},
+   {"scientific_name": "Tanacetum vulgare",
+    "english": "Tansy",
+    "confidence": "low",
+    "why": "Flat-topped, yellow, button-like structures resemble its rayless composite flower heads, though the solid leaf canopy differs.",
+    "period_names": {"latin": ["Tanacetum", "Athanasia"], "italian": ["Tanaceto"], "german": ["Rainfarn"]}},
+   {"scientific_name": "Nuphar lutea",
+    "english": "Yellow water-lily",
+    "confidence": "low",
+    "why": "The cup-like structures resemble its flask-shaped seed pods with flat stigmatic discs; stalked leaves form a water canopy.",
+    "period_names": {"latin": ["Nymphaea lutea", "Nenuphar luteum"], "italian": ["Nenufaro giallo"], "german": ["Gelbe Teichrose"]}},
+   {"scientific_name": "Papaver somniferum",
+    "english": "Opium poppy",
+    "confidence": "low",
+    "why": "The cup-like tops resemble poppy seed capsules with their flat stigmatic discs, despite the unusual leaf depiction.",
+    "period_names": {"latin": ["Papaver"], "italian": ["Papavero"], "german": ["Mohn"]}},
+   {"scientific_name": "Marchantia polymorpha",
+    "english": "Common liverwort",
+    "confidence": "low",
+    "why": "The dense mat of stalked, umbrella-like green structures resembles archegoniophores of a thallose liverwort.",
+    "period_names": {"latin": ["Hepatica", "Lichen"], "italian": ["Fegatella"], "german": ["Leberkraut", "Steinleberkraut"]}}
+ ]
+}

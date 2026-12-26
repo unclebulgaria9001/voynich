@@ -1,0 +1,60 @@
+{
+  "drawing": "The drawing shows a plant with radiating fibrous roots, a single unbranched pale stem, large paired downwards-curving blue-green lobed leaves, and a terminal cluster of scaly, ovoid flower heads topped with flat red tufts.",
+  "candidates": [
+    {
+      "scientific_name": "Cynara cardunculus",
+      "english": "Cardoon or Globe Artichoke",
+      "confidence": "medium",
+      "why": "Scaly, ovoid flower heads with red/purple florets emerging, and large arching, divided blue-green leaves.",
+      "period_names": {
+        "latin": ["cynara", "carduus", "scolymus"],
+        "italian": ["carciofo", "cardone"],
+        "german": ["Artischocke"]
+      }
+    },
+    {
+      "scientific_name": "Leuzea conifera",
+      "english": "Cone Knapweed",
+      "confidence": "medium",
+      "why": "Distinctive pinecone-like scaly flower head with purple/red emerging florets; native to the Mediterranean.",
+      "period_names": {
+        "latin": ["centaurea", "jacea"],
+        "italian": ["fiordaliso conifero"],
+        "german": ["Zapfen-Flockenblume"]
+      }
+    },
+    {
+      "scientific_name": "Cirsium vulgare",
+      "english": "Spear Thistle",
+      "confidence": "low",
+      "why": "Scaly bulbous flower heads yielding red/purple tufts, clustered arrangement, and heavily lobed green leaves.",
+      "period_names": {
+        "latin": ["carduus", "spina"],
+        "italian": ["cardo"],
+        "german": ["Distel"]
+      }
+    },
+    {
+      "scientific_name": "Carthamus tinctorius",
+      "english": "Safflower",
+      "confidence": "low",
+      "why": "Features scaly ovoid flower heads with bright red or orange tufts of florets prominently emerging.",
+      "period_names": {
+        "latin": ["carthamus", "crocus hortensis"],
+        "italian": ["cartamo", "zafferanone"],
+        "german": ["Färberdistel", "Saflor"]
+      }
+    },
+    {
+      "scientific_name": "Dipsacus fullonum",
+      "english": "Wild Teasel",
+      "confidence": "low",
+      "why": "Textured, spiky ovoid flower heads on a stout stalk, though the leaves are atypically lobed.",
+      "period_names": {
+        "latin": ["dipsacus", "virga pastoris", "carduus fullonum"],
+        "italian": ["cardo dei lanaioli"],
+        "german": ["Karde", "Weberkarde"]
+      }
+    }
+  ]
+}

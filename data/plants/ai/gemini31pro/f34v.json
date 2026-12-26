@@ -1,0 +1,38 @@
+{
+ "drawing": "A stylized, possibly chimeric plant with a sprawling zoomorphic root, lateral stems bearing acorn-like structures, and terminal scaly, thistle-like flowers.",
+ "candidates": [
+   {
+    "scientific_name": "Quercus",
+    "english": "Oak",
+    "confidence": "medium",
+    "why": "Lateral structures resemble acorns in cupules; terminal 'flowers' closely resemble oak artichoke galls (Andricus foecundatrix).",
+    "period_names": {
+     "latin": ["Quercus", "Robur"],
+     "italian": ["Quercia", "Rovere"],
+     "german": ["Eiche"]
+    }
+   },
+   {
+    "scientific_name": "Cynara cardunculus",
+    "english": "Cardoon or Artichoke",
+    "confidence": "low",
+    "why": "The scaly, bulbous terminal structures resemble developing artichoke heads, despite incongruous lateral features.",
+    "period_names": {
+     "latin": ["Cynara", "Carduus"],
+     "italian": ["Cardo", "Carciofo"],
+     "german": ["Artischocke"]
+    }
+   },
+   {
+    "scientific_name": "Centaurea",
+    "english": "Knapweed",
+    "confidence": "low",
+    "why": "Terminal structures have scaly involucres and emerging florets typical of knapweeds, though other parts differ.",
+    "period_names": {
+     "latin": ["Jacea", "Centaurium"],
+     "italian": ["Centauria"],
+     "german": ["Flockenblume"]
+    }
+   }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "drawing": "A stylized plant with fleshy roots, a straight stem with two small leaves, and a large, circular, unpainted central disc surrounded by radiating, wavy green leaf-like appendages.",
+  "candidates": [
+    {
+      "scientific_name": "Calendula officinalis",
+      "english": "Pot marigold",
+      "confidence": "low",
+      "why": "Stylized composite flower head with a large disc and radiating rays; a common medieval herb.",
+      "period_names": {
+        "latin": ["calendula", "solsequium"],
+        "italian": ["calendula", "fiorrancio"],
+        "german": ["Ringelblume"]
+      }
+    },
+    {
+      "scientific_name": "Inula helenium",
+      "english": "Elecampane",
+      "confidence": "low",
+      "why": "Features large composite flower heads and thick, fleshy roots roughly similar to the drawing's basal structure.",
+      "period_names": {
+        "latin": ["enula campana", "helenium"],
+        "italian": ["enula"],
+        "german": ["Alant"]
+      }
+    },
+    {
+      "scientific_name": "Helianthus annuus",
+      "english": "Sunflower",
+      "confidence": "low",
+      "why": "Striking morphological similarity to a sunflower head, though the green rays and 15th-century date are anomalous.",
+      "period_names": {
+        "latin": ["flos solis"],
+        "italian": ["girasole"],
+        "german": ["Sonnenblume"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+"drawing": "The drawing depicts a plant with a thick, hairy, branching tuberous root, branching stems, palmately compound leaves with pointed leaflets, and dense terminal clusters of small red and pale flowers or seed heads.",
+ "candidates": [
+   {"scientific_name": "Cannabis sativa",
+    "english": "Hemp",
+    "confidence": "medium",
+    "why": "Palmately compound leaves with 6-8 pointed leaflets strongly resemble hemp, alongside dense apical flower clusters.",
+    "period_names": {"latin": ["cannabis"], "italian": ["canapa"], "german": ["hanf"]}},
+   {"scientific_name": "Lupinus",
+    "english": "Lupine",
+    "confidence": "medium",
+    "why": "Features distinctive palmately compound leaves and tall, dense spikes of small, tightly packed flowers.",
+    "period_names": {"latin": ["lupinus"], "italian": ["lupino"], "german": ["feigbohne", "lupine"]}},
+   {"scientific_name": "Vitex agnus-castus",
+    "english": "Chaste tree",
+    "confidence": "low",
+    "why": "Has palmately compound leaves with pointed leaflets and terminal spikes of small reddish-purple flowers.",
+    "period_names": {"latin": ["agnus castus", "vitex"], "italian": ["agnocasto"], "german": ["keuschlamm", "mönchspfeffer"]}},
+   {"scientific_name": "Ricinus communis",
+    "english": "Castor bean",
+    "confidence": "low",
+    "why": "Deeply palmately lobed leaves and clusters of what could represent stylized red, spiky seed capsules.",
+    "period_names": {"latin": ["ricinus", "cataputia maior"], "italian": ["ricino"], "german": ["wunderbaum", "kreuzbaum"]}},
+   {"scientific_name": "Aconitum napellus",
+    "english": "Monkshood",
+    "confidence": "low",
+    "why": "Deeply palmately lobed leaves, tuberous roots, and tall flower spikes resemble stylized monkshood.",
+    "period_names": {"latin": ["aconitum", "napellus"], "italian": ["aconito"], "german": ["eisenhut"]}}
+ ]
+}

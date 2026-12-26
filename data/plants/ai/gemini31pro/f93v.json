@@ -1,0 +1,35 @@
+{
+"drawing": "A heavily stylized upright plant featuring a central bulbous base with radiating roots ending in large tubers, star-like whorls of deeply lobed or wavy green leaves, and terminal branching stalks bearing clusters of round red berries.",
+ "candidates": [
+   {"scientific_name": "Bryonia dioica",
+    "english": "Red Bryony",
+    "confidence": "low",
+    "why": "Matches the large fleshy tuberous root base, lobed leaves, and distinct clusters of red berries.",
+    "period_names": {"latin": ["bryonia", "vitis alba"], "italian": ["brionia", "vite bianca"], "german": ["Zaunrübe"]}
+   },
+   {"scientific_name": "Paeonia officinalis",
+    "english": "Common Peony",
+    "confidence": "low",
+    "why": "Features prominent tuberous root bundles and deeply divided foliage which could be stylized as these spidery shapes.",
+    "period_names": {"latin": ["peonia", "paeonia"], "italian": ["peonia"], "german": ["Pfingstrose", "peonie"]}
+   },
+   {"scientific_name": "Rubia tinctorum",
+    "english": "Rose Madder",
+    "confidence": "low",
+    "why": "Shares the star-like whorled leaf arrangement and berry-like fruits, alongside thick roots valued for red dye.",
+    "period_names": {"latin": ["rubia", "rubea", "rubia tinctorum"], "italian": ["robbia"], "german": ["Krapp", "Färberkrapp"]}
+   },
+   {"scientific_name": "Arum maculatum",
+    "english": "Lords-and-Ladies",
+    "confidence": "low",
+    "why": "Produces fleshy tuberous roots and striking terminal stalks bearing tight, dense clusters of bright red berries.",
+    "period_names": {"latin": ["arus", "arum", "pes vituli"], "italian": ["gigaro", "aro"], "german": ["Aronstab"]}
+   },
+   {"scientific_name": "Filipendula vulgaris",
+    "english": "Dropwort",
+    "confidence": "low",
+    "why": "Features very similar distinct hanging root tubers and heavily divided leaves, though its flowers are normally white.",
+    "period_names": {"latin": ["filipendula", "spirea"], "italian": ["filipendula"], "german": ["Knollen-Mädesüß", "Steinbrech"]}
+   }
+ ]
+}

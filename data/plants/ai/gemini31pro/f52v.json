@@ -1,0 +1,43 @@
+{
+  "drawing": "A plant with a single vertical stem and a branched, fleshy taproot, featuring lateral appendages that curl tightly inward into rings, with spiny outer margins and white, transversely ribbed inner surfaces.",
+  "candidates": [
+    {
+      "scientific_name": "Scorpiurus muricatus",
+      "english": "prickly caterpillar plant",
+      "confidence": "medium",
+      "why": "The curled, spiny appendages closely mimic the plant's distinctive ribbed, caterpillar-like seed pods, replacing true leaves.",
+      "period_names": {
+        "latin": [
+          "scorpioides",
+          "scorpiurus"
+        ],
+        "italian": [
+          "erba bruca",
+          "scorpione"
+        ],
+        "german": [
+          "Skorpionschwanz",
+          "Raupenkraut"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Medicago polymorpha",
+      "english": "toothed bur clover",
+      "confidence": "low",
+      "why": "This plant also produces coiled seed pods bordered with spines, which could be highly stylized here.",
+      "period_names": {
+        "latin": [
+          "trifolium cochleatum",
+          "medica"
+        ],
+        "italian": [
+          "trifoglio fibrino"
+        ],
+        "german": [
+          "Schneckenklee"
+        ]
+      }
+    }
+  ]
+}

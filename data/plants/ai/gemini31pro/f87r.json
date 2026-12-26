@@ -1,0 +1,25 @@
+{
+"drawing": "A stylized plant with a thick twisted root, two tiers of fleshy spatulate leaves, and blue-tipped flowers with swollen, cross-hatched bases.",
+ "candidates": [
+   {"scientific_name": "Centaurea",
+    "english": "Knapweed or Cornflower",
+    "confidence": "medium",
+    "why": "Cross-hatched flower bases mimic the scaly involucre of knapweeds, and the emerging florets are blue.",
+    "period_names": {"latin": ["Cyanus", "Baptisecula", "Jacea"], "italian": ["Ciano", "Battisegola"], "german": ["Kornblume", "Flockenblume"]}},
+   {"scientific_name": "Silene vulgaris",
+    "english": "Bladder Campion",
+    "confidence": "medium",
+    "why": "The swollen, grid-patterned flower bases strongly resemble the distinctive inflated, veined calyx of this species.",
+    "period_names": {"latin": ["Behen album", "Papaver spumeum"], "italian": ["Strigoli", "Bubbolini"], "german": ["Taubenkropf", "Weiss Behen"]}},
+   {"scientific_name": "Mandragora officinarum",
+    "english": "Mandrake",
+    "confidence": "low",
+    "why": "The thick, fleshy, twisted root with leg-like appendages is a classic medieval depiction of mandrake roots.",
+    "period_names": {"latin": ["Mandragora"], "italian": ["Mandragora"], "german": ["Alraune"]}},
+   {"scientific_name": "Sempervivum tectorum",
+    "english": "Houseleek",
+    "confidence": "low",
+    "why": "The smooth, spatulate leaves tightly clustered in rosette-like tiers resemble stylized succulent growth habits.",
+    "period_names": {"latin": ["Sempervivum", "Jovis barba"], "italian": ["Semprevivo", "Barba di Giove"], "german": ["Hauswurz", "Donnerwurz"]}}
+ ]
+}

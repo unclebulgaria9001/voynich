@@ -1,0 +1,24 @@
+{
+"drawing": "A plant featuring fibrous roots and a single, unbranched stem that terminates in a dense, flattened cluster of paired, upward-curving, sickle-shaped segments with alternating red and green bands and dotted lower margins.",
+ "candidates": [
+   {"scientific_name": "Polypodium vulgare",
+    "english": "Common polypody",
+    "confidence": "low",
+    "why": "Pinnate or lobed frond structure; the marginal dots strongly suggest prominent fern sori.",
+    "period_names": {"latin": ["polypodium", "filix dulcis"], "italian": ["polipodio"], "german": ["Engelsüß", "Tüpfelfarn"]}},
+   {"scientific_name": "Botrychium lunaria",
+    "english": "Moonwort",
+    "confidence": "low",
+    "why": "The distinctive paired, upward-curving, crescent-like segments on a single stalk resemble its unusual leaflets.",
+    "period_names": {"latin": ["lunaria minor", "botrychium"], "italian": ["lunaria"], "german": ["Mondraute"]}},
+   {"scientific_name": "Saxifraga paniculata",
+    "english": "Silver saxifrage",
+    "confidence": "low",
+    "why": "Overlapping rosette leaves drawn flat; the marginal dots perfectly match this plant's calcium-secreting pores (hydathodes).",
+    "period_names": {"latin": ["saxifraga", "cotyledon"], "italian": ["sassifraga"], "german": ["Steinbrech"]}},
+   {"scientific_name": "Sempervivum tectorum",
+    "english": "Houseleek",
+    "confidence": "low",
+    "why": "Dense, flattened depiction of fleshy, pointed, red-tinged leaves; the marginal dots could represent ciliate leaf edges.",
+    "period_names": {"latin": ["sempervivum", "sedum majus", "jovis barba"], "italian": ["semprevivo", "barba di giove"], "german": ["Hauswurz", "Donnerwurz"]}}
+ ]}

@@ -1,0 +1,60 @@
+{
+  "drawing": "The drawing shows a plant with a reddish-brown horizontal branching rhizome, two large deeply serrated leaves, and three stalks bearing curled, dot-covered terminal structures.",
+  "candidates": [
+    {
+      "scientific_name": "Polypodium vulgare",
+      "english": "Common polypody",
+      "confidence": "medium",
+      "why": "Horizontal rhizome, pinnatifid leaves resembling fronds, and heavily curled stalks suggesting fiddleheads or sori-covered fertile fronds.",
+      "period_names": {
+        "latin": ["polypodium", "filix quercina"],
+        "italian": ["polipodio"],
+        "german": ["engelsüß", "tüpfelfarn"]
+      }
+    },
+    {
+      "scientific_name": "Heliotropium",
+      "english": "Heliotrope",
+      "confidence": "low",
+      "why": "The curled, dotted terminal structures strongly resemble the scorpioid cymes characteristic of this genus.",
+      "period_names": {
+        "latin": ["heliotropium", "solsequium", "verrucaria"],
+        "italian": ["elitropio", "verrucaria"],
+        "german": ["sonnenwende"]
+      }
+    },
+    {
+      "scientific_name": "Symphytum officinale",
+      "english": "Comfrey",
+      "confidence": "low",
+      "why": "Features curling inflorescences and a thick root, though the extreme leaf serration is atypical.",
+      "period_names": {
+        "latin": ["symphytum", "consolida major"],
+        "italian": ["consolida maggiore"],
+        "german": ["beinwell", "wallwurz"]
+      }
+    },
+    {
+      "scientific_name": "Dryopteris filix-mas",
+      "english": "Male fern",
+      "confidence": "low",
+      "why": "Stout rhizome, large frond-like leaves, and curled structures that could stylize scaly emerging croziers.",
+      "period_names": {
+        "latin": ["filix mas"],
+        "italian": ["felce maschio"],
+        "german": ["waldfarn", "wurmfarn"]
+      }
+    },
+    {
+      "scientific_name": "Echium vulgare",
+      "english": "Viper's bugloss",
+      "confidence": "low",
+      "why": "Curled heads with blue dots suggest its scorpioid cymes, despite the mismatched broad, serrated leaves.",
+      "period_names": {
+        "latin": ["echium", "buglossa agrestis"],
+        "italian": ["viperina"],
+        "german": ["natternkopf"]
+      }
+    }
+  ]
+}

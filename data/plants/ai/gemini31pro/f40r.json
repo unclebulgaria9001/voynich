@@ -1,0 +1,29 @@
+{
+ "drawing": "A stylized plant with long spreading roots, deeply combed or fringed leaves, and a complex split stem bearing a cylindrical green swelling and a solitary blue, daisy-like flower.",
+ "candidates": [
+   {"scientific_name": "Nigella damascena",
+    "english": "Love-in-a-mist",
+    "confidence": "medium",
+    "why": "Blue flower, finely divided leaves, and a swollen green structure strongly resembling its inflated seed capsule.",
+    "period_names": {"latin": ["Nigella", "Melanthium"], "italian": ["Nigella", "Fanciullaccia"], "german": ["Schwarzkümmel"]}
+   },
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "medium",
+    "why": "Terminal blue composite flower matches cornflower; the green cylinder could be a stylized scaly involucre.",
+    "period_names": {"latin": ["Cyanus", "Flos frumentorum", "Baptisecula"], "italian": ["Fiordaliso"], "german": ["Kornblume", "Cyane"]}
+   },
+   {"scientific_name": "Scabiosa columbaria",
+    "english": "Small scabious",
+    "confidence": "low",
+    "why": "Blueish flower head and deeply pinnatifid, comb-like leaves that resonate with the distinctive foliage shown.",
+    "period_names": {"latin": ["Scabiosa"], "italian": ["Scabiosa", "Vedovina"], "german": ["Skabiose", "Grindkraut"]}
+   },
+   {"scientific_name": "Cichorium intybus",
+    "english": "Chicory",
+    "confidence": "low",
+    "why": "Prominent blue ray-floreted flower and deeply lobed basal leaves typical of chicory, albeit highly stylized.",
+    "period_names": {"latin": ["Cichorium", "Intybus"], "italian": ["Cicoria", "Radicchio"], "german": ["Wegwarte", "Cichorien"]}
+   }
+ ]
+}

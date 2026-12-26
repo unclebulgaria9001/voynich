@@ -1,0 +1,19 @@
+{
+"drawing": "A highly stylized plant with branching ribbed stalks ending in curled green pads, a large bulbous white flower bud with blue and gold tips, and a thorny horizontal root with beaded chains.",
+ "candidates": [
+   {"scientific_name": "Cynara cardunculus",
+    "english": "Cardoon",
+    "confidence": "low",
+    "why": "Deeply ribbed stalks and a large, bulbous, scaly flower head with emerging colored florets.",
+    "period_names": {"latin": ["Cynara", "Carduus"], "italian": ["Cardo"], "german": ["Kardone"]}},
+   {"scientific_name": "Nelumbo nucifera",
+    "english": "Sacred lotus",
+    "confidence": "low",
+    "why": "Segmented chain-like rhizomes, prickly aquatic stems (drawn basally), spongy stalks, and a large solitary bud.",
+    "period_names": {"latin": ["Faba aegyptiaca", "Nymphaea indica"], "italian": ["Fava egiziana", "Loto"], "german": ["Lotos"]}},
+   {"scientific_name": "Nymphaea alba",
+    "english": "White water lily",
+    "confidence": "low",
+    "why": "Large solitary white flower bud, spongy aquatic stalks, and a thick horizontal rhizome bearing rough scars.",
+    "period_names": {"latin": ["Nymphaea", "Nenuphar"], "italian": ["Ninfea"], "german": ["Seerose", "Nenufar"]}}
+ ]}

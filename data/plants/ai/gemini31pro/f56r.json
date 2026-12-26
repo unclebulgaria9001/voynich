@@ -1,0 +1,24 @@
+{
+ "drawing": "The drawing shows a stylized plant with a braided base, blue bell-like flowers, a large coiled spiral branch with blue leaf-like attachments, and two structures featuring a dark blue center surrounded by radiating spiky green rays.",
+ "candidates": [
+   {"scientific_name": "Boraginaceae",
+    "english": "Borage family",
+    "confidence": "medium",
+    "why": "The pronounced coiled spiral strongly resembles a scorpioid cyme typical of this family, alongside blue bell-like flowers.",
+    "period_names": {"latin": ["Borrago", "Echium", "Heliotropium"], "italian": ["Borragine", "Buglossa"], "german": ["Boretsch", "Natternkopf"]}},
+   {"scientific_name": "Nigella damascena",
+    "english": "Love-in-a-mist",
+    "confidence": "low",
+    "why": "The lower structures strongly resemble its blue flowers nested inside a highly divided, radiating spiky green involucre.",
+    "period_names": {"latin": ["Nigella", "Melanthium"], "italian": ["Damigella", "Nigella"], "german": ["Schwarzkümmel", "Jungfer im Grünen"]}},
+   {"scientific_name": "Filicopsida",
+    "english": "Fern",
+    "confidence": "low",
+    "why": "The large, tight spiral with lateral projections is a classic representation of a fern fiddlehead (crozier) unrolling.",
+    "period_names": {"latin": ["Filix"], "italian": ["Felce"], "german": ["Farn", "Farnkraut"]}},
+   {"scientific_name": "Centaurea cyanus",
+    "english": "Cornflower",
+    "confidence": "low",
+    "why": "Features blue flowers; the lower green spiky structures could be stylized toothed involucral bracts of the flower heads.",
+    "period_names": {"latin": ["Cyanus", "Flos frumentorum"], "italian": ["Fiordaliso"], "german": ["Kornblume"]}}
+ ]}

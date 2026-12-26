@@ -1,0 +1,38 @@
+{
+  "drawing": "The drawing shows a plant with jagged, deeply lobed green leaves, a thick root, and a single, large, nodding, ribbed flower head topped with a tuft of blue, dotted florets.",
+  "candidates": [
+    {
+      "scientific_name": "Cynara cardunculus",
+      "english": "Cardoon or Globe Artichoke",
+      "confidence": "medium",
+      "why": "Deeply lobed leaves, large ribbed involucre, and a terminal tuft of blue florets.",
+      "period_names": {
+        "latin": ["Cynara", "Carduus", "Scolymus"],
+        "italian": ["Cardo", "Carciofo"],
+        "german": ["Artischocke", "Kardone"]
+      }
+    },
+    {
+      "scientific_name": "Carduus nutans",
+      "english": "Musk Thistle",
+      "confidence": "medium",
+      "why": "The distinctly nodding flower head matches the drawing well, along with the jagged, lobed leaves.",
+      "period_names": {
+        "latin": ["Carduus", "Cardo nutans"],
+        "italian": ["Cardo nutante"],
+        "german": ["Nickende Distel"]
+      }
+    },
+    {
+      "scientific_name": "Centaurea scabiosa",
+      "english": "Greater Knapweed",
+      "confidence": "low",
+      "why": "Features deeply pinnatifid leaves and a scaly flower head with tufted florets.",
+      "period_names": {
+        "latin": ["Jacea", "Scabiosa", "Centaurea"],
+        "italian": ["Fiordaliso vedovino"],
+        "german": ["Flockenblume"]
+      }
+    }
+  ]
+}

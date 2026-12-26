@@ -1,0 +1,49 @@
+{
+  "drawing": "The drawing depicts a highly stylised plant with reddish tapering tuberous roots, deeply segmented and arching green leaves forming a dense central cluster, and two small, blue, bell-shaped flowers emerging from the base.",
+  "candidates": [
+    {
+      "scientific_name": "Pulsatilla vulgaris",
+      "english": "Pasqueflower",
+      "confidence": "medium",
+      "why": "Deeply divided arching leaves, bell-shaped blue flowers, and thick rootstock visually match the stylised drawing.",
+      "period_names": {
+        "latin": ["Pulsatilla", "Herba venti"],
+        "italian": ["Pulsatilla"],
+        "german": ["Kuhschelle", "Osterblume"]
+      }
+    },
+    {
+      "scientific_name": "Polemonium caeruleum",
+      "english": "Jacob's ladder",
+      "confidence": "low",
+      "why": "Segmented, ladder-like curved leaves and blue cup-shaped flowers strongly resemble the plant's distinctive foliage.",
+      "period_names": {
+        "latin": ["Valeriana graeca", "Polemonium"],
+        "italian": ["Polemonio"],
+        "german": ["Himmelsleiter", "Sperrkraut"]
+      }
+    },
+    {
+      "scientific_name": "Campanula rapunculus",
+      "english": "Rampion",
+      "confidence": "low",
+      "why": "Distinctive blue bell flowers and fleshy, reddish tapering roots align, though leaves are heavily stylised.",
+      "period_names": {
+        "latin": ["Rapunculus", "Campanula"],
+        "italian": ["Raperonzolo"],
+        "german": ["Rapunzel"]
+      }
+    },
+    {
+      "scientific_name": "Aconitum napellus",
+      "english": "Monkshood",
+      "confidence": "low",
+      "why": "Fleshy tuberous roots, deeply lobed leaves, and blue flowers fit the broad morphological traits shown.",
+      "period_names": {
+        "latin": ["Napellus", "Aconitum"],
+        "italian": ["Aconito", "Napello"],
+        "german": ["Eisenhut"]
+      }
+    }
+  ]
+}

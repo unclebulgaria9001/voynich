@@ -1,0 +1,95 @@
+{
+  "drawing": "A herbaceous plant featuring a thick, horizontal rhizome with circular scars, branched stems, palmate leaves, and five-petaled blue flowers.",
+  "candidates": [
+    {
+      "scientific_name": "Geranium pratense",
+      "english": "Meadow cranesbill",
+      "confidence": "medium",
+      "why": "Palmate leaves, 5-petaled blue flowers, and a horizontal rhizome strongly match its aerial morphology.",
+      "period_names": {
+        "latin": [
+          "Geranium",
+          "Rostrum gruis"
+        ],
+        "italian": [
+          "Geranio"
+        ],
+        "german": [
+          "Storchenschnabel"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Polygonatum",
+      "english": "Solomon's seal",
+      "confidence": "medium",
+      "why": "The horizontal rhizome with distinct circular stem scars is the classic diagnostic feature for this plant.",
+      "period_names": {
+        "latin": [
+          "Sigillum Salomonis",
+          "Polygonatum"
+        ],
+        "italian": [
+          "Sigillo di Salomone"
+        ],
+        "german": [
+          "Weißwurz",
+          "Salomonsiegel"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Anemone apennina",
+      "english": "Blue anemone",
+      "confidence": "low",
+      "why": "Horizontal rhizomatous roots, deeply palmately lobed leaves, and blue flowers are consistent with this species.",
+      "period_names": {
+        "latin": [
+          "Anemone"
+        ],
+        "italian": [
+          "Anemone"
+        ],
+        "german": [
+          "Windröschen"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Aconitum napellus",
+      "english": "Monkshood",
+      "confidence": "low",
+      "why": "Deeply palmate leaves and blue flowers match, though the floral shape and root are highly stylized.",
+      "period_names": {
+        "latin": [
+          "Aconitum",
+          "Napellus"
+        ],
+        "italian": [
+          "Aconito"
+        ],
+        "german": [
+          "Eisenhut"
+        ]
+      }
+    },
+    {
+      "scientific_name": "Helleborus",
+      "english": "Hellebore",
+      "confidence": "low",
+      "why": "The pedately divided, finger-like leaves strongly resemble hellebore foliage, despite the anomalous blue flowers.",
+      "period_names": {
+        "latin": [
+          "Helleborus",
+          "Elleborus"
+        ],
+        "italian": [
+          "Elleboro"
+        ],
+        "german": [
+          "Nieswurz"
+        ]
+      }
+    }
+  ]
+}

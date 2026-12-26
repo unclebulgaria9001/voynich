@@ -1,0 +1,30 @@
+{
+"drawing": "The drawing depicts a stylized or chimeric plant featuring a swollen, stacked tuberous root, branching stems with small, curved, crescent-shaped leaves, and a central stalk bearing star-shaped green nodes that culminates in a large, blue, bell-shaped flower.",
+"candidates": [
+  {"scientific_name": "Campanula rapunculus",
+   "english": "Rampion",
+   "confidence": "medium",
+   "why": "The blue bell-shaped flower and swollen, turnip-like root strongly resemble this historically cultivated food plant.",
+   "period_names": {"latin": ["Rapunculus", "Campanula"], "italian": ["Raperonzolo"], "german": ["Rapunzel"]}},
+  {"scientific_name": "Nigella damascena",
+   "english": "Love-in-a-mist",
+   "confidence": "low",
+   "why": "The star-shaped spiky green structures subtending the blue flower resemble its characteristic feathery involucral bracts.",
+   "period_names": {"latin": ["Nigella", "Melanthium"], "italian": ["Nigella", "Damigella"], "german": ["Schwarzkümmel", "Jungfer im Grünen"]}},
+  {"scientific_name": "Galium odoratum",
+   "english": "Sweet woodruff",
+   "confidence": "low",
+   "why": "The distinct, multi-pointed green star shapes along the central stem closely mimic its whorled leaves.",
+   "period_names": {"latin": ["Asperula", "Matrisylva", "Rubeola"], "italian": ["Asperula", "Stellina odorata"], "german": ["Waldmeister"]}},
+  {"scientific_name": "Sedum",
+   "english": "Stonecrop",
+   "confidence": "low",
+   "why": "The small, thick, sickle-shaped green leaves strongly resemble the fleshy, water-storing foliage of succulents.",
+   "period_names": {"latin": ["Sedum", "Crassula", "Vermicularis"], "italian": ["Borracina", "Erba pignola"], "german": ["Mauerpfeffer", "Fetthenne"]}},
+  {"scientific_name": "Gentiana",
+   "english": "Gentian",
+   "confidence": "low",
+   "why": "The very large, deep blue, bell-like or trumpet-shaped terminal flower is characteristic of gentian species.",
+   "period_names": {"latin": ["Gentiana"], "italian": ["Genziana"], "german": ["Enzian"]}}
+]
+}

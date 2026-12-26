@@ -1,0 +1,49 @@
+{
+  "drawing": "The drawing shows a plant with a fleshy, sprawling root system, branching stems bearing star-shaped, palmately lobed green leaves, and a single, massive, nodding, blue-green head with a textured, fringed underside.",
+  "candidates": [
+    {
+      "scientific_name": "Ricinus communis",
+      "english": "Castor oil plant",
+      "confidence": "low",
+      "why": "The deeply lobed, star-shaped palmate leaves strongly resemble castor foliage, though the heavy head is highly stylized.",
+      "period_names": {
+        "latin": ["Ricinus", "Cataputia major"],
+        "italian": ["Ricino", "Catapuzia"],
+        "german": ["Wunderbaum"]
+      }
+    },
+    {
+      "scientific_name": "Helleborus",
+      "english": "Hellebore",
+      "confidence": "low",
+      "why": "The radiating, deeply divided foliage resembles hellebore pedate leaves, and the plant often features heavy, nodding flowers.",
+      "period_names": {
+        "latin": ["Helleborus", "Elleborus"],
+        "italian": ["Elleboro"],
+        "german": ["Nieswurz"]
+      }
+    },
+    {
+      "scientific_name": "Aconitum",
+      "english": "Monkshood",
+      "confidence": "low",
+      "why": "Deeply palmately lobed leaves match the drawing, and the massive top structure could exaggerate its characteristic hooded flower.",
+      "period_names": {
+        "latin": ["Aconitum", "Napellus"],
+        "italian": ["Aconito"],
+        "german": ["Eisenhut"]
+      }
+    },
+    {
+      "scientific_name": "Cannabis sativa",
+      "english": "Hemp",
+      "confidence": "low",
+      "why": "The radiating palmate leaves are a strong match, and the large top might represent a dense, bending floral cluster.",
+      "period_names": {
+        "latin": ["Cannabis"],
+        "italian": ["Canapa"],
+        "german": ["Hanf"]
+      }
+    }
+  ]
+}

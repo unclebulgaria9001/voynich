@@ -1,0 +1,24 @@
+{
+ "drawing": "A plant with a dense basal rosette of large, pointed green leaves, a single bare reddish stalk, an umbel-like cluster of white and blue cup-shaped flowers, and a thick, branching, fleshy root.",
+ "candidates": [
+   {"scientific_name": "Allium nigrum",
+    "english": "Broad-leaved leek",
+    "confidence": "medium",
+    "why": "Broad basal leaves, bare scape, and an umbel of white flowers with prominent dark centers.",
+    "period_names": {"latin": ["allium", "moly"], "italian": ["aglio"], "german": ["lauch"]}},
+   {"scientific_name": "Primula elatior",
+    "english": "Oxlip",
+    "confidence": "medium",
+    "why": "Features a basal leaf rosette and a single leafless stem topped by an umbel of flowers.",
+    "period_names": {"latin": ["herba paralisi", "primula"], "italian": ["primula", "primavera"], "german": ["schlüsselblume"]}},
+   {"scientific_name": "Sempervivum tectorum",
+    "english": "Houseleek",
+    "confidence": "low",
+    "why": "The tight, dense rosette of upward-pointing, apparently fleshy leaves strongly resembles a succulent plant.",
+    "period_names": {"latin": ["sempervivum", "sedum majus"], "italian": ["semprevivo"], "german": ["hauswurz"]}},
+   {"scientific_name": "Mandragora officinarum",
+    "english": "Mandrake",
+    "confidence": "low",
+    "why": "Thick, fleshy, anthropomorphic branching root and a dense basal rosette of large broad leaves.",
+    "period_names": {"latin": ["mandragora"], "italian": ["mandragola"], "german": ["alraune"]}}
+ ]}

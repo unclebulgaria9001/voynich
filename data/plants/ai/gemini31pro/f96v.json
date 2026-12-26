@@ -1,0 +1,49 @@
+{
+  "drawing": "The drawing depicts a plant with a large, fleshy tuberous root, a central segmented stem, and gracefully drooping branches bearing sharply hastate (arrowhead-like) leaves and terminal clusters of small red berries.",
+  "candidates": [
+    {
+      "scientific_name": "Solanum dulcamara",
+      "english": "Bittersweet nightshade",
+      "confidence": "medium",
+      "why": "Hastate leaves with sharp basal lobes and terminal drooping clusters of red berries strongly match this scrambling vine.",
+      "period_names": {
+        "latin": ["Amaradulcis", "Dulcamara", "Vitis sylvestris"],
+        "italian": ["Dulcamara", "Morella rampicante"],
+        "german": ["Bittersüß", "Hundsbeere"]
+      }
+    },
+    {
+      "scientific_name": "Dioscorea communis",
+      "english": "Black bryony",
+      "confidence": "medium",
+      "why": "The large fleshy tuber and clusters of red berries on a trailing vine match, though leaves are typically more heart-shaped.",
+      "period_names": {
+        "latin": ["Vitis nigra", "Tamus", "Sigillum beatae Mariae"],
+        "italian": ["Tamaro", "Vite nera"],
+        "german": ["Schmerwurz", "Gemeine Schmerwurz"]
+      }
+    },
+    {
+      "scientific_name": "Rumex acetosa",
+      "english": "Common sorrel",
+      "confidence": "medium",
+      "why": "The sharply sagittate or hastate leaves perfectly match sorrel, alongside reddish terminal fruit clusters, despite the stylized drooping branches.",
+      "period_names": {
+        "latin": ["Acetosa", "Lapathum", "Rumex"],
+        "italian": ["Acetosa", "Erba brusca"],
+        "german": ["Sauerampfer"]
+      }
+    },
+    {
+      "scientific_name": "Arum maculatum",
+      "english": "Cuckoo-pint",
+      "confidence": "low",
+      "why": "Tuberous root, sagittate leaves, and red berries match the species, but the highly branched, drooping stem is botanically inaccurate.",
+      "period_names": {
+        "latin": ["Arum", "Dracunculus", "Pes vituli"],
+        "italian": ["Gigaro", "Pan di serpe"],
+        "german": ["Aronstab", "Zehrwurz"]
+      }
+    }
+  ]
+}

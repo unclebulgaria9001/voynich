@@ -1,0 +1,49 @@
+{
+ "drawing": "The drawing shows a stylized plant with a massive, deeply serrated, bilobed green structure bearing white comma-shaped marks, emerging from a basal cup, with two thin stems leading to a root system flanked by two small, cup-like basal flowers or pods.",
+ "candidates": [
+   {
+    "scientific_name": "Polypodium vulgare",
+    "english": "Common polypody",
+    "confidence": "low",
+    "why": "The deeply lobed green structure resembles a fern frond, and the comma shapes may be stylized sori.",
+    "period_names": {
+     "latin": ["polypodium", "filix"],
+     "italian": ["polipodio"],
+     "german": ["Engelsüß", "Tüpfelfarn"]
+    }
+   },
+   {
+    "scientific_name": "Acanthus mollis",
+    "english": "Bear's breeches",
+    "confidence": "low",
+    "why": "The jagged, deeply cut margins of the main leaf strongly recall classical medieval stylizations of acanthus leaves.",
+    "period_names": {
+     "latin": ["acanthus", "branca ursina"],
+     "italian": ["acanto", "brancorsina"],
+     "german": ["Bärenklau"]
+    }
+   },
+   {
+    "scientific_name": "Dipsacus fullonum",
+    "english": "Wild teasel",
+    "confidence": "low",
+    "why": "The distinct cup structure at the base of the serrated leaf mimics the water-holding leaf basins of teasel.",
+    "period_names": {
+     "latin": ["dipsacus", "virga pastoris", "carduus fullonum"],
+     "italian": ["cardo da lanaioli", "dissaco"],
+     "german": ["Karde", "Weberkarde"]
+    }
+   },
+   {
+    "scientific_name": "Arum maculatum",
+    "english": "Cuckoo-pint",
+    "confidence": "low",
+    "why": "The large structure could be a spathe, with the white marks representing the plant's characteristic leaf spots.",
+    "period_names": {
+     "latin": ["arum", "pes vituli", "barba aaron"],
+     "italian": ["giaro", "pan di serpe"],
+     "german": ["Aronstab"]
+    }
+   }
+ ]
+}

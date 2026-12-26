@@ -1,0 +1,25 @@
+{
+"drawing": "The drawing shows a central thick stem topped with a canopy of deeply lobed, wavy leaves, with two thinner vines bearing clusters of blue and red berries twisting around it from a thick, sprawling root system.",
+ "candidates": [
+   {"scientific_name": "Vitis vinifera",
+    "english": "Grapevine",
+    "confidence": "medium",
+    "why": "Twisting climbing vines and tight clusters of round blue and red berries strongly resemble cultivated grapes.",
+    "period_names": {"latin": ["Vitis", "Vitis vinifera"], "italian": ["Vite"], "german": ["Wein", "Rebe"]}},
+   {"scientific_name": "Bryonia",
+    "english": "Bryony",
+    "confidence": "low",
+    "why": "Features large fleshy roots, a twisting climbing habit, and berry clusters, matching bryony despite atypical leaves.",
+    "period_names": {"latin": ["Bryonia", "Vitis alba"], "italian": ["Brionia", "Vite bianca"], "german": ["Zaunrübe"]}},
+   {"scientific_name": "Hedera helix",
+    "english": "Common Ivy",
+    "confidence": "low",
+    "why": "Vines wrapping around a central trunk-like stem with clusters of dark berries resemble climbing ivy.",
+    "period_names": {"latin": ["Hedera", "Hedera arborea"], "italian": ["Edera"], "german": ["Efeu", "Eppich"]}},
+   {"scientific_name": "Solanum dulcamara",
+    "english": "Bittersweet Nightshade",
+    "confidence": "low",
+    "why": "Twining stems and clusters of berries that change color fit this plant, though highly stylized.",
+    "period_names": {"latin": ["Dulcamara", "Solanum lignosum"], "italian": ["Dulcamara"], "german": ["Bittersüß"]}}
+ ]
+}

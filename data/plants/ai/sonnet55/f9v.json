@@ -1,0 +1,43 @@
+{
+ "drawing": "An upright branched plant with narrow toothed leaves and flowers with five rounded petals, blue-violet with yellow marks, and a small fibrous root.",
+ "candidates": [
+  {
+   "scientific_name": "Viola tricolor",
+   "english": "wild pansy",
+   "confidence": "high",
+   "why": "Five-petalled blue-and-yellow flowers on a branched stem, narrow toothed leaves.",
+   "period_names": {
+    "latin": [
+     "herba trinitatis",
+     "viola tricolor",
+     "flammula Iovis"
+    ],
+    "italian": [
+     "viola del pensiero",
+     "erba trinit\u00e0"
+    ],
+    "german": [
+     "Stiefm\u00fctterchen",
+     "Dreifaltigkeitsblume"
+    ]
+   }
+  },
+  {
+   "scientific_name": "Viola arvensis",
+   "english": "field pansy",
+   "confidence": "medium",
+   "why": "Small pansy flowers with yellowish lower petals.",
+   "period_names": {
+    "latin": [
+     "viola agrestis"
+    ],
+    "italian": [
+     "viola"
+    ],
+    "german": [
+     "Ackerstiefm\u00fctterchen"
+    ]
+   }
+  }
+ ]
+}

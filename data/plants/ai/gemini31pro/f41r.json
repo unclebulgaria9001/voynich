@@ -1,0 +1,25 @@
+```json
+{"drawing": "A plant with a thick, somewhat fleshy root, opposite branches ending in radiating tufts with small circular tips, and a pointed, scaly or sheathed terminal structure.",
+ "candidates": [
+   {"scientific_name": "Angelica archangelica",
+    "english": "Angelica",
+    "confidence": "medium",
+    "why": "Thick root, radiating lateral umbels, and pointed terminal sheath enclosing a developing flower head.",
+    "period_names": {"latin": ["angelica", "herba angelica", "radix spiritus sancti"], "italian": ["angelica"], "german": ["Angelika", "Brustwurz", "Engelwurz"]}},
+   {"scientific_name": "Ferula communis",
+    "english": "Giant Fennel",
+    "confidence": "medium",
+    "why": "Stout stem, taproot, umbel-like lateral inflorescences, and prominent terminal leaf sheaths typical of the genus.",
+    "period_names": {"latin": ["ferula"], "italian": ["ferula", "finocchiaccio"], "german": ["Rutenkraut"]}},
+   {"scientific_name": "Cynara cardunculus",
+    "english": "Cardoon or Artichoke",
+    "confidence": "low",
+    "why": "The pointed, overlapping terminal bud strongly resembles an artichoke, though lateral tufts would be highly stylized leaves.",
+    "period_names": {"latin": ["cynara", "carduus"], "italian": ["carciofo", "cardo"], "german": ["Artischocke", "Kardone"]}},
+   {"scientific_name": "Eryngium campestre",
+    "english": "Field Eryngo",
+    "confidence": "low",
+    "why": "Thick root, with lateral tufts possibly representing spiny umbels, and a conical terminal inflorescence.",
+    "period_names": {"latin": ["eryngium", "centum capita", "iringus"], "italian": ["eringio", "calcatreppola"], "german": ["Männertreu", "Brachdistel"]}}
+ ]}
+```

@@ -1,0 +1,24 @@
+{
+"drawing": "The drawing shows a highly stylized plant with a fleshy, tentacled red root, a single deeply lobed perfoliate leaf encircling the stem, three ribbed, barrel-like structures along the stem, and a small terminal hooded blossom.",
+ "candidates": [
+   {"scientific_name": "Dipsacus fullonum",
+    "english": "Wild Teasel",
+    "confidence": "low",
+    "why": "The continuous leaf encircling the stem resembles its perfoliate leaves, and ribbed structures evoke its cylindrical flower heads.",
+    "period_names": {"latin": ["Dipsacus", "Virga pastoris"], "italian": ["Cardo da lanaioli", "Dissaco"], "german": ["Karde", "Kardendistel"]}},
+   {"scientific_name": "Arum maculatum",
+    "english": "Cuckoopint",
+    "confidence": "low",
+    "why": "The terminal yellow-and-red structure resembles a hooded spathe, and the fleshy red root suggests an arum tuber.",
+    "period_names": {"latin": ["Arum", "Pes vituli", "Dracunculus"], "italian": ["Giaro", "Pan di serpe"], "german": ["Aronstab", "Zehrwurz"]}},
+   {"scientific_name": "Plantago major",
+    "english": "Broadleaf Plantain",
+    "confidence": "low",
+    "why": "The ribbed, barrel-like forms resemble stylized, tightly packed cylindrical flower spikes typical of plantains.",
+    "period_names": {"latin": ["Plantago", "Arnoglossa"], "italian": ["Piantaggine"], "german": ["Wegerich", "Breitwegerich"]}},
+   {"scientific_name": "Mandragora officinarum",
+    "english": "Mandrake",
+    "confidence": "low",
+    "why": "The fleshy, tentacled red root is a common medieval convention for mandrake, despite the upper plant's mismatch.",
+    "period_names": {"latin": ["Mandragora"], "italian": ["Mandragola"], "german": ["Alraune"]}}
+ ]}

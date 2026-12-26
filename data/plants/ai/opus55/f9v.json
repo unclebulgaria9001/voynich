@@ -1,0 +1,43 @@
+{
+ "drawing": "An upright branched plant with toothed lance-shaped leaves, deeply cut leafy bracts, and five-petalled flowers in blue with some petals yellow.",
+ "candidates": [
+  {
+   "scientific_name": "Viola tricolor",
+   "english": "wild pansy / heartsease",
+   "confidence": "high",
+   "why": "Five-petalled flowers in blue and yellow, pansy face, deeply cut leaf-like stipules.",
+   "period_names": {
+    "latin": [
+     "viola tricolor",
+     "herba trinitatis",
+     "jacea"
+    ],
+    "italian": [
+     "viola del pensiero",
+     "suocera e nuora"
+    ],
+    "german": [
+     "Dreifaltigkeitsblume",
+     "Stiefmütterchen"
+    ]
+   }
+  },
+  {
+   "scientific_name": "Viola arvensis",
+   "english": "field pansy",
+   "confidence": "low",
+   "why": "Pansy-shaped flowers with pale yellow petals and divided stipules.",
+   "period_names": {
+    "latin": [
+     "viola agrestis"
+    ],
+    "italian": [
+     "viola dei campi"
+    ],
+    "german": [
+     "Ackerstiefmütterchen"
+    ]
+   }
+  }
+ ]
+}

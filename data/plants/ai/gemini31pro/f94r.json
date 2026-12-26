@@ -1,0 +1,60 @@
+{
+  "drawing": "The drawing shows a plant with a thick branching root, pinnate leaves featuring fan-shaped, crenate leaflets, and a central stalk bearing an umbel-like cluster of dark blue, round structures with light caps.",
+  "candidates": [
+    {
+      "scientific_name": "Botrychium lunaria",
+      "english": "Moonwort",
+      "confidence": "medium",
+      "why": "Pinnate leaves with half-moon, crenate leaflets strongly resemble moonwort; the dark structures likely represent stylized sporangia clusters.",
+      "period_names": {
+        "latin": ["Lunaria", "Lunaria minor"],
+        "italian": ["Lunaria"],
+        "german": ["Mondraute"]
+      }
+    },
+    {
+      "scientific_name": "Adiantum capillus-veneris",
+      "english": "Maidenhair fern",
+      "confidence": "low",
+      "why": "Fan-shaped, toothed leaflets match maidenhair fern, though the robust green stems and terminal 'berries' are inaccurate.",
+      "period_names": {
+        "latin": ["Capillus veneris", "Adiantum"],
+        "italian": ["Capelvenere"],
+        "german": ["Frauenhaar"]
+      }
+    },
+    {
+      "scientific_name": "Sanguisorba minor",
+      "english": "Salad burnet",
+      "confidence": "low",
+      "why": "Pinnate leaves with rounded, toothed leaflets match; the dark round terminal structures might stylize its globular flower heads.",
+      "period_names": {
+        "latin": ["Pimpinella", "Sanguisorba"],
+        "italian": ["Salvastrella"],
+        "german": ["Pimpinelle", "Kleiner Wiesenknopf"]
+      }
+    },
+    {
+      "scientific_name": "Asplenium ruta-muraria",
+      "english": "Wall-rue",
+      "confidence": "low",
+      "why": "Fronds feature wedge-to-fan-shaped pinnules characteristic of wall-rue, despite the inaccurate addition of berry-like structures.",
+      "period_names": {
+        "latin": ["Ruta muraria", "Salvia vitae"],
+        "italian": ["Ruta di muro"],
+        "german": ["Mauerraute"]
+      }
+    },
+    {
+      "scientific_name": "Vaccinium myrtillus",
+      "english": "Bilberry",
+      "confidence": "low",
+      "why": "The dark blue terminal structures with flat, light-colored caps are a striking visual match for bilberries.",
+      "period_names": {
+        "latin": ["Myrtillus", "Vaccinia nigra"],
+        "italian": ["Mirtillo"],
+        "german": ["Heidelbeere"]
+      }
+    }
+  ]
+}

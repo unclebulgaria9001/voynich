@@ -1,0 +1,15 @@
+The picture is one page from a 15th-century European manuscript. It shows a drawing of a plant with handwriting beside it. Ignore the handwriting completely.
+
+Judge ONLY from the drawing: the shape of the leaves, flowers, fruit, stem and root, and the colours. Do not use anything you may remember about this manuscript or about identifications other people have published for it. If you recognise the manuscript, set that aside.
+
+Give up to 5 candidate plants the artist may have meant, best first. Prefer plants known in Europe and the Mediterranean in the 1400s, but include others if the drawing clearly points there. If the drawing is too stylised to say, give fewer candidates or none; do not pad.
+
+Answer with JSON only, no other text:
+{"drawing": "one sentence on what the drawing shows",
+ "candidates": [
+   {"scientific_name": "Genus species (or just Genus)",
+    "english": "common English name",
+    "confidence": "low | medium | high",
+    "why": "the features of the drawing that point to it, under 20 words",
+    "period_names": {"latin": ["medieval or pharmacy Latin names"], "italian": ["..."], "german": ["..."]}}
+ ]}
