@@ -424,6 +424,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
 | [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
+| [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it is run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Not yet run on the manuscript |
 | [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |
 | [BENCH-RUN.md](BENCH-RUN.md) | The first blind run of the workflow on those 24 texts, and the faults it found in the skills |
 | [BENCH-SCORE.md](BENCH-SCORE.md) | The scorecard: 10 right and 4 partly right of 24 (18 of 48 points), short of the pass mark |
