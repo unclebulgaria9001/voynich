@@ -92,7 +92,8 @@ its "o" letters against their height. With that taken out, the typed and ink pag
 
 **A lead that came out of this.** Pages with narrower letters are typed with more of the long forms (r -0.55 for
 `-aiin`, -0.50 for two e, Currier B). The spelling setting of a page goes with how its letters were written. That
-points toward a scribe's habit, and makes the test against the five scribe hands the next thing to run. It is a
+points toward a scribe's habit, and makes the test against the five scribe hands the next thing to run. (*Since done,
+26 December 2026:* the settings mostly do not follow the scribe; see [HANDS.md](HANDS.md).) It is a
 lead, not a result: letter widths come from the glyph map's machine-placed boxes.
 
 **Followed up in [WIDTH.md](WIDTH.md).** With all pages counted the link holds for `-aiin` (r -0.47) but not for

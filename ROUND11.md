@@ -22,8 +22,8 @@ Their tests of it, and where we already stand:
 
 | Test | Proposed by | Where it stands |
 |---|---|---|
-| Do the settings cluster by the book's section (plants, baths, stars)? If so that looks like content, which a no-message process should not produce | Fable 5 | **Run before the answers were read: they do.** Sections explain 22% to 46% of page variation ([HANDS.md](HANDS.md)). Position in the book is not separated out, and sections may also be separate writing campaigns |
-| Do the two leaves of one folded sheet agree as well as the two sides of one leaf? | Fable 5.2, Opus 5.5 | Not run: needs a list of which leaves share a sheet |
+| Do the settings cluster by the book's section (plants, baths, stars)? If so that looks like content, which a no-message process should not produce | Fable 5 | **Run before the answers were read: they do.** Sections explain 22% to 46% of page variation ([HANDS.md](HANDS.md)). Position in the book is not separated out, and sections may also be separate writing campaigns. *Later (26 December 2026):* in Currier B section and position in the book cannot be told apart ([SHEETS.md](SHEETS.md)) |
+| Do the two leaves of one folded sheet agree as well as the two sides of one leaf? | Fable 5.2, Opus 5.5 | ~~Not run: needs a list of which leaves share a sheet~~ **Run since (26 December 2026):** a weak sign that the two leaves of one sheet agree, not proof (p 0.06 on the planned test) ([SHEETS.md](SHEETS.md)) |
 | Do settings jump where the photographs show the ink or pen change? | Sonnet 5.5, Opus 5.5 | Not run. Our ink measure is too weak for it ([INK.md](INK.md)) |
 | Inside one page, do narrower lines use more long forms? | GPT-5 | **Run: no.** No link line by line ([WIDTH.md](WIDTH.md)) |
 | Do the same stems appear on `-ain` pages and `-aiin` pages? | Sonnet 5.5, Fable 5, Opus 4.8 | Largely answered already: [PAGETAIL.md](PAGETAIL.md) found unrelated stems on a page lean together |
@@ -46,8 +46,8 @@ Their tests:
 |---|---|---|
 | Split each page into top and bottom halves. Do the two length settings follow letter width inside the page, and the other two not? | Grok 4.7 | **Run: no link for any of the four** ([WIDTH.md](WIDTH.md)). Labels against body text not run |
 | Are lines the same measured width on pages with many long forms and pages with few? (If so, long forms are padding) | Gemini 3.1 Pro | **Run:** line width is the same, but narrow pages do not clearly fit more signs, so it does not settle padding ([WIDTH.md](WIDTH.md)) |
-| Do the settings change at the joins between gatherings (bundles of folded sheets)? | Mistral Large | Not run: needs the list of which leaves share a sheet |
-| Do pages on the same subject keep the same settings even when far apart in the book? | DeepSeek R1 | Partly run: the section test ([HANDS.md](HANDS.md)). Section and position in the book are not yet separated |
+| Do the settings change at the joins between gatherings (bundles of folded sheets)? | Mistral Large | ~~Not run: needs the list of which leaves share a sheet~~ **Run since (26 December 2026):** no answer; only one join in Currier B has the same section on both sides ([SHEETS.md](SHEETS.md)) |
+| Do pages on the same subject keep the same settings even when far apart in the book? | DeepSeek R1 | Partly run: the section test ([HANDS.md](HANDS.md)). ~~Section and position in the book are not yet separated~~ *Later (26 December 2026):* in Currier B they cannot be told apart ([SHEETS.md](SHEETS.md)) |
 
 ## 2. How can a text-maker have both heavy reuse and many words used once?
 
@@ -149,7 +149,9 @@ Sonnet 5.5 added that heavily formulaic meaningful text would loop and drift too
    ([LINEMAKER.md](LINEMAKER.md)). The next change to try is Grok 4.7's rule that a built word may never repeat,
    with the parent word drawn from the page's family.
 3. **Separate section from position in the book** for the page settings, and find a list of which leaves share a
-   sheet so the folded-sheet and gathering tests can be run.
+   sheet so the folded-sheet and gathering tests can be run. **Done since, 26 December 2026** ([SHEETS.md](SHEETS.md)):
+   section and position cannot be told apart in Currier B; the folded-sheet test gives a weak lead; gathering joins
+   are too few to tell.
 4. **Letter width against long forms inside one page, and measured line width: done** ([WIDTH.md](WIDTH.md)). Long
    forms are not padding for a cramped line. The link between narrow letters and long forms holds only across pages,
    and only for `-aiin`.

@@ -46,6 +46,9 @@ It is not what glancing up gives. Currier A shows the same pattern with smaller 
 - The 150-pixel line was chosen by judgement; other widths were not tried.
 - Whether near-copy pairs look alike as handwriting (the panel's other version of this test) is not done.
 - Word boxes are from the glyph map, mostly machine-placed.
+- [GEOMETRY.md](GEOMETRY.md) found that aligned look-alikes (within two signs of straight above) are commonest one line
+  up and thin out further up the page. This page finds no extra sideways closeness for near sources. The two tests
+  count different things and have not been reconciled. Added 26 December 2026.
 
 ## Sources and credit
 

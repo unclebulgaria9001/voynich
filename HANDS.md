@@ -4,7 +4,9 @@ Exploratory. No decoding. Open pages only, Currier B (one of the book's two writ
 
 ## The short answer
 
-**Mostly no. They follow the section of the book more than the scribe.** Two of the four settings (`-ain` or `-aiin`, and k or t) have nothing to do with which scribe wrote
+**Mostly no. They follow the section of the book more than the scribe**, and section cannot be told apart from place
+in the book, so this could as well read "where the page is in the book" ([SHEETS.md](SHEETS.md); see "A later check"
+below). Two of the four settings (`-ain` or `-aiin`, and k or t) have nothing to do with which scribe wrote
 the page. Pages by the same scribe differ from each other as much as pages by different scribes. One setting (one e
 or two) is partly a scribe's habit, and one (ch or sh) a little.
 
@@ -51,7 +53,7 @@ The one exception is in the last row. Hand 3 uses two e much more than hand 2, a
 differ beyond chance. For that scribe, "two e" looks like a steady personal habit. For hand 2 it still moves page
 by page.
 
-## A follow-up: the two sides of a leaf (27 December 2026)
+## A follow-up: the two sides of a leaf (26 December 2026)
 
 If a setting is held for a stretch of writing, pages written close together should share it. We compared page rates
 for three kinds of pair in Currier B (`src/leaf_run.py`, `results/leaf.json`).
@@ -73,7 +75,7 @@ what you would expect if a setting belongs to a sitting of writing, or to a stre
 one setting; the pattern is that all four point the same way. Pages on held-back leaves are missing, so a few "next"
 pairs skip a leaf. Today's page order is the bound order, which may not be the order of writing.
 
-## A correction: it is largely the section of the book (27 December 2026)
+## A correction: it is largely the section of the book (26 December 2026)
 
 The leaf result above was published before this check, and this check weakens it. The book falls into sections by
 its pictures (herbal, balneological, stars and so on), and each section is a run of neighbouring pages. So pages

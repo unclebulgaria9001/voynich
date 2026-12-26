@@ -28,8 +28,9 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Recipes or remedies | Against 286 real recipes from about 1390 | Ruled out: the book hardly repeats itself | [RECIPES.md](RECIPES.md) |
 | Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
 | Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
-| A code with many, changing spellings per letter | Built our own, 3,200 settings | No single setting fits; a cipher of this exact kind: open, about 6 in 10 against | [VERBOSE.md](VERBOSE.md) |
-| Line-by-line making with no message (the "line maker") | Page settings, sign-chain words, a tie that restarts each line, copying from above, marks by place | Closest so far: 6 of 7 hard measures on unseen pages (version 2); still misses near copies and is too free in word shape | [LINEMAKER.md](LINEMAKER.md) |
+| A code with many, changing spellings per letter | Built our own, 3,200 settings; then planted ciphers of the same family to check the search could find one | Dead as we built it (this family), and the search had the power to find one. Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md) |
+| Line-by-line making with no message (the "line maker") | Page settings, sign-chain words, a tie that restarts each line, copying from above, marks by place | Closest so far: 6 of 7 hard measures on pages it was not fitted on (version 2; that half has since been used for scoring several times, so it is no longer a fresh check); still misses near copies and is too free in word shape. Version 3 gets near copies but re-uses words too much (5 of 7); version 4 was no better on the first half (5 of 7) | [LINEMAKER.md](LINEMAKER.md) |
+| A sorted list, a glossary or an inventory, one entry a line | Line starts, repeated headwords, marker words, and list texts we built, on the first half of the pages | Mostly ruled out, first half of the pages only. A list hidden by a cipher, or with entries longer than a line, is open | [LISTS.md](LISTS.md) |
 
 ## How was it written?
 
@@ -53,6 +54,22 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Paragraph-first words | An ordinary word with a tall sign put in front, not new vocabulary | [OPENER.md](OPENER.md) |
 | p and f on a paragraph's first line | About 14 times the usual rate; a swap for t or k in Currier A, mostly an added sign in Currier B | [SWAP.md](SWAP.md) |
 | A page picks its spelling | In Currier B a page leans to `-ain` or `-aiin`, one e or two, k or t, ch or sh, across unrelated words; barely in Currier A | [PAGETAIL.md](PAGETAIL.md) |
+| The page lean is in the ink | Strokes counted from the photographs agree with the typing for `-ain` / `-aiin` and one e / two e in Currier B | [STROKES.md](STROKES.md) |
+| The page settings and the scribe | Mostly not the scribe; they go with the section of the book more | [HANDS.md](HANDS.md) |
+| Section, place in the book, folded sheet | Section and place in the book cannot be told apart; a weak sign that the two leaves of one folded sheet agree; gathering joins too few to tell | [SHEETS.md](SHEETS.md) |
+| Long spellings as padding for a cramped line | No: inside a page, narrow lines do not use more long forms. Across pages, narrow letters go with more `-aiin` only | [WIDTH.md](WIDTH.md) |
+| `sh` early and `t` late in a line | Real, found first by Feaster in 2022; survives matched words, holds in every section; none of our text-makers has it | [PLACE.md](PLACE.md) |
+| Does a near copy sit under its source? | No: no sign of glancing up the page | [UNDER.md](UNDER.md) |
+| Pen refills from ink darkness | The test could not see them | [INK.md](INK.md) |
+| Currier A against Currier B | Mostly the same line habits; three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, `m` words less tied to the line end | [CURRIER-A.md](CURRIER-A.md) |
+
+## Blind readings by AI models
+
+| Test | What we found | Where |
+|---|---|---|
+| Qualifying round and pick-the-next-line | Readers could not tell Latin from shuffled Latin, so the run said nothing about the lines; they spot slot-table text at once | [BLIND2.md](BLIND2.md) |
+| What gives our machine text away | Counted; a maker that chooses each sign from the one before is no longer told apart in short passages | [BLIND3.md](BLIND3.md) |
+| Fifteen sheets, real against machine-made | 4 of 8 models picked the real text; 18 of 22 counted claims held | [BLIND4.md](BLIND4.md) |
 
 ## The drawings
 
@@ -61,6 +78,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | The drawings, labels or counts are a key | Nothing found says yes | [IMAGES.md](IMAGES.md) |
 | The same pictures appear in other books | Similar ones do; no copied source found | [IMAGES.md](IMAGES.md) |
 | Petals and leaves can be counted | A ten-page trial says yes for leaves | [counts/](counts/README.md) |
+| Who has named which plant | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data gathering only | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
 
 ## Still open
 
@@ -70,8 +88,10 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
   self-similar the words already are, the "copied from the line above" signal is tiny in Currier B and absent in Currier A;
   see [NEARCOPY.md](NEARCOPY.md). The geometry test then checked *where* a word's look-alike sits, against a tougher
   slot-grammar null: look-alike words do sit aligned one line up a little more than chance (about 1.1 to 1.3 times) and the
-  excess fades with distance — a light layer of copying from nearby lines, in both hands, a touch sharper in Currier A, on
-  top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md). The grid test (Kober's Linear B method aimed at the
+  excess fades with distance — at the time read as a light layer of copying from nearby lines, in both hands, on
+  top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md). (*Corrected 26 December 2026:* this used to add
+  "a touch sharper in Currier A". Currier A has no extra near copies from the lines above ([CURRIER-A.md](CURRIER-A.md)),
+  and a near copy does not sit under its source ([UNDER.md](UNDER.md)).) The grid test (Kober's Linear B method aimed at the
   tie) then found that most of the tie is a single-sign boundary rule, with a real but smaller word-level part that is local
   and resets at line ends — not long-range grammar; see [GRID.md](GRID.md). And the label-reference test checked the crib
   route: the picture labels do not behave like names (a label word is in its own section's text no more than chance), so a
@@ -80,11 +100,17 @@ confound in the grid test — corrected: the word-level part is about a third sm
 part is only marginal; see [ROUND6.md](ROUND6.md). In round 7 the panel brainstormed the next test from that corrected
 analysis and a large independent audit, and converged on testing whether the line is the unit of the text; see
 [ROUND7.md](ROUND7.md).
-- Why Currier A lines up on the page more than Currier B, while B has the stronger word-to-word tie (new, from STACK.md).
+- ~~Why Currier A lines up on the page more than Currier B, while B has the stronger word-to-word tie (new, from STACK.md).~~
+  *Answered 26 December 2026:* on the stricter tests Currier A does not line up more. It has no extra near copies from
+  the lines above ([CURRIER-A.md](CURRIER-A.md)).
 - Measuring the gaps the typist was unsure of, by eye, on the photos.
 - What makes the tie so strong, and what makes the line-start habit.
-- Whether the tie is even real, or an accident of where the spaces fall (see [CROSS-MODEL.md](CROSS-MODEL.md)).
+- ~~Whether the tie is even real, or an accident of where the spaces fall (see [CROSS-MODEL.md](CROSS-MODEL.md)).~~
+  *Answered:* clear spaces are real, and the tie is stronger where words stand closer ([GAPS.md](GAPS.md)).
 - Stateful ciphers we never built as controls: Playfair, Bifid, Trifid, autokey.
+- What sets a page's spelling, beyond the part that goes with the section or place in the book.
+- Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
+- Every untested idea from the panel rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).
 
 ## Ideas from other people
 

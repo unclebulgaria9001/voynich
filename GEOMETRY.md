@@ -46,7 +46,9 @@ would give.
 **They fade with distance.** Aligned twins are most common one line up and thin out the higher you look (the left panel).
 Currier A fades the steepest (down to about a third by eight lines up; near-to-far ratio 2.3), Currier B more gently (1.6).
 A fade with distance is the fingerprint of local, eye-level reuse — and it is sharper in Currier A, which fits the stacking
-test.
+test. (*Note, 26 December 2026:* a steeper fade is not more copying. Against the strictest null Currier A's excess is the
+smaller one, 1.13 against 1.28, and [CURRIER-A.md](CURRIER-A.md) later found that Currier A has no extra near copies
+from the lines above.)
 
 **The three nulls make a ladder, and that ladder is itself the finding.** The independent-slot null (3 to 5 times) is
 inflated and should not be leaned on: it fills each slot on its own, so it mints far more distinct words than the real,
@@ -61,10 +63,12 @@ what is left over — the honest size of any real local copying — is that last
 This pulls back a little from round 4's lean toward a pure slot grammar. Two things are now clear together: the word-stock
 is extremely repetitive (the slot structure alone, with independent slots, cannot produce that much repetition), **and**
 on top of it there is a small but real, position-locked reuse — look-alike words aligned one line up more than chance,
-fading with distance, in **both** hands, a touch sharper in Currier A.
+fading with distance, in **both** hands. (This first said "a touch sharper in Currier A"; see the note above and
+[CURRIER-A.md](CURRIER-A.md).)
 
 It is modest, and it does not revive a language or a readable cipher. The best single description stays: a tight,
-self-similar word-stock with fixed slots, carrying a light layer of copying from the nearby lines above.
+self-similar word-stock with fixed slots, carrying a light layer of copying from the nearby lines above. (Later tests
+weaken the copying part: see the caveats below and [CURRIER-A.md](CURRIER-A.md).)
 
 ## Caveats
 
@@ -72,4 +76,8 @@ self-similar word-stock with fixed slots, carrying a light layer of copying from
   effect; the frequency-matched null is a fair middle reading but does not control for a page dwelling on one word.
 - "Aligned" means within two signs of straight above; a twin is the same word or one sign different.
 - The "nearest" rule is not used here — every twin in reach is counted — so the fade with distance is a fair curve.
+- A later test, [UNDER.md](UNDER.md), found that a near copy is no closer, left to right, to a source 1 to 3 lines up
+  than to one 6 to 10 lines up. This page finds that aligned look-alikes thin out with distance. The two tests count
+  different things (aligned twins against a null here; sideways closeness of one-sign-away pairs there), and they have
+  not been reconciled. Added 26 December 2026.
 - AI wrote and ran this, and no person has checked it.

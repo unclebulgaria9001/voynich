@@ -1,7 +1,8 @@
 # The line maker: the panel's making process, built and scored
 
 **Short answer: a text-maker with no message, made line by line, hits 6 of the 7 hard measures in Currier B on pages
-it never saw (version 2, lower down). Version 1 hit 4. Our best cipher hit 1.** It still misses near copies and is a
+it never saw (version 2, lower down). Version 1 hit 4. Our best cipher hit 1.** (That second half was not used for
+fitting, but it has since been used for scoring several times, so it is no longer a fresh check.) It still misses near copies and is a
 little too free in word shape, so it is not a match for the book.
 
 ## What it is
@@ -122,7 +123,8 @@ the first half and was given the second half's page shapes. Numbers: `results/li
 - A maker with no message that matches more measures does not show the book has no message. It shows these measures can
   be met without one.
 - The maker draws real words from the first half. On the second half it must do without that half's own words.
-- ## Version 3 (27 December 2026)
+
+## Version 3 (26 December 2026)
 
 Built from the faults eight AI readers found when they read real sheets beside version 2's sheets
 ([BLIND4.md](BLIND4.md)). Program: `src/line_make3.py`. Versions 1 and 2 are left as they were.
@@ -194,7 +196,7 @@ to too small, and when version 3 doubles a word it still doubles rare ones where
 (to bring back words seen once), and let reuse favour common words more strongly. The slot-order miss needs a look
 of its own: the chain that builds new words now makes them too regular.
 
-## Version 4: tried on the first half only (27 December 2026)
+## Version 4: tried on the first half only (26 December 2026)
 
 Built on the design six of seven panel models gave in round 11 ([ROUND11.md](ROUND11.md)). Program:
 `src/line_make4.py`.

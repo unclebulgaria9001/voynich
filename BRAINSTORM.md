@@ -24,7 +24,7 @@ Which models ran which round:
 
 * **Round 1 (ideas) and Round 2 (critiques), below:** the first eight — Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2, GPT-5, DeepSeek V3.1, Llama 3.3 70B.
 * **Round 3** (seeded with lit1337's Evidence Ledger, in [ROUND3.md](ROUND3.md)): the same eight.
-* **The last five** — DeepSeek R1, Grok 4.7, Mistral Large, Qwen3 235B, Gemini 3.1 Pro — join from the next round.
+* **The last five** — DeepSeek R1, Grok 4.7, Mistral Large, Qwen3 235B, Gemini 3.1 Pro — joined from round 4 ([ROUND4.md](ROUND4.md)). Rounds 3 to 11 are summed up at the end of this page.
 
 ## Round 1 — the ideas each model proposed
 
@@ -33,31 +33,31 @@ Which models ran which round:
 Five new tests, none overlapping the excluded list:
 
 **1. Long-range mutual information decay.**
-Compute mutual information between characters (and separately, word-types) at sequence distance *d*, for *d* = 1â€¦1000, and fit the curve. Natural language shows slow, power-law decay out to hundreds of symbols; Markov/local generators decay exponentially within a few symbols. A verbose cipher inherits its plaintext's slow decay even after expansion.
-- Power-law tail â†’ language, or a cipher of real language.
-- Fast exponential-only decay â†’ a local generator (nonsense), whatever its short-range stats.
+Compute mutual information between characters (and separately, word-types) at sequence distance *d*, for *d* = 1…1000, and fit the curve. Natural language shows slow, power-law decay out to hundreds of symbols; Markov/local generators decay exponentially within a few symbols. A verbose cipher inherits its plaintext's slow decay even after expansion.
+- Power-law tail → language, or a cipher of real language.
+- Fast exponential-only decay → a local generator (nonsense), whatever its short-range stats.
 
 **2. Section/topicality clustering.**
 Label each page by its illustrated section (herbal, astronomical, balneological, recipes). For each word-type, test whether its page-counts are uniform across sections or concentrated (chi-square, or a dispersion index vs a shuffled baseline).
-- Rare/mid-frequency words concentrate by section â†’ the text carries topic, so meaning (language or cipher-of-language).
-- Vocabulary spread matches a page-blind generator â†’ nonsense. Skeptic's trap: the *illustrations* could be topical while text is filler, so this only argues "meaningful" if the clustering survives removing the commonest words.
+- Rare/mid-frequency words concentrate by section → the text carries topic, so meaning (language or cipher-of-language).
+- Vocabulary spread matches a page-blind generator → nonsense. Skeptic's trap: the *illustrations* could be topical while text is filler, so this only argues "meaningful" if the clustering survives removing the commonest words.
 
 **3. Function-word presence test.**
 In any grammar a handful of words appear in almost every line regardless of topic (the, of, and). Rank words by fraction of lines they occur in, controlling for raw frequency; look for a small set with near-universal, topic-independent line coverage.
-- A clear "glue" set, flat across sections â†’ grammatical scaffolding (language, or a cipher preserving word identity).
-- No topic-independent high-coverage words â†’ nonsense, or a cipher that destroys word identity (e.g. homophonic-per-token).
+- A clear "glue" set, flat across sections → grammatical scaffolding (language, or a cipher preserving word identity).
+- No topic-independent high-coverage words → nonsense, or a cipher that destroys word identity (e.g. homophonic-per-token).
 
 **4. Heaps' law and hapax share.**
 Plot vocabulary size vs tokens on log-log, fit the growth exponent Î², and track the fraction of once-only words (hapax) as text grows.
-- Î² and hapax share in the language band (~0.4â€“0.6, hapax falling steadily) â†’ language-like lexicon.
-- Î² too high / hapax share staying near 50% deep into the text â†’ a word-manufacturing process that keeps minting near-unique forms (nonsense, or a stateful cipher with per-position variation).
+- Î² and hapax share in the language band (~0.4–0.6, hapax falling steadily) → language-like lexicon.
+- Î² too high / hapax share staying near 50% deep into the text → a word-manufacturing process that keeps minting near-unique forms (nonsense, or a stateful cipher with per-position variation).
 
 **5. Shape of the Currier A/B split.**
 Build per-page character-transition matrices; order pages by quire and measure divergence (Jensen-Shannon) between the A-heavy and B-heavy groups, and across the page sequence.
-- A smooth page-by-page gradient â†’ a generator drifting as the scribe worked (points to nonsense/procedural).
-- A discrete two-cluster split that nonetheless shares deeper invariants (same slot-template, same tie strength) â†’ two dialects/hands/keys of one real system (language or cipher), not two unrelated noise streams.
+- A smooth page-by-page gradient → a generator drifting as the scribe worked (points to nonsense/procedural).
+- A discrete two-cluster split that nonetheless shares deeper invariants (same slot-template, same tie strength) → two dialects/hands/keys of one real system (language or cipher), not two unrelated noise streams.
 
-Caveat on all five: each needs a matched control run on (a) a real language, (b) your best verbose-cipher build, and (c) your copy-and-change nonsense, scored on held-out pages â€” a Voynich number alone argues nothing without the three reference bands beside it.
+Caveat on all five: each needs a matched control run on (a) a real language, (b) your best verbose-cipher build, and (c) your copy-and-change nonsense, scored on held-out pages — a Voynich number alone argues nothing without the three reference bands beside it.
 
 ### Opus 5.5 (Anthropic)
 
@@ -125,15 +125,15 @@ Test 3 is the most general of the four. Tests 1 and 2 are the most direct way to
 
 ### Fable 5 (Anthropic)
 
-1. **Line-position grammar.** For each word type with â‰¥10 tokens, test whether it prefers line-first, line-middle, or line-last position (chi-squared against the word-shuffled-within-page null; report the fraction of vocabulary with a significant preference, permutation-corrected). A cipher of ordinary running prose should show almost nothing â€” line breaks are arbitrary, so position can't matter. A language shows weak effects; a line-by-line generation process (copying or gibberish composed line-wise) shows strong, widespread effects. Skeptic's control: run the same test on a prose text re-wrapped at Voynich line lengths.
+1. **Line-position grammar.** For each word type with ≥10 tokens, test whether it prefers line-first, line-middle, or line-last position (chi-squared against the word-shuffled-within-page null; report the fraction of vocabulary with a significant preference, permutation-corrected). A cipher of ordinary running prose should show almost nothing — line breaks are arbitrary, so position can't matter. A language shows weak effects; a line-by-line generation process (copying or gibberish composed line-wise) shows strong, widespread effects. Skeptic's control: run the same test on a prose text re-wrapped at Voynich line lengths.
 
-2. **Same-word probability by token distance.** Compute P(token i = token j) as a curve over separation |iâˆ’j| from 1 to ~5,000 tokens, normalized by the frequency-matched expectation. Language gives a smooth, slow topic decay reaching far (hundreds of tokens). Local copy-nonsense gives a sharp spike inside ~1â€“2 lines then flat. A stateless cipher of language inherits the language curve only if one plaintext word maps to few forms; a many-spelling cipher flattens it. A flat curve with a short spike argues nonsense; a long smooth tail argues real content underneath.
+2. **Same-word probability by token distance.** Compute P(token i = token j) as a curve over separation |i−j| from 1 to ~5,000 tokens, normalized by the frequency-matched expectation. Language gives a smooth, slow topic decay reaching far (hundreds of tokens). Local copy-nonsense gives a sharp spike inside ~1–2 lines then flat. A stateless cipher of language inherits the language curve only if one plaintext word maps to few forms; a many-spelling cipher flattens it. A flat curve with a short spike argues nonsense; a long smooth tail argues real content underneath.
 
-3. **Labels versus running text.** The IVTFF transliteration marks isolated labels (locus type L) next to drawings. Score label words under a character n-gram model trained only on running text, and count what fraction of label types also occur in running text, against frequency-matched controls. Labels have no line above to copy from, so if the text is self-copying nonsense they should look statistically alien (worse perplexity, fewer shared types). If labels are ordinary lexicon words, a word inventory exists independent of the copying context â€” evidence against pure copy-generation, neutral between language and cipher.
+3. **Labels versus running text.** The IVTFF transliteration marks isolated labels (locus type L) next to drawings. Score label words under a character n-gram model trained only on running text, and count what fraction of label types also occur in running text, against frequency-matched controls. Labels have no line above to copy from, so if the text is self-copying nonsense they should look statistically alien (worse perplexity, fewer shared types). If labels are ordinary lexicon words, a word inventory exists independent of the copying context — evidence against pure copy-generation, neutral between language and cipher.
 
 4. **Vertical alignment of repeats.** Find all repeated character 6+ grams; for each pair of occurrences on the same page, record horizontal offset (position in line) and vertical offset (lines apart). Test whether twins sit directly above/below each other more than a within-page shuffle predicts. Eye-guided copying from nearby lines produces vertical clustering and column alignment; no cipher and no language does. A positive result is close to a smoking gun for visual self-copying; a clean negative weakens the copy-nonsense family that currently half-survives.
 
-5. **Scribe transfer of the tie.** Using the published five-scribe folio attributions (or Currier A/B as a coarser split), fit your word-boundary tie model on one scribe's pages and test it on another's, in both directions, against within-scribe held-out fits. If the tie transfers cleanly, it is a property of the writing system (language or cipher). If each scribe has their own tie, it is a production habit â€” strong evidence for generated nonsense, since a cipher's rules don't change with the hand. Control for section (herbal vs recipes) by matching sections across scribes, or the comparison confounds topic with hand.
+5. **Scribe transfer of the tie.** Using the published five-scribe folio attributions (or Currier A/B as a coarser split), fit your word-boundary tie model on one scribe's pages and test it on another's, in both directions, against within-scribe held-out fits. If the tie transfers cleanly, it is a property of the writing system (language or cipher). If each scribe has their own tie, it is a production habit — strong evidence for generated nonsense, since a cipher's rules don't change with the hand. Control for section (herbal vs recipes) by matching sections across scribes, or the comparison confounds topic with hand.
 
 The cheapest high-value one is 4: it directly attacks the one open escape (self-copying), needs only positions already in the transliteration, and has an unambiguous null.
 
@@ -311,25 +311,25 @@ The first six critiques judged the first six idea sets; the two newest models (O
 
 ## Per-set verdicts
 
-**Set 1.** Strongest: **#5 minimal DFA** â€” directly quantifies templatic word generation against both language and surrogate controls. Weakest: **#1 word-length autocorrelation** â€” a weak discriminator; ciphers and language look alike and the effect is tiny. #3 (directionality) is good and testable. All testable.
+**Set 1.** Strongest: **#5 minimal DFA** — directly quantifies templatic word generation against both language and surrogate controls. Weakest: **#1 word-length autocorrelation** — a weak discriminator; ciphers and language look alike and the effect is tiny. #3 (directionality) is good and testable. All testable.
 
-**Set 2.** Strongest: **#4 scribe word-shape classifier** â€” cleanly separates personal idiolect (nonsense) from a shared system. Weakest: **#3 recurrence intervals** â€” just repeats the burstiness idea (Set 1 #2) and is near common knowledge. #1 (cross-word entropy) is vague: "flatten or distort" isn't a sharp prediction. #5 is concrete and clever.
+**Set 2.** Strongest: **#4 scribe word-shape classifier** — cleanly separates personal idiolect (nonsense) from a shared system. Weakest: **#3 recurrence intervals** — just repeats the burstiness idea (Set 1 #2) and is near common knowledge. #1 (cross-word entropy) is vague: "flatten or distort" isn't a sharp prediction. #5 is concrete and clever.
 
-**Set 3.** Entirely textbook â€” word-length, co-occurrence net, entropy, Markov, Zipf rank. All five repeat analyses long since run on Voynich; no controls specified. #3 entropy is the only one with residual value, and only as a control. Weakest: **#5 freq/rank** (Zipf â€” settled decades ago). Skip this set.
+**Set 3.** Entirely textbook — word-length, co-occurrence net, entropy, Markov, Zipf rank. All five repeat analyses long since run on Voynich; no controls specified. #3 entropy is the only one with residual value, and only as a control. Weakest: **#5 freq/rank** (Zipf — settled decades ago). Skip this set.
 
-**Set 4.** Strongest: **#2 section topicality clustering** â€” a real test of *meaning*, with the right caveat (drop common words). Weakest: **#4 Heaps/hapax** â€” largely done, and high hapax is already known. #1 (MI decay) and #3 (function words) are both strong. Good that it demands three reference bands.
+**Set 4.** Strongest: **#2 section topicality clustering** — a real test of *meaning*, with the right caveat (drop common words). Weakest: **#4 Heaps/hapax** — largely done, and high hapax is already known. #1 (MI decay) and #3 (function words) are both strong. Good that it demands three reference bands.
 
-**Set 5.** Strongest: **#2 line-fitting** â€” the rare test where cipher and nonsense predict *opposite* results, not just different magnitudes. #3 (sign-merging to restore repeats) smartly attacks the many-spellings-cipher escape with proper held-out fitting. Weakest: **#4 memory reach** â€” duplicates Set 4 #1 and Set 6 #2.
+**Set 5.** Strongest: **#2 line-fitting** — the rare test where cipher and nonsense predict *opposite* results, not just different magnitudes. #3 (sign-merging to restore repeats) smartly attacks the many-spellings-cipher escape with proper held-out fitting. Weakest: **#4 memory reach** — duplicates Set 4 #1 and Set 6 #2.
 
-**Set 6.** Strongest: **#4 vertical alignment of repeats** â€” near-smoking-gun for eye-guided self-copying, unambiguous null, uses positions already in the transliteration. Weakest: **#2 same-word by distance** â€” another MI/topic-decay restatement. #3 (labels vs running text) is genuinely novel: labels can't copy from a line above.
+**Set 6.** Strongest: **#4 vertical alignment of repeats** — near-smoking-gun for eye-guided self-copying, unambiguous null, uses positions already in the transliteration. Weakest: **#2 same-word by distance** — another MI/topic-decay restatement. #3 (labels vs running text) is genuinely novel: labels can't copy from a line above.
 
 ## Top 5 across all sets
 
-1. **Set 6 #4 â€” vertical alignment of repeats.** Only test that could *directly* catch visual self-copying, the escape route the others leave open. Cheap, clean null.
-2. **Set 5 #2 â€” words fitted to line space.** The single test where nonsense and fixed-content (language/cipher) predict opposite outcomes, so it actually forks the hypotheses.
-3. **Set 2 #4 â€” scribe word-shape classifier** (close kin to Set 6 #5 and Set 4 #5). Separates per-scribe habit from one shared system â€” the sharpest framing of the nonsense-vs-system split.
-4. **Set 4 #2 â€” section topicality clustering.** The best direct test of whether the text carries *meaning* at all, with the right common-word caveat.
-5. **Set 1 #5 â€” minimal DFA of the lexicon.** Quantifies templatic morphology against language and surrogate baselines â€” the strongest structural measure of "word-manufacturing."
+1. **Set 6 #4 — vertical alignment of repeats.** Only test that could *directly* catch visual self-copying, the escape route the others leave open. Cheap, clean null.
+2. **Set 5 #2 — words fitted to line space.** The single test where nonsense and fixed-content (language/cipher) predict opposite outcomes, so it actually forks the hypotheses.
+3. **Set 2 #4 — scribe word-shape classifier** (close kin to Set 6 #5 and Set 4 #5). Separates per-scribe habit from one shared system — the sharpest framing of the nonsense-vs-system split.
+4. **Set 4 #2 — section topicality clustering.** The best direct test of whether the text carries *meaning* at all, with the right common-word caveat.
+5. **Set 1 #5 — minimal DFA of the lexicon.** Quantifies templatic morphology against language and surrogate baselines — the strongest structural measure of "word-manufacturing."
 
 Note: the whole long-range-memory idea recurs in four sets (Set 4 #1, Set 5 #4, Set 6 #2); run it once, not four times. Set 3 adds nothing new.
 
@@ -393,7 +393,7 @@ Runners-up: the labels tests (Set 6 #3 and Set 7 #2), and long-range memory meas
 - **Set 1.** Strongest is #4 (line-break pair map): it targets the line-start habit and has a clean permutation null. Weakest is #1 (length autocorrelation): the effect is small and the prediction is weak. #2 (burstiness) is common knowledge, since it's the classic Montemurro/Zanette result. #3 (forward-reverse entropy gap) is vague on what a "nonsense" result would look like.
 - **Set 2.** Strongest is #2 (line-initial glyph given the previous line's last glyph): direct and testable. Weakest is #5: it is cut off mid-sentence, and a joined word having a near match proves little. #1 is vague about what counts as "cross-word entropy". #3 is common knowledge.
 - **Set 3.** Strongest is #2 (glyph network), only because it's the least standard. Weakest is #5 (glyph frequency and rank). The whole set is generic, common knowledge and vague, with no controls or nulls. #1, #3, #4 and #5 are all textbook.
-- **Set 4.** Strongest is #5 (A/B split as a smooth gradient versus two clusters), which is novel and falsifiable. Weakest is #4 (Heaps' law), which is common knowledge and already known. #1 (mutual information decay) is repeated in Sets 5â€“8. #3 (function words) is partly known.
+- **Set 4.** Strongest is #5 (A/B split as a smooth gradient versus two clusters), which is novel and falsifiable. Weakest is #4 (Heaps' law), which is common knowledge and already known. #1 (mutual information decay) is repeated in Sets 5–8. #3 (function words) is partly known.
 - **Set 5.** Strongest is #3 (hill-climb merging of signs to restore repeats), because it attacks the verbose-cipher escape route and uses a held-out split. Weakest is #4, a repeat of the mutual-information test. #2 (line-end fitting) is strong, since cipher and nonsense predict opposite things.
 - **Set 6.** Strongest is #4 (vertical alignment of repeats), a decisive test with an unambiguous null. Weakest is #5 (scribe transfer of the tie): scribe and section are confounded, and the same idea appears in Sets 2, 4, 7 and 8. #1 (line-position grammar) is partly known. #2 repeats the mutual-information test.
 - **Set 7.** Strongest is #1 (partial Mantel: topic versus page distance), which separates meaning from copying. Weakest is #4 (tie by scribe), a repeat. #3 repeats the mutual-information test but is well specified.
@@ -411,17 +411,17 @@ I'd add Set 1 #4 and Set 4 #5 as close runners-up. Skip Set 3 entirely.
 
 ### Fable 5
 
-**Set 1.** Strongest: #5 (minimal DFA of the lexicon) â€” it turns "templatic words" into one measurable number with real controls. Weakest: #1 (length autocorrelation) â€” the predicted signal is tiny and all three hypotheses can produce near-zero r1, so most outcomes decide nothing.
+**Set 1.** Strongest: #5 (minimal DFA of the lexicon) — it turns "templatic words" into one measurable number with real controls. Weakest: #1 (length autocorrelation) — the predicted signal is tiny and all three hypotheses can produce near-zero r1, so most outcomes decide nothing.
 
-**Set 2.** Strongest: #4 (scribe classifier on word shape) â€” above-chance prediction is a sharp, hard-to-explain-away signal. Weakest: #3 (recurrence intervals) â€” it's Set 1's burstiness idea restated, and Voynich burstiness is already well studied. #2 mostly re-measures the known line-start effect; #5 was cut off and its "small edit distance" criterion is weak, since in a templatic lexicon almost any string is within edit distance 1 of some word.
+**Set 2.** Strongest: #4 (scribe classifier on word shape) — above-chance prediction is a sharp, hard-to-explain-away signal. Weakest: #3 (recurrence intervals) — it's Set 1's burstiness idea restated, and Voynich burstiness is already well studied. #2 mostly re-measures the known line-start effect; #5 was cut off and its "small edit distance" criterion is weak, since in a templatic lexicon almost any string is within edit distance 1 of some word.
 
-**Set 3.** Weakest set; every item (word-length distribution, Zipf rank-frequency, entropy, Markov fit) is 50-year-old common knowledge about the manuscript, and the "outcome" lines are circular ("if it matches language, it's language"). Least-bad: #2 (co-occurrence network), the only one not fully trodden â€” but "small-world â†’ language" is false (shuffled text is small-world too). None is flagged as novel or decisive.
+**Set 3.** Weakest set; every item (word-length distribution, Zipf rank-frequency, entropy, Markov fit) is 50-year-old common knowledge about the manuscript, and the "outcome" lines are circular ("if it matches language, it's language"). Least-bad: #2 (co-occurrence network), the only one not fully trodden — but "small-world → language" is false (shuffled text is small-world too). None is flagged as novel or decisive.
 
-**Set 4.** Strongest: #3 (function-word presence) â€” simple, and its negative result cleanly splits cipher types. Weakest: #4 (Heaps'/hapax) â€” already published for the Voynich; repeats common knowledge. #1 (MI decay) is good but also exists in the literature (Montemurro & Zanette), so it's replication, not news.
+**Set 4.** Strongest: #3 (function-word presence) — simple, and its negative result cleanly splits cipher types. Weakest: #4 (Heaps'/hapax) — already published for the Voynich; repeats common knowledge. #1 (MI decay) is good but also exists in the literature (Montemurro & Zanette), so it's replication, not news.
 
-**Set 5.** Strongest: #2 (words fitted to remaining line space) â€” the only test anywhere here where nonsense and cipher predict *opposite* outcomes, and it's cheap. Weakest: #4 â€” duplicates Set 4 #1. #3 (sign-merging search) is clever but dangerous: hill-climbing on repeat count overfits; the held-out split it prescribes is mandatory, not optional.
+**Set 5.** Strongest: #2 (words fitted to remaining line space) — the only test anywhere here where nonsense and cipher predict *opposite* outcomes, and it's cheap. Weakest: #4 — duplicates Set 4 #1. #3 (sign-merging search) is clever but dangerous: hill-climbing on repeat count overfits; the held-out split it prescribes is mandatory, not optional.
 
-**Set 6.** Strongest: #4 (vertical alignment of repeats) â€” unique prediction (only eye-guided copying makes it), unambiguous null, data already in the transliteration. Weakest: #2 â€” a third copy of the recurrence-distance idea. All five are testable; this is the best set.
+**Set 6.** Strongest: #4 (vertical alignment of repeats) — unique prediction (only eye-guided copying makes it), unambiguous null, data already in the transliteration. Weakest: #2 — a third copy of the recurrence-distance idea. All five are testable; this is the best set.
 
 **Top 5 overall**
 
@@ -644,4 +644,202 @@ These ideas are chosen for their potential to provide clear, quantitative distin
 3. **Entropy Analysis of Glyph Sequences** (Set C) - As a widely understood and applicable measure, entropy analysis can provide clear insights into the structuredness of the text, helping to differentiate between language, cipher, and nonsense.
 
 These ideas are selected for their clarity, computational feasibility, and the fundamental linguistic properties they assess, making them strong candidates for testing the nature of the Voynich manuscript.
+
+---
+
+## Added 26 December 2026: rounds 3 to 11, and where every idea stands
+
+Everything above this line is rounds 1 and 2, as the models wrote it. This part was added on 26 December 2026. It is
+not raw model output: it is a short record, gathered from the round pages and the result pages, of what each later
+round asked, what we tested, what came of it, and which ideas nobody has tested yet. Nothing here is a new finding.
+
+### Rounds 3 to 11, in short
+
+Each round's page has the full question and every model's answer. This is a short record of what each round asked,
+what the panel said, what we tested and what came of it.
+
+#### Round 3: the brainstorm fed with an outside audit ([ROUND3.md](ROUND3.md))
+
+- Question: given lit1337's Evidence Ledger, what is the best next test, and does it change the self-copying
+  verdict? First eight models.
+- Panel: all eight asked for a near-copy test: is a word one sign away from a word just above, more than a shuffle
+  gives, and does that fade with distance? Self-copying was "modestly strengthened".
+- Tested: [NEARCOPY.md](NEARCOPY.md).
+- Result: the excess is small in Currier B (1.04 times a shuffle) and absent in Currier A. Almost half of all words
+  have a one-sign twin above by chance alone.
+
+#### Round 4: resolving the copying question ([ROUND4.md](ROUND4.md))
+
+- Question: what one test would settle whether local copying is real? First round on all 13 models.
+- Panel: our shuffles were too soft; score copying against a slot-grammar null, and map where a look-alike sits
+  (lines up and sideways). All 13 moved toward "meaningless but structured". Side test: 8 of 13 wanted a "visibility"
+  test (pages seen together while writing).
+- Tested: [GEOMETRY.md](GEOMETRY.md).
+- Result: look-alikes sit aligned one line up 1.13 (A) to 1.28 (B) times the strictest null, fading further up. A
+  thin layer, later put in doubt by [UNDER.md](UNDER.md) and [CURRIER-A.md](CURRIER-A.md).
+
+#### Round 5: how other scripts and ciphers were cracked ([ROUND5.md](ROUND5.md))
+
+- Question: which methods that cracked Linear B, the Rosetta Stone, the Copiale cipher, the Zodiac Z340 and others
+  could tell us something here?
+- Panel: use them as tests, not decodes. Front runners: Kober's grid aimed at the tie, and a Copiale-style solver
+  for a many-spellings cipher in Arabic or Hebrew. A narrow, pre-registered crib try on the zodiac labels. Dead end:
+  the neural cognate method.
+- Tested: [GRID.md](GRID.md) and, as the gate for any crib, [LABELREF.md](LABELREF.md).
+- Result: most of the tie is one boundary sign; the whole word adds a smaller, local part. Labels do not behave
+  like names, so the crib route was not supported.
+
+#### Round 6: the panel audits our own tests ([ROUND6.md](ROUND6.md))
+
+- Question: what should we redo, tighten and trust?
+- Panel: the grid test had a page-drift problem (7 of 13); the geometry test may carry a position bias; use a
+  second transliteration and sign grouping, confidence ranges, more shuffles, a correction for many tests; stop
+  calling the text "mechanical" or "not a language".
+- Tested: the grid re-check and robustness re-run ([GRID.md](GRID.md)).
+- Result: page drift was about a third of the raw effect; the word-level part survived and held on a second
+  transliteration and grouping. Confidence ranges and the many-tests correction are still owed for most tests.
+
+#### Round 7: the next test, with an outside audit in hand ([ROUND7.md](ROUND7.md))
+
+- Question: the highest-value next test, which "no" most needs a power check, and a one-line verdict.
+- Panel: test whether the line is the unit of the text; check our cipher "no" with a planted cipher; re-test the
+  audit's once-only paragraph openers after taking off the opening flourish.
+- Tested: [LINEBREAK.md](LINEBREAK.md), [POWER.md](POWER.md), [OPENER.md](OPENER.md).
+- Result: the word-level link stops at the line break (prose controls cross in full); the cipher search had power;
+  openers are ordinary words wearing a tall sign.
+
+#### Round 8: leads from a blind reading ([ROUND8.md](ROUND8.md))
+
+- Question: which lead from [READING.md](READING.md) to test first, what making process would give it all, and
+  what rewritten text to build.
+- Panel: 10 of 13 chose the first-line `p` swap; 12 of 13 described one making process (page settings, slot words,
+  line by line, copy nearby, dress by place last); 11 of 13 asked to undo the dressing and re-test.
+- Tested: [SWAP.md](SWAP.md), [PAGETAIL.md](PAGETAIL.md), [UNDRESS.md](UNDRESS.md); the making process was built
+  as the line maker ([LINEMAKER.md](LINEMAKER.md)).
+- Result: the swap holds in Currier A, not B; Currier B pages have spelling settings; with the dressing undone the
+  line is still a fresh start. Opus 5.5's "one long stream" prediction failed.
+
+#### Round 9: blind-reading tests ([ROUND9.md](ROUND9.md))
+
+- Question: design three blind-reading tests each and fix the weak points of the first reading.
+- Panel: 39 designs in nine kinds; swap every sign by a secret key, a qualifying round on Latin first, sealed
+  answers, several reader models.
+- Tested: the qualifying round and pick-the-next-line ([BLIND2.md](BLIND2.md)); what gives our machine text away
+  ([BLIND3.md](BLIND3.md)); later a second reading of 15 sheets ([BLIND4.md](BLIND4.md)).
+- Result: readers could not tell Latin from shuffled Latin, so the run said nothing about the lines; the sign swap
+  did not hide the manuscript from 3 of 5 models; readers spot slot-table text at once. In the second reading 4 of 8
+  picked the real text, and 18 of 22 counted claims held.
+
+#### Round 10: back to the page photographs ([ROUND10.md](ROUND10.md))
+
+- Question: which findings could be the typists' and not the book's, and how to check on the images?
+- Panel: all 13 named the page spelling settings as most at risk; count the strokes ourselves; also near copies,
+  pen refills, spaces from the ink, marks by place, the squeeze at the line end.
+- Tested: [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md).
+- Result: the `-ain` / `-aiin` and one e / two e leans are in the ink in Currier B; near copies do not sit under
+  their source; the refill test could not see refills.
+
+#### Round 11: what sets a page's spelling ([ROUND11.md](ROUND11.md))
+
+- Question: what sets a page's spelling, how can a text-maker have both heavy reuse and many once-only words, and
+  what to test next. All 13 models.
+- Panel: 12 of 13 said the state of the writing at one sitting; DeepSeek R1 said drifting source sheets. For the
+  maker: reuse by count with a discount, new words by changing one slot of an old word. "No message" shares ran from
+  30% to 90% (middle answer 75%); these are opinions.
+- Tested: where once-only words come from (in the round page), [HANDS.md](HANDS.md) (scribe and section),
+  [WIDTH.md](WIDTH.md), its follow-up on place in the line ([PLACE.md](PLACE.md)), [SHEETS.md](SHEETS.md), line maker
+  version 4 ([LINEMAKER.md](LINEMAKER.md)).
+- Result: settings go with section or place in the book more than with the scribe; long forms are not padding;
+  folded-sheet agreement is a weak lead; section cannot be told apart from place in the book; `sh` early and `t` late
+  in a line is real but was found first by Feaster in 2022; version 4 scored 5 of 7 on the first half, no better than
+  versions 2 and 3.
+
+### Ideas raised and where each stands
+
+| Idea | Raised in | Where it stands | Link |
+|---|---|---|---|
+| Stacked repeats on the page | Round 1 top pick | Tested: a modest yes, later tempered | [STACK.md](STACK.md) |
+| Near copies from the lines above, against a shuffle | Round 3 | Tested: small in B, none in A | [NEARCOPY.md](NEARCOPY.md) |
+| Where a look-alike sits, against a slot-grammar null | Round 4 | Tested: thin signal; in tension with later results | [GEOMETRY.md](GEOMETRY.md), [UNDER.md](UNDER.md), [CURRIER-A.md](CURRIER-A.md) |
+| Visibility test (pages seen together while writing) | Rounds 3 and 4 | Partly tested: same face of a sheet shows no steady difference | [SHEETS.md](SHEETS.md) |
+| Tie split by copied and fresh words | Rounds 3 and 4 | Still open | [ROUND4.md](ROUND4.md) |
+| Kober's grid aimed at the tie | Round 5 | Tested, then corrected for page drift | [GRID.md](GRID.md) |
+| Copiale-style solver, Arabic or Hebrew | Round 5 | Still open | [ROUND5.md](ROUND5.md) |
+| Zodiac labels as a crib | Round 5 | Dropped: labels do not behave like names | [LABELREF.md](LABELREF.md) |
+| Neural cognate method | Round 5 | Ruled out by the panel as a method | [ROUND5.md](ROUND5.md) |
+| Second transliteration and sign grouping | Round 6 | Done for the grid test, the opener test and the A `m` check; not for the page settings | [GRID.md](GRID.md), [OPENER.md](OPENER.md) |
+| Correction for many tests; confidence ranges | Round 6 | Still open across the project | [STATUS.md](STATUS.md) |
+| Geometry re-check with position held fixed | Round 6 | Not reported as done | [ROUND6.md](ROUND6.md) |
+| Is the line the unit (word-level link across a break) | Round 7 | Tested: it stops | [LINEBREAK.md](LINEBREAK.md) |
+| Power check with a planted cipher | Rounds 6 and 7 | Tested: the "no" has power for that family | [POWER.md](POWER.md) |
+| Opener once-only words with the flourish taken off | Round 7 | Tested: decoration, not new words | [OPENER.md](OPENER.md) |
+| Class against identity of the previous word | Round 7 | Still open | [ROUND7.md](ROUND7.md) |
+| Long-range bunching of word repeats | Round 7 (and round 1) | Still open | [ROUND7.md](ROUND7.md) |
+| First-line `p` as a swap for `t` or `k` | Round 8 | Tested: yes in A, mostly added in B | [SWAP.md](SWAP.md) |
+| One spelling setting per page | Round 8 | Tested: yes in B | [PAGETAIL.md](PAGETAIL.md) |
+| Undo the dressing and re-test | Round 8 | Tested: the line stays a fresh start | [UNDRESS.md](UNDRESS.md) |
+| The making process as a text-maker | Round 8 | Built, versions 1 to 4: best 6 of 7 | [LINEMAKER.md](LINEMAKER.md) |
+| Merge the page settings and re-test | Round 8 | Still open | [ROUND8.md](ROUND8.md) |
+| Qualifying round and pick-the-next-line | Round 9 | Tested: readers did not qualify | [BLIND2.md](BLIND2.md) |
+| Spot the fake line, find the seam, put pages in order | Round 9 | Still open | [ROUND9.md](ROUND9.md) |
+| Count the strokes from the photographs | Round 10 | Tested: the lean is in the ink (B) | [STROKES.md](STROKES.md) |
+| Do near copies sit under their source | Round 10 | Tested: no | [UNDER.md](UNDER.md) |
+| Pen refills from ink darkness | Rounds 10 and 11 | Tested: the method could not see them | [INK.md](INK.md) |
+| Spaces from the ink, then the tie again | Round 10 | Still open | [ROUND10.md](ROUND10.md) |
+| Do near-copy pairs look alike as handwriting | Round 10 | Still open | [ROUND10.md](ROUND10.md) |
+| Settings follow the scribe | STATUS, round 10 | Tested: mostly not | [HANDS.md](HANDS.md) |
+| Settings by section, and section against place in the book | Round 11 | Tested: section matters, but cannot be told apart from place | [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md) |
+| Long forms as padding (line by line, half page, right margin, line width) | Round 11 | Tested: no | [WIDTH.md](WIDTH.md) |
+| `sh` early and `t` late in a line: the checks its finder left open | Round 11 (a side result of the padding test) | Tested: survives matched words, follows the share of the line; found first by Feaster 2022 | [PLACE.md](PLACE.md) |
+| Folded-sheet agreement and gathering joins | Round 11 | Tested: weak lead; joins too few to tell | [SHEETS.md](SHEETS.md) |
+| Once-only words follow a commoner neighbour | Round 11 | Tested: relatives yes, order no | [ROUND11.md](ROUND11.md) |
+| Reuse by count with a discount (maker version 4) | Round 11 | Tested on the first half: no better | [LINEMAKER.md](LINEMAKER.md) |
+| A built word may never repeat | Round 11 (Grok 4.7) | Still open | [ROUND11.md](ROUND11.md) |
+| Does Currier A work like B | STATUS | Tested: mostly yes, three differences (no page ending setting, no extra near copies, `m` less tied to the line end) | [CURRIER-A.md](CURRIER-A.md) |
+| The text as a list | Outside question | Tested on the first half: mostly no for a sorted list, glossary or inventory with one entry a line; a list in a cipher, or with entries longer than a line, still open | [LISTS.md](LISTS.md) |
+
+### Open ideas nobody has tested
+
+Gathered from every round's proposals and from [STATUS.md](STATUS.md). None has been run.
+
+- Work out the tie separately for words that have a near twin above and words that do not, with ending class held
+  fixed (rounds 3 and 4).
+- A Copiale-style solver for a many-spellings cipher of Arabic or Hebrew, keyed on half the pages (round 5).
+- A reading-order and line-wise transposition search with the solver inside it (round 5).
+- The geometry test again with each word kept to its place in the line (round 6).
+- A correction for the number of tests across the project, confidence ranges for every main number, and a log of what
+  was planned before looking (round 6).
+- Class against identity: does a word's exact form predict the next word's start once its slot class is known
+  (round 7)?
+- Long-range bunching of mid-frequency words, against a shuffle inside each section (round 7); whether keeping only
+  the boundary-sign links recovers almost all of the text's predictability (round 7).
+- A planted check for the "not a plain language" result (STATUS.md, smaller items still owed).
+- Is the tie lopsided (easier to guess forward than backward)? Does the tie into a first-line `p` word match the tie
+  into its `t` or `k` partner? Do a page's `p` words track how common their partners are? Is the tie one table in
+  both A and B? (round 8)
+- Merge the page settings (every `-aiin` to `-ain`, and so on) and re-run the measures and the cipher search (round 8).
+- Blind tests: spot the fake line, find the seam, put pages or paragraphs back in order, sort the pages, put the line
+  breaks back, a shuffle ladder, find hidden paragraph starts, put the spaces back, and show words forwards and
+  reversed (round 9).
+- Spaces found from the ink alone, then the tie worked out again (round 10).
+- Do near-copy pairs look alike as handwriting, against the same scribe's usual likeness (round 10)?
+- Are the marks by place real shapes (gallows height, a stretched line-end `m`)? Is there a squeeze at the line end
+  in the photographs? Use the places where two transliterations disagree as the test set; check whether stroke counts
+  fall into two clean groups; a better counter for Currier A (round 10).
+- Do settings jump where the pen or ink changes (rounds 10 and 11; needs a better ink measure)?
+- Are the two stroke-count settings linked to each other and to letter width, and the other two not (round 11)?
+- Does a word early on a page predict words far down it? Do rare words follow the pictures on herbal pages? Are
+  line-first words locked to fewer forms? (round 11)
+- Does the last word of a line shape the next line's first word more than a line start from another page with the
+  same settings (round 11)?
+- How far sideways does a near copy sit from its source? Do near copies cluster inside a page more than across a page
+  break? (round 11)
+- A text-maker where a built word may never repeat (round 11).
+- Label lines against body text for letter width (round 11).
+- The page-setting test on a second transliteration (STATUS.md).
+- Does the front sign of a line-first word depend on the line above? (STATUS.md; hinted at in UNDRESS.md)
+- The other blind-reading leads: a rare form running over neighbouring lines, the same word ending lines in a row,
+  hidden paragraph starts in long bath-section paragraphs (STATUS.md).
+- A text-maker for Currier A (LINEMAKER.md, CURRIER-A.md).
+- Ciphers that carry a running state: Playfair, Bifid, Trifid, autokey (README.md).
 
