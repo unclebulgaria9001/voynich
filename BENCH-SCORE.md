@@ -46,7 +46,7 @@ One result matters more than the rest. A real message under a code book was call
 
 ## Things that make this score kinder than it should be
 
-- The runner had to build eight new scripts to get this far. The skills as first published would have done worse: their first check called shuffled-letter texts random, and their "reads back" mark let three meaningless or number texts through.
+- The runner had to build seven new scripts to get this far. The skills as first published would have done worse: their first check called shuffled-letter texts random, and their "reads back" mark let three meaningless or number texts through.
 - The word lists come from the same books the test texts were cut from (the other half of each book). A truly unknown text would not have that help.
 - Two small leaks, reported by the runner: it recognised the start of the plant catalogue (t02), and t08 was probably cut from the half its word lists use.
 - The languages were limited to five, and the runner knew that.
@@ -67,4 +67,4 @@ Either way the workflow is well short of the pass mark.
 4. Word lists that do not come from the test books.
 5. Run the test again after the fixes, on new texts, with the same pass mark.
 
-The blind run's own notes, with 28 faults tied to file and step, are in BENCH-RUN.md. How the test set was built is in BENCHMARK.md.
+The blind run's own notes, with 29 faults tied to file and step, are in BENCH-RUN.md. How the test set was built is in BENCHMARK.md.
