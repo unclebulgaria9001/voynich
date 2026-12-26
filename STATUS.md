@@ -31,20 +31,26 @@ that we now have a fairly sharp picture of how the text was put on the page.
 7. **Copying from nearby lines is small at most.** Near copies of nearby words are common, but most of that is chance
    ([NEARCOPY.md](NEARCOPY.md)); look-alikes sit aligned one line up a little more than the strictest yardstick gives
    ([GEOMETRY.md](GEOMETRY.md)). *Corrected 26 December 2026:* this item used to say "there is a thin layer of copying
-   from nearby lines". Later tests weaken that: a near copy does not sit under the word it copies
-   ([UNDER.md](UNDER.md)), Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the line maker's fit
+   from nearby lines". Later tests weaken that. Whether a near copy sits under the word it copies is unresolved: a
+   sideways test finds no sign of it ([UNDER.md](UNDER.md)), the geometry test finds look-alikes straight above 1.13 to
+   1.28 times its strictest yardstick, and the two have not been reconciled. Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the line maker's fit
    set copying from the line above to zero ([LINEMAKER.md](LINEMAKER.md)).
-8. **Picture labels do not behave like names** ([LABELREF.md](LABELREF.md)).
+8. **Picture labels do not behave like names of their picture section** (0.99 times chance, p 0.68). On their own
+   page, label words do turn up a little more than chance (1.11 times, p 0.0005), which may be the page reusing its
+   words ([LABELREF.md](LABELREF.md)).
 9. **A text-maker with no message gets further than any cipher we built**: 6 of the 7 hard measures on pages it was not
-   fitted on ([LINEMAKER.md](LINEMAKER.md)). That half has since been used for scoring several times, so it is no
-   longer a fresh check. It is still not a match.
+   fitted on ([LINEMAKER.md](LINEMAKER.md)). Reused pages, best of several versions: that half was scored three times
+   (versions 1, 2 and 3 got 4, 6 and 5 of 7), and the best is the one quoted. It is still not a match.
 10. **A cipher with many changing spellings, as we built it, does not fit**, and that "no" has teeth: the same search
    gets close to a cipher we planted ourselves ([POWER.md](POWER.md)).
-11. **The page settings mostly do not follow the scribe.** They go with the section of the book, and section cannot be
+11. **Two of the four page settings do not follow the scribe; the other two partly do** (19% and 41% of the variation
+   between scribes, against 2% and 3% for the first two). Much goes with the section of the book, and section cannot be
    told apart from place in the book ([HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)). They are not padding for a cramped
    line ([WIDTH.md](WIDTH.md)).
-12. **Currier A works mostly like Currier B**, with three clear differences: no page setting for `-ain` / `-aiin`, no
-   extra near copies, and `m` words less tied to the line end ([CURRIER-A.md](CURRIER-A.md)).
+12. **Currier A works mostly like Currier B**, with three apparent differences: no page setting for `-ain` / `-aiin`, no
+   extra near copies, and `m` words less tied to the line end ([CURRIER-A.md](CURRIER-A.md)). They come from about 140
+   comparisons with no correction for running many tests, and Currier A is mostly one section and one scribe, so some
+   of the gap may be section or scribe.
 13. **It is not a sorted list, glossary or inventory with one entry a line**, tested on the first half of the pages only
    ([LISTS.md](LISTS.md)).
 
@@ -75,11 +81,12 @@ yet backed by a test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 | With the dressing undone, does the tie cross the line break? | No. The line stays a fresh start ([UNDRESS.md](UNDRESS.md)) |
 
 - **The line maker:** the round 8 making process was built as a text-maker with no message. Version 2 hit 6 of 7 hard
-  measures on pages it was not fitted on; versions 3 and 4 did not beat it ([LINEMAKER.md](LINEMAKER.md)).
+  measures on pages it was not fitted on (reused pages, best of several versions); versions 3 and 4 did not beat it ([LINEMAKER.md](LINEMAKER.md)).
 - **Round 9:** the panel designed 39 blind-reading tests ([ROUND9.md](ROUND9.md)). In the first run the readers could not
   tell Latin from shuffled Latin, so it said nothing about the lines ([BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md)).
 - **Round 10:** back to the page photographs ([ROUND10.md](ROUND10.md)). The `-ain` / `-aiin` and one e / two e leans
-  are in the ink ([STROKES.md](STROKES.md)); near copies do not sit under their source ([UNDER.md](UNDER.md)); the
+  are in the ink ([STROKES.md](STROKES.md)); a sideways test found no sign that near copies sit under their source
+  ([UNDER.md](UNDER.md)), though this is not reconciled with [GEOMETRY.md](GEOMETRY.md) and stays unresolved; the
   pen-refill test could not see refills ([INK.md](INK.md)). In a second blind reading, 4 of 8 models picked the real
   text, and 18 of 22 counted claims held ([BLIND4.md](BLIND4.md)).
 - **Round 11:** all 13 models asked what sets a page's spelling ([ROUND11.md](ROUND11.md)). Twelve said the state of
@@ -89,11 +96,11 @@ The results of 26 December:
 
 | Test | Result |
 |---|---|
-| Do the page settings follow the scribe? | Mostly no. They go with the section of the book more than the scribe ([HANDS.md](HANDS.md)) |
+| Do the page settings follow the scribe? | Two of the four do not; the other two partly do (19% and 41%). Much goes with the section of the book, which cannot be told apart from place in the book ([HANDS.md](HANDS.md)) |
 | Are long spellings padding for a cramped line? | No. Inside a page, narrow lines do not use more long forms ([WIDTH.md](WIDTH.md)) |
 | `sh` early and `t` late in a line | Real, and found first by Feaster in 2022; it survives matched words ([PLACE.md](PLACE.md)) |
 | Section, place in the book or folded sheet? | Section and place cannot be told apart; a weak sign that the two leaves of one sheet agree ([SHEETS.md](SHEETS.md)) |
-| Does Currier A work like Currier B? | Mostly yes, with three clear differences ([CURRIER-A.md](CURRIER-A.md)) |
+| Does Currier A work like Currier B? | Mostly yes, with three apparent differences; about 140 comparisons, no correction, and Currier A is mostly one section and one scribe ([CURRIER-A.md](CURRIER-A.md)) |
 | Could it be a list? | Mostly no, for a list with one entry a line; first half of the pages only ([LISTS.md](LISTS.md)) |
 | Who has named which plant? | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data only ([PLANTS-SOURCES.md](PLANTS-SOURCES.md)) |
 | Text-maker version 4 | 5 of 7 on the first half, no better than versions 2 and 3 ([LINEMAKER.md](LINEMAKER.md)) |
@@ -134,7 +141,7 @@ Done:
   second half was not spent on it ([LINEMAKER.md](LINEMAKER.md)).
 - **Line maker version 3 is built and scored** ([LINEMAKER.md](LINEMAKER.md)): 5 of 7 hard measures on the second
   half, as guessed. It gets near copies right for the first time and fixes the rule-breaking, but now re-uses words
-  too much (too few words seen once). Version 2 still has the best score, 6 of 7.
+  too much (too few words seen once). Version 2 still has the best score, 6 of 7 (reused pages, best of several versions).
 - **Fix the line maker using the second blind reading** ([BLIND4.md](BLIND4.md)). Eight models read 15 real sheets
   beside 15 machine-made ones. They could not pick the real one (4 of 8), but 18 of their counted claims hold: the
   maker breaks rules about where signs sit, and the book re-uses words from the same line and the line above about
@@ -143,17 +150,18 @@ Done:
   settings as the finding most likely to be a typist's habit, because `-ain` against `-aiin` rests on counting short
   strokes. **For `-ain` / `-aiin` in Currier B the lean is in the ink** ([STROKES.md](STROKES.md)), and the same holds
   for one e or two. The counter passed a check on made-up cut-outs, and cramped writing does not explain the result.
-  Near copies do not sit under their source ([UNDER.md](UNDER.md)), so glancing up the page is not where they come
-  from. The pen-refill test could not see refills ([INK.md](INK.md)).
-- **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. Mostly the
-  settings do not follow the hand; a fifth to nearly a half of the variation goes with the section of the book
+  A sideways test found no sign that near copies sit under their source ([UNDER.md](UNDER.md)), but it has not been
+  reconciled with [GEOMETRY.md](GEOMETRY.md), so whether glancing up the page explains them is unresolved. The pen-refill test could not see refills ([INK.md](INK.md)).
+- **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. Two of the
+  four settings do not follow the hand, and the other two partly do (19% and 41%); a fifth to nearly a half of the variation goes with the section of the book
   ([HANDS.md](HANDS.md)), and section cannot be told apart from place in the book ([SHEETS.md](SHEETS.md)).
 - **The narrow-letter lead.** STROKES.md first reported that pages with narrower letters use more of the long forms.
   Followed up in [WIDTH.md](WIDTH.md): it holds across pages for `-aiin` only, and not at all inside a page, so long
   forms are not padding for a cramped line.
 - **Folded sheets and gathering joins** ([SHEETS.md](SHEETS.md)): a weak sign that the two leaves of one sheet agree;
   too few joins to tell.
-- **Currier A** ([CURRIER-A.md](CURRIER-A.md)): mostly the same as Currier B, with three clear differences.
+- **Currier A** ([CURRIER-A.md](CURRIER-A.md)): mostly the same as Currier B, with three apparent differences (about 140
+  comparisons, no correction; Currier A is mostly one section and one scribe).
 - **The first blind-reading tests.** The panel designed 39 of them in round 9 ([ROUND9.md](ROUND9.md)). The first run
   ([BLIND2.md](BLIND2.md)) did not pass its own check: readers could not tell Latin from shuffled Latin in short
   passages, so it says nothing yet about the manuscript's lines. It did show that readers spot our slot-table text 7
@@ -169,8 +177,8 @@ Still to do:
    ([PLANTS-AI.md](PLANTS-AI.md)), declared separately before it is run.
 3. Page favourites: real pages repeat their own favourite words more than any text-maker does
    ([LINEMAKER5.md](LINEMAKER5.md)). Test it, with the checks written down first.
-4. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (that
-   half has since been used for scoring several times, so it is no longer a fresh check); our best cipher hit 1.
+4. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (reused
+   pages, best of several versions: that half was scored three times); our best cipher hit 1.
    Version 2 misses near copies; version 3 gets them but re-uses words too much; no version yet has the book's heavy
    reuse, its many once-only words and its near copies all at once ([LINEMAKER.md](LINEMAKER.md)). Grok 4.7's
    rule that a built word may never repeat was tried in version 5 and helps only a little

@@ -53,14 +53,14 @@ book's two writing styles. "The tie" is the last sign of a word leaning on the f
 | A paragraph's first word is a once-only word, but with the tall sign taken off it is an ordinary word | Once-only 3 to 4 times chance; residue a known word at the matched rate | CONFIRMED, then NEW? for the second half | lit1337's Evidence Ledger, 2026 (the first half) | [OPENER.md](OPENER.md) |
 | In B each page leans one way on four spelling choices, and unrelated words on the page lean together | Stems move together r 0.41 to 0.65 | NEW? | Section-level differences are long known; page level not found | [PAGETAIL.md](PAGETAIL.md) |
 | That page lean is in the ink, not the typist's reading | Strokes counted from the photographs: r 0.70 against the typing | NEW | - | [STROKES.md](STROKES.md) |
-| The page settings mostly do not follow the scribe | 2% to 3% of the variation for two of the four | NEW? | - | [HANDS.md](HANDS.md) |
+| Two of the four page settings do not follow the scribe; the other two partly do. Much of the rest goes with the section of the book, which cannot be told apart from place in the book | Share of page variation between scribes: 2% and 3% for `-ain` / `-aiin` and k / t (chance about 5%); 19% for ch / sh (p 0.01) and 41% for one e / two e (p 0.0005). No correction for running many tests | NEW? | - | [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md) |
 | Long spellings are padding for a cramped line | No link line by line inside a page | RULED OUT | Padding idea: [Petersen 2020](https://voynichportal.com/2020/07/31/medieval-padding/) | [WIDTH.md](WIDTH.md) |
-| Near copies of nearby words are common, but most of that is chance; a near copy does not sit under the word it copies | B 1.04 times a shuffle; A none | CONFIRMED (near copies), NEW? (the rest) | [Timm 2014](https://arxiv.org/abs/1407.6639) | [NEARCOPY.md](NEARCOPY.md), [UNDER.md](UNDER.md) |
-| A made text with no message can meet most measures | Our line maker: 6 of 7 hard measures on the second half of the open pages, which it was not fitted on (that half has since been used for scoring several times, so it is no longer a fresh check); best cipher: 1 | CONFIRMED (the point); NEW (our maker) | [Timm and Schinner 2020](https://doi.org/10.1080/01611194.2019.1596999); [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf) | [LINEMAKER.md](LINEMAKER.md); version 5 came no closer: [LINEMAKER5.md](LINEMAKER5.md) |
+| Near copies of nearby words are common, but most of that is chance. Whether a near copy sits under the word it copies is unresolved: two tests point different ways and have not been reconciled | B 1.04 times a shuffle; A none. Look-alikes straight above, one line up: 1.13 (A) and 1.28 (B) times the strictest yardstick ([GEOMETRY.md](GEOMETRY.md)). Sideways closeness: no more for a source 1 to 3 lines up than for one 6 to 10 lines up ([UNDER.md](UNDER.md)) | CONFIRMED (near copies), OPEN (where they sit) | [Timm 2014](https://arxiv.org/abs/1407.6639) | [NEARCOPY.md](NEARCOPY.md), [GEOMETRY.md](GEOMETRY.md), [UNDER.md](UNDER.md) |
+| A made text with no message can meet most measures | Our line maker: 6 of 7 hard measures on the second half of the open pages, which it was not fitted on. Reused pages, best of several versions: that half was scored three times (versions 1, 2 and 3 got 4, 6 and 5 of 7), and the best is the one quoted here. Best cipher: 1 | CONFIRMED (the point); NEW (our maker) | [Timm and Schinner 2020](https://doi.org/10.1080/01611194.2019.1596999); [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf) | [LINEMAKER.md](LINEMAKER.md); version 5 came no closer: [LINEMAKER5.md](LINEMAKER5.md) |
 | A cipher with many spellings per letter, as we built it, does not fit, and the search had the power to find one. Other designs of this kind stay open: our workflow could not see a verbose cipher in the known-answer test | 1 of 7 on the book; 3 to 6 of 7 on ciphers we planted | RULED OUT (this family) | - | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md), [BENCH-SCORE.md](BENCH-SCORE.md) |
 | It is not a sorted list, glossary or inventory with one entry a line | Neighbouring lines share a first sign 0.07 to 0.09 (chance 0.12 to 0.14; a sorted glossary near 1.0); 46% to 56% of line-first words come back as line-first words (glossary 2%) | RULED OUT (first half of the pages only) | No earlier test of this kind found | [LISTS.md](LISTS.md) |
-| Currier A differs from B in three ways: no page ending setting, no extra near copies, `m` less tied to the line end | `m` ends its line 46% (A) against 81% (B) | NEW? | - | [CURRIER-A.md](CURRIER-A.md) |
-| Picture labels do not behave like names | A label word is in its own section's text 0.99 times as often as in a random section's | NEW? | - | [LABELREF.md](LABELREF.md) |
+| Currier A seems to differ from B in three ways: no page ending setting, no extra near copies, `m` less tied to the line end. These come from about 140 comparisons with no correction for running many tests, and Currier A is mostly one section and one scribe (71 of 84 pages herbal, 82 of 84 in one hand), so some of the gap may be section or scribe | `m` ends its line 46% (A) against 81% (B) | NEW? | - | [CURRIER-A.md](CURRIER-A.md) |
+| Picture labels do not behave like names of their picture section; on their own page, label words do turn up a little more than chance, which may be the page reusing its words | By section: 0.99 times chance (p 0.68). By page: 1.11 times chance (p 0.0005) | NEW? | - | [LABELREF.md](LABELREF.md) |
 | Who has proposed which plant for each herbal page | 916 proposals for 125 pages; unrelated sources name the same species on only 24 pages | DATA ONLY (no claim about the text, and no word given a meaning) | The 15 groups of sources listed on the page | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
 
 The rest, about 70 claims in all, are in [CLAIMS.md](CLAIMS.md).
@@ -71,15 +71,20 @@ As far as our searches went (see the limits in [CLAIMS.md](CLAIMS.md)):
 
 - The `-ain` / `-aiin` and one e / two e page leans in Currier B are in the ink: we counted strokes from Yale's
   photographs ([STROKES.md](STROKES.md)).
-- Page spelling settings move unrelated words together and mostly do not follow the scribe
-  ([PAGETAIL.md](PAGETAIL.md), [HANDS.md](HANDS.md)).
+- Page spelling settings move unrelated words together. Two of the four do not follow the scribe and the other two
+  partly do (19% and 41% of the variation); section of the book cannot be told apart from place in the book
+  ([PAGETAIL.md](PAGETAIL.md), [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)).
 - The word-level tie stops at the line break, tested against prose wrapped the same way, and undoing the marks at line
   edges does not bring it back ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)).
-- Three clear differences between Currier A and B ([CURRIER-A.md](CURRIER-A.md)); in Currier A the first-line `p` takes
+- Three apparent differences between Currier A and B, from about 140 comparisons with no correction for running many
+  tests; Currier A is mostly one section and one scribe, so some of this may be section or scribe
+  ([CURRIER-A.md](CURRIER-A.md)). In Currier A the first-line `p` takes
   the place of a `t` or `k`, in B it is added ([SWAP.md](SWAP.md)).
 - Checks on the `sh` / `t` drift that its finder left open: it survives matched words and follows the share of the line
   ([PLACE.md](PLACE.md)).
-- Near copies do not sit under their source ([UNDER.md](UNDER.md)).
+- Whether near copies sit under their source is unresolved: one test finds no extra sideways closeness
+  ([UNDER.md](UNDER.md)), another finds look-alikes straight above 1.13 to 1.28 times its strictest yardstick
+  ([GEOMETRY.md](GEOMETRY.md)), and the two have not been reconciled.
 - The lines do not behave like the entries of a sorted list, a glossary or an inventory, one entry a line. This was
   tested on the first half of the open pages only; a list hidden by a cipher, or with entries longer than a line, is
   still open ([LISTS.md](LISTS.md)).
@@ -168,7 +173,8 @@ cipher, the workflow as it stood said only "cannot tell"; a solving step written
 
 The last sign of a word leans on the first sign of the next word. This tie nearly stops at the end of each line, and in
 Currier B it is stronger than in any ordinary book we measured. A line-by-line text-maker with no message meets 6 of
-our 7 hard measures (version 2; a fifth version came no closer, [LINEMAKER5.md](LINEMAKER5.md)), but it still misses,
+our 7 hard measures (version 2, on reused pages, best of several versions; a fifth version came no closer,
+[LINEMAKER5.md](LINEMAKER5.md)), but it still misses,
 and coming close does not tell us whether the book means anything.
 
 ## What we know now, and what we do not
@@ -200,10 +206,16 @@ Looked for and not found:
   ([CIPHERS2.md](CIPHERS2.md)).
 - Text-maker version 5: no closer to the book than versions 2 to 4, first half only ([LINEMAKER5.md](LINEMAKER5.md)).
 - A sorted list, glossary or inventory with one entry a line: mostly not, first half only ([LISTS.md](LISTS.md)).
-- Picture labels that behave like names ([LABELREF.md](LABELREF.md)).
 
 Open:
 
+- Whether a near copy sits under the word it copies. Look-alikes straight above, one line up, run 1.13 (Currier A) and
+  1.28 (Currier B) times the strictest yardstick ([GEOMETRY.md](GEOMETRY.md)), but a near copy is no closer sideways to
+  a source 1 to 3 lines up than to one 6 to 10 lines up ([UNDER.md](UNDER.md)). The two tests count different things
+  and have not been reconciled.
+- Picture labels do not behave like names of their section (0.99 times chance, p 0.68), but on their own page label
+  words turn up 1.11 times as often as chance (p 0.0005), which may be the page reusing its words
+  ([LABELREF.md](LABELREF.md)).
 - Whether it carries meaning: our tests cannot yet tell a code-book message from meaningless text
   ([BENCH-SCORE.md](BENCH-SCORE.md)).
 - The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
@@ -288,8 +300,8 @@ first of those, the grid test (Kober's Linear B method aimed at the tie): most o
 but a real, smaller word-level part exists (about a quarter to a third), and it is local and resets at line ends — not the
 long-range grammar a language would show (see [GRID.md](GRID.md)). We also tried the crib route round 5 suggested, by first
 asking whether the picture labels behave like names at all: they do not. A label word turns up in its own picture-section's
-text no more than in a random section's, so labels do not name their topic; the only signal is a faint same-page reuse of
-words, which is the same local copying again — so the crib route is not supported (see [LABELREF.md](LABELREF.md)). In
+text no more than in a random section's (0.99 times chance, p 0.68), so labels do not name their topic; the only signal is
+a faint same-page reuse of words (1.11 times chance, p 0.0005), read at the time as the same local copying again — so the crib route is not supported (see [LABELREF.md](LABELREF.md)). In
 round 6 we turned the panel on our own work: it caught a page-drift confound in the grid test (now corrected — the
 word-level part is about a third smaller but still holds, and Currier A's wider-word part is only marginal), flagged the
 same check for the geometry test, and set a clear bar for the rest — repeat the main tests on a second transliteration and
@@ -303,7 +315,8 @@ once-only words — after stripping the opening flourish that may just make them
 brainstorm stays open, so new ideas from people and other agents can still come in.
 
 *Note, 26 December 2026:* the paragraph above stops at round 7 and is kept as a record. Later tests narrowed the copying
-story. Near copies do not sit under the word they copy ([UNDER.md](UNDER.md)). Currier A has no extra near copies from
+story. A later test found no sign that a near copy sits under the word it copies ([UNDER.md](UNDER.md)); it has not been
+reconciled with the geometry test, so where near copies sit is unresolved. Currier A has no extra near copies from
 the lines above, so the earlier "a touch sharper in Currier A" was withdrawn ([CURRIER-A.md](CURRIER-A.md)). Rounds 8 to
 12 are in the table above. Where things stand now is at the top of this page and under
 [What we know now, and what we do not](#what-we-know-now-and-what-we-do-not). The workflow behind all of this later
@@ -406,8 +419,8 @@ B and absent in Currier A — a weak result that tempers the stacking one. See [
 Round 4's test, with a tougher yardstick. Look-alike words sit aligned one line up a little more than chance (about 1.1 to
 1.3 times), and that excess fades as you look further up. Currier A fades more steeply, but its excess over the strictest yardstick is the smaller
 one (1.13 against 1.28 in Currier B), and a later test finds no extra near copies in Currier A
-([CURRIER-A.md](CURRIER-A.md)). A near copy also does not sit under its source ([UNDER.md](UNDER.md)).
-See [GEOMETRY.md](GEOMETRY.md).
+([CURRIER-A.md](CURRIER-A.md)). A later sideways test found no sign that a near copy sits under its source
+([UNDER.md](UNDER.md)); the two tests have not been reconciled, so this is unresolved. See [GEOMETRY.md](GEOMETRY.md).
 
 ![Aligned twins by distance, and above the vocabulary-preserving null](results/geometry.png)
 
@@ -420,8 +433,9 @@ only marginal. See [GRID.md](GRID.md).
 ![The tie split into its boundary-sign and word-level parts](results/grid.png)
 
 ### Do the labels behave like names?
-Round 5's crib gate. A label word turns up in its own picture-section's text no more than in a random section's, so labels
-do not name their topic; there is only a small same-page reuse of words (local copying). The crib route is not supported.
+Round 5's crib gate. A label word turns up in its own picture-section's text no more than in a random section's (0.99 times
+chance, p 0.68), so labels do not name their topic. By page there is a small lift (1.11 times chance, p 0.0005), read as
+the page reusing its own words. The crib route is not supported.
 See [LABELREF.md](LABELREF.md).
 
 ![Labels do not name their section; only a small same-page lift](results/labelref.png)
@@ -433,6 +447,10 @@ own code. **No person has checked the results.** It is a hobby project, and nobo
 
 The workflow behind these pages failed its own blind test on 24 texts with known answers (18 of 48 points), so its
 verdicts are not yet proven ([BENCH-SCORE.md](BENCH-SCORE.md)).
+
+We have run at least about 4,250 tests on the book; only two write-ups corrected for running many tests; the half of the
+pages kept for confirming has been used 11 times, so it is no longer fresh; and the 25 held-back leaves have never been
+opened for analysis ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
 "New" in these pages means only that we did not find it in our search. We may well have missed someone.
 
@@ -474,6 +492,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 |---|---|
 | [CLAIMS.md](CLAIMS.md) | Every key claim, our number, its status, and who found it first, with links |
 | [STATUS.md](STATUS.md) | Where we are and what is next, on one page |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 4,250, a floor), how often the confirming half of the pages was reused (11 times), the grade of every claim, and the rules from 26 December 2026 |
 | [SUMMARY.md](SUMMARY.md) | Every idea tried, and where it stands |
 | [RESULTS.md](RESULTS.md) | The answer, the tables, and what failed |
 | [BENCH-SCORE.md](BENCH-SCORE.md) | The scorecard: 10 right and 4 partly right of 24 (18 of 48 points), short of the pass mark |
@@ -509,15 +528,15 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [LINEMAKER.md](LINEMAKER.md) | The panel's making process built as a text-maker with no message, and scored on every measure |
 | [ROUND10.md](ROUND10.md) | Round 10: back to the page images. Which findings could be the typists' and not the book's, and the tests to check |
 | [STROKES.md](STROKES.md) | Counting strokes from the page photographs: the `-ain` / `-aiin` and one e / two e page leans in Currier B are in the ink, not the typist |
-| [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No: no sign of glancing up the page |
+| [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No sign of it sideways, but this has not been reconciled with GEOMETRY.md, so it is unresolved |
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
 | [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by eight models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
-| [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Mostly no; they go with the section of the book (which cannot be told apart from place in the book) more than the scribe |
+| [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Two of the four do not; the other two partly do (19% and 41% of the variation). Much goes with the section of the book, which cannot be told apart from place in the book |
 | [ROUND11.md](ROUND11.md) | Round 11 (all 13 models): what sets a page's spelling, a shared design for the next text-maker, and a test of where once-only words come from |
 | [WIDTH.md](WIDTH.md) | Are long spellings padding for cramped writing? No: inside a page narrow lines do not use more long forms; `sh` sits early in a line and `t` late |
 | [PLACE.md](PLACE.md) | `sh` early and `t` late in a line: first reported by Feaster in 2022; it survives matched words, holds in every section, and none of our text-makers has it |
 | [SHEETS.md](SHEETS.md) | Section, place in the book or folded sheet? Section and place cannot be told apart; a weak sign that the two leaves of one sheet agree |
-| [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end |
+| [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three apparent differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end (about 140 comparisons, no correction; Currier A is mostly one section and one scribe) |
 | [LISTS.md](LISTS.md) | Could it be a list, a dictionary or an inventory? Mostly no: lines are not sorted, line-first words are not unique, and there is no marker word |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 plant pages; unrelated sources agree on the species for only 24 pages. Data gathering only |
 | [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today. Not yet proven: see BENCH-SCORE.md and COPIALE.md |

@@ -33,7 +33,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
 | Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
 | A code with many, changing spellings per letter | Built our own, 3,200 settings; then planted ciphers of the same family to check the search could find one | Dead as we built it (this family), and the search had the power to find one. Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md) |
-| Line-by-line making with no message (the "line maker") | Page settings, sign-chain words, a tie that restarts each line, copying from above, marks by place | Closest so far: 6 of 7 hard measures on pages it was not fitted on (version 2; that half has since been used for scoring several times, so it is no longer a fresh check); still misses near copies and is too free in word shape. Version 3 gets near copies but re-uses words too much (5 of 7); version 4 was no better on the first half (5 of 7) | [LINEMAKER.md](LINEMAKER.md) |
+| Line-by-line making with no message (the "line maker") | Page settings, sign-chain words, a tie that restarts each line, copying from above, marks by place | Closest so far: 6 of 7 hard measures on pages it was not fitted on (version 2; reused pages, best of several versions: that half was scored three times, and versions 1 to 3 got 4, 6 and 5 of 7); still misses near copies and is too free in word shape. Version 3 gets near copies but re-uses words too much (5 of 7); version 4 was no better on the first half (5 of 7) | [LINEMAKER.md](LINEMAKER.md) |
 | A sorted list, a glossary or an inventory, one entry a line | Line starts, repeated headwords, marker words, and list texts we built, on the first half of the pages | Mostly ruled out, first half of the pages only. A list hidden by a cipher, or with entries longer than a line, is open | [LISTS.md](LISTS.md) |
 | Ciphers with a memory or that mix letters in pairs (autokey, running key, Alberti disk, Playfair, Bifid, Trifid, nomenclator), 26 December 2026 | Built 306 cipher texts and scored them on the ten measures and three direct tests | None fits; ruled out as built, first half only | [CIPHERS2.md](CIPHERS2.md) |
 | Each Voynich word stands for one dictionary word, 26 December 2026 | 14 counts that a one-to-one word code cannot change, against five real texts; merging words into families | Mostly cannot tell; Currier B repeats words in a row more than chance, which real prose does not. First half only | [WORDCODE.md](WORDCODE.md) |
@@ -63,13 +63,13 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | p and f on a paragraph's first line | About 14 times the usual rate; a swap for t or k in Currier A, mostly an added sign in Currier B | [SWAP.md](SWAP.md) |
 | A page picks its spelling | In Currier B a page leans to `-ain` or `-aiin`, one e or two, k or t, ch or sh, across unrelated words; barely in Currier A | [PAGETAIL.md](PAGETAIL.md) |
 | The page lean is in the ink | Strokes counted from the photographs agree with the typing for `-ain` / `-aiin` and one e / two e in Currier B | [STROKES.md](STROKES.md) |
-| The page settings and the scribe | Mostly not the scribe; they go with the section of the book more | [HANDS.md](HANDS.md) |
+| The page settings and the scribe | Two of the four settings do not follow the scribe; the other two partly do (19% and 41% of the variation). Much goes with the section of the book, which cannot be told apart from place in the book | [HANDS.md](HANDS.md) |
 | Section, place in the book, folded sheet | Section and place in the book cannot be told apart; a weak sign that the two leaves of one folded sheet agree; gathering joins too few to tell | [SHEETS.md](SHEETS.md) |
 | Long spellings as padding for a cramped line | No: inside a page, narrow lines do not use more long forms. Across pages, narrow letters go with more `-aiin` only | [WIDTH.md](WIDTH.md) |
 | `sh` early and `t` late in a line | Real, found first by Feaster in 2022; survives matched words, holds in every section; none of our text-makers has it | [PLACE.md](PLACE.md) |
-| Does a near copy sit under its source? | No: no sign of glancing up the page | [UNDER.md](UNDER.md) |
+| Does a near copy sit under its source? | Unresolved. No extra sideways closeness for a near source, but look-alikes straight above run 1.13 to 1.28 times the strictest yardstick; the two tests have not been reconciled | [UNDER.md](UNDER.md), [GEOMETRY.md](GEOMETRY.md) |
 | Pen refills from ink darkness | The test could not see them | [INK.md](INK.md) |
-| Currier A against Currier B | Mostly the same line habits; three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, `m` words less tied to the line end | [CURRIER-A.md](CURRIER-A.md) |
+| Currier A against Currier B | Mostly the same line habits; three apparent differences: no page setting for `-ain` / `-aiin`, no extra near copies, `m` words less tied to the line end. About 140 comparisons with no correction, and Currier A is mostly one section and one scribe | [CURRIER-A.md](CURRIER-A.md) |
 
 ## Blind readings by AI models
 
@@ -102,11 +102,12 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
   excess fades with distance — at the time read as a light layer of copying from nearby lines, in both hands, on
   top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md). (*Corrected 26 December 2026:* this used to add
   "a touch sharper in Currier A". Currier A has no extra near copies from the lines above ([CURRIER-A.md](CURRIER-A.md)),
-  and a near copy does not sit under its source ([UNDER.md](UNDER.md)).) The grid test (Kober's Linear B method aimed at the
+  and whether a near copy sits under its source is unresolved: [UNDER.md](UNDER.md) finds no sign of it sideways, and
+  the two tests have not been reconciled.) The grid test (Kober's Linear B method aimed at the
   tie) then found that most of the tie is a single-sign boundary rule, with a real but smaller word-level part that is local
   and resets at line ends — not long-range grammar; see [GRID.md](GRID.md). And the label-reference test checked the crib
-  route: the picture labels do not behave like names (a label word is in its own section's text no more than chance), so a
-  crib is not supported; see [LABELREF.md](LABELREF.md). In round 6 the panel audited all of this and caught a page-drift
+  route: the picture labels do not behave like names of their section (0.99 times chance, p 0.68), though label words turn up
+  on their own page a little more than chance (1.11 times, p 0.0005), so a crib is not supported; see [LABELREF.md](LABELREF.md). In round 6 the panel audited all of this and caught a page-drift
 confound in the grid test — corrected: the word-level part is about a third smaller but holds, and Currier A's wider-word
 part is only marginal; see [ROUND6.md](ROUND6.md). In round 7 the panel brainstormed the next test from that corrected
 analysis and a large independent audit, and converged on testing whether the line is the unit of the text; see
