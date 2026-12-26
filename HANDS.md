@@ -131,6 +131,15 @@ page equally, so they differ a little from the hand table above, which weights p
   "between sections".
 - One transliteration. Many tests have been run in this project and no correction for that is made here.
 
+## A later check (26 December 2026)
+
+[SHEETS.md](SHEETS.md) redid the same-leaf comparison with the "text only" pages and fold-out panels left out. With
+section taken out it gets a stronger link for `-ain` / `-aiin` than this page did (r 0.62 against 0.24); the other
+three are about the same. So the same-leaf link beyond section may be real for `-ain` / `-aiin` as well as `ch` /
+`sh`. Which pages cause the difference has not been tracked down. It also found that section and place in the book
+cannot be told apart in Currier B, so "goes with the section" on this page could as well read "goes with where the
+page is in the book".
+
 ## Sources and credit
 
 - **Hand of each page:** the five-scribe study by Lisa Fagin Davis, "How Many Glyphs and How Many Scribes? Digital
