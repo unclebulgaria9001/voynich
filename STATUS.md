@@ -94,6 +94,7 @@ The results of 26 December:
 | Ciphers with a memory, and ciphers that mix letters in pairs (26 December 2026) | None looks like the book; first half only ([CIPHERS2.md](CIPHERS2.md)) |
 | One Voynich word for one dictionary word? (26 December 2026) | Mostly cannot tell; Currier B repeats words in a row more than chance, real prose does not; first half only ([WORDCODE.md](WORDCODE.md)) |
 | A count of 28, 29 or 30 days on the zodiac and bathing pages? (26 December 2026) | No rhythm found above chance; the bathing tests were weak, and six zodiac pages are held back ([CYCLES.md](CYCLES.md)) |
+| Does a bathing-page word come back every second line? (26 December 2026) | One word, `qokedy`, comes back two lines down, not one or three. An unexplained pattern, not a lead: the middle-of-the-line check failed on the exploring half (0.14, needed under 0.01) ([ALTLINES.md](ALTLINES.md)) |
 
 ## How the panel's predictions did
 

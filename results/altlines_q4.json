@@ -1,0 +1,133 @@
+{
+ "band cut points (words per line)": [
+  8.0,
+  10.0
+ ],
+ "descriptive by band": {
+  "band 0": {
+   "lines": 61,
+   "word rate": 0.082,
+   "pairs both in band": 23,
+   "P(word at i+2 | at i)": 0.0,
+   "P(word at i+2 | not at i)": 0.1
+  },
+  "band 1": {
+   "lines": 97,
+   "word rate": 0.134,
+   "pairs both in band": 31,
+   "P(word at i+2 | at i)": 0.25,
+   "P(word at i+2 | not at i)": 0.074
+  },
+  "band 2": {
+   "lines": 84,
+   "word rate": 0.143,
+   "pairs both in band": 30,
+   "P(word at i+2 | at i)": 0.4,
+   "P(word at i+2 | not at i)": 0.16
+  }
+ },
+ "strata": 44,
+ "lines in strata of size 1 (cannot move)": 12,
+ "rows": [
+  {
+   "group": "bathing explore",
+   "feature": "words per line",
+   "stat": "M1",
+   "observed": 0.62974,
+   "shuffle_mean": 0.00227,
+   "z": 7.627,
+   "p": 2.4018980279398032e-14,
+   "p_empirical": 9.999000099990002e-05
+  },
+  {
+   "group": "bathing explore",
+   "feature": "words per line",
+   "stat": "M2",
+   "observed": 0.6012,
+   "shuffle_mean": 0.00136,
+   "z": 6.618,
+   "p": 1.8158118344931438e-11,
+   "p_empirical": 9.999000099990002e-05
+  },
+  {
+   "group": "bathing explore",
+   "feature": "words per line",
+   "stat": "M3",
+   "observed": 0.48397,
+   "shuffle_mean": 0.00347,
+   "z": 4.689,
+   "p": 2.747755506279383e-06,
+   "p_empirical": 9.999000099990002e-05
+  },
+  {
+   "group": "bathing explore",
+   "feature": "words per line",
+   "stat": "C",
+   "observed": 0.04435,
+   "shuffle_mean": -0.00151,
+   "z": 0.402,
+   "p": 0.33526647335266474,
+   "p_empirical": 0.33526647335266474
+  },
+  {
+   "group": "bathing explore",
+   "feature": "signs per line",
+   "stat": "M1",
+   "observed": 0.7381,
+   "shuffle_mean": 0.06035,
+   "z": 8.766,
+   "p": 1.8578964795260825e-18,
+   "p_empirical": 9.999000099990002e-05
+  },
+  {
+   "group": "bathing explore",
+   "feature": "signs per line",
+   "stat": "M2",
+   "observed": 0.66014,
+   "shuffle_mean": 0.06255,
+   "z": 6.857,
+   "p": 3.5050867047521365e-12,
+   "p_empirical": 9.999000099990002e-05
+  },
+  {
+   "group": "bathing explore",
+   "feature": "signs per line",
+   "stat": "M3",
+   "observed": 0.56922,
+   "shuffle_mean": 0.06803,
+   "z": 5.047,
+   "p": 4.4899167509736653e-07,
+   "p_empirical": 9.999000099990002e-05
+  },
+  {
+   "group": "bathing explore",
+   "feature": "signs per line",
+   "stat": "C",
+   "observed": 0.00648,
+   "shuffle_mean": -0.00164,
+   "z": 0.074,
+   "p": 0.45095490450954906,
+   "p_empirical": 0.45095490450954906
+  },
+  {
+   "group": "bathing explore, matched null (page x length band x place in paragraph)",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.20291,
+   "shuffle_mean": -0.0109,
+   "z": 2.933,
+   "p": 0.005599440055994401,
+   "p_empirical": 0.005599440055994401
+  },
+  {
+   "group": "bathing explore, matched null (page x length band x place in paragraph)",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": 0.22379,
+   "shuffle_mean": -0.00606,
+   "z": 2.469,
+   "p": 0.010998900109989001,
+   "p_empirical": 0.010998900109989001
+  }
+ ]
+}

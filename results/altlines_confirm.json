@@ -1,0 +1,109 @@
+{
+ "pages": [
+  "f76v",
+  "f77r",
+  "f77v",
+  "f78r",
+  "f78v",
+  "f81r",
+  "f81v",
+  "f84r",
+  "f84v"
+ ],
+ "lines": 334,
+ "paragraphs": 30,
+ "lines with qokedy": 80,
+ "band cut points (from explore)": [
+  8.0,
+  10.0
+ ],
+ "family": [
+  {
+   "test": "1 qokedy M2, page shuffle",
+   "observed": 0.24249,
+   "shuffle_mean": 0.02715,
+   "z": 3.673,
+   "p": 0.00039996000399960006,
+   "p_empirical": 0.00039996000399960006,
+   "holm_confirm": 0.0008999100089991002,
+   "same sign as first find": true
+  },
+  {
+   "test": "2 qokedy M2, matched null",
+   "observed": 0.24249,
+   "shuffle_mean": 0.01971,
+   "z": 3.85,
+   "p": 0.00029997000299970003,
+   "p_empirical": 0.00029997000299970003,
+   "holm_confirm": 0.0008999100089991002,
+   "same sign as first find": true
+  },
+  {
+   "test": "3 qokedy C, page shuffle",
+   "observed": 0.2501,
+   "shuffle_mean": 0.00063,
+   "z": 3.403,
+   "p": 0.0007999200079992001,
+   "p_empirical": 0.0007999200079992001,
+   "holm_confirm": 0.0008999100089991002,
+   "same sign as first find": true
+  }
+ ],
+ "confirm pass (plan rule)": true,
+ "descriptive (amendment 1)": {
+  "M1": {
+   "observed": 0.00417,
+   "shuffle_mean": 0.0256,
+   "z": -0.38,
+   "p": 0.7247275272472753,
+   "p_empirical": 0.7247275272472753
+  },
+  "M3": {
+   "observed": -0.01939,
+   "shuffle_mean": 0.02744,
+   "z": -0.75,
+   "p": 0.4811518848115188,
+   "p_empirical": 0.4811518848115188
+  },
+  "interior only": {
+   "M2": {
+    "observed": 0.20063,
+    "shuffle_mean": 0.02737,
+    "z": 2.95,
+    "p": 0.0027997200279972004,
+    "p_empirical": 0.0027997200279972004
+   },
+   "C": {
+    "observed": 0.19762,
+    "shuffle_mean": 0.00014,
+    "z": 2.678,
+    "p": 0.006999300069993001,
+    "p_empirical": 0.006999300069993001
+   }
+  },
+  "conditional rates": {
+   "gap 1": {
+    "pairs": 304,
+    "P(word at i+k | word at i)": 0.237,
+    "P(word at i+k | not at i)": 0.232
+   },
+   "gap 2": {
+    "pairs": 274,
+    "P(word at i+k | word at i)": 0.394,
+    "P(word at i+k | not at i)": 0.163
+   },
+   "gap 3": {
+    "pairs": 246,
+    "P(word at i+k | word at i)": 0.209,
+    "P(word at i+k | not at i)": 0.223
+   },
+   "gap 4": {
+    "pairs": 220,
+    "P(word at i+k | word at i)": 0.381,
+    "P(word at i+k | not at i)": 0.146
+   }
+  },
+  "lines with qokedy as interior word": 72
+ },
+ "note": "The first find (cycles test D) used these pages too, so this half is not fully fresh."
+}

@@ -1,0 +1,284 @@
+{
+ "pages": [
+  "f75r",
+  "f75v",
+  "f76v",
+  "f77r",
+  "f77v",
+  "f78r",
+  "f78v",
+  "f79r",
+  "f79v",
+  "f81r",
+  "f81v",
+  "f82r",
+  "f82v",
+  "f84r",
+  "f84v"
+ ],
+ "lines": 576,
+ "top 5 words": [
+  [
+   "ol",
+   179
+  ],
+  [
+   "shedy",
+   168
+  ],
+  [
+   "chedy",
+   143
+  ],
+  [
+   "qokedy",
+   137
+  ],
+  [
+   "qokeedy",
+   121
+  ]
+ ],
+ "words": [
+  {
+   "rank": 1,
+   "word": "ol",
+   "tokens": 179,
+   "lines with it": 144,
+   "gap 1": {
+    "pairs": 573,
+    "observed": 0.18674,
+    "shuffle mean": 0.06413,
+    "z": 3.138,
+    "p (shuffles reaching it)": 0.0006999300069993001
+   },
+   "gap 2": {
+    "pairs": 570,
+    "observed": 0.10643,
+    "shuffle mean": 0.06358,
+    "z": 1.067,
+    "p (shuffles reaching it)": 0.1494850514948505
+   },
+   "gap 3": {
+    "pairs": 567,
+    "observed": 0.08172,
+    "shuffle mean": 0.06204,
+    "z": 0.497,
+    "p (shuffles reaching it)": 0.31426857314268575
+   },
+   "gap 4": {
+    "pairs": 564,
+    "observed": 0.03783,
+    "shuffle mean": 0.06191,
+    "z": -0.598,
+    "p (shuffles reaching it)": 0.7329267073292671
+   },
+   "gap 5": {
+    "pairs": 561,
+    "observed": 0.0814,
+    "shuffle mean": 0.05977,
+    "z": 0.534,
+    "p (shuffles reaching it)": 0.3097690230976902
+   },
+   "gap 6": {
+    "pairs": 558,
+    "observed": -0.01075,
+    "shuffle mean": 0.06015,
+    "z": -1.726,
+    "p (shuffles reaching it)": 0.9623037696230377
+   }
+  },
+  {
+   "rank": 2,
+   "word": "shedy",
+   "tokens": 168,
+   "lines with it": 147,
+   "gap 1": {
+    "pairs": 573,
+    "observed": 0.07161,
+    "shuffle mean": 0.02601,
+    "z": 1.135,
+    "p (shuffles reaching it)": 0.1316868313168683
+   },
+   "gap 2": {
+    "pairs": 570,
+    "observed": 0.04485,
+    "shuffle mean": 0.02498,
+    "z": 0.493,
+    "p (shuffles reaching it)": 0.31986801319868013
+   },
+   "gap 3": {
+    "pairs": 567,
+    "observed": 0.03873,
+    "shuffle mean": 0.02521,
+    "z": 0.331,
+    "p (shuffles reaching it)": 0.38296170382961703
+   },
+   "gap 4": {
+    "pairs": 564,
+    "observed": 0.0395,
+    "shuffle mean": 0.02319,
+    "z": 0.398,
+    "p (shuffles reaching it)": 0.3477652234776522
+   },
+   "gap 5": {
+    "pairs": 561,
+    "observed": 0.08716,
+    "shuffle mean": 0.02242,
+    "z": 1.588,
+    "p (shuffles reaching it)": 0.061493850614938506
+   },
+   "gap 6": {
+    "pairs": 558,
+    "observed": 0.05048,
+    "shuffle mean": 0.02231,
+    "z": 0.684,
+    "p (shuffles reaching it)": 0.2460753924607539
+   }
+  },
+  {
+   "rank": 3,
+   "word": "chedy",
+   "tokens": 143,
+   "lines with it": 123,
+   "gap 1": {
+    "pairs": 573,
+    "observed": 0.096,
+    "shuffle mean": 0.00194,
+    "z": 2.321,
+    "p (shuffles reaching it)": 0.0122987701229877
+   },
+   "gap 2": {
+    "pairs": 570,
+    "observed": 0.03686,
+    "shuffle mean": 0.0022,
+    "z": 0.846,
+    "p (shuffles reaching it)": 0.20457954204579543
+   },
+   "gap 3": {
+    "pairs": 567,
+    "observed": 0.08211,
+    "shuffle mean": 0.00204,
+    "z": 1.953,
+    "p (shuffles reaching it)": 0.0273972602739726
+   },
+   "gap 4": {
+    "pairs": 564,
+    "observed": -0.03503,
+    "shuffle mean": 0.00178,
+    "z": -0.897,
+    "p (shuffles reaching it)": 0.8189181081891811
+   },
+   "gap 5": {
+    "pairs": 561,
+    "observed": -0.10035,
+    "shuffle mean": 0.00119,
+    "z": -2.45,
+    "p (shuffles reaching it)": 0.9949005099490051
+   },
+   "gap 6": {
+    "pairs": 558,
+    "observed": -0.05967,
+    "shuffle mean": 0.00047,
+    "z": -1.445,
+    "p (shuffles reaching it)": 0.9296070392960704
+   }
+  },
+  {
+   "rank": 4,
+   "word": "qokedy",
+   "tokens": 137,
+   "lines with it": 110,
+   "gap 1": {
+    "pairs": 573,
+    "observed": 0.02343,
+    "shuffle mean": 0.03723,
+    "z": -0.334,
+    "p (shuffles reaching it)": 0.649035096490351
+   },
+   "gap 2": {
+    "pairs": 570,
+    "observed": 0.21535,
+    "shuffle mean": 0.03605,
+    "z": 4.329,
+    "p (shuffles reaching it)": 9.999000099990002e-05
+   },
+   "gap 3": {
+    "pairs": 567,
+    "observed": -0.0223,
+    "shuffle mean": 0.03492,
+    "z": -1.376,
+    "p (shuffles reaching it)": 0.9235076492350764
+   },
+   "gap 4": {
+    "pairs": 564,
+    "observed": 0.14847,
+    "shuffle mean": 0.03451,
+    "z": 2.758,
+    "p (shuffles reaching it)": 0.003999600039996
+   },
+   "gap 5": {
+    "pairs": 561,
+    "observed": -0.00199,
+    "shuffle mean": 0.03389,
+    "z": -0.865,
+    "p (shuffles reaching it)": 0.8053194680531947
+   },
+   "gap 6": {
+    "pairs": 558,
+    "observed": 0.13814,
+    "shuffle mean": 0.03229,
+    "z": 2.532,
+    "p (shuffles reaching it)": 0.005699430056994301
+   }
+  },
+  {
+   "rank": 5,
+   "word": "qokeedy",
+   "tokens": 121,
+   "lines with it": 101,
+   "gap 1": {
+    "pairs": 573,
+    "observed": 0.12308,
+    "shuffle mean": 0.06705,
+    "z": 1.332,
+    "p (shuffles reaching it)": 0.10588941105889411
+   },
+   "gap 2": {
+    "pairs": 570,
+    "observed": 0.14687,
+    "shuffle mean": 0.06541,
+    "z": 1.934,
+    "p (shuffles reaching it)": 0.030996900309969003
+   },
+   "gap 3": {
+    "pairs": 567,
+    "observed": 0.11635,
+    "shuffle mean": 0.0643,
+    "z": 1.209,
+    "p (shuffles reaching it)": 0.11858814118588142
+   },
+   "gap 4": {
+    "pairs": 564,
+    "observed": 0.07109,
+    "shuffle mean": 0.06117,
+    "z": 0.232,
+    "p (shuffles reaching it)": 0.40685931406859316
+   },
+   "gap 5": {
+    "pairs": 561,
+    "observed": 0.03551,
+    "shuffle mean": 0.05927,
+    "z": -0.552,
+    "p (shuffles reaching it)": 0.7158284171582842
+   },
+   "gap 6": {
+    "pairs": 558,
+    "observed": 0.13588,
+    "shuffle mean": 0.05773,
+    "z": 1.828,
+    "p (shuffles reaching it)": 0.03849615038496151
+   }
+  }
+ ]
+}

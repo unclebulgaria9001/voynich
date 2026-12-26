@@ -69,7 +69,7 @@ same thing does not show in the plant pages or the recipe pages.
 
 The four results that did pass correction are not about cycles. Three say that lines next to each other in the
 bathing text, 2 to 4 lines apart, have similar lengths. One says that one of the common words tends to come back
-every second line (also at 4, 6 and 8 lines, though only gap 2 passed). Neither has a peak at 28 to 30. The
+every second line ([ALTLINES.md](ALTLINES.md) follows this up) (also at 4, 6 and 8 lines, though only gap 2 passed). Neither has a peak at 28 to 30. The
 second one is odd and was not checked further.
 
 ## Could the tests have found a cycle?

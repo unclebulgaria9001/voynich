@@ -1,0 +1,66 @@
+{
+ "tokens": 43,
+ "line-first": 4,
+ "line-last": 1,
+ "expected first (uniform)": 5.044877344877344,
+ "relative place histogram (5 bins, 0 = start)": [
+  10,
+  13,
+  13,
+  4,
+  3
+ ],
+ "mean relative place": 0.38698026779422123,
+ "rows": [
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "share line-first vs uniform place",
+   "observed": 0.09302325581395349,
+   "shuffle_mean": 0.11685813953488372,
+   "p": 0.7619238076192381
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "share line-last vs uniform place",
+   "observed": 0.023255813953488372,
+   "shuffle_mean": 0.11827441860465115,
+   "p": 0.9954004599540046
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy interior only",
+   "stat": "M2",
+   "observed": 0.09001,
+   "shuffle_mean": -0.00352,
+   "z": 1.219,
+   "p": 0.13788621137886212,
+   "p_empirical": 0.13788621137886212,
+   "lines": 26
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy interior only",
+   "stat": "C",
+   "observed": 0.15278,
+   "shuffle_mean": -0.00013,
+   "z": 1.587,
+   "p": 0.0674932506749325,
+   "p_empirical": 0.0674932506749325,
+   "lines": 26
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy first only",
+   "stat": "M2",
+   "skipped": "only 4 lines"
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy last only",
+   "stat": "M2",
+   "skipped": "only 1 lines"
+  }
+ ]
+}

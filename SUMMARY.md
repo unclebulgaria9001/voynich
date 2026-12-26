@@ -84,6 +84,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Petals and leaves can be counted | A ten-page trial says yes for leaves | [counts/](counts/README.md) |
 | Who has named which plant | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data gathering only | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
 | The zodiac and bathing pages keep a count of 28, 29 or 30 days, 26 December 2026 | Rhythm scans of labels and lines, against shuffles, with made-up patterns planted first to check the tests | Nothing found. The zodiac tests could see a strong pattern; the bathing tests were weak (they missed a pattern planted at half strength); six zodiac pages are held back | [CYCLES.md](CYCLES.md) |
+| A bathing-page word comes back every second line, 26 December 2026 | Line-to-line shuffles on half the bathing pages, then one confirming run on the other half, with made-up patterns planted first | One word, `qokedy`, comes back two lines down, not one or three. Unexplained, but not a lead: the middle-of-the-line check failed on the exploring half, and real texts give single words like this now and then | [ALTLINES.md](ALTLINES.md) |
 
 ## Still open
 

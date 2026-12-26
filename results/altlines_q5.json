@@ -1,0 +1,1302 @@
+{
+ "groups": {
+  "herbal": {
+   "lines": 600,
+   "lines with qokedy": 10
+  },
+  "stars (recipes)": {
+   "lines": 474,
+   "lines with qokedy": 33
+  },
+  "other sections": {
+   "lines": 353,
+   "lines with qokedy": 8
+  },
+  "Currier A": {
+   "lines": 633,
+   "lines with qokedy": 1
+  },
+  "Currier B outside bathing": {
+   "lines": 770,
+   "lines with qokedy": 50
+  },
+  "Currier B hand 2 outside bathing": {
+   "lines": 230,
+   "lines with qokedy": 8
+  },
+  "Currier B hand 3 outside bathing": {
+   "lines": 455,
+   "lines with qokedy": 34
+  },
+  "Currier B hand 4 outside bathing": {
+   "lines": 11,
+   "lines with qokedy": 1
+  },
+  "Currier B hand 5 outside bathing": {
+   "lines": 74,
+   "lines with qokedy": 7
+  }
+ },
+ "rows": [
+  {
+   "group": "stars (recipes)",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.09423,
+   "shuffle_mean": 0.04994,
+   "z": 0.643,
+   "p": 0.2776722327767223,
+   "p_empirical": 0.2776722327767223
+  },
+  {
+   "group": "stars (recipes)",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": -0.0206,
+   "shuffle_mean": 0.00021,
+   "z": -0.246,
+   "p": 0.5769423057694231,
+   "p_empirical": 0.5769423057694231
+  },
+  {
+   "group": "Currier B outside bathing",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.08019,
+   "shuffle_mean": 0.06265,
+   "z": 0.328,
+   "p": 0.37396260373962603,
+   "p_empirical": 0.37396260373962603
+  },
+  {
+   "group": "Currier B outside bathing",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": -0.02451,
+   "shuffle_mean": 0.00134,
+   "z": -0.387,
+   "p": 0.6328367163283671,
+   "p_empirical": 0.6328367163283671
+  },
+  {
+   "group": "Currier B hand 3 outside bathing",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.0857,
+   "shuffle_mean": 0.04061,
+   "z": 0.623,
+   "p": 0.2832716728327167,
+   "p_empirical": 0.2832716728327167
+  },
+  {
+   "group": "Currier B hand 3 outside bathing",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": -0.02549,
+   "shuffle_mean": 0.00044,
+   "z": -0.288,
+   "p": 0.5922407759224078,
+   "p_empirical": 0.5922407759224078
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "daiin",
+   "stat": "M2",
+   "observed": 0.10547,
+   "shuffle_mean": 0.10569,
+   "z": -0.005,
+   "p": 0.519240379810095,
+   "p_empirical": 0.519240379810095
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "daiin",
+   "stat": "C",
+   "observed": 0.03005,
+   "shuffle_mean": 0.00012,
+   "z": 0.554,
+   "p": 0.2913543228385807,
+   "p_empirical": 0.2913543228385807
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chol",
+   "stat": "M2",
+   "observed": 0.06195,
+   "shuffle_mean": 0.00417,
+   "z": 1.28,
+   "p": 0.111944027986007,
+   "p_empirical": 0.111944027986007
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chol",
+   "stat": "C",
+   "observed": 0.04048,
+   "shuffle_mean": 0.00056,
+   "z": 0.674,
+   "p": 0.23138430784607697,
+   "p_empirical": 0.23138430784607697
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "s",
+   "stat": "M2",
+   "observed": 0.05203,
+   "shuffle_mean": 0.03208,
+   "z": 0.397,
+   "p": 0.35132433783108447,
+   "p_empirical": 0.35132433783108447
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "s",
+   "stat": "C",
+   "observed": 0.01117,
+   "shuffle_mean": -0.00045,
+   "z": 0.175,
+   "p": 0.424287856071964,
+   "p_empirical": 0.424287856071964
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dy",
+   "stat": "M2",
+   "observed": 0.05239,
+   "shuffle_mean": 0.06074,
+   "z": -0.168,
+   "p": 0.5862068965517241,
+   "p_empirical": 0.5862068965517241
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dy",
+   "stat": "C",
+   "observed": -0.0642,
+   "shuffle_mean": 0.00035,
+   "z": -0.977,
+   "p": 0.8335832083958021,
+   "p_empirical": 0.8335832083958021
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chor",
+   "stat": "M2",
+   "observed": 0.17777,
+   "shuffle_mean": 0.06441,
+   "z": 2.318,
+   "p": 0.014492753623188406,
+   "p_empirical": 0.014492753623188406
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chor",
+   "stat": "C",
+   "observed": 0.10684,
+   "shuffle_mean": 0.00108,
+   "z": 1.69,
+   "p": 0.04997501249375312,
+   "p_empirical": 0.04997501249375312
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "or",
+   "stat": "M2",
+   "observed": 0.04203,
+   "shuffle_mean": 0.06995,
+   "z": -0.501,
+   "p": 0.6846576711644178,
+   "p_empirical": 0.6846576711644178
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "or",
+   "stat": "C",
+   "observed": -0.11421,
+   "shuffle_mean": 0.00075,
+   "z": -1.601,
+   "p": 0.9645177411294353,
+   "p_empirical": 0.9645177411294353
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dar",
+   "stat": "M2",
+   "observed": 0.0376,
+   "shuffle_mean": 0.06411,
+   "z": -0.48,
+   "p": 0.6896551724137931,
+   "p_empirical": 0.6896551724137931
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dar",
+   "stat": "C",
+   "observed": -0.00612,
+   "shuffle_mean": -0.00164,
+   "z": -0.061,
+   "p": 0.5112443778110944,
+   "p_empirical": 0.5112443778110944
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "aiin",
+   "stat": "M2",
+   "observed": 0.16753,
+   "shuffle_mean": 0.13111,
+   "z": 0.566,
+   "p": 0.3193403298350825,
+   "p_empirical": 0.3193403298350825
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "aiin",
+   "stat": "C",
+   "observed": 0.01446,
+   "shuffle_mean": -0.00109,
+   "z": 0.184,
+   "p": 0.4107946026986507,
+   "p_empirical": 0.4107946026986507
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "cthy",
+   "stat": "M2",
+   "observed": 0.16529,
+   "shuffle_mean": 0.09466,
+   "z": 1.169,
+   "p": 0.11094452773613193,
+   "p_empirical": 0.11094452773613193
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "cthy",
+   "stat": "C",
+   "observed": 0.12306,
+   "shuffle_mean": 0.00503,
+   "z": 1.486,
+   "p": 0.079960019990005,
+   "p_empirical": 0.079960019990005
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "ol",
+   "stat": "M2",
+   "observed": 0.0648,
+   "shuffle_mean": 0.03582,
+   "z": 0.565,
+   "p": 0.2413793103448276,
+   "p_empirical": 0.2413793103448276
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "ol",
+   "stat": "C",
+   "observed": 0.0351,
+   "shuffle_mean": 0.00067,
+   "z": 0.507,
+   "p": 0.2978510744627686,
+   "p_empirical": 0.2978510744627686
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chy",
+   "stat": "M2",
+   "observed": -0.04984,
+   "shuffle_mean": 0.01486,
+   "z": -1.328,
+   "p": 0.9245377311344328,
+   "p_empirical": 0.9245377311344328
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chy",
+   "stat": "C",
+   "observed": -0.15695,
+   "shuffle_mean": -0.00241,
+   "z": -2.449,
+   "p": 0.9980009995002499,
+   "p_empirical": 0.9980009995002499
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dain",
+   "stat": "M2",
+   "observed": 0.03981,
+   "shuffle_mean": 0.014,
+   "z": 0.539,
+   "p": 0.2383808095952024,
+   "p_empirical": 0.2383808095952024
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dain",
+   "stat": "C",
+   "observed": 0.02742,
+   "shuffle_mean": 0.00147,
+   "z": 0.408,
+   "p": 0.33233383308345826,
+   "p_empirical": 0.33233383308345826
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "shol",
+   "stat": "M2",
+   "observed": 0.03738,
+   "shuffle_mean": 0.0082,
+   "z": 0.589,
+   "p": 0.3078460769615192,
+   "p_empirical": 0.3078460769615192
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "shol",
+   "stat": "C",
+   "observed": 0.01009,
+   "shuffle_mean": 0.00285,
+   "z": 0.111,
+   "p": 0.42278860569715143,
+   "p_empirical": 0.42278860569715143
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dal",
+   "stat": "M2",
+   "observed": -0.06648,
+   "shuffle_mean": 0.03951,
+   "z": -1.838,
+   "p": 1.0,
+   "p_empirical": 1.0
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "dal",
+   "stat": "C",
+   "observed": -0.11443,
+   "shuffle_mean": -0.00164,
+   "z": -1.512,
+   "p": 0.9495252373813093,
+   "p_empirical": 0.9495252373813093
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chdy",
+   "stat": "M2",
+   "observed": 0.15581,
+   "shuffle_mean": 0.12801,
+   "z": 0.348,
+   "p": 0.27586206896551724,
+   "p_empirical": 0.27586206896551724
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "chdy",
+   "stat": "C",
+   "observed": 0.05698,
+   "shuffle_mean": 0.00214,
+   "z": 0.524,
+   "p": 0.2933533233383308,
+   "p_empirical": 0.2933533233383308
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "shor",
+   "stat": "M2",
+   "observed": 0.06616,
+   "shuffle_mean": 0.02068,
+   "z": 0.873,
+   "p": 0.18690654672663667,
+   "p_empirical": 0.18690654672663667
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "shor",
+   "stat": "C",
+   "observed": 0.05629,
+   "shuffle_mean": -0.00116,
+   "z": 0.834,
+   "p": 0.19990004997501248,
+   "p_empirical": 0.19990004997501248
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "y",
+   "stat": "M2",
+   "observed": 0.0073,
+   "shuffle_mean": 0.02784,
+   "z": -0.418,
+   "p": 0.6636681659170415,
+   "p_empirical": 0.6636681659170415
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "y",
+   "stat": "C",
+   "observed": -0.00264,
+   "shuffle_mean": 0.00138,
+   "z": -0.062,
+   "p": 0.4897551224387806,
+   "p_empirical": 0.4897551224387806
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "sho",
+   "stat": "M2",
+   "observed": 0.06819,
+   "shuffle_mean": 0.03964,
+   "z": 0.483,
+   "p": 0.3918040979510245,
+   "p_empirical": 0.3918040979510245
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "sho",
+   "stat": "C",
+   "observed": 0.01265,
+   "shuffle_mean": -0.00017,
+   "z": 0.166,
+   "p": 0.40229885057471265,
+   "p_empirical": 0.40229885057471265
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "ar",
+   "stat": "M2",
+   "observed": 0.08902,
+   "shuffle_mean": 0.09573,
+   "z": -0.095,
+   "p": 0.5102448775612194,
+   "p_empirical": 0.5102448775612194
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "ar",
+   "stat": "C",
+   "observed": -0.01665,
+   "shuffle_mean": 0.00343,
+   "z": -0.22,
+   "p": 0.5622188905547226,
+   "p_empirical": 0.5622188905547226
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "okaiin",
+   "stat": "M2",
+   "observed": 0.04122,
+   "shuffle_mean": 0.02095,
+   "z": 0.381,
+   "p": 0.25987006496751625,
+   "p_empirical": 0.25987006496751625
+  },
+  {
+   "group": "herbal top 20",
+   "feature": "okaiin",
+   "stat": "C",
+   "observed": 0.04565,
+   "shuffle_mean": 0.00014,
+   "z": 0.634,
+   "p": 0.23088455772113944,
+   "p_empirical": 0.23088455772113944
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "aiin",
+   "stat": "M2",
+   "observed": -0.0079,
+   "shuffle_mean": -0.00805,
+   "z": 0.003,
+   "p": 0.47726136931534235,
+   "p_empirical": 0.47726136931534235
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "aiin",
+   "stat": "C",
+   "observed": -0.05647,
+   "shuffle_mean": 0.00472,
+   "z": -0.874,
+   "p": 0.8150924537731135,
+   "p_empirical": 0.8150924537731135
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "chedy",
+   "stat": "M2",
+   "observed": -0.03985,
+   "shuffle_mean": 0.05479,
+   "z": -1.501,
+   "p": 0.9445277361319341,
+   "p_empirical": 0.9445277361319341
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "chedy",
+   "stat": "C",
+   "observed": -0.09977,
+   "shuffle_mean": -0.00085,
+   "z": -1.267,
+   "p": 0.8935532233883059,
+   "p_empirical": 0.8935532233883059
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokeey",
+   "stat": "M2",
+   "observed": 0.23751,
+   "shuffle_mean": 0.09531,
+   "z": 2.074,
+   "p": 0.02348825587206397,
+   "p_empirical": 0.02348825587206397
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokeey",
+   "stat": "C",
+   "observed": 0.0798,
+   "shuffle_mean": -0.00115,
+   "z": 0.951,
+   "p": 0.17991004497751126,
+   "p_empirical": 0.17991004497751126
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokeedy",
+   "stat": "M2",
+   "observed": 0.28962,
+   "shuffle_mean": 0.10892,
+   "z": 2.698,
+   "p": 0.006496751624187906,
+   "p_empirical": 0.006496751624187906
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokeedy",
+   "stat": "C",
+   "observed": 0.18269,
+   "shuffle_mean": -0.00119,
+   "z": 2.259,
+   "p": 0.019490254872563718,
+   "p_empirical": 0.019490254872563718
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "ar",
+   "stat": "M2",
+   "observed": 0.0951,
+   "shuffle_mean": 0.03816,
+   "z": 0.862,
+   "p": 0.2028985507246377,
+   "p_empirical": 0.2028985507246377
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "ar",
+   "stat": "C",
+   "observed": 0.03479,
+   "shuffle_mean": 0.00137,
+   "z": 0.405,
+   "p": 0.3293353323338331,
+   "p_empirical": 0.3293353323338331
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "al",
+   "stat": "M2",
+   "observed": -0.04222,
+   "shuffle_mean": -0.00801,
+   "z": -0.601,
+   "p": 0.7221389305347327,
+   "p_empirical": 0.7221389305347327
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "al",
+   "stat": "C",
+   "observed": -0.05599,
+   "shuffle_mean": -0.00272,
+   "z": -0.741,
+   "p": 0.7596201899050474,
+   "p_empirical": 0.7596201899050474
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "okeey",
+   "stat": "M2",
+   "observed": 0.26058,
+   "shuffle_mean": 0.04368,
+   "z": 3.308,
+   "p": 0.0034982508745627187,
+   "p_empirical": 0.0034982508745627187
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "okeey",
+   "stat": "C",
+   "observed": 0.23093,
+   "shuffle_mean": -0.0024,
+   "z": 2.813,
+   "p": 0.008995502248875561,
+   "p_empirical": 0.008995502248875561
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "chey",
+   "stat": "M2",
+   "observed": 0.05152,
+   "shuffle_mean": 0.04217,
+   "z": 0.142,
+   "p": 0.4287856071964018,
+   "p_empirical": 0.4287856071964018
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "chey",
+   "stat": "C",
+   "observed": -0.03984,
+   "shuffle_mean": 0.00229,
+   "z": -0.504,
+   "p": 0.6891554222888556,
+   "p_empirical": 0.6891554222888556
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "daiin",
+   "stat": "M2",
+   "observed": -0.02152,
+   "shuffle_mean": 0.02806,
+   "z": -0.688,
+   "p": 0.7541229385307346,
+   "p_empirical": 0.7541229385307346
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "daiin",
+   "stat": "C",
+   "observed": -0.10431,
+   "shuffle_mean": 0.00146,
+   "z": -1.172,
+   "p": 0.8840579710144928,
+   "p_empirical": 0.8840579710144928
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "shedy",
+   "stat": "M2",
+   "observed": 0.16963,
+   "shuffle_mean": 0.01806,
+   "z": 2.497,
+   "p": 0.014492753623188406,
+   "p_empirical": 0.014492753623188406
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "shedy",
+   "stat": "C",
+   "observed": 0.19569,
+   "shuffle_mean": -0.00225,
+   "z": 2.554,
+   "p": 0.008995502248875561,
+   "p_empirical": 0.008995502248875561
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokain",
+   "stat": "M2",
+   "observed": 0.28897,
+   "shuffle_mean": 0.16733,
+   "z": 1.564,
+   "p": 0.06996501749125437,
+   "p_empirical": 0.06996501749125437
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokain",
+   "stat": "C",
+   "observed": 0.00545,
+   "shuffle_mean": -0.00151,
+   "z": 0.076,
+   "p": 0.4512743628185907,
+   "p_empirical": 0.4512743628185907
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "ol",
+   "stat": "M2",
+   "observed": 0.00606,
+   "shuffle_mean": 0.00262,
+   "z": 0.058,
+   "p": 0.45027486256871563,
+   "p_empirical": 0.45027486256871563
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "ol",
+   "stat": "C",
+   "observed": 0.06042,
+   "shuffle_mean": -0.00225,
+   "z": 0.848,
+   "p": 0.19490254872563717,
+   "p_empirical": 0.19490254872563717
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "l",
+   "stat": "M2",
+   "observed": 0.20199,
+   "shuffle_mean": 0.07391,
+   "z": 1.656,
+   "p": 0.05697151424287856,
+   "p_empirical": 0.05697151424287856
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "l",
+   "stat": "C",
+   "observed": 0.01677,
+   "shuffle_mean": -0.00343,
+   "z": 0.209,
+   "p": 0.3968015992003998,
+   "p_empirical": 0.3968015992003998
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.09423,
+   "shuffle_mean": 0.05271,
+   "z": 0.585,
+   "p": 0.2843578210894553,
+   "p_empirical": 0.2843578210894553
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": -0.0206,
+   "shuffle_mean": 0.00231,
+   "z": -0.267,
+   "p": 0.5897051474262869,
+   "p_empirical": 0.5897051474262869
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "okain",
+   "stat": "M2",
+   "observed": 0.0783,
+   "shuffle_mean": 0.03352,
+   "z": 0.701,
+   "p": 0.2513743128435782,
+   "p_empirical": 0.2513743128435782
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "okain",
+   "stat": "C",
+   "observed": 0.11932,
+   "shuffle_mean": 0.00085,
+   "z": 1.473,
+   "p": 0.0769615192403798,
+   "p_empirical": 0.0769615192403798
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokaiin",
+   "stat": "M2",
+   "observed": -0.06407,
+   "shuffle_mean": 0.00685,
+   "z": -1.263,
+   "p": 0.9335332333833083,
+   "p_empirical": 0.9335332333833083
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "qokaiin",
+   "stat": "C",
+   "observed": -0.101,
+   "shuffle_mean": 0.00239,
+   "z": -1.499,
+   "p": 0.9500249875062469,
+   "p_empirical": 0.9500249875062469
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "otedy",
+   "stat": "M2",
+   "observed": 0.11098,
+   "shuffle_mean": 0.04786,
+   "z": 0.947,
+   "p": 0.15342328835582209,
+   "p_empirical": 0.15342328835582209
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "otedy",
+   "stat": "C",
+   "observed": 0.05357,
+   "shuffle_mean": 0.00444,
+   "z": 0.606,
+   "p": 0.2518740629685157,
+   "p_empirical": 0.2518740629685157
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "okal",
+   "stat": "M2",
+   "observed": 0.13419,
+   "shuffle_mean": 0.07018,
+   "z": 0.881,
+   "p": 0.2303848075962019,
+   "p_empirical": 0.2303848075962019
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "okal",
+   "stat": "C",
+   "observed": 0.15046,
+   "shuffle_mean": -0.00249,
+   "z": 1.686,
+   "p": 0.0559720139930035,
+   "p_empirical": 0.0559720139930035
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "lchedy",
+   "stat": "M2",
+   "observed": 0.00226,
+   "shuffle_mean": 0.01021,
+   "z": -0.129,
+   "p": 0.48125937031484256,
+   "p_empirical": 0.48125937031484256
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "lchedy",
+   "stat": "C",
+   "observed": -0.00862,
+   "shuffle_mean": 0.00025,
+   "z": -0.112,
+   "p": 0.5272363818090955,
+   "p_empirical": 0.5272363818090955
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "cheol",
+   "stat": "M2",
+   "observed": 0.11818,
+   "shuffle_mean": 0.01487,
+   "z": 1.586,
+   "p": 0.07296351824087956,
+   "p_empirical": 0.07296351824087956
+  },
+  {
+   "group": "stars (recipes) top 20",
+   "feature": "cheol",
+   "stat": "C",
+   "observed": -0.00509,
+   "shuffle_mean": -0.00278,
+   "z": -0.028,
+   "p": 0.47976011994003,
+   "p_empirical": 0.47976011994003
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "daiin",
+   "stat": "M2",
+   "observed": 0.09025,
+   "shuffle_mean": 0.13693,
+   "z": -0.799,
+   "p": 0.7916041979010495,
+   "p_empirical": 0.7916041979010495
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "daiin",
+   "stat": "C",
+   "observed": -0.054,
+   "shuffle_mean": 0.00393,
+   "z": -0.786,
+   "p": 0.7896051974012993,
+   "p_empirical": 0.7896051974012993
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "aiin",
+   "stat": "M2",
+   "observed": 0.13069,
+   "shuffle_mean": 0.07578,
+   "z": 0.791,
+   "p": 0.2223888055972014,
+   "p_empirical": 0.2223888055972014
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "aiin",
+   "stat": "C",
+   "observed": 0.07927,
+   "shuffle_mean": -0.00143,
+   "z": 0.934,
+   "p": 0.175912043978011,
+   "p_empirical": 0.175912043978011
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "or",
+   "stat": "M2",
+   "observed": 0.16694,
+   "shuffle_mean": 0.0463,
+   "z": 1.697,
+   "p": 0.0544727636181909,
+   "p_empirical": 0.0544727636181909
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "or",
+   "stat": "C",
+   "observed": 0.1393,
+   "shuffle_mean": -0.00202,
+   "z": 1.583,
+   "p": 0.062468765617191405,
+   "p_empirical": 0.062468765617191405
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "ol",
+   "stat": "M2",
+   "observed": 0.21836,
+   "shuffle_mean": 0.13694,
+   "z": 1.327,
+   "p": 0.10594702648675662,
+   "p_empirical": 0.10594702648675662
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "ol",
+   "stat": "C",
+   "observed": 0.01468,
+   "shuffle_mean": -0.00017,
+   "z": 0.195,
+   "p": 0.4052973513243378,
+   "p_empirical": 0.4052973513243378
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dar",
+   "stat": "M2",
+   "observed": 0.04737,
+   "shuffle_mean": 0.01503,
+   "z": 0.482,
+   "p": 0.31434282858570717,
+   "p_empirical": 0.31434282858570717
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dar",
+   "stat": "C",
+   "observed": 0.06009,
+   "shuffle_mean": 0.00146,
+   "z": 0.684,
+   "p": 0.24287856071964017,
+   "p_empirical": 0.24287856071964017
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "ar",
+   "stat": "M2",
+   "observed": 0.09576,
+   "shuffle_mean": 0.07407,
+   "z": 0.284,
+   "p": 0.36231884057971014,
+   "p_empirical": 0.36231884057971014
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "ar",
+   "stat": "C",
+   "observed": 0.02173,
+   "shuffle_mean": 0.00188,
+   "z": 0.201,
+   "p": 0.3963018490754623,
+   "p_empirical": 0.3963018490754623
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chol",
+   "stat": "M2",
+   "observed": 0.06783,
+   "shuffle_mean": 0.0528,
+   "z": 0.214,
+   "p": 0.43928035982008995,
+   "p_empirical": 0.43928035982008995
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chol",
+   "stat": "C",
+   "observed": -0.00042,
+   "shuffle_mean": -0.00053,
+   "z": 0.001,
+   "p": 0.4737631184407796,
+   "p_empirical": 0.4737631184407796
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dal",
+   "stat": "M2",
+   "observed": 0.1434,
+   "shuffle_mean": 0.06554,
+   "z": 1.177,
+   "p": 0.12393803098450774,
+   "p_empirical": 0.12393803098450774
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dal",
+   "stat": "C",
+   "observed": 0.09458,
+   "shuffle_mean": 0.00522,
+   "z": 1.064,
+   "p": 0.136431784107946,
+   "p_empirical": 0.136431784107946
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "s",
+   "stat": "M2",
+   "observed": -0.01746,
+   "shuffle_mean": 0.08686,
+   "z": -1.539,
+   "p": 0.9560219890054973,
+   "p_empirical": 0.9560219890054973
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "s",
+   "stat": "C",
+   "observed": -0.10949,
+   "shuffle_mean": 0.00059,
+   "z": -1.274,
+   "p": 0.9030484757621189,
+   "p_empirical": 0.9030484757621189
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chey",
+   "stat": "M2",
+   "observed": 0.06783,
+   "shuffle_mean": 0.02355,
+   "z": 0.652,
+   "p": 0.2843578210894553,
+   "p_empirical": 0.2843578210894553
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chey",
+   "stat": "C",
+   "observed": 0.04609,
+   "shuffle_mean": -0.00071,
+   "z": 0.542,
+   "p": 0.2843578210894553,
+   "p_empirical": 0.2843578210894553
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "shey",
+   "stat": "M2",
+   "observed": 0.00551,
+   "shuffle_mean": 0.05015,
+   "z": -0.64,
+   "p": 0.6901549225387307,
+   "p_empirical": 0.6901549225387307
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "shey",
+   "stat": "C",
+   "observed": -0.0048,
+   "shuffle_mean": -0.00247,
+   "z": -0.026,
+   "p": 0.4897551224387806,
+   "p_empirical": 0.4897551224387806
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "qokar",
+   "stat": "M2",
+   "observed": -0.02858,
+   "shuffle_mean": 0.04504,
+   "z": -0.863,
+   "p": 0.8510744627686156,
+   "p_empirical": 0.8510744627686156
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "qokar",
+   "stat": "C",
+   "observed": -0.1048,
+   "shuffle_mean": -0.00294,
+   "z": -0.941,
+   "p": 0.8290854572713643,
+   "p_empirical": 0.8290854572713643
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chor",
+   "stat": "M2",
+   "observed": -0.03673,
+   "shuffle_mean": 0.06222,
+   "z": -1.341,
+   "p": 0.8785607196401799,
+   "p_empirical": 0.8785607196401799
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chor",
+   "stat": "C",
+   "observed": -0.1567,
+   "shuffle_mean": 0.00194,
+   "z": -1.637,
+   "p": 0.95952023988006,
+   "p_empirical": 0.95952023988006
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chedy",
+   "stat": "M2",
+   "observed": 0.14122,
+   "shuffle_mean": 0.0228,
+   "z": 1.519,
+   "p": 0.08195902048975512,
+   "p_empirical": 0.08195902048975512
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "chedy",
+   "stat": "C",
+   "observed": -0.03952,
+   "shuffle_mean": -0.00478,
+   "z": -0.347,
+   "p": 0.6031984007996002,
+   "p_empirical": 0.6031984007996002
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "shedy",
+   "stat": "M2",
+   "observed": 0.08508,
+   "shuffle_mean": 0.04703,
+   "z": 0.448,
+   "p": 0.36081959020489757,
+   "p_empirical": 0.36081959020489757
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "shedy",
+   "stat": "C",
+   "observed": 0.06433,
+   "shuffle_mean": 0.00401,
+   "z": 0.558,
+   "p": 0.26436781609195403,
+   "p_empirical": 0.26436781609195403
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "sheol",
+   "stat": "M2",
+   "observed": 0.01601,
+   "shuffle_mean": 0.0127,
+   "z": 0.05,
+   "p": 0.5712143928035982,
+   "p_empirical": 0.5712143928035982
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "sheol",
+   "stat": "C",
+   "observed": -0.03772,
+   "shuffle_mean": -0.00261,
+   "z": -0.409,
+   "p": 0.6256871564217891,
+   "p_empirical": 0.6256871564217891
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "cheol",
+   "stat": "M2",
+   "observed": 0.14645,
+   "shuffle_mean": 0.11966,
+   "z": 0.289,
+   "p": 0.49775112443778113,
+   "p_empirical": 0.49775112443778113
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "cheol",
+   "stat": "C",
+   "observed": -0.00057,
+   "shuffle_mean": -0.00037,
+   "z": -0.002,
+   "p": 0.4802598700649675,
+   "p_empirical": 0.4802598700649675
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dair",
+   "stat": "M2",
+   "observed": 0.05659,
+   "shuffle_mean": 0.07036,
+   "z": -0.164,
+   "p": 0.46276861569215394,
+   "p_empirical": 0.46276861569215394
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dair",
+   "stat": "C",
+   "observed": -0.11523,
+   "shuffle_mean": 0.00408,
+   "z": -1.125,
+   "p": 0.8800599700149925,
+   "p_empirical": 0.8800599700149925
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "sheey",
+   "stat": "M2",
+   "observed": 0.05242,
+   "shuffle_mean": -0.00021,
+   "z": 0.812,
+   "p": 0.31434282858570717,
+   "p_empirical": 0.31434282858570717
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "sheey",
+   "stat": "C",
+   "observed": 0.10013,
+   "shuffle_mean": -0.002,
+   "z": 1.237,
+   "p": 0.13343328335832083,
+   "p_empirical": 0.13343328335832083
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dy",
+   "stat": "M2",
+   "observed": -0.05867,
+   "shuffle_mean": -0.02676,
+   "z": -0.696,
+   "p": 0.8990504747626187,
+   "p_empirical": 0.8990504747626187
+  },
+  {
+   "group": "other sections top 20",
+   "feature": "dy",
+   "stat": "C",
+   "observed": -0.04738,
+   "shuffle_mean": 0.00053,
+   "z": -0.826,
+   "p": 0.8115942028985508,
+   "p_empirical": 0.8115942028985508
+  }
+ ]
+}

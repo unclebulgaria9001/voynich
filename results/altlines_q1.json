@@ -1,0 +1,170 @@
+{
+ "lines": 242,
+ "paragraphs": 33,
+ "lines with qokedy": 30,
+ "line rate": 0.124,
+ "conditional rates (descriptive)": {
+  "gap 1": {
+   "pairs": 209,
+   "P(word at i+k | word at i)": 0.179,
+   "P(word at i+k | not at i)": 0.105
+  },
+  "gap 2": {
+   "pairs": 176,
+   "P(word at i+k | word at i)": 0.28,
+   "P(word at i+k | not at i)": 0.099
+  },
+  "gap 3": {
+   "pairs": 144,
+   "P(word at i+k | word at i)": 0.048,
+   "P(word at i+k | not at i)": 0.154
+  },
+  "gap 4": {
+   "pairs": 113,
+   "P(word at i+k | word at i)": 0.25,
+   "P(word at i+k | not at i)": 0.134
+  }
+ },
+ "lines with it / lines, by line number in paragraph": {
+  "1": [
+   6,
+   33
+  ],
+  "2": [
+   2,
+   33
+  ],
+  "3": [
+   2,
+   32
+  ],
+  "4": [
+   3,
+   31
+  ],
+  "5": [
+   5,
+   27
+  ],
+  "6": [
+   2,
+   19
+  ],
+  "7": [
+   2,
+   13
+  ],
+  "8": [
+   3,
+   11
+  ],
+  "9": [
+   1,
+   9
+  ],
+  "10": [
+   0,
+   6
+  ],
+  "11": [
+   1,
+   6
+  ],
+  "12": [
+   0,
+   3
+  ]
+ },
+ "rows": [
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "M1",
+   "observed": 0.07779,
+   "shuffle_mean": -0.00059,
+   "z": 1.143,
+   "p": 0.2558744125587441,
+   "p_empirical": 0.2558744125587441
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.20291,
+   "shuffle_mean": -0.00177,
+   "z": 2.691,
+   "p": 0.008399160083991601,
+   "p_empirical": 0.008399160083991601
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "M3",
+   "observed": -0.11956,
+   "shuffle_mean": -0.00381,
+   "z": -1.347,
+   "p": 0.1718828117188281,
+   "p_empirical": 0.1718828117188281
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "M4",
+   "observed": 0.1341,
+   "shuffle_mean": -0.00636,
+   "z": 1.408,
+   "p": 0.09549045095490451,
+   "p_empirical": 0.09549045095490451
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": 0.22379,
+   "shuffle_mean": 0.00043,
+   "z": 2.341,
+   "p": 0.013998600139986002,
+   "p_empirical": 0.013998600139986002
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "M2 page (paragraphs ignored)",
+   "observed": 0.17393,
+   "shuffle_mean": 0.00094,
+   "z": 2.66,
+   "p": 0.010698930106989302,
+   "p_empirical": 0.010698930106989302
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "odd/even in paragraph",
+   "observed": -0.19591,
+   "shuffle_mean": -0.00388,
+   "z": -1.498,
+   "p": 0.16848315168483152,
+   "p_empirical": 0.16848315168483152
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "odd/even in paragraph, first lines left out",
+   "observed": -0.16703,
+   "shuffle_mean": -0.01431,
+   "z": -1.108,
+   "p": 0.2876712328767123,
+   "p_empirical": 0.2876712328767123
+  },
+  {
+   "group": "bathing explore",
+   "feature": "qokedy",
+   "stat": "odd/even in page",
+   "observed": 0.1567,
+   "shuffle_mean": -0.00318,
+   "z": 1.25,
+   "p": 0.23827617238276172,
+   "p_empirical": 0.23827617238276172
+  }
+ ]
+}

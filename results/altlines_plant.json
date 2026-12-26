@@ -1,0 +1,123 @@
+{
+ "lines": 242,
+ "background rate (qokedy explore line rate)": 0.12396694214876033,
+ "repeats": 200,
+ "shuffles": 2000,
+ "cases": [
+  {
+   "plant": "alternate",
+   "strength": 0.0,
+   "share of repeats reaching": {
+    "M1": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    },
+    "M2": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    },
+    "M3": {
+     "p<0.01": 0.01,
+     "p<0.0033": 0.0
+    },
+    "C": {
+     "p<0.01": 0.01,
+     "p<0.0033": 0.0
+    }
+   },
+   "share with M1 above chance (two-sided p<0.05)": 0.02
+  },
+  {
+   "plant": "alternate",
+   "strength": 0.1,
+   "share of repeats reaching": {
+    "M1": {
+     "p<0.01": 0.005,
+     "p<0.0033": 0.0
+    },
+    "M2": {
+     "p<0.01": 0.015,
+     "p<0.0033": 0.005
+    },
+    "M3": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    },
+    "C": {
+     "p<0.01": 0.015,
+     "p<0.0033": 0.0
+    }
+   },
+   "share with M1 above chance (two-sided p<0.05)": 0.005
+  },
+  {
+   "plant": "alternate",
+   "strength": 0.2,
+   "share of repeats reaching": {
+    "M1": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    },
+    "M2": {
+     "p<0.01": 0.045,
+     "p<0.0033": 0.03
+    },
+    "M3": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    },
+    "C": {
+     "p<0.01": 0.11,
+     "p<0.0033": 0.04
+    }
+   },
+   "share with M1 above chance (two-sided p<0.05)": 0.005
+  },
+  {
+   "plant": "alternate",
+   "strength": 0.35,
+   "share of repeats reaching": {
+    "M1": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    },
+    "M2": {
+     "p<0.01": 0.285,
+     "p<0.0033": 0.15
+    },
+    "M3": {
+     "p<0.01": 0.005,
+     "p<0.0033": 0.005
+    },
+    "C": {
+     "p<0.01": 0.52,
+     "p<0.0033": 0.4
+    }
+   },
+   "share with M1 above chance (two-sided p<0.05)": 0.0
+  },
+  {
+   "plant": "cluster",
+   "strength": 0.35,
+   "share of repeats reaching": {
+    "M1": {
+     "p<0.01": 0.99,
+     "p<0.0033": 0.975
+    },
+    "M2": {
+     "p<0.01": 0.005,
+     "p<0.0033": 0.0
+    },
+    "M3": {
+     "p<0.01": 0.01,
+     "p<0.0033": 0.0
+    },
+    "C": {
+     "p<0.01": 0.0,
+     "p<0.0033": 0.0
+    }
+   },
+   "share with M1 above chance (two-sided p<0.05)": 1.0
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "lines per page ZL": {
+  "f75r": 53,
+  "f75v": 37,
+  "f79r": 44,
+  "f79v": 42,
+  "f82r": 32,
+  "f82v": 34
+ },
+ "lines per page IT": {
+  "f75r": 53,
+  "f75v": 37,
+  "f79r": 44,
+  "f79v": 42,
+  "f82r": 32,
+  "f82v": 34
+ },
+ "lines with qokedy IT": 31,
+ "lines with qokedy ZL": 30,
+ "lines identical word for word": 112,
+ "lines": 242,
+ "rows": [
+  {
+   "group": "bathing explore, IT transliteration",
+   "feature": "qokedy",
+   "stat": "M1",
+   "observed": 0.05929,
+   "shuffle_mean": -0.0004,
+   "z": 0.846,
+   "p": 0.4362818590704648,
+   "p_empirical": 0.4362818590704648
+  },
+  {
+   "group": "bathing explore, IT transliteration",
+   "feature": "qokedy",
+   "stat": "M2",
+   "observed": 0.23408,
+   "shuffle_mean": -0.0056,
+   "z": 3.258,
+   "p": 0.0024987506246876563,
+   "p_empirical": 0.0024987506246876563
+  },
+  {
+   "group": "bathing explore, IT transliteration",
+   "feature": "qokedy",
+   "stat": "M3",
+   "observed": -0.12955,
+   "shuffle_mean": -0.00628,
+   "z": -1.47,
+   "p": 0.13843078460769614,
+   "p_empirical": 0.13843078460769614
+  },
+  {
+   "group": "bathing explore, IT transliteration",
+   "feature": "qokedy",
+   "stat": "C",
+   "observed": 0.26921,
+   "shuffle_mean": -0.00225,
+   "z": 2.93,
+   "p": 0.0029985007496251873,
+   "p_empirical": 0.0029985007496251873
+  },
+  {
+   "group": "bathing explore, IT transliteration",
+   "feature": "words per line",
+   "stat": "M2",
+   "observed": 0.6161,
+   "shuffle_mean": -0.0052,
+   "z": 6.514,
+   "p": 3.6623758911217384e-11,
+   "p_empirical": 0.0004997501249375312
+  }
+ ]
+}
