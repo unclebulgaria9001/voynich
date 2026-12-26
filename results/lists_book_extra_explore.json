@@ -1,0 +1,62 @@
+[
+ {
+  "pages": "A",
+  "paragraphs": 88,
+  "line pairs": 453,
+  "rise, best order found, paragraph-first lines left out": {
+   "seen": 0.14148681055155876,
+   "shuffle mean": 0.12303171621723444,
+   "shuffle sd": 0.01687652440096883,
+   "ratio": 1.1500027383324358,
+   "p two-sided": 0.24875621890547264
+  },
+  "best order": "y d l k o \ue08a cth ? ch f \ue087 sh",
+  "same first sign, paragraph-first lines left out": {
+   "seen": 0.07947019867549669,
+   "shuffle mean": 0.14192052980132452,
+   "shuffle sd": 0.013448746142749095,
+   "ratio": 0.5599626691553896,
+   "p two-sided": 0.009950248756218905
+  },
+  "share of lines with this word in this place": {
+   "am at last place": 0.009478672985781991,
+   "dy at last place": 0.0315955766192733,
+   "saiin at first place": 0.00315955766192733,
+   "daiin at first place": 0.036334913112164295,
+   "dain at first place": 0.011058451816745656,
+   "dar at last place": 0.018957345971563982,
+   "chor at second place": 0.036334913112164295
+  },
+  "lines": 633
+ },
+ {
+  "pages": "B",
+  "paragraphs": 165,
+  "line pairs": 634,
+  "rise, best order found, paragraph-first lines left out": {
+   "seen": 0.1526032315978456,
+   "shuffle mean": 0.12002966490779908,
+   "shuffle sd": 0.015105616351764453,
+   "ratio": 1.2713793020672677,
+   "p two-sided": 0.029850746268656716
+  },
+  "best order": "k y o ? a d q sh ch cth s l",
+  "same first sign, paragraph-first lines left out": {
+   "seen": 0.12145110410094637,
+   "shuffle mean": 0.16003943217665614,
+   "shuffle sd": 0.012037994492739174,
+   "ratio": 0.758882373232149,
+   "p two-sided": 0.009950248756218905
+  },
+  "share of lines with this word in this place": {
+   "am at last place": 0.030632411067193676,
+   "dy at last place": 0.015810276679841896,
+   "saiin at first place": 0.022727272727272728,
+   "daiin at first place": 0.037549407114624504,
+   "dain at first place": 0.015810276679841896,
+   "dar at last place": 0.0029644268774703555,
+   "chor at second place": 0.001976284584980237
+  },
+  "lines": 1012
+ }
+]

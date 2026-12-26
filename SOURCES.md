@@ -163,3 +163,13 @@ gathering each is in) was typed from R. Zandbergen's description of the manuscri
 https://www.voynich.nu/descr.html , https://www.voynich.nu/layout.html and the quire pages linked from them
 (https://www.voynich.nu/q02/index.html and the same pattern for the other quires). Read on the web; only the facts of
 the structure were taken.
+
+## List texts (26 December 2026)
+
+Used in [LISTS.md](LISTS.md). Both are public domain in the USA and kept unchanged in `data/lists_raw/` under the
+Project Gutenberg licence.
+
+| Text | Use | Link |
+|---|---|---|
+| J. R. Clark Hall, A Concise Anglo-Saxon Dictionary, 2nd edition, 1916 | A real glossary: headword and gloss on each line | https://www.gutenberg.org/ebooks/31543 |
+| Nicholas Culpeper, The Complete Herbal, 1850 printing | Its index, as a names-only plant list | https://www.gutenberg.org/ebooks/49513 |

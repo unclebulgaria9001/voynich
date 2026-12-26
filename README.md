@@ -44,8 +44,9 @@ measures), but it still misses, and coming close does not tell us whether the bo
 
 **What we do not know**
 
-- **Whether it carries meaning.** A list, verse, or a cipher that starts again on each line would also look like
-  line-by-line text. Nothing here settles it.
+- **Whether it carries meaning.** Verse, or a cipher that starts again on each line, would also look like
+  line-by-line text. A plain list, one entry a line, mostly does not fit ([LISTS.md](LISTS.md)); a list hidden by a
+  cipher, or with entries longer than a line, is still open. Nothing here settles it.
 - **How to read any of it.** We do not try, and we give no word a meaning.
 - **Where the book's near copies come from.** It has about half again as many words one sign away from a nearby word
   as our text-maker makes. They do not come from glancing up the page ([UNDER.md](UNDER.md)). The book also
@@ -148,6 +149,7 @@ back for the check. It is our judgement, not proof.
 | Simple one-sign-per-letter codes | Ruled out |
 | Numbers or data (16 kinds) | Ruled out |
 | Recipes or remedies | Ruled out |
+| A sorted list, a glossary or an inventory, one entry a line ([LISTS.md](LISTS.md)) | Mostly ruled out, first half of the pages only |
 | Shortened Latin, word symbols, fillers, pen strokes | Ruled out |
 | A repeating key | Ruled out |
 | A cipher with many spellings per letter | Does not fit on its own |
@@ -324,6 +326,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [PLACE.md](PLACE.md) | `sh` early and `t` late in a line: first reported by Feaster in 2022; it survives matched words, holds in every section, and none of our text-makers has it |
 | [SHEETS.md](SHEETS.md) | Section, place in the book or folded sheet? Section and place cannot be told apart; a weak sign that the two leaves of one sheet agree |
 | [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end |
+| [LISTS.md](LISTS.md) | Could it be a list, a dictionary or an inventory? Mostly no: lines are not sorted, line-first words are not unique, and there is no marker word |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

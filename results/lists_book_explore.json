@@ -1,0 +1,2032 @@
+[
+ {
+  "text": "book, Currier A",
+  "words": 4919,
+  "a. sorted": {
+   "line pairs": 589,
+   "best order": "p ch f cph ? \ue08a \ue0b7 sh k t cth c",
+   "same first sign": {
+    "seen": 0.06791171477079797,
+    "shuffle mean": 0.12306960950764005,
+    "shuffle sd": 0.012621563475599628,
+    "ratio": 0.5518154729058604,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, frequency order": {
+    "seen": -0.060109289617486336,
+    "shuffle mean": -0.0004374152061348732,
+    "shuffle sd": 0.02375428172719845,
+    "ratio": 137.4192958416543,
+    "p two-sided": 0.007992007992007992
+   },
+   "rise, alphabet order": {
+    "seen": 0.03825136612021858,
+    "shuffle mean": -0.00020534422641287986,
+    "shuffle sd": 0.025262573447016157,
+    "ratio": -186.27923846910423,
+    "p two-sided": 0.14985014985014986
+   },
+   "rise, best order found": {
+    "seen": 0.1657559198542805,
+    "shuffle mean": 0.1145715312123626,
+    "shuffle sd": 0.014669508083126245,
+    "ratio": 1.4467461340552894,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.4628751974723539,
+    "shuffle mean": 0.4888546603475513,
+    "shuffle sd": 0.019855436583505033,
+    "ratio": 0.9468564688393738,
+    "p two-sided": 0.25870646766169153
+   },
+   "comes back in the same place: second": {
+    "seen": 0.5741379310344827,
+    "shuffle mean": 0.48604310344827584,
+    "shuffle sd": 0.02055603222319421,
+    "ratio": 1.1812490023234778,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.5224137931034483,
+    "shuffle mean": 0.4884051724137931,
+    "shuffle sd": 0.02027012695983662,
+    "ratio": 1.069631983055335,
+    "p two-sided": 0.10945273631840796
+   },
+   "comes back in the same place: last": {
+    "seen": 0.45689655172413796,
+    "shuffle mean": 0.488,
+    "shuffle sd": 0.020567773182772572,
+    "ratio": 0.9362634256642172,
+    "p two-sided": 0.13930348258706468
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.37598736176935227,
+    "shuffle mean": 0.28665876777251187,
+    "shuffle sd": 0.01544697166475855,
+    "ratio": 1.3116199608718413,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "c. shape": {
+   "lines": 633,
+   "words a line, mean": 7.770932069510269,
+   "words a line, spread (sd/mean)": 0.49956767523901646,
+   "common words tested": 18,
+   "largest lock in shuffles, 95th percentile": 2.5215788566033948,
+   "words more locked than that": 3,
+   "most locked words": [
+    {
+     "word": "dy",
+     "place": "last",
+     "share there": 0.4,
+     "expected share": 0.11963672438672437,
+     "lock": 3.3434549637701925,
+     "uses": 50
+    },
+    {
+     "word": "dar",
+     "place": "last",
+     "share there": 0.26666666666666666,
+     "expected share": 0.10236805170138503,
+     "lock": 2.604979407486942,
+     "uses": 45
+    },
+    {
+     "word": "chor",
+     "place": "second",
+     "share there": 0.3333333333333333,
+     "expected share": 0.13120340072880182,
+     "lock": 2.5405845540721557,
+     "uses": 66
+    },
+    {
+     "word": "shol",
+     "place": "second",
+     "share there": 0.3170731707317073,
+     "expected share": 0.13432038646622885,
+     "lock": 2.36057369304418,
+     "uses": 41
+    },
+    {
+     "word": "chy",
+     "place": "second",
+     "share there": 0.2619047619047619,
+     "expected share": 0.124752331002331,
+     "lock": 2.0993977411120937,
+     "uses": 42
+    },
+    {
+     "word": "sho",
+     "place": "first",
+     "share there": 0.2857142857142857,
+     "expected share": 0.1369461724083573,
+     "lock": 2.086325456854095,
+     "uses": 35
+    },
+    {
+     "word": "ar",
+     "place": "second",
+     "share there": 0.2222222222222222,
+     "expected share": 0.11044225835892507,
+     "lock": 2.012112261413785,
+     "uses": 36
+    },
+    {
+     "word": "chol",
+     "place": "second",
+     "share there": 0.24299065420560748,
+     "expected share": 0.1241005915469906,
+     "lock": 1.9580136659832055,
+     "uses": 107
+    },
+    {
+     "word": "shor",
+     "place": "second",
+     "share there": 0.26666666666666666,
+     "expected share": 0.13682960557960558,
+     "lock": 1.9488959683620783,
+     "uses": 30
+    },
+    {
+     "word": "cthy",
+     "place": "last",
+     "share there": 0.2608695652173913,
+     "expected share": 0.1377259817477209,
+     "lock": 1.8941202081625979,
+     "uses": 46
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "dy",
+     "place": "last",
+     "share there": 0.4,
+     "expected share": 0.11963672438672437,
+     "uses": 50
+    },
+    {
+     "word": "chor",
+     "place": "second",
+     "share there": 0.3333333333333333,
+     "expected share": 0.13120340072880182,
+     "uses": 66
+    },
+    {
+     "word": "shol",
+     "place": "second",
+     "share there": 0.3170731707317073,
+     "expected share": 0.13432038646622885,
+     "uses": 41
+    },
+    {
+     "word": "sho",
+     "place": "first",
+     "share there": 0.2857142857142857,
+     "expected share": 0.1369461724083573,
+     "uses": 35
+    },
+    {
+     "word": "dar",
+     "place": "last",
+     "share there": 0.26666666666666666,
+     "expected share": 0.10236805170138503,
+     "uses": 45
+    }
+   ]
+  },
+  "d. headings": {
+   "paragraph-first words": 90,
+   "seen anywhere else": {
+    "seen": 0.35555555555555557,
+    "shuffle mean": 0.38289156626506027,
+    "shuffle sd": 0.0409666901924885,
+    "ratio": 0.9286063911614572,
+    "p two-sided": 0.5373134328358209
+   },
+   "first sign taken off, the rest is a word seen in the text": {
+    "seen": 0.5777777777777777,
+    "shuffle mean": 0.6276506024096387,
+    "shuffle sd": 0.03581369633010648,
+    "ratio": 0.9205404656023715,
+    "p two-sided": 0.13930348258706468
+   },
+   "comes back as a paragraph-first word": 0.14444444444444443,
+   "note": "the 'shuffle' here is words from other places with the same first sign and the same length"
+  }
+ },
+ {
+  "text": "glossary, own lines (Currier A layout)",
+  "words": 2191,
+  "a. sorted": {
+   "line pairs": 589,
+   "best order": "a b",
+   "same first sign": {
+    "seen": 0.99830220713073,
+    "shuffle mean": 0.9921171477079798,
+    "shuffle sd": 0.0019781662237052418,
+    "ratio": 1.006234202721966,
+    "p two-sided": 0.017982017982017984
+   },
+   "rise, frequency order": {
+    "seen": 1.0,
+    "shuffle mean": -0.008733333333333334,
+    "shuffle sd": 0.1779118258513969,
+    "ratio": -114.50381679389312,
+    "p two-sided": 0.00999000999000999
+   },
+   "rise, alphabet order": {
+    "seen": 1.0,
+    "shuffle mean": -0.008733333333333334,
+    "shuffle sd": 0.1779118258513969,
+    "ratio": -114.50381679389312,
+    "p two-sided": 0.00999000999000999
+   },
+   "rise, best order found": {
+    "seen": 1.0,
+    "shuffle mean": 0.11066666666666666,
+    "shuffle sd": 0.15740111534265286,
+    "ratio": 9.036144578313253,
+    "p two-sided": 0.029850746268656716
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.018957345971563982,
+    "shuffle mean": 0.17184044233807272,
+    "shuffle sd": 0.016971735001569826,
+    "ratio": 0.11031946678924383,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: second": {
+    "seen": 0.6640625,
+    "shuffle mean": 0.2771484375,
+    "shuffle sd": 0.028730860434532653,
+    "ratio": 2.3960535588442564,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.31640625,
+    "shuffle mean": 0.27419921875,
+    "shuffle sd": 0.02788717125630907,
+    "ratio": 1.1539283424745352,
+    "p two-sided": 0.1691542288557214
+   },
+   "comes back in the same place: last": {
+    "seen": 0.1953125,
+    "shuffle mean": 0.27419921875,
+    "shuffle sd": 0.02898979033600598,
+    "ratio": 0.7123014459719353,
+    "p two-sided": 0.009950248756218905
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.9415481832543444,
+    "shuffle mean": 0.7131832543443918,
+    "shuffle sd": 0.013722902741121,
+    "ratio": 1.3202051191175006,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "c. shape": {
+   "lines": 633,
+   "words a line, mean": 3.4612954186413902,
+   "words a line, spread (sd/mean)": 0.46351120552152725,
+   "common words tested": 1,
+   "largest lock in shuffles, 95th percentile": 1.3597348119575716,
+   "words more locked than that": 1,
+   "most locked words": [
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.963855421686747,
+     "expected share": 0.20123350545037305,
+     "lock": 4.789736279401279,
+     "uses": 166
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.963855421686747,
+     "expected share": 0.20123350545037305,
+     "uses": 166
+    }
+   ]
+  }
+ },
+ {
+  "text": "glossary, poured into the book's lines (Currier A layout)",
+  "words": 4919,
+  "a. sorted": {
+   "line pairs": 589,
+   "best order": "y r g h j i a u v s p q",
+   "same first sign": {
+    "seen": 0.22410865874363328,
+    "shuffle mean": 0.21265874363327675,
+    "shuffle sd": 0.011946052842635045,
+    "ratio": 1.0538417321325924,
+    "p two-sided": 0.3936063936063936
+   },
+   "rise, frequency order": {
+    "seen": 0.05470459518599562,
+    "shuffle mean": 0.0002210092642586341,
+    "shuffle sd": 0.024198265606941924,
+    "ratio": 247.5217288718633,
+    "p two-sided": 0.029970029970029972
+   },
+   "rise, alphabet order": {
+    "seen": -0.019693654266958426,
+    "shuffle mean": 0.0003390383158242277,
+    "shuffle sd": 0.02455418249853643,
+    "ratio": -58.08681009720588,
+    "p two-sided": 0.4155844155844156
+   },
+   "rise, best order found": {
+    "seen": 0.12910284463894967,
+    "shuffle mean": 0.15546584740047117,
+    "shuffle sd": 0.014172949163181636,
+    "ratio": 0.830425761012244,
+    "p two-sided": 0.04975124378109453
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.1895734597156398,
+    "shuffle mean": 0.18795418641390207,
+    "shuffle sd": 0.016322592225601937,
+    "ratio": 1.0086152553057364,
+    "p two-sided": 0.9751243781094527
+   },
+   "comes back in the same place: second": {
+    "seen": 0.1793103448275862,
+    "shuffle mean": 0.18301724137931036,
+    "shuffle sd": 0.016370914363550135,
+    "ratio": 0.9797456429580781,
+    "p two-sided": 0.835820895522388
+   },
+   "comes back in the same place: third": {
+    "seen": 0.18620689655172415,
+    "shuffle mean": 0.18417241379310345,
+    "shuffle sd": 0.01726529375970183,
+    "ratio": 1.0110466204830557,
+    "p two-sided": 0.9950248756218906
+   },
+   "comes back in the same place: last": {
+    "seen": 0.21379310344827587,
+    "shuffle mean": 0.18510344827586206,
+    "shuffle sd": 0.017701649492861765,
+    "ratio": 1.1549925484351715,
+    "p two-sided": 0.10945273631840796
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.5971563981042654,
+    "shuffle mean": 0.6050789889415482,
+    "shuffle sd": 0.017795125160815255,
+    "ratio": 0.9869065180214873,
+    "p two-sided": 0.6865671641791045
+   }
+  },
+  "c. shape": {
+   "lines": 633,
+   "words a line, mean": 7.770932069510269,
+   "words a line, spread (sd/mean)": 0.49956767523901646,
+   "common words tested": 4,
+   "largest lock in shuffles, 95th percentile": 2.294942654425318,
+   "words more locked than that": 0,
+   "most locked words": [
+    {
+     "word": "of",
+     "place": "second-to-last",
+     "share there": 0.19387755102040816,
+     "expected share": 0.11942166450909066,
+     "lock": 1.623470513640762,
+     "uses": 98
+    },
+    {
+     "word": "the",
+     "place": "last",
+     "share there": 0.1875,
+     "expected share": 0.12251425198575934,
+     "lock": 1.5304341899895402,
+     "uses": 32
+    },
+    {
+     "word": "a",
+     "place": "second-to-last",
+     "share there": 0.18604651162790697,
+     "expected share": 0.12160404195287908,
+     "lock": 1.5299369053867389,
+     "uses": 43
+    },
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.13333333333333333,
+     "expected share": 0.1265147943121427,
+     "lock": 1.0538951911376282,
+     "uses": 285
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "of",
+     "place": "second-to-last",
+     "share there": 0.19387755102040816,
+     "expected share": 0.11942166450909066,
+     "uses": 98
+    },
+    {
+     "word": "the",
+     "place": "last",
+     "share there": 0.1875,
+     "expected share": 0.12251425198575934,
+     "uses": 32
+    },
+    {
+     "word": "a",
+     "place": "second-to-last",
+     "share there": 0.18604651162790697,
+     "expected share": 0.12160404195287908,
+     "uses": 43
+    },
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.13333333333333333,
+     "expected share": 0.1265147943121427,
+     "uses": 285
+    }
+   ]
+  }
+ },
+ {
+  "text": "inventory (made up), own lines (Currier A layout)",
+  "words": 3174,
+  "a. sorted": {
+   "line pairs": 589,
+   "best order": "i",
+   "same first sign": {
+    "seen": 1.0,
+    "shuffle mean": 1.0,
+    "shuffle sd": 0.0,
+    "ratio": 1.0,
+    "p two-sided": 1.0
+   },
+   "rise, frequency order": {
+    "seen": NaN,
+    "shuffle mean": NaN,
+    "shuffle sd": NaN,
+    "ratio": NaN,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, alphabet order": {
+    "seen": NaN,
+    "shuffle mean": NaN,
+    "shuffle sd": NaN,
+    "ratio": NaN,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, best order found": {
+    "seen": NaN,
+    "shuffle mean": NaN,
+    "shuffle sd": NaN,
+    "ratio": NaN,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 1.0,
+    "shuffle mean": 0.5075197472353871,
+    "shuffle sd": 0.020766275357268854,
+    "ratio": 1.9703666811928033,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: second": {
+    "seen": 0.40562248995983935,
+    "shuffle mean": 0.4668072289156626,
+    "shuffle sd": 0.022656894437823653,
+    "ratio": 0.8689293242138771,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.39558232931726905,
+    "shuffle mean": 0.4645281124497992,
+    "shuffle sd": 0.0225063386106406,
+    "ratio": 0.8515788791147038,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: last": {
+    "seen": 0.3293172690763052,
+    "shuffle mean": 0.4679819277108433,
+    "shuffle sd": 0.022986660003583664,
+    "ratio": 0.703696552315977,
+    "p two-sided": 0.009950248756218905
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.0,
+    "shuffle mean": 0.3318720379146919,
+    "shuffle sd": 0.01715783635550756,
+    "ratio": 0.0,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "c. shape": {
+   "lines": 633,
+   "words a line, mean": 5.014218009478673,
+   "words a line, spread (sd/mean)": 0.2878699039660759,
+   "common words tested": 4,
+   "largest lock in shuffles, 95th percentile": 1.9865983445013793,
+   "words more locked than that": 1,
+   "most locked words": [
+    {
+     "word": "item",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.18778447121820654,
+     "lock": 5.325253965425047,
+     "uses": 498
+    },
+    {
+     "word": "et",
+     "place": "second",
+     "share there": 0.2781456953642384,
+     "expected share": 0.17767265846736038,
+     "lock": 1.5654952076677322,
+     "uses": 151
+    },
+    {
+     "word": "ad",
+     "place": "second",
+     "share there": 0.2647058823529412,
+     "expected share": 0.17766106442577034,
+     "lock": 1.4899487583760345,
+     "uses": 34
+    },
+    {
+     "word": "in",
+     "place": "second",
+     "share there": 0.2375,
+     "expected share": 0.18068452380952366,
+     "lock": 1.3144457255806303,
+     "uses": 80
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "item",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.18778447121820654,
+     "uses": 498
+    },
+    {
+     "word": "et",
+     "place": "second",
+     "share there": 0.2781456953642384,
+     "expected share": 0.17767265846736038,
+     "uses": 151
+    },
+    {
+     "word": "ad",
+     "place": "second",
+     "share there": 0.2647058823529412,
+     "expected share": 0.17766106442577034,
+     "uses": 34
+    },
+    {
+     "word": "in",
+     "place": "second",
+     "share there": 0.2375,
+     "expected share": 0.18068452380952366,
+     "uses": 80
+    }
+   ]
+  }
+ },
+ {
+  "text": "herbal index, own lines (Currier A layout)",
+  "words": 1744,
+  "a. sorted": {
+   "line pairs": 589,
+   "best order": "m g e f o b t c d i p j",
+   "same first sign": {
+    "seen": 0.9049235993208828,
+    "shuffle mean": 0.7475178268251274,
+    "shuffle sd": 0.010806162330733275,
+    "ratio": 1.2105712624463987,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, frequency order": {
+    "seen": -0.03571428571428571,
+    "shuffle mean": 0.0002839805502049524,
+    "shuffle sd": 0.0320882250125425,
+    "ratio": -125.7631400760026,
+    "p two-sided": 0.26573426573426573
+   },
+   "rise, alphabet order": {
+    "seen": 0.32142857142857145,
+    "shuffle mean": -0.0018170759250092656,
+    "shuffle sd": 0.03165950056221477,
+    "ratio": -176.89330809164312,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, best order found": {
+    "seen": 0.4642857142857143,
+    "shuffle mean": 0.14991761890457062,
+    "shuffle sd": 0.020718707648811722,
+    "ratio": 3.096938956729651,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.5165876777251185,
+    "shuffle mean": 0.4652369668246446,
+    "shuffle sd": 0.014717399254935357,
+    "ratio": 1.1103753883767125,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: second": {
+    "seen": 0.5654450261780105,
+    "shuffle mean": 0.4503403141361257,
+    "shuffle sd": 0.03984385211285464,
+    "ratio": 1.2555949543684242,
+    "p two-sided": 0.01990049751243781
+   },
+   "comes back in the same place: third": {
+    "seen": 0.675392670157068,
+    "shuffle mean": 0.45455497382198956,
+    "shuffle sd": 0.0393394097057774,
+    "ratio": 1.4858327574291637,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: last": {
+    "seen": 0.4816753926701571,
+    "shuffle mean": 0.4533769633507854,
+    "shuffle sd": 0.036518455966285925,
+    "ratio": 1.0624169986719785,
+    "p two-sided": 0.47761194029850745
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.3949447077409163,
+    "shuffle mean": 0.36639810426540287,
+    "shuffle sd": 0.011381547258961813,
+    "ratio": 1.0779114387961886,
+    "p two-sided": 0.01990049751243781
+   }
+  },
+  "c. shape": {
+   "lines": 633,
+   "words a line, mean": 2.755134281200632,
+   "words a line, spread (sd/mean)": 0.7121758148483734,
+   "common words tested": 5,
+   "largest lock in shuffles, 95th percentile": 2.0573890605891085,
+   "words more locked than that": 4,
+   "most locked words": [
+    {
+     "word": "receipts",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.16716853408029883,
+     "lock": 5.981987013893736,
+     "uses": 34
+    },
+    {
+     "word": "the",
+     "place": "second-to-last",
+     "share there": 0.6349206349206349,
+     "expected share": 0.16871549966788063,
+     "lock": 3.763262036804485,
+     "uses": 63
+    },
+    {
+     "word": "and",
+     "place": "second-to-last",
+     "share there": 0.7222222222222222,
+     "expected share": 0.21623677248677253,
+     "lock": 3.3399602385685876,
+     "uses": 36
+    },
+    {
+     "word": "or",
+     "place": "inner",
+     "share there": 0.5543478260869565,
+     "expected share": 0.18825051759834355,
+     "lock": 2.9447346714325016,
+     "uses": 92
+    },
+    {
+     "word": "of",
+     "place": "second",
+     "share there": 0.24390243902439024,
+     "expected share": 0.16508200471615112,
+     "lock": 1.477462303924442,
+     "uses": 41
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "receipts",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.16716853408029883,
+     "uses": 34
+    },
+    {
+     "word": "and",
+     "place": "second-to-last",
+     "share there": 0.7222222222222222,
+     "expected share": 0.21623677248677253,
+     "uses": 36
+    },
+    {
+     "word": "the",
+     "place": "second-to-last",
+     "share there": 0.6349206349206349,
+     "expected share": 0.16871549966788063,
+     "uses": 63
+    },
+    {
+     "word": "of",
+     "place": "second",
+     "share there": 0.24390243902439024,
+     "expected share": 0.16508200471615112,
+     "uses": 41
+    },
+    {
+     "word": "or",
+     "place": "inner",
+     "share there": 0.5543478260869565,
+     "expected share": 0.18825051759834355,
+     "uses": 92
+    }
+   ]
+  }
+ },
+ {
+  "text": "Latin prose 1484, poured into the book's lines (Currier A layout)",
+  "words": 4919,
+  "a. sorted": {
+   "line pairs": 589,
+   "best order": "e r t n m c l o u i f a",
+   "same first sign": {
+    "seen": 0.07130730050933787,
+    "shuffle mean": 0.07646179966044142,
+    "shuffle sd": 0.00970963927163456,
+    "ratio": 0.9325872635225155,
+    "p two-sided": 0.6793206793206793
+   },
+   "rise, frequency order": {
+    "seen": -0.0018281535648994515,
+    "shuffle mean": -0.0003217422916220954,
+    "shuffle sd": 0.024891231950726882,
+    "ratio": 5.682043090085035,
+    "p two-sided": 0.9790209790209791
+   },
+   "rise, alphabet order": {
+    "seen": -0.03473491773308958,
+    "shuffle mean": 0.000664364888036336,
+    "shuffle sd": 0.02514006426667704,
+    "ratio": -52.2828920651656,
+    "p two-sided": 0.15584415584415584
+   },
+   "rise, best order found": {
+    "seen": 0.1590493601462523,
+    "shuffle mean": 0.16129575410568606,
+    "shuffle sd": 0.013759084399898851,
+    "ratio": 0.9860728264554202,
+    "p two-sided": 0.8656716417910447
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.4028436018957346,
+    "shuffle mean": 0.40968404423380733,
+    "shuffle sd": 0.021630345368354634,
+    "ratio": 0.9833031272895537,
+    "p two-sided": 0.7960199004975125
+   },
+   "comes back in the same place: second": {
+    "seen": 0.44310344827586207,
+    "shuffle mean": 0.4057586206896552,
+    "shuffle sd": 0.022922891994856316,
+    "ratio": 1.092037052774709,
+    "p two-sided": 0.14925373134328357
+   },
+   "comes back in the same place: third": {
+    "seen": 0.4103448275862069,
+    "shuffle mean": 0.40831896551724145,
+    "shuffle sd": 0.02166071578236782,
+    "ratio": 1.0049614694394593,
+    "p two-sided": 0.8955223880597015
+   },
+   "comes back in the same place: last": {
+    "seen": 0.44310344827586207,
+    "shuffle mean": 0.40507758620689654,
+    "shuffle sd": 0.022134330395229586,
+    "ratio": 1.0938730341143672,
+    "p two-sided": 0.13930348258706468
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.353870458135861,
+    "shuffle mean": 0.33418641390205367,
+    "shuffle sd": 0.015855219462284974,
+    "ratio": 1.0589013898080744,
+    "p two-sided": 0.26865671641791045
+   }
+  },
+  "c. shape": {
+   "lines": 633,
+   "words a line, mean": 7.770932069510269,
+   "words a line, spread (sd/mean)": 0.49956767523901646,
+   "common words tested": 10,
+   "largest lock in shuffles, 95th percentile": 2.429448944672439,
+   "words more locked than that": 0,
+   "most locked words": [
+    {
+     "word": "sed",
+     "place": "first",
+     "share there": 0.25806451612903225,
+     "expected share": 0.11950141256592872,
+     "lock": 2.159510173042168,
+     "uses": 31
+    },
+    {
+     "word": "de",
+     "place": "second",
+     "share there": 0.225,
+     "expected share": 0.1139039118561177,
+     "lock": 1.9753491897997129,
+     "uses": 40
+    },
+    {
+     "word": "cum",
+     "place": "second",
+     "share there": 0.21621621621621623,
+     "expected share": 0.1323928359222477,
+     "lock": 1.6331413607847838,
+     "uses": 37
+    },
+    {
+     "word": "ut",
+     "place": "last",
+     "share there": 0.15789473684210525,
+     "expected share": 0.1102705715486709,
+     "lock": 1.4318846327228307,
+     "uses": 38
+    },
+    {
+     "word": "non",
+     "place": "second-to-last",
+     "share there": 0.1836734693877551,
+     "expected share": 0.13810650234119617,
+     "lock": 1.3299407795730314,
+     "uses": 49
+    },
+    {
+     "word": "quod",
+     "place": "second-to-last",
+     "share there": 0.19444444444444445,
+     "expected share": 0.14888025917437678,
+     "lock": 1.306045848675615,
+     "uses": 36
+    },
+    {
+     "word": "ad",
+     "place": "second",
+     "share there": 0.14285714285714285,
+     "expected share": 0.11147188987907083,
+     "lock": 1.2815530714704846,
+     "uses": 77
+    },
+    {
+     "word": "est",
+     "place": "inner",
+     "share there": 0.5675675675675675,
+     "expected share": 0.4499041057864588,
+     "lock": 1.26153009111892,
+     "uses": 37
+    },
+    {
+     "word": "in",
+     "place": "last",
+     "share there": 0.13636363636363635,
+     "expected share": 0.10922711478890261,
+     "lock": 1.2484412558839355,
+     "uses": 132
+    },
+    {
+     "word": "et",
+     "place": "second-to-last",
+     "share there": 0.12937062937062938,
+     "expected share": 0.11647078163134364,
+     "lock": 1.1107560845613338,
+     "uses": 286
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "sed",
+     "place": "first",
+     "share there": 0.25806451612903225,
+     "expected share": 0.11950141256592872,
+     "uses": 31
+    },
+    {
+     "word": "de",
+     "place": "second",
+     "share there": 0.225,
+     "expected share": 0.1139039118561177,
+     "uses": 40
+    },
+    {
+     "word": "cum",
+     "place": "second",
+     "share there": 0.21621621621621623,
+     "expected share": 0.1323928359222477,
+     "uses": 37
+    },
+    {
+     "word": "quod",
+     "place": "second-to-last",
+     "share there": 0.19444444444444445,
+     "expected share": 0.14888025917437678,
+     "uses": 36
+    },
+    {
+     "word": "non",
+     "place": "second-to-last",
+     "share there": 0.1836734693877551,
+     "expected share": 0.13810650234119617,
+     "uses": 49
+    }
+   ]
+  }
+ },
+ {
+  "text": "book, Currier B",
+  "words": 9416,
+  "a. sorted": {
+   "line pairs": 976,
+   "best order": "f c cth t r k p d o s a q",
+   "same first sign": {
+    "seen": 0.09118852459016394,
+    "shuffle mean": 0.14102868852459016,
+    "shuffle sd": 0.010542194561143777,
+    "ratio": 0.6465955653715382,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, frequency order": {
+    "seen": -0.04171364148816235,
+    "shuffle mean": 0.0001782386262981987,
+    "shuffle sd": 0.017935088343578653,
+    "ratio": -234.0325571089969,
+    "p two-sided": 0.027972027972027972
+   },
+   "rise, alphabet order": {
+    "seen": 0.014656144306651634,
+    "shuffle mean": -0.0004989894975932671,
+    "shuffle sd": 0.01791581951109087,
+    "ratio": -29.37164885702274,
+    "p two-sided": 0.41358641358641357
+   },
+   "rise, best order found": {
+    "seen": 0.1161217587373168,
+    "shuffle mean": 0.08119423359629391,
+    "shuffle sd": 0.00951222805071744,
+    "ratio": 1.4301724838574885,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.5563241106719368,
+    "shuffle mean": 0.5973616600790514,
+    "shuffle sd": 0.015610430997811885,
+    "ratio": 0.9313020032091045,
+    "p two-sided": 0.029850746268656716
+   },
+   "comes back in the same place: second": {
+    "seen": 0.6731160896130346,
+    "shuffle mean": 0.6024338085539714,
+    "shuffle sd": 0.01661600882420637,
+    "ratio": 1.1173278791054615,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.6384928716904277,
+    "shuffle mean": 0.6029633401221995,
+    "shuffle sd": 0.016857218010300316,
+    "ratio": 1.0589248619344378,
+    "p two-sided": 0.03980099502487562
+   },
+   "comes back in the same place: last": {
+    "seen": 0.5580448065173116,
+    "shuffle mean": 0.6025356415478614,
+    "shuffle sd": 0.015578248184083984,
+    "ratio": 0.9261606584529062,
+    "p two-sided": 0.009950248756218905
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.31719367588932806,
+    "shuffle mean": 0.1985869565217391,
+    "shuffle sd": 0.011436828218415391,
+    "ratio": 1.5972533213912525,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "c. shape": {
+   "lines": 1012,
+   "words a line, mean": 9.304347826086957,
+   "words a line, spread (sd/mean)": 0.2802782334896547,
+   "common words tested": 54,
+   "largest lock in shuffles, 95th percentile": 2.8779755924075774,
+   "words more locked than that": 6,
+   "most locked words": [
+    {
+     "word": "am",
+     "place": "last",
+     "share there": 0.8378378378378378,
+     "expected share": 0.0994659244659245,
+     "lock": 8.42336551272761,
+     "uses": 37
+    },
+    {
+     "word": "saiin",
+     "place": "first",
+     "share there": 0.6571428571428571,
+     "expected share": 0.10605989248846394,
+     "lock": 6.195960053554968,
+     "uses": 35
+    },
+    {
+     "word": "daiin",
+     "place": "first",
+     "share there": 0.3486238532110092,
+     "expected share": 0.10257925855463282,
+     "lock": 3.398580357503122,
+     "uses": 109
+    },
+    {
+     "word": "dain",
+     "place": "first",
+     "share there": 0.3333333333333333,
+     "expected share": 0.10489512315170207,
+     "lock": 3.177777224697643,
+     "uses": 48
+    },
+    {
+     "word": "dy",
+     "place": "last",
+     "share there": 0.2857142857142857,
+     "expected share": 0.09723456107384676,
+     "lock": 2.9384025860649916,
+     "uses": 56
+    },
+    {
+     "word": "y",
+     "place": "first",
+     "share there": 0.2962962962962963,
+     "expected share": 0.10150996123218341,
+     "lock": 2.9188888725765416,
+     "uses": 54
+    },
+    {
+     "word": "o",
+     "place": "second",
+     "share there": 0.26666666666666666,
+     "expected share": 0.10402026823079456,
+     "lock": 2.563602951638243,
+     "uses": 30
+    },
+    {
+     "word": "ar",
+     "place": "second",
+     "share there": 0.24074074074074073,
+     "expected share": 0.09622662100732275,
+     "lock": 2.501810187457591,
+     "uses": 108
+    },
+    {
+     "word": "shey",
+     "place": "second",
+     "share there": 0.23684210526315788,
+     "expected share": 0.09984368028862481,
+     "lock": 2.372129158084944,
+     "uses": 76
+    },
+    {
+     "word": "okeedy",
+     "place": "second-to-last",
+     "share there": 0.25,
+     "expected share": 0.10593642468642468,
+     "lock": 2.3599059600133594,
+     "uses": 40
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "am",
+     "place": "last",
+     "share there": 0.8378378378378378,
+     "expected share": 0.0994659244659245,
+     "uses": 37
+    },
+    {
+     "word": "saiin",
+     "place": "first",
+     "share there": 0.6571428571428571,
+     "expected share": 0.10605989248846394,
+     "uses": 35
+    },
+    {
+     "word": "daiin",
+     "place": "first",
+     "share there": 0.3486238532110092,
+     "expected share": 0.10257925855463282,
+     "uses": 109
+    },
+    {
+     "word": "dain",
+     "place": "first",
+     "share there": 0.3333333333333333,
+     "expected share": 0.10489512315170207,
+     "uses": 48
+    },
+    {
+     "word": "y",
+     "place": "first",
+     "share there": 0.2962962962962963,
+     "expected share": 0.10150996123218341,
+     "uses": 54
+    }
+   ]
+  },
+  "d. headings": {
+   "paragraph-first words": 189,
+   "seen anywhere else": {
+    "seen": 0.3915343915343915,
+    "shuffle mean": 0.5657142857142857,
+    "shuffle sd": 0.03223004049336708,
+    "ratio": 0.6921062476618032,
+    "p two-sided": 0.009950248756218905
+   },
+   "first sign taken off, the rest is a word seen in the text": {
+    "seen": 0.6772486772486772,
+    "shuffle mean": 0.6780952380952382,
+    "shuffle sd": 0.027396217276997113,
+    "ratio": 0.9987515605493131,
+    "p two-sided": 0.8955223880597015
+   },
+   "comes back as a paragraph-first word": 0.2328042328042328,
+   "note": "the 'shuffle' here is words from other places with the same first sign and the same length"
+  }
+ },
+ {
+  "text": "glossary, own lines (Currier B layout)",
+  "words": 3386,
+  "a. sorted": {
+   "line pairs": 976,
+   "best order": "a b c",
+   "same first sign": {
+    "seen": 0.9979508196721312,
+    "shuffle mean": 0.9680778688524591,
+    "shuffle sd": 0.003660478529330908,
+    "ratio": 1.03085800407263,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, frequency order": {
+    "seen": 1.0,
+    "shuffle mean": 0.0015250745353499178,
+    "shuffle sd": 0.03056316825867038,
+    "ratio": 655.7056568848662,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, alphabet order": {
+    "seen": 1.0,
+    "shuffle mean": 0.0015250745353499178,
+    "shuffle sd": 0.03056316825867038,
+    "ratio": 655.7056568848662,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, best order found": {
+    "seen": 1.0,
+    "shuffle mean": 0.02924249200775109,
+    "shuffle sd": 0.02468786213693767,
+    "ratio": 34.19681194526573,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.01383399209486166,
+    "shuffle mean": 0.16460474308300393,
+    "shuffle sd": 0.013014385449344112,
+    "ratio": 0.08404370272541722,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: second": {
+    "seen": 0.5904255319148937,
+    "shuffle mean": 0.2680851063829788,
+    "shuffle sd": 0.021586833923088324,
+    "ratio": 2.202380952380952,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.35638297872340424,
+    "shuffle mean": 0.2679787234042553,
+    "shuffle sd": 0.02407207282111232,
+    "ratio": 1.3298928146089717,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: last": {
+    "seen": 0.19414893617021275,
+    "shuffle mean": 0.26711436170212766,
+    "shuffle sd": 0.024337035587987194,
+    "ratio": 0.7268382535968536,
+    "p two-sided": 0.01990049751243781
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.9446640316205533,
+    "shuffle mean": 0.7155286561264822,
+    "shuffle sd": 0.011318943517919655,
+    "ratio": 1.3202322835461218,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "c. shape": {
+   "lines": 1012,
+   "words a line, mean": 3.3458498023715415,
+   "words a line, spread (sd/mean)": 0.45689301649512665,
+   "common words tested": 3,
+   "largest lock in shuffles, 95th percentile": 1.9363762102351303,
+   "words more locked than that": 3,
+   "most locked words": [
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.95,
+     "expected share": 0.19934523809523838,
+     "lock": 4.765601672140931,
+     "uses": 200
+    },
+    {
+     "word": "of",
+     "place": "inner",
+     "share there": 0.4576271186440678,
+     "expected share": 0.18547215496368039,
+     "lock": 2.4673629242819843,
+     "uses": 59
+    },
+    {
+     "word": "a",
+     "place": "second-to-last",
+     "share there": 0.4,
+     "expected share": 0.17214285714285724,
+     "lock": 2.3236514522821565,
+     "uses": 30
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.95,
+     "expected share": 0.19934523809523838,
+     "uses": 200
+    },
+    {
+     "word": "a",
+     "place": "second-to-last",
+     "share there": 0.4,
+     "expected share": 0.17214285714285724,
+     "uses": 30
+    },
+    {
+     "word": "of",
+     "place": "inner",
+     "share there": 0.4576271186440678,
+     "expected share": 0.18547215496368039,
+     "uses": 59
+    }
+   ]
+  }
+ },
+ {
+  "text": "glossary, poured into the book's lines (Currier B layout)",
+  "words": 9416,
+  "a. sorted": {
+   "line pairs": 976,
+   "best order": "y v k a l m o n t \u00f0 i b",
+   "same first sign": {
+    "seen": 0.21106557377049182,
+    "shuffle mean": 0.19151127049180328,
+    "shuffle sd": 0.009238359412044359,
+    "ratio": 1.1021052349998663,
+    "p two-sided": 0.04995004995004995
+   },
+   "rise, frequency order": {
+    "seen": 0.02857142857142857,
+    "shuffle mean": 0.0004119785626840814,
+    "shuffle sd": 0.018207202370834324,
+    "ratio": 69.351736132295,
+    "p two-sided": 0.12987012987012986
+   },
+   "rise, alphabet order": {
+    "seen": 0.05974025974025974,
+    "shuffle mean": -0.0002021216899164899,
+    "shuffle sd": 0.018632723970238966,
+    "ratio": -295.5658037736696,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, best order found": {
+    "seen": 0.11688311688311688,
+    "shuffle mean": 0.12393687075284071,
+    "shuffle sd": 0.010308543168837656,
+    "ratio": 0.9430859127967602,
+    "p two-sided": 0.5074626865671642
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.2124505928853755,
+    "shuffle mean": 0.20362648221343874,
+    "shuffle sd": 0.014557422120665162,
+    "ratio": 1.043334789149318,
+    "p two-sided": 0.4975124378109453
+   },
+   "comes back in the same place: second": {
+    "seen": 0.20570264765784113,
+    "shuffle mean": 0.20008655804480655,
+    "shuffle sd": 0.01468019915491987,
+    "ratio": 1.0280683003791635,
+    "p two-sided": 0.7064676616915423
+   },
+   "comes back in the same place: third": {
+    "seen": 0.1945010183299389,
+    "shuffle mean": 0.20057026476578416,
+    "shuffle sd": 0.013645560385310047,
+    "ratio": 0.969740048740861,
+    "p two-sided": 0.6467661691542289
+   },
+   "comes back in the same place: last": {
+    "seen": 0.1955193482688391,
+    "shuffle mean": 0.19994908350305501,
+    "shuffle sd": 0.01397924454925654,
+    "ratio": 0.9778456837280365,
+    "p two-sided": 0.8258706467661692
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.5780632411067194,
+    "shuffle mean": 0.5535375494071146,
+    "shuffle sd": 0.013631622593365655,
+    "ratio": 1.0443071869756149,
+    "p two-sided": 0.07960199004975124
+   }
+  },
+  "c. shape": {
+   "lines": 1012,
+   "words a line, mean": 9.304347826086957,
+   "words a line, spread (sd/mean)": 0.2802782334896547,
+   "common words tested": 6,
+   "largest lock in shuffles, 95th percentile": 2.2055660920837306,
+   "words more locked than that": 0,
+   "most locked words": [
+    {
+     "word": "of",
+     "place": "second",
+     "share there": 0.1507537688442211,
+     "expected share": 0.10588205764085154,
+     "lock": 1.423789565514234,
+     "uses": 199
+    },
+    {
+     "word": "a",
+     "place": "last",
+     "share there": 0.13513513513513514,
+     "expected share": 0.10510293010293004,
+     "lock": 1.285740892311887,
+     "uses": 74
+    },
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.1351931330472103,
+     "expected share": 0.10564601895356429,
+     "lock": 1.2796803361481437,
+     "uses": 466
+    },
+    {
+     "word": "for",
+     "place": "inner",
+     "share there": 0.65625,
+     "expected share": 0.5466016622266622,
+     "lock": 1.2006000811023319,
+     "uses": 32
+    },
+    {
+     "word": "the",
+     "place": "first",
+     "share there": 0.11764705882352941,
+     "expected share": 0.10064029108146749,
+     "lock": 1.1689856772005467,
+     "uses": 68
+    },
+    {
+     "word": "in",
+     "place": "second",
+     "share there": 0.125,
+     "expected share": 0.10852480852480843,
+     "lock": 1.1518103712795347,
+     "uses": 56
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "of",
+     "place": "second",
+     "share there": 0.1507537688442211,
+     "expected share": 0.10588205764085154,
+     "uses": 199
+    },
+    {
+     "word": "to",
+     "place": "second",
+     "share there": 0.1351931330472103,
+     "expected share": 0.10564601895356429,
+     "uses": 466
+    },
+    {
+     "word": "a",
+     "place": "last",
+     "share there": 0.13513513513513514,
+     "expected share": 0.10510293010293004,
+     "uses": 74
+    },
+    {
+     "word": "in",
+     "place": "second",
+     "share there": 0.125,
+     "expected share": 0.10852480852480843,
+     "uses": 56
+    },
+    {
+     "word": "the",
+     "place": "first",
+     "share there": 0.11764705882352941,
+     "expected share": 0.10064029108146749,
+     "uses": 68
+    }
+   ]
+  }
+ },
+ {
+  "text": "inventory (made up), own lines (Currier B layout)",
+  "words": 5074,
+  "a. sorted": {
+   "line pairs": 976,
+   "best order": "i",
+   "same first sign": {
+    "seen": 1.0,
+    "shuffle mean": 1.0,
+    "shuffle sd": 0.0,
+    "ratio": 1.0,
+    "p two-sided": 1.0
+   },
+   "rise, frequency order": {
+    "seen": NaN,
+    "shuffle mean": NaN,
+    "shuffle sd": NaN,
+    "ratio": NaN,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, alphabet order": {
+    "seen": NaN,
+    "shuffle mean": NaN,
+    "shuffle sd": NaN,
+    "ratio": NaN,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, best order found": {
+    "seen": NaN,
+    "shuffle mean": NaN,
+    "shuffle sd": NaN,
+    "ratio": NaN,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 1.0,
+    "shuffle mean": 0.5522134387351778,
+    "shuffle sd": 0.015440791267413503,
+    "ratio": 1.8108939947033142,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: second": {
+    "seen": 0.43467336683417085,
+    "shuffle mean": 0.5131846733668342,
+    "shuffle sd": 0.018415130417532757,
+    "ratio": 0.8470115913291473,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.4271356783919598,
+    "shuffle mean": 0.5123994974874373,
+    "shuffle sd": 0.018649458347608255,
+    "ratio": 0.8335989408389927,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: last": {
+    "seen": 0.4082914572864322,
+    "shuffle mean": 0.5138128140703517,
+    "shuffle sd": 0.018978789824643714,
+    "ratio": 0.7946307412071053,
+    "p two-sided": 0.009950248756218905
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.0,
+    "shuffle mean": 0.28384387351778656,
+    "shuffle sd": 0.012478304533045936,
+    "ratio": 0.0,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "c. shape": {
+   "lines": 1012,
+   "words a line, mean": 5.013833992094861,
+   "words a line, spread (sd/mean)": 0.2863365469457742,
+   "common words tested": 8,
+   "largest lock in shuffles, 95th percentile": 2.184397163120567,
+   "words more locked than that": 1,
+   "most locked words": [
+    {
+     "word": "item",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.18759870782483803,
+     "lock": 5.330527121400568,
+     "uses": 796
+    },
+    {
+     "word": "quod",
+     "place": "second",
+     "share there": 0.3157894736842105,
+     "expected share": 0.18038847117794496,
+     "lock": 1.7506078499478976,
+     "uses": 38
+    },
+    {
+     "word": "non",
+     "place": "second",
+     "share there": 0.26666666666666666,
+     "expected share": 0.16785714285714287,
+     "lock": 1.5886524822695034,
+     "uses": 30
+    },
+    {
+     "word": "et",
+     "place": "second",
+     "share there": 0.2612244897959184,
+     "expected share": 0.17544217687074865,
+     "lock": 1.48894920511826,
+     "uses": 245
+    },
+    {
+     "word": "cum",
+     "place": "second",
+     "share there": 0.25,
+     "expected share": 0.17119047619047625,
+     "lock": 1.460361613351877,
+     "uses": 40
+    },
+    {
+     "word": "de",
+     "place": "inner",
+     "share there": 0.45,
+     "expected share": 0.3090476190476191,
+     "lock": 1.4560862865947608,
+     "uses": 40
+    },
+    {
+     "word": "in",
+     "place": "last",
+     "share there": 0.25675675675675674,
+     "expected share": 0.18037323037323028,
+     "lock": 1.4234748483767399,
+     "uses": 148
+    },
+    {
+     "word": "ad",
+     "place": "second",
+     "share there": 0.23728813559322035,
+     "expected share": 0.1808716707021791,
+     "lock": 1.3119143239625173,
+     "uses": 59
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "item",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.18759870782483803,
+     "uses": 796
+    },
+    {
+     "word": "quod",
+     "place": "second",
+     "share there": 0.3157894736842105,
+     "expected share": 0.18038847117794496,
+     "uses": 38
+    },
+    {
+     "word": "non",
+     "place": "second",
+     "share there": 0.26666666666666666,
+     "expected share": 0.16785714285714287,
+     "uses": 30
+    },
+    {
+     "word": "et",
+     "place": "second",
+     "share there": 0.2612244897959184,
+     "expected share": 0.17544217687074865,
+     "uses": 245
+    },
+    {
+     "word": "in",
+     "place": "last",
+     "share there": 0.25675675675675674,
+     "expected share": 0.18037323037323028,
+     "uses": 148
+    }
+   ]
+  }
+ },
+ {
+  "text": "herbal index, own lines (Currier B layout)",
+  "words": 2364,
+  "a. sorted": {
+   "line pairs": 976,
+   "best order": "p m n g h o j y q k z v",
+   "same first sign": {
+    "seen": 0.6219262295081968,
+    "shuffle mean": 0.4186936475409836,
+    "shuffle sd": 0.00989294596650549,
+    "ratio": 1.4853968603555654,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, frequency order": {
+    "seen": -0.013550135501355014,
+    "shuffle mean": -0.0009341426535178177,
+    "shuffle sd": 0.021182417487783625,
+    "ratio": 14.505424252203426,
+    "p two-sided": 0.5814185814185814
+   },
+   "rise, alphabet order": {
+    "seen": 0.1111111111111111,
+    "shuffle mean": 0.00017624009332937085,
+    "shuffle sd": 0.01994240067659611,
+    "ratio": 630.4530882394521,
+    "p two-sided": 0.001998001998001998
+   },
+   "rise, best order found": {
+    "seen": 0.17615176151761516,
+    "shuffle mean": 0.1332102519749009,
+    "shuffle sd": 0.011429399250102217,
+    "ratio": 1.3223588943500022,
+    "p two-sided": 0.009950248756218905
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.6936758893280632,
+    "shuffle mean": 0.6402766798418972,
+    "shuffle sd": 0.011326559206620332,
+    "ratio": 1.0834002098894995,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: second": {
+    "seen": 0.6105769230769231,
+    "shuffle mean": 0.46471153846153845,
+    "shuffle sd": 0.037826610221223925,
+    "ratio": 1.3138837161183532,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: third": {
+    "seen": 0.6730769230769231,
+    "shuffle mean": 0.4649278846153846,
+    "shuffle sd": 0.03213897358871,
+    "ratio": 1.4477017734346727,
+    "p two-sided": 0.009950248756218905
+   },
+   "comes back in the same place: last": {
+    "seen": 0.4951923076923077,
+    "shuffle mean": 0.45995192307692306,
+    "shuffle sd": 0.031335349423944676,
+    "ratio": 1.0766175394585555,
+    "p two-sided": 0.26865671641791045
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.2381422924901186,
+    "shuffle mean": 0.23255928853754942,
+    "shuffle sd": 0.007526602717884811,
+    "ratio": 1.0240067983853836,
+    "p two-sided": 0.5074626865671642
+   }
+  },
+  "c. shape": {
+   "lines": 1012,
+   "words a line, mean": 2.33596837944664,
+   "words a line, spread (sd/mean)": 0.7411978723885467,
+   "common words tested": 5,
+   "largest lock in shuffles, 95th percentile": 1.93534873978915,
+   "words more locked than that": 4,
+   "most locked words": [
+    {
+     "word": "receipts",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.16716853408029883,
+     "lock": 5.981987013893736,
+     "uses": 34
+    },
+    {
+     "word": "the",
+     "place": "second-to-last",
+     "share there": 0.6621621621621622,
+     "expected share": 0.178996528996529,
+     "lock": 3.699301689671326,
+     "uses": 74
+    },
+    {
+     "word": "and",
+     "place": "second-to-last",
+     "share there": 0.7027027027027027,
+     "expected share": 0.2171492921492922,
+     "lock": 3.2360349681434277,
+     "uses": 37
+    },
+    {
+     "word": "or",
+     "place": "inner",
+     "share there": 0.5483870967741935,
+     "expected share": 0.18622631848438284,
+     "lock": 2.9447346714325016,
+     "uses": 93
+    },
+    {
+     "word": "of",
+     "place": "second",
+     "share there": 0.32653061224489793,
+     "expected share": 0.17622507877609925,
+     "lock": 1.852917953067098,
+     "uses": 49
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "receipts",
+     "place": "first",
+     "share there": 1.0,
+     "expected share": 0.16716853408029883,
+     "uses": 34
+    },
+    {
+     "word": "and",
+     "place": "second-to-last",
+     "share there": 0.7027027027027027,
+     "expected share": 0.2171492921492922,
+     "uses": 37
+    },
+    {
+     "word": "the",
+     "place": "second-to-last",
+     "share there": 0.6621621621621622,
+     "expected share": 0.178996528996529,
+     "uses": 74
+    },
+    {
+     "word": "of",
+     "place": "second",
+     "share there": 0.32653061224489793,
+     "expected share": 0.17622507877609925,
+     "uses": 49
+    },
+    {
+     "word": "or",
+     "place": "inner",
+     "share there": 0.5483870967741935,
+     "expected share": 0.18622631848438284,
+     "uses": 93
+    }
+   ]
+  }
+ },
+ {
+  "text": "Latin prose 1484, poured into the book's lines (Currier B layout)",
+  "words": 9416,
+  "a. sorted": {
+   "line pairs": 976,
+   "best order": "u f v h t r b n p m k i",
+   "same first sign": {
+    "seen": 0.07684426229508197,
+    "shuffle mean": 0.07026024590163933,
+    "shuffle sd": 0.0076851450483472325,
+    "ratio": 1.0937089859130285,
+    "p two-sided": 0.3876123876123876
+   },
+   "rise, frequency order": {
+    "seen": -0.00776914539400666,
+    "shuffle mean": 0.0003710265549186965,
+    "shuffle sd": 0.018598824299020694,
+    "ratio": -20.9395939212737,
+    "p two-sided": 0.6453546453546454
+   },
+   "rise, alphabet order": {
+    "seen": -0.029966703662597113,
+    "shuffle mean": 3.901898298352288e-05,
+    "shuffle sd": 0.018775724904045284,
+    "ratio": -768.0031966812563,
+    "p two-sided": 0.11188811188811189
+   },
+   "rise, best order found": {
+    "seen": 0.1120976692563818,
+    "shuffle mean": 0.12222957315424512,
+    "shuffle sd": 0.011142687374035478,
+    "ratio": 0.9171075899522485,
+    "p two-sided": 0.3681592039800995
+   }
+  },
+  "b. unique": {
+   "comes back in the same place: first": {
+    "seen": 0.43774703557312256,
+    "shuffle mean": 0.44002964426877467,
+    "shuffle sd": 0.01746648489212162,
+    "ratio": 0.9948126024567157,
+    "p two-sided": 0.9353233830845771
+   },
+   "comes back in the same place: second": {
+    "seen": 0.4439918533604888,
+    "shuffle mean": 0.4386099796334012,
+    "shuffle sd": 0.016473789254106027,
+    "ratio": 1.012270294742463,
+    "p two-sided": 0.736318407960199
+   },
+   "comes back in the same place: third": {
+    "seen": 0.45417515274949083,
+    "shuffle mean": 0.4395162932790224,
+    "shuffle sd": 0.01777529766337842,
+    "ratio": 1.033352254955341,
+    "p two-sided": 0.4975124378109453
+   },
+   "comes back in the same place: last": {
+    "seen": 0.43584521384928715,
+    "shuffle mean": 0.44024439918533603,
+    "shuffle sd": 0.01726535092049213,
+    "ratio": 0.9900074019245003,
+    "p two-sided": 0.8656716417910447
+   },
+   "line-first words seen once in the whole text": {
+    "seen": 0.30039525691699603,
+    "shuffle mean": 0.2944219367588933,
+    "shuffle sd": 0.013573672089940071,
+    "ratio": 1.0202882985685757,
+    "p two-sided": 0.6766169154228856
+   }
+  },
+  "c. shape": {
+   "lines": 1012,
+   "words a line, mean": 9.304347826086957,
+   "words a line, spread (sd/mean)": 0.2802782334896547,
+   "common words tested": 25,
+   "largest lock in shuffles, 95th percentile": 2.752742565895847,
+   "words more locked than that": 0,
+   "most locked words": [
+    {
+     "word": "ibi",
+     "place": "last",
+     "share there": 0.2777777777777778,
+     "expected share": 0.10127638565138569,
+     "lock": 2.7427694619153025,
+     "uses": 36
+    },
+    {
+     "word": "sed",
+     "place": "first",
+     "share there": 0.21153846153846154,
+     "expected share": 0.1029369935619935,
+     "lock": 2.0550285589122352,
+     "uses": 52
+    },
+    {
+     "word": "nobis",
+     "place": "last",
+     "share there": 0.1875,
+     "expected share": 0.09869016674115359,
+     "lock": 1.8998853299313851,
+     "uses": 32
+    },
+    {
+     "word": "non",
+     "place": "last",
+     "share there": 0.1978021978021978,
+     "expected share": 0.1072083899006976,
+     "lock": 1.8450253565547736,
+     "uses": 91
+    },
+    {
+     "word": "nos",
+     "place": "second",
+     "share there": 0.16666666666666666,
+     "expected share": 0.09092867009533676,
+     "lock": 1.8329385714309936,
+     "uses": 36
+    },
+    {
+     "word": "quae",
+     "place": "last",
+     "share there": 0.15789473684210525,
+     "expected share": 0.10008953035268826,
+     "lock": 1.577534995775554,
+     "uses": 38
+    },
+    {
+     "word": "enim",
+     "place": "last",
+     "share there": 0.18181818181818182,
+     "expected share": 0.11542909952000863,
+     "lock": 1.5751503093608143,
+     "uses": 33
+    },
+    {
+     "word": "qui",
+     "place": "second-to-last",
+     "share there": 0.16393442622950818,
+     "expected share": 0.10934329786788796,
+     "lock": 1.499263598465623,
+     "uses": 61
+    },
+    {
+     "word": "loca",
+     "place": "second",
+     "share there": 0.15625,
+     "expected share": 0.10858048201798204,
+     "lock": 1.4390247408749153,
+     "uses": 32
+    },
+    {
+     "word": "sunt",
+     "place": "second",
+     "share there": 0.15151515151515152,
+     "expected share": 0.10599720145174692,
+     "lock": 1.4294259606856292,
+     "uses": 33
+    }
+   ],
+   "highest share in one edge place": [
+    {
+     "word": "ibi",
+     "place": "last",
+     "share there": 0.2777777777777778,
+     "expected share": 0.10127638565138569,
+     "uses": 36
+    },
+    {
+     "word": "sed",
+     "place": "first",
+     "share there": 0.21153846153846154,
+     "expected share": 0.1029369935619935,
+     "uses": 52
+    },
+    {
+     "word": "non",
+     "place": "last",
+     "share there": 0.1978021978021978,
+     "expected share": 0.1072083899006976,
+     "uses": 91
+    },
+    {
+     "word": "nobis",
+     "place": "last",
+     "share there": 0.1875,
+     "expected share": 0.09869016674115359,
+     "uses": 32
+    },
+    {
+     "word": "enim",
+     "place": "last",
+     "share there": 0.18181818181818182,
+     "expected share": 0.11542909952000863,
+     "uses": 33
+    }
+   ]
+  }
+ }
+]
