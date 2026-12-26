@@ -1,0 +1,1322 @@
+{
+ "plan": "CRIB-PLAN.md, section 'What will be run on the manuscript, fixed in advance'",
+ "fixed": {
+  "units": [
+   "first",
+   "first_stripped",
+   "unique"
+  ],
+  "control": "random_mid",
+  "languages": [
+   "latin",
+   "italian",
+   "german"
+  ],
+  "sets": [
+   "main",
+   "secondary"
+  ],
+  "cheap_tests": [
+   "length",
+   "shape",
+   "pairs",
+   "recurrence"
+  ],
+  "n_shuffle_cheap": 10000,
+  "n_shuffle_table_main": 2000,
+  "n_shuffle_table_secondary": 600,
+  "pass_cheap": 0.0005555555555555556,
+  "pass_table": 0.0016666666666666668,
+  "seed": 20261226
+ },
+ "pages_per_run": {
+  "main/latin": 18,
+  "main/italian": 17,
+  "main/german": 17,
+  "secondary/latin": 94,
+  "secondary/italian": 79,
+  "secondary/german": 79
+ },
+ "agreed_folios_dropped": [
+  "f6v",
+  "f32r",
+  "f47r",
+  "f95r",
+  "f95v",
+  "f99r"
+ ],
+ "cheap": {
+  "main/latin": {
+   "n_pages": 18,
+   "first": {
+    "length": {
+     "stat": 0.08792969864011903,
+     "null_mean": -0.0012724380847788789,
+     "null_sd": 0.2405868522536408,
+     "p": 0.3585641435856414
+    },
+    "shape": {
+     "stat": 13.012157287157287,
+     "null_mean": 13.068713051948054,
+     "null_sd": 0.45112618659742054,
+     "p": 0.5265473452654734
+    },
+    "pairs": {
+     "stat": 0.020277666128000527,
+     "null_mean": 0.0007652048864866045,
+     "null_sd": 0.08500220269770997,
+     "p": 0.38166183381661833
+    },
+    "recurrence": {
+     "stat": -0.0033112582781456954,
+     "null_mean": -0.00027152317880794666,
+     "null_sd": 0.027581862398528195,
+     "p": 1.0
+    }
+   },
+   "first_stripped": {
+    "length": {
+     "stat": 0.1000591212836413,
+     "null_mean": -0.0012848332351495715,
+     "null_sd": 0.24074106172926835,
+     "p": 0.3408659134086591
+    },
+    "shape": {
+     "stat": 12.003823953823954,
+     "null_mean": 11.903338026695527,
+     "null_sd": 0.42824254297015585,
+     "p": 0.3912608739126087
+    },
+    "pairs": {
+     "stat": 0.03306701232568421,
+     "null_mean": 0.0009900869310978143,
+     "null_sd": 0.08811709984156653,
+     "p": 0.32986701329867013
+    },
+    "recurrence": {
+     "stat": 0.15397350993377484,
+     "null_mean": 0.0009988410596026547,
+     "null_sd": 0.14600154020451003,
+     "p": 0.3521647835216478
+    }
+   },
+   "unique": {
+    "length": {
+     "stat": -0.17327662285378928,
+     "null_mean": -0.0016984875922776868,
+     "null_sd": 0.24354606914393245,
+     "p": 0.7507249275072493
+    },
+    "shape": {
+     "stat": 13.012121212121212,
+     "null_mean": 12.954513138528139,
+     "null_sd": 0.30336672923413743,
+     "p": 0.42875712428757123
+    },
+    "pairs": {
+     "stat": -0.0866003098293967,
+     "null_mean": 0.0006651957256013055,
+     "null_sd": 0.07247228777479689,
+     "p": 0.9016098390160984
+    },
+    "recurrence": {
+     "stat": -0.039735099337748346,
+     "null_mean": -0.0005985099337748331,
+     "null_sd": 0.10949076963434028,
+     "p": 1.0
+    }
+   },
+   "random_mid": {
+    "length": {
+     "stat": 0.008586305954943965,
+     "null_mean": -1.8299564566473902e-05,
+     "null_sd": 0.2421289511846464,
+     "p": 0.48765123487651235
+    },
+    "shape": {
+     "stat": 11.115223665223665,
+     "null_mean": 11.668904217171717,
+     "null_sd": 0.3709495701163609,
+     "p": 0.9516048395160484
+    },
+    "pairs": {
+     "stat": 0.06260602509983204,
+     "null_mean": 0.0012318282692244103,
+     "null_sd": 0.07794306125814499,
+     "p": 0.2081791820817918
+    },
+    "recurrence": {
+     "stat": 0.1076158940397351,
+     "null_mean": 0.003226324503311264,
+     "null_sd": 0.17780097303566192,
+     "p": 0.47395260473952605
+    }
+   },
+   "related_pairs": 7,
+   "overlap_pairs": 2
+  },
+  "main/italian": {
+   "n_pages": 17,
+   "first": {
+    "length": {
+     "stat": -0.12223810886207002,
+     "null_mean": 0.0020382096276115413,
+     "null_sd": 0.24880768107031281,
+     "p": 0.6872312768723128
+    },
+    "shape": {
+     "stat": 10.59047619047619,
+     "null_mean": 11.089042103174604,
+     "null_sd": 0.4407386975495062,
+     "p": 0.8701129887011299
+    },
+    "pairs": {
+     "stat": -0.07346933667394284,
+     "null_mean": -0.00022985175382358945,
+     "null_sd": 0.11212260493270133,
+     "p": 0.7057294270572942
+    },
+    "recurrence": {
+     "stat": -0.0037313432835820895,
+     "null_mean": -7.76119402985079e-05,
+     "null_sd": 0.03022774237351802,
+     "p": 1.0
+    }
+   },
+   "first_stripped": {
+    "length": {
+     "stat": -0.11266553934049962,
+     "null_mean": 0.0019696214905604867,
+     "null_sd": 0.24869638443332218,
+     "p": 0.6739326067393261
+    },
+    "shape": {
+     "stat": 10.176190476190477,
+     "null_mean": 10.273857936507936,
+     "null_sd": 0.4574926462740934,
+     "p": 0.573042695730427
+    },
+    "pairs": {
+     "stat": -0.14479249175031095,
+     "null_mean": -0.00012334033421113996,
+     "null_sd": 0.121380534482669,
+     "p": 0.8912108789121088
+    },
+    "recurrence": {
+     "stat": 0.15671641791044777,
+     "null_mean": -0.0005970149253731308,
+     "null_sd": 0.1456249925306207,
+     "p": 0.33656634336566343
+    }
+   },
+   "unique": {
+    "length": {
+     "stat": 0.159779934406666,
+     "null_mean": -0.000533856716839553,
+     "null_sd": 0.25322871727554486,
+     "p": 0.2703729627037296
+    },
+    "shape": {
+     "stat": 11.645634920634922,
+     "null_mean": 11.281484682539682,
+     "null_sd": 0.4545877884990427,
+     "p": 0.2096790320967903
+    },
+    "pairs": {
+     "stat": 0.18799077514418983,
+     "null_mean": -0.0008830248849433279,
+     "null_sd": 0.11077890521189826,
+     "p": 0.0608939106089391
+    },
+    "recurrence": {
+     "stat": -0.026119402985074626,
+     "null_mean": -6.119402985074553e-05,
+     "null_sd": 0.07892338210451813,
+     "p": 1.0
+    }
+   },
+   "random_mid": {
+    "length": {
+     "stat": 0.09046024716500559,
+     "null_mean": -0.0015308804222691895,
+     "null_sd": 0.2525823713682525,
+     "p": 0.35706429357064295
+    },
+    "shape": {
+     "stat": 10.333333333333332,
+     "null_mean": 10.22029630952381,
+     "null_sd": 0.39836898502110224,
+     "p": 0.3735626437356264
+    },
+    "pairs": {
+     "stat": -0.1177526880326426,
+     "null_mean": 0.001325682539927925,
+     "null_sd": 0.11189067953742905,
+     "p": 0.93000699930007
+    },
+    "recurrence": {
+     "stat": 0.1044776119402985,
+     "null_mean": -0.0004402985074626816,
+     "null_sd": 0.1779229872308908,
+     "p": 0.4717528247175283
+    }
+   },
+   "related_pairs": 3,
+   "overlap_pairs": 2
+  },
+  "main/german": {
+   "n_pages": 17,
+   "first": {
+    "length": {
+     "stat": -0.0840265575201171,
+     "null_mean": 0.0015006637750190532,
+     "null_sd": 0.24772308297727033,
+     "p": 0.6277372262773723
+    },
+    "shape": {
+     "stat": 9.56447163947164,
+     "null_mean": 9.844784463869463,
+     "null_sd": 0.40710048347070843,
+     "p": 0.7434256574342566
+    },
+    "pairs": {
+     "stat": -0.09487729984272442,
+     "null_mean": -0.001313032910171928,
+     "null_sd": 0.10959666084813659,
+     "p": 0.8109189081091891
+    },
+    "recurrence": {
+     "stat": -0.0037313432835820895,
+     "null_mean": -7.76119402985079e-05,
+     "null_sd": 0.03022774237351802,
+     "p": 1.0
+    }
+   },
+   "first_stripped": {
+    "length": {
+     "stat": -0.08018450189447503,
+     "null_mean": 0.0013461525707811832,
+     "null_sd": 0.2477629429741897,
+     "p": 0.6217378262173783
+    },
+    "shape": {
+     "stat": 9.062445887445888,
+     "null_mean": 8.727305094072594,
+     "null_sd": 0.3890361500022278,
+     "p": 0.19888011198880112
+    },
+    "pairs": {
+     "stat": -0.10391414960225431,
+     "null_mean": -0.0012899529693705307,
+     "null_sd": 0.11534250434817295,
+     "p": 0.8112188781121887
+    },
+    "recurrence": {
+     "stat": 0.15671641791044777,
+     "null_mean": -0.0005970149253731308,
+     "null_sd": 0.1456249925306207,
+     "p": 0.33656634336566343
+    }
+   },
+   "unique": {
+    "length": {
+     "stat": 0.36147719683197665,
+     "null_mean": -0.0002809576730932127,
+     "null_sd": 0.25106000261213157,
+     "p": 0.07749225077492251
+    },
+    "shape": {
+     "stat": 10.11562049062049,
+     "null_mean": 10.052224326229325,
+     "null_sd": 0.4064785680631336,
+     "p": 0.43175682431756823
+    },
+    "pairs": {
+     "stat": -0.0023359159026482557,
+     "null_mean": -0.00025109235511880786,
+     "null_sd": 0.09546838967227395,
+     "p": 0.46685331466853314
+    },
+    "recurrence": {
+     "stat": -0.026119402985074626,
+     "null_mean": -6.119402985074553e-05,
+     "null_sd": 0.07892338210451813,
+     "p": 1.0
+    }
+   },
+   "random_mid": {
+    "length": {
+     "stat": 0.03495004442916018,
+     "null_mean": -0.0027536822278058683,
+     "null_sd": 0.24942850515129014,
+     "p": 0.43745625437456254
+    },
+    "shape": {
+     "stat": 8.64098124098124,
+     "null_mean": 8.606252323232324,
+     "null_sd": 0.3044895492949483,
+     "p": 0.4540545945405459
+    },
+    "pairs": {
+     "stat": -0.08143936118694273,
+     "null_mean": 0.0004271851384880464,
+     "null_sd": 0.10247911762595627,
+     "p": 0.7633236676332367
+    },
+    "recurrence": {
+     "stat": 0.1044776119402985,
+     "null_mean": -0.0004402985074626816,
+     "null_sd": 0.1779229872308908,
+     "p": 0.4717528247175283
+    }
+   },
+   "related_pairs": 4,
+   "overlap_pairs": 2
+  },
+  "secondary/latin": {
+   "n_pages": 94,
+   "first": {
+    "length": {
+     "stat": 0.024720217535162216,
+     "null_mean": 0.0005851569162706564,
+     "null_sd": 0.10459632827802437,
+     "p": 0.41125887411258877
+    },
+    "shape": {
+     "stat": 70.86349206349206,
+     "null_mean": 71.19335297286045,
+     "null_sd": 0.8250267226832565,
+     "p": 0.6504349565043496
+    },
+    "pairs": {
+     "stat": 0.0034162661216943224,
+     "null_mean": -9.352370564568257e-06,
+     "null_sd": 0.010327587772048707,
+     "p": 0.3645635436456354
+    },
+    "recurrence": {
+     "stat": 0.0025422677855400765,
+     "null_mean": 9.295468011519416e-05,
+     "null_sd": 0.0065276195842084725,
+     "p": 0.43015698430156984
+    }
+   },
+   "first_stripped": {
+    "length": {
+     "stat": 0.03437981105865191,
+     "null_mean": 0.0005232531641974703,
+     "null_sd": 0.1047319090354788,
+     "p": 0.37636236376362364
+    },
+    "shape": {
+     "stat": 64.1297619047619,
+     "null_mean": 64.39434552725054,
+     "null_sd": 0.8318049716072425,
+     "p": 0.6205379462053795
+    },
+    "pairs": {
+     "stat": -0.001266235186593967,
+     "null_mean": 9.968081661845322e-05,
+     "null_sd": 0.010598774529669841,
+     "p": 0.5442455754424558
+    },
+    "recurrence": {
+     "stat": -0.02743100050983148,
+     "null_mean": -9.054297052622928e-05,
+     "null_sd": 0.02227626703663897,
+     "p": 0.9123087691230877
+    }
+   },
+   "unique": {
+    "length": {
+     "stat": -0.11736274758210291,
+     "null_mean": -0.0009151111656663755,
+     "null_sd": 0.10365888750318393,
+     "p": 0.8689131086891311
+    },
+    "shape": {
+     "stat": 62.43809523809524,
+     "null_mean": 63.40426205988455,
+     "null_sd": 0.7991928989009778,
+     "p": 0.8908109189081092
+    },
+    "pairs": {
+     "stat": 0.004719441826097737,
+     "null_mean": -6.57987885286912e-05,
+     "null_sd": 0.009766186333119277,
+     "p": 0.3067693230676932
+    },
+    "recurrence": {
+     "stat": 0.0416856131068028,
+     "null_mean": -4.908161437449099e-06,
+     "null_sd": 0.01839843143248379,
+     "p": 0.022397760223977603
+    }
+   },
+   "random_mid": {
+    "length": {
+     "stat": -0.06628683724492536,
+     "null_mean": -0.0010048375190790499,
+     "null_sd": 0.10361478415481935,
+     "p": 0.7361263873612639
+    },
+    "shape": {
+     "stat": 62.44707792207792,
+     "null_mean": 62.79117815656566,
+     "null_sd": 0.7989846953781125,
+     "p": 0.6687331266873313
+    },
+    "pairs": {
+     "stat": 0.008260345752940546,
+     "null_mean": 3.377532762907668e-05,
+     "null_sd": 0.01037832267989617,
+     "p": 0.21427857214278573
+    },
+    "recurrence": {
+     "stat": -0.01109572430518238,
+     "null_mean": 5.617895084948814e-05,
+     "null_sd": 0.0319975419390955,
+     "p": 0.658934106589341
+    }
+   },
+   "related_pairs": 603,
+   "overlap_pairs": 102
+  },
+  "secondary/italian": {
+   "n_pages": 79,
+   "first": {
+    "length": {
+     "stat": 0.22894177817696676,
+     "null_mean": 0.0005362656371986557,
+     "null_sd": 0.11341457732374113,
+     "p": 0.023297670232976703
+    },
+    "shape": {
+     "stat": 54.517676767676775,
+     "null_mean": 54.21340571286171,
+     "null_sd": 0.7909093782338269,
+     "p": 0.3461653834616538
+    },
+    "pairs": {
+     "stat": 0.013806496029209248,
+     "null_mean": -0.0001501194052721994,
+     "null_sd": 0.015586077238245942,
+     "p": 0.1832816718328167
+    },
+    "recurrence": {
+     "stat": 0.005663444411779965,
+     "null_mean": 0.0001303569266951427,
+     "null_sd": 0.007541851106658629,
+     "p": 0.3243675632436756
+    }
+   },
+   "first_stripped": {
+    "length": {
+     "stat": 0.24169097432677217,
+     "null_mean": 0.0004112006292140027,
+     "null_sd": 0.113423516687165,
+     "p": 0.017298270172982702
+    },
+    "shape": {
+     "stat": 49.36807359307358,
+     "null_mean": 49.20663114964714,
+     "null_sd": 0.7468489362624344,
+     "p": 0.40995900409959
+    },
+    "pairs": {
+     "stat": 0.009501344836934544,
+     "null_mean": -0.00024340959336843592,
+     "null_sd": 0.015960030848516295,
+     "p": 0.2673732626737326
+    },
+    "recurrence": {
+     "stat": -0.016784979334912756,
+     "null_mean": -0.00030626199699102614,
+     "null_sd": 0.024800552709224703,
+     "p": 0.7837216278372163
+    }
+   },
+   "unique": {
+    "length": {
+     "stat": -0.11641180782152268,
+     "null_mean": 0.0015150755288012364,
+     "null_sd": 0.11275243283125912,
+     "p": 0.8523147685231477
+    },
+    "shape": {
+     "stat": 49.60746753246753,
+     "null_mean": 49.369383365384614,
+     "null_sd": 0.7525152221693404,
+     "p": 0.37336266373362664
+    },
+    "pairs": {
+     "stat": 0.02506949917036838,
+     "null_mean": -1.554942310934454e-05,
+     "null_sd": 0.01477410940664064,
+     "p": 0.050294970502949704
+    },
+    "recurrence": {
+     "stat": 0.04597333425562454,
+     "null_mean": -4.226680443391513e-05,
+     "null_sd": 0.02038366559916871,
+     "p": 0.0254974502549745
+    }
+   },
+   "random_mid": {
+    "length": {
+     "stat": -0.11729764960267156,
+     "null_mean": 0.0003107175818064054,
+     "null_sd": 0.11258799678207311,
+     "p": 0.8482151784821518
+    },
+    "shape": {
+     "stat": 46.96720779220779,
+     "null_mean": 47.66355243145743,
+     "null_sd": 0.7173069214913398,
+     "p": 0.8349165083491651
+    },
+    "pairs": {
+     "stat": 0.010872593228605787,
+     "null_mean": -8.156828277156102e-05,
+     "null_sd": 0.01641580703737856,
+     "p": 0.24847515248475152
+    },
+    "recurrence": {
+     "stat": -0.0007738599616096131,
+     "null_mean": -1.728950144396242e-05,
+     "null_sd": 0.033729280147383765,
+     "p": 0.536046395360464
+    }
+   },
+   "related_pairs": 204,
+   "overlap_pairs": 77
+  },
+  "secondary/german": {
+   "n_pages": 79,
+   "first": {
+    "length": {
+     "stat": -0.1627625528553264,
+     "null_mean": 0.001856005428676849,
+     "null_sd": 0.11338055738327835,
+     "p": 0.9263073692630737
+    },
+    "shape": {
+     "stat": 48.08587801087802,
+     "null_mean": 48.669734039571544,
+     "null_sd": 0.72879727330768,
+     "p": 0.7842215778422158
+    },
+    "pairs": {
+     "stat": -0.009972850244820641,
+     "null_mean": 7.349860707090561e-05,
+     "null_sd": 0.016273841201640687,
+     "p": 0.7324267573242675
+    },
+    "recurrence": {
+     "stat": 0.005663444411779965,
+     "null_mean": 0.0001303569266951427,
+     "null_sd": 0.007541851106658629,
+     "p": 0.3243675632436756
+    }
+   },
+   "first_stripped": {
+    "length": {
+     "stat": -0.16757876214577622,
+     "null_mean": 0.002004139062990106,
+     "null_sd": 0.11362891889270316,
+     "p": 0.9327067293270673
+    },
+    "shape": {
+     "stat": 43.2023532023532,
+     "null_mean": 42.795659309301804,
+     "null_sd": 0.6532557356185003,
+     "p": 0.2656734326567343
+    },
+    "pairs": {
+     "stat": -0.02098990425224201,
+     "null_mean": 8.990222914542912e-05,
+     "null_sd": 0.01659921661983889,
+     "p": 0.9026097390260974
+    },
+    "recurrence": {
+     "stat": -0.016784979334912756,
+     "null_mean": -0.00030626199699102614,
+     "null_sd": 0.024800552709224703,
+     "p": 0.7837216278372163
+    }
+   },
+   "unique": {
+    "length": {
+     "stat": 0.12459037331200948,
+     "null_mean": -0.001332932374100766,
+     "null_sd": 0.11375394434612242,
+     "p": 0.1374862513748625
+    },
+    "shape": {
+     "stat": 41.99210789210789,
+     "null_mean": 42.539319010989004,
+     "null_sd": 0.6328807093090095,
+     "p": 0.8096190380961904
+    },
+    "pairs": {
+     "stat": 0.027998453319946104,
+     "null_mean": 9.674337734225828e-05,
+     "null_sd": 0.015502547656590615,
+     "p": 0.041195880411958805
+    },
+    "recurrence": {
+     "stat": 0.04597333425562454,
+     "null_mean": -4.226680443391513e-05,
+     "null_sd": 0.02038366559916871,
+     "p": 0.0254974502549745
+    }
+   },
+   "random_mid": {
+    "length": {
+     "stat": 0.23951434429992075,
+     "null_mean": 0.001052185995943353,
+     "null_sd": 0.11387905687508428,
+     "p": 0.018198180181981802
+    },
+    "shape": {
+     "stat": 40.8987567987568,
+     "null_mean": 40.584597936785435,
+     "null_sd": 0.5725134751258032,
+     "p": 0.290970902909709
+    },
+    "pairs": {
+     "stat": -0.01815404414212607,
+     "null_mean": 4.902348547314142e-05,
+     "null_sd": 0.017358996590138863,
+     "p": 0.8548145185481452
+    },
+    "recurrence": {
+     "stat": -0.0007738599616096131,
+     "null_mean": -1.728950144396242e-05,
+     "null_sd": 0.033729280147383765,
+     "p": 0.536046395360464
+    }
+   },
+   "related_pairs": 186,
+   "overlap_pairs": 77
+  }
+ },
+ "table": {
+  "main/latin": {
+   "n_pages": 18,
+   "n_train": 9,
+   "n_test": 9,
+   "stat": 2.0484126984126982,
+   "train_score": 4.294227994227995,
+   "null_mean": 2.2970338085439677,
+   "null_sd": 0.3359556104202105,
+   "n_shuffles_done": 2000,
+   "p": 0.7821089455272364
+  },
+  "main/italian": {
+   "n_pages": 17,
+   "n_train": 8,
+   "n_test": 9,
+   "stat": 1.471825396825397,
+   "train_score": 4.06510989010989,
+   "null_mean": 1.9450135953099188,
+   "null_sd": 0.33061759706830335,
+   "n_shuffles_done": 2000,
+   "p": 0.9265367316341829
+  },
+  "main/german": {
+   "n_pages": 17,
+   "n_train": 8,
+   "n_test": 9,
+   "stat": 2.022330447330447,
+   "train_score": 2.8590909090909093,
+   "null_mean": 1.4164799403374404,
+   "null_sd": 0.28731872772099404,
+   "n_shuffles_done": 2000,
+   "p": 0.01699150424787606
+  },
+  "secondary/latin": {
+   "n_pages": 94,
+   "n_train": 47,
+   "n_test": 47,
+   "stat": 14.316319628084335,
+   "train_score": 17.77500134024902,
+   "null_mean": 14.66445585892691,
+   "null_sd": 0.7310261023480804,
+   "n_shuffles_done": 600,
+   "p": 0.670549084858569
+  },
+  "secondary/italian": {
+   "n_pages": 79,
+   "n_train": 39,
+   "n_test": 40,
+   "stat": 11.138690476190476,
+   "train_score": 14.903318903318903,
+   "null_mean": 10.794384240974024,
+   "null_sd": 0.7247695035547093,
+   "n_shuffles_done": 600,
+   "p": 0.31114808652246256
+  },
+  "secondary/german": {
+   "n_pages": 79,
+   "n_train": 39,
+   "n_test": 40,
+   "stat": 9.769588744588743,
+   "train_score": 11.988142413142414,
+   "null_mean": 9.11933376003082,
+   "null_sd": 0.6170658023373584,
+   "n_shuffles_done": 600,
+   "p": 0.14143094841930118
+  }
+ },
+ "reading": {
+  "verdict": "nothing",
+  "passing_runs": [],
+  "passed_but_control_also_fired": [],
+  "runs_not_possible": [],
+  "n_counted_runs": 78,
+  "runs": [
+   {
+    "run": "main/latin/first/length",
+    "family": "length",
+    "p": 0.3585641435856414,
+    "control_p": 0.48765123487651235,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first_stripped/length",
+    "family": "length",
+    "p": 0.3408659134086591,
+    "control_p": 0.48765123487651235,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/unique/length",
+    "family": "length",
+    "p": 0.7507249275072493,
+    "control_p": 0.48765123487651235,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first/shape",
+    "family": "shape",
+    "p": 0.5265473452654734,
+    "control_p": 0.9516048395160484,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first_stripped/shape",
+    "family": "shape",
+    "p": 0.3912608739126087,
+    "control_p": 0.9516048395160484,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/unique/shape",
+    "family": "shape",
+    "p": 0.42875712428757123,
+    "control_p": 0.9516048395160484,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first/pairs",
+    "family": "pairs",
+    "p": 0.38166183381661833,
+    "control_p": 0.2081791820817918,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first_stripped/pairs",
+    "family": "pairs",
+    "p": 0.32986701329867013,
+    "control_p": 0.2081791820817918,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/unique/pairs",
+    "family": "pairs",
+    "p": 0.9016098390160984,
+    "control_p": 0.2081791820817918,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first/recurrence",
+    "family": "recurrence",
+    "p": 1.0,
+    "control_p": 0.47395260473952605,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first_stripped/recurrence",
+    "family": "recurrence",
+    "p": 0.3521647835216478,
+    "control_p": 0.47395260473952605,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/unique/recurrence",
+    "family": "recurrence",
+    "p": 1.0,
+    "control_p": 0.47395260473952605,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first/length",
+    "family": "length",
+    "p": 0.6872312768723128,
+    "control_p": 0.35706429357064295,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first_stripped/length",
+    "family": "length",
+    "p": 0.6739326067393261,
+    "control_p": 0.35706429357064295,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/unique/length",
+    "family": "length",
+    "p": 0.2703729627037296,
+    "control_p": 0.35706429357064295,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first/shape",
+    "family": "shape",
+    "p": 0.8701129887011299,
+    "control_p": 0.3735626437356264,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first_stripped/shape",
+    "family": "shape",
+    "p": 0.573042695730427,
+    "control_p": 0.3735626437356264,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/unique/shape",
+    "family": "shape",
+    "p": 0.2096790320967903,
+    "control_p": 0.3735626437356264,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first/pairs",
+    "family": "pairs",
+    "p": 0.7057294270572942,
+    "control_p": 0.93000699930007,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first_stripped/pairs",
+    "family": "pairs",
+    "p": 0.8912108789121088,
+    "control_p": 0.93000699930007,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/unique/pairs",
+    "family": "pairs",
+    "p": 0.0608939106089391,
+    "control_p": 0.93000699930007,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first/recurrence",
+    "family": "recurrence",
+    "p": 1.0,
+    "control_p": 0.4717528247175283,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/first_stripped/recurrence",
+    "family": "recurrence",
+    "p": 0.33656634336566343,
+    "control_p": 0.4717528247175283,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/italian/unique/recurrence",
+    "family": "recurrence",
+    "p": 1.0,
+    "control_p": 0.4717528247175283,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first/length",
+    "family": "length",
+    "p": 0.6277372262773723,
+    "control_p": 0.43745625437456254,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first_stripped/length",
+    "family": "length",
+    "p": 0.6217378262173783,
+    "control_p": 0.43745625437456254,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/unique/length",
+    "family": "length",
+    "p": 0.07749225077492251,
+    "control_p": 0.43745625437456254,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first/shape",
+    "family": "shape",
+    "p": 0.7434256574342566,
+    "control_p": 0.4540545945405459,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first_stripped/shape",
+    "family": "shape",
+    "p": 0.19888011198880112,
+    "control_p": 0.4540545945405459,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/unique/shape",
+    "family": "shape",
+    "p": 0.43175682431756823,
+    "control_p": 0.4540545945405459,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first/pairs",
+    "family": "pairs",
+    "p": 0.8109189081091891,
+    "control_p": 0.7633236676332367,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first_stripped/pairs",
+    "family": "pairs",
+    "p": 0.8112188781121887,
+    "control_p": 0.7633236676332367,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/unique/pairs",
+    "family": "pairs",
+    "p": 0.46685331466853314,
+    "control_p": 0.7633236676332367,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first/recurrence",
+    "family": "recurrence",
+    "p": 1.0,
+    "control_p": 0.4717528247175283,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/first_stripped/recurrence",
+    "family": "recurrence",
+    "p": 0.33656634336566343,
+    "control_p": 0.4717528247175283,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/german/unique/recurrence",
+    "family": "recurrence",
+    "p": 1.0,
+    "control_p": 0.4717528247175283,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first/length",
+    "family": "length",
+    "p": 0.41125887411258877,
+    "control_p": 0.7361263873612639,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first_stripped/length",
+    "family": "length",
+    "p": 0.37636236376362364,
+    "control_p": 0.7361263873612639,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/unique/length",
+    "family": "length",
+    "p": 0.8689131086891311,
+    "control_p": 0.7361263873612639,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first/shape",
+    "family": "shape",
+    "p": 0.6504349565043496,
+    "control_p": 0.6687331266873313,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first_stripped/shape",
+    "family": "shape",
+    "p": 0.6205379462053795,
+    "control_p": 0.6687331266873313,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/unique/shape",
+    "family": "shape",
+    "p": 0.8908109189081092,
+    "control_p": 0.6687331266873313,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first/pairs",
+    "family": "pairs",
+    "p": 0.3645635436456354,
+    "control_p": 0.21427857214278573,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first_stripped/pairs",
+    "family": "pairs",
+    "p": 0.5442455754424558,
+    "control_p": 0.21427857214278573,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/unique/pairs",
+    "family": "pairs",
+    "p": 0.3067693230676932,
+    "control_p": 0.21427857214278573,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first/recurrence",
+    "family": "recurrence",
+    "p": 0.43015698430156984,
+    "control_p": 0.658934106589341,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/first_stripped/recurrence",
+    "family": "recurrence",
+    "p": 0.9123087691230877,
+    "control_p": 0.658934106589341,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/latin/unique/recurrence",
+    "family": "recurrence",
+    "p": 0.022397760223977603,
+    "control_p": 0.658934106589341,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first/length",
+    "family": "length",
+    "p": 0.023297670232976703,
+    "control_p": 0.8482151784821518,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first_stripped/length",
+    "family": "length",
+    "p": 0.017298270172982702,
+    "control_p": 0.8482151784821518,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/unique/length",
+    "family": "length",
+    "p": 0.8523147685231477,
+    "control_p": 0.8482151784821518,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first/shape",
+    "family": "shape",
+    "p": 0.3461653834616538,
+    "control_p": 0.8349165083491651,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first_stripped/shape",
+    "family": "shape",
+    "p": 0.40995900409959,
+    "control_p": 0.8349165083491651,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/unique/shape",
+    "family": "shape",
+    "p": 0.37336266373362664,
+    "control_p": 0.8349165083491651,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first/pairs",
+    "family": "pairs",
+    "p": 0.1832816718328167,
+    "control_p": 0.24847515248475152,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first_stripped/pairs",
+    "family": "pairs",
+    "p": 0.2673732626737326,
+    "control_p": 0.24847515248475152,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/unique/pairs",
+    "family": "pairs",
+    "p": 0.050294970502949704,
+    "control_p": 0.24847515248475152,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first/recurrence",
+    "family": "recurrence",
+    "p": 0.3243675632436756,
+    "control_p": 0.536046395360464,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/first_stripped/recurrence",
+    "family": "recurrence",
+    "p": 0.7837216278372163,
+    "control_p": 0.536046395360464,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/italian/unique/recurrence",
+    "family": "recurrence",
+    "p": 0.0254974502549745,
+    "control_p": 0.536046395360464,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first/length",
+    "family": "length",
+    "p": 0.9263073692630737,
+    "control_p": 0.018198180181981802,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first_stripped/length",
+    "family": "length",
+    "p": 0.9327067293270673,
+    "control_p": 0.018198180181981802,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/unique/length",
+    "family": "length",
+    "p": 0.1374862513748625,
+    "control_p": 0.018198180181981802,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first/shape",
+    "family": "shape",
+    "p": 0.7842215778422158,
+    "control_p": 0.290970902909709,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first_stripped/shape",
+    "family": "shape",
+    "p": 0.2656734326567343,
+    "control_p": 0.290970902909709,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/unique/shape",
+    "family": "shape",
+    "p": 0.8096190380961904,
+    "control_p": 0.290970902909709,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first/pairs",
+    "family": "pairs",
+    "p": 0.7324267573242675,
+    "control_p": 0.8548145185481452,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first_stripped/pairs",
+    "family": "pairs",
+    "p": 0.9026097390260974,
+    "control_p": 0.8548145185481452,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/unique/pairs",
+    "family": "pairs",
+    "p": 0.041195880411958805,
+    "control_p": 0.8548145185481452,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first/recurrence",
+    "family": "recurrence",
+    "p": 0.3243675632436756,
+    "control_p": 0.536046395360464,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/first_stripped/recurrence",
+    "family": "recurrence",
+    "p": 0.7837216278372163,
+    "control_p": 0.536046395360464,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "secondary/german/unique/recurrence",
+    "family": "recurrence",
+    "p": 0.0254974502549745,
+    "control_p": 0.536046395360464,
+    "pass_mark": 0.0005555555555555556
+   },
+   {
+    "run": "main/latin/first_stripped/table",
+    "family": "table",
+    "p": 0.7821089455272364,
+    "pass_mark": 0.0016666666666666668
+   },
+   {
+    "run": "main/italian/first_stripped/table",
+    "family": "table",
+    "p": 0.9265367316341829,
+    "pass_mark": 0.0016666666666666668
+   },
+   {
+    "run": "main/german/first_stripped/table",
+    "family": "table",
+    "p": 0.01699150424787606,
+    "pass_mark": 0.0016666666666666668
+   },
+   {
+    "run": "secondary/latin/first_stripped/table",
+    "family": "table",
+    "p": 0.670549084858569,
+    "pass_mark": 0.0016666666666666668
+   },
+   {
+    "run": "secondary/italian/first_stripped/table",
+    "family": "table",
+    "p": 0.31114808652246256,
+    "pass_mark": 0.0016666666666666668
+   },
+   {
+    "run": "secondary/german/first_stripped/table",
+    "family": "table",
+    "p": 0.14143094841930118,
+    "pass_mark": 0.0016666666666666668
+   }
+  ],
+  "note": "No meaning is claimed for any word, whatever the result. A pass would only say that the pairing of name lists and pages beats chance."
+ }
+}

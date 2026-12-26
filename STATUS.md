@@ -8,7 +8,7 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark (10 of 24 right, 4 partly right, 18 of 48 points); see [BENCH-SCORE.md](BENCH-SCORE.md).
 
-26 December 2026: the plan and pass marks for the plant-name test are published in [CRIB-PLAN.md](CRIB-PLAN.md). The run on the manuscript is under way, and the result is not yet known.
+26 December 2026: the plant-name test, run once by the plan published first in [CRIB-PLAN.md](CRIB-PLAN.md), found nothing: no pass mark was met in 78 runs. This rules out only plain or homophonic letter-for-sign plant names as the first word, in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
 26 December 2026: on a real solved cipher (Copiale) the workflow as it stood said only "cannot tell"; a solving step written for the test partly read it ([COPIALE.md](COPIALE.md)).
 
@@ -110,6 +110,7 @@ The results of 26 December:
 | Does a bathing-page word come back every second line? (26 December 2026) | One word, `qokedy`, comes back two lines down, not one or three. An unexplained pattern, not a lead: the middle-of-the-line check failed on the exploring half (0.14, needed under 0.01) ([ALTLINES.md](ALTLINES.md)) |
 | Does the workflow work on a real cipher with a known answer, the Copiale cipher? (26 December 2026) | Partly. As it stood it said only "cannot tell", and a check written for the test named the wrong kind. A new solving step read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read" (45% of words found, mark 50%) ([COPIALE.md](COPIALE.md)) |
 | Plant names from three AI models (26 December 2026) | On 39 of 88 plant pages at least two models named the same species (about 3 by chance). This shows the drawings carry consistent detail, not that the names are right, and memory of published names cannot be ruled out. Candidates for a later test only ([PLANTS-AI.md](PLANTS-AI.md)) |
+| Do proposed plant names fit the first words of the herbal pages? (26 December 2026) | Nothing: no pass mark met in 78 runs fixed in advance (closest 0.017 against a mark of 0.0017). Rules out only plain or homophonic letter-for-sign plant names in Latin, Italian or German with the right name on roughly 30 to 40% of pages or more; not verbose ciphers, word codes or other languages ([CRIB-RESULT.md](CRIB-RESULT.md)) |
 | Text-maker version 5 (26 December 2026) | No closer to the book than versions 2 to 4 (distance 0.53 against 0.24 for version 2); the first maker to copy the slide of `sh` and `t` across a line, at about 80 to 85% of the book's size; still misses split words and near copies; first half only ([LINEMAKER5.md](LINEMAKER5.md)) |
 
 ## How the panel's predictions did
@@ -172,8 +173,7 @@ Still to do:
 
 1. Fix the skills and test them again. Fix the faults the known-answer test found, then run a fresh sealed set of
    39 texts. The pass mark is set in advance: 33 of 39.
-2. Report the plant-name test result when the run finishes, using only the fixed reports in
-   [CRIB-PLAN.md](CRIB-PLAN.md). Perhaps a second, weaker run with the names suggested by AI models
+2. Perhaps a second, weaker plant-name run with the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)), declared separately before it is run.
 3. Page favourites: real pages repeat their own favourite words more than any text-maker does
    ([LINEMAKER5.md](LINEMAKER5.md)). Test it, with the checks written down first.

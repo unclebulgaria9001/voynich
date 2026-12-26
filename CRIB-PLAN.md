@@ -1,3 +1,5 @@
+This test has now been run once. Result: nothing. See [CRIB-RESULT.md](CRIB-RESULT.md).
+
 # The plant-name test: plan, proof on a planted herbal, and fixed pass marks
 
 Round 12, item 3. Plan published 26 December 2026.

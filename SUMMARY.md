@@ -9,7 +9,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
-26 December 2026: the plan and pass marks for the plant-name test are published in [CRIB-PLAN.md](CRIB-PLAN.md), fixed before the run. The run on the manuscript is under way, and the result is not yet known.
+26 December 2026: the plant-name test, run once by the plan fixed first in [CRIB-PLAN.md](CRIB-PLAN.md), found nothing: no pass mark was met in 78 runs ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
 ## How to read the verdict
 
@@ -88,6 +88,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Petals and leaves can be counted | A ten-page trial says yes for leaves | [counts/](counts/README.md) |
 | Who has named which plant | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data gathering only | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
 | Plant names from three AI models, 26 December 2026 | Agreement far above chance (39 of 88 pages share a species, about 3 by chance), but each name is a guess from a stylised drawing and the models may remember published names; candidates for a later test only | [PLANTS-AI.md](PLANTS-AI.md) |
+| Proposed plant names are the first word of each herbal page, 26 December 2026 | Nothing: no pass mark met in 78 runs, fixed in advance. Rules out only a plain or homophonic letter-for-sign system in Latin, Italian or German with the right name on roughly 30 to 40% of pages or more; verbose ciphers, word codes and other languages stay open | [CRIB-RESULT.md](CRIB-RESULT.md) |
 | The zodiac and bathing pages keep a count of 28, 29 or 30 days, 26 December 2026 | Nothing found. The zodiac tests could see a strong pattern; the bathing tests were weak (they missed a pattern planted at half strength); six zodiac pages are held back. How: rhythm scans of labels and lines, against shuffles, with made-up patterns planted first to check the tests | [CYCLES.md](CYCLES.md) |
 | A bathing-page word comes back every second line, 26 December 2026 | One word, `qokedy`, comes back two lines down, not one or three. Unexplained, but not a lead: the middle-of-the-line check failed on the exploring half, and real texts give single words like this now and then. How: line-to-line shuffles on half the bathing pages, then one confirming run on the other half, with made-up patterns planted first | [ALTLINES.md](ALTLINES.md) |
 
@@ -124,7 +125,6 @@ analysis and a large independent audit, and converged on testing whether the lin
 - Code books and other designs of the many-spellings cipher: our workflow could not detect either kind in its
   known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 - The word `qokedy` coming back two lines down on the bathing pages: unexplained, not a lead ([ALTLINES.md](ALTLINES.md)).
-- The plant-name test: plan published, run under way, result not yet known ([CRIB-PLAN.md](CRIB-PLAN.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Every untested idea from the panel rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).

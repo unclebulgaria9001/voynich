@@ -8,11 +8,13 @@ We have run at least about 4,250 tests on the real book. That number is a floor,
 
 It is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
+Update, 26 December 2026: the plant-name test has now run its 78 counted runs ([CRIB-RESULT.md](CRIB-RESULT.md)), so the floor rises to at least about 4,335 (4,029 stated + 78 = 4,107 stated, plus the 228 estimated). It used a Bonferroni rule fixed in advance, and no run passed.
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.
 
-Only two write-ups used a correction for running many tests (the Holm method: ALTLINES.md and CYCLES.md). One more has a Bonferroni rule written down but not yet run (CRIB-PLAN.md). The other 44 write-ups that run tests use none.
+Only two write-ups used a correction for running many tests (the Holm method: ALTLINES.md and CYCLES.md). One more used a Bonferroni rule fixed in advance (CRIB-PLAN.md, run once afterwards: nothing passed, see CRIB-RESULT.md). The other 44 write-ups that run tests use none.
 
 No claim is graded "confirmed on fresh held-back data". The 25 held-back leaves have never been opened for analysis. Every "confirmed" claim rests on the second half of the open leaves, and that half has now been used 11 times as a confirming set (by 9 write-ups), and by about 22 more write-ups that used all open leaves without a split. So it is no longer fresh.
 
@@ -48,7 +50,7 @@ The sums also check out: the stated counts add to 4,029, the estimated ones to 2
 | Claims written down before the second half was run, then scored | 53, in 7 follow-ups; 43 held | TIE 8 (7 held), NUMBERS 8 (7), IDEAS 7 (5), GAPS 9 (8), RECIPES 8 (5), PERIOD 6 (4), VERBOSE 7 (7); each file's "Counted" table and RESULTS.md |
 | The same kind of claim from the separate second-look model | 22 checks; 21 held | second-look\REPORT.md ("What held on the second half"). It also says it examined "roughly 150-200 statistics" on its first half (second-look\PREDICTIONS.md) |
 | Tests on made-up texts or method checks, count stated | 544 | RESULTS.md step 1: 40; CIPHERS2.md: 306 + 114 + 57 + 27 = 504 |
-| Runs planned but not yet run | 78 | CRIB-PLAN.md: 4 families of 18 runs plus 6. Not counted in the totals above |
+| Runs planned, now run | 78 | CRIB-PLAN.md: 4 families of 18 runs plus 6, run once on 26 December 2026 (CRIB-RESULT.md). Not counted in the totals above; see the update line under "The answer" |
 | Settings and texts made (workload, not tests) | 9,000 settings (step 5); 13,000 settings (follow-ups); 3,200 settings (VERBOSE); 6,500 and 1,500 texts per language (RESULTS.md) | RESULTS.md "What we tried, counted"; VERBOSE.md "Counted" |
 | Rows in the running list | 324 (92 "yes", 149 "no", 83 "-") before 26 December; 333 after the nine rows added for the 26 December write-ups | TRIED.csv |
 

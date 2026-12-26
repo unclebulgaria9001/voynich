@@ -29,7 +29,7 @@ stood said only "cannot tell". A solving step written for that test read 91% of 
 the workflow's own mark counts only as "partly read" ([COPIALE.md](COPIALE.md)).
 
 What does hold up is a set of facts about how the text sits on the page, checked on both halves of the open pages or
-against planted texts with known answers. Neighbouring words are tied, and the tie nearly stops at the line end. It is
+against planted texts with known answers (two are measured on all open pages with no split, and marked so below). Neighbouring words are tied, and the tie nearly stops at the line end. It is
 not a plain language written letter for letter. In Currier B the page spelling leans are in the ink. The full list, with
 links, is under [What we know now, and what we do not](#what-we-know-now-and-what-we-do-not).
 
@@ -139,8 +139,6 @@ in a cipher with many spellings per word. Full list: [SUMMARY.md](SUMMARY.md).
 - A one-to-one word code: Currier B looks unlikely on the repeat count, first half only ([WORDCODE.md](WORDCODE.md)).
 - Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either kind
   in the known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
-- The plant-name test: the plan is published, the run is under way, and the result is not yet known
-  ([CRIB-PLAN.md](CRIB-PLAN.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Whether the two leaves of one folded sheet share their settings (a weak lead, [SHEETS.md](SHEETS.md)).
@@ -182,16 +180,16 @@ and coming close does not tell us whether the book means anything.
 *Updated 26 December 2026. More detail on one page: [STATUS.md](STATUS.md). AI ran these tests, and no person has
 checked them.*
 
-Holds up (checked on both halves of the open pages, or against planted texts with known answers):
+Holds up (checked on both halves of the open pages, or against planted or real texts with known answers; two items, marked, were measured on all open pages at once with no split, so "both halves" is not shown for them):
 
 - It is not a plain language written letter for letter: its letters are far too easy to guess, against 311 languages
   ([RESULTS.md](RESULTS.md)).
 - Neighbouring words are tied, in both halves of the pages, and the tie is cut to a fifth or less at a line end
   ([TIE.md](TIE.md)).
 - The word-level part of that tie does not cross a line break, while in real prose wrapped the same way it does
-  ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)).
+  ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)). All open pages, no split.
 - In Currier B the page leans to `-ain` or `-aiin` and to one e or two are in the ink, not a typist's habit; the stroke
-  counter passed a check on made-up cut-outs ([STROKES.md](STROKES.md)).
+  counter passed a check on made-up cut-outs ([STROKES.md](STROKES.md)). All open pages, no split.
 - No repeating key of 2 to 120 signs that changes a few percent of the signs or more: every key we planted was found,
   and the book showed none in either half ([PERIOD.md](PERIOD.md)).
 - A cipher with many spellings per letter, as we built it, does not fit, and the same search found ciphers we planted
@@ -206,6 +204,7 @@ Looked for and not found:
   ([CIPHERS2.md](CIPHERS2.md)).
 - Text-maker version 5: no closer to the book than versions 2 to 4, first half only ([LINEMAKER5.md](LINEMAKER5.md)).
 - A sorted list, glossary or inventory with one entry a line: mostly not, first half only ([LISTS.md](LISTS.md)).
+- The plant-name test: nothing. No pass mark was met in 78 runs; this rules out only plant names as the first word in a plain or homophonic letter-for-sign system in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more, and not verbose ciphers, word codes or other languages ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
 Open:
 
@@ -224,18 +223,14 @@ Open:
   ([LINEMAKER5.md](LINEMAKER5.md)).
 - Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either in the
   known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
-- The plant-name test: the plan is published, the run is under way, and the result is **not yet known**
-  ([CRIB-PLAN.md](CRIB-PLAN.md)).
 
 ## What's next
 
 1. Fix the skills using the faults the known-answer test found, then test them on a fresh sealed set of 39 texts. The
    pass mark is set in advance: 33 of 39 ([BENCH-SCORE.md](BENCH-SCORE.md) has the faults).
-2. Report the plant-name test result when the run finishes, using only the three fixed reports in
-   [CRIB-PLAN.md](CRIB-PLAN.md): "a lead", "nothing" or "cannot tell".
-3. Perhaps a second, weaker plant-name run that adds the names suggested by AI models
+2. Perhaps a second, weaker plant-name run that adds the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)). It would be declared separately, before it is run.
-4. A test of page favourites, with its checks written down before the run ([LINEMAKER5.md](LINEMAKER5.md)).
+3. A test of page favourites, with its checks written down before the run ([LINEMAKER5.md](LINEMAKER5.md)).
 
 The longer list is in [STATUS.md](STATUS.md).
 
@@ -256,7 +251,7 @@ question, the agreed answer and every model's reply in full.
 | 9: [ROUND9.md](ROUND9.md) | More blind-reading tests | [BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md), [LINEMAKER.md](LINEMAKER.md) |
 | 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md). Also a second blind reading: [BLIND4.md](BLIND4.md) |
 | 11: [ROUND11.md](ROUND11.md) (all 13 models) | What sets a page's spelling, and how to give the text-maker both heavy reuse and many once-only words | Where once-only words come from (in the round's page); the section test in [HANDS.md](HANDS.md); [WIDTH.md](WIDTH.md), [SHEETS.md](SHEETS.md); line maker version 4 in [LINEMAKER.md](LINEMAKER.md) |
-| 12: [ROUND12.md](ROUND12.md) | Can a dictionary match or plant names find anything, and how to keep such a test honest | The word-family test: [WORDCODE.md](WORDCODE.md). The blind run on 24 sealed texts, short of its pass mark: [BENCH-RUN.md](BENCH-RUN.md), [BENCH-SCORE.md](BENCH-SCORE.md). The real solved cipher: [COPIALE.md](COPIALE.md). The plant-name test: plan in [CRIB-PLAN.md](CRIB-PLAN.md), run under way, result not yet known |
+| 12: [ROUND12.md](ROUND12.md) | Can a dictionary match or plant names find anything, and how to keep such a test honest | The word-family test: [WORDCODE.md](WORDCODE.md). The blind run on 24 sealed texts, short of its pass mark: [BENCH-RUN.md](BENCH-RUN.md), [BENCH-SCORE.md](BENCH-SCORE.md). The real solved cipher: [COPIALE.md](COPIALE.md). The plant-name test: plan in [CRIB-PLAN.md](CRIB-PLAN.md), result "nothing" in [CRIB-RESULT.md](CRIB-RESULT.md) |
 
 A short record of what each round asked, what came of it, and every idea still untested is at the end of
 [BRAINSTORM.md](BRAINSTORM.md).
@@ -499,7 +494,8 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [BENCH-RUN.md](BENCH-RUN.md) | The first blind run of the workflow on the 24 known-answer texts, and the faults it found in the skills |
 | [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |
 | [COPIALE.md](COPIALE.md) | Does the workflow work on a real cipher with a known answer (the Copiale cipher)? As it stood it said only "cannot tell". A solving step written for the test read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order |
-| [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it is run: the frozen command, the fixed pass marks, and its proof on a planted herbal. The run is under way; the result is not yet known |
+| [CRIB-RESULT.md](CRIB-RESULT.md) | The plant-name test result: nothing. No pass mark was met in 78 runs (closest 0.017 against a mark of 0.0017). Rules out only plain or homophonic letter-for-sign plant names as the first word, in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more |
+| [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it was run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Now run once; see CRIB-RESULT.md |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
 | [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
