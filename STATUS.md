@@ -16,6 +16,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: is the text music notation? "Cannot tell" on both parts. Gregorian chant written as signs looks no more like the book than ordinary prose does (Currier B layout 1.66 to 1.84 against prose at 1.63; Currier A layout 2.8 to 4.9 against 2.71), and the random-key test was blind even to real chant, so its "no" is worth nothing. The forum posts behind the idea could not be read, so the poster's own keys were not tested. First half only ([MUSIC.md](MUSIC.md)).
 
+26 December 2026: the plan for opening the held-back leaves once is frozen and public. It will check 7 earlier claims on 21 fresh leaves, with pass marks fixed in advance, and keep 4 leaves sealed. Nothing has been opened yet; the run follows after a 24-hour wait for comments ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
+
 26 December 2026: on a real solved cipher (Copiale) the workflow as it stood said only "cannot tell"; a solving step written for the test partly read it ([COPIALE.md](COPIALE.md)).
 
 ## The picture so far

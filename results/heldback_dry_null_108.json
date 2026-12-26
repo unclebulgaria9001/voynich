@@ -1,0 +1,121 @@
+{
+ "kind": "null",
+ "seed": 108,
+ "pages": 47,
+ "leaves": [
+  "f107",
+  "f111",
+  "f115",
+  "f13",
+  "f23",
+  "f3",
+  "f33",
+  "f35",
+  "f43",
+  "f56",
+  "f66",
+  "f67",
+  "f7",
+  "f70",
+  "f77",
+  "f81",
+  "f88",
+  "f89",
+  "f9",
+  "f93",
+  "f96"
+ ],
+ "primary": {
+  "P1": {
+   "value": -1.175,
+   "p": 0.8827117288271172,
+   "direction right": false,
+   "weak side": true,
+   "floor met": true
+  },
+  "P2": {
+   "value": 0.1979,
+   "p": 0.008599444775490841,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    -0.0507,
+    0.4464
+   ],
+   "line ends": 390
+  },
+  "P3": {
+   "value": 0.9555,
+   "p": 0.33296670332966705,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    0.7855,
+    1.1254
+   ],
+   "pairs": 552
+  },
+  "P4": {
+   "value": -0.63,
+   "p": 0.7289271072892711,
+   "direction right": false,
+   "weak side": true,
+   "floor met": true,
+   "95% range": [
+    -2.59,
+    1.33
+   ]
+  },
+  "P5": {
+   "value": 0.719,
+   "p": 0.5558401843520401,
+   "direction right": false,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    0.456,
+    1.079
+   ],
+   "repeats": 23
+  },
+  "P6": {
+   "value": 0.192,
+   "p": 0.08249175082491751,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    -0.082,
+    0.418
+   ],
+   "m words A": 124,
+   "m words B": 67
+  },
+  "P7": {
+   "value": 1.134,
+   "p": 0.5418458154184581,
+   "direction right": false,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    1.0393,
+    1.2273
+   ],
+   "pairs": 2600
+  },
+  "P8": {
+   "value": 1.203,
+   "p": 0.9999000099990001,
+   "direction right": false,
+   "weak side": true,
+   "floor met": true,
+   "95% range": [
+    1.135,
+    1.243
+   ],
+   "label tokens": 314
+  }
+ }
+}

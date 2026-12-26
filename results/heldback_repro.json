@@ -1,0 +1,323 @@
+{
+ "what": "published open-page numbers against this file's code on the same open pages",
+ "start time": "2026-12-26T15:01:24",
+ "end time": "2026-12-26T15:02:15",
+ "script sha256": "5a0065226abd64575e20d62fb128a68cb65a30cc35a864dc29c48b4e5607e703",
+ "table": [
+  {
+   "number": "P1 r ch/sh, all open B",
+   "published": -0.15,
+   "new code": -0.1502,
+   "source": "results/place_check.json (PLACE.md)",
+   "difference": -0.0002
+  },
+  {
+   "number": "P1 r k/t, all open B",
+   "published": 0.126,
+   "new code": 0.1256,
+   "source": "results/place_check.json",
+   "difference": -0.0004
+  },
+  {
+   "number": "P1 z ch/sh, all open B",
+   "published": -8.9,
+   "new code": -8.89,
+   "source": "results/place_check.json, 1,000 shuffles",
+   "difference": 0.01
+  },
+  {
+   "number": "P1 z k/t, all open B",
+   "published": 7.8,
+   "new code": 7.96,
+   "source": "results/place_check.json, 1,000 shuffles",
+   "difference": 0.16
+  },
+  {
+   "number": "P2 M3, all open B",
+   "published": 0.25282,
+   "new code": 0.25282,
+   "source": "results/step3_manuscript.csv",
+   "difference": 0.0
+  },
+  {
+   "number": "P2 M4, all open B",
+   "published": -0.06469,
+   "new code": -0.06469,
+   "source": "results/step3_manuscript.csv",
+   "difference": 0.0
+  },
+  {
+   "number": "P3 ratio, all open A",
+   "published": 0.45,
+   "new code": 0.4463,
+   "source": "LINESTARTS.md (6.0% against 13.4%)",
+   "difference": -0.0037
+  },
+  {
+   "number": "P3 ratio, all open B",
+   "published": 0.67,
+   "new code": 0.6729,
+   "source": "LINESTARTS.md (10.7% against 16.0%)",
+   "difference": 0.0029
+  },
+  {
+   "number": "P4 page-rate sd -ain/-aiin, all open B",
+   "published": 0.203,
+   "new code": 0.2033,
+   "source": "results/pagetail.json",
+   "difference": 0.0003
+  },
+  {
+   "number": "P4 page-rate sd one e/two e, all open B",
+   "published": 0.12,
+   "new code": 0.12,
+   "source": "results/pagetail.json",
+   "difference": 0.0
+  },
+  {
+   "number": "P4 page-rate sd k/t, all open B",
+   "published": 0.103,
+   "new code": 0.1029,
+   "source": "results/pagetail.json",
+   "difference": -0.0001
+  },
+  {
+   "number": "P4 page-rate sd ch/sh, all open B",
+   "published": 0.123,
+   "new code": 0.1227,
+   "source": "results/pagetail.json",
+   "difference": -0.0003
+  },
+  {
+   "number": "P4 spread z -ain/-aiin",
+   "published": 34.4,
+   "new code": 32.7,
+   "source": "results/pagetail.json, 1,000 shuffles",
+   "difference": -1.7
+  },
+  {
+   "number": "P4 spread z one e/two e",
+   "published": 11.7,
+   "new code": 11.51,
+   "source": "results/pagetail.json",
+   "difference": -0.19
+  },
+  {
+   "number": "P4 spread z k/t",
+   "published": 15.4,
+   "new code": 15.01,
+   "source": "results/pagetail.json",
+   "difference": -0.39
+  },
+  {
+   "number": "P4 spread z ch/sh",
+   "published": 25.4,
+   "new code": 24.04,
+   "source": "results/pagetail.json",
+   "difference": -1.36
+  },
+  {
+   "number": "P5 repeats, first-half B",
+   "published": 82,
+   "new code": 82.0,
+   "source": "WORDCODE.md",
+   "difference": 0.0
+  },
+  {
+   "number": "P5 ratio, first-half B",
+   "published": 1.32,
+   "new code": 1.313,
+   "source": "WORDCODE.md, 1,000 shuffles",
+   "difference": -0.007
+  },
+  {
+   "number": "P6 m last share B, all open",
+   "published": 0.807,
+   "new code": 0.807,
+   "source": "results/a_check.json",
+   "difference": 0.0
+  },
+  {
+   "number": "P6 m last share A, all open",
+   "published": 0.461,
+   "new code": 0.461,
+   "source": "results/a_check.json",
+   "difference": 0.0
+  },
+  {
+   "number": "P7 zero-bin pairs, first-half pooled",
+   "published": 633,
+   "new code": 633.0,
+   "source": "results/under2.json (UNDER2.md)",
+   "difference": 0.0
+  },
+  {
+   "number": "P7 ratio against own third, first-half pooled",
+   "published": 1.067,
+   "new code": 1.0664,
+   "source": "results/under2.json, 2,000 draws",
+   "difference": -0.0006
+  },
+  {
+   "number": "P8 near rate own section, all open",
+   "published": 0.7057,
+   "new code": 0.7057,
+   "source": "results/labelref.json",
+   "difference": 0.0
+  },
+  {
+   "number": "P8 ratio, all open",
+   "published": 0.99,
+   "new code": 0.994,
+   "source": "results/labelref.json, 2,000 draws",
+   "difference": 0.004
+  },
+  {
+   "number": "S1 qokedy two below if here, first-half bathing",
+   "published": 0.28,
+   "new code": 0.28,
+   "source": "ALTLINES.md",
+   "difference": 0.0
+  },
+  {
+   "number": "S1 qokedy two below if not, first-half bathing",
+   "published": 0.1,
+   "new code": 0.0993,
+   "source": "ALTLINES.md",
+   "difference": -0.0007
+  },
+  {
+   "number": "S2 word layer cross / matched within, all open B",
+   "published": 0.241,
+   "new code": 0.256,
+   "source": "results/linebreak_matched.json",
+   "difference": 0.015
+  },
+  {
+   "number": "S3 page near rate, all open",
+   "published": 0.4906,
+   "new code": 0.4906,
+   "source": "results/labelref.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S3 page ratio, all open",
+   "published": 1.11,
+   "new code": 1.11,
+   "source": "results/labelref.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S4 openers start with a tall sign, B",
+   "published": 0.868,
+   "new code": 0.868,
+   "source": "results/opener.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S4 openers start with a tall sign, A",
+   "published": 0.849,
+   "new code": 0.849,
+   "source": "results/opener.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S5 p-type signs per word, first lines B",
+   "published": 0.1742,
+   "new code": 0.1742,
+   "source": "results/swap.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S5 p-type signs per word, body lines B",
+   "published": 0.0121,
+   "new code": 0.0121,
+   "source": "results/swap.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S6 -ain/-aiin together r, A",
+   "published": 0.132,
+   "new code": 0.132,
+   "source": "results/pagetail.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S7 near-copy ratio B",
+   "published": 1.04,
+   "new code": 1.035,
+   "source": "results/nearcopy.json",
+   "difference": -0.005
+  },
+  {
+   "number": "S7 near-copy ratio A",
+   "published": 1.01,
+   "new code": 1.013,
+   "source": "results/nearcopy.json",
+   "difference": 0.003
+  },
+  {
+   "number": "S8 M3, all open A",
+   "published": 0.13273,
+   "new code": 0.1327,
+   "source": "results/step3_manuscript.csv",
+   "difference": -3e-05
+  },
+  {
+   "number": "S10 together r -ain/-aiin, B",
+   "published": 0.651,
+   "new code": 0.651,
+   "source": "results/pagetail.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S10 together r ch/sh, B",
+   "published": 0.483,
+   "new code": 0.483,
+   "source": "results/pagetail.json",
+   "difference": 0.0
+  },
+  {
+   "number": "S11 r ch/sh, all open A",
+   "published": -0.113,
+   "new code": -0.1126,
+   "source": "results/place_check.json",
+   "difference": 0.0004
+  },
+  {
+   "number": "S11 r k/t, all open A",
+   "published": 0.103,
+   "new code": 0.1026,
+   "source": "results/place_check.json",
+   "difference": -0.0004
+  }
+ ],
+ "extra": {
+  "P3 pooled A and B, all open": 0.5948,
+  "P7 all open pages": {
+   "value": 1.0794,
+   "pairs": 10086,
+   "zero-bin pairs": 1163,
+   "expected": 1077.42,
+   "page re-draw standard error": 0.0233,
+   "95% range": [
+    1.033,
+    1.125
+   ]
+  },
+  "P7 mark from the open pages: value + 1.96 x standard error": 1.1251,
+  "S9 herbal only, all open": {
+   "value": 0.236,
+   "B share": 0.692,
+   "A share": 0.457,
+   "m words A": 162,
+   "m words B": 78,
+   "95% range": [
+    0.07,
+    0.401
+   ],
+   "p": 0.003996003996003996
+  },
+  "P8 label tokens, all open": 802
+ }
+}

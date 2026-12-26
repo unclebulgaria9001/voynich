@@ -257,12 +257,14 @@ Open:
 
 ## What's next
 
-1. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The fixed skills
+1. The plan for opening the held-back leaves is frozen and public ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
+   The one-time run follows after a 24-hour wait for comments, and its result is published whatever it is.
+2. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The fixed skills
    scored 41 of 48 on the first set (a training score) and 21 of 78 on the fresh second set, short of the pass mark
    set in advance ([BENCH2-SCORE.md](BENCH2-SCORE.md)). The next fix is judged only on the third set.
-2. Perhaps a second, weaker plant-name run that adds the names suggested by AI models
+3. Perhaps a second, weaker plant-name run that adds the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)). It would be declared separately, before it is run.
-3. A test of page favourites, with its checks written down before the run ([LINEMAKER5.md](LINEMAKER5.md)).
+4. A test of page favourites, with its checks written down before the run ([LINEMAKER5.md](LINEMAKER5.md)).
 
 The longer list is in [STATUS.md](STATUS.md).
 
@@ -539,6 +541,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
 | [MUSIC.md](MUSIC.md) | Is the text music notation? Cannot tell. Gregorian chant written as signs looks no more like the book than ordinary prose does, and the random-key test was blind even to real chant. The forum poster's own keys were not tested (the posts could not be read). First half only |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, planned and frozen before it was run: six ways of writing chant, a random-keys control, planted checks and the marks for each verdict |
+| [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 earlier claims checked on 21 fresh leaves, each with a pass mark fixed in advance, Holm across the 7; 4 leaves stay sealed. Not run yet |
 | [HANDS2.md](HANDS2.md) | Who sets a page's spelling habits, the scribe or the place in the book? These pages cannot separate them: in Currier B each scribe writes in their own quires. Inside one scribe's work the habits change between sections. The method finds a planted scribe effect only 10 to 25% of the time in Currier B. Exploratory, first half only; 682 tests, 22 after Holm |
 | [UNDER2.md](UNDER2.md) | Does a near copy sit directly under the word it copies? No. Look-alikes line up a little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07). Settles UNDER.md against GEOMETRY.md. Exploratory, first half only |
 | [FAVOURITES.md](FAVOURITES.md) | Do pages lean on their own favourite words? Nothing special: about as much as prose (1.26 against 1.04 to 1.56). Unusual: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does; not yet compared with verbose-cipher or code-book texts. First half only |

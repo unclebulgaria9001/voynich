@@ -1,0 +1,338 @@
+{
+ "kind": "power",
+ "seed": 16,
+ "pages": 47,
+ "leaves": [
+  "f103",
+  "f106",
+  "f108",
+  "f11",
+  "f2",
+  "f20",
+  "f21",
+  "f25",
+  "f29",
+  "f30",
+  "f39",
+  "f40",
+  "f52",
+  "f68",
+  "f73",
+  "f78",
+  "f79",
+  "f87",
+  "f88",
+  "f89",
+  "f94"
+ ],
+ "primary": {
+  "P1": {
+   "value": 6.743,
+   "p": 9.999000099990002e-05,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true
+  },
+  "P2": {
+   "value": -0.1535,
+   "p": 2.469082730204354e-07,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    -0.4082,
+    0.1012
+   ],
+   "line ends": 391
+  },
+  "P3": {
+   "value": 0.5756,
+   "p": 9.999000099990002e-05,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    0.4196,
+    0.7317
+   ],
+   "pairs": 472
+  },
+  "P4": {
+   "value": 16.85,
+   "p": 9.999000099990002e-05,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    14.89,
+    18.81
+   ]
+  },
+  "P5": {
+   "value": 1.365,
+   "p": 5.272521722676782e-05,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    1.007,
+    1.81
+   ],
+   "repeats": 48
+  },
+  "P6": {
+   "value": 0.326,
+   "p": 0.0021997800219978004,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    0.114,
+    0.477
+   ],
+   "m words A": 62,
+   "m words B": 98
+  },
+  "P7": {
+   "value": 1.1141,
+   "p": 0.31796820317968205,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    1.0495,
+    1.1815
+   ],
+   "pairs": 2752
+  },
+  "P8": {
+   "value": 1.002,
+   "p": 0.00029997000299970003,
+   "direction right": true,
+   "weak side": false,
+   "floor met": true,
+   "95% range": [
+    0.846,
+    1.049
+   ],
+   "label tokens": 238
+  }
+ },
+ "holm over 8": [
+  {
+   "claim": "P1",
+   "title": "sh early, t late in the line (Currier B)",
+   "p": 9.999000099990002e-05,
+   "p Holm": 0.0005999400059994001,
+   "verdict": "confirmed"
+  },
+  {
+   "claim": "P2",
+   "title": "the tie is cut at the line end (Currier B)",
+   "p": 2.469082730204354e-07,
+   "p Holm": 1.9752661841634834e-06,
+   "verdict": "confirmed"
+  },
+  {
+   "claim": "P3",
+   "title": "a line avoids the first sign of the line above (A and B pooled)",
+   "p": 9.999000099990002e-05,
+   "p Holm": 0.0005999400059994001,
+   "verdict": "confirmed"
+  },
+  {
+   "claim": "P4",
+   "title": "Currier B pages have spelling settings",
+   "p": 9.999000099990002e-05,
+   "p Holm": 0.0005999400059994001,
+   "verdict": "confirmed"
+  },
+  {
+   "claim": "P5",
+   "title": "Currier B repeats the word just before more than real prose (above 0.73 of chance)",
+   "p": 5.272521722676782e-05,
+   "p Holm": 0.0003690765205873747,
+   "verdict": "confirmed"
+  },
+  {
+   "claim": "P6",
+   "title": "m-final words end their line more often in B than in A",
+   "p": 0.0021997800219978004,
+   "p Holm": 0.004399560043995601,
+   "verdict": "confirmed"
+  },
+  {
+   "claim": "P7",
+   "title": "near copies do not sit directly under their source (ratio against own third below the mark)",
+   "p": 0.31796820317968205,
+   "p Holm": 0.31796820317968205,
+   "verdict": "cannot tell"
+  },
+  {
+   "claim": "P8",
+   "title": "labels do not name their section (ratio below 1.10)",
+   "p": 0.00029997000299970003,
+   "p Holm": 0.0008999100089991002,
+   "verdict": "confirmed"
+  }
+ ],
+ "secondary": {
+  "S1": {
+   "lines": 159,
+   "lines with the word": 29,
+   "two below if here": 0.4074,
+   "two below if not": 0.1383,
+   "gap 2 p (high)": 0.03548225887056472,
+   "alternation p (high)": 0.2813593203398301
+  },
+  "S2": {
+   "cross pairs": 475,
+   "within pairs": 4014,
+   "cross above shuffle": 0.004,
+   "within at the same size, mean": 0.0264,
+   "ratio cross / within": 0.152,
+   "share of within draws at or below cross": 0.185
+  },
+  "S3": {
+   "label tokens": 238,
+   "observed near rate": 0.3487,
+   "yardstick rate": 0.3421,
+   "ratio": 1.02,
+   "z": 0.39,
+   "p (high)": 0.4002998500749625
+  },
+  "S4": {
+   "B": {
+    "openers": 99,
+    "start with a tall sign": 0.828,
+    "residue found elsewhere": 0.657,
+    "same for random words of the same length": 0.634
+   },
+   "A": {
+    "openers": 50,
+    "start with a tall sign": 0.8,
+    "residue found elsewhere": 0.36,
+    "same for random words of the same length": 0.414
+   }
+  },
+  "S5": {
+   "B": {
+    "first: p-type per word": 0.132,
+    "first: t/k-type per word": 0.5526,
+    "body: p-type per word": 0.0151,
+    "body: t/k-type per word": 0.4994
+   },
+   "A": {
+    "first: p-type per word": 0.2109,
+    "first: t/k-type per word": 0.2839,
+    "body: p-type per word": 0.0098,
+    "body: t/k-type per word": 0.4006
+   }
+  },
+  "S6": {
+   "-ain / -aiin": {
+    "tokens": 343,
+    "pages used": 10,
+    "stems move together (r)": -0.354,
+    "cells": 20,
+    "together z": -1.28,
+    "together p (high)": 0.9005497251374313
+   }
+  },
+  "S7": {
+   "B": {
+    "words in reach": 4248,
+    "near twins": 2115,
+    "rate": 0.4979,
+    "ratio": 1.047,
+    "z": 3.53,
+    "p (high)": 0.004975124378109453
+   },
+   "A": {
+    "words in reach": 1984,
+    "near twins": 828,
+    "rate": 0.4173,
+    "ratio": 1.003,
+    "z": 0.17,
+    "p (high)": 0.42786069651741293
+   }
+  },
+  "S8": {
+   "A": 0.1441,
+   "B": 0.2724,
+   "A / B": 0.529
+  },
+  "S9": {
+   "value": 0.069,
+   "B share": 0.524,
+   "A share": 0.455,
+   "m words A": 22,
+   "m words B": 21,
+   "95% range": [
+    -0.389,
+    0.417
+   ],
+   "p": 0.4097951024487756
+  },
+  "S10": {
+   "-ain / -aiin": {
+    "tokens": 668,
+    "pages used": 14,
+    "stems move together (r)": 0.423,
+    "cells": 64,
+    "together z": 2.62,
+    "together p (high)": 0.0034982508745627187
+   },
+   "one e / two e": {
+    "tokens": 1486,
+    "pages used": 12,
+    "stems move together (r)": 0.402,
+    "cells": 118,
+    "together z": 3.36,
+    "together p (high)": 0.0004997501249375312
+   },
+   "k / t": {
+    "tokens": 2075,
+    "pages used": 15,
+    "stems move together (r)": 0.425,
+    "cells": 155,
+    "together z": 4.04,
+    "together p (high)": 0.0004997501249375312
+   },
+   "ch / sh": {
+    "tokens": 1647,
+    "pages used": 15,
+    "stems move together (r)": 0.346,
+    "cells": 95,
+    "together z": 2.64,
+    "together p (high)": 0.0014992503748125937
+   }
+  },
+  "S11": {
+   "value": 4.265,
+   "parts": {
+    "ch / sh": {
+     "words": 783,
+     "r seen": -0.1196,
+     "r expected": -0.0192,
+     "z": -3.44,
+     "r 95% range": [
+      -0.1768,
+      -0.0624
+     ]
+    },
+    "k / t": {
+     "words": 492,
+     "r seen": 0.1724,
+     "r expected": 0.092,
+     "z": 2.59,
+     "r 95% range": [
+      0.1116,
+      0.2333
+     ]
+    }
+   },
+   "p": 0.0004997501249375312
+  }
+ }
+}

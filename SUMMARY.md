@@ -17,6 +17,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: is the text music notation? "Cannot tell" on both parts: Gregorian chant written as signs looks no more like the book than ordinary prose does, and the random-key test was blind even to real chant. The poster's own keys were not tested, because the forum posts could not be read. First half only ([MUSIC.md](MUSIC.md)).
 
+26 December 2026: the plan for opening the held-back leaves once is frozen and public. It will check 7 earlier claims on 21 fresh leaves, with pass marks fixed in advance, and keep 4 leaves sealed. Nothing has been opened yet; the run follows after a 24-hour wait for comments ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
+
 ## How to read the verdict
 
 - **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept

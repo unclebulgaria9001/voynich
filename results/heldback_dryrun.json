@@ -1,0 +1,404 @@
+{
+ "what": "dry run on fake held-back sets drawn from OPEN pages (upper bound on power: these pages made the findings)",
+ "power sets": 20,
+ "null sets": 20,
+ "power seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "null seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120
+ ],
+ "fake set sizes (pages)": [
+  47
+ ],
+ "step 1: all eight claims, Holm over 8": {
+  "P1": {
+   "title": "sh early, t late in the line (Currier B)",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    3.469,
+    7.456
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.05,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.0491950804919508,
+    0.9824017598240176
+   ],
+   "null value, low to high": [
+    -2.129,
+    1.664
+   ]
+  },
+  "P2": {
+   "title": "the tie is cut at the line end (Currier B)",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    -0.2756,
+    0.0651
+   ],
+   "false alarm, others as on the matching fake set": 0.05,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.05,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.008599444775490841,
+    0.9714417568635344
+   ],
+   "null value, low to high": [
+    0.1979,
+    0.7996
+   ]
+  },
+  "P3": {
+   "title": "a line avoids the first sign of the line above (A and B pooled)",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.4857,
+    0.7298
+   ],
+   "false alarm, others as on the matching fake set": 0.05,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.15,
+   "false alarm, at the strictest Holm step": 0.05,
+   "null p, low to high": [
+    0.003999600039996,
+    0.9683031696830317
+   ],
+   "null value, low to high": [
+    0.7873,
+    1.1517
+   ]
+  },
+  "P4": {
+   "title": "Currier B pages have spelling settings",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    14.22,
+    21.92
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.06269373062693731,
+    0.8642135786421358
+   ],
+   "null value, low to high": [
+    -1.09,
+    1.58
+   ]
+  },
+  "P5": {
+   "title": "Currier B repeats the word just before more than real prose (above 0.73 of chance)",
+   "power (share confirmed, Holm over these claims)": 0.9,
+   "confirmed / sets": "18/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.774,
+    1.518
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.10556184045886385,
+    0.8996084024218565
+   ],
+   "null value, low to high": [
+    0.557,
+    0.941
+   ]
+  },
+  "P6": {
+   "title": "m-final words end their line more often in B than in A",
+   "power (share confirmed, Holm over these claims)": 0.8,
+   "confirmed / sets": "16/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.218,
+    0.517
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.0031996800319968005,
+    0.9988001199880012
+   ],
+   "null value, low to high": [
+    -0.359,
+    0.275
+   ]
+  },
+  "P7": {
+   "title": "near copies do not sit directly under their source (ratio against own third below the mark)",
+   "power (share confirmed, Holm over these claims)": 0.05,
+   "confirmed / sets": "1/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    1.048,
+    1.2049
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.05,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.0357964203579642,
+    0.9741025897410259
+   ],
+   "null value, low to high": [
+    1.0514,
+    1.1976
+   ]
+  },
+  "P8": {
+   "title": "labels do not name their section (ratio below 1.10)",
+   "power (share confirmed, Holm over these claims)": 0.6,
+   "confirmed / sets": "12/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.99,
+    1.103
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.7301269873012699,
+    0.9999000099990001
+   ],
+   "null value, low to high": [
+    1.135,
+    1.265
+   ]
+  }
+ },
+ "gate": 0.6,
+ "gate steps": [
+  {
+   "dropped": "P7",
+   "its power": 0.05,
+   "Holm over": 8
+  }
+ ],
+ "kept as primary": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6",
+  "P8"
+ ],
+ "moved to secondary": [
+  "P7"
+ ],
+ "step 2: Holm over the 7 kept claims": {
+  "P1": {
+   "title": "sh early, t late in the line (Currier B)",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    3.469,
+    7.456
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.05,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.0491950804919508,
+    0.9824017598240176
+   ],
+   "null value, low to high": [
+    -2.129,
+    1.664
+   ]
+  },
+  "P2": {
+   "title": "the tie is cut at the line end (Currier B)",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    -0.2756,
+    0.0651
+   ],
+   "false alarm, others as on the matching fake set": 0.05,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.05,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.008599444775490841,
+    0.9714417568635344
+   ],
+   "null value, low to high": [
+    0.1979,
+    0.7996
+   ]
+  },
+  "P3": {
+   "title": "a line avoids the first sign of the line above (A and B pooled)",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.4857,
+    0.7298
+   ],
+   "false alarm, others as on the matching fake set": 0.15,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.15,
+   "false alarm, at the strictest Holm step": 0.05,
+   "null p, low to high": [
+    0.003999600039996,
+    0.9683031696830317
+   ],
+   "null value, low to high": [
+    0.7873,
+    1.1517
+   ]
+  },
+  "P4": {
+   "title": "Currier B pages have spelling settings",
+   "power (share confirmed, Holm over these claims)": 1.0,
+   "confirmed / sets": "20/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    14.22,
+    21.92
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.06269373062693731,
+    0.8642135786421358
+   ],
+   "null value, low to high": [
+    -1.09,
+    1.58
+   ]
+  },
+  "P5": {
+   "title": "Currier B repeats the word just before more than real prose (above 0.73 of chance)",
+   "power (share confirmed, Holm over these claims)": 0.9,
+   "confirmed / sets": "18/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.774,
+    1.518
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.10556184045886385,
+    0.8996084024218565
+   ],
+   "null value, low to high": [
+    0.557,
+    0.941
+   ]
+  },
+  "P6": {
+   "title": "m-final words end their line more often in B than in A",
+   "power (share confirmed, Holm over these claims)": 0.95,
+   "confirmed / sets": "19/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.218,
+    0.517
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.0031996800319968005,
+    0.9988001199880012
+   ],
+   "null value, low to high": [
+    -0.359,
+    0.275
+   ]
+  },
+  "P8": {
+   "title": "labels do not name their section (ratio below 1.10)",
+   "power (share confirmed, Holm over these claims)": 0.7,
+   "confirmed / sets": "14/20",
+   "floor met / sets": "20/20",
+   "value on fake sets, low to high": [
+    0.99,
+    1.103
+   ],
+   "false alarm, others as on the matching fake set": 0.0,
+   "false alarm, at the most lenient Holm step (p <= 0.05)": 0.0,
+   "false alarm, at the strictest Holm step": 0.0,
+   "null p, low to high": [
+    0.7301269873012699,
+    0.9999000099990001
+   ],
+   "null value, low to high": [
+    1.135,
+    1.265
+   ]
+  }
+ },
+ "secondary claims that gave a number (sets)": {
+  "S1": 20,
+  "S2": 20,
+  "S3": 20,
+  "S4": 20,
+  "S5": 20,
+  "S6": 20,
+  "S7": 20,
+  "S8": 20,
+  "S9": 20,
+  "S10": 20,
+  "S11": 20
+ }
+}

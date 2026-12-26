@@ -1,0 +1,139 @@
+{
+ "what": "Reserve leaves kept sealed after the one-time held-back run (HELDBACK-PLAN.md). Names only.",
+ "seed": 20261227,
+ "method": "random.Random(seed).sample over each group's held-back leaves sorted by folio number, groups taken in sorted order: (herbal, A) 3 leaves, then (herbal, B) 1 leaf",
+ "herbal B membership": "Currier 1976 classification, checked against the open herbal-B group (11 open leaves) and the held-back group count in data/holdout.json",
+ "reserve leaves": [
+  "f8",
+  "f48",
+  "f49",
+  "f51"
+ ],
+ "reserve groups": {
+  "f8": [
+   "herbal",
+   "A"
+  ],
+  "f48": [
+   "herbal",
+   "B"
+  ],
+  "f49": [
+   "herbal",
+   "A"
+  ],
+  "f51": [
+   "herbal",
+   "A"
+  ]
+ },
+ "opened leaves": [
+  "f6",
+  "f18",
+  "f19",
+  "f31",
+  "f32",
+  "f36",
+  "f42",
+  "f44",
+  "f45",
+  "f46",
+  "f47",
+  "f50",
+  "f69",
+  "f72",
+  "f80",
+  "f83",
+  "f99",
+  "f102",
+  "f105",
+  "f114",
+  "f116"
+ ],
+ "opened leaf groups": {
+  "f6": [
+   "herbal",
+   "A"
+  ],
+  "f18": [
+   "herbal",
+   "A"
+  ],
+  "f19": [
+   "herbal",
+   "A"
+  ],
+  "f31": [
+   "herbal",
+   "B"
+  ],
+  "f32": [
+   "herbal",
+   "A"
+  ],
+  "f36": [
+   "herbal",
+   "A"
+  ],
+  "f42": [
+   "herbal",
+   "A"
+  ],
+  "f44": [
+   "herbal",
+   "A"
+  ],
+  "f45": [
+   "herbal",
+   "A"
+  ],
+  "f46": [
+   "herbal",
+   "B"
+  ],
+  "f47": [
+   "herbal",
+   "A"
+  ],
+  "f50": [
+   "herbal",
+   "B"
+  ],
+  "f69": [
+   "sky",
+   "none"
+  ],
+  "f72": [
+   "sky",
+   "none"
+  ],
+  "f80": [
+   "balneological",
+   "B"
+  ],
+  "f83": [
+   "balneological",
+   "B"
+  ],
+  "f99": [
+   "pharmaceutical",
+   "A"
+  ],
+  "f102": [
+   "pharmaceutical",
+   "A"
+  ],
+  "f105": [
+   "stars",
+   "B"
+  ],
+  "f114": [
+   "stars",
+   "B"
+  ],
+  "f116": [
+   "stars",
+   "B"
+  ]
+ }
+}
