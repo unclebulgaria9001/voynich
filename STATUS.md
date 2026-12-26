@@ -20,6 +20,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: on a real solved cipher (Copiale) the workflow as it stood said only "cannot tell"; a solving step written for the test partly read it ([COPIALE.md](COPIALE.md)).
 
+26 December 2026: front page tidied, stale numbers corrected ([README.md](README.md)).
+
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
@@ -146,6 +148,11 @@ Done:
 - The known-answer test of the workflow ([BENCH-RUN.md](BENCH-RUN.md), [BENCH-SCORE.md](BENCH-SCORE.md)): 10 of
   24 right and 4 partly right (18 of 48 points), short of the pass mark of 20 of 24. The real-cipher test is in
   [COPIALE.md](COPIALE.md).
+- Fix the skills and test them again: fixed ([SKILLS-FIX.md](SKILLS-FIX.md)) and run on a fresh sealed set of 39
+  texts. It failed: 14 of 39 right, 21 of 78 points, against a pass mark of 33 right ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
+- Page favourites, with the checks written down first ([FAVOURITES.md](FAVOURITES.md)): pages lean on their own
+  favourite words about as much as prose does; the repeat of the word just before is the unusual part (first half only).
+- A note on how many tests we have run ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 - Text-maker version 5, with Grok 4.7's never-repeat rule: no closer to the book than versions 2 to 4, first half
   only ([LINEMAKER5.md](LINEMAKER5.md)).
 - **Round 11** ([ROUND11.md](ROUND11.md)) is complete: all 13 models answered. Twelve say the writing process sets
@@ -190,12 +197,11 @@ Done:
 
 Still to do:
 
-1. Fix the skills and test them again. Fix the faults the known-answer test found, then run a fresh sealed set of
-   39 texts. The pass mark is set in advance: 33 of 39.
+1. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix is
+   judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 2. Perhaps a second, weaker plant-name run with the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)), declared separately before it is run.
-3. Page favourites: real pages repeat their own favourite words more than any text-maker does
-   ([LINEMAKER5.md](LINEMAKER5.md)). Test it, with the checks written down first.
+3. Run the neighbour-repeat measure on verbose-cipher and code-book texts ([FAVOURITES.md](FAVOURITES.md)).
 4. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (reused
    pages, best of several versions: that half was scored three times); our best cipher hit 1.
    Version 2 misses near copies; version 3 gets them but re-uses words too much; no version yet has the book's heavy
@@ -211,8 +217,8 @@ Still to do:
 8. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
    row, and hidden paragraph starts inside long bath-section paragraphs. Also the other blind tests from round 9:
    spot-the-fake-line and find-the-seam.
-9. **Smaller items still owed:** confidence ranges across all tests, a note on how many tests we have run, and a planted
-   check for the "not a plain language" claim.
+9. **Smaller items still owed:** confidence ranges across all tests, and a planted check for the "not a plain
+   language" claim.
 
 Every other untested idea from the rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).
 
