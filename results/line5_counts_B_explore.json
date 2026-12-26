@@ -1,0 +1,129 @@
+{
+ "half": "explore (first) only, Currier B",
+ "pages": 36,
+ "a: weight by line distance (0 = same line)": {
+  "0": 1.0,
+  "1": 0.9525,
+  "2": 0.8781,
+  "3": 0.8888,
+  "4": 0.8425,
+  "5": 0.834,
+  "6": 0.7956,
+  "7": 0.8603,
+  "8": 0.8406,
+  "9": 0.859,
+  "10": 0.8081,
+  "11": 0.8285,
+  "12": 0.8468
+ },
+ "a: look-alike pairs and word pairs by distance": {
+  "0": [
+   1460,
+   41475
+  ],
+  "1": [
+   2888,
+   86134
+  ],
+  "2": [
+   2554,
+   82629
+  ],
+  "3": [
+   2484,
+   79396
+  ],
+  "4": [
+   2257,
+   76105
+  ],
+  "5": [
+   2144,
+   73028
+  ],
+  "6": [
+   1966,
+   70201
+  ],
+  "7": [
+   2039,
+   67327
+  ],
+  "8": [
+   1919,
+   64851
+  ],
+  "9": [
+   1878,
+   62107
+  ],
+  "10": [
+   1695,
+   59583
+  ],
+  "11": [
+   1666,
+   57121
+  ],
+  "12": [
+   1642,
+   55085
+  ]
+ },
+ "b: repeat share, book": 0.00964,
+ "b: repeat share, page shuffle": 0.00657,
+ "b: repeat step chance (book minus shuffle)": 0.00307,
+ "c: switches": {
+  "-ain / -aiin": {
+   "share": 0.6063,
+   "page sd seen": 0.2384,
+   "sd from stem mix and chance": 0.0956,
+   "page sd to draw": 0.2184,
+   "pages": 28
+  },
+  "one e / two e": {
+   "share": 0.3924,
+   "page sd seen": 0.1264,
+   "sd from stem mix and chance": 0.0866,
+   "page sd to draw": 0.092,
+   "pages": 26
+  },
+  "k / t": {
+   "share": 0.3311,
+   "page sd seen": 0.1092,
+   "sd from stem mix and chance": 0.0667,
+   "page sd to draw": 0.0864,
+   "pages": 35
+  },
+  "ch / sh": {
+   "share": 0.3389,
+   "page sd seen": 0.1066,
+   "sd from stem mix and chance": 0.0565,
+   "page sd to draw": 0.0904,
+   "pages": 35
+  }
+ },
+ "d: place slide": {
+  "k / t": {
+   "left third": 0.2391,
+   "right third": 0.397,
+   "words": [
+    962,
+    1053
+   ],
+   "slope (log-odds, left end to right end)": 1.1093
+  },
+  "ch / sh": {
+   "left third": 0.4251,
+   "right third": 0.2564,
+   "words": [
+    908,
+    706
+   ],
+   "slope (log-odds, left end to right end)": -1.1446
+  }
+ },
+ "A: page-new words with a look-alike earlier on the page": 0.5792,
+ "A: same, earlier words taken from another page": 0.4459,
+ "A: page-family change chance (the difference)": 0.1332
+}

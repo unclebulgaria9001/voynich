@@ -1,5 +1,7 @@
 # The line maker: the panel's making process, built and scored
 
+Update, 26 December 2026: version 5 is in [LINEMAKER5.md](LINEMAKER5.md) (first half only).
+
 **Short answer: a text-maker with no message, made line by line, hits 6 of the 7 hard measures in Currier B on pages
 it never saw (version 2, lower down). Version 1 hit 4. Our best cipher hit 1.** (That second half was not used for
 fitting, but it has since been used for scoring several times, so it is no longer a fresh check.) It still misses near copies and is a
