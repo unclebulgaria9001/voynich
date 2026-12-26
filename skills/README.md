@@ -182,6 +182,20 @@ end, about 70% of words seen once).
 How many tests: six first-look runs (four smoke texts, the Voynich first half twice), plus one repeat of (b) with
 the same seed after a wording change in the verdict, which gave the same result.
 
+## Known failures (26 December 2026)
+
+The whole workflow was run blind on 24 texts with known answers and did not reach its pass mark: 10 of 24 right and 4
+partly right (18 of 48 points). The scorecard, [BENCH-SCORE.md](../BENCH-SCORE.md), asks for five changes:
+
+1. The skills need runnable checks for code books, verbose ciphers and repeating keys. Today they have none.
+2. "Meaningless" must be harder to reach: a text of real words must not be called meaningless on word order alone.
+3. A check for a text that changes kind part-way.
+4. Word lists that do not come from the test books.
+5. Run the test again after the fixes, on new texts, with the same pass mark.
+
+The run's own notes, with each fault tied to a skill file and step, are in [BENCH-RUN.md](../BENCH-RUN.md). The skills
+themselves have not been changed yet.
+
 ## Caveats
 
 - One book per shelf language, and the plain-language and solver checks lean on its word list (see the miss above).

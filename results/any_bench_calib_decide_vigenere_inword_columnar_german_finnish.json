@@ -1,0 +1,106 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "vigenere",
+   "lang": "german_1464_building",
+   "verdict": "solved-readable",
+   "language": "german",
+   "method": "repeating-key shift (Vigenere), period 9",
+   "confidence": "high",
+   "stopped at": "3 cipher checks (repeating key, solved)",
+   "drivers": {
+    "period": 9,
+    "period IoC ratio": 1.8656352378109395,
+    "found": 0.9414394278050962,
+    "null found": 0.006258381761287439,
+    "types5": 0.7603686635944701
+   },
+   "plain200": "vier pfunt alt alle wochen zu geben etc dapei es noch also besteet auch sol der ",
+   "seconds": 63.2
+  },
+  {
+   "kind": "vigenere",
+   "lang": "finnish_1849_verse",
+   "verdict": "solved-readable",
+   "language": "finnish",
+   "method": "repeating-key shift (Vigenere), period 9",
+   "confidence": "high",
+   "stopped at": "3 cipher checks (repeating key, solved)",
+   "drivers": {
+    "period": 9,
+    "period IoC ratio": 2.0148431979235526,
+    "found": 0.6920838183934808,
+    "null found": 0.002328288707799767,
+    "types5": 0.5669599217986315
+   },
+   "plain200": "paivat valkeavat yksin syntyi vainamoinen ilmestyi ikirunoja kapehesta kantajast",
+   "seconds": 64.5
+  },
+  {
+   "kind": "inword",
+   "lang": "german_1464_building",
+   "verdict": "language-under-cipher-identified-not-solved",
+   "language": "german",
+   "method": "letters shuffled inside words (suspected)",
+   "confidence": "low",
+   "stopped at": "3 cipher checks (in-word shuffle, not solved)",
+   "drivers": {
+    "anagram ratio": 0.3314917127071823,
+    "ioc times flat": 2.003633084811295,
+    "best sorted found": 0.42623873873873874
+   },
+   "plain200": "",
+   "seconds": 28.6
+  },
+  {
+   "kind": "inword",
+   "lang": "finnish_1849_verse",
+   "verdict": "random",
+   "language": null,
+   "method": null,
+   "confidence": "high",
+   "stopped at": "1 first look (random)",
+   "drivers": {
+    "order information (bits)": 0.028097038558741204,
+    "mark": 0.1534312856866403,
+    "signs": 18
+   },
+   "plain200": "",
+   "seconds": 0.1
+  },
+  {
+   "kind": "columnar",
+   "lang": "german_1464_building",
+   "verdict": "random",
+   "language": null,
+   "method": null,
+   "confidence": "high",
+   "stopped at": "1 first look (random)",
+   "drivers": {
+    "order information (bits)": 0.032046999049964484,
+    "mark": 0.1534312856866403,
+    "signs": 26
+   },
+   "plain200": "",
+   "seconds": 0.1
+  },
+  {
+   "kind": "columnar",
+   "lang": "finnish_1849_verse",
+   "verdict": "random",
+   "language": null,
+   "method": null,
+   "confidence": "high",
+   "stopped at": "1 first look (random)",
+   "drivers": {
+    "order information (bits)": 0.005896640863449022,
+    "mark": 0.1534312856866403,
+    "signs": 18
+   },
+   "plain200": "",
+   "seconds": 0.1
+  }
+ ],
+ "seconds": 157.7
+}

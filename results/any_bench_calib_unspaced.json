@@ -1,0 +1,993 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "respaced",
+   "lang": "latin_1484_travel",
+   "best": "latin_1484_travel",
+   "cover": 0.7916666666666666,
+   "null": 0.0,
+   "cover6": 0.45416666666666666,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.7916666666666666,
+     "null cover": 0.0,
+     "cover6": 0.45416666666666666,
+     "null cover6": 0.0,
+     "sample": "domo c o m m orante inter r o g a re me qui essem et unde venissem cui respondi si placet fratri illi scire"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.18616666666666667,
+     "null cover": 0.051,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "la la l alla re l le e l le r r al e re le le e e l le le le l le"
+    },
+    "german_1464_building": {
+     "cover": 0.26566666666666666,
+     "null cover": 0.0015,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "do m o so m m or un t e an t er r o fure m e v i a e l l e"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.3305,
+     "null cover": 0.27116666666666667,
+     "cover6": 0.001,
+     "null cover6": 0.0,
+     "sample": "ד בת ב ע בתת ב ש מר אי ו ר איש שב פ מ ש ית יכל ו י ה ה ית י אל"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.576,
+     "null cover": 0.5121666666666667,
+     "cover6": 0.03383333333333333,
+     "null cover6": 0.0,
+     "sample": "sa n a s annas ansa ansa s sa sa sa n a saa annan a s ansa sanan n an saa s ansa n"
+    }
+   },
+   "seconds": 3.5
+  },
+  {
+   "kind": "respaced",
+   "lang": "italian_1350s_chronicle",
+   "best": "italian_1350s_chronicle",
+   "cover": 0.6441666666666667,
+   "null": 0.0515,
+   "cover6": 0.2935,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.303,
+     "null cover": 0.0,
+     "cover6": 0.033,
+     "null cover6": 0.0,
+     "sample": "non d i me no is re l ab a s l ab ab i l ita n do se te r re de s"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.6441666666666667,
+     "null cover": 0.0515,
+     "cover6": 0.2935,
+     "null cover6": 0.0,
+     "sample": "nondimeno il re cava l cava vi ci t ando le terre del regno ed essendo stato in a c r i z z i"
+    },
+    "german_1464_building": {
+     "cover": 0.269,
+     "null cover": 0.159,
+     "cover6": 0.005166666666666667,
+     "null cover6": 0.001,
+     "sample": "n an g i h en a i s r e m u b u s m u b u b im i tun g"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.3458333333333333,
+     "null cover": 0.2906666666666667,
+     "cover6": 0.004,
+     "null cover6": 0.0031666666666666666,
+     "sample": "מ אמת ים ו מאיש לו נ הזה שנה זה ז י נ י ר ה מת אש ו ר ו ל לו ת ו"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5743333333333334,
+     "null cover": 0.5088333333333334,
+     "cover6": 0.0245,
+     "null cover6": 0.0,
+     "sample": "n ansa sa naa s sa sa s assa sa sa sa s ansa sa s assa s assa n naa s annan s ansa"
+    }
+   },
+   "seconds": 2.4
+  },
+  {
+   "kind": "respaced",
+   "lang": "german_1464_building",
+   "best": "german_1464_building",
+   "cover": 0.9371666666666667,
+   "null": 0.0065,
+   "cover6": 0.4295,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.18866666666666668,
+     "null cover": 0.0005,
+     "cover6": 0.014,
+     "null cover6": 0.0,
+     "sample": "u n t d u v eo h en n a p hi en v en ne s d v u e h x re"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.256,
+     "null cover": 0.05,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "e r pe e re e per re s pe e r re r re re re e per e per re s per s"
+    },
+    "german_1464_building": {
+     "cover": 0.9371666666666667,
+     "null cover": 0.0065,
+     "cover6": 0.4295,
+     "null cover6": 0.0,
+     "sample": "und zu w e i h en nacht en wenn es zwue hore gen nacht schlecht so sollen die arbeitter f eier abent haben und"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.384,
+     "null cover": 0.2608333333333333,
+     "cover6": 0.02,
+     "null cover6": 0.001,
+     "sample": "על ים ע ק ו א ר ו ל ל ש פ ר ה ו ל קול לו מ ם ק ע ו ר ח"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5905,
+     "null cover": 0.5131666666666667,
+     "cover6": 0.012833333333333334,
+     "null cover6": 0.0,
+     "sample": "an s saa a a a anna sa sa n a annas saa a a an a s anna sa s s sa sa s"
+    }
+   },
+   "seconds": 2.5
+  },
+  {
+   "kind": "respaced",
+   "lang": "hebrew_1204_philosophy",
+   "best": "hebrew_1204_philosophy",
+   "cover": 0.7605,
+   "null": 0.24466666666666667,
+   "cover6": 0.15616666666666668,
+   "null6": 0.001,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.2891666666666667,
+     "null cover": 0.31066666666666665,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "i et i st st i isis s istis ei i en sit es s s se iis iis si se i te es n"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.1315,
+     "null cover": 0.0335,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "e e e e pe per e p r p re pe p pe e e e r r p re p p r re"
+    },
+    "german_1464_building": {
+     "cover": 0.3308333333333333,
+     "null cover": 0.23233333333333334,
+     "cover6": 0.001,
+     "null cover6": 0.0,
+     "sample": "n en n inen n n en ee n en n ee n n ee en ine ie ee n n inne en ee n"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.7605,
+     "null cover": 0.24466666666666667,
+     "cover6": 0.15616666666666668,
+     "null cover6": 0.001,
+     "sample": "הוא הנקרא חכם ח ר ש ים אמרו כ יון ש מדבר נעשו הכל כח ר ש ים והתבונן איך ה ת נ ו בספרי"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5788333333333333,
+     "null cover": 0.5018333333333334,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "a a a a sa sa sa s s s sa saa saa a ansa s assa saa a sa s s sa saa saa"
+    }
+   },
+   "seconds": 3.3
+  },
+  {
+   "kind": "respaced",
+   "lang": "finnish_1849_verse",
+   "best": "finnish_1849_verse",
+   "cover": 0.8236666666666667,
+   "null": 0.19333333333333333,
+   "cover6": 0.42533333333333334,
+   "null6": 0.001,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.2595,
+     "null cover": 0.0,
+     "cover6": 0.004,
+     "null cover6": 0.0,
+     "sample": "l i p e pii st i lib cum etc i i l c in o l mi s no l num etc in i"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.2035,
+     "null cover": 0.0005,
+     "cover6": 0.0021666666666666666,
+     "null cover6": 0.0,
+     "sample": "le v a ve e n re le c soma r se e l se t u l m e n t u l t"
+    },
+    "german_1464_building": {
+     "cover": 0.303,
+     "null cover": 0.0,
+     "cover6": 0.004166666666666667,
+     "null cover6": 0.0,
+     "sample": "l e w i wee n m e l ers a d im s ee l s e t u l d ent u l"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.31466666666666665,
+     "null cover": 0.30866666666666664,
+     "cover6": 0.0,
+     "null cover6": 0.002,
+     "sample": "או נ י נ ו וה ת ו או כ בלע ית בו ו אבו מר א ע וה מר א מל ע ית בו"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.8236666666666667,
+     "null cover": 0.19333333333333333,
+     "cover6": 0.42533333333333334,
+     "null cover6": 0.001,
+     "sample": "lapi paansa la h te mista alta kulman ku l k e mista kasvoi pa joka jokehen kolme koskea tuli s ta joka kosken kuohu"
+    }
+   },
+   "seconds": 2.2
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "latin_1484_travel",
+   "best": "latin_1484_travel",
+   "cover": 0.7916666666666666,
+   "null": 0.0005,
+   "cover6": 0.45416666666666666,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.7916666666666666,
+     "null cover": 0.0005,
+     "cover6": 0.45416666666666666,
+     "null cover6": 0.0,
+     "sample": "domo c o m m orante inter r o g a re me qui essem et unde venissem cui respondi si placet fratri illi scire"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.418,
+     "null cover": 0.0006666666666666666,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "t a t a t atta t atta atta t t a t a t a t a t a a atta t a t"
+    },
+    "german_1464_building": {
+     "cover": 0.0,
+     "null cover": 0.004666666666666667,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "g c v c b c v v c f y p k q x p k q ff c s y f q v"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.3343333333333333,
+     "null cover": 0.2926666666666667,
+     "cover6": 0.002,
+     "null cover6": 0.001,
+     "sample": "חל מל על מ מל ר ה ת או ית אור ר ל ג הר ו מ ו ם ש י ו ב בו מ"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.576,
+     "null cover": 0.5156666666666667,
+     "cover6": 0.03383333333333333,
+     "null cover6": 0.0,
+     "sample": "sa n a s annas ansa ansa s sa sa sa n a saa annan a s ansa sanan n an saa s ansa n"
+    }
+   },
+   "seconds": 2.7
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "italian_1350s_chronicle",
+   "best": "italian_1350s_chronicle",
+   "cover": 0.6441666666666667,
+   "null": 0.055,
+   "cover6": 0.2935,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.3551666666666667,
+     "null cover": 0.0,
+     "cover6": 0.05616666666666666,
+     "null cover6": 0.0,
+     "sample": "non d i me no i l re c ab a l c ab ab i c ita n do l et e r re"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.6441666666666667,
+     "null cover": 0.055,
+     "cover6": 0.2935,
+     "null cover6": 0.0,
+     "sample": "nondimeno il re cava l cava vi ci t ando le terre del regno ed essendo stato in a c r i z z i"
+    },
+    "german_1464_building": {
+     "cover": 0.27066666666666667,
+     "null cover": 0.001,
+     "cover6": 0.004166666666666667,
+     "null cover6": 0.0,
+     "sample": "n an g i h en a i s r e m u b u s m u b u b im i tun g"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.3308333333333333,
+     "null cover": 0.28833333333333333,
+     "cover6": 0.0,
+     "null cover6": 0.002,
+     "sample": "בי בר אם הביא מת ה כוחו מכוחו ח א כאלו בר י מה לה ת ת הר ה מת ה ד בי הר השש"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.692,
+     "null cover": 0.5223333333333333,
+     "cover6": 0.0035,
+     "null cover6": 0.0,
+     "sample": "sa s tata sa assa sa tassa tata sa s asta sa s assa tass assa a tassa s tassa saa sa t s assa"
+    }
+   },
+   "seconds": 2.4
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "german_1464_building",
+   "best": "german_1464_building",
+   "cover": 0.9371666666666667,
+   "null": 0.0055,
+   "cover6": 0.4295,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.19183333333333333,
+     "null cover": 0.0005,
+     "cover6": 0.006166666666666667,
+     "null cover6": 0.0,
+     "sample": "u n t h u v ei l en n a f l c en v en ne s h v u el ore de"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.2825,
+     "null cover": 0.054,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "no a a n in non o ond o in o in o o n i a in no non in o ond o i"
+    },
+    "german_1464_building": {
+     "cover": 0.9371666666666667,
+     "null cover": 0.0055,
+     "cover6": 0.4295,
+     "null cover6": 0.0,
+     "sample": "und zu w e i h en nacht en wenn es zwue hore gen nacht schlecht so sollen die arbeitter f eier abent haben und"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.378,
+     "null cover": 0.2643333333333333,
+     "cover6": 0.003,
+     "null cover6": 0.0,
+     "sample": "ר ה מחר קול צוה ה י ע צ או הקו ה ה ובחק ר ו צד תום וה ה י ע צ א ב"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5888333333333333,
+     "null cover": 0.5063333333333333,
+     "cover6": 0.022166666666666668,
+     "null cover6": 0.0,
+     "sample": "an s saa a an anna in sa n a annas saa an an a s anna in s s in sain s sa s"
+    }
+   },
+   "seconds": 2.5
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "hebrew_1204_philosophy",
+   "best": "hebrew_1204_philosophy",
+   "cover": 0.7605,
+   "null": 0.23366666666666666,
+   "cover6": 0.15616666666666668,
+   "null6": 0.001,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.2725,
+     "null cover": 0.27016666666666667,
+     "cover6": 0.0031666666666666666,
+     "null cover6": 0.0,
+     "sample": "s et st isti isis e istis ei i en eis iste e e si si is eis es n i et n t is"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.087,
+     "null cover": 0.0,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "e e e e re re per p r per e e re e e e p pe per re pe e e re p"
+    },
+    "german_1464_building": {
+     "cover": 0.26266666666666666,
+     "null cover": 0.204,
+     "cover6": 0.001,
+     "null cover6": 0.0,
+     "sample": "ee n en ee n n inne ie n n n ee ie en in n n en i ie ein ine ie n ee"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.7605,
+     "null cover": 0.23366666666666666,
+     "cover6": 0.15616666666666668,
+     "null cover6": 0.001,
+     "sample": "הוא הנקרא חכם ח ר ש ים אמרו כ יון ש מדבר נעשו הכל כח ר ש ים והתבונן איך ה ת נ ו בספרי"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5823333333333334,
+     "null cover": 0.5206666666666667,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "a a a a sa sa sa s s s sa saa saa a ansa s assa saa a sa s s sa saa saa"
+    }
+   },
+   "seconds": 3.3
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "finnish_1849_verse",
+   "best": "finnish_1849_verse",
+   "cover": 0.8236666666666667,
+   "null": 0.21583333333333332,
+   "cover6": 0.42533333333333334,
+   "null6": 0.002,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.25283333333333335,
+     "null cover": 0.0,
+     "cover6": 0.005,
+     "null cover6": 0.0,
+     "sample": "n i p a pii st in i b de l at d i in d i c u n lis c u n cela"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.154,
+     "null cover": 0.001,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "n i p a p i il r in i s c e ma r ci in ci t un m il t un tema"
+    },
+    "german_1464_building": {
+     "cover": 0.25966666666666666,
+     "null cover": 0.0011666666666666668,
+     "cover6": 0.006,
+     "null cover6": 0.0,
+     "sample": "r e h i h ee n mer e b s a w im seer seg t r wen g t r g a w"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.32866666666666666,
+     "null cover": 0.31483333333333335,
+     "cover6": 0.002,
+     "null cover6": 0.001,
+     "sample": "לו עה ע ו ו י ר ו לו ם מאד הר מ ו ו ל מות בל ד וית בל ת א ד הר"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.8236666666666667,
+     "null cover": 0.21583333333333332,
+     "cover6": 0.42533333333333334,
+     "null cover6": 0.002,
+     "sample": "lapi paansa la h te mista alta kulman ku l k e mista kasvoi pa joka jokehen kolme koskea tuli s ta joka kosken kuohu"
+    }
+   },
+   "seconds": 2.3
+  },
+  {
+   "kind": "markov",
+   "lang": "latin_1484_travel",
+   "best": "latin_1484_travel",
+   "cover": 0.5511666666666667,
+   "null": 0.0,
+   "cover6": 0.107,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.5511666666666667,
+     "null cover": 0.0,
+     "cover6": 0.107,
+     "null cover6": 0.0,
+     "sample": "g a re per e quam sancto res usque autem sum f u re n tali quia si r rupe r curans i b u"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.428,
+     "null cover": 0.0435,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "t a t a t a t a t a atta t t t a t a t atta a a a t atta t"
+    },
+    "german_1464_building": {
+     "cover": 0.2678333333333333,
+     "null cover": 0.003,
+     "cover6": 0.001,
+     "null cover6": 0.0,
+     "sample": "h a l u g u l u v i am n a r t so lun in v i u a i sum nim"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.353,
+     "null cover": 0.2813333333333333,
+     "cover6": 0.003,
+     "null cover6": 0.003,
+     "sample": "ק ה ת ו ח ו ת ועלה מאה שכבר ת ו אלא על וה לבו מ אל מ ג ל ת ושבה די עליה"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5695,
+     "null cover": 0.5158333333333334,
+     "cover6": 0.03383333333333333,
+     "null cover6": 0.0,
+     "sample": "sa sa sa sa sa annan s sa sanan saa a a s annan sa s ansa sa saa an assa s assa s annas"
+    }
+   },
+   "seconds": 2.8
+  },
+  {
+   "kind": "markov",
+   "lang": "italian_1350s_chronicle",
+   "best": "italian_1350s_chronicle",
+   "cover": 0.5475,
+   "null": 0.0036666666666666666,
+   "cover6": 0.12916666666666668,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.319,
+     "null cover": 0.0,
+     "cover6": 0.023666666666666666,
+     "null cover6": 0.0,
+     "sample": "c i t t ad i nic on t a e m one f e c e m o l t id i l a"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.5475,
+     "null cover": 0.0036666666666666666,
+     "cover6": 0.12916666666666668,
+     "null cover6": 0.0,
+     "sample": "cittadini c onta e m o ne fece molti di la s ser lui s entro gran porta m e n t u c c"
+    },
+    "german_1464_building": {
+     "cover": 0.2663333333333333,
+     "null cover": 0.0026666666666666666,
+     "cover6": 0.003,
+     "null cover6": 0.0,
+     "sample": "t i s sag i nit on s a e do n e k e t e do l s i g i l am"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.4065,
+     "null cover": 0.296,
+     "cover6": 0.0,
+     "null cover6": 0.001,
+     "sample": "ר י ל לו נ ישי ראש לו הם אשה ח הר הם את לי נ ית וממה בת ע י מה של בא ד"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5636666666666666,
+     "null cover": 0.5078333333333334,
+     "cover6": 0.012833333333333334,
+     "null cover6": 0.0,
+     "sample": "s assa sa n a sa n saan an a sa sa n assa sa s assa s saa sa n s sa s s"
+    }
+   },
+   "seconds": 2.5
+  },
+  {
+   "kind": "markov",
+   "lang": "german_1464_building",
+   "best": "german_1464_building",
+   "cover": 0.793,
+   "null": 0.005,
+   "cover6": 0.16066666666666668,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.24883333333333332,
+     "null cover": 0.0005,
+     "cover6": 0.005,
+     "null cover6": 0.0,
+     "sample": "se i m stat cam per u m p p i g w e m l at cadite c l ei m te r i"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.541,
+     "null cover": 0.06,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "la all l all alla l all la reale alla la la le a alla la al all all all all la li a a"
+    },
+    "german_1464_building": {
+     "cover": 0.793,
+     "null cover": 0.005,
+     "cover6": 0.16066666666666668,
+     "null cover6": 0.0,
+     "sample": "sein stat man der und dicken hat mag item h ein t er ie d un gunt erbe st darpei zwei st er thur s"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.273,
+     "null cover": 0.2623333333333333,
+     "cover6": 0.003,
+     "null cover6": 0.0,
+     "sample": "או ש ה אי מיד מה בו ת לה ב ב שכן והם מיד מ נשי ו דם ו שהיות שוב לה נ להיות ק"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5915,
+     "null cover": 0.5018333333333334,
+     "cover6": 0.029166666666666667,
+     "null cover6": 0.0,
+     "sample": "saan s s assa n sanan s sa saan a assa sa sa saa ansa naa s ansa n s ansa s s sa naa"
+    }
+   },
+   "seconds": 2.6
+  },
+  {
+   "kind": "markov",
+   "lang": "hebrew_1204_philosophy",
+   "best": "hebrew_1204_philosophy",
+   "cover": 0.735,
+   "null": 0.25883333333333336,
+   "cover6": 0.089,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.2813333333333333,
+     "null cover": 0.2976666666666667,
+     "cover6": 0.007,
+     "null cover6": 0.0,
+     "sample": "a i se at si et at s siti tia i i i i et ei i a stet t i se et te e"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.081,
+     "null cover": 0.0,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "e e pe e r re e re p p re re re e e e e e e re e e e p p"
+    },
+    "german_1464_building": {
+     "cover": 0.32516666666666666,
+     "null cover": 0.2628333333333333,
+     "cover6": 0.001,
+     "null cover6": 0.0,
+     "sample": "eine en n n en en n n in n n n ein inen en ie n n n n n innen n en en"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.735,
+     "null cover": 0.25883333333333336,
+     "cover6": 0.089,
+     "null cover6": 0.0,
+     "sample": "וית כולם האלו נתחיל ה לה ויהיה אלא היות נבדלים בכל לא בכח נחש בה נכנסו לה פסוק ה ואי אמרנו ב דינה ו ו"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5498333333333333,
+     "null cover": 0.5031666666666667,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "a assa a sa sa assa a a a a a a a a a a sa saa assa saa sa saa sa sa saa"
+    }
+   },
+   "seconds": 3.1
+  },
+  {
+   "kind": "markov",
+   "lang": "finnish_1849_verse",
+   "best": "finnish_1849_verse",
+   "cover": 0.6225,
+   "null": 0.19216666666666668,
+   "cover6": 0.16233333333333333,
+   "null6": 0.004,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.24033333333333334,
+     "null cover": 0.0,
+     "cover6": 0.003,
+     "null cover6": 0.0,
+     "sample": "m o e v in s a e d si l i r ivit de c b vi l i r si vos g at"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.13983333333333334,
+     "null cover": 0.0,
+     "cover6": 0.003,
+     "null cover6": 0.0,
+     "sample": "n a i del t o i s t e m e b e de r si v h de m e b t e"
+    },
+    "german_1464_building": {
+     "cover": 0.2645,
+     "null cover": 0.0,
+     "cover6": 0.002,
+     "null cover6": 0.0,
+     "sample": "n o i der t u ist e h e l e dem s i b f de helt e do t zu mer t"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.2838333333333333,
+     "null cover": 0.321,
+     "cover6": 0.0,
+     "null cover6": 0.002,
+     "sample": "אש ים וה למי כלו ח ו ע ו ם ו תכיר פ ם ו ח ועל ו ם של ד מתו ה למיני ל"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.6225,
+     "null cover": 0.19216666666666668,
+     "cover6": 0.16233333333333333,
+     "null cover6": 0.004,
+     "sample": "leivan toista pa r a v aksi hyva parta ve t jo kantoi mi tuli ken et ku lu ta p pah u r n"
+    }
+   },
+   "seconds": 2.2
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "latin_1484_travel",
+   "best": "latin_1484_travel",
+   "cover": 0.231,
+   "null": 0.0,
+   "cover6": 0.014166666666666666,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.231,
+     "null cover": 0.0,
+     "cover6": 0.014166666666666666,
+     "null cover6": 0.0,
+     "sample": "a e tam tantam a m tu de in o r si no r u uti m de u r a mr d n c"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.14633333333333334,
+     "null cover": 0.0,
+     "cover6": 0.003,
+     "null cover6": 0.0,
+     "sample": "se t su t si t su su t c re di la o di la c c t d u re c a sua"
+    },
+    "german_1464_building": {
+     "cover": 0.31033333333333335,
+     "null cover": 0.0,
+     "cover6": 0.0105,
+     "null cover6": 0.0,
+     "sample": "t e st z st a st z t z sog e m a ir n m a ir o o s m z g"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.3571666666666667,
+     "null cover": 0.323,
+     "cover6": 0.003,
+     "null cover6": 0.002,
+     "sample": "או לא ם לא מל אם אם ל עב וה מ ש ית ה מ ש י ע על הם בו ע י אם י"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.3,
+     "null cover": 0.21666666666666667,
+     "cover6": 0.007,
+     "null cover6": 0.002,
+     "sample": "k a r ko r ku r koko re ta m uin s m uin e e r m ota enk on t u l"
+    }
+   },
+   "seconds": 1.7
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "italian_1350s_chronicle",
+   "best": "finnish_1849_verse",
+   "cover": 0.31933333333333336,
+   "null": 0.2505,
+   "cover6": 0.023666666666666666,
+   "null6": 0.011166666666666667,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.26116666666666666,
+     "null cover": 0.0,
+     "cover6": 0.009,
+     "null cover6": 0.0,
+     "sample": "t ut ad i a e e tui sereno mos e no m o m in i ac o t ad u se e ac"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.20783333333333334,
+     "null cover": 0.0,
+     "cover6": 0.006,
+     "null cover6": 0.0,
+     "sample": "r ora n s a i i r o s p i di m e ve p i m e ve v s m s"
+    },
+    "german_1464_building": {
+     "cover": 0.2806666666666667,
+     "null cover": 0.0,
+     "cover6": 0.012333333333333333,
+     "null cover6": 0.0,
+     "sample": "i t in dan e eit a r es e l u mur e l um um a lang u in d t r e"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.417,
+     "null cover": 0.36733333333333335,
+     "cover6": 0.001,
+     "null cover6": 0.0,
+     "sample": "אלא ים בי ה האל בו ה ש ה עמד מ והעמד מ ד ב עב ית מאי ם לו ה היתה שש הים הוה"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.31933333333333336,
+     "null cover": 0.2505,
+     "cover6": 0.023666666666666666,
+     "null cover6": 0.011166666666666667,
+     "sample": "i ois y t saa i o t kana l e me k a l e me m t l t su ei syo kaa"
+    }
+   },
+   "seconds": 1.7
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "german_1464_building",
+   "best": "hebrew_1204_philosophy",
+   "cover": 0.3303333333333333,
+   "null": 0.318,
+   "cover6": 0.014,
+   "null6": 0.002,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.20966666666666667,
+     "null cover": 0.0,
+     "cover6": 0.006333333333333333,
+     "null cover6": 0.0,
+     "sample": "o et si e eo t ab e r a et et cisterna et t a et et a i e et o a e"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.2235,
+     "null cover": 0.09283333333333334,
+     "cover6": 0.005,
+     "null cover6": 0.0021666666666666666,
+     "sample": "v al ora a v li p a ci a la le r o la c t i all i al al ira al via"
+    },
+    "german_1464_building": {
+     "cover": 0.30533333333333335,
+     "null cover": 0.0,
+     "cover6": 0.008166666666666666,
+     "null cover6": 0.0,
+     "sample": "der an ee dr st e w ser er in a r e w g ser r ser er snee r d s e w"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.3303333333333333,
+     "null cover": 0.318,
+     "cover6": 0.014,
+     "null cover6": 0.002,
+     "sample": "ח ו ת לה ו ו ח ת י בו ר י ו ת ו ת ש ה ל ת ו ר מי ותת י"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.36,
+     "null cover": 0.22533333333333333,
+     "cover6": 0.008,
+     "null cover6": 0.006,
+     "sample": "han oi a a h n t sa r tana n v i on a r et an n t an antia an h ta"
+    }
+   },
+   "seconds": 1.7
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "hebrew_1204_philosophy",
+   "best": "latin_1484_travel",
+   "cover": 0.2806666666666667,
+   "null": 0.0,
+   "cover6": 0.013833333333333333,
+   "null6": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.2806666666666667,
+     "null cover": 0.0,
+     "cover6": 0.013833333333333333,
+     "null cover6": 0.0,
+     "sample": "si s at s a m da nat e de te me da ne e c e m a tu an is etc is re"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.22933333333333333,
+     "null cover": 0.0,
+     "cover6": 0.006166666666666667,
+     "null cover6": 0.0,
+     "sample": "t a t o r t o l con ore c e re le con e e i e lo r d o n a"
+    },
+    "german_1464_building": {
+     "cover": 0.3255,
+     "null cover": 0.0,
+     "cover6": 0.002,
+     "null cover6": 0.0,
+     "sample": "t i t an t a r l am ane l en er e l am ee der an s a mit end i t"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.413,
+     "null cover": 0.3795,
+     "cover6": 0.0055,
+     "null cover6": 0.002,
+     "sample": "י אי ו ת י ושם ו לו ת הם ה ת ה שהם ו לה המה ש ו ת בו לאי ה ת מאירה"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.4043333333333333,
+     "null cover": 0.23133333333333334,
+     "cover6": 0.0115,
+     "null cover6": 0.003,
+     "sample": "l eli s l it min isa ma sata mina a u at iso in ela su e l kaa o e si k in"
+    }
+   },
+   "seconds": 1.6
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "finnish_1849_verse",
+   "best": "finnish_1849_verse",
+   "cover": 0.4031666666666667,
+   "null": 0.24416666666666667,
+   "cover6": 0.043666666666666666,
+   "null6": 0.0031666666666666666,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.30133333333333334,
+     "null cover": 0.0,
+     "cover6": 0.014333333333333333,
+     "null cover6": 0.0,
+     "sample": "male l a a r t a a m an s o c et asa a m s at iu m c a r t"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.188,
+     "null cover": 0.0,
+     "cover6": 0.004,
+     "null cover6": 0.0,
+     "sample": "ne v a ve e l re e ne s p i c a re pe e n per t once l r t o"
+    },
+    "german_1464_building": {
+     "cover": 0.268,
+     "null cover": 0.0,
+     "cover6": 0.004,
+     "null cover6": 0.0,
+     "sample": "r e d i de ente er e g s a mit e seer s e t zur m ent zur t z a mit"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.43883333333333335,
+     "null cover": 0.3495,
+     "cover6": 0.005166666666666667,
+     "null cover6": 0.002,
+     "sample": "מהם אם ה היו ה המה על ש נא וה לה ה מלה ו ת ב מ נ היות ב מות ש נא וה ל"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.4031666666666667,
+     "null cover": 0.24416666666666667,
+     "cover6": 0.043666666666666666,
+     "null cover6": 0.0031666666666666666,
+     "sample": "lapi paan kaa la s te mika taalta ko u l ma n ko u l ko e mika takoa k a v k i"
+    }
+   },
+   "seconds": 1.6
+  },
+  {
+   "kind": "random",
+   "lang": null,
+   "best": "latin_1484_travel",
+   "cover": 0.29383333333333334,
+   "null": 0.2941666666666667,
+   "cover6": 0.0,
+   "null6": 0.001,
+   "all": {
+    "latin_1484_travel": {
+     "cover": 0.29383333333333334,
+     "null cover": 0.2941666666666667,
+     "cover6": 0.0,
+     "null cover6": 0.001,
+     "sample": "t t se i i i eis s st si s s si i isti eis es si s tit s isti si istis sit"
+    },
+    "italian_1350s_chronicle": {
+     "cover": 0.05,
+     "null cover": 0.0555,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "r per e re re e e e p r re e e per r r p p re e e e e re r"
+    },
+    "german_1464_building": {
+     "cover": 0.25266666666666665,
+     "null cover": 0.0,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "n ee n n inne en ee i ie ee ie innen n en ee n in in n n en en n n n"
+    },
+    "hebrew_1204_philosophy": {
+     "cover": 0.5511666666666667,
+     "null cover": 0.5813333333333334,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "וה י הויה ה ה ה ה ההויה ה ה והיו ויהיה ה היה והיו ה היו ה והיו ה ה יהיו י ה היה"
+    },
+    "finnish_1849_verse": {
+     "cover": 0.5216666666666666,
+     "null cover": 0.5251666666666667,
+     "cover6": 0.0,
+     "null cover6": 0.0,
+     "sample": "s saa a a a a a a a s s saa a a a a assa s saa a assa a sa s s"
+    }
+   },
+   "seconds": 6.6
+  }
+ ],
+ "seconds": 55.9
+}

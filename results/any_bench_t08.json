@@ -1,0 +1,219 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 3388,
+  "different words": 1064,
+  "signs": 25,
+  "signs covering 99%": 20,
+  "ioc": 0.06906936437799233,
+  "ioc times flat": 1.726734109449808,
+  "h1 (bits, gap counted)": 4.072217050452983,
+  "h2 (bits, gap counted)": 3.2528129718862155,
+  "mean word length": 6.282467532467533,
+  "type share (first 3000 words)": 0.323
+ },
+ "page change": {
+  "pages": 17,
+  "best split JS (bits)": 0.0070751959228407355,
+  "split after page": 5,
+  "shuffle mean": 0.003341605244670293,
+  "shuffle sd": 0.001056163716804969,
+  "z": 3.535049173938663
+ },
+ "gap_pred": 0.5372752576780415,
+ "anagram_ratio": 0.9914529914529915,
+ "numbers": {
+  "signs covering 99%": 20,
+  "monotone share": 0.6260659226258822,
+  "zero-sign start ratio": 0.11278481012658229,
+  "double share": 0.014024696876571492,
+  "in-word bigram info": 0.9112210754149341,
+  "hapax share": 0.631578947368421,
+  "first-sign skew": 0.1538130636962166
+ },
+ "number-like": false,
+ "order information (bits)": 0.8154551359889259,
+ "random mark": 0.15342252192410744,
+ "random second check (once-only share)": 0.631578947368421,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.17157825802226587,
+   "null found": 0.0,
+   "types5": 0.1799163179916318,
+   "pair gain": 0.0230587540596398,
+   "catalogue found": 0.9423706614276359,
+   "catalogue types5": 0.9330543933054394,
+   "catalogue pair gain": 0.8585178624151166,
+   "function share": 0.03423848878394333
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.004256712508185986,
+   "null found": 0.0009823182711198428,
+   "types5": 0.0010893246187363835,
+   "pair gain": -2.9524653085326247e-05
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.004911591355599214,
+   "null found": 0.0003274394237066143,
+   "types5": 0.0020920502092050207,
+   "pair gain": 0.0
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.0032743942370661427,
+   "null found": 0.009495743287491814,
+   "types5": 0.0010460251046025104,
+   "pair gain": 0.0
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.05009823182711198,
+   "null found": 0.01669941060903733,
+   "types5": 0.005763688760806916,
+   "pair gain": -2.9524653085326247e-05
+  }
+ },
+ "verdict": "list",
+ "stopped at": "2 first look (substitution read back) + 5 kind (list)",
+ "drivers": {
+  "catalogue words found": 0.9423706614276359,
+  "prose words found": 0.17157825802226587,
+  "function-word share": 0.03423848878394333,
+  "null found": 0.0
+ },
+ "confidence": "medium",
+ "language": "latin",
+ "method": "simple substitution, spaces kept",
+ "plain200": "pedunculo communi patentibus vel etjam deorsum flekis papxrus cxperus culmo triquetro nudo umbella simplici foliosa pedunculis simplicissimis distiche spicatis rox lugdb cxperus omnium makimus papxrus",
+ "first look": {
+  "verdict": "no early exit",
+  "stop": false,
+  "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.8154551359889259,
+    "raw MI": 0.8651854338863378,
+    "shelf": {
+     "latin_1484_travel": 0.679441061103551,
+     "italian_1350s_chronicle": 0.7808401401380042,
+     "german_1464_building": 0.9680301204239999,
+     "hebrew_1204_philosophy": 0.6136900876964297,
+     "finnish_1849_verse": 0.6158754440805776
+    },
+    "mark": 0.15342252192410744,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 25,
+    "solver words": 3388,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.1761624099541585,
+      "score per triple": -2.518771304103777,
+      "null words found": 0.0,
+      "null score per triple": -4.478673533683894,
+      "first words solved": "pedunculo communi patentibus vel etjam deorsum flexis papyrus cyperus culmo triquetro nudo umbella simplici foliosa pedunculis simplicissimis distiche spicatis roy lugdb cyperus omnium maximus papyrus"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.018009168303863784,
+      "score per triple": -2.760835023480013,
+      "null words found": 0.0,
+      "null score per triple": -3.9577387493881564,
+      "first words solved": "anonoonon onoonon anonoonani ono noono onnoino iononi anasoni osanoni onoon oonannoon onon noanoon inoaonon inonnin anonoononi inoaononiinoni onionoin ianononi ons onnoa osanoni noonno onononi anasoni"
+     },
+     "german_1464_building": {
+      "words found": 0.006221349050425672,
+      "score per triple": -3.5918414490267647,
+      "null words found": 0.0,
+      "null score per triple": -4.463830353616541,
+      "first words solved": "paduntulo tommune pigangebus wal agzim daorsum klaces pipyrus typarus tulmo grequagro nudo umballi semplete koleosi paduntules sempletessemes desgetha spetiges roy lufdb typarus omneum micemus pipyrus"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.0026195153896529143,
+      "score per triple": -3.606333714952957,
+      "null words found": 0.007531106745252128,
+      "null score per triple": -4.12744180169554,
+      "first words solved": "חשעאדבאמס בסרראדי חולשדליצאה גשמ שלזור עשסתהאר נמשפיה חוחףתאה בףחשתאה באמרס לתיךאשלתס דאעס ארצשממו הירחמיבי נסמיסהו חשעאדבאמיה הירחמיביההיריה עיהליבקש החיבוליה תסף מאכעצ בףחשתאה סרדיאר רופיראה חוחףתאה"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.06254092992796333,
+      "score per triple": -2.454016094852237,
+      "null words found": 0.014407334643091027,
+      "null score per triple": -3.4398119058937024,
+      "first words solved": "sasanhana hannana sanannahan han anhan saannan ananan sasanan hasanan hanna nnapaanna nasa anhanna nansnaha aanaana sasanhanan nansnahannanan sannahta nsahanan naa naish hasanan annaan nananan sasanan"
+     }
+    },
+    "best": "latin_1484_travel",
+    "passes": false
+   },
+   {
+    "check": "4 transposition",
+    "sorted words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "letter-count distance": {
+     "latin_1484_travel": 0.5863637172346976,
+     "italian_1350s_chronicle": 0.6235087315961274,
+     "german_1464_building": 0.5501677794594386,
+     "hebrew_1204_philosophy": 1.0000000000000002,
+     "finnish_1849_verse": 0.6311917352243306
+    }
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 25,
+    "signs covering 99%": 20,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.06906936437799233,
+    "times flat": 1.726734109449808
+   },
+   "h2 (bits)": 3.2311041374506946,
+   "shelf h2": {
+    "latin_1484_travel": 3.312366409647618,
+    "italian_1350s_chronicle": 3.0539138408326827,
+    "german_1464_building": 2.962432745512097,
+    "hebrew_1204_philosophy": 3.4148289257809292,
+    "finnish_1849_verse": 3.1964117165484875
+   },
+   "mean word length (signs)": 6.282467532467533,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.833825265643448,
+    "italian_1350s_chronicle": 4.553719008264463,
+    "german_1464_building": 4.850059031877214,
+    "hebrew_1204_philosophy": 4.190377804014168,
+    "finnish_1849_verse": 6.649055489964581
+   }
+  }
+ },
+ "file": "t08.txt",
+ "explore pages": 17,
+ "explore words": 3388,
+ "check half": {
+  "found": 0.9923714759535655,
+  "null found": 0.0
+ },
+ "seconds": 16.7
+}

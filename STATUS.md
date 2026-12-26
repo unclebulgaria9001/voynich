@@ -6,6 +6,8 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a fairly sharp picture of how the text was put on the page.
 
+26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark (10 of 24 right, 4 partly right, 18 of 48 points); see [BENCH-SCORE.md](BENCH-SCORE.md).
+
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a

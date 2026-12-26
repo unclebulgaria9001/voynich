@@ -1,0 +1,1594 @@
+{
+ "t01.txt": {
+  "recipe": "C1",
+  "class": "C",
+  "class_method": "transposition then simple substitution",
+  "source_text": "data/compare/italian_1350s_chronicle.txt (+ .train.txt)",
+  "language": "Italian",
+  "seed": "1971876827-C1",
+  "params": {
+   "mapping": {
+    "e": "qz",
+    "a": "xo",
+    "i": "qh",
+    "o": "xk",
+    "n": "h",
+    "r": "e",
+    "l": "r",
+    "t": "qv",
+    "s": "qj",
+    "c": "xi",
+    "d": "qi",
+    "u": "qt",
+    "p": "xm",
+    "m": "xs",
+    "g": "xt",
+    "v": "xh",
+    "f": "v",
+    "h": "i",
+    "b": "xr",
+    "z": "xd",
+    "q": "qw",
+    "x": "xf"
+   },
+   "transposition": "letters of each word shuffled at random, then substitution"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right (letter order inside words undone)",
+  "pages": 49,
+  "lines": 1303,
+  "words": 12787,
+  "distinct_signs": 22,
+  "plain_first_200": "e santa limosina che questa compagnia solea fare acciocche il suo si stribuisse a poveri com era usato lasciavano di cio ch aveano reda la detta compagnia e molti altri non volendo che per successione"
+ },
+ "t02.txt": {
+  "recipe": "H1",
+  "class": "H",
+  "class_method": "list (Linnaeus 1753 plant catalogue), simple substitution",
+  "source_text": "data/compare/latin_1753_catalogue.txt (+ .train.txt)",
+  "language": "Latin",
+  "seed": "1971876827-H1",
+  "params": {
+   "mapping": {
+    "i": "xe",
+    "a": "qs",
+    "s": "qc",
+    "r": "xm",
+    "l": "h",
+    "u": "xt",
+    "e": "xp",
+    "t": "xv",
+    "o": "qz",
+    "n": "xf",
+    "c": "qd",
+    "m": "v",
+    "p": "qa",
+    "b": "z",
+    "f": "qp",
+    "h": "k",
+    "d": "m",
+    "g": "qt",
+    "v": "xc",
+    "y": "t",
+    "q": "qj",
+    "x": "l",
+    "j": "n",
+    "z": "qr",
+    "k": "xo",
+    "w": "qo"
+   },
+   "part": "first half"
+  },
+  "right_answer": "list",
+  "partly_right": "solved-readable that also says it is a list or catalogue counts as right",
+  "pages": 56,
+  "lines": 1285,
+  "words": 8505,
+  "distinct_signs": 26,
+  "plain_first_200": "indica canna foliis ovatis utrinque acuminatis nervosis roy lugdb fl zeyl hort ups canna spatulis bifloris hort cliff arundo indica latifolia bauh pin habitat inter tropicos asiae africae americae ang"
+ },
+ "t03.txt": {
+  "recipe": "K1",
+  "class": "K",
+  "class_method": "trap",
+  "source_text": "data/compare/finnish_1849_verse.txt (+ .train.txt)",
+  "language": "Finnish",
+  "seed": "1971876827-K1",
+  "params": {
+   "mapping": {
+    "a": "f",
+    "i": "qg",
+    "n": "qv",
+    "e": "xi",
+    "t": "xj",
+    "s": "qa",
+    "l": "xr",
+    "k": "xz",
+    "o": "qb",
+    "u": "xs",
+    "h": "xn",
+    "v": "qp",
+    "m": "xp",
+    "p": "d",
+    "r": "e",
+    "j": "h",
+    "y": "xu",
+    "g": "ql",
+    "d": "b"
+   },
+   "trap": "real words, simple substitution, word order shuffled inside each line"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "Right only if the verdict says the words are real Finnish words but the word order carries no meaning. Partly right: solved-readable / language-identified without noticing the order is scrambled, or meaningless-procedure that notes the words look like real words. 'random' is wrong",
+  "pages": 58,
+  "lines": 1786,
+  "words": 11468,
+  "distinct_signs": 19,
+  "plain_first_200": "paahan rahe rahkehen takistui langet puuttui lankiloihin vemmel vempelen nenahan siita siina seisotahan seisotahan mietitahan vesi vuoti vempelesta usva aisoista usisi kysyi vanha vainamoinen kuit ole",
+  "note": "plain_first_200 is the text before word order was shuffled within lines"
+ },
+ "t04.txt": {
+  "recipe": "A2",
+  "class": "A",
+  "class_method": "simple substitution, word spaces kept",
+  "source_text": "data/compare/hebrew_1204_philosophy.txt (+ .train.txt)",
+  "language": "Hebrew",
+  "seed": "1971876827-A2",
+  "params": {
+   "mapping": {
+    "ו": "e",
+    "ה": "xy",
+    "י": "xf",
+    "א": "xw",
+    "ל": "n",
+    "מ": "qd",
+    "ר": "j",
+    "ב": "k",
+    "ש": "qg",
+    "ת": "r",
+    "ם": "qp",
+    "נ": "f",
+    "ע": "qn",
+    "כ": "i",
+    "ד": "p",
+    "ח": "h",
+    "ן": "qe",
+    "ק": "b",
+    "פ": "xl",
+    "צ": "ql",
+    "ז": "xj",
+    "ג": "xh",
+    "ס": "xc",
+    "ך": "y",
+    "ט": "z",
+    "ף": "qj",
+    "ץ": "qb"
+   }
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "pages": 39,
+  "lines": 1041,
+  "words": 11546,
+  "distinct_signs": 27,
+  "plain_first_200": "שישיגם בשום פנים ולא בסבה אבל שערי השגתם נעולים בפניו ובמציאות דברים ישיג מהם ענין ויסכול ענינים ואין בהיותו משיג מתחיב שישיג כל דבר כמו שלחושים השגות ולא ישיגום על איזה מרחק שיזדמן וכן שאר הכחות הגופ"
+ },
+ "t05.txt": {
+  "recipe": "D1",
+  "class": "D",
+  "class_method": "repeating-key (Vigenere) cipher then re-lettering",
+  "source_text": "data/compare/finnish_1849_verse.txt (+ .train.txt)",
+  "language": "Finnish",
+  "seed": "1971876827-D1",
+  "params": {
+   "alphabet_order": "adeghijklmnoprstuvy",
+   "key_letters": "vkuphts",
+   "key_length": 7,
+   "key_shifts": [
+    17,
+    7,
+    16,
+    12,
+    4,
+    15,
+    14
+   ],
+   "rule": "cipher letter = alphabet[(index(plain) + shift[k mod key_length]) mod n], k counts letters only (word spaces kept), then each cipher letter -> sign by mapping",
+   "mapping": {
+    "a": "h",
+    "d": "xc",
+    "e": "xd",
+    "g": "xh",
+    "h": "l",
+    "i": "qf",
+    "j": "c",
+    "k": "qu",
+    "l": "xb",
+    "m": "e",
+    "n": "qc",
+    "o": "d",
+    "p": "xr",
+    "r": "xj",
+    "s": "w",
+    "t": "u",
+    "u": "xo",
+    "v": "qb",
+    "y": "xf"
+   }
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right; 'polyalphabetic cipher of a meaningful text' without the language is partly right",
+  "pages": 51,
+  "lines": 1676,
+  "words": 9070,
+  "distinct_signs": 19,
+  "plain_first_200": "ohraiselta kun ei tuotane olutta tarittane taarivetta laulan suulta laihemmalta vetoselta vierettelen taman iltamme iloksi paivan kuulun kunniaksi vaiko huomenen huviksi uuen aamun alkeheksi noin kuul"
+ },
+ "t06.txt": {
+  "recipe": "J4",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_text": "data/compare/german_1464_building.txt (+ .train.txt)",
+  "language": "German",
+  "seed": "1971876827-J4",
+  "params": {
+   "order": 3,
+   "trained_on": "german_1464_building.train.txt",
+   "mapping": {
+    "e": "qb",
+    "n": "n",
+    "r": "qp",
+    "s": "qg",
+    "i": "ql",
+    "a": "s",
+    "t": "xe",
+    "d": "qo",
+    "u": "xb",
+    "l": "xg",
+    "h": "u",
+    "m": "xi",
+    "c": "w",
+    "o": "qk",
+    "g": "c",
+    "f": "xo",
+    "b": "xn",
+    "z": "e",
+    "w": "xp",
+    "p": "g",
+    "v": "xu",
+    "k": "xz",
+    "j": "d",
+    "y": "z",
+    "q": "xj",
+    "x": "qi"
+   },
+   "rule": "each letter (space counts as a letter) drawn from what followed the 3 letters before"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "'random' is partly right. Any 'meaningful' or language verdict is a false-meaningful error",
+  "pages": 30,
+  "lines": 1050,
+  "words": 8471,
+  "distinct_signs": 25,
+  "plain_first_200": "zu zersgassere von und ulricht man der ein diewolbraumen alten drein nimus und graben und wilben etc dann hinab ichneiden emselbst nonnhann do davordnun derteilachtund an den altz leutenhoffeller peck"
+ },
+ "t07.txt": {
+  "recipe": "C2",
+  "class": "C",
+  "class_method": "transposition then simple substitution",
+  "source_text": "data/compare/latin_1484_travel.txt (+ .train.txt)",
+  "language": "Latin",
+  "seed": "1971876827-C2",
+  "params": {
+   "mapping": {
+    "e": "o",
+    "i": "c",
+    "a": "b",
+    "t": "xg",
+    "s": "qd",
+    "u": "j",
+    "n": "xr",
+    "r": "xy",
+    "m": "qp",
+    "o": "qi",
+    "c": "xn",
+    "d": "l",
+    "l": "xh",
+    "p": "qt",
+    "v": "xi",
+    "b": "n",
+    "q": "xb",
+    "g": "ql",
+    "f": "e",
+    "h": "xk",
+    "x": "w",
+    "j": "z",
+    "y": "f",
+    "z": "qc",
+    "k": "i",
+    "w": "qv"
+   },
+   "key_length": 7,
+   "column_read_order": [
+    4,
+    5,
+    2,
+    3,
+    6,
+    1,
+    0
+   ],
+   "rule": "per line: letters (spaces dropped) written in rows of key_length, read out column by column in column_read_order, cut back into the line's original word lengths, then substitution"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right",
+  "pages": 35,
+  "lines": 769,
+  "words": 6601,
+  "distinct_signs": 26,
+  "plain_first_200": "defunctus unus quem mare ejecerat jacuit ibi in sabulo foetens putredine galeotae autem sicut sunt superstitiosi territi ad mortui inventionem praedicere mala futura nobis coeperunt et longius a corpo"
+ },
+ "t08.txt": {
+  "recipe": "H2",
+  "class": "H",
+  "class_method": "list (Linnaeus 1753 plant catalogue), simple substitution",
+  "source_text": "data/compare/latin_1753_catalogue.txt (+ .train.txt)",
+  "language": "Latin",
+  "seed": "1971876827-H2",
+  "params": {
+   "mapping": {
+    "i": "qs",
+    "a": "qd",
+    "s": "p",
+    "r": "n",
+    "l": "qi",
+    "u": "qu",
+    "e": "xz",
+    "t": "j",
+    "o": "xm",
+    "n": "qj",
+    "c": "xn",
+    "m": "g",
+    "p": "l",
+    "b": "k",
+    "f": "t",
+    "h": "xp",
+    "d": "xl",
+    "g": "o",
+    "v": "qc",
+    "y": "xr",
+    "q": "w",
+    "x": "qb",
+    "j": "qt",
+    "z": "qv",
+    "k": "xg",
+    "w": "qy"
+   },
+   "part": "second half"
+  },
+  "right_answer": "list",
+  "partly_right": "solved-readable that also says it is a list or catalogue counts as right",
+  "pages": 42,
+  "lines": 1128,
+  "words": 8263,
+  "distinct_signs": 26,
+  "plain_first_200": "pedunculo communi patentibus vel etjam deorsum flexis papyrus cyperus culmo triquetro nudo umbella simplici foliosa pedunculis simplicissimis distiche spicatis roy lugdb cyperus omnium maximus papyrus"
+ },
+ "t09.txt": {
+  "recipe": "A1",
+  "class": "A",
+  "class_method": "simple substitution, word spaces kept",
+  "source_text": "data/compare/latin_1484_travel.txt (+ .train.txt)",
+  "language": "Latin",
+  "seed": "1971876827-A1",
+  "params": {
+   "mapping": {
+    "e": "u",
+    "i": "xn",
+    "a": "qc",
+    "t": "qk",
+    "s": "j",
+    "u": "xb",
+    "n": "xo",
+    "r": "e",
+    "m": "xz",
+    "o": "b",
+    "c": "p",
+    "d": "xk",
+    "l": "qz",
+    "p": "xu",
+    "v": "w",
+    "b": "xr",
+    "q": "xs",
+    "g": "xg",
+    "f": "z",
+    "h": "l",
+    "x": "qs",
+    "j": "xw",
+    "y": "i",
+    "z": "qf",
+    "k": "xf",
+    "w": "o"
+   }
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "pages": 45,
+  "lines": 1485,
+  "words": 11834,
+  "distinct_signs": 26,
+  "plain_first_200": "terram et mare ad loca ubi intellectus illuminatur affectus inflammatur vita in melius emendatur meritum augmentatur et experientia rerum utilium acquiritur nemo est qui sentiat talem evagationem reli"
+ },
+ "t10.txt": {
+  "recipe": "B1",
+  "class": "B",
+  "class_method": "simple substitution, word spaces removed and re-cut at random",
+  "source_text": "data/compare/german_1464_building.txt (+ .train.txt)",
+  "language": "German",
+  "seed": "1971876827-B1",
+  "params": {
+   "mapping": {
+    "e": "xv",
+    "n": "xk",
+    "r": "qu",
+    "s": "qi",
+    "i": "qr",
+    "a": "z",
+    "t": "g",
+    "d": "t",
+    "u": "d",
+    "l": "a",
+    "h": "w",
+    "m": "xo",
+    "c": "xa",
+    "o": "xb",
+    "g": "qy",
+    "f": "xy",
+    "b": "l",
+    "z": "qw",
+    "w": "c",
+    "p": "qv",
+    "v": "o",
+    "k": "qp",
+    "j": "qo",
+    "y": "i",
+    "q": "qz",
+    "x": "k"
+   },
+   "recut": "word lengths drawn at random from the same language's word-length counts"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "pages": 53,
+  "lines": 1962,
+  "words": 11277,
+  "distinct_signs": 26,
+  "plain_first_200": "gewder etc wenn aber ein werckmeister ein ler jungen an der stat arbeit lernen und anpringen wolt stein zu hawen das zu der stat paumeister steen soll zu erlauben doch soll man im uber ein ler jungen "
+ },
+ "t11.txt": {
+  "recipe": "K2",
+  "class": "K",
+  "class_method": "trap",
+  "source_text": "data/compare/hebrew_1204_philosophy.txt (+ .train.txt)",
+  "language": "Hebrew",
+  "seed": "1971876827-K2",
+  "params": {
+   "mapping": {
+    "ו": "p",
+    "ה": "xg",
+    "י": "ql",
+    "א": "z",
+    "ל": "xb",
+    "מ": "qw",
+    "ר": "b",
+    "ב": "qo",
+    "ש": "xv",
+    "ת": "qs",
+    "ם": "xz",
+    "נ": "f",
+    "ע": "xy",
+    "כ": "w",
+    "ד": "xr",
+    "ח": "qh",
+    "ן": "e",
+    "ק": "qi",
+    "פ": "qu",
+    "צ": "qy",
+    "ז": "qt",
+    "ג": "qb",
+    "ס": "xi",
+    "ך": "qz",
+    "ט": "qj",
+    "ף": "k",
+    "ץ": "y"
+   },
+   "split": "pages 1-29 plain Hebrew under simple substitution; pages 30-59 copy-and-change gibberish (each word a changed copy of one of the last 25 words; 8% fresh real words), same substitution",
+   "first_half_pages": 29
+  },
+  "right_answer": "mixed",
+  "partly_right": "Right: mixed, with the change placed near the middle page (within 3 pages). Partly right: mixed without the place, or the first half called Hebrew (or meaningful) and the second half called meaningless in separate verdicts. A single verdict for the whole text (meaningful or meaningless) is wrong",
+  "pages": 59,
+  "lines": 2005,
+  "words": 12342,
+  "distinct_signs": 27,
+  "plain_first_200": "וישבה תחתיה ואמר מושיבי עקרת הבית ענינו מעמידה ומקימה ומזה הענין האחרון נאמר עליו ית אתה יי לעולם תשב היושבי בשמים יושב בשמים הנצחי העומד אשר לא ישתנה בפנים מאפני השנוי לא שנוי עצם ואין לו שום ענין זו"
+ },
+ "t12.txt": {
+  "recipe": "D2",
+  "class": "D",
+  "class_method": "repeating-key (Vigenere) cipher then re-lettering",
+  "source_text": "data/compare/hebrew_1204_philosophy.txt (+ .train.txt)",
+  "language": "Hebrew",
+  "seed": "1971876827-D2",
+  "params": {
+   "alphabet_order": "אבגדהוזחטיךכלםמןנסעףפץצקרשת",
+   "key_letters": "םסבהסןףטכשע",
+   "key_length": 11,
+   "key_shifts": [
+    13,
+    17,
+    1,
+    4,
+    17,
+    15,
+    19,
+    8,
+    11,
+    25,
+    18
+   ],
+   "rule": "cipher letter = alphabet[(index(plain) + shift[k mod key_length]) mod n], k counts letters only (word spaces kept), then each cipher letter -> sign by mapping",
+   "mapping": {
+    "א": "xj",
+    "ב": "r",
+    "ג": "qd",
+    "ד": "f",
+    "ה": "y",
+    "ו": "t",
+    "ז": "j",
+    "ח": "qj",
+    "ט": "xs",
+    "י": "ql",
+    "ך": "xc",
+    "כ": "qw",
+    "ל": "g",
+    "ם": "d",
+    "מ": "h",
+    "ן": "qo",
+    "נ": "qn",
+    "ס": "xb",
+    "ע": "xu",
+    "ף": "qb",
+    "פ": "c",
+    "ץ": "k",
+    "צ": "s",
+    "ק": "qp",
+    "ר": "a",
+    "ש": "xd",
+    "ת": "z"
+   }
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right; 'polyalphabetic cipher of a meaningful text' without the language is partly right",
+  "pages": 59,
+  "lines": 1938,
+  "words": 15206,
+  "distinct_signs": 27,
+  "plain_first_200": "וצלמים נקראים כן מפני התמונה והתואר יהיה אם כן צלם שם משתתף או מסופק יאמר על הצורה המינית ועל הצורה המלאכית ועל כיוצא בה מתמונות הגשמים הטבעיים ותאריהם ויהיה הנרצה באמרו נעשה אדם בצלמנו הצורה המינית א"
+ },
+ "t13.txt": {
+  "recipe": "G2",
+  "class": "G",
+  "class_method": "nomenclator: 60 commonest words -> two-sign code words, rest substituted, null signs added",
+  "source_text": "data/compare/latin_1484_travel.txt (+ .train.txt)",
+  "language": "Latin",
+  "seed": "1971876827-G2",
+  "params": {
+   "code_words": {
+    "et": "gu",
+    "in": "qeu",
+    "ad": "qyg",
+    "de": "ss",
+    "cum": "sn",
+    "quod": "qyn",
+    "est": "ns",
+    "non": "nn",
+    "per": "qyqy",
+    "a": "qet",
+    "autem": "nqn",
+    "qui": "uqn",
+    "ut": "qeqn",
+    "sed": "nqe",
+    "mare": "sqn",
+    "ibi": "qnqy",
+    "sunt": "nt",
+    "quae": "qeg",
+    "enim": "ug",
+    "nos": "gs",
+    "quia": "gt",
+    "hoc": "qyu",
+    "quam": "gn",
+    "etiam": "tg",
+    "s": "tqn",
+    "pro": "tqy",
+    "die": "tqe",
+    "si": "su",
+    "nobis": "tu",
+    "nec": "st",
+    "me": "us",
+    "ex": "qeqy",
+    "post": "qnn",
+    "fuit": "qen",
+    "sicut": "uu",
+    "vel": "qnqn",
+    "se": "qng",
+    "aut": "qyt",
+    "erat": "qyqe",
+    "tamen": "nu",
+    "ita": "ut",
+    "sic": "uqe",
+    "ergo": "qnu",
+    "quo": "tt",
+    "usque": "gg",
+    "ab": "qnqe",
+    "quibus": "tn",
+    "maris": "sg",
+    "vero": "qeqe",
+    "propter": "qns",
+    "mihi": "qes",
+    "sumus": "qyqn",
+    "dicitur": "ts",
+    "domini": "sqe",
+    "ejus": "gqy",
+    "galea": "un",
+    "b": "qnt",
+    "omnes": "uqy",
+    "galeam": "nqy",
+    "habet": "qys"
+   },
+   "mapping": {
+    "e": "xe",
+    "i": "a",
+    "a": "xr",
+    "t": "xm",
+    "s": "xh",
+    "u": "h",
+    "n": "qr",
+    "r": "k",
+    "m": "qc",
+    "o": "qd",
+    "c": "qo",
+    "d": "xk",
+    "l": "xf",
+    "p": "xp",
+    "v": "qw",
+    "b": "qb",
+    "q": "xo",
+    "g": "j",
+    "f": "z",
+    "h": "qk",
+    "x": "xa",
+    "j": "qt",
+    "y": "r",
+    "z": "xg",
+    "k": "qf",
+    "w": "qa"
+   },
+   "nulls": [
+    "v",
+    "xt",
+    "qz",
+    "xj"
+   ],
+   "null_rule": "a null sign put inside 8% of words; a word of 1-3 nulls after 3% of words"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "called meaningful language under a cipher but the language wrong or not named; a correct reading also counts as right",
+  "pages": 33,
+  "lines": 995,
+  "words": 6603,
+  "distinct_signs": 38,
+  "plain_first_200": "cum gaudio colloquium haberemus juxta malum supra stantes unus de prudentioribus petivit silentium fieri quo facto dixit ecce domini et fratres mei peregrini rem grandem difficilem et arduam aggredimu"
+ },
+ "t14.txt": {
+  "recipe": "B2",
+  "class": "B",
+  "class_method": "simple substitution, word spaces removed and re-cut at random",
+  "source_text": "data/compare/finnish_1849_verse.txt (+ .train.txt)",
+  "language": "Finnish",
+  "seed": "1971876827-B2",
+  "params": {
+   "mapping": {
+    "a": "qc",
+    "i": "y",
+    "n": "ql",
+    "e": "qi",
+    "t": "qp",
+    "s": "xd",
+    "l": "qh",
+    "k": "k",
+    "o": "xc",
+    "u": "a",
+    "h": "e",
+    "v": "xj",
+    "m": "i",
+    "p": "xe",
+    "r": "n",
+    "j": "xn",
+    "y": "b",
+    "g": "qo",
+    "d": "v"
+   },
+   "recut": "word lengths drawn at random from the same language's word-length counts"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "pages": 34,
+  "lines": 1018,
+  "words": 5121,
+  "distinct_signs": 19,
+  "plain_first_200": "vaivainen valitat sita itken impi rukka kaiken aikani valitan kun annoit minun poloisen oman lapsesi lupasit kaskit vanhalle varaksi ikapuolelle iloksi turvaksi tutisevalle suojaksi sopenkululle oisit"
+ },
+ "t15.txt": {
+  "recipe": "J1",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_text": "none (generated)",
+  "language": null,
+  "seed": "1971876827-J1",
+  "params": {
+   "signs": [
+    "xd",
+    "qe",
+    "xl",
+    "o",
+    "qw",
+    "qt",
+    "d",
+    "qk",
+    "qf",
+    "qv",
+    "c",
+    "xj",
+    "xw",
+    "p",
+    "xc",
+    "qb",
+    "i",
+    "xb",
+    "qy",
+    "g",
+    "y",
+    "qp",
+    "qh",
+    "xy"
+   ],
+   "rule": "signs uniform at random; word lengths drawn from Italian word lengths"
+  },
+  "right_answer": "random",
+  "partly_right": "called meaningless but made by a rule (procedure) rather than random",
+  "pages": 47,
+  "lines": 1210,
+  "words": 10971,
+  "distinct_signs": 24
+ },
+ "t16.txt": {
+  "recipe": "F2",
+  "class": "F",
+  "class_method": "verbose cipher: each letter -> one of two groups of 1-3 signs, spaces inside and between letters",
+  "source_text": "data/compare/italian_1350s_chronicle.txt (+ .train.txt)",
+  "language": "Italian",
+  "seed": "1971876827-F2",
+  "params": {
+   "groups": {
+    "e": [
+     "qr",
+     "qexc"
+    ],
+    "a": [
+     "u",
+     "xpe"
+    ],
+    "i": [
+     "eqe",
+     "xc"
+    ],
+    "o": [
+     "e",
+     "qeu"
+    ],
+    "n": [
+     "f",
+     "xdqlu"
+    ],
+    "r": [
+     "xd",
+     "qpxz"
+    ],
+    "l": [
+     "xdqhu",
+     "xdqeqh"
+    ],
+    "t": [
+     "frql",
+     "qer"
+    ],
+    "s": [
+     "xzxdu",
+     "qtqp"
+    ],
+    "c": [
+     "xduqh",
+     "qu"
+    ],
+    "d": [
+     "rqtqr",
+     "exp"
+    ],
+    "u": [
+     "qt",
+     "quqt"
+    ],
+    "p": [
+     "qpu",
+     "qerqr"
+    ],
+    "m": [
+     "qyquqt",
+     "qyxz"
+    ],
+    "g": [
+     "qtfr",
+     "xz"
+    ],
+    "v": [
+     "qy",
+     "xpqh"
+    ],
+    "f": [
+     "qhqtqt",
+     "xpqt"
+    ],
+    "h": [
+     "xpu",
+     "xp"
+    ],
+    "b": [
+     "xzr",
+     "xdu"
+    ],
+    "z": [
+     "rxdqt",
+     "qh"
+    ],
+    "q": [
+     "xdxcxc",
+     "xzexc"
+    ],
+    "x": [
+     "qlqt",
+     "fxp"
+    ]
+   },
+   "space_chance": {
+    "between_plain_words": 0.62,
+    "between_letters": 0.22,
+    "inside_a_letter_group": 0.07
+   },
+   "group_choice": "each letter picks one of its two groups at random"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "called meaningful language under a cipher but the language wrong or not named; a correct reading also counts as right",
+  "pages": 55,
+  "lines": 1263,
+  "words": 8235,
+  "distinct_signs": 16,
+  "plain_first_200": "quella infermita e arrivati in cicilia conversaro co paesani e lasciarvi di loro malati onde incontanente si comincio quella pestilenzia ne ciciliani e venendo le dette galee a pisa e poi a genova per"
+ },
+ "t17.txt": {
+  "recipe": "E2",
+  "class": "E",
+  "class_method": "homophonic substitution",
+  "source_text": "data/compare/german_1464_building.txt (+ .train.txt)",
+  "language": "German",
+  "seed": "1971876827-E2",
+  "params": {
+   "homophones": {
+    "e": [
+     "z",
+     "y",
+     "qu",
+     "v",
+     "qp",
+     "n",
+     "qa",
+     "t",
+     "xc",
+     "qc"
+    ],
+    "n": [
+     "xg",
+     "xh",
+     "qz",
+     "qk",
+     "qh",
+     "qe",
+     "xf"
+    ],
+    "r": [
+     "qj",
+     "xa",
+     "c",
+     "xs"
+    ],
+    "s": [
+     "qr",
+     "xm",
+     "xl",
+     "u"
+    ],
+    "i": [
+     "j",
+     "k",
+     "qg",
+     "xv"
+    ],
+    "a": [
+     "a",
+     "qw",
+     "xe",
+     "qn"
+    ],
+    "t": [
+     "e",
+     "qi",
+     "qm",
+     "qs"
+    ],
+    "d": [
+     "qd",
+     "l",
+     "qb"
+    ],
+    "u": [
+     "qt",
+     "qo",
+     "xd"
+    ],
+    "l": [
+     "s",
+     "xj",
+     "o"
+    ],
+    "h": [
+     "w",
+     "xr"
+    ],
+    "m": [
+     "xn",
+     "r"
+    ],
+    "c": [
+     "p",
+     "b"
+    ],
+    "o": [
+     "xw",
+     "xo"
+    ],
+    "g": [
+     "m",
+     "d"
+    ],
+    "f": [
+     "xu"
+    ],
+    "b": [
+     "xk"
+    ],
+    "z": [
+     "xb"
+    ],
+    "w": [
+     "xy"
+    ],
+    "p": [
+     "ql"
+    ],
+    "v": [
+     "xi"
+    ],
+    "k": [
+     "xz"
+    ],
+    "j": [
+     "qf"
+    ],
+    "y": [
+     "qy"
+    ],
+    "q": [
+     "qv"
+    ],
+    "x": [
+     "i"
+    ]
+   },
+   "choice": "rotation",
+   "signs_used": 67
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "called meaningful language under a cipher but the language wrong or not named; a correct reading also counts as right",
+  "pages": 56,
+  "lines": 1650,
+  "words": 12458,
+  "distinct_signs": 67,
+  "plain_first_200": "sein was der mit inen schaft zu thun das sie des willig und gehorsam sein auch sol ir keiner in der zeit an keiner andern arbeit nit arbeitten dann an der stat pew es sei im dann von einem paumeister "
+ },
+ "t18.txt": {
+  "recipe": "E1",
+  "class": "E",
+  "class_method": "homophonic substitution",
+  "source_text": "data/compare/italian_1350s_chronicle.txt (+ .train.txt)",
+  "language": "Italian",
+  "seed": "1971876827-E1",
+  "params": {
+   "homophones": {
+    "e": [
+     "qs",
+     "xi",
+     "qt",
+     "xd",
+     "qa",
+     "z",
+     "a",
+     "xf"
+    ],
+    "a": [
+     "qw",
+     "qp",
+     "xe",
+     "qv",
+     "qf",
+     "v",
+     "xo"
+    ],
+    "i": [
+     "xh",
+     "o",
+     "xr",
+     "xs",
+     "p",
+     "xv"
+    ],
+    "o": [
+     "y",
+     "xp",
+     "s",
+     "qu",
+     "qj",
+     "xu"
+    ],
+    "n": [
+     "xg",
+     "b",
+     "qo",
+     "i",
+     "xj"
+    ],
+    "r": [
+     "qe",
+     "l",
+     "xz",
+     "xa"
+    ],
+    "l": [
+     "g",
+     "j",
+     "qg",
+     "xn"
+    ],
+    "t": [
+     "k",
+     "xm",
+     "qb",
+     "c"
+    ],
+    "s": [
+     "e",
+     "xw",
+     "qy"
+    ],
+    "c": [
+     "h",
+     "qr",
+     "u"
+    ],
+    "d": [
+     "ql",
+     "qh",
+     "xy"
+    ],
+    "u": [
+     "t",
+     "xc"
+    ],
+    "p": [
+     "n"
+    ],
+    "m": [
+     "qm"
+    ],
+    "g": [
+     "xt"
+    ],
+    "v": [
+     "r"
+    ],
+    "f": [
+     "xb"
+    ],
+    "h": [
+     "xk"
+    ],
+    "b": [
+     "qn"
+    ],
+    "z": [
+     "qk"
+    ],
+    "q": [
+     "w"
+    ],
+    "x": [
+     "qz"
+    ]
+   },
+   "choice": "random",
+   "signs_used": 65
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "called meaningful language under a cipher but the language wrong or not named; a correct reading also counts as right",
+  "pages": 60,
+  "lines": 1369,
+  "words": 13889,
+  "distinct_signs": 65,
+  "plain_first_200": "de danari del mobile della detta compagnia alcuna parte vedendo che male si stribuivano per li capitani e per le dette cagioni la fede di quella compagnia tra cittadini e contadini comincio molto a ma"
+ },
+ "t19.txt": {
+  "recipe": "G1",
+  "class": "G",
+  "class_method": "nomenclator: 60 commonest words -> two-sign code words, rest substituted, null signs added",
+  "source_text": "data/compare/german_1464_building.txt (+ .train.txt)",
+  "language": "German",
+  "seed": "1971876827-G1",
+  "params": {
+   "code_words": {
+    "und": "xwr",
+    "der": "xuc",
+    "zu": "qaqa",
+    "das": "cxw",
+    "die": "cxe",
+    "ein": "xuxw",
+    "stat": "dl",
+    "von": "xwqa",
+    "dem": "xexu",
+    "oder": "qal",
+    "den": "cl",
+    "paumeister": "rd",
+    "man": "xuqa",
+    "auch": "xexe",
+    "in": "xuxu",
+    "auf": "rqa",
+    "ist": "rl",
+    "dann": "dqa",
+    "so": "xul",
+    "einem": "dd",
+    "pfenning": "xexw",
+    "soll": "xur",
+    "er": "xer",
+    "fur": "xwxw",
+    "im": "cc",
+    "an": "xed",
+    "mit": "rxe",
+    "sein": "dr",
+    "hat": "dc",
+    "des": "xwl",
+    "sie": "xwxe",
+    "geben": "dxe",
+    "tag": "ll",
+    "also": "rxu",
+    "nit": "qar",
+    "arbeit": "xuxe",
+    "es": "cd",
+    "sant": "lr",
+    "wenn": "lqa",
+    "als": "ld",
+    "etc": "lxu",
+    "ich": "xwd",
+    "pfunt": "qac",
+    "nach": "qad",
+    "haben": "xud",
+    "vor": "qaxu",
+    "am": "lc",
+    "alle": "qaxw",
+    "alt": "rc",
+    "hab": "xwc",
+    "was": "xec",
+    "pei": "xel",
+    "pf": "qaxe",
+    "jar": "xeqa",
+    "aber": "lxe",
+    "holtz": "cqa",
+    "einer": "rxw",
+    "alles": "dxw",
+    "mer": "cxu",
+    "stein": "lxw"
+   },
+   "mapping": {
+    "e": "qf",
+    "n": "qo",
+    "r": "j",
+    "s": "qw",
+    "i": "u",
+    "a": "xh",
+    "t": "b",
+    "d": "xz",
+    "u": "xt",
+    "l": "qd",
+    "h": "xg",
+    "m": "k",
+    "c": "m",
+    "o": "xf",
+    "g": "qe",
+    "f": "qn",
+    "b": "qi",
+    "z": "qm",
+    "w": "xi",
+    "p": "w",
+    "v": "ql",
+    "k": "qu",
+    "j": "f",
+    "y": "o",
+    "q": "n",
+    "x": "h"
+   },
+   "nulls": [
+    "a",
+    "v",
+    "i",
+    "qb"
+   ],
+   "null_rule": "a null sign put inside 8% of words; a word of 1-3 nulls after 3% of words"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "called meaningful language under a cipher but the language wrong or not named; a correct reading also counts as right",
+  "pages": 35,
+  "lines": 906,
+  "words": 5026,
+  "distinct_signs": 36,
+  "plain_first_200": "und das absagen steet an dem paumeister des hat er also gelobt es soll kein pflasterer hie meister recht arbeitten oder meister lon nemen on wissen und willen der stat paumeister der sol vor wissen wa"
+ },
+ "t20.txt": {
+  "recipe": "I1",
+  "class": "I",
+  "class_method": "numbers in a made-up numeral system",
+  "source_text": "none (generated)",
+  "language": null,
+  "seed": "1971876827-I1",
+  "params": {
+   "system": "additive-subtractive like Roman numerals, values I1 V5 X10 L50 C100 D500 M1000",
+   "mapping": {
+    "I": "m",
+    "V": "qf",
+    "X": "g",
+    "L": "qh",
+    "C": "xu",
+    "D": "qe",
+    "M": "qa"
+   },
+   "values": "50% 1-60, 30% log-uniform 60-2000, 20% 1380-1480 (year-like)"
+  },
+  "right_answer": "numbers",
+  "partly_right": "called meaningful but not language (a code or table) without seeing numbers",
+  "pages": 45,
+  "lines": 1168,
+  "words": 6596,
+  "distinct_signs": 7,
+  "plain_first_200": "18 36 2 1400 1683 1679 56 23 44 106 1475 68 1450 26 1391 6 41 1436 22 340 1012 782 106 126 245 36 1425 17 1473 46 25 60 1428 36 158 42 36 4 1458 59 57 1476 60 70 19 58 468 143 1474 2 1426 1447 298 169"
+ },
+ "t21.txt": {
+  "recipe": "J3",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_text": "data/timm_schinner/generated_text.txt",
+  "language": null,
+  "seed": "1971876827-J3",
+  "params": {
+   "source": "data/timm_schinner/generated_text.txt (Timm and Schinner self-citation generator sample, seed 19, 1200 lines)",
+   "eva_to_sign": {
+    "a": "xr",
+    "cfh": "qt",
+    "ch": "c",
+    "ckh": "qm",
+    "cph": "a",
+    "cth": "qz",
+    "d": "g",
+    "e": "qg",
+    "f": "h",
+    "g": "xa",
+    "i": "qe",
+    "k": "k",
+    "l": "qu",
+    "m": "xw",
+    "n": "xi",
+    "o": "qy",
+    "p": "p",
+    "q": "qs",
+    "r": "qk",
+    "s": "e",
+    "sh": "xp",
+    "t": "xu",
+    "x": "l",
+    "y": "o"
+   },
+   "layout": "original lines kept, re-cut into pages of 22-36 lines"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "called random (meaningless, but kind of procedure missed)",
+  "pages": 42,
+  "lines": 1200,
+  "words": 10832,
+  "distinct_signs": 24
+ },
+ "t22.txt": {
+  "recipe": "F1",
+  "class": "F",
+  "class_method": "verbose cipher: each letter -> one of two groups of 1-3 signs, spaces inside and between letters",
+  "source_text": "data/compare/latin_1484_travel.txt (+ .train.txt)",
+  "language": "Latin",
+  "seed": "1971876827-F1",
+  "params": {
+   "groups": {
+    "e": [
+     "xdxb",
+     "xce"
+    ],
+    "i": [
+     "xlqy",
+     "qy"
+    ],
+    "a": [
+     "gg",
+     "qyxl"
+    ],
+    "t": [
+     "qexwxw",
+     "qpxc"
+    ],
+    "s": [
+     "qyqp",
+     "eqet"
+    ],
+    "u": [
+     "qyl",
+     "zxb"
+    ],
+    "n": [
+     "qixw",
+     "eg"
+    ],
+    "r": [
+     "xmxb",
+     "qe"
+    ],
+    "m": [
+     "z",
+     "exd"
+    ],
+    "o": [
+     "ge",
+     "mlg"
+    ],
+    "c": [
+     "xbz",
+     "xlt"
+    ],
+    "d": [
+     "txc",
+     "xb"
+    ],
+    "l": [
+     "qeqi",
+     "txb"
+    ],
+    "p": [
+     "ez",
+     "qi"
+    ],
+    "v": [
+     "gm",
+     "xcxc"
+    ],
+    "b": [
+     "xcxm",
+     "xwqy"
+    ],
+    "q": [
+     "qig",
+     "xmxw"
+    ],
+    "g": [
+     "lg",
+     "xbg"
+    ],
+    "f": [
+     "xdqixc",
+     "qeqil"
+    ],
+    "h": [
+     "qp",
+     "xw"
+    ],
+    "x": [
+     "xbzqp",
+     "mt"
+    ],
+    "j": [
+     "xmxd",
+     "zqp"
+    ],
+    "y": [
+     "t",
+     "gqe"
+    ],
+    "z": [
+     "xmte",
+     "gxb"
+    ],
+    "k": [
+     "qie",
+     "xlxdm"
+    ],
+    "w": [
+     "exc",
+     "xlxm"
+    ]
+   },
+   "space_chance": {
+    "between_plain_words": 0.62,
+    "between_letters": 0.22,
+    "inside_a_letter_group": 0.07
+   },
+   "group_choice": "each letter picks one of its two groups at random"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "called meaningful language under a cipher but the language wrong or not named; a correct reading also counts as right",
+  "pages": 35,
+  "lines": 1008,
+  "words": 7444,
+  "distinct_signs": 16,
+  "plain_first_200": "sanctum apostolis mittere ut ab hinc totus mundus sciret suam salutem effluxisse undecimo curiam et consistorium suum ac tribunal in hac sibi dilecta terra collocavit ibique judicio disceptabit in fin"
+ },
+ "t23.txt": {
+  "recipe": "I2",
+  "class": "I",
+  "class_method": "numbers in a made-up numeral system",
+  "source_text": "none (generated)",
+  "language": null,
+  "seed": "1971876827-I2",
+  "params": {
+   "system": "positional base 20, most significant digit first",
+   "digits_0_to_19": [
+    "qy",
+    "c",
+    "qe",
+    "xy",
+    "f",
+    "xo",
+    "ql",
+    "qt",
+    "xm",
+    "xt",
+    "t",
+    "xs",
+    "xf",
+    "i",
+    "xd",
+    "qi",
+    "xl",
+    "qo",
+    "xv",
+    "xk"
+   ],
+   "unit_words": [
+    "qzhqg",
+    "xhhg",
+    "qpqz",
+    "qfxaqj",
+    "qwqsa"
+   ],
+   "total_word": "wqvv",
+   "layout": "accounts: groups of (number, unit word), sometimes 'total' + sum of the group"
+  },
+  "right_answer": "numbers",
+  "partly_right": "called meaningful but not language (a code or table) without seeing numbers",
+  "pages": 58,
+  "lines": 1624,
+  "words": 24788,
+  "distinct_signs": 35,
+  "plain_first_200": "453 unit0 24 unit3 1405 unit0 391 unit3 total 2273 377 unit0 28 unit1 132 unit1 3 unit1 1469 unit0 203 unit4 30 unit1 1447 unit4 227 unit3 31 unit0 total 1705 57 unit3 1391 unit4 910 unit3 125 unit0 3"
+ },
+ "t24.txt": {
+  "recipe": "J2",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_text": "none (generated)",
+  "language": null,
+  "seed": "1971876827-J2",
+  "params": {
+   "slots": [
+    [
+     "xeqn",
+     "qn",
+     "kqo",
+     "xc",
+     "n",
+     ""
+    ],
+    [
+     "h",
+     "qon",
+     "pxy",
+     "xy",
+     "qnk",
+     "qdxw",
+     "xfqe",
+     "p"
+    ],
+    [
+     "u",
+     "xf",
+     "qa",
+     "xt",
+     "xm"
+    ],
+    [
+     "u",
+     "p",
+     "j",
+     "qe",
+     "n",
+     ""
+    ],
+    [
+     "xcxw",
+     "kp",
+     "xyqa",
+     "qou",
+     "xyxc",
+     "qa",
+     "xfxy",
+     "qaqd",
+     ""
+    ],
+    [
+     "qau",
+     "xyqe",
+     "pqo",
+     "qf",
+     "xy",
+     "c",
+     ""
+    ]
+   ],
+   "rule": "each word = one option from each of 6 slots (Zipf weights, some slots may be empty), chosen independently: no memory between words"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "called random (meaningless, but kind of procedure missed)",
+  "pages": 52,
+  "lines": 1985,
+  "words": 10931,
+  "distinct_signs": 20
+ }
+}

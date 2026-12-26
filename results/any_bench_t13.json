@@ -1,0 +1,214 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 2570,
+  "different words": 1438,
+  "signs": 37,
+  "signs covering 99%": 32,
+  "ioc": 0.05381565277680117,
+  "ioc times flat": 1.9911791527416434,
+  "h1 (bits, gap counted)": 4.407927397029218,
+  "h2 (bits, gap counted)": 3.3775271936112388,
+  "mean word length": 5.333852140077821,
+  "type share (first 3000 words)": 0.5595330739299611
+ },
+ "page change": {
+  "pages": 13,
+  "best split JS (bits)": 0.006420957927028785,
+  "split after page": 3,
+  "shuffle mean": 0.004395892983931366,
+  "shuffle sd": 0.0012775745199692507,
+  "z": 1.5850855741558414
+ },
+ "gap_pred": 0.644010165466322,
+ "anagram_ratio": 0.9595536959553695,
+ "numbers": {
+  "signs covering 99%": 32,
+  "monotone share": 0.6429613604346951,
+  "zero-sign start ratio": 0.11675867758106478,
+  "double share": 0.02792242772490573,
+  "in-word bigram info": 1.1734199559912293,
+  "hapax share": 0.7878998609179416,
+  "first-sign skew": 0.18552324999581843
+ },
+ "number-like": false,
+ "order information (bits)": 0.9950679378928861,
+ "random mark": 0.15467779164302775,
+ "random second check (once-only share)": 0.7878998609179416,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "word salad",
+   "found": 0.5594087549744173,
+   "null found": 0.011938601478112564,
+   "types5": 0.47267996530789247,
+   "pair gain": 0.015336706889840405,
+   "catalogue found": 0.07959067652075043,
+   "catalogue types5": 0.04856895056374675,
+   "catalogue pair gain": 0.0,
+   "function share": 0.07587548638132295
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.014781125639567936,
+   "null found": 0.0005685048322910744,
+   "types5": 0.004699248120300752,
+   "pair gain": -0.00023355391202802608
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.052870949403069925,
+   "null found": 0.025582717453098352,
+   "types5": 0.009375,
+   "pair gain": -0.005293888672635267
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.03297328027288232,
+   "null found": 0.005685048322910745,
+   "types5": 0.0017391304347826088,
+   "pair gain": -0.004359673024523159
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.08925525866969869,
+   "null found": 0.01762364980102331,
+   "types5": 0.008583690987124463,
+   "pair gain": -0.00011677695601401347
+  }
+ },
+ "verdict": "meaningless-procedure",
+ "stopped at": "2 first look + 4 structure (word order)",
+ "drivers": {
+  "found": 0.5594087549744173,
+  "types5": 0.47267996530789247,
+  "pair gain": 0.015336706889840405
+ },
+ "confidence": "medium",
+ "language": "latin",
+ "method": "real words of the language in random order (word salad)",
+ "plain200": "bavariam mendaciis illis repleverunt interea prospero e cursu metonam e venimus aia vidimus te mari aa parvam naviculam isi aa se metonenses mirabantur ee es maritimi timore magano erant perculsi is m",
+ "first look": {
+  "verdict": "no early exit",
+  "stop": false,
+  "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.9950679378928861,
+    "raw MI": 1.0950939065203658,
+    "shelf": {
+     "latin_1484_travel": 0.6805537141301956,
+     "italian_1350s_chronicle": 0.7715962565356357,
+     "german_1464_building": 0.9774191865207452,
+     "hebrew_1204_philosophy": 0.6337376026340807,
+     "finnish_1849_verse": 0.618711166572111
+    },
+    "mark": 0.15467779164302775,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 37,
+    "solver words": 2570,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.03581580443433769,
+      "score per triple": -2.5068265305921424,
+      "null words found": 0.009664582148948267,
+      "null score per triple": -3.8192498677835554,
+      "first words solved": "ticitiis sissisiis issis tissicitist istitii stissiti a sitsi sitisis a cisisis sia cisisis se siti tt sitcis sicisisis iai aa de sitisissis sititistit ea ed"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.014212620807276862,
+      "score per triple": -2.776515914771621,
+      "null words found": 0.0011370096645821489,
+      "null score per triple": -3.913780447372588,
+      "first words solved": "ratariar rendatiin irrin retreterent interea trantera i terne retanar i teniren iai tidiren la rari ii tartar natiterar ana ii la retanennen riraranter ai al"
+     },
+     "german_1464_building": {
+      "words found": 0.05400795906765207,
+      "score per triple": -2.4840870158201307,
+      "null words found": 0.0267197271176805,
+      "null score per triple": -3.4367218666572867,
+      "first words solved": "bewereen nergegeen erren regrewererg ergeree grengere s gerne negeren s werenen ene wegenen ne nere ii gerwen rewegeren nnn ee ie negerernen nereberger ee ei"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.03411028993746447,
+      "score per triple": -2.428607793699513,
+      "null words found": 0.006822057987492893,
+      "null score per triple": -3.2881063530877244,
+      "first words solved": "הוהוהווה הואהוהווה וההוה הוההוהוהיאה ואהוהוו ההוההוהו ו היההי הוהואוה ו הואוהיה שיי הוהוהיה יו הוהו יי הוההוה אוהוהיהוה יהי יי או הוהואואהוה הוהוהואהיה וי וא"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.08754974417282547,
+      "score per triple": -2.304099625886511,
+      "null words found": 0.018192154633314382,
+      "null score per triple": -3.3569817785712783,
+      "first words solved": "hahanaan nanhanaan annan nasnahanann annanaa snansana a nanna nananan a hananan aaa hahanan sa nana ii sanhan nahananan ana aa sa nananannan nanahannan aa as"
+     }
+    },
+    "best": "finnish_1849_verse",
+    "passes": false
+   },
+   {
+    "check": "4 transposition",
+    "sorted words found": {
+     "latin_1484_travel": 0.04222737819025522,
+     "italian_1350s_chronicle": 0.04222737819025522,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "letter-count distance": {
+     "latin_1484_travel": 0.571561201093215,
+     "italian_1350s_chronicle": 0.5829037117599829,
+     "german_1464_building": 0.524407806962599,
+     "hebrew_1204_philosophy": 1.0,
+     "finnish_1849_verse": 0.6348761575099321
+    }
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 37,
+    "signs covering 99%": 32,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.05381565277680117,
+    "times flat": 1.9911791527416434
+   },
+   "h2 (bits)": 3.3560208964648206,
+   "shelf h2": {
+    "latin_1484_travel": 3.307941234672162,
+    "italian_1350s_chronicle": 3.0488888381668806,
+    "german_1464_building": 2.949550449404862,
+    "hebrew_1204_philosophy": 3.3766398834730555,
+    "finnish_1849_verse": 3.1860742953188823
+   },
+   "mean word length (signs)": 5.333852140077821,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.892607003891051,
+    "italian_1350s_chronicle": 4.490661478599222,
+    "german_1464_building": 4.8836575875486385,
+    "hebrew_1204_philosophy": 4.1801556420233466,
+    "finnish_1849_verse": 6.72023346303502
+   }
+  }
+ },
+ "file": "t13.txt",
+ "explore pages": 13,
+ "explore words": 2570,
+ "seconds": 17.9
+}

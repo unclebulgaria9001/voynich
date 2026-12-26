@@ -1,0 +1,417 @@
+[
+ {
+  "file": "t01.txt",
+  "verdict": "solved-readable",
+  "language": "italian",
+  "method": "letters shuffled inside each word, then signs for letters",
+  "confidence": "medium",
+  "stopped at": "3 cipher checks (letters shuffled inside words, unscrambled)",
+  "drivers": {
+   "anagram ratio": 0.45929233940226727,
+   "sorted words found": 0.8777385159010601,
+   "null found": 0.05724381625441696
+  },
+  "seconds": 58.6,
+  "plain200": "e santa aiilmnos che questa compagnia aelos fare acciocche il suo si beiirssstu a poveri com era usato aaacilnosv di cio ch aveano dare la detta compagnia e molti altri non volendo che per successione",
+  "check half": {
+   "found": 0.8607954545454546,
+   "null found": 0.14630681818181818
+  }
+ },
+ {
+  "file": "t02.txt",
+  "verdict": "list",
+  "language": "latin",
+  "method": "simple substitution, spaces kept",
+  "confidence": "medium",
+  "stopped at": "2 first look (substitution read back) + 5 kind (list)",
+  "drivers": {
+   "catalogue words found": 0.6229193341869398,
+   "prose words found": 0.18181818181818182,
+   "function-word share": 0.0361167292689974,
+   "null found": 0.0
+  },
+  "seconds": 19.3,
+  "plain200": "indica canna foliis ovatis utrinque acuminatis nervosis rox lugdb fl zexl hort ups canna spatulis bifloris hort cliff arundo indica latifolia bauh pin habitat inter tropicos asiae africae americae ang",
+  "check half": {
+   "found": 0.6460582270199542,
+   "null found": 0.0
+  }
+ },
+ {
+  "file": "t03.txt",
+  "verdict": "meaningless-procedure",
+  "language": "finnish",
+  "method": "real words of the language in random order (word salad)",
+  "confidence": "medium",
+  "stopped at": "2 first look + 4 structure (word order)",
+  "drivers": {
+   "found": 0.702774108322325,
+   "types5": 0.5387359836901121,
+   "pair gain": 0.025881470367591898
+  },
+  "seconds": 15.0,
+  "plain200": "paahan rahkehen langet vemmel rahe takistui puuttui lankiloihin siina vempelen nenahan seisotahan siita seisotahan vempelesta vesi vuoti mietitahan aisoista usva usisi kuit sukua tulit tuhmasti olet k"
+ },
+ {
+  "file": "t04.txt",
+  "verdict": "solved-readable",
+  "language": "hebrew",
+  "method": "simple substitution, spaces kept",
+  "confidence": "high",
+  "stopped at": "2 first look (substitution read back, with guards)",
+  "drivers": {
+   "found": 0.7134328358208956,
+   "null found": 0.028656716417910448,
+   "types5": 0.46313963573287076,
+   "pair gain": 0.1493123280820205
+  },
+  "seconds": 18.4,
+  "plain200": "בהם זה הבלבול הרבה מאוד בענינים האלהיים ומעט בענינים הטבעיים ונעדרים בענינים הלימודיים אמר אלכסנדר האפרודיסי כי סבות המחלוקת בענינים שלש אחת מהם אהבת הרשות והנצוח המונעים האדם מהשגת האמת כפי מה שהוא ו",
+  "check half": {
+   "found": 0.7370458606313282,
+   "null found": 0.03603335318642049
+  }
+ },
+ {
+  "file": "t05.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 19,
+   "ioc times flat": 1.0600285430449636,
+   "gap_pred": 0.1295625941100128,
+   "M3": 0.1757744536698045,
+   "M10": 0.0020658849804578447
+  },
+  "seconds": 25.5
+ },
+ {
+  "file": "t06.txt",
+  "verdict": "meaningless-procedure",
+  "language": "german",
+  "method": "letter-by-letter gibberish trained on a language (letter chain)",
+  "confidence": "medium",
+  "stopped at": "4 structure + 2 solver (made-up words)",
+  "drivers": {
+   "found": 0.5971719829003618,
+   "null found": 0.017099638276882604,
+   "types5": 0.23148148148148148,
+   "pair gain": 0.02197604790419161
+  },
+  "seconds": 15.4
+ },
+ {
+  "file": "t07.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 20,
+   "ioc times flat": 1.805589242160189,
+   "gap_pred": 0.0372429801828148,
+   "M3": 0.005351361259742421,
+   "M10": 0.006691449814126393
+  },
+  "seconds": 16.1
+ },
+ {
+  "file": "t08.txt",
+  "verdict": "list",
+  "language": "latin",
+  "method": "simple substitution, spaces kept",
+  "confidence": "medium",
+  "stopped at": "2 first look (substitution read back) + 5 kind (list)",
+  "drivers": {
+   "catalogue words found": 0.9423706614276359,
+   "prose words found": 0.17157825802226587,
+   "function-word share": 0.03423848878394333,
+   "null found": 0.0
+  },
+  "seconds": 16.7,
+  "plain200": "pedunculo communi patentibus vel etjam deorsum flekis papxrus cxperus culmo triquetro nudo umbella simplici foliosa pedunculis simplicissimis distiche spicatis rox lugdb cxperus omnium makimus papxrus",
+  "check half": {
+   "found": 0.9923714759535655,
+   "null found": 0.0
+  }
+ },
+ {
+  "file": "t09.txt",
+  "verdict": "solved-readable",
+  "language": "latin",
+  "method": "simple substitution, spaces kept",
+  "confidence": "high",
+  "stopped at": "2 first look (substitution read back, with guards)",
+  "drivers": {
+   "found": 0.7444213031835764,
+   "null found": 0.008628384409401963,
+   "types5": 0.5637931034482758,
+   "pair gain": 0.10372593148287071
+  },
+  "seconds": 18.3,
+  "plain200": "intelligunt qui athenas viderint et tertium virgilii librum qui a troade per leuchatem et acroceraunia ad siciliam et inde ad ostia tyberis navigaverint ita sacram scripturam lucidius intuebitur qui i",
+  "check half": {
+   "found": 0.7207153502235469,
+   "null found": 0.00834575260804769
+  }
+ },
+ {
+  "file": "t10.txt",
+  "verdict": "solved-readable",
+  "language": "german",
+  "method": "spaces removed and put back at random, then signs for letters",
+  "confidence": "medium",
+  "stopped at": "3 cipher checks (spaces not word breaks, solved)",
+  "drivers": {
+   "gap_pred": 0.024357415175592312,
+   "columnar gain": -0.5276904687055817,
+   "cover6": 0.474,
+   "markov surrogate cover6": 0.1345,
+   "null cover6": 0.0
+  },
+  "seconds": 19.6,
+  "plain200": "g e w der etc wenn aber ein werckmeister ein l er jungen ander stat arbeit l er n en und an pringen wolt stein zuhawen das zu der stat paumeister steen soll zu erlauben doch soll man im uber ein l er ",
+  "check half": {
+   "cover6": 0.43783333333333335,
+   "null cover6": 0.0
+  }
+ },
+ {
+  "file": "t11.txt",
+  "verdict": "meaningless-procedure",
+  "language": null,
+  "method": "copy-and-change (each word a changed copy of a recent word)",
+  "confidence": "medium",
+  "stopped at": "4 structure (near copies)",
+  "drivers": {
+   "M10 near copies": 0.17857733664185277,
+   "M2 word tie": 0.009835611699631541,
+   "M8 once-only words": 0.77448588358313
+  },
+  "seconds": 17.3
+ },
+ {
+  "file": "t12.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 27,
+   "ioc times flat": 1.0487966055607758,
+   "gap_pred": 0.11560986019360497,
+   "M3": 0.14185111130208128,
+   "M10": 0.0026872690628149155
+  },
+  "seconds": 14.4
+ },
+ {
+  "file": "t13.txt",
+  "verdict": "meaningless-procedure",
+  "language": "latin",
+  "method": "real words of the language in random order (word salad)",
+  "confidence": "medium",
+  "stopped at": "2 first look + 4 structure (word order)",
+  "drivers": {
+   "found": 0.5594087549744173,
+   "types5": 0.47267996530789247,
+   "pair gain": 0.015336706889840405
+  },
+  "seconds": 17.9,
+  "plain200": "bavariam mendaciis illis repleverunt interea prospero e cursu metonam e venimus aia vidimus te mari aa parvam naviculam isi aa se metonenses mirabantur ee es maritimi timore magano erant perculsi is m"
+ },
+ {
+  "file": "t14.txt",
+  "verdict": "solved-readable",
+  "language": "finnish",
+  "method": "spaces removed and put back at random, then signs for letters",
+  "confidence": "medium",
+  "stopped at": "3 cipher checks (spaces not word breaks, solved)",
+  "drivers": {
+   "gap_pred": 0.02745479822839625,
+   "columnar gain": -0.36556009126729183,
+   "cover6": 0.3963333333333333,
+   "markov surrogate cover6": 0.17716666666666667,
+   "null cover6": 0.004333333333333333
+  },
+  "seconds": 16.3,
+  "plain200": "uia tahtoi paa elle paeta sitte sinne saatuansa aseta i k sen istumahan k i r ja va iselle kivelle paista v alle paat e r elle kilahti kivi vetehen paasi pohjahan pakeni neitonen kiven keralla aino pa",
+  "check half": {
+   "cover6": 0.4548333333333333,
+   "null cover6": 0.004166666666666667
+  }
+ },
+ {
+  "file": "t15.txt",
+  "verdict": "random",
+  "language": null,
+  "method": null,
+  "confidence": "high",
+  "stopped at": "1 first look (random) + second checks",
+  "drivers": {
+   "order information (bits)": 5.631373171628706e-05,
+   "mark": 0.1542862399516675,
+   "ioc times flat": 1.0000086778901944,
+   "once-only share": 0.9281285231116122
+  },
+  "seconds": 1.1
+ },
+ {
+  "file": "t16.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 16,
+   "ioc times flat": 1.2514090378682217,
+   "gap_pred": 0.10275094933889894,
+   "M3": 0.28829288944836245,
+   "M10": -0.008460342146189709
+  },
+  "seconds": 11.8
+ },
+ {
+  "file": "t17.txt",
+  "verdict": "solved-readable",
+  "language": "german",
+  "method": "several signs for some letters (homophonic)",
+  "confidence": "medium",
+  "stopped at": "3 cipher checks (several signs per letter, solved)",
+  "drivers": {
+   "signs covering 99%": 62,
+   "found": 0.7450286025606102,
+   "null found": 0.0691909561427404,
+   "types5": 0.4396423248882265,
+   "pair gain": 0.16676669167291824
+  },
+  "seconds": 149.6,
+  "plain200": "sein was der mit inen schaft zu thun das sie des winnig und gehersam sein auch son ir keiner in der zeit an keiner andern arbeit nit arbeitten dann an der stat pew es sei im dann den einem paumeister ",
+  "check half": {
+   "found": 0.9316216216216217,
+   "null found": 0.0754054054054054
+  }
+ },
+ {
+  "file": "t18.txt",
+  "verdict": "solved-readable",
+  "language": "italian",
+  "method": "several signs for some letters (homophonic), spaces kept",
+  "confidence": "high",
+  "stopped at": "2 first look (substitution read back, with guards)",
+  "drivers": {
+   "found": 0.6599718111346018,
+   "null found": 0.017970401691331923,
+   "types5": 0.4714765100671141,
+   "pair gain": 0.19174793698424608
+  },
+  "seconds": 64.6,
+  "plain200": "de donari del mopile della detta compagnia olcuna porte vedendo che mole si stripiivano per li copitani e per le dette cogioni la fede di guella compagnia tra cittadini e contadini comincio molto a ma",
+  "check half": {
+   "found": 0.842948717948718,
+   "null found": 0.016025641025641024
+  }
+ },
+ {
+  "file": "t19.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 33,
+   "ioc times flat": 1.6774479044904198,
+   "gap_pred": 0.718426356996825,
+   "M3": 0.17707565205587844,
+   "M10": 0.01702127659574465
+  },
+  "seconds": 39.9
+ },
+ {
+  "file": "t20.txt",
+  "verdict": "numbers",
+  "language": null,
+  "method": "adding (signs in fixed order)",
+  "confidence": "medium",
+  "stopped at": "5 kind (numbers, moved before random: see BENCH-RUN.md)",
+  "drivers": {
+   "signs covering 99%": 7,
+   "monotone share": 0.9129574322622431,
+   "double share": 0.35075114304376226,
+   "zero-sign start ratio": 0.12293344497812705,
+   "in-word bigram info": 0.7497319198697978,
+   "first-sign skew": 0.25416291363931587
+  },
+  "seconds": 1.9
+ },
+ {
+  "file": "t21.txt",
+  "verdict": "meaningless-procedure",
+  "language": null,
+  "method": "copy-and-change (each word a changed copy of a recent word)",
+  "confidence": "medium",
+  "stopped at": "4 structure (near copies)",
+  "drivers": {
+   "M10 near copies": 0.1303964757709251,
+   "M2 word tie": -0.008823547708720292,
+   "M8 once-only words": 0.5578947368421052
+  },
+  "seconds": 12.3
+ },
+ {
+  "file": "t22.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 16,
+   "ioc times flat": 1.2114359141351538,
+   "gap_pred": 0.08516380471308771,
+   "M3": 0.2570196898837301,
+   "M10": -0.008766014834794333
+  },
+  "seconds": 12.8
+ },
+ {
+  "file": "t23.txt",
+  "verdict": "language-under-cipher-identified-not-solved",
+  "language": "hebrew",
+  "method": "several signs per letter or code signs for words (homophonic or nomenclator)",
+  "confidence": "low",
+  "stopped at": "3 cipher checks (several signs per letter)",
+  "drivers": {
+   "signs covering 99%": 35,
+   "found": 0.6680346557227542,
+   "null found": 0.22845417236662108,
+   "types5": 0.0
+  },
+  "seconds": 38.0,
+  "plain200": "שיי אות שו וזה היה אות יי וזה וזה היי וה אות שי אות יי אות ה אות היי אות יה תנו שי אות היי תנו יי וזה שי אות וזה והה יה וזה היי תנו יהי וזה יה אות שי תנו וה אות יה וזה ש לא שיי אות יי תנו היי תנו וזה "
+ },
+ {
+  "file": "t24.txt",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "confidence": "low",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 19,
+   "ioc times flat": 1.4792469537561102,
+   "gap_pred": 0.745077222489952,
+   "M3": 0.003511274474317004,
+   "M10": -0.001920071444518865
+  },
+  "seconds": 16.6
+ }
+]

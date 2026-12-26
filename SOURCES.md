@@ -54,6 +54,14 @@ part of the same book is kept as `.train.txt`.
 | `data/timm_schinner/PROPERTIES.md` | 5,844 | `488d873c2ad6c77d4adfedd2ee1268b93c51b930ca9be5c8abcae1ccad91e1e6` |
 | `data/timm_schinner/LICENSE` | 1,069 | `3621db279bfbb241057694d91c22895b4c5210e3c161ecef89c8402d091eb029` |
 
+## Known-answer benchmark (26 December 2026)
+
+The 24 test texts in `data/benchmark/texts/` (see [BENCHMARK.md](BENCHMARK.md)) are short cuts of the comparison texts
+listed above, with every letter swapped for a made-up sign. Five are Project Gutenberg books, public domain in the USA;
+the Hebrew text is marked Public Domain by Sefaria. One test text is a re-lettered cut of Timm and Schinner's generated
+sample (`data/timm_schinner/generated_text.txt`), which is under the MIT licence, copyright 2019 Torsten Timm; the
+licence text is in `data/timm_schinner/LICENSE`. Nothing new was downloaded for the benchmark.
+
 ## Checksums (SHA-256)
 
 Check with `python src/checksums.py --check`.

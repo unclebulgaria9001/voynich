@@ -1,0 +1,126 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "random",
+   "lang": null,
+   "verdict": "random",
+   "language": null,
+   "method": null,
+   "confidence": "high",
+   "stopped at": "1 first look (random)",
+   "drivers": {
+    "order information (bits)": -0.0028069171111505115,
+    "mark": 0.1534312856866403,
+    "signs": 29
+   },
+   "plain200": "",
+   "seconds": 0.1
+  },
+  {
+   "kind": "numbers_add",
+   "lang": null,
+   "verdict": "numbers",
+   "language": null,
+   "method": "adding (signs in fixed order)",
+   "confidence": "medium",
+   "stopped at": "5 kind (numbers, moved before random: see BENCH-RUN.md)",
+   "drivers": {
+    "signs covering 99%": 7,
+    "monotone share": 0.9338424260224686,
+    "double share": 0.5714596712746272,
+    "zero-sign start ratio": 0.34427017046743136,
+    "in-word bigram info": 1.2308636266000996,
+    "first-sign skew": 0.13929147488977733
+   },
+   "plain200": "",
+   "seconds": 0.1
+  },
+  {
+   "kind": "numbers_pos",
+   "lang": null,
+   "verdict": "numbers",
+   "language": null,
+   "method": "place-value (a sign that never starts a number)",
+   "confidence": "medium",
+   "stopped at": "5 kind (numbers, moved before random: see BENCH-RUN.md)",
+   "drivers": {
+    "signs covering 99%": 10,
+    "monotone share": 0.6813409234661607,
+    "double share": 0.10327455919395466,
+    "zero-sign start ratio": 0.0,
+    "in-word bigram info": 0.013048759158776235,
+    "first-sign skew": 0.1416608341365745
+   },
+   "plain200": "",
+   "seconds": 0.0
+  },
+  {
+   "kind": "grammar",
+   "lang": null,
+   "verdict": "meaningless-procedure",
+   "language": "hebrew",
+   "method": "word-building rule with no memory",
+   "confidence": "medium",
+   "stopped at": "4 structure + 2 solver (made-up words)",
+   "drivers": {
+    "found": 0.3006993006993007,
+    "null found": 0.04699300699300699,
+    "types5": 0.0,
+    "pair gain": -0.0013503375843960976
+   },
+   "plain200": "",
+   "seconds": 2.6
+  },
+  {
+   "kind": "copy_change",
+   "lang": null,
+   "verdict": "random",
+   "language": null,
+   "method": null,
+   "confidence": "high",
+   "stopped at": "1 first look (random)",
+   "drivers": {
+    "order information (bits)": 0.13533838653717023,
+    "mark": 0.1534312856866403,
+    "signs": 15
+   },
+   "plain200": "",
+   "seconds": 0.1
+  },
+  {
+   "kind": "catalogue",
+   "lang": null,
+   "verdict": "list",
+   "language": "latin",
+   "method": "simple substitution, spaces kept",
+   "confidence": "medium",
+   "stopped at": "2 first look (substitution read back) + 5 kind (list)",
+   "drivers": {
+    "catalogue words found": 0.6710743801652893,
+    "prose words found": 0.21212121212121213,
+    "function-word share": 0.041,
+    "null found": 0.0
+   },
+   "plain200": "cliff canna acorus glaucophyllus ampliore flore iridis palustris facie dill elth",
+   "seconds": 5.2
+  },
+  {
+   "kind": "mixed",
+   "lang": null,
+   "verdict": "mixed",
+   "language": null,
+   "method": null,
+   "confidence": "medium",
+   "stopped at": "4 structure (page change)",
+   "drivers": {
+    "split JS (bits)": 0.3742884044186049,
+    "split z": 3.7018750037591692,
+    "changes after": "open page 8"
+   },
+   "plain200": "",
+   "seconds": 5.4
+  }
+ ],
+ "seconds": 14.5
+}

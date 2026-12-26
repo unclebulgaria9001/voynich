@@ -1,0 +1,316 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "inword",
+   "lang": "latin_1484_travel",
+   "best": "latin_1484_travel",
+   "found": 0.7997594708358389,
+   "null": 0.09019843656043296,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.7997594708358389,
+     "null found": 0.09019843656043296,
+     "sample": "domo acemmnoort aeeginorrrt me qui essem et unde venissem cui respondi si placet fratri illi scire quis sim et unde"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.2549609140108238,
+     "null found": 0.13770294648226097,
+     "sample": "alla aaaadlllll aaaaadlllll la aeg aalll la alle aaadllll ade aaadllll la aaddll aallll alla dalla lega all la alle"
+    }
+   },
+   "seconds": 11.7
+  },
+  {
+   "kind": "inword",
+   "lang": "italian_1350s_chronicle",
+   "best": "italian_1350s_chronicle",
+   "found": 0.8657039711191336,
+   "null": 0.15090252707581228,
+   "all": {
+    "italian_1350s_chronicle": {
+     "found": 0.8657039711191336,
+     "null found": 0.15090252707581228,
+     "sample": "nondimeno il re aaaacclvv acdiinotv le terre del regno de essendo stato in abruzzi in puglia e in aciinopprt torno"
+    },
+    "german_1464_building": {
+     "found": 0.13574007220216608,
+     "null found": 0.0851985559566787,
+     "sample": "illmstwww am es annnnooyy hilmmnowy as eehss ais eglsw is ilssuuw hhlnu mw ekmnvzz mw adgkmn s mw ddehlmmnow ehllw"
+    }
+   },
+   "seconds": 8.6
+  },
+  {
+   "kind": "inword",
+   "lang": "german_1464_building",
+   "best": "hebrew_1204_philosophy",
+   "found": 0.44383860414394766,
+   "null": 0.2589967284623773,
+   "all": {
+    "german_1464_building": {
+     "found": 0.31897491821155943,
+     "null found": 0.13685932388222466,
+     "sample": "hat hp aaabbdeeemnov aaev er ehpv beiz ace abdmo bbdekmmr rz aekkrz ent ddeegiino eefin adego abego hat asz eit"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.44383860414394766,
+     "null found": 0.2589967284623773,
+     "sample": "הוא זה גדוווחילרררתת גוור רב גזרה םמרת פור ודלתי בדדיערתת בם בוםעער אחר חיילממסרר חכמרר וילסר לסתור הוא וםצ אמר"
+    }
+   },
+   "seconds": 8.5
+  },
+  {
+   "kind": "inword",
+   "lang": "hebrew_1204_philosophy",
+   "best": "hebrew_1204_philosophy",
+   "found": 0.7835683629675047,
+   "null": 0.2176578786020846,
+   "all": {
+    "hebrew_1204_philosophy": {
+     "found": 0.7835683629675047,
+     "null found": 0.2176578786020846,
+     "sample": "הוא נקראה חכם חיםרש אמרו יכון במדרש נושע הכל חיכםרש והתבונן איך הונת בהיםספר שלמות האיש בגההונת המדיניות בווחכמת העיוניות"
+    },
+    "finnish_1849_verse": {
+     "found": 0.4052728387492336,
+     "null found": 0.3678724708767627,
+     "sample": "ian ainss tee itsen isoa aein nosta sina enn eeinst aaannns iio anns aaeikns annno niin isannan aiinnost aaaenot aaiiinns"
+    }
+   },
+   "seconds": 9.6
+  },
+  {
+   "kind": "inword",
+   "lang": "finnish_1849_verse",
+   "best": "finnish_1849_verse",
+   "found": 0.733229329173167,
+   "null": 0.13624544981799272,
+   "all": {
+    "finnish_1849_verse": {
+     "found": 0.733229329173167,
+     "null found": 0.13624544981799272,
+     "sample": "lapi paansa aaehilmstt alta kulman aeikklmstu aaikopsv joka jokehen kolme koskea ailsttu joka kosken aehkllmouu kolme alootu kohosi joka luo"
+    },
+    "latin_1484_travel": {
+     "found": 0.09204368174726989,
+     "null found": 0.08684347373894956,
+     "sample": "sive asssuv eippqrsstu ipss mirans eimnnprstu delnssuv dnos adnoqtt dinrt dnnstu eimppsu dnos adnntu diimmnqrst dinrt ddimps ddenqu dnos dim"
+    }
+   },
+   "seconds": 14.0
+  },
+  {
+   "kind": "markov",
+   "lang": "latin_1484_travel",
+   "best": "latin_1484_travel",
+   "found": 0.43343283582089553,
+   "null": 0.11044776119402985,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.43343283582089553,
+     "null found": 0.11044776119402985,
+     "sample": "ager eepr quam acenorsst usque autem sum aaefiilnqrstuu eiprrru abcinrssuu vepres iinqu in mox eos meum me eam acddeeimns ea"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.27582089552238803,
+     "null found": 0.1701492537313433,
+     "sample": "alla aadl alla aaallllll aaall aaall all aaaaaaadllllll aaadlll aaaallllll aadlll aaall la all aal alla la aal aaaallllll aa"
+    },
+    "german_1464_building": {
+     "found": 0.1217910447761194,
+     "null found": 0.07940298507462687,
+     "sample": "cdeo deem gotw dehiinoru eggiw egort git aadeggijlnoorw adddegm abdggiinou deeimp aagnw an htz hie gett et eot aeeinosstu eo"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.20238805970149254,
+     "null found": 0.17671641791044776,
+     "sample": "לסרש חללש רבים אווכלמןרש ויילם אבילר בוי אההויילםמפררשת החילששש הוויימןנרש וחללקש ההיםמ מה בזכ וכל בלבי בל בלר בהוללמןעער לר"
+    },
+    "finnish_1849_verse": {
+     "found": 0.33492537313432835,
+     "null found": 0.22328358208955223,
+     "sample": "iloa ioos sata aaeinnnoo sanoa antoa ant aaaaeiiinnosss aiiiios aaaeiinnos inooss aeiis ei ant ano aott ot ota aeinnnooot ao"
+    }
+   },
+   "seconds": 31.6
+  },
+  {
+   "kind": "markov",
+   "lang": "italian_1350s_chronicle",
+   "best": "italian_1350s_chronicle",
+   "found": 0.4635010630758327,
+   "null": 0.05315379163713678,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.1686746987951807,
+     "null found": 0.09780297661233169,
+     "sample": "aaabdills bilsu e jube eesv ajlnu ad n cceir nam bcelru bgir beiijllmprssu e belmruv e acegin cesu est jlruu"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.4635010630758327,
+     "null found": 0.05315379163713678,
+     "sample": "cittadini acnot e meno fece molti di l aerss lui enorst gran aaccemnoprttu e fortune e aegils cose che morto"
+    },
+    "german_1464_building": {
+     "found": 0.16229624379872432,
+     "null found": 0.08433734939759036,
+     "sample": "ggnorssst grunt e betu were abgsu so a eimmn als egimtu hint beggilnnprrtu e egiltuw e aehmns meur der bgiuu"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.18710134656272148,
+     "null found": 0.18781006378454995,
+     "sample": "בדוווחחלם בדחםר י בגיר דיימ אגוחר לו א זזיםש הוא בזחירש בםשת בגדדהחחיםםנרש י בהחימרש י אוזיםת דזיר ידע גחררש"
+    },
+    "finnish_1849_verse": {
+     "found": 0.29128277817150955,
+     "null found": 0.23671155209071582,
+     "sample": "aeeiiiiss saien a nena aaao sinne ei e aioos ein aenoss itse aaaaeiinnnsss a aennoss a aeiiot aano saa nnnss"
+    }
+   },
+   "seconds": 26.4
+  },
+  {
+   "kind": "markov",
+   "lang": "german_1464_building",
+   "best": "german_1464_building",
+   "found": 0.6899051868377022,
+   "null": 0.13441160066926938,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.3112102621305075,
+     "null found": 0.13385387618516453,
+     "sample": "dies ccdu ipu ore ira virens cum hpu spec ceeimos aaceehiiors cdej eorstu bcdeefos acdmo gil fgxx spec eiouz eehiimnosux"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.34802007808142776,
+     "null found": 0.25766871165644173,
+     "sample": "eell dddl del del del deelll dde del dell deeeell ddeeeeellll dell dddell deeeilll delll del aael dell delle adeeeeeelll"
+    },
+    "german_1464_building": {
+     "found": 0.6899051868377022,
+     "null found": 0.13441160066926938,
+     "sample": "sein stat man der und dicken hat mag item hintere deeginnrtuu best paider eeirstwz hrstu von woll item aenqr aceeghilnnr"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.38427216954824317,
+     "null found": 0.2275515895147797,
+     "sample": "הםרש מרתת המי שלא הוא אהםנפש מעת ימק תשים הלםעששת אההוולםקששת ךרשת אגלםמש חלםץרששת לרעות בזה בדדח תשים הלמןש דההלםמנעקשש"
+    },
+    "finnish_1849_verse": {
+     "found": 0.4852203011712214,
+     "null found": 0.3151143335192415,
+     "sample": "sita iiot noi saa ian asiani iso nno sina aaiisss aaaiiinnnss aint aaioss aaiosstt insst sai aiti sina sanoi aaiiiinosss"
+    }
+   },
+   "seconds": 24.6
+  },
+  {
+   "kind": "markov",
+   "lang": "hebrew_1204_philosophy",
+   "best": "hebrew_1204_philosophy",
+   "found": 0.7081339712918661,
+   "null": 0.24162679425837322,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.27870813397129185,
+     "null found": 0.201555023923445,
+     "sample": "e ss iste esst esssst essssss stt esss essttt eis st eei eeest eeitt eessst est eisstt testes eet eeeeiist"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.3229665071770335,
+     "null found": 0.1339712918660287,
+     "sample": "e la aael alle alllll aaellll aal alle aadlll dal la dal dllll aaell aaelll ael aadell adelll aee aaddeell"
+    },
+    "german_1464_building": {
+     "found": 0.3277511961722488,
+     "null found": 0.29784688995215314,
+     "sample": "e nn eeei eine eennns eennnnn eii ennn eeeins sie ie iss ensss eeeis eeeins ein eeeiin seinen eei eeiiinss"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.7081339712918661,
+     "null found": 0.24162679425837322,
+     "sample": "ו ית כולם אלוה החילנת הההוייל אלא היות נבדלים בכל לא בכח הנחשב נכנסו הולספק הוא אוימנר בדהוינ אוו דווחיממס"
+    },
+    "finnish_1849_verse": {
+     "found": 0.4383971291866029,
+     "null found": 0.3349282296650718,
+     "sample": "a si aein nena iknnst aiinnnn een sina iinnst sen en eks knsst aaett aaanns nae aaeint ainnst aae aaaaaikn"
+    }
+   },
+   "seconds": 25.5
+  },
+  {
+   "kind": "markov",
+   "lang": "finnish_1849_verse",
+   "best": "finnish_1849_verse",
+   "found": 0.37977998952331066,
+   "null": 0.1251964379256155,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.10948140387637506,
+     "null found": 0.09743321110529073,
+     "sample": "ceintu aadist cimopsttt clqt totam can addehiiptv aaeinnpru prru ammtt eelorr asttt velint ilpqu auri hlrrrstt acdipsstt diem iirrsstu deior"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.06390780513357779,
+     "null found": 0.044002095337873234,
+     "sample": "ailnov acdoss aaacgoprv ahtv aagrs lsv addeimoops illnopssu npuu aarrs giituu aaacs ailmot hnopt nosu aacetuuu aaccdopsv dior accnoouu guido"
+    },
+    "german_1464_building": {
+     "found": 0.0680984808800419,
+     "null found": 0.08695652173913043,
+     "sample": "ilnops eimmot dgiloootw hloz gmoow lmn bdeeiimors adimmnnps aadp mooww aagssz mooot binosz dhipz aimp aaaoortz deilmoott weis aaiioptt aegis"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.15610267155578836,
+     "null found": 0.14248297537978,
+     "sample": "אהוימש וללמרת וכמממןנרש מפצש כלממן שלא ווילםמנעתת אאבהויללנ בבהנ ככלממ בבייןצ למממר אויםמצ הונפצ והבל בבבממעצר ולממנררשת ויכת בבהוומרר ותבין"
+    },
+    "finnish_1849_verse": {
+     "found": 0.37977998952331066,
+     "null found": 0.1251964379256155,
+     "sample": "leivan toista aaaikprsv hyva parta etv aiijkmnoot eeiklnttu luku aappt hnnruu saata aehimn hikly tuli aahjsuuu aaikosstv onpi aiilssuu nuori"
+    }
+   },
+   "seconds": 39.9
+  },
+  {
+   "kind": "random",
+   "lang": null,
+   "best": "finnish_1849_verse",
+   "found": 0.23335488041370395,
+   "null": 0.2559793148028442,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.1292824822236587,
+     "null found": 0.13445378151260504,
+     "sample": "eiisst eeist eisst eeiisssss eeiss eeiisssst eeiisssss si sssttt eiissssst s s eeest eeessstt eeiissttt ess ssst s e ess"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.14738202973497092,
+     "null found": 0.1486748545572075,
+     "sample": "aaaaae ellll dalla aaaelllll dalla aaaadddll aaadlllll la alllll aadllllll e a ellll aaaellll aaadlllll dll dell l e del"
+    },
+    "german_1464_building": {
+     "found": 0.13445378151260504,
+     "null found": 0.17259211376858435,
+     "sample": "lossss lloos lloss oooosssss sloss lllooosss lllloooss so llooss lllooooos s a looos lsssssss llooossss sol llss s s sol"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.20749838396897222,
+     "null found": 0.1965093729799612,
+     "sample": "הההוול לאלוה אהההה אבהההוולל אהוול אאאההההלל אאאהההווו בה אאאאול אאאהההויל ל י אאווו אבוווללל אאאאבוולל אלא אאיל א ל הוא"
+    },
+    "finnish_1849_verse": {
+     "found": 0.23335488041370395,
+     "null found": 0.2559793148028442,
+     "sample": "aeeiin aaais aeios iiinnnnst aenno aaaiiistt aaeeiiipt in aaeenn aeiiiinop a n aeiii aaannnst aaaannstt aae tiea a s eos"
+    }
+   },
+   "seconds": 35.2
+  }
+ ],
+ "seconds": 236.1
+}

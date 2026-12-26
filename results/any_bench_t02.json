@@ -1,0 +1,219 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 3461,
+  "different words": 1129,
+  "signs": 26,
+  "signs covering 99%": 20,
+  "ioc": 0.06819599316635738,
+  "ioc times flat": 1.773095822325292,
+  "h1 (bits, gap counted)": 4.090466649616114,
+  "h2 (bits, gap counted)": 3.3198588496334134,
+  "mean word length": 6.154868535105461,
+  "type share (first 3000 words)": 0.3333333333333333
+ },
+ "page change": {
+  "pages": 22,
+  "best split JS (bits)": 0.008572536050477203,
+  "split after page": 19,
+  "shuffle mean": 0.004435846314121243,
+  "shuffle sd": 0.001002227376372063,
+  "z": 4.127496244617424
+ },
+ "gap_pred": 0.5236480189763133,
+ "anagram_ratio": 0.9910634495084897,
+ "numbers": {
+  "signs covering 99%": 20,
+  "monotone share": 0.6293526238352133,
+  "zero-sign start ratio": 0.2479232871166886,
+  "double share": 0.024886497393643854,
+  "in-word bigram info": 0.8523906785115178,
+  "hapax share": 0.6226749335695305,
+  "first-sign skew": 0.15277340269332698
+ },
+ "number-like": false,
+ "order information (bits)": 0.7670126546313879,
+ "random mark": 0.15253778111358404,
+ "random second check (once-only share)": 0.6226749335695305,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.18181818181818182,
+   "null found": 0.0,
+   "types5": 0.13034623217922606,
+   "pair gain": 0.02968208092485549,
+   "catalogue found": 0.6229193341869398,
+   "catalogue types5": 0.41140529531568226,
+   "catalogue pair gain": 0.25251445086705204,
+   "function share": 0.0361167292689974
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.01120358514724712,
+   "null found": 0.0035211267605633804,
+   "types5": 0.004259850905218318,
+   "pair gain": -0.00017341040462427745
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.005121638924455826,
+   "null found": 0.0003201024327784891,
+   "types5": 0.0010183299389002036,
+   "pair gain": -2.8901734104046245e-05
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.004161331626120359,
+   "null found": 0.012483994878361075,
+   "types5": 0.002036659877800407,
+   "pair gain": 0.0
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.04193341869398207,
+   "null found": 0.019206145966709345,
+   "types5": 0.006510416666666667,
+   "pair gain": -5.780346820809249e-05
+  }
+ },
+ "verdict": "list",
+ "stopped at": "2 first look (substitution read back) + 5 kind (list)",
+ "drivers": {
+  "catalogue words found": 0.6229193341869398,
+  "prose words found": 0.18181818181818182,
+  "function-word share": 0.0361167292689974,
+  "null found": 0.0
+ },
+ "confidence": "medium",
+ "language": "latin",
+ "method": "simple substitution, spaces kept",
+ "plain200": "indica canna foliis ovatis utrinque acuminatis nervosis rox lugdb fl zexl hort ups canna spatulis bifloris hort cliff arundo indica latifolia bauh pin habitat inter tropicos asiae africae americae ang",
+ "first look": {
+  "verdict": "no early exit",
+  "stop": false,
+  "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.7670126546313879,
+    "raw MI": 0.8183788947421657,
+    "shelf": {
+     "latin_1484_travel": 0.6809806843977736,
+     "italian_1350s_chronicle": 0.781360319974203,
+     "german_1464_building": 0.9674430331245499,
+     "hebrew_1204_philosophy": 0.6101511244543362,
+     "finnish_1849_verse": 0.6173882640533481
+    },
+    "mark": 0.15253778111358404,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 26,
+    "solver words": 3461,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.18181818181818182,
+      "score per triple": -2.6646975501516112,
+      "null words found": 0.0,
+      "null score per triple": -4.506281941819355,
+      "first words solved": "indica canna foliis ovatis utrinque acuminatis nervosis rox lugdb fl zexl hort ups canna spatulis bifloris hort cliff arundo indica latifolia bauh pin habitat inter"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.04481434058898848,
+      "score per triple": -2.8130783060488254,
+      "null words found": 0.005441741357234315,
+      "null score per triple": -3.9340367683953255,
+      "first words solved": "onnono nonno conoon osonon onnonooo ononononon nonsonon noo nonnn cn coon conn ocn nonno ncononon nocnonon conn nnocc ononno onnono nonoconoo nooc con cononon onnon"
+     },
+     "german_1464_building": {
+      "words found": 0.01120358514724712,
+      "score per triple": -3.6280847107174448,
+      "null words found": 0.0,
+      "null score per triple": -4.489311294409706,
+      "first words solved": "eswegi gissi fureen uhiten atlesxao igadesiten solhunen luq rapwm fr joqr zult abn gissi nbitaren mefrulen zult greff ilaswu eswegi ritefurei miaz bes zimetit estol"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.06145966709346991,
+      "score per triple": -3.699497750548036,
+      "null words found": 0.01088348271446863,
+      "null score per triple": -4.1083532521882615,
+      "first words solved": "ולטומש משללש סיבוות יגשהות נהאולםנר שמנעולשהות לראגיתות אין בנדטכ סב צרןב חיאה נקת משללש תקשהנבות כוסביאות חיאה מבוסס שאנלטי ולטומש בשהוסיבוש כשנח קול חשכוהשה ולהרא"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.005441741357234315,
+      "score per triple": -2.50875216244089,
+      "null words found": 0.020486555697823303,
+      "null score per triple": -3.403121017441466,
+      "first words solved": "ennene nenne uineen inenen ennentee enenenenen nenninen nia nennn un kean ninn enn nenne nnenenen neuninen ninn nneuu enenni ennene neneuinee neen nen nenenen ennen"
+     }
+    },
+    "best": "latin_1484_travel",
+    "passes": false
+   },
+   {
+    "check": "4 transposition",
+    "sorted words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "letter-count distance": {
+     "latin_1484_travel": 0.611596207771677,
+     "italian_1350s_chronicle": 0.6467396914206018,
+     "german_1464_building": 0.6250090912316038,
+     "hebrew_1204_philosophy": 0.9999999999999999,
+     "finnish_1849_verse": 0.6760771656798559
+    }
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 26,
+    "signs covering 99%": 20,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.06819599316635738,
+    "times flat": 1.773095822325292
+   },
+   "h2 (bits)": 3.2994765620429796,
+   "shelf h2": {
+    "latin_1484_travel": 3.312723914494204,
+    "italian_1350s_chronicle": 3.0530025336119304,
+    "german_1464_building": 2.965253708753931,
+    "hebrew_1204_philosophy": 3.4188188378629993,
+    "finnish_1849_verse": 3.1962322272126227
+   },
+   "mean word length (signs)": 6.154868535105461,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.842531060387171,
+    "italian_1350s_chronicle": 4.564287778098816,
+    "german_1464_building": 4.8532216122507945,
+    "hebrew_1204_philosophy": 4.190118462872002,
+    "finnish_1849_verse": 6.647500722334585
+   }
+  }
+ },
+ "file": "t02.txt",
+ "explore pages": 22,
+ "explore words": 3461,
+ "check half": {
+  "found": 0.6460582270199542,
+  "null found": 0.0
+ },
+ "seconds": 19.3
+}

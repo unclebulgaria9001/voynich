@@ -44,6 +44,8 @@ book's two writing styles. "The tie" is the last sign of a word leaning on the f
 | Picture labels do not behave like names | A label word is in its own section's text 0.99 times as often as in a random section's | NEW? | - | [LABELREF.md](LABELREF.md) |
 | Who has proposed which plant for each herbal page | 916 proposals for 125 pages; unrelated sources name the same species on only 24 pages | DATA ONLY (no claim about the text, and no word given a meaning) | The 15 groups of sources listed on the page | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
 
+26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark: 10 of 24 right and 4 partly right (18 of 48 points). It never called a meaningless text a message, but it called two real messages meaningless, one of them a code-book text ([BENCH-SCORE.md](BENCH-SCORE.md)).
+
 The rest, about 70 claims in all, are in [CLAIMS.md](CLAIMS.md).
 
 ### New here
@@ -125,8 +127,12 @@ The first two skills run on any plain text file today. They passed three known-a
 Latin with every letter swapped by a secret key, and random letters. (A fourth, plain Latin from a plant catalogue,
 got no early stop, because the Latin word list is small; the skills page explains.)
 
-The later skills are written instructions whose scripts still need adapting from the Voynich transcription. A blind
-known-answer test of the whole workflow is being built and has **not been run yet**.
+The later skills are written instructions whose scripts still need adapting from the Voynich transcription.
+
+On 26 December 2026 the whole workflow was tested blind on 24 known-answer texts and did not reach its pass mark: 10 of
+24 right and 4 partly right (18 of 48 points), no meaningless text called a message, and two real messages called
+meaningless, one of them a code-book text. So the skills are **not yet proven** ([BENCH-SCORE.md](BENCH-SCORE.md),
+[BENCH-RUN.md](BENCH-RUN.md)).
 
 ## The problem in one minute
 
@@ -413,6 +419,9 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [WORDCODE.md](WORDCODE.md) | Could each Voynich word stand for one dictionary word? Mostly cannot tell; Currier B repeats a word twice in a row more often than chance, which real prose does not. First half only |
 | [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
+| [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |
+| [BENCH-RUN.md](BENCH-RUN.md) | The first blind run of the workflow on those 24 texts, and the faults it found in the skills |
+| [BENCH-SCORE.md](BENCH-SCORE.md) | The scorecard: 10 right and 4 partly right of 24 (18 of 48 points), short of the pass mark |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

@@ -1,0 +1,702 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "catalogue",
+   "lang": null,
+   "seed": 0,
+   "best": "latin_1484_travel",
+   "best found": 0.20959735245449532,
+   "best null": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.20959735245449532,
+     "null found": 0.0,
+     "score": -2.538344675911875,
+     "null score": -4.468264623030368,
+     "types5": 0.1522748375116063,
+     "pair gain": 0.03080770192548137,
+     "catalogue found": 0.6583011583011583,
+     "catalogue types5": 0.40947075208913647,
+     "sample": "s corolla longe crassius rudiusque nec corollae concolor alpina circaea caule adscendente racemo unico circaea calyce colorato fl lapp solanifolia"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.004136789851075565,
+     "null found": 0.00827357970215113,
+     "score": -2.9265590306671467,
+     "null score": -4.035572657205347,
+     "types5": 0.003816793893129771,
+     "pair gain": -2.5006251562890725e-05,
+     "sample": "n tororri ronta trinnion rotiontoa nat tororria tontoror ircini tirtiai tiora itntantanta ritano onito tirtiai tireta tororito cr ricc norinicorii"
+    },
+    "german_1464_building": {
+     "found": 0.011858797573083288,
+     "null found": 0.0,
+     "score": -3.5869497320298085,
+     "null score": -4.449207664653692,
+     "types5": 0.002785515320334262,
+     "pair gain": -0.00012503125781445363,
+     "sample": "n burutti tulfo brinnean raheankao lob buruttio bulbutur itpeli berbioi biato ihnbolholgo ribodu alebu berbioi bitybo buturigu st tipp nutilesutei"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.003861003861003861,
+     "null found": 0.01020408163265306,
+     "score": -3.641361554119211,
+     "null score": -4.108127216350396,
+     "types5": 0.0,
+     "pair gain": 0.0,
+     "sample": "ם בשלשממה משתחו בלהםםיכם לכקיכםצכו תוב בשלשממהו בשתבשמשל המסיתה בילבהוה בהכמו הקםבותקותרו להבוזש כתיבש בילבהוה בהמטבו בשמשלהרש נמ מהסס םשמהתינשמיה"
+    },
+    "finnish_1849_verse": {
+     "found": 0.019029233314947602,
+     "null found": 0.015995587424158852,
+     "score": -2.4926447367434474,
+     "null score": -3.470207271707125,
+     "types5": 0.005543237250554324,
+     "pair gain": 0.0,
+     "sample": "n nanassa sania nnannain nisainsia nan nanassaa nannasan assana nannaaa naisa asnnansanna nanasa inana nannaaa nasina nasanana as sass nasanaaasaa"
+    }
+   },
+   "seconds": 9.1
+  },
+  {
+   "kind": "catalogue",
+   "lang": null,
+   "seed": 1,
+   "best": "latin_1484_travel",
+   "best found": 0.20777443197372022,
+   "best null": 0.0,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.20777443197372022,
+     "null found": 0.0,
+     "score": -2.545961891355874,
+     "null score": -4.462518967501907,
+     "types5": 0.15252621544327932,
+     "pair gain": 0.029282320580145037,
+     "catalogue found": 0.6635641938133041,
+     "catalogue types5": 0.41182078169685415,
+     "sample": "hort ups phillyrea foliis ovato lanceolatis vix crenatis hort cliff roy lugdb phillyrea ligustrifolio bauh pin phillyrea foliis lanceolatis integerrimis"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.0032849712565015056,
+     "null found": 0.0010949904188338351,
+     "score": -2.8885007509093814,
+     "null score": -4.0451920740418235,
+     "types5": 0.0,
+     "pair gain": 0.008252063015753939,
+     "sample": "anoo nao aanoononn anonno nanon onoonnonono ano oononono anoo oonaa onn onnoo aanoononn onnnooonanonn onna ano aanoononn anonno onoonnonono noonnnoonono"
+    },
+    "german_1464_building": {
+     "found": 0.010676156583629894,
+     "null found": 0.0,
+     "score": -3.5789823208134703,
+     "null score": -4.449169798241045,
+     "types5": 0.0038131553860819827,
+     "pair gain": -7.501875468867217e-05,
+     "sample": "zult abn bzerrqloi fureen uwitu risgouriten wey glositen zult greff luq raphm bzerrqloi repantlefureu miaz bes bzerrqloi fureen risgouriten estopolleden"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.02573227484259513,
+     "null found": 0.009033670955379141,
+     "score": -3.5576393657222374,
+     "null score": -4.076940802272342,
+     "types5": 0.0019065776930409914,
+     "pair gain": 0.0,
+     "sample": "נאמר פכת כנוששןמדי באשוות אקירא שילהדאשירות קוץ המדלירות נאמר השובב מאן שפזצח כנוששןמדי שוזפתרמובאשוא חיפנ כול כנוששןמדי באשוות שילהדאשירות ולרדזדממועות"
+    },
+    "finnish_1849_verse": {
+     "found": 0.03202846975088968,
+     "null found": 0.01587736107309061,
+     "score": -2.4665030739723104,
+     "null score": -3.458980375769907,
+     "types5": 0.008610086100861008,
+     "pair gain": -0.0004501125281320331,
+     "sample": "sann asn ssammanaa samaan amana mannaamanan man nnananan sann nmass naa mahth ssammanaa mahannnasamaa haas san ssammanaa samaan mannaamanan annahannanan"
+    }
+   },
+   "seconds": 9.8
+  },
+  {
+   "kind": "grammar",
+   "lang": null,
+   "seed": 0,
+   "best": "finnish_1849_verse",
+   "best found": 0.22163175992497655,
+   "best null": 0.044076273835573616,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.11065958111909972,
+     "null found": 0.023757424195060956,
+     "score": -2.962315836282411,
+     "null score": -3.919639544739696,
+     "types5": 0.0,
+     "pair gain": -0.0005251312828207053,
+     "catalogue found": 0.0,
+     "catalogue types5": 0.0,
+     "sample": "eum b esst essas eum ia ssia ess nossia not esst eas um essum essas ssia eum essum as nossum"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.04157549234135667,
+     "null found": 0.009690528290090653,
+     "score": -3.1718459099099086,
+     "null score": -4.094830423567047,
+     "types5": 0.0,
+     "pair gain": 0.0004751187796949233,
+     "sample": "sto n saal saaia sto di aadi saa veaadi vel saal sia to saato saaia aadi sto saato ia veaato"
+    },
+    "german_1464_building": {
+     "found": 0.016567677399187245,
+     "null found": 0.03251015942482026,
+     "score": -2.984249068346182,
+     "null score": -3.8814687359577196,
+     "types5": 0.0,
+     "pair gain": 0.0006001500375093771,
+     "sample": "gtz u gees geene gtz in eein gee preein prs gees gne tz geetz geene eein gtz geetz ne preetz"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.03969990622069397,
+     "null found": 0.044076273835573616,
+     "score": -2.550184537099018,
+     "null score": -3.326750702072682,
+     "types5": 0.0,
+     "pair gain": 0.0,
+     "sample": "ורא ג וההם וההיה ורא פי ההפי והה מתההפי מתם וההם ויה רא וההרא וההיה ההפי ורא וההרא יה מתההרא"
+    },
+    "finnish_1849_verse": {
+     "found": 0.22163175992497655,
+     "null found": 0.044076273835573616,
+     "score": -2.4935005288891308,
+     "null score": -3.6880966597259586,
+     "types5": 0.06060606060606061,
+     "pair gain": 0.0,
+     "sample": "sen y saar saata sen ut aaut saa olaaut olr saar sta en saaen saata aaut sen saaen ta olaaen"
+    }
+   },
+   "seconds": 3.0
+  },
+  {
+   "kind": "grammar",
+   "lang": null,
+   "seed": 1,
+   "best": "german_1464_building",
+   "best found": 0.5986750348675035,
+   "best null": 0.05299860529986053,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.1910739191073919,
+     "null found": 0.03940027894002789,
+     "score": -2.2542491994668787,
+     "null score": -3.8511474620357706,
+     "types5": 0.0,
+     "pair gain": 0.0003750937734433614,
+     "catalogue found": 0.09414225941422594,
+     "catalogue types5": 0.0,
+     "sample": "lem tae sae tem ti l sae quem sae tri s s sem qu tae t sem quem s tae"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.09762900976290098,
+     "null found": 0.02301255230125523,
+     "score": -2.493491121645665,
+     "null score": -3.9552254837080563,
+     "types5": 0.0,
+     "pair gain": 0.00017504376094023546,
+     "sample": "eal pra gra pal po e gra sual gra pto g g gal su pra p gal sual g pra"
+    },
+    "german_1464_building": {
+     "found": 0.5986750348675035,
+     "null found": 0.05299860529986053,
+     "score": -1.98986212351651,
+     "null score": -4.04905952611889,
+     "types5": 0.0,
+     "pair gain": 0.006651662915728926,
+     "sample": "wen die sie den do w sie amen sie dro s s sen am die d sen amen s die"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.4375871687587169,
+     "null found": 0.12377963737796374,
+     "score": -2.4182451491270816,
+     "null score": -3.4182774013449664,
+     "types5": 0.0,
+     "pair gain": 0.00010002500625156535,
+     "sample": "לוא בנו הנו בוא בי ל הנו מתוא הנו בעי ה ה הוא מת בנו ב הוא מתוא ה בנו"
+    },
+    "finnish_1849_verse": {
+     "found": 0.10355648535564854,
+     "null found": 0.07426778242677824,
+     "score": -2.327641413781522,
+     "null score": -3.86036799917857,
+     "types5": 0.0,
+     "pair gain": 0.0,
+     "sample": "lan soa koa san si l koa tuan koa svi k k kan tu soa s kan tuan k soa"
+    }
+   },
+   "seconds": 3.2
+  },
+  {
+   "kind": "copy_change",
+   "lang": null,
+   "seed": 0,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.03417366946778711,
+   "best null": 0.02857142857142857,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.010084033613445379,
+     "null found": 0.009523809523809525,
+     "score": -4.255126365301046,
+     "null score": -4.494457905873545,
+     "types5": 0.0006273525721455458,
+     "pair gain": 0.0,
+     "catalogue found": 0.0028011204481792717,
+     "catalogue types5": 0.0,
+     "sample": "cosuua brlrndit blbn bbrlrndit brrpn brpn uudiai cosuua arra lbn bbrlrndi lon brcrlram brcrlram lon dsupsuam raam don brcrlram brlrdoit"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.0061624649859943975,
+     "null found": 0.004481792717086834,
+     "score": -4.314645751014656,
+     "null score": -4.584530575744135,
+     "types5": 0.0006273525721455458,
+     "pair gain": -2.5006251562890725e-05,
+     "sample": "mdalls vocoutrn vcvu vvocoutrn voopu vopu lltrsr mdalls soos cvu vvocoutr cdu vomocose vomocose cdu talpalse osse tdu vomocose vocotdrn"
+    },
+    "german_1464_building": {
+     "found": 0.009523809523809525,
+     "null found": 0.00028011204481792715,
+     "score": -4.4090329229365155,
+     "null score": -4.6107112989852075,
+     "types5": 0.0,
+     "pair gain": -5.001250312578145e-05,
+     "sample": "liarro yegekbmu ygyk yyegekbmu yeesk yesk rrbmom liarro oeeo gyk yyegekbm gik yelegeot yelegeot gik barsarot eoot bik yelegeot yegebimu"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.03417366946778711,
+     "null found": 0.02857142857142857,
+     "score": -3.84870223602044,
+     "null score": -3.9927996426060113,
+     "types5": 0.002509410288582183,
+     "pair gain": 0.00047511877969492376,
+     "sample": "חרשנני קוהולדבא קהקל קקוהולדבא קוומל קומל ננדביב חרשנני יווי הקל קקוהולדב הרל קוחוהויע קוחוהויע הרל דשנמשניע וייע דרל קוחוהויע קוהודרבא"
+    },
+    "finnish_1849_verse": {
+     "found": 0.011484593837535015,
+     "null found": 0.008683473389355743,
+     "score": -4.123057629511836,
+     "null score": -4.333156700235506,
+     "types5": 0.0006273525721455458,
+     "pair gain": 0.0,
+     "sample": "piessu yaoavlhm yoyv yyaoavlhm yaakv yakv sslhuh piessu uaau oyv yyaoavlh oiv yapaoaut yapaoaut oiv leskesut auut liv yapaoaut yaoalihm"
+    }
+   },
+   "seconds": 7.5
+  },
+  {
+   "kind": "copy_change",
+   "lang": null,
+   "seed": 1,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.021758569299552905,
+   "best null": 0.019076005961251863,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.007451564828614009,
+     "null found": 0.00804769001490313,
+     "score": -4.322009893411818,
+     "null score": -4.495942134939551,
+     "types5": 0.0006086427267194157,
+     "pair gain": 0.0002000500125031258,
+     "catalogue found": 0.002384500745156483,
+     "catalogue types5": 0.0,
+     "sample": "tpwcucom tpspowsi tpsporwsi tpsporwsi tpenesi uswm tpwcucoe dwsm dsm oeuwn ent uawm eim dws tpenes oeuwn tnt usawm ubwm auawm"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.002682563338301043,
+     "null found": 0.004172876304023845,
+     "score": -4.418631444875764,
+     "null score": -4.618549095573609,
+     "types5": 0.0,
+     "pair gain": -2.5006251562890725e-05,
+     "sample": "lbhsmsqo lbtbqhte lbtbqvhte lbtbqvhte lbfdfte mtho lbhsmsqf ahto ato qfmhd fdl miho feo aht lbfdft qfmhd ldl mtiho mgho imiho"
+    },
+    "german_1464_building": {
+     "found": 0.011624441132637855,
+     "null found": 0.0,
+     "score": -4.418176410965913,
+     "null score": -4.5900241012827,
+     "types5": 0.0,
+     "pair gain": -7.501875468867217e-05,
+     "sample": "ubqorowd ubebwqes ubebwgqes ubebwgqes ubilies reqd ubqorowi aqed aed wirql ilu rnqd isd aqe ubilie wirql ulu renqd rtqd nrnqd"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.021758569299552905,
+     "null found": 0.019076005961251863,
+     "score": -3.8167683604743865,
+     "null score": -4.016390155059443,
+     "types5": 0.0,
+     "pair gain": -7.501875468867217e-05,
+     "sample": "העחבלבנר העתענחתי העתענשחתי העתענשחתי העודותי לתחר העחבלבנו מחתר מתר נולחד ודה לאחר ויר מחת העודות נולחד הדה לתאחר לקחר אלאחר"
+    },
+    "finnish_1849_verse": {
+     "found": 0.006557377049180328,
+     "null found": 0.009538002980625931,
+     "score": -4.175053814278397,
+     "null score": -4.347194272664151,
+     "types5": 0.0006086427267194157,
+     "pair gain": -5.001250312578145e-05,
+     "sample": "osihyhuv ostsuita ostsulita ostsulita oseneta ytiv osihyhue kitv ktv ueyin eno ymiv eav kit osenet ueyin ono ytmiv ypiv mymiv"
+    }
+   },
+   "seconds": 8.1
+  },
+  {
+   "kind": "random",
+   "lang": null,
+   "seed": 0,
+   "best": "german_1464_building",
+   "best found": 0.03891926664522354,
+   "best null": 0.04084914763589579,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.01929880990672242,
+     "null found": 0.018977163074943713,
+     "score": -3.7916554323103413,
+     "null score": -3.791264410176963,
+     "types5": 0.0009514747859181732,
+     "pair gain": -0.0003000750187546887,
+     "catalogue found": 0.002251527822450949,
+     "catalogue types5": 0.0,
+     "sample": "iissas tsaei iisss iistseiia asiis istsiiiii setaeiiss ii eieeea issaestei s s teete aisiiiis iataaesii ste tsei s s sea"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.000643293663557414,
+     "null found": 0.014795754261820521,
+     "score": -3.891423619130234,
+     "null score": -3.8606153864370736,
+     "types5": 0.0,
+     "pair gain": 0.0,
+     "sample": "nnaaan iaaii nnana iinnnnnai iaiia iaanniiin nniinniaa an iiiiia nnniiaana a a iiiii innaiiia ianininia nai aaii a n aii"
+    },
+    "german_1464_building": {
+     "found": 0.03891926664522354,
+     "null found": 0.04084914763589579,
+     "score": -3.499134271578758,
+     "null score": -3.4796795003578826,
+     "types5": 0.0008620689655172414,
+     "pair gain": 0.0,
+     "sample": "tteeet tetet ttete tttitttee eette teettttet ettetttee et iteiee teteieete e t tetti eteettee teieeeeee eei eeit e e eie"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.03248633000964941,
+     "null found": 0.031199742682534577,
+     "score": -3.4664104075928663,
+     "null score": -3.456752183737431,
+     "types5": 0.0022893772893772895,
+     "pair gain": -0.00015003750937734434,
+     "sample": "ייבשהב ושיהו ויבבו וווובויוה הויוב יבהביוירי אווהוייבת וי יוהיהה יאוהיותוש ש י והווי התבויורת יהוהשהברו בהי תשיי ת ת ויה"
+    },
+    "finnish_1849_verse": {
+     "found": 0.03409456416854294,
+     "null found": 0.03409456416854294,
+     "score": -3.3814558583966594,
+     "null score": -3.393371464744972,
+     "types5": 0.0,
+     "pair gain": 0.00020005001250312593,
+     "sample": "asssaa asssa issas aaaaaaais asaas assaaaaaa saaaasass ia aasasa asaaasaaa s a asaaa sisiaaas aaaasssai ssa asaa s s sas"
+    }
+   },
+   "seconds": 25.4
+  },
+  {
+   "kind": "random",
+   "lang": null,
+   "seed": 1,
+   "best": "finnish_1849_verse",
+   "best found": 0.03312962367320682,
+   "best null": 0.028626568028304922,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.0016082341588935349,
+     "null found": 0.0016082341588935349,
+     "score": -4.889036629373257,
+     "null score": -4.887738162401369,
+     "types5": 0.0,
+     "pair gain": -0.0001250312578144536,
+     "catalogue found": 0.000321646831778707,
+     "catalogue types5": 0.0,
+     "sample": "sd ime jihjh x eoxnnin kah apm q tab riqqbnr o ap ssmfs dhtc p dmuhnzbal juksjqdmb lkrrdgmol wrvvkwhu nbz"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.013509166934705693,
+     "null found": 0.016403988420714055,
+     "score": -3.8801757556265786,
+     "null score": -3.8674695097791854,
+     "types5": 0.0,
+     "pair gain": 0.00010002500625156286,
+     "sample": "la ali aaaaa l ialaaaa aaa aal i laa aaiiaaa a aa lllll aali a aliaaaaal aialaiala laaaallal lallalai aaa"
+    },
+    "german_1464_building": {
+     "found": 0.002573174654229656,
+     "null found": 0.002251527822450949,
+     "score": -4.8580864962053685,
+     "null score": -4.856882414415139,
+     "types5": 0.0,
+     "pair gain": 7.501875468867217e-05,
+     "sample": "jn ezf aeqaq s flsiiei prq rtz o brc meoocim l rt jjzgj nqbu t nzwqikcrd awpjaonzc dpmmnyzld vmxxpvqw ick"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.007397877130910261,
+     "null found": 0.009971051785139916,
+     "score": -4.631807685005955,
+     "null score": -4.614882492831819,
+     "types5": 0.0,
+     "pair gain": 0.0,
+     "sample": "לו רדת םרחםח כ תקכההרה פזח זעד ב יזץ סרבבץהס ק זע ללדןל וחיש ע ודךחהצץזא םךפלםבודץ אפססומדקא טסגגפטחך הץצ"
+    },
+    "finnish_1849_verse": {
+     "found": 0.03312962367320682,
+     "null found": 0.028626568028304922,
+     "score": -3.4206128578750974,
+     "null score": -3.42042957174798,
+     "types5": 0.0,
+     "pair gain": 0.0009252313078269565,
+     "sample": "as ass iaaia s sasaaaa isa sss a asa aaaaaaa a ss aassa saaa s ssaaasass iaiaiassa siaasasas saaaisaa aas"
+    }
+   },
+   "seconds": 19.2
+  },
+  {
+   "kind": "numbers_pos",
+   "lang": null,
+   "seed": 0,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.10240963855421686,
+   "best null": 0.10671256454388985,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.04475043029259897,
+     "null found": 0.04130808950086059,
+     "score": -4.2928004089485405,
+     "null score": -4.285597128437078,
+     "types5": 0.0,
+     "pair gain": -0.0018754688672168035,
+     "catalogue found": 0.014629948364888123,
+     "catalogue types5": 0.0,
+     "sample": "aai l ifg p ar g ard k mu a a am aob aeb euv irr sf cc ai kl"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.013769363166953529,
+     "null found": 0.013769363166953529,
+     "score": -4.223776096240432,
+     "null score": -4.176034222424407,
+     "types5": 0.0,
+     "pair gain": -0.0008252063015753933,
+     "sample": "aas n sgf l ar f aru b mp a a am aiv adv dpq srr eg oo as bn"
+    },
+    "german_1464_building": {
+     "found": 0.0378657487091222,
+     "null found": 0.03442340791738382,
+     "score": -4.515386660107086,
+     "null score": -4.500152040467384,
+     "types5": 0.0,
+     "pair gain": -0.002200550137534384,
+     "sample": "ssa n aqc k st c str d mi s s sm sog seg eiy att bq ww sa dn"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.10240963855421686,
+     "null found": 0.10671256454388985,
+     "score": -4.092585359637559,
+     "null score": -4.1031355874533935,
+     "types5": 0.0,
+     "pair gain": -0.0002000500125031258,
+     "sample": "ההו ע וןט מ הק ט הקד ג זר ה ה הז השכ הבכ ברס וקק לן יי הו גע"
+    },
+    "finnish_1849_verse": {
+     "found": 0.08261617900172118,
+     "null found": 0.12736660929432014,
+     "score": -3.2364666367963224,
+     "null score": -3.2956492819617673,
+     "types5": 0.0,
+     "pair gain": -0.0002000500125031258,
+     "sample": "aaa a aaa a ai a ain n ni a a an aaa aaa ain aii aa aa aa na"
+    }
+   },
+   "seconds": 5.2
+  },
+  {
+   "kind": "numbers_pos",
+   "lang": null,
+   "seed": 1,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.12298136645962733,
+   "best null": 0.13788819875776398,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.040372670807453416,
+     "null found": 0.03354037267080745,
+     "score": -3.8310146122085387,
+     "null score": -3.965309375034834,
+     "types5": 0.0,
+     "pair gain": -0.0004501125281320337,
+     "catalogue found": 0.009316770186335404,
+     "catalogue types5": 0.0,
+     "sample": "etn em nio e umi e ssi ecre n eomr csr i esd e m aeor e nmc ct sad"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.018633540372670808,
+     "null found": 0.02732919254658385,
+     "score": -3.9455712715088214,
+     "null score": -3.9355217059765457,
+     "types5": 0.0,
+     "pair gain": -0.0018754688672168035,
+     "sample": "aoi au iln a vul a eel asra i anur ser l aet a u danr a ius so edt"
+    },
+    "german_1464_building": {
+     "found": 0.043478260869565216,
+     "null found": 0.05341614906832298,
+     "score": -4.197870552337613,
+     "null score": -4.218054511617568,
+     "types5": 0.0,
+     "pair gain": 0.0005751437859464869,
+     "sample": "enl er lig e ori e aai eute l egrt uat i eab e r segt e lru un asb"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.12298136645962733,
+     "null found": 0.13788819875776398,
+     "score": -3.6329081762998348,
+     "null score": -3.689904001923129,
+     "types5": 0.0,
+     "pair gain": 0.0002500625156289073,
+     "sample": "הרל הע לוא ה קעו ה ייו השדה ל האעד שיד ו הית ה ע בהאד ה לעש שר יבת"
+    },
+    "finnish_1849_verse": {
+     "found": 0.052795031055900624,
+     "null found": 0.05962732919254658,
+     "score": -4.187011234139073,
+     "null score": -4.096173186690234,
+     "types5": 0.0,
+     "pair gain": -0.00020005001250312572,
+     "sample": "atk ay kiu a oyi a ssi alna k auyn lsn i asp a y eaun a kyl lt sep"
+    }
+   },
+   "seconds": 4.4
+  },
+  {
+   "kind": "numbers_add",
+   "lang": null,
+   "seed": 0,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.05345710627400768,
+   "best null": 0.02208706786171575,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.0,
+     "null found": 0.015364916773367477,
+     "score": -4.1839577211152355,
+     "null score": -3.9589744660811137,
+     "types5": 0.0,
+     "pair gain": -0.00027506876719179794,
+     "catalogue found": 0.0,
+     "catalogue types5": 0.0,
+     "sample": "vzzzzbqqqq f vzzqq jsfzzzzbqq jvvvvzzqqq svvvzzzzbqq zbq vvfzzzzb jsvvzzzbqqqq qqq zzbq qqq qqq zzzb q bqq zzqqqq qqq bq vvvzzzzq"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.0,
+     "null found": 0.002880921895006402,
+     "score": -3.9318482198120366,
+     "null score": -4.111901534162477,
+     "types5": 0.0,
+     "pair gain": 0.0010752688172043006,
+     "sample": "aooooleeee r aooee ciroooolee caaaaooeee iaaaoooolee ole aarooool ciaaoooleeee eee oole eee eee oool e lee ooeeee eee le aaaooooe"
+    },
+    "german_1464_building": {
+     "found": 0.019526248399487835,
+     "null found": 0.016965428937259924,
+     "score": -3.758345653108836,
+     "null score": -3.876875427471441,
+     "types5": 0.0,
+     "pair gain": 0.002025506376594148,
+     "sample": "ywwwwassss i ywwss vziwwwwass vyyyywwsss zyyywwwwass was yyiwwwwa vzyywwwassss sss wwas sss sss wwwa s ass wwssss sss as yyywwwws"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.05345710627400768,
+     "null found": 0.02208706786171575,
+     "score": -3.5588920553046846,
+     "null score": -3.5671052897666313,
+     "types5": 0.0009267840593141798,
+     "pair gain": 0.0,
+     "sample": "שבבבביתתתת ו שבבתת המובבבביתת הששששבבתתת משששבבבביתת בית ששובבבבי המששבבביתתתת תתת בבית תתת תתת בבבי ת יתת בבתתתת תתת ית שששבבבבת"
+    },
+    "finnish_1849_verse": {
+     "found": 0.030089628681177975,
+     "null found": 0.030729833546734954,
+     "score": -4.137265174661302,
+     "null score": -3.644231091720371,
+     "types5": 0.0,
+     "pair gain": -5.001250312578143e-05,
+     "sample": "jvvvvpaaaa k jvvaa emkvvvvpaa ejjjjvvaaa mjjjvvvvpaa vpa jjkvvvvp emjjvvvpaaaa aaa vvpa aaa aaa vvvp a paa vvaaaa aaa pa jjjvvvva"
+    }
+   },
+   "seconds": 2.9
+  },
+  {
+   "kind": "numbers_add",
+   "lang": null,
+   "seed": 1,
+   "best": "finnish_1849_verse",
+   "best found": 0.030244530244530245,
+   "best null": 0.02734877734877735,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.0,
+     "null found": 0.013835263835263836,
+     "score": -4.194595486946106,
+     "null score": -3.9717162498783707,
+     "types5": 0.0,
+     "pair gain": 0.0005251312828207052,
+     "catalogue found": 0.0,
+     "catalogue types5": 0.0,
+     "sample": "vv jqqq v bqqq ezzjvvvbqqq kzzzzjvvv zzzzbqqq qqqq zzbqq zzzzvq kkkezzzbqqqq q jvvbqqq zjvvvq zvvvbqq zjvb kkkezzbqq kzvv q vvvbqq"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.0006435006435006435,
+     "null found": 0.0032175032175032173,
+     "score": -3.9162557010259262,
+     "null score": -4.09796272718904,
+     "types5": 0.0,
+     "pair gain": 0.0023005751437859463,
+     "sample": "oo qeee o leee chhqoooleee ahhhhqooo hhhhleee eeee hhlee hhhhoe aaachhhleeee e qooleee hqoooe hooolee hqol aaachhlee ahoo e ooolee"
+    },
+    "german_1464_building": {
+     "found": 0.01447876447876448,
+     "null found": 0.01866151866151866,
+     "score": -3.7704962613848054,
+     "null score": -3.8765426064647626,
+     "types5": 0.0,
+     "pair gain": 0.0007251812953238315,
+     "sample": "ww isss w asss zyyiwwwasss vyyyyiwww yyyyasss ssss yyass yyyyws vvvzyyyassss s iwwasss yiwwws ywwwass yiwa vvvzyyass vyww s wwwass"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.02059202059202059,
+     "null found": 0.02734877734877735,
+     "score": -3.609948132609442,
+     "null score": -3.5551466981799575,
+     "types5": 0.0,
+     "pair gain": 0.0,
+     "sample": "בב וררר ב אררר מששובבבאררר הששששובבב ששששאררר רררר ששארר ששששבר הההמשששארררר ר ובבאררר שובבבר שבבבארר שובא הההמששארר השבב ר בבבארר"
+    },
+    "finnish_1849_verse": {
+     "found": 0.030244530244530245,
+     "null found": 0.02734877734877735,
+     "score": -4.176924956594295,
+     "null score": -3.6873529358360635,
+     "types5": 0.0,
+     "pair gain": -0.0004001000250062516,
+     "sample": "hh saaa h maaa tjjshhhmaaa ujjjjshhh jjjjmaaa aaaa jjmaa jjjjha uuutjjjmaaaa a shhmaaa jshhha jhhhmaa jshm uuutjjmaa ujhh a hhhmaa"
+    }
+   },
+   "seconds": 2.8
+  }
+ ],
+ "seconds": 100.7
+}

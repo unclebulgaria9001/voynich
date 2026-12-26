@@ -1,0 +1,284 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 10138,
+  "different words": 1126,
+  "signs": 35,
+  "signs covering 99%": 35,
+  "ioc": 0.03635482959012309,
+  "ioc times flat": 1.2724190356543081,
+  "h1 (bits, gap counted)": 4.352004524627159,
+  "h2 (bits, gap counted)": 2.3106038898530823,
+  "mean word length": 2.4907279542316036,
+  "type share (first 3000 words)": 0.20933333333333334
+ },
+ "page change": {
+  "pages": 23,
+  "best split JS (bits)": 0.0022780612234685107,
+  "split after page": 20,
+  "shuffle mean": 0.0019544505433483784,
+  "shuffle sd": 0.00043297923600281387,
+  "z": 0.7474046154273888
+ },
+ "gap_pred": 0.928242927514144,
+ "anagram_ratio": 0.6684733514001807,
+ "numbers": {
+  "signs covering 99%": 35,
+  "monotone share": 0.8670044857949826,
+  "zero-sign start ratio": 0.0,
+  "double share": 0.01779924568252498,
+  "in-word bigram info": 2.8775999636923864,
+  "hapax share": 0.45381882770870335,
+  "first-sign skew": 0.5759459571858673
+ },
+ "number-like": false,
+ "order information (bits)": 1.9515202193138446,
+ "random mark": 0.14525932142523312,
+ "random second check (once-only share)": 0.45381882770870335,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.18878248974008208,
+   "null found": 0.10442316461468308,
+   "types5": 0.0,
+   "pair gain": 0.0022005501375343788,
+   "catalogue found": 0.00364797081623347,
+   "catalogue types5": 0.0,
+   "catalogue pair gain": -7.501875468867217e-05,
+   "function share": 0.21975
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.23210214318285455,
+   "null found": 0.0533515731874145,
+   "types5": 0.0,
+   "pair gain": 0.008177044261065266
+  },
+  "german_1464_building": {
+   "status": "gibberish",
+   "found": 0.8490652074783401,
+   "null found": 0.10351117191062471,
+   "types5": 0.0,
+   "pair gain": -0.05913978494623656
+  },
+  "hebrew_1204_philosophy": {
+   "status": "gibberish",
+   "found": 0.7820337437300502,
+   "null found": 0.23575011399908802,
+   "types5": 0.0,
+   "pair gain": 0.005701425356339079
+  },
+  "finnish_1849_verse": {
+   "status": "gibberish",
+   "found": 0.48198814409484725,
+   "null found": 0.15823073415412678,
+   "types5": 0.0,
+   "pair gain": -0.005976494123530882
+  }
+ },
+ "period": {
+  "best ratio": 1.0070244688816279,
+  "period": 26
+ },
+ "period ratios": {
+  "1": 1.0,
+  "2": 1.0011937351254578,
+  "3": 1.000868135882444,
+  "4": 1.0004345855006378,
+  "5": 1.0027297720198405,
+  "6": 1.001719378614649,
+  "7": 1.0004246153943612,
+  "8": 1.0000943317769047,
+  "9": 1.0021790162803954,
+  "10": 1.003730248560891,
+  "11": 1.0004119463567305,
+  "12": 0.9998653919311067,
+  "13": 1.0022145943908736,
+  "14": 1.0006424349430323,
+  "15": 1.002280328843409,
+  "16": 1.001316897206565,
+  "17": 1.0003770555794103,
+  "18": 1.0046175343521846,
+  "19": 0.998876106229092,
+  "20": 1.0043863304482932,
+  "21": 0.9976175295361994,
+  "22": 1.0017671993619404,
+  "23": 1.0026716100410489,
+  "24": 0.998790604171962,
+  "25": 1.0000834988485825,
+  "26": 1.0070244688816279,
+  "27": 1.00107088484242,
+  "28": 1.0025267609096282,
+  "29": 0.9993779879607824,
+  "30": 1.0023817991381514
+ },
+ "period (spaces counted)": {
+  "best ratio": 1.001385820503124,
+  "period": 25
+ },
+ "columnar": {
+  "base bigram info": 2.226058094638737,
+  "best": "rows 2",
+  "best gain": -0.6867154762473957
+ },
+ "extended substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.27861377108983126,
+   "null found": 0.08663930688554491,
+   "types5": 0.0,
+   "pair gain": 0.010402600650162547,
+   "catalogue found": 0.08846329229366165,
+   "catalogue types5": 0.0,
+   "catalogue pair gain": -0.00012503125781445363,
+   "function share": 0.2765
+  },
+  "italian_1350s_chronicle": {
+   "status": "gibberish",
+   "found": 0.5052439580483357,
+   "null found": 0.05107159142726858,
+   "types5": 0.0,
+   "pair gain": 0.011802950737684406
+  },
+  "german_1464_building": {
+   "status": "gibberish",
+   "found": 0.6206110351117191,
+   "null found": 0.11627906976744186,
+   "types5": 0.0,
+   "pair gain": -0.043360840210052515
+  },
+  "hebrew_1204_philosophy": {
+   "status": "gibberish",
+   "found": 0.6680346557227542,
+   "null found": 0.22845417236662108,
+   "types5": 0.0,
+   "pair gain": 0.0007251812953238262
+  },
+  "finnish_1849_verse": {
+   "status": "gibberish",
+   "found": 0.5818513451892385,
+   "null found": 0.15914272685818515,
+   "types5": 0.0,
+   "pair gain": -0.00802700675168792
+  }
+ },
+ "verdict": "language-under-cipher-identified-not-solved",
+ "stopped at": "3 cipher checks (several signs per letter)",
+ "drivers": {
+  "signs covering 99%": 35,
+  "found": 0.6680346557227542,
+  "null found": 0.22845417236662108,
+  "types5": 0.0
+ },
+ "confidence": "low",
+ "language": "hebrew",
+ "method": "several signs per letter or code signs for words (homophonic or nomenclator)",
+ "plain200": "שיי אות שו וזה היה אות יי וזה וזה היי וה אות שי אות יי אות ה אות היי אות יה תנו שי אות היי תנו יי וזה שי אות וזה והה יה וזה היי תנו יהי וזה יה אות שי תנו וה אות יה וזה ש לא שיי אות יי תנו היי תנו וזה ",
+ "first look": {
+  "verdict": "substitution with several signs for some letters (hebrew): the solver reads it back",
+  "stop": true,
+  "why": "the solver's text has 70% of words in the hebrew_1204_philosophy word list; on shuffled signs it reaches 25%",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 1.9515202193138446,
+    "raw MI": 2.1474167450523627,
+    "shelf": {
+     "latin_1484_travel": 0.6792960325089586,
+     "italian_1350s_chronicle": 0.7954856928765844,
+     "german_1464_building": 0.9532040107364175,
+     "hebrew_1204_philosophy": 0.5810372857009325,
+     "finnish_1849_verse": 0.6247026030210975
+    },
+    "mark": 0.14525932142523312,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0003218884120171674,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 35,
+    "solver words": 4000,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.37163702690378475,
+      "score per triple": -2.1393133381309855,
+      "null words found": 0.0953032375740994,
+      "null score per triple": -3.2610163917079804,
+      "first words solved": "eei dum es ali sia dum ti ali int aii sa dum es cum ai cum s cum sii dum is mus ei cum sia"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.17099863201094392,
+      "score per triple": -2.023472963933748,
+      "null words found": 0.04742362061103511,
+      "null score per triple": -3.153708312675333,
+      "first words solved": "iil ava ia dia all ava ll dia per lll il ava ia ava al ava a ava all ava la une il ava ali"
+     },
+     "german_1464_building": {
+      "words found": 0.5353397172822617,
+      "score per triple": -2.021463307035631,
+      "null words found": 0.10214318285453716,
+      "null score per triple": -3.1675223993155517,
+      "first words solved": "ein nen ee der enn nen ni der sch nnn en nen ee der ei der e der eni nen ne ein en der eie"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.7045143638850889,
+      "score per triple": -2.030281163891947,
+      "null words found": 0.25125398996808024,
+      "null score per triple": -2.849330537117608,
+      "first words solved": "שיי היה שו אשר ויה היה יי אשר הכח היי יה היה שי סיב הי סיב ו סיב ויי היה יו היה שי סיב ויי"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.1545827633378933,
+      "score per triple": -2.028626347327121,
+      "null words found": 0.15640674874601004,
+      "null score per triple": -3.0279642471716786,
+      "first words solved": "ssa aat sa van saa aat aa van van aaa aa aat sa van aa van s van saa aat as poi sa van saa"
+     }
+    },
+    "best": "hebrew_1204_philosophy",
+    "passes": true
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 35,
+    "signs covering 99%": 35,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.03635482959012309,
+    "times flat": 1.2724190356543081
+   },
+   "h2 (bits)": 2.252576913822489,
+   "shelf h2": {
+    "latin_1484_travel": 3.3189709849353397,
+    "italian_1350s_chronicle": 3.0676360373193083,
+    "german_1464_building": 3.021039778405008,
+    "hebrew_1204_philosophy": 3.469575496485561,
+    "finnish_1849_verse": 3.1912628566488683
+   },
+   "mean word length (signs)": 2.4907279542316036,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.731702505425133,
+    "italian_1350s_chronicle": 4.667587295324521,
+    "german_1464_building": 4.821266521996449,
+    "hebrew_1204_philosophy": 4.210791083053857,
+    "finnish_1849_verse": 6.57437364371671
+   }
+  }
+ },
+ "file": "t23.txt",
+ "explore pages": 23,
+ "explore words": 10138,
+ "seconds": 38.0
+}

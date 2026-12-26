@@ -7,6 +7,8 @@ ruled out and what is still open. For the one-page progress note, see [STATUS.md
 **The short of it:** it does not look like a plain language; we cannot tell a code from nonsense; nothing we built matches
 the manuscript on everything. AI did all of this, and no person has checked it. It is not solved.
 
+26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
+
 ## How to read the verdict
 
 - **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept

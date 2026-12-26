@@ -1,0 +1,202 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 4486,
+  "different words": 2020,
+  "signs": 27,
+  "signs covering 99%": 24,
+  "ioc": 0.06560785214771812,
+  "ioc times flat": 1.7714120079883893,
+  "h1 (bits, gap counted)": 4.083234789283239,
+  "h2 (bits, gap counted)": 3.529615154020526,
+  "mean word length": 4.1511368702630405,
+  "type share (first 3000 words)": 0.5086666666666667
+ },
+ "page change": {
+  "pages": 15,
+  "best split JS (bits)": 0.005483507474676236,
+  "split after page": 12,
+  "shuffle mean": 0.0043541633775911566,
+  "shuffle sd": 0.0010114801406058357,
+  "z": 1.1165262179958588
+ },
+ "gap_pred": 0.4365038488547215,
+ "anagram_ratio": 0.9410599306587419,
+ "numbers": {
+  "signs covering 99%": 24,
+  "monotone share": 0.6872079351201423,
+  "zero-sign start ratio": 0.5002514517161882,
+  "double share": 0.01400679117147708,
+  "in-word bigram info": 0.48083468911413796,
+  "hapax share": 0.6945544554455445,
+  "first-sign skew": 0.11430195307205054
+ },
+ "number-like": false,
+ "order information (bits)": 0.5190284784230353,
+ "random mark": 0.15437306780182944,
+ "random second check (once-only share)": 0.6945544554455445,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.03134328358208955,
+   "null found": 0.027761194029850746,
+   "types5": 0.007797270955165692,
+   "pair gain": -0.0013753438359589893,
+   "catalogue found": 0.00208955223880597,
+   "catalogue types5": 0.0,
+   "catalogue pair gain": 0.0,
+   "function share": 0.0295
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.016119402985074627,
+   "null found": 0.025970149253731343,
+   "types5": 0.0,
+   "pair gain": 0.007301825456364092
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.07970149253731343,
+   "null found": 0.0617910447761194,
+   "types5": 0.008839779005524863,
+   "pair gain": -0.0008252063015753938
+  },
+  "hebrew_1204_philosophy": {
+   "status": "reads",
+   "found": 0.7134328358208956,
+   "null found": 0.028656716417910448,
+   "types5": 0.46313963573287076,
+   "pair gain": 0.1493123280820205
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.09791044776119404,
+   "null found": 0.05522388059701493,
+   "types5": 0.008955223880597015,
+   "pair gain": -0.00020005001250312582
+  }
+ },
+ "verdict": "solved-readable",
+ "stopped at": "2 first look (substitution read back, with guards)",
+ "drivers": {
+  "found": 0.7134328358208956,
+  "null found": 0.028656716417910448,
+  "types5": 0.46313963573287076,
+  "pair gain": 0.1493123280820205
+ },
+ "confidence": "high",
+ "language": "hebrew",
+ "method": "simple substitution, spaces kept",
+ "plain200": "בהם זה הבלבול הרבה מאוד בענינים האלהיים ומעט בענינים הטבעיים ונעדרים בענינים הלימודיים אמר אלכסנדר האפרודיסי כי סבות המחלוקת בענינים שלש אחת מהם אהבת הרשות והנצוח המונעים האדם מהשגת האמת כפי מה שהוא ו",
+ "first look": {
+  "verdict": "simple substitution (hebrew): the solver reads it back",
+  "stop": true,
+  "why": "the solver's text has 71% of words in the hebrew_1204_philosophy word list; on shuffled signs it reaches 3%",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.5190284784230353,
+    "raw MI": 0.6097149802392083,
+    "shelf": {
+     "latin_1484_travel": 0.6825451710760267,
+     "italian_1350s_chronicle": 0.7904048062708542,
+     "german_1464_building": 0.9580739544463294,
+     "hebrew_1204_philosophy": 0.6174922712073178,
+     "finnish_1849_verse": 0.6220763174355929
+    },
+    "mark": 0.15437306780182944,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0006863417982155113,
+     "german_1464_building": 0.0022878059940517046,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.00022878059940517045
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 27,
+    "solver words": 4000,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.04298507462686567,
+      "score per triple": -3.114611564287216,
+      "null words found": 0.03671641791044776,
+      "null score per triple": -3.651585307943813,
+      "first words solved": "ata et tasaas ttat aear aeriria testiia aaer aeriria traeiia arertia aeriria tsiaariia eat eserrrt teatariri ei raat tarsaet aeriria sss ert ata etat ttsat"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.06686567164179104,
+      "score per triple": -3.32014390010893,
+      "null words found": 0.020597014925373136,
+      "null score per triple": -3.692173724667499,
+      "first words solved": "laa la alllil alla laia lalilia aalaiia ilan lalilia anlaiia ilaalia lalilia aliliaiia all algalal aagliaiai gi alia alnliaa lalilia lll ana laa aala allia"
+     },
+     "german_1464_building": {
+      "words found": 0.07432835820895523,
+      "score per triple": -2.9460125644194384,
+      "null words found": 0.05223880597014925,
+      "null score per triple": -3.4119716715950252,
+      "first words solved": "ist es sirier snis ieen iennnnt sersnnt eien iennnnt sniennt enennnt iennnnt srniennnt ein erennnn seinennnn en nien sierenn iennnnt ere een ist esin sneen"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.7134328358208956,
+      "score per triple": -2.1350774491797564,
+      "null words found": 0.029253731343283584,
+      "null score per triple": -3.879419274021103,
+      "first words solved": "בהם זה הבלבול הרבה מאוד בענינים האלהיים ומעט בענינים הטבעיים ונעדרים בענינים הלימודיים אמר אלכסנדר האפרודיסי כי סבות המחלוקת בענינים שלש אחת מהם אהבת הרשות"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.09791044776119404,
+      "score per triple": -2.780072846486033,
+      "null words found": 0.04537313432835821,
+      "null score per triple": -3.258668648788177,
+      "first words solved": "aaa sa aasaas asaa sian aissssa aisassa asin aissssa anaissa asinssa aissssa asssanssa iss isissns aiasansss is saan asasain aissssa asa ian saa iaan asaan"
+     }
+    },
+    "best": "hebrew_1204_philosophy",
+    "passes": true
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 27,
+    "signs covering 99%": 24,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.06560785214771812,
+    "times flat": 1.7714120079883893
+   },
+   "h2 (bits)": 3.5042884278105193,
+   "shelf h2": {
+    "latin_1484_travel": 3.313691558972872,
+    "italian_1350s_chronicle": 3.0538605579067317,
+    "german_1464_building": 2.9840069929785855,
+    "hebrew_1204_philosophy": 3.417782747796533,
+    "finnish_1849_verse": 3.1970574251397195
+   },
+   "mean word length (signs)": 4.1511368702630405,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.798038341506911,
+    "italian_1350s_chronicle": 4.603209986625056,
+    "german_1464_building": 4.80205082478823,
+    "hebrew_1204_philosophy": 4.1683013820775745,
+    "finnish_1849_verse": 6.663843067320553
+   }
+  }
+ },
+ "file": "t04.txt",
+ "explore pages": 15,
+ "explore words": 4486,
+ "check half": {
+  "found": 0.7370458606313282,
+  "null found": 0.03603335318642049
+ },
+ "seconds": 18.4
+}

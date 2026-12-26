@@ -1,0 +1,202 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 4837,
+  "different words": 2313,
+  "signs": 26,
+  "signs covering 99%": 20,
+  "ioc": 0.07260714307584236,
+  "ioc times flat": 1.8877857199719013,
+  "h1 (bits, gap counted)": 3.9936547749036175,
+  "h2 (bits, gap counted)": 3.321880473115811,
+  "mean word length": 5.76410998552822,
+  "type share (first 3000 words)": 0.5266666666666666
+ },
+ "page change": {
+  "pages": 18,
+  "best split JS (bits)": 0.003332716230688131,
+  "split after page": 3,
+  "shuffle mean": 0.002258776217370677,
+  "shuffle sd": 0.0005421419521876129,
+  "z": 1.9809203235481896
+ },
+ "gap_pred": 0.41669367679563774,
+ "anagram_ratio": 0.9887250650477016,
+ "numbers": {
+  "signs covering 99%": 20,
+  "monotone share": 0.6385657274156488,
+  "zero-sign start ratio": 0.2099589517177061,
+  "double share": 0.018833535844471446,
+  "in-word bigram info": 0.7439867437840295,
+  "hapax share": 0.7496757457846952,
+  "first-sign skew": 0.12332949485052479
+ },
+ "number-like": false,
+ "order information (bits)": 0.6675127417146817,
+ "random mark": 0.1555756654421129,
+ "random second check (once-only share)": 0.7496757457846952,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "reads",
+   "found": 0.7444213031835764,
+   "null found": 0.008628384409401963,
+   "types5": 0.5637931034482758,
+   "pair gain": 0.10372593148287071,
+   "catalogue found": 0.1639393037786373,
+   "catalogue types5": 0.04885057471264368,
+   "catalogue pair gain": 0.00035008752188047017,
+   "function share": 0.2395
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.03153823266884856,
+   "null found": 0.001487652484379649,
+   "types5": 0.0,
+   "pair gain": -2.5006251562890687e-05
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.05206783695328771,
+   "null found": 0.0,
+   "types5": 0.0011494252873563218,
+   "pair gain": -0.0011252813203300824
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.034216007140731926,
+   "null found": 0.019934543290687296,
+   "types5": 0.0011494252873563218,
+   "pair gain": -0.0001000250062515629
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.10413567390657542,
+   "null found": 0.025587622731329963,
+   "types5": 0.008333333333333333,
+   "pair gain": -0.0014253563390847711
+  }
+ },
+ "verdict": "solved-readable",
+ "stopped at": "2 first look (substitution read back, with guards)",
+ "drivers": {
+  "found": 0.7444213031835764,
+  "null found": 0.008628384409401963,
+  "types5": 0.5637931034482758,
+  "pair gain": 0.10372593148287071
+ },
+ "confidence": "high",
+ "language": "latin",
+ "method": "simple substitution, spaces kept",
+ "plain200": "intelligunt qui athenas viderint et tertium virgilii librum qui a troade per leuchatem et acroceraunia ad siciliam et inde ad ostia tyberis navigaverint ita sacram scripturam lucidius intuebitur qui i",
+ "first look": {
+  "verdict": "simple substitution (latin): the solver reads it back",
+  "stop": true,
+  "why": "the solver's text has 74% of words in the latin_1484_travel word list; on shuffled signs it reaches 1%",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.6675127417146817,
+    "raw MI": 0.7182615375172823,
+    "shelf": {
+     "latin_1484_travel": 0.6797750321262583,
+     "italian_1350s_chronicle": 0.795028780004493,
+     "german_1464_building": 0.9561799716063017,
+     "hebrew_1204_philosophy": 0.6223026617684516,
+     "finnish_1849_verse": 0.6226519342675291
+    },
+    "mark": 0.1555756654421129,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 25,
+    "solver words": 4000,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.7444213031835764,
+      "score per triple": -1.9646182355731463,
+      "null words found": 0.008033323415650105,
+      "null score per triple": -4.473719688530629,
+      "first words solved": "intelligunt qui athenas viderint et tertium virgilii librum qui a troade per leuchatem et acroceraunia ad siciliam et inde ad ostia tyberis navigaverint ita sacram"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.006248140434394526,
+      "score per triple": -2.9591798479023765,
+      "null words found": 0.0008925914906277894,
+      "null score per triple": -3.991198310520593,
+      "first words solved": "illarritill cii alralan vidarill al larliin virtirii ritrin cii a lraada gar raitralan al atratarailia ad nitirian al ilda ad anlia letarin lavitavarill ila natran"
+     },
+     "german_1464_building": {
+      "words found": 0.008033323415650105,
+      "score per triple": -3.545630131592045,
+      "null words found": 0.0002975304968759298,
+      "null score per triple": -4.505599785823899,
+      "first words solved": "ertimmehurt que atziran webilert it tilteug welhemee medlug que a tloabi kil miuszatig it aslosilaurea ab nesemeag it erbi ab ontea tjdilen rawehawilert eta naslag"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.025587622731329963,
+      "score per triple": -3.4910552815225406,
+      "null words found": 0.022612317762570663,
+      "null score per triple": -3.9768758372730906,
+      "first words solved": "ישהוססיקעשה פעי בהטושבת חילורישה וה הורהיעד חירקיסיי סיגרעד פעי ב הרמבלו אור סוענטבהוד וה בנרמנורבעשיב בל תיניסיבד וה ישלו בל מתהיב הץגורית שבחיקבחורישה יהב תבנרבד"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.03510859863135971,
+      "score per triple": -2.1815220660017784,
+      "null words found": 0.02886045819696519,
+      "null score per triple": -3.3987804534439716,
+      "first words solved": "ennennenenn vee ennenen nenenenn en nenneen nennenee nennen vee e nneene nen neennenen en enneneneenee en neneneen en enne en ennee nenenen nenenenenenn ene nennen"
+     }
+    },
+    "best": "latin_1484_travel",
+    "passes": true
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 26,
+    "signs covering 99%": 20,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.07260714307584236,
+    "times flat": 1.8877857199719013
+   },
+   "h2 (bits)": 3.2995595708780865,
+   "shelf h2": {
+    "latin_1484_travel": 3.313049787874532,
+    "italian_1350s_chronicle": 3.051650988907033,
+    "german_1464_building": 2.9915249018381695,
+    "hebrew_1204_philosophy": 3.4124751835449976,
+    "finnish_1849_verse": 3.1968427825706955
+   },
+   "mean word length (signs)": 5.76410998552822,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.776721108124871,
+    "italian_1350s_chronicle": 4.609675418647922,
+    "german_1464_building": 4.805871407897457,
+    "hebrew_1204_philosophy": 4.13851560884846,
+    "finnish_1849_verse": 6.633863965267728
+   }
+  }
+ },
+ "file": "t09.txt",
+ "explore pages": 18,
+ "explore words": 4837,
+ "check half": {
+  "found": 0.7207153502235469,
+  "null found": 0.00834575260804769
+ },
+ "seconds": 18.3
+}

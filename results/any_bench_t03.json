@@ -1,0 +1,197 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 4621,
+  "different words": 2482,
+  "signs": 19,
+  "signs covering 99%": 17,
+  "ioc": 0.08485740000989578,
+  "ioc times flat": 1.6122906001880197,
+  "h1 (bits, gap counted)": 3.830877029137433,
+  "h2 (bits, gap counted)": 3.2067033997620897,
+  "mean word length": 6.540792036355767,
+  "type share (first 3000 words)": 0.6033333333333334
+ },
+ "page change": {
+  "pages": 23,
+  "best split JS (bits)": 0.003297123772503043,
+  "split after page": 20,
+  "shuffle mean": 0.002874126021597155,
+  "shuffle sd": 0.0007837054432479829,
+  "z": 0.5397407329634957
+ },
+ "gap_pred": 0.3912497138560771,
+ "anagram_ratio": 0.9693795326349718,
+ "numbers": {
+  "signs covering 99%": 17,
+  "monotone share": 0.6456062558703393,
+  "zero-sign start ratio": 0.2847835274849518,
+  "double share": 0.06616153725980316,
+  "in-word bigram info": 0.595894060904981,
+  "hapax share": 0.7010475423045931,
+  "first-sign skew": 0.16590001168160728
+ },
+ "number-like": false,
+ "order information (bits)": 0.6295712417272871,
+ "random mark": 0.15478334388090972,
+ "random second check (once-only share)": 0.7010475423045931,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.020343461030383092,
+   "null found": 0.0,
+   "types5": 0.0015290519877675841,
+   "pair gain": 0.0,
+   "catalogue found": 0.0002642007926023778,
+   "catalogue types5": 0.0005096839959225281,
+   "catalogue pair gain": 0.0,
+   "function share": 0.0
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.005812417437252312,
+   "null found": 0.0,
+   "types5": 0.0005096839959225281,
+   "pair gain": 0.0004001000250062516
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.015852047556142668,
+   "null found": 0.0,
+   "types5": 0.0050968399592252805,
+   "pair gain": 0.00045011252813203297
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.005548216644649934,
+   "null found": 0.011096433289299868,
+   "types5": 0.0010193679918450561,
+   "pair gain": 0.0
+  },
+  "finnish_1849_verse": {
+   "status": "word salad",
+   "found": 0.702774108322325,
+   "null found": 0.0066050198150594455,
+   "types5": 0.5387359836901121,
+   "pair gain": 0.025881470367591898
+  }
+ },
+ "verdict": "meaningless-procedure",
+ "stopped at": "2 first look + 4 structure (word order)",
+ "drivers": {
+  "found": 0.702774108322325,
+  "types5": 0.5387359836901121,
+  "pair gain": 0.025881470367591898
+ },
+ "confidence": "medium",
+ "language": "finnish",
+ "method": "real words of the language in random order (word salad)",
+ "plain200": "paahan rahkehen langet vemmel rahe takistui puuttui lankiloihin siina vempelen nenahan seisotahan siita seisotahan vempelesta vesi vuoti mietitahan aisoista usva usisi kuit sukua tulit tuhmasti olet k",
+ "first look": {
+  "verdict": "simple substitution (finnish): the solver reads it back",
+  "stop": true,
+  "why": "the solver's text has 70% of words in the finnish_1849_verse word list; on shuffled signs it reaches 1%",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.6295712417272871,
+    "raw MI": 0.6660400186986086,
+    "shelf": {
+     "latin_1484_travel": 0.681595307965455,
+     "italian_1350s_chronicle": 0.7928833896201389,
+     "german_1464_building": 0.9599603557328255,
+     "hebrew_1204_philosophy": 0.6191333755236389,
+     "finnish_1849_verse": 0.6211425345726719
+    },
+    "mark": 0.15478334388090972,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 19,
+    "solver words": 4000,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.01215323645970938,
+      "score per triple": -3.1504712414421165,
+      "null words found": 0.0,
+      "null score per triple": -4.363118421829457,
+      "first words solved": "diicis licmocos risgot vobbor lico timentue duuttue rismeraeces neesi vobdoros sosicis noenaticis neeti noenaticis vobdoronti vone vuate beoteticis ienaenti unvi unene muet numui turet tucbinte"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.010303830911492734,
+      "score per triple": -3.2555660703855964,
+      "null words found": 0.0,
+      "null score per triple": -4.305316398331899,
+      "first words solved": "peeden gedtodon senzol vommos gedo letarlua puullua sentasiadan raane vomposon noneden roarileden raale roarileden vomposorle vora vuila maolaleden eariarle urve urara tual rutue lusal ludmerla"
+     },
+     "german_1464_building": {
+      "words found": 0.011624834874504624,
+      "score per triple": -3.5640663056613064,
+      "null words found": 0.0,
+      "null score per triple": -4.354955384810564,
+      "first words solved": "weegen leghagan renpat bammar lega tehistui wuuttui renhiroigin siine bamwaran nanegen saisotegen siite saisotegen bamwaraste basi buoti miatitegen eisoiste usbe usisi huit suhue turit tugmesti"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.008190224570673713,
+      "score per triple": -3.4421227072314085,
+      "null words found": 0.011360634081902245,
+      "null score per triple": -3.8963616409084674,
+      "first words solved": "כוורות חורבערעת מותצעה אעדדעמ חורע הובינהשי כששההשי מותבימלירית נייתו אעדכעמעת תעתורות נעינלהורות נייהו נעינלהורות אעדכעמענהו אעני אשלהי דיעהיהורות וינלינהו שנאו שניני בשיה נשבשו השמיה השרדונהי"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.702774108322325,
+      "score per triple": -1.9327112300263016,
+      "null words found": 0.006869220607661823,
+      "null score per triple": -4.120135352444983,
+      "first words solved": "paahan rahkehen langet vemmel rahe takistui puuttui lankiloihin siina vempelen nenahan seisotahan siita seisotahan vempelesta vesi vuoti mietitahan aisoista usva usisi kuit sukua tulit tuhmasti"
+     }
+    },
+    "best": "finnish_1849_verse",
+    "passes": true
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 19,
+    "signs covering 99%": 17,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.08485740000989578,
+    "times flat": 1.6122906001880197
+   },
+   "h2 (bits)": 3.18545155539154,
+   "shelf h2": {
+    "latin_1484_travel": 3.3131502946580955,
+    "italian_1350s_chronicle": 3.052776186706786,
+    "german_1464_building": 2.986097511215431,
+    "hebrew_1204_philosophy": 3.415360504131087,
+    "finnish_1849_verse": 3.197705336648169
+   },
+   "mean word length (signs)": 6.540792036355767,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.784895044362692,
+    "italian_1350s_chronicle": 4.6041982254923175,
+    "german_1464_building": 4.803289331313568,
+    "hebrew_1204_philosophy": 4.1573252542739665,
+    "finnish_1849_verse": 6.657866262713698
+   }
+  }
+ },
+ "file": "t03.txt",
+ "explore pages": 23,
+ "explore words": 4621,
+ "seconds": 15.0
+}

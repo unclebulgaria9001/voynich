@@ -1,0 +1,318 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 1974,
+  "different words": 641,
+  "signs": 35,
+  "signs covering 99%": 33,
+  "ioc": 0.047927082985440565,
+  "ioc times flat": 1.6774479044904198,
+  "h1 (bits, gap counted)": 4.4189140297458005,
+  "h2 (bits, gap counted)": 3.1406173127985166,
+  "mean word length": 3.9594731509625127,
+  "type share (first 3000 words)": 0.32472137791286726
+ },
+ "page change": {
+  "pages": 14,
+  "best split JS (bits)": 0.01051521134164054,
+  "split after page": 3,
+  "shuffle mean": 0.007481710547631601,
+  "shuffle sd": 0.0019990246393514093,
+  "z": 1.5174904464787786
+ },
+ "gap_pred": 0.718426356996825,
+ "anagram_ratio": 0.910377358490566,
+ "numbers": {
+  "signs covering 99%": 33,
+  "monotone share": 0.6731159747292419,
+  "zero-sign start ratio": 0.10608610673760792,
+  "double share": 0.054775761725436495,
+  "in-word bigram info": 1.6843422006791418,
+  "hapax share": 0.6427457098283932,
+  "first-sign skew": 0.25338339819223965
+ },
+ "number-like": false,
+ "order information (bits)": 1.2218026725946463,
+ "random mark": 0.15448907760717953,
+ "random second check (once-only share)": 0.6427457098283932,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.0273109243697479,
+   "null found": 0.023109243697478993,
+   "types5": 0.005434782608695652,
+   "pair gain": -0.0007095793208312219,
+   "catalogue found": 0.012605042016806723,
+   "catalogue types5": 0.002717391304347826,
+   "catalogue pair gain": 0.0,
+   "function share": 0.08814589665653495
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.032563025210084036,
+   "null found": 0.012605042016806723,
+   "types5": 0.0,
+   "pair gain": -0.00035478966041561054
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.2342436974789916,
+   "null found": 0.04936974789915966,
+   "types5": 0.16710875331564987,
+   "pair gain": 0.024936644703497216
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.046218487394957986,
+   "null found": 0.014705882352941176,
+   "types5": 0.005633802816901409,
+   "pair gain": -0.0006588950836289914
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.06407563025210083,
+   "null found": 0.04096638655462185,
+   "types5": 0.008797653958944282,
+   "pair gain": -5.068423720223014e-05
+  }
+ },
+ "period": {
+  "best ratio": 1.0096857460515645,
+  "period": 25
+ },
+ "period ratios": {
+  "1": 1.0,
+  "2": 0.9995731618645458,
+  "3": 0.999951497517623,
+  "4": 1.0010907044989068,
+  "5": 1.002374263600809,
+  "6": 0.9975323675278177,
+  "7": 0.9991662295781043,
+  "8": 1.0005915447206264,
+  "9": 0.9981624414539005,
+  "10": 1.0023641271275043,
+  "11": 1.0004232673445033,
+  "12": 1.0008891434133569,
+  "13": 0.9983085246772174,
+  "14": 0.997631273993543,
+  "15": 0.9994357542736404,
+  "16": 1.0034065401240957,
+  "17": 1.0010050251793408,
+  "18": 0.9915979690066657,
+  "19": 0.9971182597535763,
+  "20": 1.0045740424109342,
+  "21": 0.9994463578884729,
+  "22": 0.9984157431776661,
+  "23": 1.0033407194588535,
+  "24": 0.9988582237936827,
+  "25": 1.0096857460515645,
+  "26": 0.9925516240940059,
+  "27": 0.9949936476642645,
+  "28": 1.0031118799328287,
+  "29": 0.9941356671449247,
+  "30": 1.0008747516289336
+ },
+ "period (spaces counted)": {
+  "best ratio": 1.0090287685544648,
+  "period": 27
+ },
+ "columnar": {
+  "base bigram info": 1.266308226951402,
+  "best": "rows 2",
+  "best gain": -0.6882759416362756
+ },
+ "extended substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.04936974789915966,
+   "null found": 0.0273109243697479,
+   "types5": 0.009836065573770493,
+   "pair gain": -0.00015205271160668998,
+   "catalogue found": 0.0031512605042016808,
+   "catalogue types5": 0.0,
+   "catalogue pair gain": 0.0,
+   "function share": 0.08156028368794327
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.012605042016806723,
+   "null found": 0.01050420168067227,
+   "types5": 0.002793296089385475,
+   "pair gain": -0.0016218955904713634
+  },
+  "german_1464_building": {
+   "status": "word salad",
+   "found": 0.5903361344537815,
+   "null found": 0.03676470588235294,
+   "types5": 0.5223097112860893,
+   "pair gain": 0.017739483020780537
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.06827731092436974,
+   "null found": 0.032563025210084036,
+   "types5": 0.012084592145015106,
+   "pair gain": -0.010542321338063858
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.0661764705882353,
+   "null found": 0.03676470588235294,
+   "types5": 0.016722408026755852,
+   "pair gain": -0.00010136847440446006
+  }
+ },
+ "frozen": {
+  "M1": 3.1084334447658595,
+  "M2": 0.04090297057784664,
+  "M3": 0.17707565205587844,
+  "M4": 0.9627582300359605,
+  "M5": 0.7184263569968297,
+  "M6": 0.002228976697061804,
+  "M7": 0.18251654898113456,
+  "M8": 0.6427457098283932,
+  "M9": 0.8818712227279809,
+  "M10": 0.01702127659574465
+ },
+ "rigidity": 0.10938861517990402,
+ "line edges": {
+  "line-start excess (bits)": 0.04346968152695403,
+  "line-end excess (bits)": 0.00570488597363443,
+  "line-start shuffle sd": 0.0029207014330620055,
+  "line-end shuffle sd": 0.0032535271611464304
+ },
+ "verdict": "cannot-tell",
+ "stopped at": "4 structure (no decisive habit)",
+ "drivers": {
+  "signs covering 99%": 33,
+  "ioc times flat": 1.6774479044904198,
+  "gap_pred": 0.718426356996825,
+  "M3": 0.17707565205587844,
+  "M10": 0.01702127659574465
+ },
+ "confidence": "low",
+ "first look": {
+  "verdict": "no early exit",
+  "stop": false,
+  "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 1.2218026725946463,
+    "raw MI": 1.3920870143194435,
+    "shelf": {
+     "latin_1484_travel": 0.6829788532050864,
+     "italian_1350s_chronicle": 0.7791666909533257,
+     "german_1464_building": 0.9546795246446264,
+     "hebrew_1204_philosophy": 0.6203095648685588,
+     "finnish_1849_verse": 0.6179563104287181
+    },
+    "mark": 0.15448907760717953,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 35,
+    "solver words": 1974,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.017857142857142856,
+      "score per triple": -2.7838261224722856,
+      "null words found": 0.0273109243697479,
+      "null score per triple": -3.554873686604792,
+      "first words solved": "ei ts it seriarit ii ieattes ee et ae innestearer en te rers iae innesters sannes si rennasses at ts si ennener ne saiast ee"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.014705882352941176,
+      "score per triple": -2.882599211453389,
+      "null words found": 0.014705882352941176,
+      "null score per triple": -3.6282946346863993,
+      "first words solved": "al li ll pertarsi ll peaiier ai al ai stralieirer ed li rerr pae stralierr larrer ii detraller al li ii arrered re lisari aa"
+     },
+     "german_1464_building": {
+      "words found": 0.13130252100840337,
+      "score per triple": -2.473019371758966,
+      "null words found": 0.028361344537815126,
+      "null score per triple": -3.4407103800496786,
+      "first words solved": "en ii ne werterst nn eeitten en ei en stlesteirer en in rern eee stlestern sellen in getlissen ee ii in elleseg se sisent ee"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.03991596638655462,
+      "score per triple": -2.4866164927433583,
+      "null words found": 0.022058823529411766,
+      "null score per triple": -3.1151253131718697,
+      "first words solved": "לי אל יא ההויהושא יי להיאאהו לי לא יי שווהואהווהו הו אי והוו להה שווהואהוו והווהו לו והוויווהו יא אל לו הווהוהו וה וושהוא לל"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.0703781512605042,
+      "score per triple": -2.4349796036619464,
+      "null words found": 0.04201680672268908,
+      "null score per triple": -3.186837453320967,
+      "first words solved": "sa as ai vansasai aa saaiian sa sa sa assasiaanan as aa nann saa assasiann sassan sa sassassan si as sa assakas ka saaani ss"
+     }
+    },
+    "best": "german_1464_building",
+    "passes": false
+   },
+   {
+    "check": "4 transposition",
+    "sorted words found": {
+     "latin_1484_travel": 0.032009484291641965,
+     "italian_1350s_chronicle": 0.005927682276229994,
+     "german_1464_building": 0.0011855364552459987,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0035566093657379964
+    },
+    "letter-count distance": {
+     "latin_1484_travel": 0.6158251491157138,
+     "italian_1350s_chronicle": 0.6356579222285373,
+     "german_1464_building": 0.5805006587496906,
+     "hebrew_1204_philosophy": 1.0,
+     "finnish_1849_verse": 0.6887973483587086
+    }
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 35,
+    "signs covering 99%": 33,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.047927082985440565,
+    "times flat": 1.6774479044904198
+   },
+   "h2 (bits)": 3.108208320682289,
+   "shelf h2": {
+    "latin_1484_travel": 3.2957224792519204,
+    "italian_1350s_chronicle": 3.0324932178871644,
+    "german_1464_building": 2.9481819822225184,
+    "hebrew_1204_philosophy": 3.3784403292118492,
+    "finnish_1849_verse": 3.1917012675345546
+   },
+   "mean word length (signs)": 3.9594731509625127,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.860182370820668,
+    "italian_1350s_chronicle": 4.497973657548125,
+    "german_1464_building": 4.855116514690983,
+    "hebrew_1204_philosophy": 4.185916919959473,
+    "finnish_1849_verse": 6.726950354609929
+   }
+  }
+ },
+ "file": "t19.txt",
+ "explore pages": 14,
+ "explore words": 1974,
+ "seconds": 39.9
+}

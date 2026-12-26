@@ -1,0 +1,174 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "copy_change",
+   "lang": null,
+   "verdict": "meaningless-procedure",
+   "language": null,
+   "method": "copy-and-change (each word a changed copy of a recent word)",
+   "confidence": "medium",
+   "stopped at": "4 structure (near copies)",
+   "drivers": {
+    "M10 near copies": 0.37343900096061483,
+    "M2 word tie": -0.0006363853385190632,
+    "M8 once-only words": 0.7019122609673791
+   },
+   "plain200": "",
+   "seconds": 4.6
+  },
+  {
+   "kind": "grammar",
+   "lang": null,
+   "verdict": "meaningless-procedure",
+   "language": null,
+   "method": "word-building grammar with no memory",
+   "confidence": "low",
+   "stopped at": "4 structure (independent neighbours, rigid word shapes)",
+   "drivers": {
+    "M2 word tie": -8.564225810564485e-05,
+    "M3 sign tie": -0.002341033185058093,
+    "rigidity": 0.29771778699296964
+   },
+   "plain200": "",
+   "seconds": 2.5
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "latin_1484_travel",
+   "verdict": "solved-readable",
+   "language": "latin",
+   "method": "simple substitution, spaces kept",
+   "confidence": "high",
+   "stopped at": "2 first look (substitution read back, with guards)",
+   "drivers": {
+    "found": 0.7560615020697812,
+    "null found": 0.010644589000591367,
+    "types5": 0.5821157218001168,
+    "pair gain": 0.10870217554388598
+   },
+   "plain200": "mihi post gregem sodalium ejus pergere tali enim humili sui recognitione redditu",
+   "seconds": 6.0
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "hebrew_1204_philosophy",
+   "verdict": "solved-readable",
+   "language": "hebrew",
+   "method": "simple substitution, spaces kept",
+   "confidence": "high",
+   "stopped at": "2 first look (substitution read back, with guards)",
+   "drivers": {
+    "found": 0.7194180522565321,
+    "null found": 0.029394299287410927,
+    "types5": 0.4273422562141491,
+    "pair gain": 0.14226056514128532
+   },
+   "plain200": "מי שאמר כי איש מן האנשים מרה והפליג בעול ולפיכך שנו בריתו לטוב והושם כוכב בשמים ",
+   "seconds": 5.2
+  },
+  {
+   "kind": "salad",
+   "lang": "latin_1484_travel",
+   "verdict": "meaningless-procedure",
+   "language": "latin",
+   "method": "real words of the language in random order (word salad)",
+   "confidence": "medium",
+   "stopped at": "2 first look + 4 structure (word order)",
+   "drivers": {
+    "found": 0.7603550295857988,
+    "types5": 0.5893691588785047,
+    "pair gain": 2.5006251562889603e-05
+   },
+   "plain200": "suo impinguando roma ipsum exempla cum malis bernhardo induxit ultimum recognosc",
+   "seconds": 5.9
+  },
+  {
+   "kind": "salad",
+   "lang": "hebrew_1204_philosophy",
+   "verdict": "meaningless-procedure",
+   "language": "hebrew",
+   "method": "real words of the language in random order (word salad)",
+   "confidence": "medium",
+   "stopped at": "2 first look + 4 structure (word order)",
+   "drivers": {
+    "found": 0.721942552561445,
+    "types5": 0.4339622641509434,
+    "pair gain": -0.002025506376594148
+   },
+   "plain200": "דעת דעת כל שמושיהם יקדים הענין ירד והריחוק מטובו וחידוש צריכים מן מראהו והשפיע י",
+   "seconds": 5.3
+  },
+  {
+   "kind": "markov",
+   "lang": "latin_1484_travel",
+   "verdict": "meaningless-procedure",
+   "language": "latin",
+   "method": "letter-by-letter gibberish trained on a language (letter chain)",
+   "confidence": "medium",
+   "stopped at": "4 structure + 2 solver (made-up words)",
+   "drivers": {
+    "found": 0.34807290110546757,
+    "null found": 0.008365700627427548,
+    "types5": 0.12678132678132678,
+    "pair gain": -0.0029757439359839877
+   },
+   "plain200": "",
+   "seconds": 5.8
+  },
+  {
+   "kind": "markov",
+   "lang": "hebrew_1204_philosophy",
+   "verdict": "meaningless-procedure",
+   "language": "hebrew",
+   "method": "letter-by-letter gibberish trained on a language (letter chain)",
+   "confidence": "medium",
+   "stopped at": "4 structure + 2 solver (made-up words)",
+   "drivers": {
+    "found": 0.6159571300982435,
+    "null found": 0.03453408752604942,
+    "types5": 0.2801330008312552,
+    "pair gain": 0.024856214053513376
+   },
+   "plain200": "",
+   "seconds": 5.7
+  },
+  {
+   "kind": "respaced",
+   "lang": "latin_1484_travel",
+   "verdict": "solved-readable",
+   "language": "latin",
+   "method": "spaces removed and put back at random, then signs for letters",
+   "confidence": "medium",
+   "stopped at": "3 cipher checks (spaces not word breaks, solved)",
+   "drivers": {
+    "gap_pred": 0.018378300588338448,
+    "columnar gain": -0.34947457850623653,
+    "cover6": 0.5011666666666666,
+    "markov surrogate cover6": 0.15683333333333332,
+    "null cover6": 0.0
+   },
+   "plain200": "mihi post gregem s o d alium ejus pergere tali enim humilis u ire cognitio ne re",
+   "seconds": 9.0
+  },
+  {
+   "kind": "respaced",
+   "lang": "hebrew_1204_philosophy",
+   "verdict": "cannot-tell",
+   "language": null,
+   "method": null,
+   "confidence": "low",
+   "stopped at": "4 structure (no decisive habit)",
+   "drivers": {
+    "signs covering 99%": 23,
+    "ioc times flat": 1.8144948087849753,
+    "gap_pred": 0.03454314200123787,
+    "M3": 0.3236661941298184,
+    "M10": 0.006657859973579927
+   },
+   "plain200": "",
+   "seconds": 9.9
+  }
+ ],
+ "seconds": 61.1
+}

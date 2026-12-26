@@ -1,0 +1,173 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 2691,
+  "different words": 701,
+  "signs": 7,
+  "signs covering 99%": 7,
+  "ioc": 0.20165374417916193,
+  "ioc times flat": 1.4115762092541335,
+  "h1 (bits, gap counted)": 2.7447313141782788,
+  "h2 (bits, gap counted)": 1.9947457449906643,
+  "mean word length": 4.982534373838722,
+  "type share (first 3000 words)": 0.26049795615013005
+ },
+ "page change": {
+  "pages": 18,
+  "best split JS (bits)": 0.0007750840152848824,
+  "split after page": 3,
+  "shuffle mean": 0.0004971640665027966,
+  "shuffle sd": 0.000188693359332194,
+  "z": 1.4728655438262839
+ },
+ "gap_pred": 0.646902961317951,
+ "anagram_ratio": 0.7873563218390804,
+ "numbers": {
+  "signs covering 99%": 7,
+  "monotone share": 0.9129574322622431,
+  "zero-sign start ratio": 0.12293344497812705,
+  "double share": 0.35075114304376226,
+  "in-word bigram info": 0.7497319198697978,
+  "hapax share": 0.5534950071326676,
+  "first-sign skew": 0.25416291363931587
+ },
+ "number-like": true,
+ "order information (bits)": 0.7675918449112148,
+ "random mark": 0.1535885424654667,
+ "verdict": "numbers",
+ "stopped at": "5 kind (numbers, moved before random: see BENCH-RUN.md)",
+ "drivers": {
+  "signs covering 99%": 7,
+  "monotone share": 0.9129574322622431,
+  "double share": 0.35075114304376226,
+  "zero-sign start ratio": 0.12293344497812705,
+  "in-word bigram info": 0.7497319198697978,
+  "first-sign skew": 0.25416291363931587
+ },
+ "confidence": "medium",
+ "method": "adding (signs in fixed order)",
+ "first look": {
+  "verdict": "no early exit",
+  "stop": false,
+  "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.7675918449112148,
+    "raw MI": 0.8185251121901027,
+    "shelf": {
+     "latin_1484_travel": 0.6759194175169609,
+     "italian_1350s_chronicle": 0.769492961480896,
+     "german_1464_building": 0.9719270522537702,
+     "hebrew_1204_philosophy": 0.6338220635351371,
+     "finnish_1849_verse": 0.6143541698618668
+    },
+    "mark": 0.1535885424654667,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 7,
+    "solver words": 2691,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.038560411311053984,
+      "score per triple": -3.472551566745246,
+      "null words found": 0.02313624678663239,
+      "null score per triple": -3.907868970640212,
+      "first words solved": "aa peeeaeia i sait aa perst peeesaaait perati asti paeti easit aia peras aaii aeti persat peraait persatii paeiii ai peraai peeeaet preeestiii it astiii"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.013710368466152529,
+      "score per triple": -3.5435009394922745,
+      "null words found": 0.003427592116538132,
+      "null score per triple": -4.120310075510724,
+      "first words solved": "oo paaaoaeo e noel oo parnl paaanoooel parole onle poale aonel oeo paron ooee oale parnol parooel parnolee poaeee oe parooe paaaoal praaanleee el onleee"
+     },
+     "german_1464_building": {
+      "words found": 0.026563838903170524,
+      "score per triple": -3.5192387343170495,
+      "null words found": 0.024850042844901457,
+      "null score per triple": -3.869352635439828,
+      "first words solved": "ee haaaeane n geni ee habgi haaageeeni habein egin heain aegni ene habeg eenn eain habgei habeeni habgeinn heannn en habeen haaaeai hbaaaginnn ni eginnn"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.02442159383033419,
+      "score per triple": -3.1035844556298384,
+      "null words found": 0.03299057412167952,
+      "null score per triple": -3.4197314539561297,
+      "first words solved": "בב השששבשיב י וביר בב השמור השששובבביר השמברי בורי הבשרי שבויר ביב השמבו בביי בשרי השמובר השמבביר השמובריי הבשייי בי השמבבי השששבשר המשששורייי יר בורייי"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.015424164524421594,
+      "score per triple": -3.4069712332070314,
+      "null words found": 0.028706083976006855,
+      "null score per triple": -3.6985226894456376,
+      "first words solved": "aa tuuuausa s kasi aa tulki tuuukaaasi tulais akis tauis uaksi asa tulak aass auis tulkai tulaasi tulkaiss tausss as tulaas tuuuaui tluuukisss si akisss"
+     }
+    },
+    "best": "latin_1484_travel",
+    "passes": false
+   },
+   {
+    "check": "4 transposition",
+    "sorted words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "letter-count distance": {
+     "latin_1484_travel": 0.7518601023399442,
+     "italian_1350s_chronicle": 0.8307572391094321,
+     "german_1464_building": 0.7680957220954375,
+     "hebrew_1204_philosophy": 1.0,
+     "finnish_1849_verse": 0.8171127250454768
+    }
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 7,
+    "signs covering 99%": 7,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.20165374417916193,
+    "times flat": 1.4115762092541335
+   },
+   "h2 (bits)": 1.9338874042838756,
+   "shelf h2": {
+    "latin_1484_travel": 3.312930453745829,
+    "italian_1350s_chronicle": 3.0495610177359596,
+    "german_1464_building": 2.958906603601097,
+    "hebrew_1204_philosophy": 3.3800731827651855,
+    "finnish_1849_verse": 3.1920002835127366
+   },
+   "mean word length (signs)": 4.982534373838722,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.887030843552583,
+    "italian_1350s_chronicle": 4.490523968784839,
+    "german_1464_building": 4.8881456707543665,
+    "hebrew_1204_philosophy": 4.190263842437756,
+    "finnish_1849_verse": 6.716090672612411
+   }
+  }
+ },
+ "file": "t20.txt",
+ "explore pages": 18,
+ "explore words": 2691,
+ "seconds": 1.9
+}

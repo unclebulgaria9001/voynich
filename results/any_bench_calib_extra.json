@@ -1,0 +1,860 @@
+{
+ "seed": 20261226,
+ "rows": {
+  "numbers": [
+   {
+    "kind": "plain_sub",
+    "lang": "latin_1484_travel",
+    "double share": 0.020478175964532642,
+    "in-word bigram info": 0.7503426469476668,
+    "hapax share": 0.7346830047948855,
+    "signs99": 20,
+    "monotone": 0.6366191224465128,
+    "zero": 0.23748191109302222
+   },
+   {
+    "kind": "plain_sub",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.0452427577824296,
+    "in-word bigram info": 0.8323916850235538,
+    "hapax share": 0.5980565371024735,
+    "signs99": 20,
+    "monotone": 0.6475847849869562,
+    "zero": 0.12850467466398513
+   },
+   {
+    "kind": "plain_sub",
+    "lang": "german_1464_building",
+    "double share": 0.036800208795510894,
+    "in-word bigram info": 1.1226738312779974,
+    "hapax share": 0.574245939675174,
+    "signs99": 21,
+    "monotone": 0.6961642140616023,
+    "zero": 0.12583934075814543
+   },
+   {
+    "kind": "plain_sub",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.015729074713104887,
+    "in-word bigram info": 0.4902043951960957,
+    "hapax share": 0.686046511627907,
+    "signs99": 24,
+    "monotone": 0.6808845655901187,
+    "zero": 0.35266494184491365
+   },
+   {
+    "kind": "plain_sub",
+    "lang": "finnish_1849_verse",
+    "double share": 0.06790341059310831,
+    "in-word bigram info": 0.5938307734746697,
+    "hapax share": 0.7006145741878841,
+    "signs99": 17,
+    "monotone": 0.6361465756136183,
+    "zero": 0.3101474831180891
+   },
+   {
+    "kind": "respaced",
+    "lang": "latin_1484_travel",
+    "double share": 0.026898383883108258,
+    "in-word bigram info": 0.5497456015151876,
+    "hapax share": 0.8905276958374303,
+    "signs99": 20,
+    "monotone": 0.5196281766161074,
+    "zero": 0.8960386303799139
+   },
+   {
+    "kind": "respaced",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.045328085770509605,
+    "in-word bigram info": 0.640728151143942,
+    "hapax share": 0.8870839936608558,
+    "signs99": 20,
+    "monotone": 0.5161428980800459,
+    "zero": 0.9060197075730272
+   },
+   {
+    "kind": "respaced",
+    "lang": "german_1464_building",
+    "double share": 0.03689281942977825,
+    "in-word bigram info": 0.846070834044129,
+    "hapax share": 0.8704518192722911,
+    "signs99": 21,
+    "monotone": 0.5191854698735433,
+    "zero": 0.7732806767575566
+   },
+   {
+    "kind": "respaced",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.025816485225505444,
+    "in-word bigram info": 0.378521027500188,
+    "hapax share": 0.899749373433584,
+    "signs99": 24,
+    "monotone": 0.5224152007719142,
+    "zero": 0.9515495251132112
+   },
+   {
+    "kind": "respaced",
+    "lang": "finnish_1849_verse",
+    "double share": 0.06607845927612542,
+    "in-word bigram info": 0.5144727712680615,
+    "hapax share": 0.8769277290595706,
+    "signs99": 17,
+    "monotone": 0.5186304237571624,
+    "zero": 0.8780552419658312
+   },
+   {
+    "kind": "inword",
+    "lang": "latin_1484_travel",
+    "double share": 0.04438697419116483,
+    "in-word bigram info": 0.09569737004512113,
+    "hapax share": 0.9436936936936937,
+    "signs99": 20,
+    "monotone": 0.5125710141423909,
+    "zero": 0.8531175880313812
+   },
+   {
+    "kind": "inword",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.055776892430278883,
+    "in-word bigram info": 0.12180515857940133,
+    "hapax share": 0.9178423236514522,
+    "signs99": 20,
+    "monotone": 0.5069847681561895,
+    "zero": 0.7918277221638439
+   },
+   {
+    "kind": "inword",
+    "lang": "german_1464_building",
+    "double share": 0.043977554482578625,
+    "in-word bigram info": 0.20021311436656575,
+    "hapax share": 0.8565891472868217,
+    "signs99": 21,
+    "monotone": 0.5101860444562287,
+    "zero": 0.9098716967871251
+   },
+   {
+    "kind": "inword",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.03675467458470428,
+    "in-word bigram info": 0.1871236493891928,
+    "hapax share": 0.8922399186716368,
+    "signs99": 24,
+    "monotone": 0.5126141572483291,
+    "zero": 0.8864280970696478
+   },
+   {
+    "kind": "inword",
+    "lang": "finnish_1849_verse",
+    "double share": 0.07750947386974531,
+    "in-word bigram info": 0.048839012567393425,
+    "hapax share": 0.9578891257995735,
+    "signs99": 17,
+    "monotone": 0.5068413499604117,
+    "zero": 0.8778611615732004
+   },
+   {
+    "kind": "columnar",
+    "lang": "latin_1484_travel",
+    "double share": 0.07183195228796116,
+    "in-word bigram info": 0.02749811570338423,
+    "hapax share": 0.9508606329816769,
+    "signs99": 20,
+    "monotone": 0.5095314476078843,
+    "zero": 0.8458259847148737
+   },
+   {
+    "kind": "columnar",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.07765547977581201,
+    "in-word bigram info": 0.024112336848451932,
+    "hapax share": 0.9328529315427448,
+    "signs99": 20,
+    "monotone": 0.5162358470412305,
+    "zero": 0.8395638744713695
+   },
+   {
+    "kind": "columnar",
+    "lang": "german_1464_building",
+    "double share": 0.07503588672843534,
+    "in-word bigram info": 0.043175031846054424,
+    "hapax share": 0.9256220946130709,
+    "signs99": 21,
+    "monotone": 0.5186737028061513,
+    "zero": 0.8313023116750213
+   },
+   {
+    "kind": "columnar",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.06596581333761335,
+    "in-word bigram info": 0.04070020935579777,
+    "hapax share": 0.9256360078277887,
+    "signs99": 24,
+    "monotone": 0.5131948950897686,
+    "zero": 0.9215120734578996
+   },
+   {
+    "kind": "columnar",
+    "lang": "finnish_1849_verse",
+    "double share": 0.09337269762932934,
+    "in-word bigram info": 0.019031257058058415,
+    "hapax share": 0.9859508278976418,
+    "signs99": 17,
+    "monotone": 0.5122890842912357,
+    "zero": 0.9003310432262976
+   },
+   {
+    "kind": "vigenere",
+    "lang": "latin_1484_travel",
+    "double share": 0.03705072043067504,
+    "in-word bigram info": 0.31101104211156994,
+    "hapax share": 0.8500173190162799,
+    "signs99": 26,
+    "monotone": 0.5539313234083938,
+    "zero": 0.45134846250371924
+   },
+   {
+    "kind": "vigenere",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.03740968330069552,
+    "in-word bigram info": 0.35766049305650505,
+    "hapax share": 0.7627669452181987,
+    "signs99": 26,
+    "monotone": 0.5637984639775979,
+    "zero": 0.6142968686162534
+   },
+   {
+    "kind": "vigenere",
+    "lang": "german_1464_building",
+    "double share": 0.03249380138327026,
+    "in-word bigram info": 0.5023696605855239,
+    "hapax share": 0.6670135275754423,
+    "signs99": 26,
+    "monotone": 0.5708073855566481,
+    "zero": 0.41722890139059204
+   },
+   {
+    "kind": "vigenere",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.03635342267875773,
+    "in-word bigram info": 0.20611389631901922,
+    "hapax share": 0.8294495103005741,
+    "signs99": 27,
+    "monotone": 0.5673365431581885,
+    "zero": 0.721851124208688
+   },
+   {
+    "kind": "vigenere",
+    "lang": "finnish_1849_verse",
+    "double share": 0.039658059398960076,
+    "in-word bigram info": 0.32598993119318287,
+    "hapax share": 0.8834067547723935,
+    "signs99": 25,
+    "monotone": 0.5539443706094551,
+    "zero": 0.5069293933319423
+   },
+   {
+    "kind": "homophonic",
+    "lang": "latin_1484_travel",
+    "double share": 0.008814060273394205,
+    "in-word bigram info": 0.8047344429740217,
+    "hapax share": 0.9405637254901961,
+    "signs99": 44,
+    "monotone": 0.6360036240355389,
+    "zero": 1.0
+   },
+   {
+    "kind": "homophonic",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.020730636774934162,
+    "in-word bigram info": 0.906383380991354,
+    "hapax share": 0.899393506956832,
+    "signs99": 48,
+    "monotone": 0.6456783171781362,
+    "zero": 1.0
+   },
+   {
+    "kind": "homophonic",
+    "lang": "german_1464_building",
+    "double share": 0.013832702596894167,
+    "in-word bigram info": 1.184708240760619,
+    "hapax share": 0.823591179558978,
+    "signs99": 45,
+    "monotone": 0.6916521072143862,
+    "zero": 1.0
+   },
+   {
+    "kind": "homophonic",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.005617526683251745,
+    "in-word bigram info": 0.5797354220336359,
+    "hapax share": 0.9008515815085159,
+    "signs99": 47,
+    "monotone": 0.6794435752669886,
+    "zero": 1.0
+   },
+   {
+    "kind": "homophonic",
+    "lang": "finnish_1849_verse",
+    "double share": 0.021195029523221998,
+    "in-word bigram info": 0.6503306551302401,
+    "hapax share": 0.9845686820136605,
+    "signs99": 48,
+    "monotone": 0.6378432421121161,
+    "zero": 1.0
+   },
+   {
+    "kind": "verbose",
+    "lang": "latin_1484_travel",
+    "double share": 0.014108210692161708,
+    "in-word bigram info": 1.033629107776914,
+    "hapax share": 0.7346830047948855,
+    "signs99": 14,
+    "monotone": 0.5927403001216709,
+    "zero": 0.014214891129037274
+   },
+   {
+    "kind": "verbose",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.02921872721085128,
+    "in-word bigram info": 0.7730460887731487,
+    "hapax share": 0.5980565371024735,
+    "signs99": 14,
+    "monotone": 0.6129051649514283,
+    "zero": 0.12129478001041528
+   },
+   {
+    "kind": "verbose",
+    "lang": "german_1464_building",
+    "double share": 0.03587203302373581,
+    "in-word bigram info": 1.0385286179571,
+    "hapax share": 0.574245939675174,
+    "signs99": 14,
+    "monotone": 0.642257204647186,
+    "zero": 0.4641422458274259
+   },
+   {
+    "kind": "verbose",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.06032826960013969,
+    "in-word bigram info": 0.8053022293141314,
+    "hapax share": 0.686046511627907,
+    "signs99": 12,
+    "monotone": 0.5681606497522447,
+    "zero": 0.0
+   },
+   {
+    "kind": "verbose",
+    "lang": "finnish_1849_verse",
+    "double share": 0.07178191394711556,
+    "in-word bigram info": 0.5605181428639945,
+    "hapax share": 0.7006145741878841,
+    "signs99": 14,
+    "monotone": 0.6137058053251855,
+    "zero": 0.2596811822916736
+   },
+   {
+    "kind": "verbose_rs",
+    "lang": "latin_1484_travel",
+    "double share": 0.018366483283961066,
+    "in-word bigram info": 0.9142683132810099,
+    "hapax share": 0.835970024979184,
+    "signs99": 14,
+    "monotone": 0.5191100503498333,
+    "zero": 0.883405509443041
+   },
+   {
+    "kind": "verbose_rs",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.03074380165289256,
+    "in-word bigram info": 0.692738100822984,
+    "hapax share": 0.8328631875881524,
+    "signs99": 14,
+    "monotone": 0.5232804871737368,
+    "zero": 0.9137651628265655
+   },
+   {
+    "kind": "verbose_rs",
+    "lang": "german_1464_building",
+    "double share": 0.03625478927203065,
+    "in-word bigram info": 0.8873721050584154,
+    "hapax share": 0.8126487589255356,
+    "signs99": 14,
+    "monotone": 0.5280358695466867,
+    "zero": 0.9392870022947735
+   },
+   {
+    "kind": "verbose_rs",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.060040160642570284,
+    "in-word bigram info": 0.7180827900957025,
+    "hapax share": 0.8423858713762079,
+    "signs99": 12,
+    "monotone": 0.501385995420189,
+    "zero": 0.8885000227066465
+   },
+   {
+    "kind": "verbose_rs",
+    "lang": "finnish_1849_verse",
+    "double share": 0.06780873810926846,
+    "in-word bigram info": 0.5200223235356178,
+    "hapax share": 0.8482871125611745,
+    "signs99": 14,
+    "monotone": 0.5216720389548042,
+    "zero": 0.8912409101571662
+   },
+   {
+    "kind": "nomenclator",
+    "lang": "latin_1484_travel",
+    "double share": 0.020571945292189444,
+    "in-word bigram info": 0.6858051647138215,
+    "hapax share": 0.8261443661971831,
+    "signs99": 50,
+    "monotone": 0.6322347902324044,
+    "zero": 0.27720649595669855
+   },
+   {
+    "kind": "nomenclator",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.04582752748103422,
+    "in-word bigram info": 0.7650706756404118,
+    "hapax share": 0.768642447418738,
+    "signs99": 54,
+    "monotone": 0.6421727918824294,
+    "zero": 0.19776753497683733
+   },
+   {
+    "kind": "nomenclator",
+    "lang": "german_1464_building",
+    "double share": 0.038134810710987996,
+    "in-word bigram info": 0.9638858947016029,
+    "hapax share": 0.7319182389937107,
+    "signs99": 60,
+    "monotone": 0.6640988179041041,
+    "zero": 0.1970040738826866
+   },
+   {
+    "kind": "nomenclator",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.012942719720157411,
+    "in-word bigram info": 0.43746148892680914,
+    "hapax share": 0.783471837488458,
+    "signs99": 59,
+    "monotone": 0.6671790142432626,
+    "zero": 0.5761684268464687
+   },
+   {
+    "kind": "nomenclator",
+    "lang": "finnish_1849_verse",
+    "double share": 0.06412056538425535,
+    "in-word bigram info": 0.5414872925245247,
+    "hapax share": 0.827536231884058,
+    "signs99": 37,
+    "monotone": 0.6375101265975841,
+    "zero": 0.2743402517221082
+   },
+   {
+    "kind": "markov",
+    "lang": "latin_1484_travel",
+    "double share": 0.01832821273439983,
+    "in-word bigram info": 0.7340910221739811,
+    "hapax share": 0.8735400724929521,
+    "signs99": 20,
+    "monotone": 0.6176062204943071,
+    "zero": 0.24684837327284204
+   },
+   {
+    "kind": "markov",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.04537430532853874,
+    "in-word bigram info": 0.8430730927059011,
+    "hapax share": 0.8181321682140906,
+    "signs99": 20,
+    "monotone": 0.6355400696864112,
+    "zero": 0.12195005918683169
+   },
+   {
+    "kind": "markov",
+    "lang": "german_1464_building",
+    "double share": 0.035716626253358676,
+    "in-word bigram info": 1.0538534860023088,
+    "hapax share": 0.7734021949644933,
+    "signs99": 22,
+    "monotone": 0.6550695407370057,
+    "zero": 0.21690145761421148
+   },
+   {
+    "kind": "markov",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.016785072995550005,
+    "in-word bigram info": 0.47260679902789793,
+    "hapax share": 0.77868068833652,
+    "signs99": 23,
+    "monotone": 0.6761629417879418,
+    "zero": 0.2946092756690276
+   },
+   {
+    "kind": "markov",
+    "lang": "finnish_1849_verse",
+    "double share": 0.06948812019566737,
+    "in-word bigram info": 0.5825445610977837,
+    "hapax share": 0.8808995882166614,
+    "signs99": 17,
+    "monotone": 0.62400328720876,
+    "zero": 0.26536283677818234
+   },
+   {
+    "kind": "salad",
+    "lang": "latin_1484_travel",
+    "double share": 0.020478175964532642,
+    "in-word bigram info": 0.7503426469476668,
+    "hapax share": 0.7346830047948855,
+    "signs99": 20,
+    "monotone": 0.6366191224465128,
+    "zero": 0.23748191109302222
+   },
+   {
+    "kind": "salad",
+    "lang": "italian_1350s_chronicle",
+    "double share": 0.0452427577824296,
+    "in-word bigram info": 0.8323916850235547,
+    "hapax share": 0.5980565371024735,
+    "signs99": 20,
+    "monotone": 0.6475847849869562,
+    "zero": 0.12850467466398513
+   },
+   {
+    "kind": "salad",
+    "lang": "german_1464_building",
+    "double share": 0.036800208795510894,
+    "in-word bigram info": 1.1226738312779991,
+    "hapax share": 0.574245939675174,
+    "signs99": 21,
+    "monotone": 0.6961642140616023,
+    "zero": 0.12583934075814543
+   },
+   {
+    "kind": "salad",
+    "lang": "hebrew_1204_philosophy",
+    "double share": 0.015729074713104887,
+    "in-word bigram info": 0.4902043951960957,
+    "hapax share": 0.686046511627907,
+    "signs99": 24,
+    "monotone": 0.6808845655901187,
+    "zero": 0.35266494184491365
+   },
+   {
+    "kind": "salad",
+    "lang": "finnish_1849_verse",
+    "double share": 0.06790341059310831,
+    "in-word bigram info": 0.5938307734746697,
+    "hapax share": 0.7006145741878841,
+    "signs99": 17,
+    "monotone": 0.6361465756136183,
+    "zero": 0.3101474831180891
+   },
+   {
+    "kind": "catalogue",
+    "lang": null,
+    "double share": 0.025590730772739715,
+    "in-word bigram info": 0.879413379734717,
+    "hapax share": 0.6026711185308848,
+    "signs99": 20,
+    "monotone": 0.6330351266362773,
+    "zero": 0.22397721387881925
+   },
+   {
+    "kind": "catalogue",
+    "lang": null,
+    "double share": 0.025169760072430963,
+    "in-word bigram info": 0.8727711046762678,
+    "hapax share": 0.6042173560421735,
+    "signs99": 20,
+    "monotone": 0.641698571238783,
+    "zero": 0.24400803826206652
+   },
+   {
+    "kind": "random",
+    "lang": null,
+    "double share": 0.041344643418158966,
+    "in-word bigram info": 0.02693934610825721,
+    "hapax share": 0.9635732870771899,
+    "signs99": 25,
+    "monotone": 0.5120558124827068,
+    "zero": 1.0
+   },
+   {
+    "kind": "random",
+    "lang": null,
+    "double share": 0.02682462709471487,
+    "in-word bigram info": 0.05904235718361228,
+    "hapax share": 0.9736477115117892,
+    "signs99": 38,
+    "monotone": 0.5186542493907853,
+    "zero": 1.0
+   },
+   {
+    "kind": "grammar",
+    "lang": null,
+    "double share": 0.0,
+    "in-word bigram info": 1.7236625052530359,
+    "hapax share": 0.14492753623188406,
+    "signs99": 14,
+    "monotone": 0.852816280746735,
+    "zero": 0.0
+   },
+   {
+    "kind": "grammar",
+    "lang": null,
+    "double share": 0.19858403985665588,
+    "in-word bigram info": 1.2193026513922973,
+    "hapax share": 0.10112359550561797,
+    "signs99": 10,
+    "monotone": 0.867960986382039,
+    "zero": 0.0
+   },
+   {
+    "kind": "copy_change",
+    "lang": null,
+    "double share": 0.07831680830972616,
+    "in-word bigram info": 0.15649820223199207,
+    "hapax share": 0.6993793638479442,
+    "signs99": 15,
+    "monotone": 0.5879592357688456,
+    "zero": 0.4538897012252813
+   },
+   {
+    "kind": "copy_change",
+    "lang": null,
+    "double share": 0.07493900313698153,
+    "in-word bigram info": 0.1618866607363323,
+    "hapax share": 0.7057513914656772,
+    "signs99": 15,
+    "monotone": 0.5638487466584015,
+    "zero": 0.5508581829177225
+   },
+   {
+    "kind": "numbers_add",
+    "lang": null,
+    "double share": 0.5782328446751469,
+    "in-word bigram info": 1.2167961665320264,
+    "hapax share": 0.6429130775254502,
+    "signs99": 7,
+    "monotone": 0.934712535896384,
+    "zero": 0.36439090674987484
+   },
+   {
+    "kind": "numbers_add",
+    "lang": null,
+    "double share": 0.5748940441668525,
+    "in-word bigram info": 1.2086160092374283,
+    "hapax share": 0.6229641693811075,
+    "signs99": 7,
+    "monotone": 0.9417834707313852,
+    "zero": 0.33351041526170966
+   },
+   {
+    "kind": "numbers_sub",
+    "lang": null,
+    "double share": 0.4047464940668824,
+    "in-word bigram info": 0.7472217803546934,
+    "hapax share": 0.6429130775254502,
+    "signs99": 7,
+    "monotone": 0.8981416794746402,
+    "zero": 0.4643512199914536
+   },
+   {
+    "kind": "numbers_sub",
+    "lang": null,
+    "double share": 0.40035335689045937,
+    "in-word bigram info": 0.7229063735465129,
+    "hapax share": 0.6229641693811075,
+    "signs99": 7,
+    "monotone": 0.8995725906521439,
+    "zero": 0.4232624801093571
+   },
+   {
+    "kind": "numbers_pos",
+    "lang": null,
+    "double share": 0.09262682275621277,
+    "in-word bigram info": 0.019000094406904644,
+    "hapax share": 0.6433621366849961,
+    "signs99": 12,
+    "monotone": 0.7015983112183354,
+    "zero": 0.0
+   },
+   {
+    "kind": "numbers_pos",
+    "lang": null,
+    "double share": 0.058419243986254296,
+    "in-word bigram info": 0.07263691566264185,
+    "hapax share": 0.6265527950310559,
+    "signs99": 20,
+    "monotone": 0.7470676050330561,
+    "zero": 1.0691768208121364
+   }
+  ],
+  "mixed": [
+   {
+    "front": "plain_sub latin_1484_travel",
+    "back": "grammar None",
+    "pages": 16,
+    "best split JS (bits)": 0.33022531835996394,
+    "split after page": 8,
+    "shuffle mean": 0.07540771180105006,
+    "shuffle sd": 0.06882503973141774,
+    "z": 3.702396795550131
+   },
+   {
+    "front": "plain_sub latin_1484_travel",
+    "back": "random None",
+    "pages": 16,
+    "best split JS (bits)": 0.3624311037910717,
+    "split after page": 8,
+    "shuffle mean": 0.08003091230887414,
+    "shuffle sd": 0.059420537942549194,
+    "z": 4.7525687456832495
+   },
+   {
+    "front": "plain_sub italian_1350s_chronicle",
+    "back": "markov italian_1350s_chronicle",
+    "pages": 16,
+    "best split JS (bits)": 0.24947233136292307,
+    "split after page": 8,
+    "shuffle mean": 0.05713479199186635,
+    "shuffle sd": 0.03965765706943563,
+    "z": 4.8499471118388975
+   },
+   {
+    "front": "plain_sub german_1464_building",
+    "back": "plain_sub finnish_1849_verse",
+    "pages": 16,
+    "best split JS (bits)": 0.3413468967261933,
+    "split after page": 8,
+    "shuffle mean": 0.07480092172550871,
+    "shuffle sd": 0.055885202475872635,
+    "z": 4.769526872717177
+   },
+   {
+    "front": "vigenere latin_1484_travel",
+    "back": "plain_sub latin_1484_travel",
+    "pages": 16,
+    "best split JS (bits)": 0.22285772712489135,
+    "split after page": 8,
+    "shuffle mean": 0.05176460805218299,
+    "shuffle sd": 0.03791224098291216,
+    "z": 4.51287274591103
+   },
+   {
+    "front": "homophonic hebrew_1204_philosophy",
+    "back": "copy_change None",
+    "pages": 16,
+    "best split JS (bits)": 0.5381580191412021,
+    "split after page": 8,
+    "shuffle mean": 0.13226578973505285,
+    "shuffle sd": 0.0829389607789072,
+    "z": 4.893866833987154
+   },
+   {
+    "front": "plain_sub latin_1484_travel (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.004968311283095074,
+    "split after page": 13,
+    "shuffle mean": 0.00314528629642912,
+    "shuffle sd": 0.0006973537388723967,
+    "z": 2.614204072383027
+   },
+   {
+    "front": "plain_sub italian_1350s_chronicle (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.0015182320536310605,
+    "split after page": 3,
+    "shuffle mean": 0.0016802340052848,
+    "shuffle sd": 0.0003806957121990497,
+    "z": -0.4255418331149831
+   },
+   {
+    "front": "plain_sub german_1464_building (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.004608685247471765,
+    "split after page": 12,
+    "shuffle mean": 0.0024812371687224903,
+    "shuffle sd": 0.0007714807200148998,
+    "z": 2.7576166465321
+   },
+   {
+    "front": "plain_sub hebrew_1204_philosophy (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.006970991725924024,
+    "split after page": 12,
+    "shuffle mean": 0.0056108603377072455,
+    "shuffle sd": 0.0014414567533692461,
+    "z": 0.9435811265888071
+   },
+   {
+    "front": "plain_sub finnish_1849_verse (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.0017978816100942157,
+    "split after page": 3,
+    "shuffle mean": 0.0020985676531427603,
+    "shuffle sd": 0.00048244918606474795,
+    "z": -0.6232491443874908
+   },
+   {
+    "front": "nomenclator latin_1484_travel (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.015287890193734704,
+    "split after page": 13,
+    "shuffle mean": 0.008315136755304136,
+    "shuffle sd": 0.0018378899378057412,
+    "z": 3.7938906412216693
+   },
+   {
+    "front": "nomenclator italian_1350s_chronicle (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.011359199146441727,
+    "split after page": 3,
+    "shuffle mean": 0.006367727516593409,
+    "shuffle sd": 0.0010789376654457554,
+    "z": 4.626283598283543
+   },
+   {
+    "front": "nomenclator german_1464_building (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.01686407002704491,
+    "split after page": 3,
+    "shuffle mean": 0.009713571826218336,
+    "shuffle sd": 0.002178351488049623,
+    "z": 3.2825272857807772
+   },
+   {
+    "front": "nomenclator hebrew_1204_philosophy (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.015159189503716877,
+    "split after page": 4,
+    "shuffle mean": 0.011925005364075383,
+    "shuffle sd": 0.001991929852711962,
+    "z": 1.6236435904681032
+   },
+   {
+    "front": "nomenclator finnish_1849_verse (one text)",
+    "back": "-",
+    "pages": 16,
+    "best split JS (bits)": 0.007048864525502954,
+    "split after page": 3,
+    "shuffle mean": 0.005497635443452156,
+    "shuffle sd": 0.0009119566868176232,
+    "z": 1.700989863633764
+   }
+  ]
+ },
+ "seconds": 4.7
+}

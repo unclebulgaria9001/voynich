@@ -1,0 +1,202 @@
+{
+ "steps": [],
+ "basic": {
+  "words": 5522,
+  "different words": 3964,
+  "signs": 64,
+  "signs covering 99%": 63,
+  "ioc": 0.016159576789818806,
+  "ioc times flat": 1.0342129145484036,
+  "h1 (bits, gap counted)": 5.533788961884346,
+  "h2 (bits, gap counted)": 4.674169104356319,
+  "mean word length": 4.656827236508511,
+  "type share (first 3000 words)": 0.7616666666666667
+ },
+ "page change": {
+  "pages": 24,
+  "best split JS (bits)": 0.005926734512094985,
+  "split after page": 3,
+  "shuffle mean": 0.004929713373365503,
+  "shuffle sd": 0.0007747198018318668,
+  "z": 1.2869441765720036
+ },
+ "gap_pred": 0.5820759198111582,
+ "anagram_ratio": 0.9890445859872612,
+ "numbers": {
+  "signs covering 99%": 63,
+  "monotone share": 0.6451736654174167,
+  "zero-sign start ratio": 1.0,
+  "double share": 0.016936562175011143,
+  "in-word bigram info": 0.9364493623299346,
+  "hapax share": 0.9076690211907165,
+  "first-sign skew": 0.225688619831526
+ },
+ "number-like": false,
+ "order information (bits)": 0.761539487523858,
+ "random mark": 0.15518917748128147,
+ "random second check (once-only share)": 0.9076690211907165,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.026779422128259338,
+   "null found": 0.021846370683579985,
+   "types5": 0.0054858934169279,
+   "pair gain": -0.0011752938234558638,
+   "catalogue found": 0.003171247357293869,
+   "catalogue types5": 0.0007836990595611285,
+   "catalogue pair gain": -0.00012503125781445363,
+   "function share": 0.053
+  },
+  "italian_1350s_chronicle": {
+   "status": "reads",
+   "found": 0.6599718111346018,
+   "null found": 0.017970401691331923,
+   "types5": 0.4714765100671141,
+   "pair gain": 0.19174793698424608
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.08773784355179703,
+   "null found": 0.0408738548273432,
+   "types5": 0.0018115942028985507,
+   "pair gain": -0.0026256564141035254
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.1321353065539112,
+   "null found": 0.029245947850599013,
+   "types5": 0.004530011325028313,
+   "pair gain": 0.0003000750187546887
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.11451726568005638,
+   "null found": 0.03241719520789288,
+   "types5": 0.015047879616963064,
+   "pair gain": -0.011327831957989497
+  }
+ },
+ "verdict": "solved-readable",
+ "stopped at": "2 first look (substitution read back, with guards)",
+ "drivers": {
+  "found": 0.6599718111346018,
+  "null found": 0.017970401691331923,
+  "types5": 0.4714765100671141,
+  "pair gain": 0.19174793698424608
+ },
+ "confidence": "high",
+ "language": "italian",
+ "method": "several signs for some letters (homophonic), spaces kept",
+ "plain200": "de donari del mopile della detta compagnia olcuna porte vedendo che mole si stripiivano per li copitani e per le dette cogioni la fede di guella compagnia tra cittadini e contadini comincio molto a ma",
+ "first look": {
+  "verdict": "substitution with several signs for some letters (italian): the solver reads it back",
+  "stop": true,
+  "why": "the solver's text has 74% of words in the italian_1350s_chronicle word list; on shuffled signs it reaches 1%",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.761539487523858,
+    "raw MI": 0.916748532043286,
+    "shelf": {
+     "latin_1484_travel": 0.6750462080135756,
+     "italian_1350s_chronicle": 0.7907160960900264,
+     "german_1464_building": 0.9425366980966127,
+     "hebrew_1204_philosophy": 0.6207567099251259,
+     "finnish_1849_verse": 0.6223209394522936
+    },
+    "mark": 0.15518917748128147,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.00020802995631370917,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.00020802995631370917,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 64,
+    "solver words": 4000,
+    "languages": {
+     "latin_1484_travel": {
+      "words found": 0.02536997885835095,
+      "score per triple": -2.534831073121844,
+      "null words found": 0.025722339675828047,
+      "null score per triple": -3.705125287291229,
+      "first words solved": "se saneri sas recisa sasse setta sertasnia assana tarte resense sue rase si ntriciirene tar si satiteni a ter sa satte sasieni se cese si"
+     },
+     "italian_1350s_chronicle": {
+      "words found": 0.7417195207892883,
+      "score per triple": -1.9167637618218325,
+      "null words found": 0.014446793516560958,
+      "null score per triple": -3.760403537877256,
+      "first words solved": "de danari del mobile della detta compagnia alcuna parte vedendo cre male si stribuivano per li capitani e per le dette cagioni la fede di"
+     },
+     "german_1464_building": {
+      "words found": 0.1226215644820296,
+      "score per triple": -2.679384884151526,
+      "null words found": 0.03699788583509514,
+      "null score per triple": -3.5417423985207424,
+      "first words solved": "ge gereie ges resese gesse genne sersesnee essine seine regerge sie rese ne nnnesierere sei se sesenene e sei se genne seseere se dege ge"
+     },
+     "hebrew_1204_philosophy": {
+      "words found": 0.06906272022551092,
+      "score per triple": -2.696847991825645,
+      "null words found": 0.035236081747709654,
+      "null score per triple": -3.41308278028591,
+      "first words solved": "וה והוהות והו והשתוה והווה והווה ותושהיותה הוולוה שהורה והוהוות ואה והוה שת ווותשאתוהות שהו ות והשתוהות ה שהו וה והורה והיתהות יה ההוה ות"
+     },
+     "finnish_1849_verse": {
+      "words found": 0.08491895701198027,
+      "score per triple": -2.226413972744255,
+      "null words found": 0.03312191684284708,
+      "null score per triple": -3.3627044734038827,
+      "first words solved": "sa sanana san kasasa sanna sasta kaksannaa ankana santa hasansa koa kasa sa stnasaahana san na kasasana a san na sasta kanaana na sasa sa"
+     }
+    },
+    "best": "italian_1350s_chronicle",
+    "passes": true
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 64,
+    "signs covering 99%": 63,
+    "looks like": "a syllabary or an alphabet with extra signs (36-100)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.016159576789818806,
+    "times flat": 1.0342129145484036
+   },
+   "h2 (bits)": 4.6710573883941855,
+   "shelf h2": {
+    "latin_1484_travel": 3.3172975851597934,
+    "italian_1350s_chronicle": 3.0606966996383345,
+    "german_1464_building": 3.0129168392436902,
+    "hebrew_1204_philosophy": 3.4174480158552374,
+    "finnish_1849_verse": 3.197423689010885
+   },
+   "mean word length (signs)": 4.656827236508511,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.7531691416153565,
+    "italian_1350s_chronicle": 4.641253169141615,
+    "german_1464_building": 4.786671495834843,
+    "hebrew_1204_philosophy": 4.156465048895328,
+    "finnish_1849_verse": 6.60775081492213
+   }
+  }
+ },
+ "file": "t18.txt",
+ "explore pages": 24,
+ "explore words": 5522,
+ "check half": {
+  "found": 0.842948717948718,
+  "null found": 0.016025641025641024
+ },
+ "seconds": 64.6
+}

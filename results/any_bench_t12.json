@@ -1,0 +1,207 @@
+{
+ "steps": [
+  "first look said random, but words repeat: not called random"
+ ],
+ "basic": {
+  "words": 5954,
+  "different words": 4314,
+  "signs": 27,
+  "signs covering 99%": 27,
+  "ioc": 0.03884431872447318,
+  "ioc times flat": 1.0487966055607758,
+  "h1 (bits, gap counted)": 4.454374383590431,
+  "h2 (bits, gap counted)": 4.332167160193401,
+  "mean word length": 4.105139402082633,
+  "type share (first 3000 words)": 0.802
+ },
+ "page change": {
+  "pages": 23,
+  "best split JS (bits)": 0.0019450486465169559,
+  "split after page": 19,
+  "shuffle mean": 0.002019343182680859,
+  "shuffle sd": 0.0003803396667830043,
+  "z": -0.195337332540056
+ },
+ "gap_pred": 0.11560986019360497,
+ "anagram_ratio": 0.9594249942035706,
+ "numbers": {
+  "signs covering 99%": 27,
+  "monotone share": 0.5695716326674005,
+  "zero-sign start ratio": 1.0858848415963052,
+  "double share": 0.03321073128515794,
+  "in-word bigram info": 0.1418975144044623,
+  "hapax share": 0.827538247566064,
+  "first-sign skew": 0.01637488676992891
+ },
+ "number-like": false,
+ "order information (bits)": 0.09430642148015285,
+ "random mark": 0.1536499141031574,
+ "random second check (once-only share)": 0.827538247566064,
+ "substitution": {
+  "latin_1484_travel": {
+   "status": "no",
+   "found": 0.03492157443030482,
+   "null found": 0.027522935779816515,
+   "types5": 0.003663003663003663,
+   "pair gain": -0.0005751437859464867,
+   "catalogue found": 0.004439183190292986,
+   "catalogue types5": 0.0007326007326007326,
+   "catalogue pair gain": 0.0,
+   "function share": 0.01125
+  },
+  "italian_1350s_chronicle": {
+   "status": "no",
+   "found": 0.026635099141757917,
+   "null found": 0.026043208049718852,
+   "types5": 0.0,
+   "pair gain": 2.5006251562890796e-05
+  },
+  "german_1464_building": {
+   "status": "no",
+   "found": 0.06984314886060965,
+   "null found": 0.03965670316661734,
+   "types5": 0.0020242914979757085,
+   "pair gain": 0.0
+  },
+  "hebrew_1204_philosophy": {
+   "status": "no",
+   "found": 0.022491861497484462,
+   "null found": 0.01479727730097662,
+   "types5": 0.0,
+   "pair gain": 0.0
+  },
+  "finnish_1849_verse": {
+   "status": "no",
+   "found": 0.04794317845516425,
+   "null found": 0.050014797277300974,
+   "types5": 0.0035149384885764497,
+   "pair gain": 0.000625156289072268
+  }
+ },
+ "period": {
+  "best ratio": 1.0752567288384542,
+  "period": 11
+ },
+ "period ratios": {
+  "1": 1.0,
+  "2": 0.9999591824915556,
+  "3": 0.9984097242594948,
+  "4": 0.9997832150805932,
+  "5": 1.0002544483242262,
+  "6": 0.9983174103530029,
+  "7": 1.0003143771476255,
+  "8": 1.0000856031111705,
+  "9": 0.9990532158991586,
+  "10": 1.0000574511954097,
+  "11": 1.0752567288384542,
+  "12": 0.9988536855130864,
+  "13": 0.9984064391207509,
+  "14": 1.0007011366392347,
+  "15": 0.9977087455763062,
+  "16": 0.9989728262973608,
+  "17": 0.9983879253348907,
+  "18": 0.9976957928255219,
+  "19": 1.0000598813511286,
+  "20": 0.9997459190009949,
+  "21": 0.9963931752092401,
+  "22": 1.0737176165484363,
+  "23": 0.9972476424366576,
+  "24": 0.9991793255289265,
+  "25": 0.9997711140550075,
+  "26": 0.9976664716032838,
+  "27": 0.9984873645181426,
+  "28": 0.9992501112815176,
+  "29": 0.9991909857658237,
+  "30": 0.9974830915016418
+ },
+ "period (spaces counted)": {
+  "best ratio": 1.0015582655205642,
+  "period": 23
+ },
+ "columnar": {
+  "base bigram info": 0.10469799454313744,
+  "best": "rows 2",
+  "best gain": -0.03362669197451673
+ },
+ "frozen": {
+  "M1": 4.327833689228728,
+  "M2": 0.007824616970799836,
+  "M3": 0.14185111130208128,
+  "M4": 0.9457494873075545,
+  "M5": 0.11560986019360264,
+  "M6": -3.359086328518643e-05,
+  "M7": 0.030438428269956574,
+  "M8": 0.827538247566064,
+  "M9": NaN,
+  "M10": 0.0026872690628149155
+ },
+ "rigidity": 0.00667322179546181,
+ "line edges": {
+  "line-start excess (bits)": 0.00015234112853264661,
+  "line-end excess (bits)": -0.003763717010373124,
+  "line-start shuffle sd": 0.001616183495931195,
+  "line-end shuffle sd": 0.0017531822117781834
+ },
+ "verdict": "cannot-tell",
+ "stopped at": "4 structure (no decisive habit)",
+ "drivers": {
+  "signs covering 99%": 27,
+  "ioc times flat": 1.0487966055607758,
+  "gap_pred": 0.11560986019360497,
+  "M3": 0.14185111130208128,
+  "M10": 0.0026872690628149155
+ },
+ "confidence": "low",
+ "first look": {
+  "verdict": "random or near-random",
+  "stop": true,
+  "why": "neighbouring signs carry 0.094 bits of order, under the mark 0.154 (a quarter of the least ordered shelf language)",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 0.09430642148015285,
+    "raw MI": 0.1806559524898681,
+    "shelf": {
+     "latin_1484_travel": 0.6771229608045667,
+     "italian_1350s_chronicle": 0.7901527147433628,
+     "german_1464_building": 0.9339278238985292,
+     "hebrew_1204_philosophy": 0.6145996564126296,
+     "finnish_1849_verse": 0.6253532756684889
+    },
+    "mark": 0.1536499141031574,
+    "passes as random": true
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 27,
+    "signs covering 99%": 27,
+    "looks like": "an alphabet (about 20-35 signs)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.03884431872447318,
+    "times flat": 1.0487966055607758
+   },
+   "h2 (bits)": 4.327754027008227,
+   "shelf h2": {
+    "latin_1484_travel": 3.3154738373696464,
+    "italian_1350s_chronicle": 3.0637273719583606,
+    "german_1464_building": 3.0269377055030366,
+    "hebrew_1204_philosophy": 3.423961896871754,
+    "finnish_1849_verse": 3.1944185884782956
+   },
+   "mean word length (signs)": 4.105139402082633,
+   "shelf mean word length": {
+    "latin_1484_travel": 5.749916022841787,
+    "italian_1350s_chronicle": 4.642257306012764,
+    "german_1464_building": 4.807860262008734,
+    "hebrew_1204_philosophy": 4.154517971111858,
+    "finnish_1849_verse": 6.616392341283171
+   }
+  }
+ },
+ "file": "t12.txt",
+ "explore pages": 23,
+ "explore words": 5954,
+ "seconds": 14.4
+}

@@ -1,0 +1,696 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "plain_sub",
+   "lang": "latin_1484_travel",
+   "seed": 0,
+   "best": "latin_1484_travel",
+   "best found": 0.7676098735701384,
+   "best null": 0.004515352197471403,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.7676098735701384,
+     "null found": 0.004515352197471403,
+     "score": -1.9482371649349994,
+     "null score": -4.469613410509231,
+     "sample": "domo commorante interrogare me qui essem et unde venissem cui respondi si placet fratri illi scire quis sim et unde"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.07074051776038531,
+     "null found": 0.015954244431065624,
+     "score": -2.5953212237820757,
+     "null score": -3.9654867416881006,
+     "sample": "nono nonnononno onnonnonono no voo onnon on onno nononnon noo nonnonno no nnonon cnonno onno nnono voon non on onno"
+    },
+    "german_1464_building": {
+     "found": 0.0325105358217941,
+     "null found": 0.0,
+     "score": -3.439304450495963,
+     "null score": -4.513535753880724,
+     "sample": "domo gommorante interrokare me qui essem et unde wenissem gui respondi si plaget fratri illi sgire quis sim et unde"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.024683925346177003,
+     "null found": 0.019867549668874173,
+     "score": -3.5171319751378327,
+     "null score": -3.978982183925741,
+     "sample": "אערע לעררעחבשתו ישתוחחעפבחו רו זמי וההור ות משאו נושיההור למי חוהכעשאי הי כקבלות גחבתחי יקקי הליחו זמיה היר ות משאו"
+    },
+    "finnish_1849_verse": {
+     "found": 0.09632751354605659,
+     "null found": 0.02679108970499699,
+     "score": -2.266371092915186,
+     "null score": -3.38651243324666,
+     "sample": "sana nannananna annannanana na paa annan an ansa hanannan naa nansansa na snanan snanna anna nnana paan nan an ansa"
+    }
+   },
+   "seconds": 9.3
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "italian_1350s_chronicle",
+   "seed": 0,
+   "best": "italian_1350s_chronicle",
+   "best found": 0.8669527896995708,
+   "best null": 0.011802575107296138,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.13340486409155938,
+     "null found": 0.009656652360515022,
+     "score": -2.682077183141171,
+     "null score": -4.369163969778368,
+     "sample": "nondimeno il re cabalcaba bicitando le terre del regno ed essendo stato in avruxxi in puglia e in principato torno"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.8669527896995708,
+     "null found": 0.011802575107296138,
+     "score": -1.82529766653833,
+     "null score": -3.8403302780759296,
+     "sample": "nondimeno il re cavalcava vicitando le terre del regno ed essendo stato in abruzzi in puglia e in principato torno"
+    },
+    "german_1464_building": {
+     "found": 0.07618025751072961,
+     "null found": 0.011444921316165951,
+     "score": -3.7287600567091737,
+     "null score": -4.585003724426443,
+     "sample": "nondimano is ra vehesvehe hivitendo sa tarra das rafno ad allando lteto in ebruzzi in gufsie a in grinvigeto torno"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.09334763948497854,
+     "null found": 0.02145922746781116,
+     "score": -3.5183409046856466,
+     "null score": -3.9486715270076935,
+     "sample": "תותפיחרתו יש בר מהכהשמהכה כימינהתפו שר נרבבר פרש ברעתו רפ ראארתפו אנהנו ית הזבלטטי ית קלעשיה ר ית קביתמיקהנו נובתו"
+    },
+    "finnish_1849_verse": {
+     "found": 0.12017167381974249,
+     "null found": 0.032188841201716736,
+     "score": -2.185783353604382,
+     "null score": -3.416563252632483,
+     "sample": "nansanana an na sahansaha hasasansa na sanna san nasna as assansa ssasa an asnassa an sasnaa a an snansasasa sanna"
+    }
+   },
+   "seconds": 8.2
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "german_1464_building",
+   "seed": 0,
+   "best": "german_1464_building",
+   "best found": 0.9290393013100436,
+   "best null": 0.01883187772925764,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.03138646288209607,
+     "null found": 0.014465065502183407,
+     "score": -3.2235556276554633,
+     "null score": -4.389295823420028,
+     "sample": "unc hu veigennakgten venn es hvue gome den nakgt skgrekgt so sorren cie ambeittem feiem abent gaben unc pon cem"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.027838427947598252,
+     "null found": 0.026200873362445413,
+     "score": -2.853567524314288,
+     "null score": -3.853906659731775,
+     "sample": "lea al arrareellaare aree ri aalr aler ere ellaa ilaerlaa il ileere arr leerraare arrre lerea alere lea ale are"
+    },
+    "german_1464_building": {
+     "found": 0.9290393013100436,
+     "null found": 0.01883187772925764,
+     "score": -1.6763082094424617,
+     "null score": -4.530481064123573,
+     "sample": "und zu weihennachten wenn es zwue hore gen nacht schlecht so sollen die arbeitter feier abent haben und von der"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.18422489082969432,
+     "null found": 0.03902838427947598,
+     "score": -3.196864452982831,
+     "null score": -3.847412136566429,
+     "sample": "יתא פי נולעותתמדעהות נותת וש פניו עברו קות תמדעה שדעטודעה שב שבטטות אלו מרגולההור זולור מגותה עמגות יתא כבת אור"
+    },
+    "finnish_1849_verse": {
+     "found": 0.1421943231441048,
+     "null found": 0.06195414847161572,
+     "score": -2.3703537907338976,
+     "null score": -3.29978519804071,
+     "sample": "ank na kainannainaan kann as nkaa nana san naina sinsaina sa sassan kia ansaiaaan iaian asana nasan ank san kan"
+    }
+   },
+   "seconds": 8.7
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "hebrew_1204_philosophy",
+   "seed": 0,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.7276867030965392,
+   "best null": 0.030965391621129327,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.0525197328476017,
+     "null found": 0.02671523982999393,
+     "score": -3.0559671588480746,
+     "null score": -3.6683358314339176,
+     "sample": "eae etite sea stsia esta eiat sstat tesa eet estsia aetaatt eia etta asutiea stsat eeis aeteiat estitiat aasesat eeiatiat"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.06800242865816636,
+     "null found": 0.022161505768063146,
+     "score": -3.2903147019816386,
+     "null score": -3.733099108436624,
+     "sample": "aia atala lga lllia alli giia llall tali agl glllia iaalita aia aati llaliaa lllia aail latalia alaitiia illglia aaiitiia"
+    },
+    "german_1464_building": {
+     "found": 0.06709168184578021,
+     "null found": 0.041287188828172436,
+     "score": -2.936706830223369,
+     "null score": -3.480259526703746,
+     "sample": "see snnne iet inent eine enet einin neee sen einent esnient ens snne ieinnst enien sene isnsien sinnnnen eiieien senennen"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.7276867030965392,
+     "null found": 0.030965391621129327,
+     "score": -2.142416392931008,
+     "null score": -3.8741507630560106,
+     "sample": "הוא הנקרא חכם חרשים אמרו כיון שמדבר נעשו הכל כחרשים והתבונן איך התנו בספריהם שלמות האיש בהנהגות המדיניות ובחכמות העיוניות"
+    },
+    "finnish_1849_verse": {
+     "found": 0.11900425015179114,
+     "null found": 0.05312689738919247,
+     "score": -2.8391768905751533,
+     "null score": -3.248009509161067,
+     "sample": "aai atati sin stsan ista iaan sssat tisa ais istsan aanaatn iaa anta asitaan sssan aias aataian assataan aasisan aiaataan"
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "kind": "plain_sub",
+   "lang": "finnish_1849_verse",
+   "seed": 0,
+   "best": "finnish_1849_verse",
+   "best found": 0.7187255158004701,
+   "best null": 0.008618438234525986,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.017498041264037607,
+     "null found": 0.0,
+     "score": -3.1047508074509262,
+     "null score": -4.358683333912625,
+     "sample": "lape paasra lantimerta alta culmas culcimerta cardoepa voca vocinis colmi corcia tulerta voca corcis cuonumalli colmi luotoa conore voca luo"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.011230086184382345,
+     "null found": 0.0,
+     "score": -3.1999514489069507,
+     "null score": -4.426766361368234,
+     "sample": "sado daalna savteconta asta guscal gusgeconta ganmioda piga pigevel gisce gingea tusonta piga gingel guivucasse gisce suitia givino piga sui"
+    },
+    "german_1464_building": {
+     "found": 0.008096108644554715,
+     "null found": 0.0,
+     "score": -3.5629863642529953,
+     "null score": -4.35013290577216,
+     "sample": "redi deenle rewtamilte erte gurmen gurgamilte gelboide hoge hogawan gorma golgae turilte hoge golgan guowumerra gorma ruotoe gowoli hoge ruo"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.013841734134238705,
+     "null found": 0.010185427004439801,
+     "score": -3.4758466459085318,
+     "null score": -3.907593542061954,
+     "sample": "נוכה כוותמו נולריעהמרו ונרו אבנעות אבנאיעהמרו אומקשהכו חשאו חשאילית אשנעי אשמאיו רבנהמרו חשאו אשמאית אבשלבעונני אשנעי נבשרשו אשלשמה חשאו נבש"
+    },
+    "finnish_1849_verse": {
+     "found": 0.7187255158004701,
+     "null found": 0.008618438234525986,
+     "score": -1.9183684682753985,
+     "null score": -4.164590835978977,
+     "sample": "lapi paansa lahtemista alta kulman kulkemista kasvoipa joka jokehen kolme koskea tulista joka kosken kuohumalle kolme luotoa kohosi joka luo"
+    }
+   },
+   "seconds": 8.5
+  },
+  {
+   "kind": "markov",
+   "lang": "latin_1484_travel",
+   "seed": 0,
+   "best": "latin_1484_travel",
+   "best found": 0.35081967213114756,
+   "best null": 0.009836065573770493,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.35081967213114756,
+     "null found": 0.009836065573770493,
+     "score": -1.9445195357530727,
+     "null score": -4.449100581592803,
+     "sample": "gare pere quam sanctores usque autem sum furentaliquias irruper curansibus vesper inqui in mox eos meum me eam diescendam ea"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.013710879284649776,
+     "null found": 0.0011922503725782414,
+     "score": -2.791389568263881,
+     "null score": -3.989327482369768,
+     "sample": "anon anon inno iniaononi niinn nnono ino anoniononinnni noonano anoniinoni oniano niinn ni ono nni onno on nno onnianiono nn"
+    },
+    "german_1464_building": {
+     "found": 0.05216095380029806,
+     "null found": 0.00029806259314456036,
+     "score": -3.478131062773473,
+     "null score": -4.520487420571983,
+     "sample": "fure pere haug sunwtores ashae uateg sag karentulihaius irraper warunsibas desper inhai in goy eos geag ge eug mieswenmug eu"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.038748137108792845,
+     "null found": 0.022652757078986587,
+     "score": -3.51657045210629,
+     "null score": -3.976824572120604,
+     "sample": "דשמי כימי חלשא השבעתרמיה להחלי שלתיא הלא זלמיבתשנוחלושה וממלכימ עלמשבהוטלה סיהכימ ובחלו וב ארצ ירה אילא אי ישא קויהעיבקשא יש"
+    },
+    "finnish_1849_verse": {
+     "found": 0.10342771982116244,
+     "null found": 0.030700447093889718,
+     "score": -2.272859626343396,
+     "null score": -3.415031613678372,
+     "sample": "nana sana paan nansnanan anpaa aanan nan sanannanapaaan annasan sanannahan hansan anpaa an nan aan naan na aan saansansan aa"
+    }
+   },
+   "seconds": 10.0
+  },
+  {
+   "kind": "markov",
+   "lang": "italian_1350s_chronicle",
+   "seed": 0,
+   "best": "italian_1350s_chronicle",
+   "best found": 0.418848167539267,
+   "best null": 0.004537521815008726,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.1012216404886562,
+     "null found": 0.013263525305410123,
+     "score": -2.6650860316653753,
+     "null score": -4.373745592630839,
+     "sample": "cittadini conta e mone fece molti di l asser lui sentro gran portamentucca e furonte e galesi cose che morto"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.418848167539267,
+     "null found": 0.004537521815008726,
+     "score": -1.8302924170729593,
+     "null score": -4.465551793051213,
+     "sample": "cittadini conta e mone fece molti di l asser lui sentro gran portamentucca e furonte e galesi cose che morto"
+    },
+    "german_1464_building": {
+     "found": 0.034904013961605584,
+     "null found": 0.0,
+     "score": -3.7282518020176085,
+     "null score": -4.591796822036025,
+     "sample": "hattudana hontu e mone wehe molta da l usser lia sentro grun portumentihhu e wironte e gulesa hose hke morto"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.062478184991274,
+     "null found": 0.02757417102966841,
+     "score": -3.5605378376540964,
+     "null score": -3.9783363565890255,
+     "sample": "מוככלאויו מתיכל ר עתיר זרמר עתבכו או ב לההרש בקו הריכשת חשלי פתשכלעריכקממל ר זקשתיכר ר חלברהו מתהר מדר עתשכת"
+    },
+    "finnish_1849_verse": {
+     "found": 0.13507853403141362,
+     "null found": 0.03630017452006981,
+     "score": -2.179663695600842,
+     "null score": -3.4210819722342496,
+     "sample": "kassasana kansa a kana saka kansa sa n assan naa sansna snan sansakansakka a sanansa a sanasa kasa koa kansa"
+    }
+   },
+   "seconds": 8.8
+  },
+  {
+   "kind": "markov",
+   "lang": "german_1464_building",
+   "seed": 0,
+   "best": "german_1464_building",
+   "best found": 0.6435862068965518,
+   "best null": 0.019310344827586208,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.072,
+     "null found": 0.012413793103448275,
+     "score": -3.272826908226579,
+     "null score": -4.437277436701207,
+     "sample": "seam stit cim per omp pawjem dit cib atec deamter aepombomter xest pirgea hveaster tdors fum vunn atec kirem nimberawdem"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.006344827586206896,
+     "null found": 0.03089655172413793,
+     "score": -2.833025675925357,
+     "null score": -3.8572165271163255,
+     "sample": "inni iana ini ani nia ancini ina ina nani inniani nnanianiani ania aniann ianniani ainii ini anii nani inini inianincini"
+    },
+    "german_1464_building": {
+     "found": 0.6435862068965518,
+     "null found": 0.019310344827586208,
+     "score": -1.6964429868899435,
+     "null score": -4.511748290719987,
+     "sample": "sein stat man der und dicken hat mag item heinter iedungunter best darpei zweister thurs von woll item jaren langerichen"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.13324137931034483,
+     "null found": 0.038620689655172416,
+     "score": -3.298134159950868,
+     "null score": -3.8771518881498257,
+     "sample": "יונת ירמר שמת הוא עתה הנצגות במר שמח נרוש בונתרוא נוהעתחעתרוא דויר המאכונ פסונירוא רבעאי זקת סקלל נרוש ןמאות למתחואנצבות"
+    },
+    "finnish_1849_verse": {
+     "found": 0.12331034482758621,
+     "null found": 0.05986206896551724,
+     "score": -2.381367828227511,
+     "null score": -3.309666665508452,
+     "sample": "saan siai nan kan ink kaanan nai nas aian naanian aakinsinian sasi kanaaa skaasian inins van kass aian vanan sansanaanan"
+    }
+   },
+   "seconds": 9.3
+  },
+  {
+   "kind": "markov",
+   "lang": "hebrew_1204_philosophy",
+   "seed": 0,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.6232488822652757,
+   "best null": 0.038152011922503726,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.05067064083457526,
+     "null found": 0.03934426229508197,
+     "score": -3.1723998899747,
+     "null score": -3.6592848561757148,
+     "sample": "e tt seae ssae atitas asetsts sas stet aiaate isa as isi aiiis asaae asnaet ses tsiaae iatase ese iaiteiae"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.05156482861400894,
+     "null found": 0.029508196721311476,
+     "score": -3.3358537674265056,
+     "null score": -3.7317081208818634,
+     "sample": "a il aala iala tllili liaiiii ala iial tillia ial la ial tllii tataa lilaaa iaa iallta ilitia aaa lllialaa"
+    },
+    "german_1464_building": {
+     "found": 0.10551415797317437,
+     "null found": 0.03785394932935916,
+     "score": -2.9145096229833056,
+     "null score": -3.5284776618405114,
+     "sample": "e nn eent sene nninns nsensns ene snen ninnnt ien ne iei niiis nenne nsinee see neinne innnse eee inineine"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.6232488822652757,
+     "null found": 0.038152011922503726,
+     "score": -2.0601074040703007,
+     "null score": -3.8643338599098818,
+     "sample": "ו ית כולם האלו נתחילה להויהיה אלא היות נבדלים בכל לא בכח נחשבה נכנסו להפסוק הוא יאמרנו בדינהו ואו מדמיוחסו"
+    },
+    "finnish_1849_verse": {
+     "found": 0.1165424739195231,
+     "null found": 0.05961251862891207,
+     "score": -2.8407336368756284,
+     "null score": -3.2638415615118093,
+     "sample": "a in aasa aisa snaisa saaiaia isi aian sansia aas si aaa sasaa sasna saanan aai iiansa anisaa aia anaiaana"
+    }
+   },
+   "seconds": 9.7
+  },
+  {
+   "kind": "markov",
+   "lang": "finnish_1849_verse",
+   "seed": 0,
+   "best": "finnish_1849_verse",
+   "best found": 0.26706932773109243,
+   "best null": 0.009453781512605041,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.02809873949579832,
+     "null found": 0.0,
+     "score": -3.1345613531491376,
+     "null score": -4.3516255190999855,
+     "sample": "lievas toerta pabavacre nhva pabta vit docastoeme tulecisit culu tappa nubsus raata namise nhlce tule rauunuda carvoerta ospe lauruere suobe"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.013918067226890757,
+     "null found": 0.0002626050420168067,
+     "score": -3.2525598887409997,
+     "null score": -4.425787916836834,
+     "sample": "soavin deardi gilivitra mhvi gildi vod petindeaca dusatonod tusu diggi mulnun riidi micona mhsta dusa riuumupi tirveardi enga siuruara nuela"
+    },
+    "german_1464_building": {
+     "found": 0.017331932773109245,
+     "null found": 0.0,
+     "score": -3.581446111606025,
+     "null score": -4.343242531031887,
+     "sample": "raiben toilte desebegli wybe deste bat hogentoimi turiganat guru tedde wusnun leete wemani wyrgi turi leuuwuhe gelboilte ondi reuluili nuosi"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.02022058823529412,
+     "null found": 0.01207983193277311,
+     "score": -3.505798128612661,
+     "null score": -3.9102999722391734,
+     "sample": "רביעות הלישהו כונועואשי דפעו כונהו עבה גלאותהליחי המריאבתבה אמרמ הוככו דמנתמת שווהו דוחבתי דפראי המרי שוממדמגו אושעלישהו לתכי רומשמישי תמלני"
+    },
+    "finnish_1849_verse": {
+     "found": 0.26706932773109243,
+     "null found": 0.009453781512605041,
+     "score": -1.9443594969466467,
+     "null score": -4.150770935757105,
+     "sample": "leivan toista paravaksi hyva parta vet jokantoimi tulikenet kulu tappa hurnun saata hameni hylki tuli sauuhuja kasvoista onpi lausuisi nuori"
+    }
+   },
+   "seconds": 7.8
+  },
+  {
+   "kind": "salad",
+   "lang": "latin_1484_travel",
+   "seed": 0,
+   "best": "latin_1484_travel",
+   "best found": 0.7690454682324601,
+   "best null": 0.007527853056308341,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.7690454682324601,
+     "null found": 0.007527853056308341,
+     "score": -1.9490847889539789,
+     "null score": -4.471350872359707,
+     "sample": "decurrit vulgariter crescimus cum quod villa pluere est crudelitatem devotione amoenum patris mercatorum declinare illam responsione sanctorum multitudinem prandium praedicatores"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.0698584763625414,
+     "null found": 0.002408912978018669,
+     "score": -2.5921313554113325,
+     "null score": -4.013261391067282,
+     "sample": "nononnon nonnononon nnonnonon non voon nonno nnoono onn nnononononon nononoono onoonon nonnon nonnononon nonnonono onnon nonnonnoono nonnnonon nonnonononon nnonnoon nnoononononon"
+    },
+    "german_1464_building": {
+     "found": 0.023788015657934355,
+     "null found": 0.0,
+     "score": -3.530314642610949,
+     "null score": -4.5191336369557,
+     "sample": "dimullet wugkaletil mlinmesun mus quod wegga pguili int mludigetatis diwoteori asoirus patlen silmatolus dimgerali eggas linporneori narmtolus sugtetuderis plardeus plaidematolin"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.011442336645588679,
+     "null found": 0.021077988557663355,
+     "score": -3.515960866224959,
+     "null score": -3.9825464802332564,
+     "sample": "קוחמששיא פמצעבשיאוש חשוהחירמה חמר גמלק פיצצב נצמושו והא חשמקוציאבאור קופלאילתו ברלותמר נבאשיה רושחבאלשמר קוחציתבשו יצצבר שוהנלתהילתו הבתחאלשמר רמצאיאמקיתור נשבתקימר נשבוקיחבאלשוה"
+    },
+    "finnish_1849_verse": {
+     "found": 0.0984643179765131,
+     "null found": 0.02649804275820536,
+     "score": -2.263503909795314,
+     "null score": -3.390988374585367,
+     "sample": "sanannan hannananan nnannanan nan paas hanna snaana ann nnasanananan sahanaana anaanan sannan nannananan sannanana annan nansannaana nannnanan nannanasanan snansaan snaasanananan"
+    }
+   },
+   "seconds": 9.7
+  },
+  {
+   "kind": "salad",
+   "lang": "italian_1350s_chronicle",
+   "seed": 0,
+   "best": "italian_1350s_chronicle",
+   "best found": 0.8662123385939742,
+   "best null": 0.020444763271162122,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.13558106169296988,
+     "null found": 0.007890961262553802,
+     "score": -2.6848649999297165,
+     "null score": -4.390710631584495,
+     "sample": "tanto paese reame reina parti che con la ambixione assettati avendo signoria moglie intendimento re tutto d di procedeva e"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.8662123385939742,
+     "null found": 0.020444763271162122,
+     "score": -1.825834315372971,
+     "null score": -3.8247797888304813,
+     "sample": "tanto paese reame reina parti che con la ambizione assettati avendo signoria moglie intendimento re tutto d di procedeva e"
+    },
+    "german_1464_building": {
+     "found": 0.08142037302725968,
+     "null found": 0.010043041606886656,
+     "score": -3.69495641781551,
+     "null score": -4.569000763635531,
+     "sample": "tanto paese reawe reina parti lze lon ma awgicione assettati abendo sifnoria wofmie intendiwento re tutto d di proledeba e"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.04842180774748924,
+     "null found": 0.023672883787661407,
+     "score": -3.555036875516505,
+     "null score": -3.9486120451768545,
+     "sample": "נהתנו שהרכר ארהמר אריתה שהאני לפר לות בה המסיחיותר הככרננהני הגרתקו כיעתואיה מועביר יתנרתקימרתנו אר נדננו ק קי שאולרקרגה ר"
+    },
+    "finnish_1849_verse": {
+     "found": 0.11979913916786226,
+     "null found": 0.027977044476327116,
+     "score": -2.1844477062510266,
+     "null score": -3.4223195643959934,
+     "sample": "sansa saasa naana naana sansa saa san na ansasaana assassasa ahansa sasnanaa nasnaa ansansanansa na sassa s sa snasasaha a"
+    }
+   },
+   "seconds": 8.0
+  },
+  {
+   "kind": "salad",
+   "lang": "german_1464_building",
+   "seed": 0,
+   "best": "german_1464_building",
+   "best found": 0.9273819273819274,
+   "best null": 0.018837018837018837,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.02648102648102648,
+     "null found": 0.01638001638001638,
+     "score": -3.1749055450913373,
+     "null score": -4.420714289121425,
+     "sample": "vie ine man dleikgen unc vede unc ger ferpietten zviskgen soll er lassen deben mit zu ier man skgirm delt"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.057057057057057055,
+     "null found": 0.028392028392028392,
+     "score": -2.8207547696249473,
+     "null score": -3.8594336143331813,
+     "sample": "all lel ale aelllale vea alal vea ali aligllaale aalilale ilee li eliile alale ala av lli ale ilalia alea"
+    },
+    "german_1464_building": {
+     "found": 0.9273819273819274,
+     "null found": 0.018837018837018837,
+     "score": -1.679304488246714,
+     "null score": -4.521512395331602,
+     "sample": "wie ine man gleichen und wege und her verpietten zwischen soll er lassen geben mit zu ier man schirm gelt"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.13076713076713076,
+     "null found": 0.042042042042042045,
+     "score": -3.2259743195766384,
+     "null score": -3.8633104120586093,
+     "sample": "כנו נתו במת חלונצרות עתה כוחו עתה רוא זואגנוייות סכנשצרות שפלל וא למששות חוקות בני סע נוא במת שצרנאב חולי"
+    },
+    "finnish_1849_verse": {
+     "found": 0.14059514059514058,
+     "null found": 0.06115206115206115,
+     "score": -2.3701294646136843,
+     "null score": -3.3361160516010635,
+     "sample": "kia ina nan tsaiinan ank kata ank nan sansiaaaan tkisinan sass an sassan tasan nia ta ian nan sininn tasa"
+    }
+   },
+   "seconds": 8.6
+  },
+  {
+   "kind": "salad",
+   "lang": "hebrew_1204_philosophy",
+   "seed": 0,
+   "best": "hebrew_1204_philosophy",
+   "best found": 0.7280169799878714,
+   "best null": 0.03305033353547605,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.050939963614311703,
+     "null found": 0.03547604608853851,
+     "score": -3.1378950332302975,
+     "null score": -3.668005140198605,
+     "sample": "aasata sn nessi ta nns ne se tartie ass snt te ta tesa ese ttette nnsna taeiiie inte te aatntuet"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.015463917525773196,
+     "null found": 0.026379624014554275,
+     "score": -3.343622836956185,
+     "null score": -3.7101875508759266,
+     "sample": "iinali al naiil la ali aa na latnia ani ial la la laii ana ldalla nliai laailia ilda la iilllaal"
+    },
+    "german_1464_building": {
+     "found": 0.06306852637962401,
+     "null found": 0.03850818677986659,
+     "score": -2.9772498833018517,
+     "null score": -3.490003039907231,
+     "sample": "ttsert er ietei re ert et st rerret est ter re re nett est rierne irtet reeeiee erie re ttnrrien"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.7280169799878714,
+     "null found": 0.03305033353547605,
+     "score": -2.142364514336138,
+     "null score": -3.886259431537892,
+     "sample": "ההשאלה עד מורכב לא גדר גם שם לקטנים אשר רגל לו לא תורה ושם לזולתו מדרגה לאויביו יחזו לו ההתחלפות"
+    },
+    "finnish_1849_verse": {
+     "found": 0.057913887204366285,
+     "null found": 0.053365676167374164,
+     "score": -2.856251381891021,
+     "null score": -3.2580237671263483,
+     "sample": "aasasa ia iasas sa ias in sn siinan ass sis sa sa nasa asn ssasna iasia saaasaa aisa sa aanisian"
+    }
+   },
+   "seconds": 9.4
+  },
+  {
+   "kind": "salad",
+   "lang": "finnish_1849_verse",
+   "seed": 0,
+   "best": "finnish_1849_verse",
+   "best found": 0.7187581528828594,
+   "best null": 0.004696060527002348,
+   "all": {
+    "latin_1484_travel": {
+     "found": 0.014088181581007045,
+     "null found": 0.0,
+     "score": -3.148204604976356,
+     "null score": -4.358405690884617,
+     "sample": "ustudinti oe nesui anparis atte peone tiirri doetne taento twttai mutiene nwdistocei virerri eti asma urihirro dirdocorri dirmois manmos mues"
+    },
+    "italian_1350s_chronicle": {
+     "found": 0.006000521784503,
+     "null found": 0.00026089225150013044,
+     "score": -3.2028722394892517,
+     "null score": -4.430476030818698,
+     "sample": "untumasta oe senua isliran itte leose taarra moetse tiesto tfttia cutaese sfmantovea parerra eta inci uradarro marmovorra marcoan ciscon cuen"
+    },
+    "german_1464_building": {
+     "found": 0.008087659796504044,
+     "null found": 0.0,
+     "score": -3.5611815943013925,
+     "null score": -4.350542642791903,
+     "sample": "untubelte ai linue olmoren otti miali teerre baitli toilta tyttoe guteili lybentawie herirre ite ongo urederra berbawarre bergaen golgan guin"
+    },
+    "hebrew_1204_philosophy": {
+     "found": 0.01147925906600574,
+     "null found": 0.010435690060005217,
+     "score": -3.4859656411061306,
+     "null score": -3.903686079191445,
+     "sample": "עתרעאומרו חי מיתעו שמבשנות שררי ביחמי רווננו אחירמי רשימרח רקררשו הערוימי מקאותרחליו גוניננו ירו שתהש ענוכוננח אונאחלחננו אונהחות השמהחת העית"
+    },
+    "finnish_1849_verse": {
+     "found": 0.7187581528828594,
+     "null found": 0.004696060527002348,
+     "score": -1.9184699893489214,
+     "null score": -4.167867643165509,
+     "sample": "untuvasta ei sinua osmolan otti miesi taalla veitsi toiste tyttoa kutaisi syvantehia jalilla ita onko ulapalle valvehella valkean kosken kuin"
+    }
+   },
+   "seconds": 7.4
+  }
+ ],
+ "seconds": 133.6
+}

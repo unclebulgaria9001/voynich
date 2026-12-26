@@ -1,0 +1,147 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "homophonic",
+   "lang": "italian_1350s_chronicle",
+   "verdict": "solved-readable",
+   "language": "italian",
+   "method": "simple substitution, spaces kept",
+   "confidence": "high",
+   "stopped at": "2 first look (substitution read back, with guards)",
+   "drivers": {
+    "found": 0.7819368131868132,
+    "null found": 0.009958791208791208,
+    "types5": 0.5689655172413793,
+    "pair gain": 0.2139034758689672
+   },
+   "plain200": "a coloro che avranno piu alto ingegno materia di ristrignere su brevita e con pi",
+   "seconds": 14.0
+  },
+  {
+   "kind": "homophonic",
+   "lang": "german_1464_building",
+   "verdict": "language-under-cipher-identified-not-solved",
+   "language": "german",
+   "method": "several signs per letter or code signs for words (homophonic or nomenclator)",
+   "confidence": "low",
+   "stopped at": "3 cipher checks (several signs per letter)",
+   "drivers": {
+    "signs covering 99%": 45,
+    "found": 0.631243063263041,
+    "null found": 0.07380688124306327,
+    "types5": 0.2859560067681895
+   },
+   "plain200": "dier pfunt ant anne weeren zu geben ete dapei es neer anse besteet auer sen der ",
+   "seconds": 91.4
+  },
+  {
+   "kind": "nomenclator",
+   "lang": "italian_1350s_chronicle",
+   "verdict": "language-under-cipher-identified-not-solved",
+   "language": "italian",
+   "method": "several signs per letter or code signs for words (homophonic or nomenclator)",
+   "confidence": "low",
+   "stopped at": "3 cipher checks (several signs per letter)",
+   "drivers": {
+    "signs covering 99%": 52,
+    "found": 0.5276338514680483,
+    "null found": 0.0069084628670120895,
+    "types5": 0.3411764705882353
+   },
+   "plain200": "e coloro e avranno e arlto ingegno materia e ristrignerre sru brevita e e e pria",
+   "seconds": 57.9
+  },
+  {
+   "kind": "nomenclator",
+   "lang": "german_1464_building",
+   "verdict": "cannot-tell",
+   "language": null,
+   "method": null,
+   "confidence": "low",
+   "stopped at": "4 structure (no decisive habit)",
+   "drivers": {
+    "signs covering 99%": 60,
+    "ioc times flat": 3.6034459887809938,
+    "gap_pred": 0.8167818589554832,
+    "M3": 0.6466342755826823,
+    "M10": 0.002929875120076808
+   },
+   "plain200": "",
+   "seconds": 55.6
+  },
+  {
+   "kind": "verbose",
+   "lang": "italian_1350s_chronicle",
+   "verdict": "cannot-tell",
+   "language": null,
+   "method": null,
+   "confidence": "low",
+   "stopped at": "4 structure (no decisive habit)",
+   "drivers": {
+    "signs covering 99%": 13,
+    "ioc times flat": 1.9689814051656858,
+    "gap_pred": 0.36667529736744076,
+    "M3": 0.07034457973732806,
+    "M10": -0.0009606147934678178
+   },
+   "plain200": "",
+   "seconds": 5.6
+  },
+  {
+   "kind": "verbose",
+   "lang": "german_1464_building",
+   "verdict": "cannot-tell",
+   "language": null,
+   "method": null,
+   "confidence": "low",
+   "stopped at": "4 structure (no decisive habit)",
+   "drivers": {
+    "signs covering 99%": 13,
+    "ioc times flat": 2.344792139844977,
+    "gap_pred": 0.4343960612984068,
+    "M3": 0.03567620964612246,
+    "M10": 0.0074447646493755945
+   },
+   "plain200": "",
+   "seconds": 5.7
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "italian_1350s_chronicle",
+   "verdict": "cannot-tell",
+   "language": null,
+   "method": null,
+   "confidence": "low",
+   "stopped at": "4 structure (no decisive habit)",
+   "drivers": {
+    "signs covering 99%": 13,
+    "ioc times flat": 1.9689814051656858,
+    "gap_pred": 0.004037878470043554,
+    "M3": 0.6177191409449078,
+    "M10": -0.002614044079958966
+   },
+   "plain200": "",
+   "seconds": 8.4
+  },
+  {
+   "kind": "verbose_rs",
+   "lang": "german_1464_building",
+   "verdict": "cannot-tell",
+   "language": null,
+   "method": null,
+   "confidence": "low",
+   "stopped at": "4 structure (no decisive habit)",
+   "drivers": {
+    "signs covering 99%": 13,
+    "ioc times flat": 2.344792139844977,
+    "gap_pred": 0.003419339956094669,
+    "M3": 1.0723577691985446,
+    "M10": -0.004059387333207987
+   },
+   "plain200": "",
+   "seconds": 9.1
+  }
+ ],
+ "seconds": 248.7
+}

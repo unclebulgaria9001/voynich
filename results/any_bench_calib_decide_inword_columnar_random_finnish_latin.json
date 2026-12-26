@@ -1,0 +1,91 @@
+{
+ "seed": 20261226,
+ "rows": [
+  {
+   "kind": "inword",
+   "lang": "finnish_1849_verse",
+   "verdict": "solved-readable",
+   "language": "finnish",
+   "method": "letters shuffled inside each word, then signs for letters",
+   "confidence": "medium",
+   "stopped at": "3 cipher checks (letters shuffled inside words, unscrambled)",
+   "drivers": {
+    "anagram ratio": 0.5997931747673216,
+    "sorted words found": 0.7086776859504132,
+    "null found": 0.12396694214876033
+   },
+   "plain200": "paivat aaaekltvv yksin syntyi vainamoinen eiilmsty aiijknoru aaeehkpst aaaajknst",
+   "seconds": 44.5
+  },
+  {
+   "kind": "inword",
+   "lang": "latin_1484_travel",
+   "verdict": "solved-readable",
+   "language": "latin",
+   "method": "letters shuffled inside each word, then signs for letters",
+   "confidence": "medium",
+   "stopped at": "3 cipher checks (letters shuffled inside words, unscrambled)",
+   "drivers": {
+    "anagram ratio": 0.6244910742248669,
+    "sorted words found": 0.7877906976744186,
+    "null found": 0.08546511627906976
+   },
+   "plain200": "mihi post gregem adilmosu ejus pergere tali enim hiilmu sui ceegiinnoort redditu",
+   "seconds": 38.5
+  },
+  {
+   "kind": "columnar",
+   "lang": "finnish_1849_verse",
+   "verdict": "solved-readable",
+   "language": "finnish",
+   "method": "letters of each line written in rows and read by columns (width 7), then signs for letters",
+   "confidence": "medium",
+   "stopped at": "3 cipher checks (columnar, solved)",
+   "drivers": {
+    "gap_pred": 0.014352682595457189,
+    "columnar gain": 0.49178434437204466,
+    "cover6": 0.43483333333333335,
+    "markov surrogate cover6": 0.17716666666666667,
+    "null cover6": 0.0
+   },
+   "plain200": "paivat valkea va t yksin syntyi vainamoinen i l me s t y i iki runo ja kape h es",
+   "seconds": 8.5
+  },
+  {
+   "kind": "columnar",
+   "lang": "latin_1484_travel",
+   "verdict": "solved-readable",
+   "language": "latin",
+   "method": "letters of each line written in rows and read by columns (width 7), then signs for letters",
+   "confidence": "medium",
+   "stopped at": "3 cipher checks (columnar, solved)",
+   "drivers": {
+    "gap_pred": 0.026789623607879398,
+    "columnar gain": 0.5212709357261849,
+    "cover6": 0.5011666666666666,
+    "markov surrogate cover6": 0.15683333333333332,
+    "null cover6": 0.0
+   },
+   "plain200": "mihi post gregem s o d alium ejus pergere tali enim humilis u ire cognitio ne re",
+   "seconds": 10.2
+  },
+  {
+   "kind": "random",
+   "lang": null,
+   "verdict": "random",
+   "language": null,
+   "method": null,
+   "confidence": "high",
+   "stopped at": "1 first look (random) + second checks",
+   "drivers": {
+    "order information (bits)": -0.0003783450869807581,
+    "mark": 0.1534312856866403,
+    "ioc times flat": 1.0002414985867598,
+    "once-only share": 0.9673220714483522
+   },
+   "plain200": "",
+   "seconds": 0.1
+  }
+ ],
+ "seconds": 103.0
+}
