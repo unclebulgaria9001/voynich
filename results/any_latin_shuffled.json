@@ -1,0 +1,61 @@
+{
+ "name": "latin_shuffled",
+ "words": 9437,
+ "different words": 8070,
+ "lines": 659,
+ "pages": 22,
+ "marks": {
+  "RANDOM_SHARE": 0.25,
+  "READ_MARK": 0.5,
+  "NULL_MARGIN": 0.3,
+  "MIN_LEN": 3
+ },
+ "checks": [
+  {
+   "check": "1 random",
+   "order information (bits)": 0.00025216443718534265,
+   "raw MI": 0.04405389637404866,
+   "shelf": {
+    "latin_1484_travel": 0.6633934375154252,
+    "italian_1350s_chronicle": 0.8021498287452994,
+    "german_1464_building": 0.9572801473061391,
+    "hebrew_1204_philosophy": 0.5927600144584906,
+    "finnish_1849_verse": 0.6354666773401103
+   },
+   "mark": 0.14819000361462265,
+   "passes as random": true
+  }
+ ],
+ "verdict": "random or near-random",
+ "stop": true,
+ "why": "neighbouring signs carry 0.000 bits of order, under the mark 0.148 (a quarter of the least ordered shelf language)",
+ "pointers": {
+  "sign count": {
+   "signs in all": 26,
+   "signs covering 99%": 20,
+   "looks like": "an alphabet (about 20-35 signs)"
+  },
+  "coincidence": {
+   "index of coincidence": 0.07207193541417685,
+   "times flat": 1.873870320768598
+  },
+  "h2 (bits)": 3.9871792276796523,
+  "shelf h2": {
+   "latin_1484_travel": 3.29910073185989,
+   "italian_1350s_chronicle": 3.0659518885389057,
+   "german_1464_building": 2.9940700045726665,
+   "hebrew_1204_philosophy": 3.4569855189108987,
+   "finnish_1849_verse": 3.1879281661120915
+  },
+  "mean word length (signs)": 5.807671929638657,
+  "shelf mean word length": {
+   "latin_1484_travel": 5.61682738158313,
+   "italian_1350s_chronicle": 4.711772809155452,
+   "german_1464_building": 4.800254318109569,
+   "hebrew_1204_philosophy": 4.16732012292042,
+   "finnish_1849_verse": 6.594680512874854
+  }
+ },
+ "seconds": 1.1,
+ "source": "data/any/smoke/latin_shuffled.txt"
+}

@@ -1,0 +1,197 @@
+{
+ "name": "voynich_explore",
+ "words": 14502,
+ "different words": 3918,
+ "lines": 1669,
+ "pages": 84,
+ "marks": {
+  "RANDOM_SHARE": 0.25,
+  "READ_MARK": 0.5,
+  "NULL_MARGIN": 0.3,
+  "MIN_LEN": 3
+ },
+ "checks": [
+  {
+   "check": "1 random",
+   "order information (bits)": 1.5710214373027827,
+   "raw MI": 1.6403100865165756,
+   "shelf": {
+    "latin_1484_travel": 0.6645484572975517,
+    "italian_1350s_chronicle": 0.8032851236186893,
+    "german_1464_building": 0.9523775214733042,
+    "hebrew_1204_philosophy": 0.5750840799225237,
+    "finnish_1849_verse": 0.6422191129746911
+   },
+   "mark": 0.14377101998063094,
+   "passes as random": false
+  },
+  {
+   "check": "2 plain language",
+   "words found": {
+    "latin_1484_travel": 0.008147414909007843,
+    "italian_1350s_chronicle": 0.018198431432269853,
+    "german_1464_building": 0.02139648214421686,
+    "hebrew_1204_philosophy": 0.0,
+    "finnish_1849_verse": 0.0057869489073326735
+   },
+   "mark": 0.5
+  },
+  {
+   "check": "3 simple substitution",
+   "signs": 49,
+   "solver words": 4000,
+   "languages": {
+    "latin_1484_travel": {
+     "words found": 0.061218424962852895,
+     "score per triple": -2.4647164044361283,
+     "null words found": 0.030906389301634474,
+     "null score per triple": -3.7054991251745872,
+     "first words solved": "sates erat at aranni tet tete rtas e ret tetre sete rat et e rant tranni tat asa rat rat rai seannt tare et eranni"
+    },
+    "italian_1350s_chronicle": {
+     "words found": 0.007429420505200594,
+     "score per triple": -2.4830978338556213,
+     "null words found": 0.02109955423476969,
+     "null score per triple": -3.705090594830759,
+     "first words solved": "nicia inin ia initto cin ciai daia i nia cinci aiai ria ia i nita cnitto cia iai dia dia cio aiitta cini ia initto"
+    },
+    "german_1464_building": {
+     "words found": 0.1352154531946508,
+     "score per triple": -2.3775176247412957,
+     "null words found": 0.058841010401188706,
+     "null score per triple": -3.510055103239734,
+     "first words solved": "eiine nein in ieinns inn innn anne n enn innen ennn ein nn n einn ieinns iin ien ain ain eis eninnn inen nn neinns"
+    },
+    "hebrew_1204_philosophy": {
+     "words found": 0.19316493313521546,
+     "score per triple": -2.393927110841084,
+     "null words found": 0.015453194650817237,
+     "null score per triple": -3.2081369645091447,
+     "first words solved": "הוהוה והוא וה והוממה הוא הוהו ההתה ו הוה הואלו הוהו הוה וה ו הומה ההוממה הוה והת הוה הוה לוה הווממה התהו וה והוממה"
+    },
+    "finnish_1849_verse": {
+     "words found": 0.12570579494799405,
+     "score per triple": -2.2574765631875353,
+     "null words found": 0.05111441307578009,
+     "null score per triple": -3.2810051970113143,
+     "first words solved": "lekia ilen en esetta kan kani snua i lan kansi aani aen an i letn ksetta ken eau sen sen sea aiettn kuli an iletta"
+    }
+   },
+   "best": "hebrew_1204_philosophy",
+   "best key": {
+    "o": "ו",
+    "y": "ו",
+    "a": "ו",
+    "i": "מ",
+    "ch": "ה",
+    "d": "ל",
+    "e": "ת",
+    "l": "א",
+    "r": "ה",
+    "k": "ה",
+    "n": "ה",
+    "t": "ה",
+    "sh": "ה",
+    "q": "ל",
+    "s": "ה",
+    "cth": "ה",
+    "m": "א",
+    "p": "ה",
+    "ckh": "ה",
+    "f": "ה",
+    "cph": "ה",
+    "c": "ה",
+    "h": "י",
+    "g": "ה",
+    "cfh": "ה",
+    "'": "ש",
+    "?": "א",
+    "b": "ם",
+    "": "ל",
+    "u": "ו",
+    "": "ו",
+    "": "ה",
+    "": "ו",
+    "v": "ל",
+    "": "ז",
+    "": "ה",
+    "": "ה",
+    "": "ל",
+    "": "ה",
+    "": "ה",
+    "": "ו",
+    "j": "א",
+    "": "ה",
+    "": "ר",
+    "": "ה",
+    "": "ה",
+    "": "ת",
+    "z": "ל",
+    "": "א"
+   },
+   "passes": false
+  },
+  {
+   "check": "4 transposition",
+   "sorted words found": {
+    "latin_1484_travel": 0.0831493185106221,
+    "italian_1350s_chronicle": 0.04225995583644255,
+    "german_1464_building": 0.0533769892636869,
+    "hebrew_1204_philosophy": 0.0,
+    "finnish_1849_verse": 0.06426559049722075
+   },
+   "letter-count distance": {
+    "latin_1484_travel": 0.40413718944464455,
+    "italian_1350s_chronicle": 0.3364408456841655,
+    "german_1464_building": 0.403645136802418,
+    "hebrew_1204_philosophy": 0.9999999999999998,
+    "finnish_1849_verse": 0.41524822143513507
+   }
+  }
+ ],
+ "verdict": "no early exit",
+ "stop": false,
+ "pointers": {
+  "sign count": {
+   "signs in all": 58,
+   "signs covering 99%": 19,
+   "looks like": "an alphabet (about 20-35 signs)"
+  },
+  "coincidence": {
+   "index of coincidence": 0.07996368117032847,
+   "times flat": 4.637893507879051
+  },
+  "h2 (bits)": 2.2394078724932696,
+  "shelf h2": {
+   "latin_1484_travel": 3.3040153893676907,
+   "italian_1350s_chronicle": 3.0676363871403187,
+   "german_1464_building": 2.991915711967221,
+   "hebrew_1204_philosophy": 3.4808759657118786,
+   "finnish_1849_verse": 3.1825527573810724
+  },
+  "mean word length (signs)": 4.4896565990897805,
+  "shelf mean word length": {
+   "latin_1484_travel": 5.592952696179838,
+   "italian_1350s_chronicle": 4.745828161632878,
+   "german_1464_building": 4.748655357881671,
+   "hebrew_1204_philosophy": 4.17501034340091,
+   "finnish_1849_verse": 6.558474693145773
+  }
+ },
+ "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+ "measures": {
+  "M1": 2.2393531370632758,
+  "M2": 0.0011523571636630203,
+  "M3": 0.19065637353145964,
+  "M4": -0.08356758441709773,
+  "M5": 0.7480227642913604,
+  "M6": 0.13420907461039858,
+  "M7": 0.013301539394474739,
+  "M8": 0.6916794282797346,
+  "M9": 0.01947821497900485,
+  "M10": 0.08455385464073922
+ },
+ "measures shuffles": 20,
+ "seconds": 8.0,
+ "source": "Voynich open pages, first (explore) half, loader.load()"
+}

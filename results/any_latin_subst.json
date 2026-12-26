@@ -1,0 +1,143 @@
+{
+ "name": "latin_subst",
+ "words": 9437,
+ "different words": 3855,
+ "lines": 659,
+ "pages": 22,
+ "marks": {
+  "RANDOM_SHARE": 0.25,
+  "READ_MARK": 0.5,
+  "NULL_MARGIN": 0.3,
+  "MIN_LEN": 3
+ },
+ "checks": [
+  {
+   "check": "1 random",
+   "order information (bits)": 0.6599871238118302,
+   "raw MI": 0.7034067277576268,
+   "shelf": {
+    "latin_1484_travel": 0.6633934375154252,
+    "italian_1350s_chronicle": 0.8021498287452994,
+    "german_1464_building": 0.9572801473061391,
+    "hebrew_1204_philosophy": 0.5927600144584906,
+    "finnish_1849_verse": 0.6354666773401103
+   },
+   "mark": 0.14819000361462265,
+   "passes as random": false
+  },
+  {
+   "check": "2 plain language",
+   "words found": {
+    "latin_1484_travel": 0.00037840565085771945,
+    "italian_1350s_chronicle": 0.0,
+    "german_1464_building": 0.0034056508577194754,
+    "hebrew_1204_philosophy": 0.0,
+    "finnish_1849_verse": 0.0
+   },
+   "mark": 0.5
+  },
+  {
+   "check": "3 simple substitution",
+   "signs": 25,
+   "solver words": 4000,
+   "languages": {
+    "latin_1484_travel": {
+     "words found": 0.8079213817748659,
+     "score per triple": -1.9678012095100115,
+     "null words found": 0.00714711137581894,
+     "null score per triple": -4.553562335265941,
+     "first words solved": "evagatorium hoc duas principales continet partes secundum cursum duarum peregrinationum quae sunt peregrinatio hierosolymitana et peregrinatio synaiana sive catheriniana et faciunt istae duae partes duo"
+    },
+    "italian_1350s_chronicle": {
+     "words found": 0.0821917808219178,
+     "score per triple": -2.623269689197347,
+     "null words found": 0.002084574151280524,
+     "null score per triple": -3.9858065827838267,
+     "first words solved": "ononononoon con noon nnonnononon nonnonon nonnon nononnon nonnon noonon nononnononoonon vooo nonn nononnononoo coonononononono on nononnononoo nonooono nono noncononoono on conoonn onnoo nooo nonnon noo"
+    },
+    "german_1464_building": {
+     "words found": 0.04645622394282311,
+     "score per triple": -3.6774505718310357,
+     "null words found": 0.0,
+     "null score per triple": -4.552177501076239,
+     "first words solved": "ahipinoreut zog muis drelgedibas golnelan dirnas sagulmut gursut muirut daraprelineolut quia suln daraprelineo zearosobytenili an daraprelineo sylieili seha ginzareleili an wigeuln esnia muia dirnas muo"
+    },
+    "hebrew_1204_philosophy": {
+     "words found": 0.021739130434782608,
+     "score per triple": -3.505664742314404,
+     "null words found": 0.019654556283502083,
+     "null score per triple": -4.015052514272393,
+     "first words solved": "וצבנבאחתימר פחל עמבה כתישליכבקוה לחשאישוא כבתאוה הולמשעמר למתהמר עמבתמר כותונתישבאיחשמר סמבו המשא כותונתישבאיח פיותחהחקץריאבשב וא כותונתישבאיח הץשביבשב היצו לבאפותישיבשב וא גבלימשא יהאבו עמבו כבתאוה עמח"
+    },
+    "finnish_1849_verse": {
+     "words found": 0.08993448481238833,
+     "score per triple": -2.303882724484984,
+     "null words found": 0.025908278737343658,
+     "null score per triple": -3.3928327312832036,
+     "first words solved": "ahanananaan san saan snannasanan nannanan sannan nanansan nannan saanan sanannananaanan paaa nann sanannananaa saanananananana an sanannananaa nanaaana naha nansananaana an sanaann annaa saaa sannan saa"
+    }
+   },
+   "best": "latin_1484_travel",
+   "best key": {
+    "h": "e",
+    "z": "i",
+    "j": "a",
+    "r": "t",
+    "d": "s",
+    "c": "u",
+    "l": "r",
+    "q": "n",
+    "a": "o",
+    "p": "m",
+    "w": "c",
+    "x": "l",
+    "i": "d",
+    "g": "p",
+    "o": "g",
+    "f": "b",
+    "b": "v",
+    "t": "h",
+    "v": "q",
+    "y": "f",
+    "m": "x",
+    "s": "j",
+    "e": "y",
+    "k": "z",
+    "u": "w"
+   },
+   "passes": true
+  }
+ ],
+ "verdict": "simple substitution (latin): the solver reads it back",
+ "stop": true,
+ "why": "the solver's text has 81% of words in the latin_1484_travel word list; on shuffled signs it reaches 1%",
+ "pointers": {
+  "sign count": {
+   "signs in all": 26,
+   "signs covering 99%": 20,
+   "looks like": "an alphabet (about 20-35 signs)"
+  },
+  "coincidence": {
+   "index of coincidence": 0.07196647266179734,
+   "times flat": 1.871128289206731
+  },
+  "h2 (bits)": 3.328101431463672,
+  "shelf h2": {
+   "latin_1484_travel": 3.29910073185989,
+   "italian_1350s_chronicle": 3.0659518885389057,
+   "german_1464_building": 2.9940700045726665,
+   "hebrew_1204_philosophy": 3.4569855189108987,
+   "finnish_1849_verse": 3.1879281661120915
+  },
+  "mean word length (signs)": 5.807671929638657,
+  "shelf mean word length": {
+   "latin_1484_travel": 5.61682738158313,
+   "italian_1350s_chronicle": 4.711772809155452,
+   "german_1464_building": 4.800254318109569,
+   "hebrew_1204_philosophy": 4.16732012292042,
+   "finnish_1849_verse": 6.594680512874854
+  }
+ },
+ "seconds": 7.5,
+ "source": "data/any/smoke/latin_subst.txt"
+}

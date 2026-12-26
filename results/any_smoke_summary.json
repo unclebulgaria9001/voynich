@@ -1,0 +1,60 @@
+{
+ "tests": [
+  {
+   "text": "latin_plain",
+   "expected": "plain language",
+   "verdict": "plain language (latin)",
+   "stop": true,
+   "as expected": true,
+   "why": "82% of words of 3+ signs are in the latin_1484_travel word list",
+   "seconds": 1.3
+  },
+  {
+   "text": "latin_subst",
+   "expected": "simple substitution",
+   "verdict": "simple substitution (latin): the solver reads it back",
+   "stop": true,
+   "as expected": true,
+   "why": "the solver's text has 81% of words in the latin_1484_travel word list; on shuffled signs it reaches 1%",
+   "seconds": 7.5,
+   "letters put back right": 0.9999141962332146,
+   "signs put back right": "25 of 26",
+   "wrong signs": {
+    "n": {
+     "solver": null,
+     "true": "k",
+     "count": 6
+    }
+   }
+  },
+  {
+   "text": "latin_shuffled",
+   "expected": "random",
+   "verdict": "random or near-random",
+   "stop": true,
+   "as expected": true,
+   "why": "neighbouring signs carry 0.000 bits of order, under the mark 0.148 (a quarter of the least ordered shelf language)",
+   "seconds": 1.1
+  },
+  {
+   "text": "latin_1753_plain",
+   "expected": "plain language",
+   "verdict": "no early exit",
+   "stop": false,
+   "as expected": false,
+   "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+   "seconds": 10.9,
+   "pointer": "23% of words are in a shelf word list: far above chance. Try a bigger word list of that language before going on; the shelf lists come from one book each"
+  },
+  {
+   "text": "voynich_explore",
+   "expected": "no early exit",
+   "verdict": "no early exit",
+   "stop": false,
+   "as expected": true,
+   "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+   "seconds": 8.0
+  }
+ ],
+ "all as expected": false
+}

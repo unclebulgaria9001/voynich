@@ -1,0 +1,175 @@
+{
+ "name": "latin_1753_plain",
+ "words": 9607,
+ "different words": 2388,
+ "lines": 726,
+ "pages": 25,
+ "marks": {
+  "RANDOM_SHARE": 0.25,
+  "READ_MARK": 0.5,
+  "NULL_MARGIN": 0.3,
+  "MIN_LEN": 3
+ },
+ "checks": [
+  {
+   "check": "1 random",
+   "order information (bits)": 0.7733376551270078,
+   "raw MI": 0.8111590305108027,
+   "shelf": {
+    "latin_1484_travel": 0.6641844484172307,
+    "italian_1350s_chronicle": 0.80307732630376,
+    "german_1464_building": 0.9584213760584325,
+    "hebrew_1204_philosophy": 0.5895924602744653,
+    "finnish_1849_verse": 0.6355559974022732
+   },
+   "mark": 0.14739811506861633,
+   "passes as random": false
+  },
+  {
+   "check": "2 plain language",
+   "words found": {
+    "latin_1484_travel": 0.2311772166493716,
+    "italian_1350s_chronicle": 0.01648795111264845,
+    "german_1464_building": 0.02698028363887928,
+    "hebrew_1204_philosophy": 0.0,
+    "finnish_1849_verse": 0.00046120142972443215
+   },
+   "mark": 0.5
+  },
+  {
+   "check": "3 simple substitution",
+   "signs": 26,
+   "solver words": 4000,
+   "languages": {
+    "latin_1484_travel": {
+     "words found": 0.24944994499449946,
+     "score per triple": -2.560997490946928,
+     "null words found": 0.0,
+     "null score per triple": -4.533921409737496,
+     "first words solved": "indica canna foliis ovatis utrinque acuminatis nervosis rox lugdb fl kexl hort ups canna spatulis bifloris hort cliff arundo indica latifolia bauh pin habitat inter"
+    },
+    "italian_1350s_chronicle": {
+     "words found": 0.000275027502750275,
+     "score per triple": -3.3417878513153987,
+     "null words found": 0.013476347634763476,
+     "null score per triple": -3.955855441876579,
+     "first words solved": "tratia iarra partta asatta ttttrati aititratta ritsaata tad rtiau pr vidr catt tsa iarra asattrta utpratta catt irtpp attraa tratia rattparta uatc str cauttat trtit"
+    },
+    "german_1464_building": {
+     "words found": 0.034928492849284926,
+     "score per triple": -3.6833574768156296,
+     "null words found": 0.0,
+     "null score per triple": -4.515359280736217,
+     "first words solved": "erpesi sirri komeen ohiten utlerqua isuderiten ralhonen loy mufpg km vaym wolt ubn sirri nbitumen gekmolen wolt smekk ilurpo erpesi mitekomei giuw ber wigetit ertal"
+    },
+    "hebrew_1204_philosophy": {
+     "words found": 0.010451045104510451,
+     "score per triple": -3.5806059565519,
+     "null words found": 0.011001100110011002,
+     "null score per triple": -4.098589556890069,
+     "first words solved": "ישכיעו עוששו זקנייה קדותיה לתרישפלב ועלאישותיה שברדקהיה רקף נלסכח זנ טבףנ מקרת לגה עוששו הגותלניה חיזנקריה מקרת עניזז ורלשכק ישכיעו נותיזקניו חולמ גיש מוחיתות ישתבר"
+    },
+    "finnish_1849_verse": {
+     "words found": 0.014026402640264026,
+     "score per triple": -2.4967860892942637,
+     "null words found": 0.020902090209020903,
+     "null score per triple": -3.4457087517560545,
+     "first words solved": "ansana nanna aisaan isanan annanpaa ananananan nansinan nia saisn as paas sinn asn nanna nsanasan naasinan sinn nsaaa anansi ansana sanaaisaa naas san sananan annan"
+    }
+   },
+   "best": "latin_1484_travel",
+   "best key": {
+    "i": "i",
+    "a": "a",
+    "s": "s",
+    "r": "r",
+    "o": "o",
+    "l": "l",
+    "t": "t",
+    "e": "e",
+    "u": "u",
+    "n": "n",
+    "c": "c",
+    "b": "b",
+    "m": "m",
+    "f": "f",
+    "p": "p",
+    "d": "d",
+    "h": "h",
+    "v": "v",
+    "g": "g",
+    "y": "x",
+    "q": "q",
+    "j": "j",
+    "x": "w",
+    "z": "k",
+    "k": "z",
+    "w": "y"
+   },
+   "passes": false
+  },
+  {
+   "check": "4 transposition",
+   "sorted words found": {
+    "latin_1484_travel": 0.3140781736423383,
+    "italian_1350s_chronicle": 0.05269226334601637,
+    "german_1464_building": 0.08935777700910873,
+    "hebrew_1204_philosophy": 0.0,
+    "finnish_1849_verse": 0.031822898650985816
+   },
+   "letter-count distance": {
+    "latin_1484_travel": 0.152257601159095,
+    "italian_1350s_chronicle": 0.18266075340587812,
+    "german_1464_building": 0.2703864233915468,
+    "hebrew_1204_philosophy": 0.9999999999999999,
+    "finnish_1849_verse": 0.23798322446677536
+   }
+  }
+ ],
+ "verdict": "no early exit",
+ "stop": false,
+ "pointers": {
+  "sign count": {
+   "signs in all": 26,
+   "signs covering 99%": 21,
+   "looks like": "an alphabet (about 20-35 signs)"
+  },
+  "coincidence": {
+   "index of coincidence": 0.06900311764145191,
+   "times flat": 1.7940810586777496
+  },
+  "h2 (bits)": 3.3014930632301924,
+  "shelf h2": {
+   "latin_1484_travel": 3.2994755774937516,
+   "italian_1350s_chronicle": 3.0655265582712876,
+   "german_1464_building": 2.9922354592361646,
+   "hebrew_1204_philosophy": 3.4585770581612074,
+   "finnish_1849_verse": 3.1873431837580615
+  },
+  "mean word length (signs)": 6.341001353179973,
+  "shelf mean word length": {
+   "latin_1484_travel": 5.617154158426148,
+   "italian_1350s_chronicle": 4.708754033517227,
+   "german_1464_building": 4.792234828770688,
+   "hebrew_1204_philosophy": 4.164567502862496,
+   "finnish_1849_verse": 6.591756011241803
+  },
+  "partly read": "23% of words are in a shelf word list: far above chance. Try a bigger word list of that language before going on; the shelf lists come from one book each"
+ },
+ "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+ "measures": {
+  "M1": 3.3015037342148306,
+  "M2": 0.15041569814631384,
+  "M3": 0.39068289968896946,
+  "M4": 0.29697529993598876,
+  "M5": 0.5092068512859464,
+  "M6": -0.010789008014989072,
+  "M7": 0.6845992945159689,
+  "M8": 0.5690954773869347,
+  "M9": 0.6494817676662816,
+  "M10": 0.015342979077755805
+ },
+ "measures shuffles": 20,
+ "seconds": 10.9,
+ "source": "data/any/smoke/latin_1753_plain.txt"
+}
