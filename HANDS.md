@@ -120,7 +120,8 @@ page equally, so they differ a little from the hand table above, which weights p
   spelling, a habit that drifts through a writing session, or a deliberate choice per page would all fit. This test
   cannot tell them apart.
 - The earlier lead (narrower letters go with more long forms) is not explained by hand either, since the main hands
-  share the same `-aiin` rate. It may be about how cramped a given page is.
+  share the same `-aiin` rate. It may be about how cramped a given page is. (Tested later in [WIDTH.md](WIDTH.md):
+  inside a page, cramped lines do not use more long forms.)
 
 ## Limits
 

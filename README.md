@@ -53,7 +53,8 @@ measures), but it still misses, and coming close does not tell us whether the bo
   ([BLIND4.md](BLIND4.md)).
 - **What the page settings are for.** They are mostly not the scribe's identity: two of the four are the same for
   both main scribes and still swing page by page ([HANDS.md](HANDS.md)). A fifth to nearly a half of the
-  page-to-page variation goes with the section of the book; the rest is unexplained.
+  page-to-page variation goes with the section of the book; the rest is unexplained. They are also not padding
+  for cramped writing: inside a page, lines with narrower letters do not use more long forms ([WIDTH.md](WIDTH.md)).
 - **Whether Currier A works the same way.** Most results are for Currier B. Our stroke counter does not work in A.
 - **Whether AI readers can judge this text blind.** In two tries they could not pick out the real text
   ([BLIND2.md](BLIND2.md), [BLIND4.md](BLIND4.md)), though the differences they listed were accurate.
@@ -315,6 +316,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by eight models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
 | [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Mostly no; they go with the section of the book more than the scribe |
 | [ROUND11.md](ROUND11.md) | Round 11 (all 13 models): what sets a page's spelling, a shared design for the next text-maker, and a test of where once-only words come from |
+| [WIDTH.md](WIDTH.md) | Are long spellings padding for cramped writing? No: inside a page narrow lines do not use more long forms; `sh` sits early in a line and `t` late |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

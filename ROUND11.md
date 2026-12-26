@@ -25,7 +25,7 @@ Their tests of it, and where we already stand:
 | Do the settings cluster by the book's section (plants, baths, stars)? If so that looks like content, which a no-message process should not produce | Fable 5 | **Run before the answers were read: they do.** Sections explain 22% to 46% of page variation ([HANDS.md](HANDS.md)). Position in the book is not separated out, and sections may also be separate writing campaigns |
 | Do the two leaves of one folded sheet agree as well as the two sides of one leaf? | Fable 5.2, Opus 5.5 | Not run: needs a list of which leaves share a sheet |
 | Do settings jump where the photographs show the ink or pen change? | Sonnet 5.5, Opus 5.5 | Not run. Our ink measure is too weak for it ([INK.md](INK.md)) |
-| Inside one page, do narrower lines use more long forms? | GPT-5 | Not run |
+| Inside one page, do narrower lines use more long forms? | GPT-5 | **Run: no.** No link line by line ([WIDTH.md](WIDTH.md)) |
 | Do the same stems appear on `-ain` pages and `-aiin` pages? | Sonnet 5.5, Fable 5, Opus 4.8 | Largely answered already: [PAGETAIL.md](PAGETAIL.md) found unrelated stems on a page lean together |
 | Are the two stroke-count settings linked to each other and to letter width, and the other two not? | Fable 5 | Not run |
 
@@ -44,8 +44,8 @@ Their tests:
 
 | Test | Proposed by | Where it stands |
 |---|---|---|
-| Split each page into top and bottom halves. Do the two length settings follow letter width inside the page, and the other two not? | Grok 4.7 | Not run. Close to GPT-5's test above |
-| Are lines the same measured width on pages with many long forms and pages with few? (If so, long forms are padding) | Gemini 3.1 Pro | Not run |
+| Split each page into top and bottom halves. Do the two length settings follow letter width inside the page, and the other two not? | Grok 4.7 | **Run: no link for any of the four** ([WIDTH.md](WIDTH.md)). Labels against body text not run |
+| Are lines the same measured width on pages with many long forms and pages with few? (If so, long forms are padding) | Gemini 3.1 Pro | **Run:** line width is the same, but narrow pages do not clearly fit more signs, so it does not settle padding ([WIDTH.md](WIDTH.md)) |
 | Do the settings change at the joins between gatherings (bundles of folded sheets)? | Mistral Large | Not run: needs the list of which leaves share a sheet |
 | Do pages on the same subject keep the same settings even when far apart in the book? | DeepSeek R1 | Partly run: the section test ([HANDS.md](HANDS.md)). Section and position in the book are not yet separated |
 
@@ -87,7 +87,7 @@ not already have.
 | Do once-only words follow a commoner one-sign neighbour on the same page? | Fable 5.2 | Over 60% follow; clearly more same-page neighbours than other pages give |
 | Does a word early on a page predict words far down it, once the known effects are removed? | Opus 4.8 | Little or nothing |
 | Do rare words follow the pictures on the herbal pages? | Opus 5.5 | No gain beyond nearby pages |
-| Does the long form become likelier near the right margin? | GPT-5 | Yes |
+| Does the long form become likelier near the right margin? | GPT-5 | Yes. **Run since: no** ([WIDTH.md](WIDTH.md)) |
 | Are line-first words locked to fewer forms than mid-line words? | DeepSeek V3.1 | Yes |
 
 **We ran Fable 5.2's test** (`src/once_run.py`, `results/once.json`; Currier B, 66 pages, 2,803 once-only words of
@@ -110,7 +110,7 @@ page.
 
 | Test | Proposed by | Prediction | Where it stands |
 |---|---|---|---|
-| Does the last word of a line shape the first word of the next, more than a line start from another page with the same settings? | Grok 4.7 | No: the link falls to the level of the other page | Not run. Grok 4.7 said a link clearly above that level would cut its "no message" share hard |
+| Does the last word of a line shape the first word of the next, more than a line start from another page with the same settings? | Grok 4.7 | No: the link falls to the level of the other page | Largely answered before the round: the word-level link stops at the line break ([LINEBREAK.md](LINEBREAK.md)). The matched other-page comparison was not run. Grok 4.7 said a link clearly above that level would cut its "no message" share hard |
 | How far left or right does a near copy sit from its source in the lines above? | Gemini 3.1 Pro, DeepSeek R1 | One or two words to the right (Gemini); closer when the lines are closer (DeepSeek R1) | Partly run: [UNDER.md](UNDER.md) found near copies are not tied to the place below their source. The size of the sideways shift was not measured |
 | Do near copies cluster inside a page more than across a page break? | Qwen3 | Yes | Not run |
 | Do words of one family cluster on a page or sheet? | Mistral Large | Yes | Largely answered: once-only words have a same-page relative 34% of the time against 22% on another page (above) |
@@ -150,9 +150,9 @@ Sonnet 5.5 added that heavily formulaic meaningful text would loop and drift too
    with the parent word drawn from the page's family.
 3. **Separate section from position in the book** for the page settings, and find a list of which leaves share a
    sheet so the folded-sheet and gathering tests can be run.
-4. **Inside one page, test letter width against long forms** (GPT-5, Grok 4.7) and measured line width (Gemini 3.1
-   Pro). These need only the photographs and the glyph map we already have.
-5. **Test the link across the line break** against a matched line start from another page (Grok 4.7).
+4. **Letter width against long forms inside one page, and measured line width: done** ([WIDTH.md](WIDTH.md)). Long
+   forms are not padding for a cramped line. The link between narrow letters and long forms holds only across pages,
+   and only for `-aiin`.
 
 ## Sources and credit
 

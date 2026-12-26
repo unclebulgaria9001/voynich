@@ -89,7 +89,7 @@ In this order:
    Near copies do not sit under their source ([UNDER.md](UNDER.md)), so glancing up the page is not where they come
    from. The counter passed a check on made-up cut-outs and cramped writing does not explain the result. The
    pen-refill test could not see refills ([INK.md](INK.md)). New lead: pages with narrower letters use more of the
-   long forms, so the page settings may be a scribe's habit. The scribe test is done ([HANDS.md](HANDS.md)): mostly the settings do not follow the hand; a fifth to nearly a half of the variation goes with the section of the book.
+   long forms, so the page settings may be a scribe's habit. The scribe test is done ([HANDS.md](HANDS.md)): mostly the settings do not follow the hand; a fifth to nearly a half of the variation goes with the section of the book. The narrow-letter lead was followed up ([WIDTH.md](WIDTH.md)): it holds across pages for `-aiin` only, and not at all inside a page, so long forms are not padding for a cramped line.
    Still to do: Currier A, and
    whether near-copy pairs look alike as handwriting.
 

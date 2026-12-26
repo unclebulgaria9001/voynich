@@ -95,6 +95,9 @@ its "o" letters against their height. With that taken out, the typed and ink pag
 points toward a scribe's habit, and makes the test against the five scribe hands the next thing to run. It is a
 lead, not a result: letter widths come from the glyph map's machine-placed boxes.
 
+**Followed up in [WIDTH.md](WIDTH.md).** With all pages counted the link holds for `-aiin` (r -0.47) but not for
+two e (r -0.05); the two e figure above came from the 38 pages used here. Inside a page there is no link at all.
+
 ## What this does and does not show
 
 - It shows the typed `-ain` / `-aiin` page lean in Currier B matches what is on the page.
