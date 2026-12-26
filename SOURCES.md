@@ -219,3 +219,18 @@ Used in [CYCLES.md](CYCLES.md). Nothing was downloaded. It uses only the main tr
 https://www.voynich.nu/transcr.html . The idea is credited to Keagan Brewer and Michelle L. Lewis, "The Voynich
 Manuscript, Dr Johannes Hartlieb and the Encipherment of Women's Secrets", Social History of Medicine, 2024, journal
 page https://academic.oup.com/shm (the DOI link could not be confirmed). The paper was not opened for the test.
+
+## The Copiale cipher, a real cipher with a known answer (26 December 2026)
+
+Used in [COPIALE.md](COPIALE.md).
+
+| What | Source |
+|---|---|
+| The Copiale cipher and its solution | Kevin Knight, Beata Megyesi and Christiane Schaefer, "The Copiale Cipher", Proceedings of the 4th Workshop on Building and Using Comparable Corpora (BUCC), ACL 2011, https://aclanthology.org/W11-1202.pdf (not read or downloaded for the test) |
+| The cipher transcription and the German text, by the same researchers | Stockholm University project page, https://www.su.se/english/research/research-catalogue/research-projects/d/decipherment-of-historical-manuscripts/the-copiale-cipher , downloaded 2026-12-26; the older Uppsala page, https://stp.lingfil.uu.se/~bea/copiale/ , did not answer that day |
+| German letter statistics | Endres Tucher, Baumeisterbuch, from 1464, public domain, https://www.gutenberg.org/ebooks/48689 (already in `data/compare`) |
+
+The project page states no terms of use, so the transcription and the German text are not in this repository. The
+exact download links, sizes, checksums and the steps to fetch them yourself are in
+[data/copiale/README.md](data/copiale/README.md). The public result files had their decoded text samples taken out
+for the same reason.

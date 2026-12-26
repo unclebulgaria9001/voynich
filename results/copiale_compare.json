@@ -1,0 +1,152 @@
+{
+ "copiale space signs (from the attempt's key)": [
+  "B",
+  "C",
+  "D",
+  "G",
+  "H",
+  "K",
+  "L",
+  "M",
+  "N",
+  "O",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "V",
+  "W",
+  "Z",
+  "a",
+  "b",
+  "c",
+  "ds",
+  "f",
+  "ft",
+  "gs",
+  "h",
+  "i",
+  "k",
+  "l",
+  "longs",
+  "m",
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "u",
+  "v",
+  "w",
+  "x",
+  "y",
+  "zs"
+ ],
+ "copiale sign level": {
+  "signs (tokens)": 27578,
+  "different signs": 118,
+  "signs covering 99%": 77,
+  "flatness (IoC x signs covering 99%)": 1.3921978066895326,
+  "IoC x all signs": 2.133497937524219,
+  "h1 (bits)": 6.029956518496154,
+  "h2, spaces removed (bits)": 4.709668922349134,
+  "order information (bits)": 1.0637416084248177,
+  "period scan best ratio": 1.0031033789950736,
+  "rare-sign share (under 0.05% of text)": 0.288135593220339,
+  "same sign twice in a row": 0.0005942211988412687,
+  "line end": {
+   "across line end, excess (bits)": 0.21114626318335006,
+   "across shuffle sd": 0.029580236515460538,
+   "inside line, excess (bits)": 1.0788331420231434,
+   "across as share of inside": 0.19571725687568883
+  }
+ },
+ "copiale word level (breaks from the attempt)": {
+  "measures": {
+   "M1": 4.17338309542478,
+   "M2": -0.005042104953028814,
+   "M3": 0.08193963067820997,
+   "M4": 4.486006076980158,
+   "M5": 0.5991908618472085,
+   "M6": 4.2105263157894745e-05,
+   "M7": 0.07587032492026613,
+   "M8": 0.8587026332691072,
+   "M9": NaN,
+   "M10": 0.0023578947368421144
+  },
+  "words": 4750,
+  "mean word length (signs)": 4.803368421052632,
+  "word length sd": 2.6509321540391335
+ },
+ "voynich sign level (explore half, spaces removed)": {
+  "signs (tokens)": 65109,
+  "different signs": 58,
+  "signs covering 99%": 19,
+  "flatness (IoC x signs covering 99%)": 1.5193099422362408,
+  "IoC x all signs": 4.637893507879051,
+  "h1 (bits)": 3.906558356674362,
+  "h2, spaces removed (bits)": 2.459873530079944,
+  "order information (bits)": 1.4310462431846478,
+  "period scan best ratio": 1.0029607842375379,
+  "rare-sign share (under 0.05% of text)": 0.5344827586206896,
+  "same sign twice in a row": 0.06584174022698613,
+  "line end": {
+   "across line end, excess (bits)": -0.0104756531044643,
+   "across shuffle sd": 0.008590068067274644,
+   "inside line, excess (bits)": 1.4148268859084083,
+   "across as share of inside": -0.0074041942578284186
+  }
+ },
+ "voynich word level (from results/any_voynich_explore.json)": {
+  "measures": {
+   "M1": 2.2393531370632758,
+   "M2": 0.0011523571636630203,
+   "M3": 0.19065637353145964,
+   "M4": -0.08356758441709773,
+   "M5": 0.7480227642913604,
+   "M6": 0.13420907461039858,
+   "M7": 0.013301539394474739,
+   "M8": 0.6916794282797346,
+   "M9": 0.01947821497900485,
+   "M10": 0.08455385464073922
+  },
+  "mean word length (signs)": 4.4896565990897805,
+  "word length sd": 1.6494201137001623
+ },
+ "shelf plain range (calibration controls)": {
+  "M1": [
+   2.8912263077096463,
+   3.5204367602809725
+  ],
+  "M2": [
+   0.005295472253699751,
+   0.12052205816992456
+  ],
+  "M3": [
+   0.013521270729413004,
+   0.19408914413874062
+  ],
+  "M4": [
+   -0.5339329014012298,
+   1.7945418917998124
+  ],
+  "M5": [
+   0.399505894339927,
+   0.5884305130621668
+  ],
+  "M8": [
+   0.44745762711864406,
+   0.7418162618796198
+  ],
+  "M10": [
+   -0.013994598575988212,
+   0.03429085849905884
+  ],
+  "mean word length": [
+   4.059415664129634,
+   6.597567030784508
+  ]
+ }
+}

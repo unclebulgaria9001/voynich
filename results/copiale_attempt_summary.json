@@ -1,0 +1,38 @@
+[
+ {
+  "run": "null",
+  "seed": 1,
+  "steps": 1000000,
+  "score per sign": -5.251802756664984,
+  "words found (3+ letters)": 0.009668508287292817,
+  "space share": 0.0614564957858912,
+  "seconds": 218.2
+ },
+ {
+  "run": "real",
+  "seed": 1,
+  "steps": 1000000,
+  "score per sign": -2.8846528160491887,
+  "words found (3+ letters)": 0.45153780173998287,
+  "space share": 0.17333974804440405,
+  "seconds": 251.6
+ },
+ {
+  "run": "real",
+  "seed": 2,
+  "steps": 1000000,
+  "score per sign": -3.0283354208534066,
+  "words found (3+ letters)": 0.35282555282555284,
+  "space share": 0.17259136508615314,
+  "seconds": 270.6
+ },
+ {
+  "run": "real",
+  "seed": 3,
+  "steps": 1000000,
+  "score per sign": -3.537439230662311,
+  "words found (3+ letters)": 0.06876264019121162,
+  "space share": 0.129541526344862,
+  "seconds": 244.4
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "made": "2026-12-26T12:47:45",
+ "note": "Written after the attempt and BEFORE the deciphered file was opened. Applies the benchmark chain marks (any_bench_run.MARK) to the attempt by hand: read_found 0.50 + margin 0.30 for reads back; partial_found 0.25 + margin 0.20 for a language seen but not fully read. The best run is chosen by its score, not by the answer.",
+ "best run by score": "real seed 1",
+ "words found": 0.4515,
+ "null words found": 0.0097,
+ "verdict under the workflow marks": "language under cipher identified, partly read: German, homophonic substitution with the word space hidden among the signs (several signs map to the space)",
+ "by eye": "the seed 1 text reads as German for long stretches (ceremony of admission, a candidate, a doorkeeper); this is a reading by the agent, not a mark",
+ "confidence": "medium-high that it is German under a homophonic cipher; low on exact letters"
+}

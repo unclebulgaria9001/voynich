@@ -196,6 +196,8 @@ partly right (18 of 48 points). The scorecard, [BENCH-SCORE.md](../BENCH-SCORE.m
 The run's own notes, with each fault tied to a skill file and step, are in [BENCH-RUN.md](../BENCH-RUN.md). The skills
 themselves have not been changed yet.
 
+A test on a real cipher with a known answer, the Copiale cipher, found more gaps: the workflow said only "cannot tell", a kind-of-text check named the wrong kind, and only a solving step written for the test read the text ([COPIALE.md](../COPIALE.md)).
+
 ## Caveats
 
 - One book per shelf language, and the plain-language and solver checks lean on its word list (see the miss above).

@@ -1,0 +1,467 @@
+{
+ "made": "2026-12-26",
+ "text": "Copiale cipher, cipher transcription only",
+ "half used": "explore (about 37% of pages); 25% of pages held back, seed 2011",
+ "explore pages": 39,
+ "explore signs": 27578,
+ "intake choices": "one transcription line = one unit; word breaks unknown (none in the transcription); signs as transcribed, capitals distinct; catch-word lines dropped",
+ "first look": {
+  "verdict": "no early exit",
+  "stop": false,
+  "why": "not random, not a shelf language, no simple substitution or in-word transposition solved",
+  "checks": [
+   {
+    "check": "1 random",
+    "order information (bits)": 1.0637416084248177,
+    "raw MI": 1.2808996578680674,
+    "shelf": {
+     "latin_1484_travel": 0.6806305611379676,
+     "italian_1350s_chronicle": 0.7402598511307312,
+     "german_1464_building": 1.1479741546182411,
+     "hebrew_1204_philosophy": 0.6461302253171457,
+     "finnish_1849_verse": 0.6516870643239242
+    },
+    "mark": 0.16153255632928643,
+    "passes as random": false
+   },
+   {
+    "check": "2 plain language",
+    "words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "mark": 0.5
+   },
+   {
+    "check": "3 simple substitution",
+    "signs": 118,
+    "solver words": 652,
+    "languages": {},
+    "skipped": "118 signs: too many for a one-for-one letter substitution"
+   },
+   {
+    "check": "4 transposition",
+    "sorted words found": {
+     "latin_1484_travel": 0.0,
+     "italian_1350s_chronicle": 0.0,
+     "german_1464_building": 0.0,
+     "hebrew_1204_philosophy": 0.0,
+     "finnish_1849_verse": 0.0
+    },
+    "letter-count distance": {
+     "latin_1484_travel": 0.488024073014598,
+     "italian_1350s_chronicle": 0.5135860488874355,
+     "german_1464_building": 0.44279944690398737,
+     "hebrew_1204_philosophy": 1.0000000000000002,
+     "finnish_1849_verse": 0.5626682114926368
+    }
+   }
+  ],
+  "pointers": {
+   "sign count": {
+    "signs in all": 118,
+    "signs covering 99%": 77,
+    "looks like": "a syllabary or an alphabet with extra signs (36-100)"
+   },
+   "coincidence": {
+    "index of coincidence": 0.018080490995967955,
+    "times flat": 2.133497937524219
+   },
+   "h2 (bits)": 4.768276468878918,
+   "shelf h2": {
+    "latin_1484_travel": 3.2443186192169,
+    "italian_1350s_chronicle": 2.984697124209531,
+    "german_1464_building": 2.614163861993255,
+    "hebrew_1204_philosophy": 3.2628509243898502,
+    "finnish_1849_verse": 3.1274518226415013
+   },
+   "mean word length (signs)": 42.29754601226994,
+   "shelf mean word length": {
+    "latin_1484_travel": 6.032208588957055,
+    "italian_1350s_chronicle": 4.423312883435583,
+    "german_1464_building": 4.964723926380368,
+    "hebrew_1204_philosophy": 4.269938650306749,
+    "finnish_1849_verse": 6.757668711656442
+   }
+  }
+ },
+ "decision chain": {
+  "steps": [],
+  "basic": {
+   "words": 652,
+   "different words": 652,
+   "signs": 118,
+   "signs covering 99%": 77,
+   "ioc": 0.018080490995967955,
+   "ioc times flat": 2.133497937524219,
+   "h1 (bits, gap counted)": 6.023131020505327,
+   "h2 (bits, gap counted)": 4.70591198929561,
+   "mean word length": 42.29754601226994,
+   "type share (first 3000 words)": 1.0
+  },
+  "page change": {
+   "pages": 39,
+   "best split JS (bits)": 0.021473569598925154,
+   "split after page": 36,
+   "shuffle mean": 0.012020219000174453,
+   "shuffle sd": 0.001838081328069353,
+   "z": 5.143053492381139
+  },
+  "gap_pred": 0.0,
+  "anagram_ratio": 1.0,
+  "numbers": {
+   "signs covering 99%": 77,
+   "monotone share": 0.5222353655256133,
+   "zero-sign start ratio": 1.0,
+   "double share": 0.0005942211988412687,
+   "in-word bigram info": 1.299268140409973,
+   "hapax share": 1.0,
+   "first-sign skew": 0.15556408016988027
+  },
+  "number-like": false,
+  "order information (bits)": 1.0637416084248177,
+  "random mark": 0.16153255632928643,
+  "random second check (once-only share)": 1.0,
+  "substitution": {
+   "latin_1484_travel": {
+    "status": "no",
+    "found": 0.0,
+    "null found": 0.0,
+    "types5": 0.0,
+    "pair gain": 0.0015360983102918587,
+    "catalogue found": 0.0,
+    "catalogue types5": 0.0,
+    "catalogue pair gain": 0.0,
+    "function share": 0.0015337423312883436
+   },
+   "italian_1350s_chronicle": {
+    "status": "no",
+    "found": 0.0015384615384615385,
+    "null found": 0.0,
+    "types5": 0.0,
+    "pair gain": 0.0
+   },
+   "german_1464_building": {
+    "status": "no",
+    "found": 0.0,
+    "null found": 0.0,
+    "types5": 0.0,
+    "pair gain": 0.0015360983102918587
+   },
+   "hebrew_1204_philosophy": {
+    "status": "no",
+    "found": 0.0,
+    "null found": 0.0,
+    "types5": 0.0,
+    "pair gain": 0.0
+   },
+   "finnish_1849_verse": {
+    "status": "no",
+    "found": 0.0,
+    "null found": 0.0,
+    "types5": 0.0,
+    "pair gain": 0.0
+   }
+  },
+  "period": {
+   "best ratio": 1.0031033789950736,
+   "period": 19
+  },
+  "period ratios": {
+   "1": 1.0,
+   "2": 1.00010033681262,
+   "3": 0.9997762158694105,
+   "4": 0.9997565126716024,
+   "5": 0.9993462276544676,
+   "6": 0.9989309222365884,
+   "7": 0.9994845731176553,
+   "8": 1.0012238398820712,
+   "9": 0.9996783552565256,
+   "10": 1.0006074011044224,
+   "11": 0.999511337660654,
+   "12": 0.999639554417576,
+   "13": 1.0002110918079885,
+   "14": 0.9999331437376477,
+   "15": 0.9987384174689575,
+   "16": 0.9993005296776033,
+   "17": 1.0004549301194494,
+   "18": 0.9988586666304605,
+   "19": 1.0030599740440505,
+   "20": 0.9994549442437072,
+   "21": 0.9969099466347215,
+   "22": 0.9973046195954516,
+   "23": 0.9993941566626108,
+   "24": 1.0031033789950736,
+   "25": 1.001621880589399,
+   "26": 1.000549522888187,
+   "27": 0.9992132665274907,
+   "28": 1.001405659547097,
+   "29": 1.0016071810276286,
+   "30": 1.0008902601184313
+  },
+  "period (spaces counted)": {
+   "best ratio": 1.0029673440623454,
+   "period": 24
+  },
+  "columnar": {
+   "base bigram info": 1.299268140409973,
+   "best": "rows 2",
+   "best gain": -0.6407620690273159
+  },
+  "frozen": {
+   "M1": 4.768302904923619,
+   "M2": NaN,
+   "M3": NaN,
+   "M4": NaN,
+   "M5": NaN,
+   "M6": 0.0,
+   "M7": NaN,
+   "M8": 1.0,
+   "M9": NaN,
+   "M10": 0.001226993865030675
+  },
+  "rigidity": 0.007009886240592823,
+  "line edges": {
+   "line-start excess (bits)": 0.0,
+   "line-end excess (bits)": 0.0,
+   "line-start shuffle sd": 1.2412670766236365e-17,
+   "line-end shuffle sd": 0.0
+  },
+  "verdict": "cannot-tell",
+  "stopped at": "4 structure (no decisive habit)",
+  "drivers": {
+   "signs covering 99%": 77,
+   "ioc times flat": 2.133497937524219,
+   "gap_pred": 0.0,
+   "M3": NaN,
+   "M10": 0.001226993865030675
+  },
+  "confidence": "low"
+ },
+ "sign numbers": {
+  "signs (tokens)": 27578,
+  "different signs": 118,
+  "signs covering 99%": 77,
+  "ioc times flat": 2.133497937524219,
+  "h1 (bits)": 6.029956518496154,
+  "h2 no gaps (bits)": 4.709668922349134,
+  "rare-sign share": 0.288135593220339,
+  "mean line length (signs)": 42.29754601226994,
+  "order information (bits)": 1.0650620174015095,
+  "order share of shelf": 2.653244089543406,
+  "line ends": {
+   "tie inside lines (bits)": 1.299268140409973,
+   "tie across line ends (bits)": 2.8791784935382,
+   "pairs across": 613
+  }
+ },
+ "shelf order information, spaces removed (bits)": {
+  "latin_1484_travel": 0.503223750782786,
+  "italian_1350s_chronicle": 0.596839235480901,
+  "german_1464_building": 0.7313338720413789,
+  "hebrew_1204_philosophy": 0.40141878449818574,
+  "finnish_1849_verse": 0.46235017990018906
+ },
+ "shelf sign numbers": {
+  "latin_1484_travel, spaces removed": {
+   "different signs": 25,
+   "signs covering 99%": 20,
+   "ioc times flat": 1.7645934838040616,
+   "h1 (bits)": 4.035711727445472,
+   "h2 no gaps (bits)": 3.4924252770882287
+  },
+  "latin_1484_travel, space as a sign": {
+   "different signs": 26,
+   "signs covering 99%": 21,
+   "ioc times flat": 1.8947781659898226,
+   "h1 (bits)": 4.046747647089588,
+   "h2 no gaps (bits)": 3.312045844871336
+  },
+  "italian_1350s_chronicle, spaces removed": {
+   "different signs": 21,
+   "signs covering 99%": 20,
+   "ioc times flat": 1.6194173583989027,
+   "h1 (bits)": 3.943815554559567,
+   "h2 no gaps (bits)": 3.3034325257662775
+  },
+  "italian_1350s_chronicle, space as a sign": {
+   "different signs": 22,
+   "signs covering 99%": 20,
+   "ioc times flat": 1.8485059875715897,
+   "h1 (bits)": 3.9150698914328363,
+   "h2 no gaps (bits)": 3.051680614231194
+  },
+  "german_1464_building, spaces removed": {
+   "different signs": 25,
+   "signs covering 99%": 21,
+   "ioc times flat": 1.8948114853631188,
+   "h1 (bits)": 4.060588144697782,
+   "h2 no gaps (bits)": 3.276028030244123
+  },
+  "german_1464_building, space as a sign": {
+   "different signs": 26,
+   "signs covering 99%": 22,
+   "ioc times flat": 2.1329752414992518,
+   "h1 (bits)": 4.014512086896386,
+   "h2 no gaps (bits)": 2.9921290532753773
+  },
+  "hebrew_1204_philosophy, spaces removed": {
+   "different signs": 27,
+   "signs covering 99%": 23,
+   "ioc times flat": 1.7357624483630907,
+   "h1 (bits)": 4.236875334088955,
+   "h2 no gaps (bits)": 3.796302496188524
+  },
+  "hebrew_1204_philosophy, space as a sign": {
+   "different signs": 28,
+   "signs covering 99%": 24,
+   "ioc times flat": 2.2235003759395697,
+   "h1 (bits)": 4.124000155537317,
+   "h2 no gaps (bits)": 3.4172593443045667
+  },
+  "finnish_1849_verse, spaces removed": {
+   "different signs": 19,
+   "signs covering 99%": 17,
+   "ioc times flat": 1.6019514270702047,
+   "h1 (bits)": 3.7890999968396795,
+   "h2 no gaps (bits)": 3.294401584068376
+  },
+  "finnish_1849_verse, space as a sign": {
+   "different signs": 20,
+   "signs covering 99%": 18,
+   "ioc times flat": 1.6256693167174554,
+   "h1 (bits)": 3.849607417190174,
+   "h2 no gaps (bits)": 3.1987033624423438
+  }
+ },
+ "planted controls": {
+  "plain German, spaces removed": {
+   "signs (tokens)": 27578,
+   "different signs": 26,
+   "signs covering 99%": 21,
+   "ioc times flat": 1.98923234617515,
+   "h1 (bits)": 4.056844309941705,
+   "h2 no gaps (bits)": 3.1994547513674565,
+   "rare-sign share": 0.11538461538461539,
+   "mean line length (signs)": 41.97564687975647,
+   "order information (bits)": 0.8017239049541679,
+   "order share of shelf": 1.9972256802989532
+  },
+  "simple substitution, spaces removed": {
+   "signs (tokens)": 27578,
+   "different signs": 26,
+   "signs covering 99%": 21,
+   "ioc times flat": 1.98923234617515,
+   "h1 (bits)": 4.056844309941705,
+   "h2 no gaps (bits)": 3.1994547513674565,
+   "rare-sign share": 0.11538461538461539,
+   "mean line length (signs)": 41.97564687975647,
+   "order information (bits)": 0.8010146793440637,
+   "order share of shelf": 1.995458883035116
+  },
+  "homophonic, spaces removed": {
+   "signs (tokens)": 27578,
+   "different signs": 77,
+   "signs covering 99%": 72,
+   "ioc times flat": 1.0697539528380655,
+   "h1 (bits)": 6.186375485773004,
+   "h2 no gaps (bits)": 5.2039717621843975,
+   "rare-sign share": 0.03896103896103896,
+   "mean line length (signs)": 41.97564687975647,
+   "order information (bits)": 0.7876095111044515,
+   "order share of shelf": 1.9620644113330257
+  },
+  "homophonic, spaces enciphered as a letter": {
+   "signs (tokens)": 27578,
+   "different signs": 77,
+   "signs covering 99%": 72,
+   "ioc times flat": 1.0777897020693932,
+   "h1 (bits)": 6.177931285901815,
+   "h2 no gaps (bits)": 5.021457106128326,
+   "rare-sign share": 0.03896103896103896,
+   "mean line length (signs)": 41.97564687975647,
+   "order information (bits)": 0.9569946800320815,
+   "order share of shelf": 2.3840306358069965
+  },
+  "verbose (1-3 signs a letter), spaces removed": {
+   "signs (tokens)": 27578,
+   "different signs": 15,
+   "signs covering 99%": 15,
+   "ioc times flat": 1.4510183398482615,
+   "h1 (bits)": 3.6111858877182925,
+   "h2 no gaps (bits)": 2.1211500403722776,
+   "rare-sign share": 0.0,
+   "mean line length (signs)": 41.97564687975647,
+   "order information (bits)": 1.415616444249056,
+   "order share of shelf": 3.52653263603177
+  },
+  "random signs": {
+   "signs (tokens)": 27578,
+   "different signs": 77,
+   "signs covering 99%": 77,
+   "ioc times flat": 0.9995290292120781,
+   "h1 (bits)": 6.265130262116359,
+   "h2 no gaps (bits)": 6.100128316214822,
+   "rare-sign share": 0.0,
+   "mean line length (signs)": 41.97564687975647,
+   "order information (bits)": 0.004708540644046494,
+   "order share of shelf": 0.011729746653317802
+  }
+ },
+ "nearest planted kind": {
+  "distances": {
+   "plain German, spaces removed": 4.341814375065862,
+   "simple substitution, spaces removed": 4.342063804246751,
+   "homophonic, spaces removed": 5.831905612152391,
+   "homophonic, spaces enciphered as a letter": 5.784539493621969,
+   "verbose (1-3 signs a letter), spaces removed": 6.931567809555646,
+   "random signs": 7.13447013489558
+  },
+  "nearest": "plain German, spaces removed",
+  "second": "simple substitution, spaces removed",
+  "ratio": 0.9999425551553054,
+  "features": [
+   "signs covering 99%",
+   "ioc times flat",
+   "h2 no gaps (bits)",
+   "order share of shelf",
+   "rare-sign share"
+  ]
+ },
+ "predictions": {
+  "random?": {
+   "answer": "no",
+   "order information (bits)": 1.0637416084248177,
+   "mark": 0.16153255632928643
+  },
+  "plain language?": {
+   "answer": "no (words cannot be tested: no word spaces)"
+  },
+  "simple substitution solvable?": {
+   "answer": "no: first-look solver skipped or failed",
+   "first look detail": "118 signs: too many for a one-for-one letter substitution"
+  },
+  "distinct signs": {
+   "all": 118,
+   "covering 99%": 77,
+   "looks like (sign count rule)": "a syllabary or an alphabet with extra signs (36-100)"
+  },
+  "sign entropy h1 (bits)": 6.029956518496154,
+  "next-sign unsureness h2, no gaps (bits)": 4.709668922349134,
+  "word length and spacing": "no word spaces in the transcription; word length cannot be measured; mean line 42.3 signs",
+  "kind by planted controls": {
+   "plain German, spaces removed": 4.34,
+   "simple substitution, spaces removed": 4.34,
+   "homophonic, spaces enciphered as a letter": 5.78,
+   "homophonic, spaces removed": 5.83,
+   "verbose (1-3 signs a letter), spaces removed": 6.93,
+   "random signs": 7.13
+  },
+  "best single verdict": "plain German, spaces removed (nearest planted control)",
+  "confidence": "low",
+  "verdict from": "extra diagnostics (chain said: cannot-tell)"
+ }
+}
