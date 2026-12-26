@@ -22,6 +22,8 @@ Update, 26 December 2026: the music test adds 8 counted tests on the book (4 tun
 
 Update, 26 December 2026: the held-back plan ran only dry runs on open pages, to check its own method: 40 fake held-back sets (20 to measure power, 20 with the effect removed), 540 claim runs in all, plus 41 published open-page numbers recomputed ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)). These are method checks, not tests on the book, so the floor above does not change. Nothing was opened, so the held-back count is unchanged: 25 leaves, never opened for analysis.
 
+Update, 26 December 2026: the neighbour-repeat test adds 192 tests on the book (64 kinds of text, each against 3 of the book's numbers; 179 under 0.05 raw, none after Holm, which cannot go below about 0.19 with 2,000 resamples); its 13 planted-check cells are not counted ([NEIGHREP.md](NEIGHREP.md)). So the floor rises to at least about 5,408 (4,988 stated + 192 = 5,180 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.
@@ -164,6 +166,7 @@ Each write-up gets one of five grades. A few rules I kept to:
 | 45 | counts\README.md | Not dated | Can petals and leaves be counted? | No count; 10 pages, 2 AI counters | Not stated | None | None | Leaves matched on 8 of 9 pages | Counting works for leaves; not yet compared with the text | Exploratory only |
 | 46 | second-look\REPORT.md (a separate model) | Not dated | What makes the tie? | 22 formal checks; roughly 150 to 200 statistics on its first half (second-look\PREDICTIONS.md) | Yes (predictions written before its second half) | Its own second half, a different split (42 and 42 leaves, its own seed) | Not stated | 21 of 22 held | The tie is made one sign at a time and broken by drawings and line ends | Confirmed on reused data |
 | 47 | skills\README.md (smoke tests) | 26 Dec | Does the early stop work on known texts? | 6 first-look runs (skills\README.md "How many tests") | Yes (marks fixed first) | First half of the Voynich text; each test text has 20% held back | None | 3 of 3 known texts right; one extra plain-Latin text missed | The first two skills work on plain, swapped and random texts | Method test (known answer) |
+| 48 | NEIGHREP.md | 26 Dec | Which kinds of text give both the book's neighbour-repeat ratio (1.45) and its raw rate (about 1 in 100)? | 192 (64 cells x 3 measures) + 13 planted-check cells (NEIGHREP.md "Counting the tests") | Yes (NEIGHREP-PLAN.md, results\neighrep_plan.json) | First half only | Holm reported (none pass; 2,000 resamples cannot go below about 0.19); verdict uses a pre-set 95% range | 0 of 64 cells match both; 13 of 192 tests inside the range; 3 of 3 planted checks pass | Nothing: no kind tried gives both numbers; only planted word doubling in Latin did | Exploratory only |
 
 ### E. Pages that run no tests
 

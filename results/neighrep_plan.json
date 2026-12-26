@@ -1,0 +1,691 @@
+{
+ "written": "2026-12-26, before any comparison text was made or measured (only the book's own values had been computed, to set the targets)",
+ "half": "explore (first) half of the open pages only, Currier B layout (36 pages, 9,416 words, 8,404 neighbouring pairs inside lines). Second half and held-back leaves not used.",
+ "measures": {
+  "raw_rate": "B1_repeat_prev in src/favourites_run.py order_measures: share of neighbouring word pairs inside one line where the word is exactly the word just before: ((tok[1:]==tok[:-1]) & same line).sum() / (same-line pairs).",
+  "shuffle": "favourites_run.within_page: each page's words put in random order on that page's own places (words can move between lines of the page). Book: 1,000 shuffles with favourites_plan seed 'shuffle'. Each comparison sample: 200 shuffles, seed crc32('20261226|<cell>|<sample>').",
+  "ratio": "raw_rate / mean raw_rate over the shuffles (favourites_run.stat 'ratio').",
+  "near_rate": "F2_near_adjacent in order_measures: share of same-line neighbouring pairs whose two words are one sign apart (one sign changed, added or dropped; favourites_run.Text near_codes). Signs: EVA glyphs for the book, the Timm-Schinner sample and the line-makers; one character = one sign for every other text."
+ },
+ "book_targets": {
+  "raw_rate": 0.009638267491670634,
+  "ratio": 1.4544801580175977,
+  "near_rate": 0.04128986197049024,
+  "near_ratio": 1.4173389155519251,
+  "shuffle_rate": 0.006626606377915278,
+  "repeats": 81,
+  "pairs": 8404
+ },
+ "reproduces_published": "yes: raw 0.009638, ratio 1.4545, near 0.04129 (results/favourites_book_B_explore.json)",
+ "tolerance": {
+  "method": "resample the book's 36 first-half pages with replacement, 2,000 draws, seed 20261226; ratio = resampled repeats / resampled per-page shuffle expectation (1,000 shuffles); range = 2.5% to 97.5% of the draws",
+  "raw_rate": [
+   0.007082837567843601,
+   0.01222980294170933
+  ],
+  "ratio": [
+   1.1357535582677736,
+   1.7427989752803463
+  ],
+  "near_rate": [
+   0.036220946556862706,
+   0.046671208252165586
+  ]
+ },
+ "match_rule": "A cell matches on a measure if the median of its samples lies inside the book's range above. 'Matches both' = ratio AND raw rate. 'Matches all three' = both plus near rate. Also reported: the share of single samples inside the range.",
+ "p_values": "For each cell and measure: two-sided bootstrap p of the cell median against the book's 2,000 draws, p = min(1, 2*min((#draws<=x)+1, (#draws>=x)+1)/2001). 'Differs from the book' = p < 0.05, reported raw and after Holm over all match tests, side by side.",
+ "tests": {
+  "match_cells": 64,
+  "measures_per_cell": 3,
+  "match_tests": 192,
+  "planted_check_cells": 13,
+  "note": "match tests compare text kinds with the book's first-half values; the book itself is measured once (its values were already published)."
+ },
+ "planted_checks": {
+  "P1_substitution": "Latin with letters swapped: raw rate and near rate identical to plain Latin in every paired sample; ratio median within 0.1 of plain Latin's.",
+  "P2_doubling": "For each language and each rate r (0.005, 0.01): median over the 10 paired samples of (raw rate doubled - raw rate plain) between 0.5r and 1.5r, and ratio higher than the paired plain sample in at least 9 of 10.",
+  "P3_word_shuffle": "Whole-sample word shuffle: median ratio between 0.8 and 1.2 in every language.",
+  "rule": "If any planted check fails, the whole run is reported as 'method not trusted'."
+ },
+ "verdict_rule": {
+  "lead": "at least one match cell matches on all three measures, the planted checks pass, and (for kinds built from the four prose languages) it does so in at least 2 languages",
+  "nothing": "no match cell matches on both ratio and raw rate, and the planted checks pass",
+  "cannot tell": "anything else (only partial matches, a match in one language only, or a planted check fails)",
+  "meaning": "A match only means this feature does not rule the kind out. It is not evidence the book is that kind."
+ },
+ "seed": 20261226,
+ "samples": "10 seeded samples per cell; each sample from prose takes a seeded random start (the same start for the same language and sample number across kinds, so samples pair up), then is changed and poured into the book's first-half page and line sizes. Exceptions fixed now: the two saved line-makers have 3 saved seeds each (no generator is re-run); the Timm-Schinner sample (10,902 words) gives 10 heavily overlapping windows; the recipes (11,310 words) and plant catalogue (17,853 words) windows overlap too; Hebrew has no syllable variant (no written vowels).",
+ "construction": {
+  "1": "plain words from data/compare (Latin 1484, Italian 1350s, German 1464, Hebrew 1204)",
+  "2": "a random one-to-one letter swap of the Latin sample",
+  "3": "controls.verbose_key: each plaintext letter a fixed group of 1 to 3 signs; spaces dropped and new word breaks every 1, 2 or 3 plaintext letters (running across plaintext word breaks), or at plaintext syllables (simple vowel rule)",
+  "4": "one_to_one_top300: the sample's 300 commonest words each get their own random code word (4 to 6 signs), other words kept; many_to_one_top100_to_10: the 100 commonest words share 10 code words at random (10 words per code word)",
+  "5": "keep the first 2, or first 3, letters of every word; Latin only: cut the longest of a fixed list of Latin endings when 3 or more letters stay",
+  "6": "Linnaeus plant catalogue (data/compare/latin_1753_catalogue) and the recipe roll of about 1390 (recipes_make)",
+  "7": "numbers_make.make, variant 'plain': roman small (additive numerals), base amounts (base 20, one made-up sign per digit), multi amounts (each digit a group of 1 to 3 signs), table slow and table fast (star-table degrees and minutes); seeds 1000 to 1009",
+  "8": "plain prose with each word written twice at random with chance 0.005 or 0.01",
+  "9": "Timm-Schinner published copy-and-change sample (data/timm_schinner); line-maker v2 and v5 texts saved in results/favourites_maker_texts_B_explore.json",
+  "10": "letter chain (spaces included) of order 2, 3 or 4 trained on the first 60,000 words of each language's separate training part (data/compare/*.train.txt)",
+  "11": "the plain sample's words shuffled over the whole sample",
+  "12": "Gregorian chant Latin words from GregoBase gabc files (music removed, duplicates dropped), chants joined in seeded random order: all chants; or only Kyries, psalms, responsories and the 'varia' group (pieces with refrains); and Finnish verse (Kalevala)",
+  "13": "words of 1 to 3 syllables (chance 0.3, 0.45, 0.25), each syllable drawn by a Zipf law (weight 1/rank) from a seeded stock of 8, 16 or 32 consonant-vowel syllables"
+ },
+ "cells": [
+  {
+   "kind_number": 1,
+   "kind": "plain prose",
+   "variant": "plain",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 1,
+   "kind": "plain prose",
+   "variant": "plain",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 1,
+   "kind": "plain prose",
+   "variant": "plain",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 1,
+   "kind": "plain prose",
+   "variant": "plain",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 2,
+   "kind": "simple substitution",
+   "variant": "letters swapped",
+   "source": "latin_1484_travel",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 1 letters",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 1 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 1 letters",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 1 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 2 letters",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 2 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 2 letters",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 2 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 3 letters",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 3 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 3 letters",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 3 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks at syllables",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks at syllables",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks at syllables",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "one_to_one_top300",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "one_to_one_top300",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "one_to_one_top300",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "one_to_one_top300",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "many_to_one_top100_to_10",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "many_to_one_top100_to_10",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "many_to_one_top100_to_10",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 4,
+   "kind": "code book",
+   "variant": "many_to_one_top100_to_10",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 2 letters",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 2 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 2 letters",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 2 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 3 letters",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 3 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 3 letters",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "first 3 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 5,
+   "kind": "heavy abbreviation",
+   "variant": "Latin endings cut",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 6,
+   "kind": "list or recipes",
+   "variant": "plant catalogue 1753",
+   "source": "latin_1753_catalogue",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 6,
+   "kind": "list or recipes",
+   "variant": "recipes about 1390",
+   "source": "recipes_1390",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 7,
+   "kind": "numbers in a made-up numeral system",
+   "variant": "roman small",
+   "source": "numbers_make",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 7,
+   "kind": "numbers in a made-up numeral system",
+   "variant": "base amounts",
+   "source": "numbers_make",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 7,
+   "kind": "numbers in a made-up numeral system",
+   "variant": "multi amounts",
+   "source": "numbers_make",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 7,
+   "kind": "numbers in a made-up numeral system",
+   "variant": "table slow",
+   "source": "numbers_make",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 7,
+   "kind": "numbers in a made-up numeral system",
+   "variant": "table fast",
+   "source": "numbers_make",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.005",
+   "source": "latin_1484_travel",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.005",
+   "source": "italian_1350s_chronicle",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.005",
+   "source": "german_1464_building",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.005",
+   "source": "hebrew_1204_philosophy",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.01",
+   "source": "latin_1484_travel",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.01",
+   "source": "italian_1350s_chronicle",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.01",
+   "source": "german_1464_building",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 8,
+   "kind": "prose with words doubled",
+   "variant": "rate 0.01",
+   "source": "hebrew_1204_philosophy",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 9,
+   "kind": "project text-makers",
+   "variant": "copy-and-change sample (Timm and Schinner)",
+   "source": "timm",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 9,
+   "kind": "project text-makers",
+   "variant": "line-maker 2 (saved)",
+   "source": "maker_v2",
+   "role": "match",
+   "samples": 3
+  },
+  {
+   "kind_number": 9,
+   "kind": "project text-makers",
+   "variant": "line-maker 5 (saved)",
+   "source": "maker_v5_full",
+   "role": "match",
+   "samples": 3
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 2",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 2",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 2",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 2",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 3",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 3",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 3",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 3",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 4",
+   "source": "latin_1484_travel",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 4",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 4",
+   "source": "german_1464_building",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 10,
+   "kind": "letter-chain gibberish",
+   "variant": "order 4",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 11,
+   "kind": "word-shuffled prose",
+   "variant": "whole sample shuffled",
+   "source": "latin_1484_travel",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 11,
+   "kind": "word-shuffled prose",
+   "variant": "whole sample shuffled",
+   "source": "italian_1350s_chronicle",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 11,
+   "kind": "word-shuffled prose",
+   "variant": "whole sample shuffled",
+   "source": "german_1464_building",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 11,
+   "kind": "word-shuffled prose",
+   "variant": "whole sample shuffled",
+   "source": "hebrew_1204_philosophy",
+   "role": "check",
+   "samples": 10
+  },
+  {
+   "kind_number": 12,
+   "kind": "liturgical or poetic",
+   "variant": "Gregorian chant texts, all",
+   "source": "gregobase",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 12,
+   "kind": "liturgical or poetic",
+   "variant": "chant texts with refrains (Kyrie, psalm, responsory, varia)",
+   "source": "gregobase",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 12,
+   "kind": "liturgical or poetic",
+   "variant": "Finnish verse (Kalevala)",
+   "source": "finnish_1849_verse",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 13,
+   "kind": "syllable chant",
+   "variant": "stock of 8 syllables, Zipf law",
+   "source": "made",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 13,
+   "kind": "syllable chant",
+   "variant": "stock of 16 syllables, Zipf law",
+   "source": "made",
+   "role": "match",
+   "samples": 10
+  },
+  {
+   "kind_number": 13,
+   "kind": "syllable chant",
+   "variant": "stock of 32 syllables, Zipf law",
+   "source": "made",
+   "role": "match",
+   "samples": 10
+  }
+ ]
+}

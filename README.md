@@ -74,6 +74,9 @@ Looked for and not found:
   first half only ([FAVOURITES.md](FAVOURITES.md)).
 - A near copy sitting directly under the word it copies: not found, first half only ([UNDER2.md](UNDER2.md)).
 - A text-maker version 5 that comes closer than versions 2 to 4: no, first half only ([LINEMAKER5.md](LINEMAKER5.md)).
+- A kind of text that repeats the word just before as the book does, both as often and as far above a shuffle: none of the
+  64 tried (each kind in each language counted once), including verbose ciphers and code books, first half only
+  ([NEIGHREP.md](NEIGHREP.md)).
 
 Open:
 
@@ -82,7 +85,7 @@ Open:
 - Verbose ciphers (each letter written as a group of signs) of other designs: our workflow still cannot detect them
   ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 - Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried
-  does; not yet compared with verbose-cipher or code-book texts, first half only ([FAVOURITES.md](FAVOURITES.md)).
+  does; no kind of text tried gives it either, first half only ([FAVOURITES.md](FAVOURITES.md), [NEIGHREP.md](NEIGHREP.md)).
 - Picture labels do not behave like names of their section, but turn up on their own page a little more than chance
   ([LABELREF.md](LABELREF.md)).
 - The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
@@ -98,8 +101,7 @@ Open:
    ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
 2. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
    workflow is judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
-3. Run the neighbour-repeat measure on verbose-cipher and code-book texts ([FAVOURITES.md](FAVOURITES.md)).
-4. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
+3. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
    is run ([PLANTS-AI.md](PLANTS-AI.md)).
 
 The longer list is in [STATUS.md](STATUS.md).
@@ -162,6 +164,8 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
 | [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No sign of it sideways |
 | [UNDER2.md](UNDER2.md) | Settles the two tests above: a near copy does not sit directly under its source |
 | [FAVOURITES.md](FAVOURITES.md) | Pages favour their own words no more than prose; the repeat of the word just before is unusual |
+| [NEIGHREP.md](NEIGHREP.md) | Which kinds of text repeat the word just before as the book does? Nothing: none of 64 gives both numbers |
+| [NEIGHREP-PLAN.md](NEIGHREP-PLAN.md) | The plan for that test, fixed before any comparison text was made |
 | [ALTLINES.md](ALTLINES.md) | One bathing-page word comes back two lines down; unexplained, not a lead |
 | [CYCLES.md](CYCLES.md) | No count of 28, 29 or 30 days on the zodiac and bathing pages |
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them |

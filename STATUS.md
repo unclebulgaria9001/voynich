@@ -22,6 +22,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: front page tidied, stale numbers corrected ([README.md](README.md)).
 
+26 December 2026: which kinds of text repeat the word just before as the book does? Nothing: none of 64 tried (plain prose, verbose ciphers, code books, abbreviation, numbers, chant, gibberish and more) gives both the book's rate of about 1 in 100 and its 1.45 times a shuffle. Kinds made from real-language prose sit at 0.03 to 0.8 times a shuffle; kinds that reach the rate do it by using a few short units very often. A planted habit of doubling words landed inside in Latin only, and still missed the near-repeat rate. First half only ([NEIGHREP.md](NEIGHREP.md)).
+
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
@@ -153,6 +155,9 @@ Done:
 - Page favourites, with the checks written down first ([FAVOURITES.md](FAVOURITES.md)): pages lean on their own
   favourite words about as much as prose does; the repeat of the word just before is the unusual part (first half only).
 - A note on how many tests we have run ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
+- The neighbour-repeat measure on verbose-cipher, code-book and other texts, with the plan fixed first
+  ([NEIGHREP-PLAN.md](NEIGHREP-PLAN.md), [NEIGHREP.md](NEIGHREP.md)): none of 64 kinds gives both of the book's
+  numbers (first half only).
 - Text-maker version 5, with Grok 4.7's never-repeat rule: no closer to the book than versions 2 to 4, first half
   only ([LINEMAKER5.md](LINEMAKER5.md)).
 - **Round 11** ([ROUND11.md](ROUND11.md)) is complete: all 13 models answered. Twelve say the writing process sets
@@ -201,23 +206,22 @@ Still to do:
    judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 2. Perhaps a second, weaker plant-name run with the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)), declared separately before it is run.
-3. Run the neighbour-repeat measure on verbose-cipher and code-book texts ([FAVOURITES.md](FAVOURITES.md)).
-4. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (reused
+3. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (reused
    pages, best of several versions: that half was scored three times); our best cipher hit 1.
    Version 2 misses near copies; version 3 gets them but re-uses words too much; no version yet has the book's heavy
    reuse, its many once-only words and its near copies all at once ([LINEMAKER.md](LINEMAKER.md)). Grok 4.7's
    rule that a built word may never repeat was tried in version 5 and helps only a little
    ([LINEMAKER5.md](LINEMAKER5.md)). Still to try: tighter word shape, and the same maker for Currier A.
-5. **Run the page-setting test on a second transliteration.** `-ain` against `-aiin` rests on counting short strokes,
+4. **Run the page-setting test on a second transliteration.** `-ain` against `-aiin` rests on counting short strokes,
    which transcribers find hard.
-6. **Does the front sign of a line-first word depend on the line above?** The undressing test hints that it does. This
+5. **Does the front sign of a line-first word depend on the line above?** The undressing test hints that it does. This
    would tie the dressing to the known habit that a line avoids the first sign of the line above
    ([LINESTARTS.md](LINESTARTS.md)).
-7. **Do near-copy pairs look alike as handwriting?**
-8. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
+6. **Do near-copy pairs look alike as handwriting?**
+7. **The remaining blind-reading leads:** a rare form running over neighbouring lines, the same word ending lines in a
    row, and hidden paragraph starts inside long bath-section paragraphs. Also the other blind tests from round 9:
    spot-the-fake-line and find-the-seam.
-9. **Smaller items still owed:** confidence ranges across all tests, and a planted check for the "not a plain
+8. **Smaller items still owed:** confidence ranges across all tests, and a planted check for the "not a plain
    language" claim.
 
 Every other untested idea from the rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).

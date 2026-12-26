@@ -19,6 +19,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: the plan for opening the held-back leaves once is frozen and public. It will check 7 earlier claims on 21 fresh leaves, with pass marks fixed in advance, and keep 4 leaves sealed. Nothing has been opened yet; the run follows after a 24-hour wait for comments ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
 
+26 December 2026: which kinds of text repeat the word just before as the book does? Nothing: none of 64 tried (plain prose, verbose ciphers, code books, abbreviation, numbers, chant, gibberish and more) gives both the book's rate of about 1 in 100 and its 1.45 times a shuffle. Kinds made from real-language prose sit at 0.03 to 0.8 times a shuffle; kinds that reach the rate do it by using a few short units very often. A planted habit of doubling words landed inside in Latin only, and still missed the near-repeat rate. First half only ([NEIGHREP.md](NEIGHREP.md)).
+
 ## How to read the verdict
 
 - **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept

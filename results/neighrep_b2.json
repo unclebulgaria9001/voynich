@@ -1,0 +1,840 @@
+{
+ "half": "explore (first) layout only, Currier B",
+ "group": "b",
+ "cells": {
+  "3|breaks every 1 letters|italian_1350s_chronicle": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 1 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.04224178962398858,
+     "shuffle_rate": 0.07645525940028558,
+     "ratio": 0.5525033850559506,
+     "near_rate": 0.4589481199428843,
+     "near_shuffle_rate": 0.43595966206568304,
+     "near_ratio": 1.0527306993685526,
+     "repeats": 355,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start1": {
+     "raw_rate": 0.04450261780104712,
+     "shuffle_rate": 0.07598048548310327,
+     "ratio": 0.5857111535690795,
+     "near_rate": 0.38945740123750594,
+     "near_shuffle_rate": 0.3344109947643979,
+     "near_ratio": 1.1646070474204648,
+     "repeats": 374,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start2": {
+     "raw_rate": 0.042003807710613995,
+     "shuffle_rate": 0.07733162779628748,
+     "ratio": 0.5431646650612791,
+     "near_rate": 0.42253688719657306,
+     "near_shuffle_rate": 0.3871876487386959,
+     "near_ratio": 1.0912974331000254,
+     "repeats": 353,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start3": {
+     "raw_rate": 0.04093288910042837,
+     "shuffle_rate": 0.07669145644930986,
+     "ratio": 0.5337346687043746,
+     "near_rate": 0.43300809138505475,
+     "near_shuffle_rate": 0.4191266063779153,
+     "near_ratio": 1.0331200281630961,
+     "repeats": 344,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start4": {
+     "raw_rate": 0.04712041884816754,
+     "shuffle_rate": 0.0771460019038553,
+     "ratio": 0.6107953449991131,
+     "near_rate": 0.36208948119942885,
+     "near_shuffle_rate": 0.36947405997144217,
+     "near_ratio": 0.9800132686646957,
+     "repeats": 396,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start5": {
+     "raw_rate": 0.040694907187053785,
+     "shuffle_rate": 0.0760477153736316,
+     "ratio": 0.535123336540944,
+     "near_rate": 0.46311280342693956,
+     "near_shuffle_rate": 0.4874607329842932,
+     "near_ratio": 0.9500515058755754,
+     "repeats": 342,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start6": {
+     "raw_rate": 0.044264635887672536,
+     "shuffle_rate": 0.0773286530223703,
+     "ratio": 0.572422176743041,
+     "near_rate": 0.32793907663017613,
+     "near_shuffle_rate": 0.35293550690147546,
+     "near_ratio": 0.9291756431911589,
+     "repeats": 372,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start7": {
+     "raw_rate": 0.04462160875773441,
+     "shuffle_rate": 0.07587993812470253,
+     "ratio": 0.5880554183426245,
+     "near_rate": 0.4823893384102808,
+     "near_shuffle_rate": 0.4945139219419324,
+     "near_ratio": 0.9754818155896624,
+     "repeats": 375,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start8": {
+     "raw_rate": 0.045454545454545456,
+     "shuffle_rate": 0.07565564017134697,
+     "ratio": 0.6008084176090341,
+     "near_rate": 0.33448357924797717,
+     "near_shuffle_rate": 0.328380533079486,
+     "near_ratio": 1.0185852861351372,
+     "repeats": 382,
+     "pairs": 8404,
+     "distinct_words": 21
+    },
+    "start9": {
+     "raw_rate": 0.045335554497858165,
+     "shuffle_rate": 0.07767967634459781,
+     "ratio": 0.5836218253117246,
+     "near_rate": 0.4420514040932889,
+     "near_shuffle_rate": 0.41030759162303665,
+     "near_ratio": 1.0773658911468944,
+     "repeats": 381,
+     "pairs": 8404,
+     "distinct_words": 21
+    }
+   }
+  },
+  "3|breaks every 1 letters|hebrew_1204_philosophy": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 1 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.020585435506901475,
+     "shuffle_rate": 0.0684560923369824,
+     "ratio": 0.3007100581430719,
+     "near_rate": 0.28069966682532127,
+     "near_shuffle_rate": 0.26689909566872916,
+     "near_ratio": 1.0517070734991218,
+     "repeats": 173,
+     "pairs": 8404,
+     "distinct_words": 26
+    },
+    "start1": {
+     "raw_rate": 0.02570204664445502,
+     "shuffle_rate": 0.07118217515468825,
+     "ratio": 0.36107419573230354,
+     "near_rate": 0.49190861494526417,
+     "near_shuffle_rate": 0.46055747263207997,
+     "near_ratio": 1.068072160753386,
+     "repeats": 216,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start2": {
+     "raw_rate": 0.021656354117087103,
+     "shuffle_rate": 0.06639873869585912,
+     "ratio": 0.32615610691468866,
+     "near_rate": 0.32639219419324134,
+     "near_shuffle_rate": 0.32223584007615425,
+     "near_ratio": 1.0128984848988394,
+     "repeats": 182,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start3": {
+     "raw_rate": 0.0274869109947644,
+     "shuffle_rate": 0.07106913374583532,
+     "ratio": 0.38676299465061575,
+     "near_rate": 0.3538791051880057,
+     "near_shuffle_rate": 0.32504759638267494,
+     "near_ratio": 1.0886993447303874,
+     "repeats": 231,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start4": {
+     "raw_rate": 0.020823417420276057,
+     "shuffle_rate": 0.06828593526891956,
+     "ratio": 0.3049444565454149,
+     "near_rate": 0.3106853879105188,
+     "near_shuffle_rate": 0.29953415040456927,
+     "near_ratio": 1.0372286014495775,
+     "repeats": 175,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start5": {
+     "raw_rate": 0.028676820561637315,
+     "shuffle_rate": 0.06942170395049976,
+     "ratio": 0.4130814850365088,
+     "near_rate": 0.36208948119942885,
+     "near_shuffle_rate": 0.3281003093764874,
+     "near_ratio": 1.103593842649931,
+     "repeats": 241,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start6": {
+     "raw_rate": 0.03426939552594003,
+     "shuffle_rate": 0.06881485007139458,
+     "ratio": 0.4979941900677825,
+     "near_rate": 0.3787482151356497,
+     "near_shuffle_rate": 0.3665355782960495,
+     "near_ratio": 1.0333191034179392,
+     "repeats": 288,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start7": {
+     "raw_rate": 0.02760590195145169,
+     "shuffle_rate": 0.06571573060447405,
+     "ratio": 0.4200805758000996,
+     "near_rate": 0.2604712041884817,
+     "near_shuffle_rate": 0.25728641123274626,
+     "near_ratio": 1.0123783955028018,
+     "repeats": 232,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start8": {
+     "raw_rate": 0.026653974297953357,
+     "shuffle_rate": 0.06802950975725845,
+     "ratio": 0.3918001819072273,
+     "near_rate": 0.25571156592099,
+     "near_shuffle_rate": 0.2711405283198477,
+     "near_ratio": 0.9430960672147946,
+     "repeats": 224,
+     "pairs": 8404,
+     "distinct_words": 27
+    },
+    "start9": {
+     "raw_rate": 0.026653974297953357,
+     "shuffle_rate": 0.06749881009043313,
+     "ratio": 0.3948806543736558,
+     "near_rate": 0.31865778200856737,
+     "near_shuffle_rate": 0.30735959067110896,
+     "near_ratio": 1.0367588703277135,
+     "repeats": 224,
+     "pairs": 8404,
+     "distinct_words": 27
+    }
+   }
+  },
+  "3|breaks every 2 letters|italian_1350s_chronicle": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 2 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.004402665397429796,
+     "shuffle_rate": 0.008428129462160877,
+     "ratio": 0.5223775236481717,
+     "near_rate": 0.045454545454545456,
+     "near_shuffle_rate": 0.04806401713469777,
+     "near_ratio": 0.9457084148243506,
+     "repeats": 37,
+     "pairs": 8404,
+     "distinct_words": 246
+    },
+    "start1": {
+     "raw_rate": 0.004640647310804379,
+     "shuffle_rate": 0.008373393622084722,
+     "ratio": 0.5542134432286485,
+     "near_rate": 0.0736554021894336,
+     "near_shuffle_rate": 0.07946335078534031,
+     "near_ratio": 0.9269103487518906,
+     "repeats": 39,
+     "pairs": 8404,
+     "distinct_words": 248
+    },
+    "start2": {
+     "raw_rate": 0.0038077106139933364,
+     "shuffle_rate": 0.008673845787720133,
+     "ratio": 0.438987584882365,
+     "near_rate": 0.04902427415516421,
+     "near_shuffle_rate": 0.05211565920990004,
+     "near_ratio": 0.9406822229325541,
+     "repeats": 32,
+     "pairs": 8404,
+     "distinct_words": 243
+    },
+    "start3": {
+     "raw_rate": 0.0038077106139933364,
+     "shuffle_rate": 0.008498929081389814,
+     "ratio": 0.44802240112005604,
+     "near_rate": 0.06104236078058067,
+     "near_shuffle_rate": 0.05272965254640647,
+     "near_ratio": 1.157647695987724,
+     "repeats": 32,
+     "pairs": 8404,
+     "distinct_words": 245
+    },
+    "start4": {
+     "raw_rate": 0.003926701570680628,
+     "shuffle_rate": 0.008676225606853879,
+     "ratio": 0.45258177329767535,
+     "near_rate": 0.060328415040456926,
+     "near_shuffle_rate": 0.05730485483103284,
+     "near_ratio": 1.0527627234784775,
+     "repeats": 33,
+     "pairs": 8404,
+     "distinct_words": 238
+    },
+    "start5": {
+     "raw_rate": 0.00404569252736792,
+     "shuffle_rate": 0.00832817705854355,
+     "ratio": 0.4857836833833406,
+     "near_rate": 0.06485007139457401,
+     "near_shuffle_rate": 0.060715135649690624,
+     "near_ratio": 1.0681038706516413,
+     "repeats": 34,
+     "pairs": 8404,
+     "distinct_words": 245
+    },
+    "start6": {
+     "raw_rate": 0.0038077106139933364,
+     "shuffle_rate": 0.008765468824369347,
+     "ratio": 0.4343989683024503,
+     "near_rate": 0.06461208948119943,
+     "near_shuffle_rate": 0.06139397905759163,
+     "near_ratio": 1.0524173619792423,
+     "repeats": 32,
+     "pairs": 8404,
+     "distinct_words": 246
+    },
+    "start7": {
+     "raw_rate": 0.005116611137553546,
+     "shuffle_rate": 0.008700618752974773,
+     "ratio": 0.588074398249453,
+     "near_rate": 0.05735364112327463,
+     "near_shuffle_rate": 0.05719538315088053,
+     "near_ratio": 1.0027669711028355,
+     "repeats": 43,
+     "pairs": 8404,
+     "distinct_words": 239
+    },
+    "start8": {
+     "raw_rate": 0.0038077106139933364,
+     "shuffle_rate": 0.008767848643503093,
+     "ratio": 0.4342810612743435,
+     "near_rate": 0.046287482151356495,
+     "near_shuffle_rate": 0.04745537839124227,
+     "near_ratio": 0.9753895916653084,
+     "repeats": 32,
+     "pairs": 8404,
+     "distinct_words": 242
+    },
+    "start9": {
+     "raw_rate": 0.00475963826749167,
+     "shuffle_rate": 0.008693479295573537,
+     "ratio": 0.5474952094169175,
+     "near_rate": 0.0679438362684436,
+     "near_shuffle_rate": 0.06466623036649215,
+     "near_ratio": 1.0506849693166866,
+     "repeats": 40,
+     "pairs": 8404,
+     "distinct_words": 247
+    }
+   }
+  },
+  "3|breaks every 2 letters|hebrew_1204_philosophy": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 2 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.005235602094240838,
+     "shuffle_rate": 0.006921703950499761,
+     "ratio": 0.7564036444902873,
+     "near_rate": 0.02962874821513565,
+     "near_shuffle_rate": 0.0383436458829129,
+     "near_ratio": 0.7727159880834161,
+     "repeats": 44,
+     "pairs": 8404,
+     "distinct_words": 475
+    },
+    "start1": {
+     "raw_rate": 0.00475963826749167,
+     "shuffle_rate": 0.007028795811518325,
+     "ratio": 0.6771626883358727,
+     "near_rate": 0.0230842455973346,
+     "near_shuffle_rate": 0.02859531175630652,
+     "near_ratio": 0.8072737864885671,
+     "repeats": 40,
+     "pairs": 8404,
+     "distinct_words": 491
+    },
+    "start2": {
+     "raw_rate": 0.005830556877677297,
+     "shuffle_rate": 0.006659923845787721,
+     "ratio": 0.87546900125067,
+     "near_rate": 0.04009995240361733,
+     "near_shuffle_rate": 0.04821751546882437,
+     "near_ratio": 0.8316470065643354,
+     "repeats": 49,
+     "pairs": 8404,
+     "distinct_words": 496
+    },
+    "start3": {
+     "raw_rate": 0.004283674440742504,
+     "shuffle_rate": 0.006598048548310328,
+     "ratio": 0.6492335437330929,
+     "near_rate": 0.038434079009995244,
+     "near_shuffle_rate": 0.04761780104712041,
+     "near_ratio": 0.8071367884451999,
+     "repeats": 36,
+     "pairs": 8404,
+     "distinct_words": 504
+    },
+    "start4": {
+     "raw_rate": 0.005354593050928129,
+     "shuffle_rate": 0.0069722751070918606,
+     "ratio": 0.767983616349518,
+     "near_rate": 0.03355544978581628,
+     "near_shuffle_rate": 0.037226320799619225,
+     "near_ratio": 0.9013904427041715,
+     "repeats": 45,
+     "pairs": 8404,
+     "distinct_words": 489
+    },
+    "start5": {
+     "raw_rate": 0.005711565920990005,
+     "shuffle_rate": 0.00670871013802951,
+     "ratio": 0.8513657325292656,
+     "near_rate": 0.0274869109947644,
+     "near_shuffle_rate": 0.03366611137553546,
+     "near_ratio": 0.8164563672993319,
+     "repeats": 48,
+     "pairs": 8404,
+     "distinct_words": 504
+    },
+    "start6": {
+     "raw_rate": 0.0041646834840552115,
+     "shuffle_rate": 0.006376725368871966,
+     "ratio": 0.653106922933383,
+     "near_rate": 0.04105188005711566,
+     "near_shuffle_rate": 0.05250892432175155,
+     "near_ratio": 0.7818076753118732,
+     "repeats": 35,
+     "pairs": 8404,
+     "distinct_words": 503
+    },
+    "start7": {
+     "raw_rate": 0.003926701570680628,
+     "shuffle_rate": 0.00609709662065683,
+     "ratio": 0.6440281030444964,
+     "near_rate": 0.03355544978581628,
+     "near_shuffle_rate": 0.036324369347929555,
+     "near_ratio": 0.923772398204868,
+     "repeats": 33,
+     "pairs": 8404,
+     "distinct_words": 509
+    },
+    "start8": {
+     "raw_rate": 0.0048786292241789625,
+     "shuffle_rate": 0.0065641361256544494,
+     "ratio": 0.7432248708420195,
+     "near_rate": 0.038196097096620654,
+     "near_shuffle_rate": 0.04814374107567824,
+     "near_ratio": 0.7933761739990115,
+     "repeats": 41,
+     "pairs": 8404,
+     "distinct_words": 484
+    },
+    "start9": {
+     "raw_rate": 0.005235602094240838,
+     "shuffle_rate": 0.006283317467872442,
+     "ratio": 0.8332544266641416,
+     "near_rate": 0.0376011423131842,
+     "near_shuffle_rate": 0.04715135649690623,
+     "near_ratio": 0.7974562156160098,
+     "repeats": 44,
+     "pairs": 8404,
+     "distinct_words": 488
+    }
+   }
+  },
+  "3|breaks every 3 letters|italian_1350s_chronicle": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 3 letters",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.00047596382674916705,
+     "shuffle_rate": 0.0016545692527367923,
+     "ratio": 0.28766630708378277,
+     "near_rate": 0.004997620180866254,
+     "near_shuffle_rate": 0.007737386958591147,
+     "near_ratio": 0.6459054209919262,
+     "repeats": 4,
+     "pairs": 8404,
+     "distinct_words": 1723
+    },
+    "start1": {
+     "raw_rate": 0.00023798191337458352,
+     "shuffle_rate": 0.0017771299381247024,
+     "ratio": 0.13391362571141613,
+     "near_rate": 0.007020466444550214,
+     "near_shuffle_rate": 0.008106258924321753,
+     "near_ratio": 0.8660550458715595,
+     "repeats": 2,
+     "pairs": 8404,
+     "distinct_words": 1690
+    },
+    "start2": {
+     "raw_rate": 0.00011899095668729176,
+     "shuffle_rate": 0.0016111375535459308,
+     "ratio": 0.07385524372230427,
+     "near_rate": 0.0041646834840552115,
+     "near_shuffle_rate": 0.006636720609233699,
+     "near_ratio": 0.6275212909009412,
+     "repeats": 1,
+     "pairs": 8404,
+     "distinct_words": 1662
+    },
+    "start3": {
+     "raw_rate": 0.00023798191337458352,
+     "shuffle_rate": 0.0017188243693479293,
+     "ratio": 0.13845621322256838,
+     "near_rate": 0.005473584007615421,
+     "near_shuffle_rate": 0.010026178010471202,
+     "near_ratio": 0.5459292665558986,
+     "repeats": 2,
+     "pairs": 8404,
+     "distinct_words": 1704
+    },
+    "start4": {
+     "raw_rate": 0.00047596382674916705,
+     "shuffle_rate": 0.0016783674440742505,
+     "ratio": 0.2835873803615739,
+     "near_rate": 0.007258448357924798,
+     "near_shuffle_rate": 0.008804735840076154,
+     "near_ratio": 0.8243800256774108,
+     "repeats": 4,
+     "pairs": 8404,
+     "distinct_words": 1649
+    },
+    "start5": {
+     "raw_rate": 0.00047596382674916705,
+     "shuffle_rate": 0.0016444550214183722,
+     "ratio": 0.2894356005788712,
+     "near_rate": 0.007139457401237506,
+     "near_shuffle_rate": 0.010381960970966206,
+     "near_ratio": 0.6876790830945559,
+     "repeats": 4,
+     "pairs": 8404,
+     "distinct_words": 1728
+    },
+    "start6": {
+     "raw_rate": 0.00023798191337458352,
+     "shuffle_rate": 0.0019121846739647784,
+     "ratio": 0.12445550715619168,
+     "near_rate": 0.004402665397429796,
+     "near_shuffle_rate": 0.008825559257496429,
+     "near_ratio": 0.4988539840906028,
+     "repeats": 2,
+     "pairs": 8404,
+     "distinct_words": 1650
+    },
+    "start7": {
+     "raw_rate": 0.00011899095668729176,
+     "shuffle_rate": 0.0016980009519276537,
+     "ratio": 0.07007708479327258,
+     "near_rate": 0.004640647310804379,
+     "near_shuffle_rate": 0.00704128986197049,
+     "near_ratio": 0.6590621039290242,
+     "repeats": 1,
+     "pairs": 8404,
+     "distinct_words": 1622
+    },
+    "start8": {
+     "raw_rate": 0.00047596382674916705,
+     "shuffle_rate": 0.0017003807710613994,
+     "ratio": 0.27991602519244224,
+     "near_rate": 0.0067824845311756305,
+     "near_shuffle_rate": 0.009478224654926225,
+     "near_ratio": 0.7155859644717846,
+     "repeats": 4,
+     "pairs": 8404,
+     "distinct_words": 1596
+    },
+    "start9": {
+     "raw_rate": 0.0003569728700618753,
+     "shuffle_rate": 0.0018282960495002382,
+     "ratio": 0.19524894240156196,
+     "near_rate": 0.004283674440742504,
+     "near_shuffle_rate": 0.009189076630176107,
+     "near_ratio": 0.46617028164454516,
+     "repeats": 3,
+     "pairs": 8404,
+     "distinct_words": 1663
+    }
+   }
+  },
+  "3|breaks every 3 letters|hebrew_1204_philosophy": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks every 3 letters",
+   "source": "hebrew_1204_philosophy",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.00047596382674916705,
+     "shuffle_rate": 0.0015605663969538316,
+     "ratio": 0.3049942813572245,
+     "near_rate": 0.002379819133745835,
+     "near_shuffle_rate": 0.003852927177534507,
+     "near_ratio": 0.6176652254478073,
+     "repeats": 4,
+     "pairs": 8404,
+     "distinct_words": 2907
+    },
+    "start1": {
+     "raw_rate": 0.0003569728700618753,
+     "shuffle_rate": 0.001629581151832461,
+     "ratio": 0.21905805038335155,
+     "near_rate": 0.0028557829604950024,
+     "near_shuffle_rate": 0.0050969776297001435,
+     "near_ratio": 0.560289482899498,
+     "repeats": 3,
+     "pairs": 8404,
+     "distinct_words": 3058
+    },
+    "start2": {
+     "raw_rate": 0.0005949547834364588,
+     "shuffle_rate": 0.0016736078058067585,
+     "ratio": 0.35549235691432635,
+     "near_rate": 0.0034507377439314613,
+     "near_shuffle_rate": 0.004776297001427891,
+     "near_ratio": 0.7224713502740409,
+     "repeats": 5,
+     "pairs": 8404,
+     "distinct_words": 2990
+    },
+    "start3": {
+     "raw_rate": 0.0003569728700618753,
+     "shuffle_rate": 0.0013749405045216565,
+     "ratio": 0.2596278667243617,
+     "near_rate": 0.004640647310804379,
+     "near_shuffle_rate": 0.006479652546406474,
+     "near_ratio": 0.7161876778991828,
+     "repeats": 3,
+     "pairs": 8404,
+     "distinct_words": 3030
+    },
+    "start4": {
+     "raw_rate": 0.0005949547834364588,
+     "shuffle_rate": 0.0014469300333174678,
+     "ratio": 0.41118421052631576,
+     "near_rate": 0.0028557829604950024,
+     "near_shuffle_rate": 0.004650166587339362,
+     "near_ratio": 0.6141248720573184,
+     "repeats": 5,
+     "pairs": 8404,
+     "distinct_words": 2919
+    },
+    "start5": {
+     "raw_rate": 0.0003569728700618753,
+     "shuffle_rate": 0.0015064255116611137,
+     "ratio": 0.23696682464454977,
+     "near_rate": 0.003093764873869586,
+     "near_shuffle_rate": 0.005088053307948597,
+     "near_ratio": 0.6080449017773619,
+     "repeats": 3,
+     "pairs": 8404,
+     "distinct_words": 3055
+    },
+    "start6": {
+     "raw_rate": 0.0003569728700618753,
+     "shuffle_rate": 0.0011970490242741551,
+     "ratio": 0.29821073558648115,
+     "near_rate": 0.002379819133745835,
+     "near_shuffle_rate": 0.004679914326511186,
+     "near_ratio": 0.5085176709890668,
+     "repeats": 3,
+     "pairs": 8404,
+     "distinct_words": 3169
+    },
+    "start7": {
+     "raw_rate": 0.00023798191337458352,
+     "shuffle_rate": 0.0013559019514516896,
+     "ratio": 0.1755155770074594,
+     "near_rate": 0.002379819133745835,
+     "near_shuffle_rate": 0.0036357686815802004,
+     "near_ratio": 0.6545573555882833,
+     "repeats": 2,
+     "pairs": 8404,
+     "distinct_words": 3163
+    },
+    "start8": {
+     "raw_rate": 0.0005949547834364588,
+     "shuffle_rate": 0.0014106377915278439,
+     "ratio": 0.42176296921130324,
+     "near_rate": 0.004283674440742504,
+     "near_shuffle_rate": 0.005644930985245121,
+     "near_ratio": 0.7588532883642496,
+     "repeats": 5,
+     "pairs": 8404,
+     "distinct_words": 2987
+    },
+    "start9": {
+     "raw_rate": 0.0008329366968110424,
+     "shuffle_rate": 0.0016111375535459306,
+     "ratio": 0.51698670605613,
+     "near_rate": 0.005116611137553546,
+     "near_shuffle_rate": 0.005988219895287959,
+     "near_ratio": 0.8544461003477396,
+     "repeats": 7,
+     "pairs": 8404,
+     "distinct_words": 2966
+    }
+   }
+  },
+  "3|breaks at syllables|italian_1350s_chronicle": {
+   "kind_number": 3,
+   "kind": "verbose cipher",
+   "variant": "breaks at syllables",
+   "source": "italian_1350s_chronicle",
+   "role": "match",
+   "samples": {
+    "start0": {
+     "raw_rate": 0.003093764873869586,
+     "shuffle_rate": 0.011893741075678248,
+     "ratio": 0.26011705267370316,
+     "near_rate": 0.05283198476915754,
+     "near_shuffle_rate": 0.06784685863874346,
+     "near_ratio": 0.7786946341976726,
+     "repeats": 26,
+     "pairs": 8404,
+     "distinct_words": 587
+    },
+    "start1": {
+     "raw_rate": 0.0028557829604950024,
+     "shuffle_rate": 0.012148381722989052,
+     "ratio": 0.23507517508203146,
+     "near_rate": 0.04676344597810567,
+     "near_shuffle_rate": 0.05830913850547358,
+     "near_ratio": 0.8019917147929719,
+     "repeats": 24,
+     "pairs": 8404,
+     "distinct_words": 607
+    },
+    "start2": {
+     "raw_rate": 0.002379819133745835,
+     "shuffle_rate": 0.011481437410756783,
+     "ratio": 0.20727536532283136,
+     "near_rate": 0.0491432651118515,
+     "near_shuffle_rate": 0.05615302237029985,
+     "near_ratio": 0.8751668750397322,
+     "repeats": 20,
+     "pairs": 8404,
+     "distinct_words": 580
+    },
+    "start3": {
+     "raw_rate": 0.0033317467872441696,
+     "shuffle_rate": 0.011946692051404093,
+     "ratio": 0.27888446215139445,
+     "near_rate": 0.04902427415516421,
+     "near_shuffle_rate": 0.05432829604950024,
+     "near_ratio": 0.9023709138695722,
+     "repeats": 28,
+     "pairs": 8404,
+     "distinct_words": 590
+    },
+    "start4": {
+     "raw_rate": 0.0022608281770585435,
+     "shuffle_rate": 0.012059733460257021,
+     "ratio": 0.18746916625555005,
+     "near_rate": 0.03926701570680628,
+     "near_shuffle_rate": 0.03981199428843408,
+     "near_ratio": 0.986311196126487,
+     "repeats": 19,
+     "pairs": 8404,
+     "distinct_words": 548
+    },
+    "start5": {
+     "raw_rate": 0.0027367920038077107,
+     "shuffle_rate": 0.011865778200856736,
+     "ratio": 0.23064580826313677,
+     "near_rate": 0.07210851975249881,
+     "near_shuffle_rate": 0.07114112327463112,
+     "near_ratio": 1.0135982738722464,
+     "repeats": 23,
+     "pairs": 8404,
+     "distinct_words": 579
+    },
+    "start6": {
+     "raw_rate": 0.002379819133745835,
+     "shuffle_rate": 0.01159447881960971,
+     "ratio": 0.20525451559934316,
+     "near_rate": 0.04247977153736316,
+     "near_shuffle_rate": 0.054293788672060916,
+     "near_ratio": 0.7824057332588186,
+     "repeats": 20,
+     "pairs": 8404,
+     "distinct_words": 571
+    },
+    "start7": {
+     "raw_rate": 0.003926701570680628,
+     "shuffle_rate": 0.011747977153736317,
+     "ratio": 0.3342449103615922,
+     "near_rate": 0.06603998096144693,
+     "near_shuffle_rate": 0.0625065445026178,
+     "near_ratio": 1.0565290640675418,
+     "repeats": 33,
+     "pairs": 8404,
+     "distinct_words": 539
+    },
+    "start8": {
+     "raw_rate": 0.0041646834840552115,
+     "shuffle_rate": 0.01193360304616849,
+     "ratio": 0.34898793498853325,
+     "near_rate": 0.04950023798191337,
+     "near_shuffle_rate": 0.04898381722989052,
+     "near_ratio": 1.0105426808531313,
+     "repeats": 35,
+     "pairs": 8404,
+     "distinct_words": 537
+    },
+    "start9": {
+     "raw_rate": 0.003569728700618753,
+     "shuffle_rate": 0.011931818181818179,
+     "ratio": 0.29917726252804794,
+     "near_rate": 0.045335554497858165,
+     "near_shuffle_rate": 0.05598643503093765,
+     "near_ratio": 0.8097596225372469,
+     "repeats": 30,
+     "pairs": 8404,
+     "distinct_words": 574
+    }
+   }
+  }
+ },
+ "seconds": 59
+}
