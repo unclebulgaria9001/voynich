@@ -173,3 +173,9 @@ Project Gutenberg licence.
 |---|---|---|
 | J. R. Clark Hall, A Concise Anglo-Saxon Dictionary, 2nd edition, 1916 | A real glossary: headword and gloss on each line | https://www.gutenberg.org/ebooks/31543 |
 | Nicholas Culpeper, The Complete Herbal, 1850 printing | Its index, as a names-only plant list | https://www.gutenberg.org/ebooks/49513 |
+
+## Plant identifications (26 December 2026)
+
+Used in [PLANTS-SOURCES.md](PLANTS-SOURCES.md). Every source, with its address and terms, is listed in
+[data/plants/README.md](data/plants/README.md); each row of `data/plants/candidates.tsv` names who proposed it and
+links to where. Only the names and links are published, not the sources' text.

@@ -1,0 +1,997 @@
+{
+ "rows": 916,
+ "distinct_candidate_names": 564,
+ "folios_with_candidate": 138,
+ "herbal_folios_with_candidate": 131,
+ "herbal_leaf_sides_with_candidate": 125,
+ "herbal_leaf_sides_total": 128,
+ "pharma_folios_with_candidate": 7,
+ "mean_rows_per_folio": 6.61,
+ "mean_distinct_names_per_folio": 5.42,
+ "rows_by_source_family": {
+  "Bax": 4,
+  "BaxBlogCommenters": 9,
+  "BlogCommenters": 5,
+  "DanaScott": 33,
+  "EvidenceLedger": 13,
+  "FinnishBiologist": 70,
+  "JKPetersen": 179,
+  "KieranCoughlan-via-CipherMysteries": 3,
+  "MarcoP-via-CipherMysteries": 3,
+  "MazarsWiart": 1,
+  "Novacna": 1,
+  "ODonovan": 1,
+  "Peter-via-CipherMysteries": 6,
+  "Petersen-ELV-ONeill-Holm": 285,
+  "Reddit": 4,
+  "Sherwood": 175,
+  "SteveD": 13,
+  "Tucker": 44,
+  "Velinska": 60,
+  "VoynichNinja": 6,
+  "Zandbergen": 1
+ },
+ "rows_marked_negative_by_source": 128,
+ "unmapped_tokens": 9,
+ "agreement": {
+  "f1v": {
+   "species": {
+    "Atropa belladonna": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   },
+   "genus": {
+    "Atropa": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ],
+    "Hypericum": [
+     "JKPetersen",
+     "Velinska"
+    ]
+   }
+  },
+  "f2r": {
+   "species": {},
+   "genus": {
+    "Centaurea": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f2v": {
+   "species": {},
+   "genus": {
+    "Nymphaea": [
+     "FinnishBiologist",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Velinska"
+    ],
+    "Nymphoides": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f4r": {
+   "species": {
+    "Linum usitatissimum": [
+     "FinnishBiologist",
+     "SteveD"
+    ]
+   },
+   "genus": {
+    "Linum": [
+     "FinnishBiologist",
+     "SteveD"
+    ]
+   }
+  },
+  "f4v": {
+   "species": {},
+   "genus": {
+    "Campanula": [
+     "DanaScott",
+     "Sherwood"
+    ],
+    "Clematis": [
+     "ODonovan",
+     "SteveD"
+    ]
+   }
+  },
+  "f5r": {
+   "species": {
+    "Medeola virginiana": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Paris quadrifolia": [
+     "FinnishBiologist",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   },
+   "genus": {
+    "Medeola": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Paris": [
+     "FinnishBiologist",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f5v": {
+   "species": {},
+   "genus": {
+    "Geranium": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f6r": {
+   "species": {},
+   "genus": {
+    "Reseda": [
+     "JKPetersen",
+     "Velinska"
+    ]
+   }
+  },
+  "f6v": {
+   "species": {
+    "Ricinus communis": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   },
+   "genus": {
+    "Ricinus": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f7v": {
+   "species": {},
+   "genus": {
+    "Persicaria": [
+     "DanaScott",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Polygonum": [
+     "DanaScott",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f9v": {
+   "species": {
+    "Viola tricolor": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   },
+   "genus": {
+    "Viola": [
+     "BaxBlogCommenters",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood",
+     "Tucker"
+    ]
+   }
+  },
+  "f13r": {
+   "species": {},
+   "genus": {
+    "Petasites": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Tucker"
+    ]
+   }
+  },
+  "f15v": {
+   "species": {
+    "Paris quadrifolia": [
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ],
+    "Spigelia anthelmia": [
+     "JKPetersen",
+     "Novacna"
+    ]
+   },
+   "genus": {
+    "Paris": [
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ],
+    "Spigelia": [
+     "JKPetersen",
+     "Novacna"
+    ]
+   }
+  },
+  "f16r": {
+   "species": {
+    "Cannabis sativa": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   },
+   "genus": {
+    "Cannabis": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f16v": {
+   "species": {},
+   "genus": {
+    "Eryngium": [
+     "Petersen-ELV-ONeill-Holm",
+     "Tucker"
+    ]
+   }
+  },
+  "f17v": {
+   "species": {
+    "Dioscorea communis": [
+     "MarcoP-via-CipherMysteries",
+     "Peter-via-CipherMysteries",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Smilax aspera": [
+     "FinnishBiologist",
+     "Peter-via-CipherMysteries"
+    ]
+   },
+   "genus": {
+    "Dioscorea": [
+     "MarcoP-via-CipherMysteries",
+     "Peter-via-CipherMysteries",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood",
+     "Tucker"
+    ],
+    "Smilax": [
+     "FinnishBiologist",
+     "Peter-via-CipherMysteries",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f18r": {
+   "species": {},
+   "genus": {
+    "Aster": [
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f18v": {
+   "species": {},
+   "genus": {
+    "Malvaceae": [
+     "FinnishBiologist",
+     "JKPetersen"
+    ]
+   }
+  },
+  "f20r": {
+   "species": {},
+   "genus": {
+    "Vaccinium": [
+     "Petersen-ELV-ONeill-Holm",
+     "Velinska"
+    ]
+   }
+  },
+  "f21r": {
+   "species": {
+    "Polygonum aviculare": [
+     "FinnishBiologist",
+     "Velinska"
+    ]
+   },
+   "genus": {
+    "Herniaria": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Polygonum": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm",
+     "Velinska"
+    ]
+   }
+  },
+  "f23r": {
+   "species": {},
+   "genus": {
+    "Veronica": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f24r": {
+   "species": {},
+   "genus": {
+    "Silene": [
+     "Petersen-ELV-ONeill-Holm",
+     "SteveD",
+     "Tucker"
+    ]
+   }
+  },
+  "f25r": {
+   "species": {},
+   "genus": {
+    "Mercurialis": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Urtica": [
+     "Petersen-ELV-ONeill-Holm",
+     "Tucker"
+    ]
+   }
+  },
+  "f25v": {
+   "species": {},
+   "genus": {
+    "Plantago": [
+     "FinnishBiologist",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f30v": {
+   "species": {
+    "Mercurialis perennis": [
+     "FinnishBiologist",
+     "JKPetersen"
+    ]
+   },
+   "genus": {
+    "Mercurialis": [
+     "FinnishBiologist",
+     "JKPetersen"
+    ]
+   }
+  },
+  "f32r": {
+   "species": {
+    "Prunella vulgaris": [
+     "FinnishBiologist",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   },
+   "genus": {
+    "Mentha": [
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Prunella": [
+     "FinnishBiologist",
+     "JKPetersen",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f32v": {
+   "species": {},
+   "genus": {
+    "Campanula": [
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f33r": {
+   "species": {
+    "Papaver somniferum": [
+     "FinnishBiologist",
+     "VoynichNinja"
+    ]
+   },
+   "genus": {
+    "Papaver": [
+     "FinnishBiologist",
+     "VoynichNinja"
+    ],
+    "Silene": [
+     "Sherwood",
+     "Velinska"
+    ]
+   }
+  },
+  "f34r": {
+   "species": {
+    "Astrantia major": [
+     "DanaScott",
+     "Velinska"
+    ]
+   },
+   "genus": {
+    "Astrantia": [
+     "DanaScott",
+     "FinnishBiologist",
+     "Velinska"
+    ]
+   }
+  },
+  "f35v": {
+   "species": {},
+   "genus": {
+    "Quercus": [
+     "Petersen-ELV-ONeill-Holm",
+     "Zandbergen"
+    ]
+   }
+  },
+  "f36r": {
+   "species": {},
+   "genus": {
+    "Geranium": [
+     "Petersen-ELV-ONeill-Holm",
+     "SteveD"
+    ]
+   }
+  },
+  "f41v": {
+   "species": {
+    "Daucus carota": [
+     "BaxBlogCommenters",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   },
+   "genus": {
+    "Daucus": [
+     "BaxBlogCommenters",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f42r": {
+   "species": {},
+   "genus": {
+    "Arum": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm",
+     "SteveD"
+    ]
+   }
+  },
+  "f42v": {
+   "species": {},
+   "genus": {
+    "Aquilegia": [
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f43v": {
+   "species": {
+    "Dipsacus fullonum": [
+     "Velinska",
+     "VoynichNinja"
+    ]
+   },
+   "genus": {
+    "Dipsacus": [
+     "Velinska",
+     "VoynichNinja"
+    ]
+   }
+  },
+  "f46v": {
+   "species": {},
+   "genus": {
+    "Tanacetum": [
+     "JKPetersen",
+     "Velinska"
+    ]
+   }
+  },
+  "f47r": {
+   "species": {
+    "Sempervivum tectorum": [
+     "FinnishBiologist",
+     "Sherwood"
+    ]
+   },
+   "genus": {
+    "Sempervivum": [
+     "FinnishBiologist",
+     "Sherwood"
+    ]
+   }
+  },
+  "f47v": {
+   "species": {},
+   "genus": {
+    "Pulmonaria": [
+     "FinnishBiologist",
+     "Sherwood",
+     "SteveD"
+    ]
+   }
+  },
+  "f54v": {
+   "species": {
+    "Solanum dulcamara": [
+     "DanaScott",
+     "JKPetersen"
+    ]
+   },
+   "genus": {
+    "Solanum": [
+     "DanaScott",
+     "JKPetersen"
+    ]
+   }
+  },
+  "f56r": {
+   "species": {},
+   "genus": {
+    "Drosera": [
+     "BaxBlogCommenters",
+     "Sherwood"
+    ]
+   }
+  },
+  "f65v": {
+   "species": {
+    "Matricaria chamomilla": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Scandix pecten-veneris": [
+     "Petersen-ELV-ONeill-Holm",
+     "Velinska"
+    ]
+   },
+   "genus": {
+    "Matricaria": [
+     "FinnishBiologist",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Scandix": [
+     "Petersen-ELV-ONeill-Holm",
+     "Velinska"
+    ]
+   }
+  },
+  "f87v": {
+   "species": {},
+   "genus": {
+    "Primula": [
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f93r": {
+   "species": {
+    "Helianthus annuus": [
+     "Petersen-ELV-ONeill-Holm",
+     "Tucker"
+    ]
+   },
+   "genus": {
+    "Helianthus": [
+     "Petersen-ELV-ONeill-Holm",
+     "Tucker"
+    ],
+    "Helichrysum": [
+     "JKPetersen",
+     "Velinska"
+    ]
+   }
+  },
+  "f94r": {
+   "species": {
+    "Botrychium lunaria": [
+     "DanaScott",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   },
+   "genus": {
+    "Botrychium": [
+     "DanaScott",
+     "Petersen-ELV-ONeill-Holm",
+     "Sherwood"
+    ]
+   }
+  },
+  "f95r": {
+   "species": {
+    "Actaea spicata": [
+     "JKPetersen",
+     "Velinska"
+    ]
+   },
+   "genus": {
+    "Actaea": [
+     "BlogCommenters",
+     "JKPetersen",
+     "Tucker",
+     "Velinska"
+    ]
+   }
+  },
+  "f95v": {
+   "species": {
+    "Fumaria officinalis": [
+     "FinnishBiologist",
+     "Velinska"
+    ]
+   },
+   "genus": {
+    "Fumaria": [
+     "FinnishBiologist",
+     "Velinska"
+    ]
+   }
+  },
+  "f96v": {
+   "species": {
+    "Blitum bonus-henricus": [
+     "DanaScott",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Dioscorea communis": [
+     "MarcoP-via-CipherMysteries",
+     "Peter-via-CipherMysteries",
+     "Sherwood"
+    ],
+    "Smilax aspera": [
+     "Peter-via-CipherMysteries",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   },
+   "genus": {
+    "Blitum": [
+     "DanaScott",
+     "Petersen-ELV-ONeill-Holm"
+    ],
+    "Dioscorea": [
+     "MarcoP-via-CipherMysteries",
+     "Peter-via-CipherMysteries",
+     "Sherwood",
+     "Tucker"
+    ],
+    "Smilax": [
+     "Peter-via-CipherMysteries",
+     "Petersen-ELV-ONeill-Holm"
+    ]
+   }
+  },
+  "f99r": {
+   "species": {
+    "Dioscorea communis": [
+     "FinnishBiologist",
+     "MarcoP-via-CipherMysteries",
+     "Peter-via-CipherMysteries"
+    ]
+   },
+   "genus": {
+    "Dioscorea": [
+     "FinnishBiologist",
+     "MarcoP-via-CipherMysteries",
+     "Peter-via-CipherMysteries",
+     "Sherwood",
+     "Tucker"
+    ]
+   }
+  }
+ },
+ "per_folio_counts": {
+  "f100r": 11,
+  "f100v": 1,
+  "f101v2": 1,
+  "f10r": 3,
+  "f10v": 5,
+  "f11r": 5,
+  "f11v": 4,
+  "f13r": 6,
+  "f13v": 7,
+  "f14r": 2,
+  "f14v": 7,
+  "f15r": 4,
+  "f15v": 7,
+  "f16r": 10,
+  "f16v": 8,
+  "f17r": 12,
+  "f17v": 17,
+  "f18r": 5,
+  "f18v": 12,
+  "f19r": 3,
+  "f19v": 2,
+  "f1v": 19,
+  "f20r": 7,
+  "f20v": 4,
+  "f21r": 8,
+  "f21v": 7,
+  "f22r": 2,
+  "f22v": 4,
+  "f23r": 8,
+  "f23v": 3,
+  "f24r": 5,
+  "f24v": 3,
+  "f25r": 13,
+  "f25v": 25,
+  "f26r": 3,
+  "f26v": 4,
+  "f27r": 8,
+  "f27v": 4,
+  "f28r": 5,
+  "f28v": 4,
+  "f29r": 6,
+  "f29v": 3,
+  "f2r": 13,
+  "f2v": 16,
+  "f30r": 4,
+  "f30v": 13,
+  "f31r": 7,
+  "f31v": 7,
+  "f32r": 20,
+  "f32v": 6,
+  "f33r": 8,
+  "f33v": 6,
+  "f34r": 7,
+  "f34v": 5,
+  "f35r": 5,
+  "f35v": 7,
+  "f36r": 4,
+  "f36v": 6,
+  "f37r": 6,
+  "f37v": 2,
+  "f38r": 5,
+  "f38v": 4,
+  "f39r": 3,
+  "f39v": 1,
+  "f3r": 8,
+  "f3v": 4,
+  "f40r": 2,
+  "f40v": 5,
+  "f41r": 8,
+  "f41v": 24,
+  "f42r": 6,
+  "f42v": 9,
+  "f43r": 5,
+  "f43v": 8,
+  "f44r": 5,
+  "f44v": 1,
+  "f45r": 3,
+  "f45v": 7,
+  "f46r": 5,
+  "f46v": 16,
+  "f47r": 4,
+  "f47v": 6,
+  "f48r": 3,
+  "f48v": 2,
+  "f49r": 6,
+  "f49v": 4,
+  "f4r": 15,
+  "f4v": 9,
+  "f50r": 3,
+  "f50v": 11,
+  "f51r": 2,
+  "f51v": 7,
+  "f52r": 2,
+  "f52v": 3,
+  "f53r": 4,
+  "f53v": 3,
+  "f54r": 5,
+  "f54v": 9,
+  "f55r": 2,
+  "f55v": 4,
+  "f56r": 9,
+  "f56v": 2,
+  "f57r": 2,
+  "f5r": 12,
+  "f5v": 19,
+  "f65r": 8,
+  "f65v": 11,
+  "f66v": 3,
+  "f6r": 11,
+  "f6v": 12,
+  "f7r": 4,
+  "f7v": 12,
+  "f87r": 1,
+  "f87v": 10,
+  "f88r": 1,
+  "f89v": 2,
+  "f8r": 13,
+  "f8v": 5,
+  "f90r": 7,
+  "f90r1": 2,
+  "f90r2": 1,
+  "f90v": 3,
+  "f90v1": 1,
+  "f90v2": 2,
+  "f93r": 11,
+  "f93v": 10,
+  "f94r": 6,
+  "f94v": 13,
+  "f95r": 12,
+  "f95v": 3,
+  "f95v1": 1,
+  "f95v2": 2,
+  "f96r": 2,
+  "f96v": 14,
+  "f99r": 10,
+  "f99v": 1,
+  "f9r": 10,
+  "f9v": 12
+ },
+ "per_folio_distinct": {
+  "f100r": 11,
+  "f100v": 1,
+  "f101v2": 1,
+  "f10r": 3,
+  "f10v": 3,
+  "f11r": 5,
+  "f11v": 3,
+  "f13r": 5,
+  "f13v": 6,
+  "f14r": 2,
+  "f14v": 7,
+  "f15r": 4,
+  "f15v": 4,
+  "f16r": 7,
+  "f16v": 7,
+  "f17r": 11,
+  "f17v": 10,
+  "f18r": 3,
+  "f18v": 11,
+  "f19r": 2,
+  "f19v": 2,
+  "f1v": 9,
+  "f20r": 7,
+  "f20v": 3,
+  "f21r": 6,
+  "f21v": 7,
+  "f22r": 2,
+  "f22v": 4,
+  "f23r": 7,
+  "f23v": 2,
+  "f24r": 5,
+  "f24v": 3,
+  "f25r": 12,
+  "f25v": 17,
+  "f26r": 3,
+  "f26v": 4,
+  "f27r": 8,
+  "f27v": 4,
+  "f28r": 5,
+  "f28v": 4,
+  "f29r": 5,
+  "f29v": 1,
+  "f2r": 11,
+  "f2v": 11,
+  "f30r": 3,
+  "f30v": 11,
+  "f31r": 5,
+  "f31v": 7,
+  "f32r": 15,
+  "f32v": 6,
+  "f33r": 6,
+  "f33v": 4,
+  "f34r": 5,
+  "f34v": 4,
+  "f35r": 5,
+  "f35v": 5,
+  "f36r": 3,
+  "f36v": 5,
+  "f37r": 6,
+  "f37v": 2,
+  "f38r": 5,
+  "f38v": 4,
+  "f39r": 3,
+  "f39v": 1,
+  "f3r": 8,
+  "f3v": 4,
+  "f40r": 2,
+  "f40v": 5,
+  "f41r": 7,
+  "f41v": 21,
+  "f42r": 5,
+  "f42v": 8,
+  "f43r": 5,
+  "f43v": 5,
+  "f44r": 4,
+  "f44v": 1,
+  "f45r": 3,
+  "f45v": 5,
+  "f46r": 3,
+  "f46v": 12,
+  "f47r": 3,
+  "f47v": 6,
+  "f48r": 3,
+  "f48v": 2,
+  "f49r": 5,
+  "f49v": 3,
+  "f4r": 8,
+  "f4v": 8,
+  "f50r": 3,
+  "f50v": 10,
+  "f51r": 2,
+  "f51v": 5,
+  "f52r": 2,
+  "f52v": 3,
+  "f53r": 3,
+  "f53v": 3,
+  "f54r": 4,
+  "f54v": 7,
+  "f55r": 2,
+  "f55v": 4,
+  "f56r": 6,
+  "f56v": 2,
+  "f57r": 2,
+  "f5r": 6,
+  "f5v": 16,
+  "f65r": 8,
+  "f65v": 8,
+  "f66v": 3,
+  "f6r": 9,
+  "f6v": 8,
+  "f7r": 4,
+  "f7v": 11,
+  "f87r": 1,
+  "f87v": 10,
+  "f88r": 1,
+  "f89v": 2,
+  "f8r": 12,
+  "f8v": 5,
+  "f90r": 6,
+  "f90r1": 2,
+  "f90r2": 1,
+  "f90v": 3,
+  "f90v1": 1,
+  "f90v2": 2,
+  "f93r": 7,
+  "f93v": 9,
+  "f94r": 3,
+  "f94v": 13,
+  "f95r": 9,
+  "f95v": 2,
+  "f95v1": 1,
+  "f95v2": 2,
+  "f96r": 2,
+  "f96v": 10,
+  "f99r": 8,
+  "f99v": 1,
+  "f9r": 9,
+  "f9v": 6
+ },
+ "herbal_leaf_sides_without_any_candidate": [
+  "f1r",
+  "f57v",
+  "f66r"
+ ]
+}

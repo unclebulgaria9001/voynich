@@ -327,6 +327,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [SHEETS.md](SHEETS.md) | Section, place in the book or folded sheet? Section and place cannot be told apart; a weak sign that the two leaves of one sheet agree |
 | [CURRIER-A.md](CURRIER-A.md) | Does Currier A work like Currier B? Mostly yes: the line habits are the same. Three clear differences: no page setting for `-ain` / `-aiin`, no extra near copies, and `m` words less tied to the line end |
 | [LISTS.md](LISTS.md) | Could it be a list, a dictionary or an inventory? Mostly no: lines are not sorted, line-first words are not unique, and there is no marker word |
+| [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 plant pages; unrelated sources agree on the species for only 24 pages. Data gathering only |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
