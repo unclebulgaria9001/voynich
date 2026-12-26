@@ -231,7 +231,7 @@ back for the check. It is our judgement, not proof.
 | A repeating key | Ruled out |
 | A cipher with many spellings per letter | Dead as we built it (this family), and the search had the power to find one ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)). Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against |
 
-**Still open:** a text that **copies itself**, and stateful ciphers we never built (Playfair, Bifid, Trifid, autokey).
+**Still open:** a text that **copies itself**. The stateful ciphers (Playfair, Bifid, Trifid, autokey and others) have now been built and do not look like the book on the first half of the pages: see [CIPHERS2.md](CIPHERS2.md).
 
 The full list with the numbers is in [SUMMARY.md](SUMMARY.md); the long version, with what failed, is in
 [RESULTS.md](RESULTS.md).
