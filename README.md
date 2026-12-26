@@ -417,6 +417,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 plant pages; unrelated sources agree on the species for only 24 pages. Data gathering only |
 | [CIPHERS2.md](CIPHERS2.md) | Ciphers with a memory (autokey, running key, Alberti disk) and ciphers that mix letters in pairs (Playfair, Bifid, Trifid), plus a nomenclator: none looks like the book, first half only |
 | [WORDCODE.md](WORDCODE.md) | Could each Voynich word stand for one dictionary word? Mostly cannot tell; Currier B repeats a word twice in a row more often than chance, which real prose does not. First half only |
+| [CYCLES.md](CYCLES.md) | Does the text keep a count of 28, 29 or 30 days on the zodiac and bathing pages? No rhythm found; the bathing tests were weak, and six zodiac pages are held back |
 | [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |

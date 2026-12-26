@@ -1,0 +1,33 @@
+{
+ "strict threshold": 1.2330456226880395e-05,
+ "reps": 100,
+ "shuffles": 1000,
+ "top word 1 in line, chance 1.0": {
+  "raw p < 0.01": 0.0,
+  "p < strict": 0.0,
+  "median p": 0.13886113886113885,
+  "lead rule fires": 0.0,
+  "base rate of the feature": 0.25
+ },
+ "top word 5 in line, chance 0.5": {
+  "raw p < 0.01": 0.0,
+  "p < strict": 0.0,
+  "median p": 0.942057942057942,
+  "lead rule fires": 0.0,
+  "base rate of the feature": 0.1753472222222222
+ },
+ "top word 5 in line, chance 1.0": {
+  "raw p < 0.01": 0.0,
+  "p < strict": 0.0,
+  "median p": 0.15184815184815184,
+  "lead rule fires": 0.0,
+  "base rate of the feature": 0.1753472222222222
+ },
+ "empty background, chance 0.5": {
+  "raw p < 0.01": 0.96,
+  "p < strict": 0.87,
+  "median p": 1.4339999113053427e-36,
+  "lead rule fires": 0.19,
+  "base rate of the feature": 0.0
+ }
+}

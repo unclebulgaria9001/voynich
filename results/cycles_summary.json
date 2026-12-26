@@ -1,0 +1,1326 @@
+{
+ "tests in main family": 1187,
+ "control tests": 1827,
+ "all tests": 3014,
+ "main: raw p < 0.01": 28,
+ "main: Holm p < 0.01": 4,
+ "controls: raw p < 0.01": 31,
+ "all: Holm p < 0.01 (main + controls)": 3,
+ "scan summaries": [
+  {
+   "test": "B page",
+   "feature": "first sign",
+   "lags tested": 25,
+   "lags": [
+    2,
+    26
+   ],
+   "highest z lag": 3,
+   "highest z": 1.761,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.364,
+    "p": 0.7007299270072993,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.322,
+    "p": 0.13188681131886812,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B page",
+   "feature": "last sign",
+   "lags tested": 25,
+   "lags": [
+    2,
+    26
+   ],
+   "highest z lag": 3,
+   "highest z": 2.56,
+   "lags raw p < 0.01": [
+    3
+   ],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.28,
+    "p": 0.6603339666033397,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.145,
+    "p": 0.6315368463153684,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B page",
+   "feature": "length",
+   "lags tested": 25,
+   "lags": [
+    2,
+    26
+   ],
+   "highest z lag": 13,
+   "highest z": 1.824,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -1.314,
+    "p": 0.9116088391160884,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 0.875,
+    "p": 0.1396860313968603,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B page",
+   "feature": "-ain / -aiin",
+   "lags tested": 0
+  },
+  {
+   "test": "B page",
+   "feature": "one e / two e",
+   "lags tested": 0
+  },
+  {
+   "test": "B page",
+   "feature": "k / t",
+   "lags tested": 24,
+   "lags": [
+    2,
+    25
+   ],
+   "highest z lag": 6,
+   "highest z": 1.529,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.492,
+    "p": 0.6952304769523048,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 0.338,
+    "p": 0.38606139386061394,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B page",
+   "feature": "ch / sh",
+   "lags tested": 0
+  },
+  {
+   "test": "B runs",
+   "feature": "first sign",
+   "lags tested": 39,
+   "lags": [
+    2,
+    40
+   ],
+   "highest z lag": 36,
+   "highest z": 1.937,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.913,
+    "p": 0.8582141785821418,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 0.832,
+    "p": 0.2526747325267473,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -0.866,
+    "p": 0.8663133686631337,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -1.274,
+    "p": 0.9436056394360564,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.949,
+    "p": 0.24437556244375563,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B runs",
+   "feature": "last sign",
+   "lags tested": 39,
+   "lags": [
+    2,
+    40
+   ],
+   "highest z lag": 37,
+   "highest z": 3.154,
+   "lags raw p < 0.01": [
+    37
+   ],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.945,
+    "p": 0.8567143285671432,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.194,
+    "p": 0.6308369163083691,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -2.466,
+    "p": 0.9971002899710029,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -0.027,
+    "p": 0.5687431256874312,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.865,
+    "p": 0.23787621237876214,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B runs",
+   "feature": "length",
+   "lags tested": 39,
+   "lags": [
+    2,
+    40
+   ],
+   "highest z lag": 12,
+   "highest z": 2.065,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.742,
+    "p": 0.7633236676332367,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.465,
+    "p": 0.07729227077292271,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 1.431,
+    "p": 0.0806919308069193,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": 1.119,
+    "p": 0.1366863313668633,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.385,
+    "p": 0.3574642535746425,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B runs",
+   "feature": "-ain / -aiin",
+   "lags tested": 0
+  },
+  {
+   "test": "B runs",
+   "feature": "one e / two e",
+   "lags tested": 0
+  },
+  {
+   "test": "B runs",
+   "feature": "k / t",
+   "lags tested": 39,
+   "lags": [
+    2,
+    40
+   ],
+   "highest z lag": 29,
+   "highest z": 1.942,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.436,
+    "p": 0.6674332566743326,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.19,
+    "p": 0.5674432556744325,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 0.472,
+    "p": 0.32686731326867313,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": 1.942,
+    "p": 0.031096890310968902,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.628,
+    "p": 0.7259274072592741,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "B runs",
+   "feature": "ch / sh",
+   "lags tested": 0
+  },
+  {
+   "test": "D text",
+   "feature": "lines per paragraph",
+   "lags tested": 29,
+   "lags": [
+    2,
+    30
+   ],
+   "highest z lag": 4,
+   "highest z": 1.806,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -1.774,
+    "p": 0.9625037496250375,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -1.326,
+    "p": 0.9051094890510949,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -1.565,
+    "p": 0.948905109489051,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -0.0,
+    "p": 0.49375062493750627,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -1.299,
+    "p": 0.9174082591740826,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "words per line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 2,
+   "highest z": 8.783,
+   "lags raw p < 0.01": [
+    2,
+    3,
+    4,
+    5,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "lags Holm p < 0.01": [
+    2,
+    3,
+    4
+   ],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.109,
+    "p": 0.541945805419458,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -2.399,
+    "p": 0.9909009099090091,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -0.941,
+    "p": 0.832016798320168,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -0.436,
+    "p": 0.666933306669333,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.809,
+    "p": 0.7915208479152085,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "top word 1 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 44,
+   "highest z": 2.353,
+   "lags raw p < 0.01": [
+    44
+   ],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -1.211,
+    "p": 0.8924107589241076,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 0.631,
+    "p": 0.27017298270172985,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 0.41,
+    "p": 0.3555644435556444,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -1.253,
+    "p": 0.8977102289771023,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.425,
+    "p": 0.6719328067193281,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "top word 2 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 28,
+   "highest z": 2.279,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": 0.708,
+    "p": 0.24777522247775222,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -1.365,
+    "p": 0.9208079192080791,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 2.279,
+    "p": 0.012198780121987801,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -1.285,
+    "p": 0.904009599040096,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.087,
+    "p": 0.46955304469553044,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "top word 3 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 26,
+   "highest z": 2.275,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.426,
+    "p": 0.6739326067393261,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.911,
+    "p": 0.81991800819918,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 0.074,
+    "p": 0.47405259474052597,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": 0.973,
+    "p": 0.17318268173182683,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.176,
+    "p": 0.43765623437656237,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "top word 4 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 2,
+   "highest z": 4.345,
+   "lags raw p < 0.01": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "lags Holm p < 0.01": [
+    2
+   ],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": 0.05,
+    "p": 0.46685331466853314,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.272,
+    "p": 0.5957404259574043,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 1.343,
+    "p": 0.08859114088591141,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": 0.194,
+    "p": 0.40935906409359063,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.833,
+    "p": 0.791920807919208,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "top word 5 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 2,
+   "highest z": 1.905,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -1.315,
+    "p": 0.9129087091290871,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.474,
+    "p": 0.6822317768223177,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -0.715,
+    "p": 0.762023797620238,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -2.554,
+    "p": 0.9979002099790021,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.829,
+    "p": 0.20387961203879612,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D text",
+   "feature": "paragraphs per page",
+   "lags tested": 0
+  },
+  {
+   "test": "D fold",
+   "feature": "lines per paragraph",
+   "lags tested": 19,
+   "lags": [
+    2,
+    20
+   ],
+   "highest z lag": 12,
+   "highest z": 2.126,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.433,
+    "p": 0.6388361163883611,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -1.777,
+    "p": 0.9641035896410359,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "words per line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 42,
+   "highest z": 2.323,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -1.562,
+    "p": 0.9771022897710229,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -1.93,
+    "p": 0.9894010598940106,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -2.123,
+    "p": 0.9881011898810119,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -2.252,
+    "p": 0.9936006399360064,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -2.084,
+    "p": 0.9872012798720128,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "top word 1 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 42,
+   "highest z": 1.966,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.807,
+    "p": 0.7803219678032197,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.861,
+    "p": 0.04179582041795821,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 1.324,
+    "p": 0.09669033096690331,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -1.098,
+    "p": 0.8680131986801319,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.252,
+    "p": 0.5843415658434157,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "top word 2 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 49,
+   "highest z": 1.888,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.228,
+    "p": 0.5523447655234477,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.742,
+    "p": 0.764023597640236,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 0.988,
+    "p": 0.1621837816218378,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -1.711,
+    "p": 0.9634036596340366,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.57,
+    "p": 0.2780721927807219,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "top word 3 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 24,
+   "highest z": 1.881,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.449,
+    "p": 0.6417358264173583,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.898,
+    "p": 0.8103189681031897,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 0.104,
+    "p": 0.44015598440155984,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -0.327,
+    "p": 0.6118388161183882,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": 0.596,
+    "p": 0.2663733626637336,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "top word 4 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 2,
+   "highest z": 4.033,
+   "lags raw p < 0.01": [
+    2,
+    4
+   ],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -0.24,
+    "p": 0.5538446155384461,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 0.664,
+    "p": 0.24727527247275272,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": 0.937,
+    "p": 0.17818218178182182,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -0.59,
+    "p": 0.714928507149285,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.172,
+    "p": 0.5477452254774523,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "top word 5 in line",
+   "lags tested": 59,
+   "lags": [
+    2,
+    60
+   ],
+   "highest z lag": 41,
+   "highest z": 2.021,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [
+    28,
+    29,
+    30
+   ],
+   "lag 7": {
+    "z": -1.161,
+    "p": 0.8937106289371063,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -0.03,
+    "p": 0.4854514548545146,
+    "holm_main": 1.0
+   },
+   "lag 28": {
+    "z": -0.509,
+    "p": 0.6813318668133187,
+    "holm_main": 1.0
+   },
+   "lag 29": {
+    "z": -2.709,
+    "p": 0.9992000799920008,
+    "holm_main": 1.0
+   },
+   "lag 30": {
+    "z": -0.378,
+    "p": 0.6321367863213678,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D fold",
+   "feature": "paragraphs per page",
+   "lags tested": 3,
+   "lags": [
+    2,
+    4
+   ],
+   "highest z lag": 3,
+   "highest z": 0.204,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": []
+  },
+  {
+   "test": "D labels page",
+   "feature": "first sign",
+   "lags tested": 22,
+   "lags": [
+    2,
+    23
+   ],
+   "highest z lag": 6,
+   "highest z": 1.29,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": 0.101,
+    "p": 0.5282471752824718,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -1.664,
+    "p": 0.9884011598840116,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels page",
+   "feature": "last sign",
+   "lags tested": 22,
+   "lags": [
+    2,
+    23
+   ],
+   "highest z lag": 8,
+   "highest z": 1.544,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.248,
+    "p": 0.6598340165983402,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.19,
+    "p": 0.1807819218078192,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels page",
+   "feature": "length",
+   "lags tested": 22,
+   "lags": [
+    2,
+    23
+   ],
+   "highest z lag": 2,
+   "highest z": 3.549,
+   "lags raw p < 0.01": [
+    2,
+    14
+   ],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -1.822,
+    "p": 0.9663033696630337,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 2.341,
+    "p": 0.009599040095990401,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels page",
+   "feature": "-ain / -aiin",
+   "lags tested": 0
+  },
+  {
+   "test": "D labels page",
+   "feature": "one e / two e",
+   "lags tested": 0
+  },
+  {
+   "test": "D labels page",
+   "feature": "k / t",
+   "lags tested": 9,
+   "lags": [
+    2,
+    10
+   ],
+   "highest z lag": 5,
+   "highest z": 1.331,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -1.747,
+    "p": 0.9658034196580342,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels page",
+   "feature": "ch / sh",
+   "lags tested": 0
+  },
+  {
+   "test": "D labels runs",
+   "feature": "first sign",
+   "lags tested": 24,
+   "lags": [
+    2,
+    25
+   ],
+   "highest z lag": 9,
+   "highest z": 1.093,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.629,
+    "p": 0.7876212378762124,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": -1.096,
+    "p": 0.9139086091390861,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels runs",
+   "feature": "last sign",
+   "lags tested": 24,
+   "lags": [
+    2,
+    25
+   ],
+   "highest z lag": 8,
+   "highest z": 2.314,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -0.805,
+    "p": 0.8306169383061693,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.091,
+    "p": 0.18098190180981902,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels runs",
+   "feature": "length",
+   "lags tested": 24,
+   "lags": [
+    2,
+    25
+   ],
+   "highest z lag": 2,
+   "highest z": 2.896,
+   "lags raw p < 0.01": [
+    2
+   ],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -1.775,
+    "p": 0.9612038796120388,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.093,
+    "p": 0.13988601139886012,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels runs",
+   "feature": "-ain / -aiin",
+   "lags tested": 0
+  },
+  {
+   "test": "D labels runs",
+   "feature": "one e / two e",
+   "lags tested": 0
+  },
+  {
+   "test": "D labels runs",
+   "feature": "k / t",
+   "lags tested": 18,
+   "lags": [
+    2,
+    19
+   ],
+   "highest z lag": 11,
+   "highest z": 1.807,
+   "lags raw p < 0.01": [],
+   "lags Holm p < 0.01": [],
+   "cycle lags tested": [],
+   "lag 7": {
+    "z": -1.944,
+    "p": 0.9765023497650235,
+    "holm_main": 1.0
+   },
+   "lag 14": {
+    "z": 1.363,
+    "p": 0.09909009099090091,
+    "holm_main": 1.0
+   }
+  },
+  {
+   "test": "D labels runs",
+   "feature": "ch / sh",
+   "lags tested": 0
+  }
+ ],
+ "cycle-lag candidates (Holm p < 0.01 at 28-30)": [],
+ "lags 7 or 14 with Holm p < 0.01": [],
+ "C": [
+  {
+   "feature": "edit as written",
+   "holm_main": 1.0,
+   "is a lead": false
+  },
+  {
+   "feature": "edit best turn",
+   "holm_main": 1.0,
+   "is a lead": false
+  },
+  {
+   "feature": "first as written",
+   "holm_main": 1.0,
+   "is a lead": false
+  },
+  {
+   "feature": "first best turn",
+   "holm_main": 1.0,
+   "is a lead": false
+  },
+  {
+   "feature": "ending as written",
+   "holm_main": 1.0,
+   "is a lead": false
+  },
+  {
+   "feature": "ending best turn",
+   "holm_main": 1.0,
+   "is a lead": false
+  }
+ ],
+ "F": [
+  {
+   "feature": "share first 2 signs",
+   "observed": 0.22481,
+   "shuffle_mean": 0.2716,
+   "p": 0.9693030696930307,
+   "holm_main": 1.0,
+   "control p (pharmaceutical)": 0.025487256371814093,
+   "is a lead": false
+  },
+  {
+   "feature": "share first 3 signs",
+   "observed": 0.13386,
+   "shuffle_mean": 0.11263,
+   "p": 0.2333766623337666,
+   "holm_main": 1.0,
+   "control p (pharmaceutical)": 0.1409295352323838,
+   "is a lead": false
+  }
+ ],
+ "leads": [],
+ "control herbal: lags raw p < 0.01 per feature": {
+  "E herbal lines per paragraph": [],
+  "E herbal words per line": [
+   45,
+   46
+  ],
+  "E herbal top word 1 in line": [
+   13
+  ],
+  "E herbal top word 2 in line": [
+   37,
+   59
+  ],
+  "E herbal top word 3 in line": [
+   5,
+   10
+  ],
+  "E herbal top word 4 in line": [
+   23
+  ],
+  "E herbal top word 5 in line": [],
+  "E herbal paragraphs per page": [],
+  "E fold herbal lines per paragraph": [],
+  "E fold herbal words per line": [],
+  "E fold herbal top word 1 in line": [
+   35
+  ],
+  "E fold herbal top word 2 in line": [],
+  "E fold herbal top word 3 in line": [
+   5,
+   10
+  ],
+  "E fold herbal top word 4 in line": [
+   23
+  ],
+  "E fold herbal top word 5 in line": [],
+  "E fold herbal paragraphs per page": []
+ },
+ "control stars: lags raw p < 0.01 per feature": {
+  "E stars lines per paragraph": [
+   47,
+   52
+  ],
+  "E stars words per line": [
+   3,
+   8,
+   50
+  ],
+  "E stars top word 1 in line": [
+   11
+  ],
+  "E stars top word 2 in line": [
+   17
+  ],
+  "E stars top word 3 in line": [
+   22,
+   32
+  ],
+  "E stars top word 4 in line": [],
+  "E stars top word 5 in line": [
+   2
+  ],
+  "E stars paragraphs per page": [],
+  "E fold stars lines per paragraph": [],
+  "E fold stars words per line": [
+   25,
+   50,
+   59
+  ],
+  "E fold stars top word 1 in line": [
+   11
+  ],
+  "E fold stars top word 2 in line": [],
+  "E fold stars top word 3 in line": [
+   54
+  ],
+  "E fold stars top word 4 in line": [
+   17,
+   35
+  ],
+  "E fold stars top word 5 in line": [],
+  "E fold stars paragraphs per page": []
+ },
+ "control pharmaceutical labels: lags raw p < 0.01 per scan": {
+  "E pharma page first sign": [],
+  "E pharma page last sign": [],
+  "E pharma page length": [],
+  "E pharma page -ain / -aiin": [],
+  "E pharma page one e / two e": [],
+  "E pharma page k / t": [],
+  "E pharma page ch / sh": [],
+  "E pharma runs first sign": [],
+  "E pharma runs last sign": [],
+  "E pharma runs length": [
+   12
+  ],
+  "E pharma runs -ain / -aiin": [],
+  "E pharma runs one e / two e": [],
+  "E pharma runs k / t": [],
+  "E pharma runs ch / sh": []
+ }
+}

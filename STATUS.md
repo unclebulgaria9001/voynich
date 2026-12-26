@@ -93,6 +93,7 @@ The results of 26 December:
 | Text-maker version 4 | 5 of 7 on the first half, no better than versions 2 and 3 ([LINEMAKER.md](LINEMAKER.md)) |
 | Ciphers with a memory, and ciphers that mix letters in pairs (26 December 2026) | None looks like the book; first half only ([CIPHERS2.md](CIPHERS2.md)) |
 | One Voynich word for one dictionary word? (26 December 2026) | Mostly cannot tell; Currier B repeats words in a row more than chance, real prose does not; first half only ([WORDCODE.md](WORDCODE.md)) |
+| A count of 28, 29 or 30 days on the zodiac and bathing pages? (26 December 2026) | No rhythm found above chance; the bathing tests were weak, and six zodiac pages are held back ([CYCLES.md](CYCLES.md)) |
 
 ## How the panel's predictions did
 

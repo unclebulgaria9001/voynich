@@ -1,0 +1,283 @@
+{
+ "main family size": 811,
+ "strict threshold": 1.2330456226880395e-05,
+ "reps": 100,
+ "shuffles": 1000,
+ "page sizes": [
+  30,
+  15,
+  15,
+  15,
+  30,
+  30
+ ],
+ "fake day ranges": [
+  [
+   1,
+   30
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   16,
+   30
+  ],
+  [
+   1,
+   15
+  ],
+  [
+   1,
+   30
+  ],
+  [
+   1,
+   30
+  ]
+ ],
+ "planted period 30, noise 0.3": {
+  "B runs first sign lag 30": {
+   "raw p < 0.01": 0.98,
+   "p < strict": 0.79,
+   "median p": 1.4331098465449494e-08,
+   "lead rule fires": 0.77
+  },
+  "B runs last sign lag 30": {
+   "raw p < 0.01": 1.0,
+   "p < strict": 1.0,
+   "median p": 8.398935556614221e-13,
+   "lead rule fires": 1.0
+  },
+  "B runs length lag 30": {
+   "raw p < 0.01": 0.81,
+   "p < strict": 0.48,
+   "median p": 1.7893274363868887e-05,
+   "lead rule fires": 0.45
+  },
+  "C edit as written": {
+   "raw p < 0.01": 1.0,
+   "p < strict": 1.0,
+   "median p": 1.2005898025250121e-34
+  },
+  "C edit best turn": {
+   "raw p < 0.01": 1.0,
+   "p < strict": 1.0,
+   "median p": 3.688078250586062e-56
+  },
+  "C first as written": {
+   "raw p < 0.01": 0.91,
+   "p < strict": 0.64,
+   "median p": 1.0405825680227396e-06
+  },
+  "C first best turn": {
+   "raw p < 0.01": 0.53,
+   "p < strict": 0.17,
+   "median p": 0.009490509490509492
+  },
+  "C ending as written": {
+   "raw p < 0.01": 1.0,
+   "p < strict": 1.0,
+   "median p": 7.5542897773683e-20
+  },
+  "C ending best turn": {
+   "raw p < 0.01": 1.0,
+   "p < strict": 0.96,
+   "median p": 6.186217267184359e-17
+  }
+ },
+ "planted period 30, noise 0.5": {
+  "B runs first sign lag 30": {
+   "raw p < 0.01": 0.57,
+   "p < strict": 0.22,
+   "median p": 0.006493506493506494,
+   "lead rule fires": 0.22
+  },
+  "B runs last sign lag 30": {
+   "raw p < 0.01": 0.8,
+   "p < strict": 0.36,
+   "median p": 0.00048181946686508964,
+   "lead rule fires": 0.36
+  },
+  "B runs length lag 30": {
+   "raw p < 0.01": 0.36,
+   "p < strict": 0.08,
+   "median p": 0.03196803196803197,
+   "lead rule fires": 0.08
+  },
+  "C edit as written": {
+   "raw p < 0.01": 1.0,
+   "p < strict": 0.95,
+   "median p": 2.157608259982322e-11
+  },
+  "C edit best turn": {
+   "raw p < 0.01": 0.93,
+   "p < strict": 0.68,
+   "median p": 4.0546107614684096e-08
+  },
+  "C first as written": {
+   "raw p < 0.01": 0.51,
+   "p < strict": 0.13,
+   "median p": 0.00999000999000999
+  },
+  "C first best turn": {
+   "raw p < 0.01": 0.06,
+   "p < strict": 0.01,
+   "median p": 0.30719280719280717
+  },
+  "C ending as written": {
+   "raw p < 0.01": 0.89,
+   "p < strict": 0.59,
+   "median p": 1.425432940879257e-06
+  },
+  "C ending best turn": {
+   "raw p < 0.01": 0.36,
+   "p < strict": 0.14,
+   "median p": 0.037462537462537464
+  }
+ },
+ "planted period 30, noise 0.7": {
+  "B runs first sign lag 30": {
+   "raw p < 0.01": 0.1,
+   "p < strict": 0.0,
+   "median p": 0.22377622377622378,
+   "lead rule fires": 0.0
+  },
+  "B runs last sign lag 30": {
+   "raw p < 0.01": 0.13,
+   "p < strict": 0.01,
+   "median p": 0.10339660339660339,
+   "lead rule fires": 0.01
+  },
+  "B runs length lag 30": {
+   "raw p < 0.01": 0.06,
+   "p < strict": 0.0,
+   "median p": 0.28321678321678323,
+   "lead rule fires": 0.0
+  },
+  "C edit as written": {
+   "raw p < 0.01": 0.53,
+   "p < strict": 0.13,
+   "median p": 0.009490509490509492
+  },
+  "C edit best turn": {
+   "raw p < 0.01": 0.06,
+   "p < strict": 0.0,
+   "median p": 0.3101898101898102
+  },
+  "C first as written": {
+   "raw p < 0.01": 0.1,
+   "p < strict": 0.01,
+   "median p": 0.23476523476523475
+  },
+  "C first best turn": {
+   "raw p < 0.01": 0.01,
+   "p < strict": 0.0,
+   "median p": 0.5564435564435565
+  },
+  "C ending as written": {
+   "raw p < 0.01": 0.19,
+   "p < strict": 0.02,
+   "median p": 0.09890109890109891
+  },
+  "C ending best turn": {
+   "raw p < 0.01": 0.02,
+   "p < strict": 0.0,
+   "median p": 0.485014985014985
+  }
+ },
+ "quiet: real labels dealt at random": {
+  "B runs first sign lag 30": {
+   "raw p < 0.01": 0.01,
+   "p < strict": 0.0,
+   "median p": 0.6088911088911089,
+   "lead rule fires": 0.0
+  },
+  "B runs last sign lag 30": {
+   "raw p < 0.01": 0.0,
+   "p < strict": 0.0,
+   "median p": 0.5394605394605394,
+   "lead rule fires": 0.0
+  },
+  "B runs length lag 30": {
+   "raw p < 0.01": 0.02,
+   "p < strict": 0.0,
+   "median p": 0.43806193806193805,
+   "lead rule fires": 0.0
+  },
+  "C edit as written": {
+   "raw p < 0.01": 0.0,
+   "p < strict": 0.0,
+   "median p": 0.5499500499500499
+  },
+  "C edit best turn": {
+   "raw p < 0.01": 0.0,
+   "p < strict": 0.0,
+   "median p": 0.5784215784215785
+  },
+  "C first as written": {
+   "raw p < 0.01": 0.01,
+   "p < strict": 0.0,
+   "median p": 0.5934065934065934
+  },
+  "C first best turn": {
+   "raw p < 0.01": 0.02,
+   "p < strict": 0.0,
+   "median p": 0.477022977022977
+  },
+  "C ending as written": {
+   "raw p < 0.01": 0.03,
+   "p < strict": 0.0,
+   "median p": 0.5644355644355644
+  },
+  "C ending best turn": {
+   "raw p < 0.01": 0.01,
+   "p < strict": 0.0,
+   "median p": 0.535964035964036
+  }
+ },
+ "planted running count (runs of 5), noise 0.5": {
+  "F first 2 signs": {
+   "raw p < 0.01": 0.85,
+   "p < strict": 0.41,
+   "median p": 2.52242247933794e-05
+  },
+  "F first 3 signs": {
+   "raw p < 0.01": 0.97,
+   "p < strict": 0.86,
+   "median p": 2.0723538958496608e-09
+  }
+ },
+ "quiet: F on real labels dealt at random": {
+  "F first 2 signs": {
+   "raw p < 0.01": 0.0,
+   "p < strict": 0.0,
+   "median p": 0.5964035964035964
+  },
+  "F first 3 signs": {
+   "raw p < 0.01": 0.02,
+   "p < strict": 0.0,
+   "median p": 0.6498501498501499
+  }
+ },
+ "planted bathing period 29 (top word, chance 0.5)": {
+  "D top word lag 29": {
+   "raw p < 0.01": 0.0,
+   "p < strict": 0.0,
+   "median p": 0.7292707292707292,
+   "lead rule fires": 0.0
+  }
+ },
+ "quiet: bathing lines shuffled across the section": {
+  "D top word lag 29": {
+   "raw p < 0.01": 0.01,
+   "p < strict": 0.0,
+   "median p": 0.5509490509490509,
+   "lead rule fires": 0.0
+  },
+  "D any lag raw p < 0.01 (share of lags)": {
+   "mean share of lags with raw p < 0.01": 0.008983050847457626
+  }
+ }
+}

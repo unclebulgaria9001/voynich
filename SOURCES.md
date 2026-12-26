@@ -212,3 +212,10 @@ Used in [WORDCODE.md](WORDCODE.md). Nothing was downloaded. It uses the main tra
 transliteration from https://www.voynich.nu/transcr.html , the comparison books in `data/compare` (Fabri, Villani,
 Tucher, the Kalevala, Linnaeus and the Guide for the Perplexed in Hebrew, all listed above), and the sample made with
 Timm and Schinner's program (`data/timm_schinner/`, above).
+
+## A count of days on the zodiac and bathing pages (26 December 2026)
+
+Used in [CYCLES.md](CYCLES.md). Nothing was downloaded. It uses only the main transliteration from
+https://www.voynich.nu/transcr.html . The idea is credited to Keagan Brewer and Michelle L. Lewis, "The Voynich
+Manuscript, Dr Johannes Hartlieb and the Encipherment of Women's Secrets", Social History of Medicine, 2024, journal
+page https://academic.oup.com/shm (the DOI link could not be confirmed). The paper was not opened for the test.

@@ -83,6 +83,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | The same pictures appear in other books | Similar ones do; no copied source found | [IMAGES.md](IMAGES.md) |
 | Petals and leaves can be counted | A ten-page trial says yes for leaves | [counts/](counts/README.md) |
 | Who has named which plant | 916 proposals for 125 pages; unrelated sources agree on the species for only 24. Data gathering only | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) |
+| The zodiac and bathing pages keep a count of 28, 29 or 30 days, 26 December 2026 | Rhythm scans of labels and lines, against shuffles, with made-up patterns planted first to check the tests | Nothing found. The zodiac tests could see a strong pattern; the bathing tests were weak (they missed a pattern planted at half strength); six zodiac pages are held back | [CYCLES.md](CYCLES.md) |
 
 ## Still open
 

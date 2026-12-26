@@ -1,0 +1,36 @@
+{
+ "rows": [
+  {
+   "test": "F",
+   "feature": "share first 2 signs",
+   "rows": [
+    {
+     "lag": 1,
+     "pairs": 129,
+     "observed": 0.22481,
+     "shuffle_mean": 0.2716,
+     "z": -1.673,
+     "p": 0.9693030696930307,
+     "p_empirical": 0.9693030696930307
+    }
+   ],
+   "note": "labels shorter than n signs left out"
+  },
+  {
+   "test": "F",
+   "feature": "share first 3 signs",
+   "rows": [
+    {
+     "lag": 1,
+     "pairs": 127,
+     "observed": 0.13386,
+     "shuffle_mean": 0.11263,
+     "z": 0.873,
+     "p": 0.2333766623337666,
+     "p_empirical": 0.2333766623337666
+    }
+   ],
+   "note": "labels shorter than n signs left out"
+  }
+ ]
+}

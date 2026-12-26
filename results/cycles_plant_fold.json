@@ -1,0 +1,41 @@
+{
+ "strict threshold (before adding the fold tests)": 1.2330456226880395e-05,
+ "reps": 100,
+ "shuffles": 1000,
+ "top word 1 in line, chance 0.5": {
+  "raw p < 0.01": 0.0,
+  "p < strict": 0.0,
+  "median p": 0.513986013986014,
+  "lead rule fires": 0.0
+ },
+ "top word 1 in line, chance 1.0": {
+  "raw p < 0.01": 0.99,
+  "p < strict": 0.0,
+  "median p": 0.002997002997002997,
+  "lead rule fires": 0.0
+ },
+ "top word 5 in line, chance 0.5": {
+  "raw p < 0.01": 0.0,
+  "p < strict": 0.0,
+  "median p": 0.8186813186813187,
+  "lead rule fires": 0.0
+ },
+ "top word 5 in line, chance 1.0": {
+  "raw p < 0.01": 1.0,
+  "p < strict": 0.75,
+  "median p": 5.7526919649003554e-06,
+  "lead rule fires": 0.75
+ },
+ "empty background, chance 0.5": {
+  "raw p < 0.01": 1.0,
+  "p < strict": 0.98,
+  "median p": 4.274169855776e-90,
+  "lead rule fires": 0.98
+ },
+ "quiet: top word 1, lines shuffled, chance 0": {
+  "raw p < 0.01": 0.0,
+  "p < strict": 0.0,
+  "median p": 0.510989010989011,
+  "lead rule fires": 0.0
+ }
+}
