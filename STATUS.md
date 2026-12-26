@@ -10,6 +10,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: the plant-name test, run once by the plan published first in [CRIB-PLAN.md](CRIB-PLAN.md), found nothing: no pass mark was met in 78 runs. This rules out only plain or homophonic letter-for-sign plant names as the first word, in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
+26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94). This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts have not been tried yet. First half only ([FAVOURITES.md](FAVOURITES.md)).
+
 26 December 2026: on a real solved cipher (Copiale) the workflow as it stood said only "cannot tell"; a solving step written for the test partly read it ([COPIALE.md](COPIALE.md)).
 
 ## The picture so far

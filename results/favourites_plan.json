@@ -1,0 +1,65 @@
+{
+ "title": "FAVOURITES: do Voynich pages lean on their own few favourite words harder than made or known texts?",
+ "written": "2026-12-26, before any result of this study was looked at",
+ "half": "explore (first) half of data/tie_split.json only, via numbers_run.load_half('explore'). The second half has been used several times before and is NOT touched. There is therefore no clean confirming set: every result is exploratory.",
+ "held_back": "loader.load() only (inside load_half), so held-back leaves are never loaded",
+ "text": "paragraph lines only (line.kind[0] == 'P'), main transliteration, uncertain spaces split; Currier A and B kept apart; pages with no Currier language left out",
+ "signs": "EVA words split with loader.glyphs for the book, the makers and the Timm-Schinner sample; letters for plain and ciphered comparison texts",
+ "sections": "null 1 deals inside each section of one Currier language; sections with fewer than 4 pages in the half are pooled into one 'other' group for that language. Section-level tests only for sections with 4 or more pages.",
+ "nulls": {
+  "null1_section_deal": "the section's words dealt at random to its pages, page sizes and line lengths kept. 10,000 deals for the book; 1,000 for each comparison text and planted text (cost).",
+  "null2_keep_page_sets": "each word stays on exactly the pages it is on (so its page count is kept) and every page keeps its size; spare copies (beyond the first on a page) of words are swapped between pages that both already hold both words, by a swap chain started from the real text. 1,000 draws for the book (thinning: 2 x number of words proposals between draws, 5 x before the first), 200 for comparison texts. This keeps 'topic words' (which pages a word is on) and removes only extra piling-up.",
+  "within_page_shuffle": "words shuffled among the positions of their own page, line lengths and paragraph-first-line flags kept by position. 1,000 shuffles for the book, 200 for comparison and planted texts."
+ },
+ "favourites": "a page's top 5 words by count on that page; ties broken by the word's count in the whole text (higher first), then by word id. 'Own top 5': ranked instead by count minus (page size x the word's share of its section).",
+ "families": "near-twin spellings = words one sign apart (one sign changed, added or dropped). No chaining: 'heads' are words with no more frequent one-sign neighbour in the text; every other word joins its most frequent head neighbour, if it has one, else stays alone. Frequencies from the whole text of one Currier language (or one comparison text).",
+ "measures": {
+  "C1_top1": "share of the page's words taken by its top 1 word (mean over pages)",
+  "C2_top3": "same, top 3",
+  "C3_top5": "same, top 5",
+  "C4_simpson": "chance that two different word places on a page hold the same word, sum c(c-1)/(n(n-1)); pooled weighted by next-door in-line pairs, so it equals the expected repeat-previous-word rate after a within-page shuffle",
+  "C5_fam_top1": "C1 after merging into families",
+  "C6_fam_top3": "C2 after merging",
+  "C7_fam_top5": "C3 after merging",
+  "B1_repeat_prev": "share of next-door word pairs inside a line that are the same word",
+  "B2_within3": "share of words that repeat one of the 3 words before them on the page (running across lines)",
+  "B3_within10": "same, 10 words before",
+  "B4_mean_log_gap": "for words seen at least twice on a page, the gaps in words between one copy and the next; mean of log(gap). Lower = repeats closer together",
+  "O1..O6_overlap": "mean number of shared words (0 to 5) between the top 5 of two pages, for: next page in book order present in the half (not the same leaf); other side of the same leaf; leaves of the same folded sheet (conjugate, data/structure/bifolios.tsv); same scribe hand; same section; any two pages (random). Done for raw top 5 and own top 5.",
+  "P1_same_line": "of pairs of copies of one favourite word on a page, the share in the same line",
+  "P2_line_first": "share of favourite-word copies that are the first word of a line",
+  "P3_line_last": "share that are the last word of a line",
+  "P4_par_first_line": "share that sit in the first line of a paragraph",
+  "F1_exact_adjacent": "= B1 against the within-page shuffle (exact word repeated next door)",
+  "F2_near_adjacent": "share of next-door in-line pairs that are one sign apart but not identical",
+  "F3_near_within3": "share of words with a one-sign-apart (not identical) word among the 3 before them on the page",
+  "F_descr_member_share": "descriptive: of the page's top family, the share of its copies that are its single most common exact spelling"
+ },
+ "tests": {
+  "which_null": "C1-C7 against null 1 and null 2; B1-B4, P1-P4, F1-F3 against the within-page shuffle; B1 also against null 1 (to split 'favourites' from 'order'); O1-O6 against null 1",
+  "primary_per_language": "C1-C7 x 2 nulls (14) + B1-B4 vs shuffle (4) + B1 vs null 1 (1) + O1-O6 raw top 5 (6) + O1-O6 own top 5 (6) + P1-P4 (4) + F2,F3 (2) = 37; for Currier A and B = 74",
+  "secondary_per_section": "C1, C3, C4 x 2 nulls (6) + B1 vs shuffle (1) = 7, for each section with 4 or more pages",
+  "p_values": "two-sided for O (could be above or below), one-sided upper for the rest except B4 and P3 (two-sided); p = (number of null values at least as extreme + 1) / (draws + 1); two-sided = 2 x the smaller tail, capped at 1",
+  "correction": "Holm over every primary and secondary book test together; raw and Holm-adjusted both reported. Comparison-text and planted results are descriptive (z against their own nulls), counted but not in the Holm family."
+ },
+ "comparison_texts": {
+  "shapes": "each text poured into the first half's own page and line layout, Currier B shape (main) and Currier A shape; sections, hands and paragraph flags inherited from the shape's pages",
+  "prose": "latin_1484_travel, italian_1350s_chronicle, german_1464_building, hebrew_1204_philosophy (data/compare), two stretches each: words from 0 and from one shape-size on",
+  "verse": "finnish_1849_verse, two stretches",
+  "list": "latin_1753_catalogue (plant catalogue), two stretches",
+  "herbal_running": "Culpeper, The Complete Herbal (data/lists_raw/pg49513.txt, already on disk), plant entries only (from the AMARA DULCIS heading to before DIRECTIONS FOR MAKING SYRUPS), cleaned with recipes_make.clean, poured running, two stretches",
+  "herbal_one_plant_per_page": "same herbal, each page takes the first n words of the next plant entry that has at least n words (n = the page's size), two stretches (from entry 0 and from the next unused entry)",
+  "recipes": "Forme of Cury roll of about 1390 (recipes_make.entries('recipes_1390')), poured running, one stretch (two if long enough)",
+  "timm_schinner": "data/timm_schinner/generated_text.txt, from the start, one stretch per shape (two if long enough)",
+  "makers": "text-maker version 2 and version 5 all additions (page-wide never-repeat), made fresh with line5_run.make_texts (no text is on disk), 3 seeds each (0,1,2), Currier B shape only",
+  "ciphers": "CIPHERS2 texts are not on disk (only their scores), so they are not used. Instead, already on disk: data/controls latin_1484_travel homophonic.1 and verbose.1 (each Latin word spelt in several ways), one stretch each",
+  "comparison": "for each kind: mean over pages and the 10th-90th percentile spread over pages of each measure, and its range over stretches or seeds; the book said to be inside or outside that range"
+ },
+ "plant": {
+  "base": "Currier B first-half text after one null-1 deal (shuffled section text), seed 777",
+  "favourites": "for each page, k word types drawn at random from the section's words seen at least twice; a share s of the page's word places (chosen at random) overwritten by these k words (equal chance). k in {1,3,5}; s in {0, 0.01, 0.02, 0.05, 0.10}",
+  "copy_nearby": "each word place, with chance s, takes a copy of the word 1 to 3 places before it on the page; s in {0.02, 0.05, 0.10}",
+  "pass": "C measures rise above null 1 as s grows and stay quiet (p > 0.05) at s = 0; B1 against the within-page shuffle stays quiet for the favourites plant (positions random) and rises for the copy-nearby plant"
+ },
+ "seeds": {"null1": 20261227, "null2": 20261228, "shuffle": 20261229, "plant": 777}
+}

@@ -205,6 +205,7 @@ Looked for and not found:
 - Text-maker version 5: no closer to the book than versions 2 to 4, first half only ([LINEMAKER5.md](LINEMAKER5.md)).
 - A sorted list, glossary or inventory with one entry a line: mostly not, first half only ([LISTS.md](LISTS.md)).
 - The plant-name test: nothing. No pass mark was met in 78 runs; this rules out only plant names as the first word in a plain or homophonic letter-for-sign system in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more, and not verbose ciphers, word codes or other languages ([CRIB-RESULT.md](CRIB-RESULT.md)).
+- Pages lean on their own favourite words more than prose does: no, about the same (1.26 against 1.04 to 1.56), first half only ([FAVOURITES.md](FAVOURITES.md)).
 
 Open:
 
@@ -221,6 +222,7 @@ Open:
   advance ([ALTLINES.md](ALTLINES.md)).
 - Page favourites: real pages repeat their own favourite words more than any text-maker does
   ([LINEMAKER5.md](LINEMAKER5.md)).
+- Neighbour repeats: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, where no real text tried goes above its own shuffle (Currier A 0.94). It leans towards a process that copies nearby words but does not show one: not yet compared with verbose-cipher or code-book texts, narrow stand-in texts, corrected p only 0.09, first half only ([FAVOURITES.md](FAVOURITES.md)).
 - Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either in the
   known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
@@ -498,6 +500,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it was run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Now run once; see CRIB-RESULT.md |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
+| [FAVOURITES.md](FAVOURITES.md) | Do pages lean on their own favourite words? Nothing special: about as much as prose (1.26 against 1.04 to 1.56). Unusual: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does; not yet compared with verbose-cipher or code-book texts. First half only |
 | [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
 | [ALTLINES.md](ALTLINES.md) | Does a bathing-page word come back every second line? One word, `qokedy`, comes back two lines down (not one or three): an unexplained pattern, not a lead by the rule fixed in advance, and real texts give single words like this now and then |
 | [CYCLES.md](CYCLES.md) | Does the text keep a count of 28, 29 or 30 days on the zodiac and bathing pages? No rhythm found; the bathing tests were weak, and six zodiac pages are held back |

@@ -10,6 +10,8 @@ It is made of 4,029 tests where a write-up states its own count, plus 228 that I
 
 Update, 26 December 2026: the plant-name test has now run its 78 counted runs ([CRIB-RESULT.md](CRIB-RESULT.md)), so the floor rises to at least about 4,335 (4,029 stated + 78 = 4,107 stated, plus the 228 estimated). It used a Bonferroni rule fixed in advance, and no run passed.
 
+Update, 26 December 2026: the favourites test adds 123 book tests in one Holm family, 90 under 0.05 raw and 33 after Holm ([FAVOURITES.md](FAVOURITES.md)), so the floor rises to at least about 4,458 (4,107 stated + 123 = 4,230 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.

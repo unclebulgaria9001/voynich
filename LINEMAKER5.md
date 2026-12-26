@@ -207,6 +207,7 @@ What this round adds (first half only):
 - The ten measures are close to used up. Versions 2 to 4 score 9 or more out of 10 on most seeds, so
   further changes should be judged on checks like the ones above, written down before the run.
 - The new lead is the lopsided page word list: real pages repeat their own favourite words more than any maker does.
+  Tested in [FAVOURITES.md](FAVOURITES.md) (26 December 2026): the lean is about the same as in prose; the repeat of the word just before is what stands out.
 
 ## Caveats
 
