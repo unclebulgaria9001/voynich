@@ -1,0 +1,22 @@
+{
+ "_about": "Source books for benchmark 2 (sealed). Line ranges are 0-based [start, end) line numbers in the raw file as downloaded; only these ranges are used, which drops the Project Gutenberg header, licence and the editors' front and back matter. Options: drop_indented drops lines starting with 4+ spaces (an apparatus); brackets removes [...] notes across lines; caps drops all-capital heading lines; parens removes (...) stage directions; underscore_tags removes short _X._ speaker tags.",
+ "caesar":      {"file": "pg218.txt",   "id": 218,   "lang": "Latin",   "family": "Italic", "title": "C. Iuli Caesaris De Bello Gallico, I-IV", "ranges": [[40, 2590]], "opts": ["caps", "brackets"]},
+ "apicius":     {"file": "pg16439.txt", "id": 16439, "lang": "Latin",   "family": "Italic", "title": "Apicii librorum X qui dicuntur De re coquinaria quae extant", "ranges": [[214, 3900]], "opts": ["caps", "brackets", "drop_indented", "plus_tags"]},
+ "confessiones":{"file": "pg33849.txt", "id": 33849, "lang": "Latin",   "family": "Italic", "title": "Confessiones (Augustine)", "ranges": [[362, 11842]], "opts": ["caps", "brackets"]},
+ "meditationes":{"file": "pg23306.txt", "id": 23306, "lang": "Latin",   "family": "Italic", "title": "Meditationes de prima philosophia (Descartes)", "ranges": [[142, 2233]], "opts": ["caps", "brackets", "parens"]},
+ "prodromus":   {"file": "pg41255.txt", "id": 41255, "lang": "Latin",   "family": "Italic", "title": "Prodromus Florae Norfolkicae (Endlicher, 1833), a plant catalogue", "ranges": [[36, 5600]], "opts": ["brackets"]},
+ "dante":       {"file": "pg1000.txt",  "id": 1000,  "lang": "Italian", "family": "Italic", "title": "La Divina Commedia di Dante: Complete", "ranges": [[147, 19890]], "opts": ["caps"]},
+ "orlando":     {"file": "pg3747.txt",  "id": 3747,  "lang": "Italian", "family": "Italic", "title": "Orlando Furioso (Ariosto)", "ranges": [[49, 53580]], "opts": ["caps"]},
+ "machiavelli": {"file": "pg56498.txt", "id": 56498, "lang": "Italian", "family": "Italic", "title": "La mandragola - La Clizia - Belfagor (Machiavelli)", "ranges": [[48, 4655]], "opts": ["caps", "brackets", "underscore_tags", "parens"]},
+ "cucina":      {"file": "pg33954.txt", "id": 33954, "lang": "Italian", "family": "Italic", "title": "Il libro della cucina del sec. XIV", "ranges": [[1157, 2787]], "opts": ["caps", "brackets"]},
+ "quijote":     {"file": "pg2000.txt",  "id": 2000,  "lang": "Spanish", "family": "Italic", "title": "Don Quijote (Cervantes), part 1", "ranges": [[1060, 17900]], "opts": ["caps", "brackets"]},
+ "lazarillo":   {"file": "pg320.txt",   "id": 320,   "lang": "Spanish", "family": "Italic", "title": "Vida de Lazarillo de Tormes", "ranges": [[40, 2125]], "opts": ["caps", "brackets"]},
+ "discours":    {"file": "pg13846.txt", "id": 13846, "lang": "French",  "family": "Italic", "title": "Discours de la methode and the Meditations in French (Descartes, Cousin edition)", "ranges": [[2845, 4733], [5183, 7532]], "opts": ["caps", "brackets"]},
+ "fontaine":    {"file": "pg56327.txt", "id": 56327, "lang": "French",  "family": "Italic", "title": "Fables de La Fontaine", "ranges": [[1007, 14330]], "opts": ["caps", "brackets"]},
+ "simplicissimus": {"file": "pg55171.txt", "id": 55171, "lang": "German", "family": "Germanic", "title": "Der abenteuerliche Simplicissimus (Grimmelshausen)", "ranges": [[120, 10000]], "opts": ["caps", "brackets"]},
+ "faust":       {"file": "pg2229.txt",  "id": 2229,  "lang": "German",  "family": "Germanic", "title": "Faust: Der Tragoedie erster Teil (Goethe)", "ranges": [[72, 7185]], "opts": ["caps", "brackets", "parens"]},
+ "werther":     {"file": "pg2407.txt",  "id": 2407,  "lang": "German",  "family": "Germanic", "title": "Die Leiden des jungen Werther, Band 1 (Goethe)", "ranges": [[43, 1955]], "opts": ["caps", "brackets"]},
+ "hamel":       {"file": "pg11467.txt", "id": 11467, "lang": "Dutch",   "family": "Germanic", "title": "Verhaal van het vergaan van het jacht de Sperwer (Hamel's journal, 1668)", "ranges": [[1301, 3617]], "opts": ["caps", "brackets"]},
+ "woordenlijst":{"file": "pg22722.txt", "id": 22722, "lang": "Dutch",   "family": "Germanic", "title": "Woordenlijst voor de spelling der Nederlandsche Taal (a spelling word list)", "ranges": [[2748, 107290]], "opts": ["brackets"]},
+ "tzel":        {"file": "pg61024.txt", "id": 61024, "lang": "Hebrew",  "family": "Semitic", "title": "Tzel ha-Olam (Hebrew, printed Amsterdam 1733)", "ranges": [[53, 1386]], "opts": ["brackets", "parens"], "word_chars": "א-ת", "drop_chars": "֑-ׇ"}
+}

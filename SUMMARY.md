@@ -9,6 +9,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
+26 December 2026: after fixes trained on that test's answers, the workflow failed a second, fresh blind test of 39 texts too: 14 right, 21 of 78 points, no meaningless text called a message, three real texts called meaningless ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
+
 26 December 2026: the plant-name test, run once by the plan fixed first in [CRIB-PLAN.md](CRIB-PLAN.md), found nothing: no pass mark was met in 78 runs ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
 26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94). This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts have not been tried yet. First half only ([FAVOURITES.md](FAVOURITES.md)).

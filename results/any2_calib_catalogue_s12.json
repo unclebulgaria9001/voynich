@@ -1,0 +1,440 @@
+[
+ {
+  "info": {
+   "kind": "catalogue",
+   "lang": "latin",
+   "seed": 1
+  },
+  "expect": "list",
+  "verdict": "list",
+  "language": "latin",
+  "method": "simple substitution, spaces kept",
+  "why": "reads as latin letter by letter (19% of words found, null 0%) but its commonest words are nearly absent (4%) and short unknown words repeat: a list or catalogue",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 21,
+    "monotone share": 0.627247199143097,
+    "double share": 0.019150209455415918,
+    "in-word info": 0.8811111133939757,
+    "first-sign skew": 0.14749373126673695,
+    "hapax share": 0.6326335877862596,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.08243797616722016,
+    "code signs": 6,
+    "code token share": 0.06418820795817601,
+    "code types": 5,
+    "code mean length": 1.909502262443439,
+    "signs": 26,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.18961038961038962,
+     "types5": 0.18542336548767416,
+     "pair gain": 0.02600232423009878,
+     "function share": 0.03688643624745861,
+     "markov found": 0.3570274636510501,
+     "markov types5": 0.14069487444100448,
+     "null found": 0.003896103896103896,
+     "score": -2.5478578486800285,
+     "null score": -4.593062105103229,
+     "long repeat": 0.329971181556196,
+     "word tie": 1.34919970697507,
+     "status": "no"
+    },
+    "italian": {
+     "found": 0.003246753246753247,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.012662337662337663,
+     "types5": 0.0021482277121374865,
+     "pair gain": -0.00014526438117373617,
+     "function share": 0.0,
+     "markov found": 0.5644182124789208,
+     "markov types5": 0.1558159722222222,
+     "null found": 0.0042207792207792205,
+     "score": -3.5270497486510415,
+     "null score": -4.316927406789265,
+     "long repeat": 0.33044733044733043,
+     "word tie": 1.3451520952722982,
+     "status": "no"
+    },
+    "hebrew": {
+     "found": 0.013311688311688311,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "finnish": {
+     "found": 0.0006493506493506494,
+     "status": "not a finalist",
+     "quick only": true
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 12.096588215784987,
+    "split after": 5,
+    "p": 0.3034825870646766,
+    "z": 0.3080499018367071,
+    "feature shift (sd units)": [
+     -1.14,
+     -0.25,
+     -1.24,
+     -0.27,
+     0.14
+    ],
+    "feature shift (raw)": [
+     -0.046,
+     -0.053,
+     -0.033,
+     -0.019,
+     0.001
+    ],
+    "message measure moved": false
+   },
+   "list check": {
+    "function share": 0.03688643624745861,
+    "own function share": 0.2434,
+    "repeated unknown short words": 0.14173685739180947,
+    "found": 0.18961038961038962,
+    "null found": 0.003896103896103896,
+    "long repeat": 0.329971181556196,
+    "list": true
+   },
+   "verdict": "list",
+   "why": "reads as latin letter by letter (19% of words found, null 0%) but its commonest words are nearly absent (4%) and short unknown words repeat: a list or catalogue",
+   "confidence": "medium",
+   "language": "latin",
+   "method": "simple substitution, spaces kept",
+   "plain200": "folio breviori capillaceo tournef inst camphorata vaginis spinosis hall helv camphorata congener bauh pin herniaria foliis longis angustis acuminatis glabris magn char habitat in galliae italiae germaniae arvis cassetha filiformis"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3443,
+    "different words": 1048,
+    "signs": 26,
+    "signs covering 99%": 21,
+    "ioc": 0.06765277674567297,
+    "ioc times flat": 1.758972195387497,
+    "h1 (bits, gap counted)": 4.101693443776474,
+    "h2 (bits, gap counted)": 3.2874216603643047,
+    "mean word length": 6.338658146964856,
+    "type share (first 3000 words)": 0.31766666666666665,
+    "gap_pred": 0.5224853268512203,
+    "anagram ratio": 0.9923002887391723,
+    "order excess (bits)": 0.8076268881914844,
+    "hapax share": 0.6326335877862596,
+    "long repeat": 0.329971181556196,
+    "long types": 694
+   },
+   "numbers": {
+    "signs covering 99%": 21,
+    "monotone share": 0.627247199143097,
+    "double share": 0.019150209455415918,
+    "in-word info": 0.8811111133939757,
+    "first-sign skew": 0.14749373126673695,
+    "hapax share": 0.6326335877862596,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.08243797616722016,
+    "code signs": 6,
+    "code token share": 0.06418820795817601,
+    "code types": 5,
+    "code mean length": 1.909502262443439,
+    "signs": 26,
+    "found": false
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 9,
+    "ratio": 1.071747838412951,
+    "steady": 0.3333333333333333,
+    "kasiski ratio": 1.0131207847946044,
+    "kasiski repeats": 16310,
+    "columns": {
+     "column ioc times signs (lined up)": 1.768838800600662,
+     "column ioc times signs (inside pages)": 1.7859537479438292,
+     "column ioc (inside pages)": 0.06869052876707035,
+     "signs": 26
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.10700996897068006,
+      "italian": 0.24859846150061615,
+      "german": 0.15091014267898084,
+      "hebrew": 0.1586806510665144,
+      "finnish": 0.3248931739343599
+     },
+     "best": "latin",
+     "gap to second": 0.04390017370830078
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 12.096588215784987,
+    "split after": 5,
+    "p": 0.3034825870646766,
+    "z": 0.26346974253389593,
+    "feature shift (sd units)": [
+     -1.14,
+     -0.25,
+     -1.24,
+     -0.27,
+     0.14
+    ],
+    "feature shift (raw)": [
+     -0.046,
+     -0.053,
+     -0.033,
+     -0.019,
+     0.001
+    ]
+   },
+   "near copies": 0.0016233766233766222,
+   "word tie": 1.3577885228502113,
+   "rigidity": 0.05885172523070476
+  },
+  "seconds": 8.3
+ },
+ {
+  "info": {
+   "kind": "catalogue",
+   "lang": "latin",
+   "seed": 2
+  },
+  "expect": "list",
+  "verdict": "list",
+  "language": "latin",
+  "method": "simple substitution, spaces kept",
+  "why": "reads as latin letter by letter (19% of words found, null 0%) but its commonest words are nearly absent (4%) and short unknown words repeat: a list or catalogue",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 20,
+    "monotone share": 0.6425644696958157,
+    "double share": 0.023910223876388654,
+    "in-word info": 0.8605918646227293,
+    "first-sign skew": 0.18275931013102942,
+    "hapax share": 0.6120689655172413,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.15662337662337664,
+    "code signs": 12,
+    "code token share": 0.17158503194402192,
+    "code types": 98,
+    "code mean length": 4.276595744680851,
+    "signs": 25,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.1886855241264559,
+     "types5": 0.15869565217391304,
+     "pair gain": 0.03094948265368229,
+     "function share": 0.03863705506540919,
+     "markov found": 0.3570274636510501,
+     "markov types5": 0.14069487444100448,
+     "null found": 0.003660565723793677,
+     "score": -2.556126804894059,
+     "null score": -4.581532273755278,
+     "long repeat": 0.33815028901734107,
+     "word tie": 1.2357039650993338,
+     "status": "no"
+    },
+    "italian": {
+     "found": 0.004991680532445923,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.006988352745424293,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "hebrew": {
+     "found": 0.008652246256239601,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "finnish": {
+     "found": 0.0066555740432612314,
+     "types5": 0.002176278563656148,
+     "pair gain": 0.0,
+     "function share": 0.03133556434438698,
+     "markov found": 0.2868803503882142,
+     "markov types5": 0.13139356814701378,
+     "null found": 0.004326123128119801,
+     "score": -3.1616697590708642,
+     "null score": -4.237806863993589,
+     "long repeat": 0.34008683068017365,
+     "word tie": 1.23512133570952,
+     "status": "no"
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 5.852149612772484,
+    "split after": 6,
+    "p": 0.835820895522388,
+    "z": -0.8428105092107692,
+    "feature shift (sd units)": [
+     0.34,
+     1.12,
+     -0.14,
+     0.21,
+     0.02
+    ],
+    "feature shift (raw)": [
+     0.016,
+     0.261,
+     -0.004,
+     0.016,
+     0.0
+    ],
+    "message measure moved": false
+   },
+   "list check": {
+    "function share": 0.03863705506540919,
+    "own function share": 0.2434,
+    "repeated unknown short words": 0.15789473684210525,
+    "found": 0.1886855241264559,
+    "null found": 0.003660565723793677,
+    "long repeat": 0.33815028901734107,
+    "list": true
+   },
+   "verdict": "list",
+   "why": "reads as latin letter by letter (19% of words found, null 0%) but its commonest words are nearly absent (4%) and short unknown words repeat: a list or catalogue",
+   "confidence": "medium",
+   "language": "latin",
+   "method": "simple substitution, spaces kept",
+   "plain200": "p t habitat in deolona foliosa utricularia caule folioso linaria palustris foeniculi folio plum spec habitat in americes gallia aequinoctiali verbena diandrae dispermae orubica verbena diandra spicis longissimis foliosis verbena foliis"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3287,
+    "different words": 1044,
+    "signs": 25,
+    "signs covering 99%": 20,
+    "ioc": 0.07125897465158726,
+    "ioc times flat": 1.7814743662896815,
+    "h1 (bits, gap counted)": 4.069940647481698,
+    "h2 (bits, gap counted)": 3.2517706469846663,
+    "mean word length": 6.394888956495285,
+    "type share (first 3000 words)": 0.31733333333333336,
+    "gap_pred": 0.5558607897898411,
+    "anagram ratio": 0.9912790697674418,
+    "order excess (bits)": 0.8107736375537066,
+    "hapax share": 0.6120689655172413,
+    "long repeat": 0.33815028901734107,
+    "long types": 692
+   },
+   "numbers": {
+    "signs covering 99%": 20,
+    "monotone share": 0.6425644696958157,
+    "double share": 0.023910223876388654,
+    "in-word info": 0.8605918646227293,
+    "first-sign skew": 0.18275931013102942,
+    "hapax share": 0.6120689655172413,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.15662337662337664,
+    "code signs": 12,
+    "code token share": 0.17158503194402192,
+    "code types": 98,
+    "code mean length": 4.276595744680851,
+    "signs": 25,
+    "found": false
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 9,
+    "ratio": 1.0785553532003458,
+    "steady": 0.16666666666666666,
+    "kasiski ratio": 1.1688533941814032,
+    "kasiski repeats": 15777,
+    "columns": {
+     "column ioc times signs (lined up)": 1.793703615733536,
+     "column ioc times signs (inside pages)": 1.8057268502658819,
+     "column ioc (inside pages)": 0.07222907401063527,
+     "signs": 25
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.1510638560360408,
+      "italian": 0.2205754029232272,
+      "german": 0.13838270680082512,
+      "hebrew": 0.1667318679593201,
+      "finnish": 0.2700484911323505
+     },
+     "best": "german",
+     "gap to second": 0.012681149235215683
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 5.852149612772484,
+    "split after": 6,
+    "p": 0.8208955223880597,
+    "z": -0.7504948536268392,
+    "feature shift (sd units)": [
+     0.34,
+     1.12,
+     -0.14,
+     0.21,
+     0.02
+    ],
+    "feature shift (raw)": [
+     0.016,
+     0.261,
+     -0.004,
+     0.016,
+     0.0
+    ]
+   },
+   "near copies": -0.0029950083194675544,
+   "word tie": 1.2371257866246879,
+   "rigidity": 0.06402608361093279
+  },
+  "seconds": 7.2
+ }
+]

@@ -1,0 +1,103 @@
+FILES
+u77.txt A1 class=A lang=Latin pages=86 lines=777 words=6933 signs=22 bytes=87666
+u83.txt A2 class=A lang=Spanish pages=41 lines=973 words=10030 signs=24 bytes=73917
+u70.txt B1 class=B lang=German pages=29 lines=970 words=8703 signs=26 bytes=81016
+u43.txt B2 class=B lang=French pages=14 lines=599 words=7042 signs=24 bytes=54442
+u54.txt C1 class=C lang=Italian pages=102 lines=3469 words=13105 signs=21 bytes=106508
+u15.txt C2 class=C lang=Latin pages=87 lines=2488 words=17876 signs=24 bytes=179854
+u85.txt D1 class=D lang=Spanish pages=28 lines=401 words=2879 signs=25 bytes=23627
+u64.txt D2 class=D lang=German pages=23 lines=631 words=2070 signs=26 bytes=19909
+u52.txt D3 class=D lang=Italian pages=18 lines=711 words=6531 signs=22 bytes=51088
+u27.txt E1 class=E lang=Latin pages=30 lines=1174 words=7492 signs=67 bytes=73149
+u89.txt E2 class=E lang=Dutch pages=21 lines=471 words=2887 signs=68 bytes=26978
+u21.txt F1 class=F lang=Italian pages=107 lines=1618 words=5698 signs=12 bytes=64119
+u44.txt F2 class=F lang=German pages=126 lines=3264 words=9412 signs=16 bytes=168272
+u14.txt F3 class=F lang=French pages=131 lines=1713 words=6199 signs=20 bytes=56140
+u96.txt G1 class=G lang=Latin pages=37 lines=985 words=7409 signs=35 bytes=65399
+u13.txt G2 class=G lang=Italian pages=14 lines=496 words=5228 signs=32 bytes=39988
+u68.txt G3 class=G lang=Spanish pages=26 lines=265 words=2667 signs=47 bytes=17505
+u94.txt H1 class=H lang=Latin pages=115 lines=1281 words=7282 signs=26 bytes=97518
+u61.txt H2 class=H lang=Dutch pages=80 lines=1040 words=3295 signs=26 bytes=34718
+u69.txt I1 class=I lang=None pages=12 lines=378 words=5476 signs=28 bytes=32409
+u07.txt I2 class=I lang=None pages=35 lines=355 words=3731 signs=10 bytes=20460
+u31.txt R1 class=R lang=None pages=134 lines=2523 words=18864 signs=26 bytes=209391
+u28.txt R2 class=R lang=None pages=13 lines=400 words=3143 signs=30 bytes=28358
+u93.txt J1 class=J lang=None pages=39 lines=550 words=4852 signs=23 bytes=35126
+u57.txt J2 class=J lang=None pages=10 lines=419 words=4767 signs=18 bytes=39527
+u35.txt J3 class=J lang=Hebrew pages=32 lines=420 words=2994 signs=27 bytes=20639
+u78.txt J4 class=J lang=French pages=66 lines=577 words=4565 signs=24 bytes=38118
+u37.txt J5 class=J lang=None pages=51 lines=1746 words=8033 signs=18 bytes=67085
+u08.txt J6 class=J lang=None pages=35 lines=696 words=5660 signs=21 bytes=45300
+u47.txt K1 class=K/shuffled lang=Hebrew pages=15 lines=509 words=3373 signs=27 bytes=22646
+u02.txt K2 class=K/shuffled lang=German pages=61 lines=736 words=4942 signs=26 bytes=49503
+u49.txt K3 class=K/halfhalf lang=Spanish pages=27 lines=616 words=6063 signs=23 bytes=61963
+u91.txt K4 class=K/halfhalf lang=German pages=24 lines=372 words=2172 signs=26 bytes=20150
+u51.txt K5 class=K/bilingual lang=Latin and Italian pages=25 lines=852 words=9440 signs=22 bytes=75655
+u63.txt K6 class=K/bilingual lang=Dutch and French pages=9 lines=281 words=3157 signs=26 bytes=26613
+u09.txt K7 class=K/nulls lang=Spanish pages=46 lines=503 words=4479 signs=28 bytes=31734
+u73.txt K8 class=K/nulls lang=Latin pages=63 lines=1555 words=8991 signs=30 bytes=83273
+u41.txt K9 class=K/plain lang=Italian pages=15 lines=405 words=3215 signs=24 bytes=24158
+u01.txt K10 class=K/plain lang=German pages=143 lines=2299 words=10732 signs=26 bytes=106951
+
+CHECKS (decode each file from disk with its key)
+u77.txt A1: round trip OK (42169 of 42169 chars); first 200 letters = start of file OK
+u83.txt A2: round trip OK (40915 of 40915 chars); first 200 letters = start of file OK
+u70.txt B1: round trip OK (43066 of 43066 chars); first 200 letters = start of file OK
+u43.txt B2: round trip OK (29779 of 29779 chars); first 200 letters = start of file OK
+u54.txt C1: round trip OK (67372 of 67372 chars); first 200 letters = start of file OK
+u15.txt C2: round trip OK (96122 of 96122 chars); first 200 letters = start of file OK
+u85.txt D1: round trip OK (12707 of 12707 chars); first 200 letters = start of file OK
+u64.txt D2: round trip OK (10867 of 10867 chars); first 200 letters = start of file OK
+u52.txt D3: round trip OK (27184 of 27184 chars); first 200 letters = start of file OK
+u27.txt E1: round trip OK (39033 of 39033 chars); first 200 letters = start of file OK
+u89.txt E2: round trip OK (14363 of 14363 chars); first 200 letters = start of file OK
+u21.txt F1: round trip OK (15800 of 15800 chars); first 200 letters = start of file OK
+u44.txt F2: round trip OK (35090 of 35090 chars); first 200 letters = start of file OK
+u14.txt F3: round trip OK (13796 of 13796 chars); first 200 letters = start of file OK
+u96.txt G1: round trip OK (40872 of 40872 chars); first 200 letters = start of file OK
+u13.txt G2: round trip OK (22537 of 22537 chars); first 200 letters = start of file OK
+u68.txt G3: round trip OK (10523 of 10523 chars); first 200 letters = start of file OK
+u94.txt H1: round trip OK (52249 of 52249 chars); first 200 letters = start of file OK
+u61.txt H2: round trip OK (19083 of 19083 chars); first 200 letters = start of file OK
+u69.txt I1: round trip OK (20837 of 20837 chars)
+u07.txt I2: round trip OK (14080 of 14080 chars)
+u31.txt R1: round trip OK (300375 of 300375 chars)
+u28.txt R2: round trip OK (39596 of 39596 chars)
+u93.txt J1: round trip OK (34880 of 34880 chars)
+u57.txt J2: round trip OK (67324 of 67324 chars)
+u35.txt J3: round trip OK (11979 of 11979 chars); first 200 letters = start of file OK
+u78.txt J4: round trip OK (18706 of 18706 chars); first 200 letters = start of file OK
+u37.txt J5: round trip OK (117183 of 117183 chars)
+u08.txt J6: round trip OK (85513 of 85513 chars)
+u47.txt K1: round trip OK (13360 of 13360 chars); first 200 letters = start of file OK
+u02.txt K2: round trip OK (24650 of 24650 chars); first 200 letters = start of file OK
+u49.txt K3: round trip OK (30295 of 30295 chars); first 200 letters = start of file OK
+u91.txt K4: round trip OK (11297 of 11297 chars); first 200 letters = start of file OK
+u51.txt K5: round trip OK (45548 of 45548 chars); first 200 letters = start of file OK
+u63.txt K6: round trip OK (13953 of 13953 chars); first 200 letters = start of file OK
+u09.txt K7: round trip OK (18534 of 18534 chars); first 200 letters = start of file OK
+u73.txt K8: round trip OK (44239 of 44239 chars); first 200 letters = start of file OK
+u41.txt K9: round trip OK (12037 of 12037 chars); first 200 letters = start of file OK
+u01.txt K10: round trip OK (55338 of 55338 chars); first 200 letters = start of file OK
+ALL CHECKS PASSED
+
+DOWNLOADS (Project Gutenberg, public domain in the USA)
+pg218.txt https://www.gutenberg.org/cache/epub/218/pg218.txt downloaded 2026-12-26 bytes=169899 sha256=84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c
+pg16439.txt https://www.gutenberg.org/cache/epub/16439/pg16439.txt downloaded 2026-12-26 bytes=275632 sha256=57c830b0f829c799d8a657f6cee768c146f87f5cffe906e7e4f674fda6a22798
+pg33849.txt https://www.gutenberg.org/cache/epub/33849/pg33849.txt downloaded 2026-12-26 bytes=988043 sha256=30287aab673c861ae500f06fe55d4396f529a0c251b37178e7220b6c51317189
+pg23306.txt https://www.gutenberg.org/cache/epub/23306/pg23306.txt downloaded 2026-12-26 bytes=162012 sha256=d6fea49898f02970a21e45bf7eebe3527272cd30418adf628e2b850f7d7ff0ad
+pg41255.txt https://www.gutenberg.org/cache/epub/41255/pg41255.txt downloaded 2026-12-26 bytes=288886 sha256=7f0f023c20b405656b6b15f4467aa2c3a1f8db75fc1b974061b222a2842ab095
+pg1000.txt https://www.gutenberg.org/cache/epub/1000/pg1000.txt downloaded 2026-12-26 bytes=597903 sha256=4669dcc00ee61ceffe92d871e61ea430cec87b35cbab24f19a4c0b1c7da521b2
+pg3747.txt https://www.gutenberg.org/cache/epub/3747/pg3747.txt downloaded 2026-12-26 bytes=1660661 sha256=d87954ab7bdd5286104d0097476b0a8de589062afde02a0962fb61e121de359a
+pg56498.txt https://www.gutenberg.org/cache/epub/56498/pg56498.txt downloaded 2026-12-26 bytes=191479 sha256=ff2e934795b02de48dcd84ab9fe83ad5466483d336cda9bcf4484a9b515cc977
+pg33954.txt https://www.gutenberg.org/cache/epub/33954/pg33954.txt downloaded 2026-12-26 bytes=183970 sha256=124f23ba81ef44756d21dc4e86d1579d4d5a0e8da6304b1d4345fe8ee2146848
+pg2000.txt https://www.gutenberg.org/cache/epub/2000/pg2000.txt downloaded 2026-12-26 bytes=2225777 sha256=8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321
+pg320.txt https://www.gutenberg.org/cache/epub/320/pg320.txt downloaded 2026-12-26 bytes=131215 sha256=0abbdbd87fa5abb4e570a34deae14a97c291a3229f079087f2fabf391be3cca7
+pg13846.txt https://www.gutenberg.org/cache/epub/13846/pg13846.txt downloaded 2026-12-26 bytes=729294 sha256=4e3c7f3329d591408dca1ebe0818cd900622dcf6d090e16240bf0bbfac07370c
+pg56327.txt https://www.gutenberg.org/cache/epub/56327/pg56327.txt downloaded 2026-12-26 bytes=579502 sha256=7b804017c17a3a7dd078a8c512e1862785f1cffcc49763565a01d0f65ce01ebd
+pg55171.txt https://www.gutenberg.org/cache/epub/55171/pg55171.txt downloaded 2026-12-26 bytes=581450 sha256=d2a5c3adb19d389618d107c7a95d442fd0814019ce8f978b58f8e8a93e734856
+pg2229.txt https://www.gutenberg.org/cache/epub/2229/pg2229.txt downloaded 2026-12-26 bytes=218440 sha256=fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7
+pg2407.txt https://www.gutenberg.org/cache/epub/2407/pg2407.txt downloaded 2026-12-26 bytes=132677 sha256=3642f9c98c1bbca55adf25296f4f623bda69c6d47cff46ed5f423053816a19c4
+pg11467.txt https://www.gutenberg.org/cache/epub/11467/pg11467.txt downloaded 2026-12-26 bytes=526682 sha256=c22f13d134c0003ff06d5815678c2ff912e579d1146c1d9c0aa07090f09cfbb8
+pg22722.txt https://www.gutenberg.org/cache/epub/22722/pg22722.txt downloaded 2026-12-26 bytes=1824896 sha256=3c3848f3511455c41c027dc547473c0dac6d6afd5590754b866303d695ad70a7
+pg61024.txt https://www.gutenberg.org/cache/epub/61024/pg61024.txt downloaded 2026-12-26 bytes=156241 sha256=b5f80324abd679fa8c1bb48d38a238a691fe003e254e1abf65216be086962a7a

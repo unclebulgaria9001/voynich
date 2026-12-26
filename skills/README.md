@@ -196,6 +196,9 @@ partly right (18 of 48 points). The scorecard, [BENCH-SCORE.md](../BENCH-SCORE.m
 The run's own notes, with each fault tied to a skill file and step, are in [BENCH-RUN.md](../BENCH-RUN.md). The skills
 themselves have not been changed yet.
 
+The fixed workflow ([SKILLS-FIX.md](../SKILLS-FIX.md), not yet put into these skill files) failed a second, fresh blind test of 39 texts too: 14 right, 21 of 78 points, no meaningless text called a message, three real texts called meaningless.
+Repeating keys and code books improved; verbose ciphers are still not detected ([BENCH2-SCORE.md](../BENCH2-SCORE.md)).
+
 A test on a real cipher with a known answer, the Copiale cipher, found more gaps: the workflow said only "cannot tell", a kind-of-text check named the wrong kind, and only a solving step written for the test read the text ([COPIALE.md](../COPIALE.md)).
 
 ## Caveats

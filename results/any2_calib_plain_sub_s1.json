@@ -1,0 +1,1194 @@
+[
+ {
+  "info": {
+   "kind": "plain_sub",
+   "lang": "latin",
+   "seed": 1
+  },
+  "expect": "solved-readable",
+  "verdict": "solved-readable",
+  "language": "latin",
+  "method": "simple substitution, spaces kept",
+  "why": "reads as latin: 79% of words found (null 1%), 65% of long words real, word order carries information (0.127)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 20,
+    "monotone share": 0.6288123825168075,
+    "double share": 0.021171532621443123,
+    "in-word info": 0.7323572861641887,
+    "first-sign skew": 0.11763920000458958,
+    "hapax share": 0.778519755147468,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.4830557151062608,
+    "code signs": 13,
+    "code token share": 0.5203060623896409,
+    "code types": 733,
+    "code mean length": 4.756787330316742,
+    "signs": 26,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.7863217576187101,
+     "types5": 0.6451406649616368,
+     "pair gain": 0.12652340300264941,
+     "function share": 0.22307239552678046,
+     "markov found": 0.3570274636510501,
+     "markov types5": 0.14069487444100448,
+     "null found": 0.009213323883770375,
+     "score": -1.9677522829873264,
+     "null score": -4.484099585191382,
+     "long repeat": 0.11858076563958916,
+     "word tie": 0.07146864883720916,
+     "status": "reads"
+    },
+    "italian": {
+     "found": 0.001417434443656981,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.018781006378454996,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "hebrew": {
+     "found": 0.05386250885896527,
+     "types5": 0.0006514657980456026,
+     "pair gain": 0.00020606417427141598,
+     "function share": 0.007651559741024131,
+     "markov found": 0.6969650986342943,
+     "markov types5": 0.3341596430342092,
+     "null found": 0.02161587526576896,
+     "score": -3.307766443647034,
+     "null score": -3.91215178036499,
+     "long repeat": 0.12629594721960416,
+     "word tie": 0.06877750651105785,
+     "status": "no"
+    },
+    "finnish": {
+     "found": 0.026222537207654145,
+     "status": "not a finalist",
+     "quick only": true
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 36.36861691139395,
+    "split after": 5,
+    "p": 0.004975124378109453,
+    "z": 3.907219092490615,
+    "feature shift (sd units)": [
+     1.79,
+     -0.01,
+     0.14,
+     -0.37,
+     0.8,
+     -0.04
+    ]
+   },
+   "list check": {
+    "function share": 0.22307239552678046,
+    "own function share": 0.2434,
+    "repeated unknown short words": 0.007062978222483814,
+    "found": 0.7863217576187101,
+    "null found": 0.009213323883770375,
+    "long repeat": 0.11858076563958916,
+    "list": false
+   },
+   "verdict": "solved-readable",
+   "why": "reads as latin: 79% of words found (null 1%), 65% of long words real, word order carries information (0.127)",
+   "confidence": "high",
+   "language": "latin",
+   "method": "simple substitution, spaces kept",
+   "plain200": "propriissima ideo dicitur lacte et melle manare vino et oleo fluere frumento hordeo et omnibus fructibus abundare quapropter pro hac terra certant universae gentes et omnes gestiunt totis conatibus et viribus eam possidere nec est gens",
+   "check_half": null
+  },
+  "cheap": {
+   "basic": {
+    "words": 3398,
+    "different words": 1797,
+    "signs": 26,
+    "signs covering 99%": 20,
+    "ioc": 0.07192268041900061,
+    "ioc times flat": 1.869989690894016,
+    "h1 (bits, gap counted)": 4.008807088899236,
+    "h2 (bits, gap counted)": 3.354127798012681,
+    "mean word length": 5.767804590935844,
+    "type share (first 3000 words)": 0.5476666666666666,
+    "gap_pred": 0.40949789915779145,
+    "anagram ratio": 0.9910664433277498,
+    "order excess (bits)": 0.6431484697781137,
+    "hapax share": 0.778519755147468,
+    "long repeat": 0.11858076563958916,
+    "long types": 1071
+   },
+   "numbers": {
+    "signs covering 99%": 20,
+    "monotone share": 0.6288123825168075,
+    "double share": 0.021171532621443123,
+    "in-word info": 0.7323572861641887,
+    "first-sign skew": 0.11763920000458958,
+    "hapax share": 0.778519755147468,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.4830557151062608,
+    "code signs": 13,
+    "code token share": 0.5203060623896409,
+    "code types": 733,
+    "code mean length": 4.756787330316742,
+    "signs": 26,
+    "found": false
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 13,
+    "ratio": 1.0504414442886225,
+    "steady": 0.25,
+    "kasiski ratio": 1.0110291136160896,
+    "kasiski repeats": 12331,
+    "columns": {
+     "column ioc times signs (lined up)": 1.8851350475990778,
+     "column ioc times signs (inside pages)": 1.878567078792481,
+     "column ioc (inside pages)": 0.07225257995355697,
+     "signs": 26
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.044922680218167164,
+      "italian": 0.19780192719333395,
+      "german": 0.20032157030246572,
+      "hebrew": 0.17662192268460059,
+      "finnish": 0.2674283281941353
+     },
+     "best": "latin",
+     "gap to second": 0.1316992424664334
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 36.36428819586333,
+    "split after": 5,
+    "p": 0.01990049751243781,
+    "z": 3.209049276752514,
+    "feature shift (sd units)": [
+     1.79,
+     -0.01,
+     0.14,
+     -0.37,
+     0.8
+    ]
+   },
+   "near copies": 0.0028348688873139627,
+   "word tie": 0.06718381616144153,
+   "rigidity": 0.04541002619797179
+  },
+  "seconds": 11.2
+ },
+ {
+  "info": {
+   "kind": "plain_sub",
+   "lang": "italian",
+   "seed": 1
+  },
+  "expect": "solved-readable",
+  "verdict": "solved-readable",
+  "language": "italian",
+  "method": "simple substitution, spaces kept",
+  "why": "reads as italian: 85% of words found (null 0%), 67% of long words real, word order carries information (0.302)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 19,
+    "monotone share": 0.6499265619703988,
+    "double share": 0.050004433017111445,
+    "in-word info": 0.878700208398091,
+    "first-sign skew": 0.22701579272434358,
+    "hapax share": 0.6029246344206974,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.3333034594013264,
+    "code signs": 10,
+    "code token share": 0.43250079038887135,
+    "code types": 166,
+    "code mean length": 2.7185672514619883,
+    "signs": 21,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.1500225937641211,
+     "types5": 0.07936507936507936,
+     "pair gain": -0.00037950664136622396,
+     "function share": 0.0758773316471704,
+     "markov found": 0.3570274636510501,
+     "markov types5": 0.14069487444100448,
+     "null found": 0.01762313601446001,
+     "score": -2.6027762567395563,
+     "null score": -4.373622094520842,
+     "long repeat": 0.2542372881355932,
+     "word tie": 0.3747775404988323,
+     "status": "no"
+    },
+    "italian": {
+     "found": 0.850881156800723,
+     "types5": 0.6706349206349206,
+     "pair gain": 0.3015812776723592,
+     "function share": 0.40657603540942144,
+     "markov found": 0.42324649298597194,
+     "markov types5": 0.1363825363825364,
+     "null found": 0.0031631269769543608,
+     "score": -1.7820563120112005,
+     "null score": -4.356653171866425,
+     "long repeat": 0.2542372881355932,
+     "word tie": 0.37951075990195804,
+     "status": "reads"
+    },
+    "german": {
+     "found": 0.05603253502033439,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "hebrew": {
+     "found": 0.03524627202892002,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "finnish": {
+     "found": 0.0745594215996385,
+     "status": "not a finalist",
+     "quick only": true
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 11.042904399956193,
+    "split after": 10,
+    "p": 0.5522388059701493,
+    "z": -0.26345863053008717,
+    "feature shift (sd units)": [
+     0.35,
+     -1.36,
+     0.24,
+     0.78,
+     -0.05,
+     -0.78
+    ]
+   },
+   "list check": {
+    "function share": 0.40657603540942144,
+    "own function share": 0.3622,
+    "repeated unknown short words": 0.007271577616187164,
+    "found": 0.850881156800723,
+    "null found": 0.0031631269769543608,
+    "long repeat": 0.2542372881355932,
+    "list": false
+   },
+   "verdict": "solved-readable",
+   "why": "reads as italian: 85% of words found (null 0%), 67% of long words real, word order carries information (0.302)",
+   "confidence": "high",
+   "language": "italian",
+   "method": "simple substitution, spaces kept",
+   "plain200": "apici e ivi s afforzo alla difesa come pote il meglio il re faceva spesso assalire la terra vedendo il conte che non attendea soccorso e che il castello non era forte da poter fare lunga difesa s arrende alla misericordia del re il quale tratto d",
+   "check_half": null
+  },
+  "cheap": {
+   "basic": {
+    "words": 3163,
+    "different words": 889,
+    "signs": 21,
+    "signs covering 99%": 19,
+    "ioc": 0.07703161250145416,
+    "ioc times flat": 1.6176638625305373,
+    "h1 (bits, gap counted)": 3.8777743396969475,
+    "h2 (bits, gap counted)": 3.0622060881953463,
+    "mean word length": 4.56591843186848,
+    "type share (first 3000 words)": 0.284,
+    "gap_pred": 0.5140399347562586,
+    "anagram ratio": 0.9863636363636363,
+    "order excess (bits)": 0.804119594335783,
+    "hapax share": 0.6029246344206974,
+    "long repeat": 0.2542372881355932,
+    "long types": 472
+   },
+   "numbers": {
+    "signs covering 99%": 19,
+    "monotone share": 0.6499265619703988,
+    "double share": 0.050004433017111445,
+    "in-word info": 0.878700208398091,
+    "first-sign skew": 0.22701579272434358,
+    "hapax share": 0.6029246344206974,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.3333034594013264,
+    "code signs": 10,
+    "code token share": 0.43250079038887135,
+    "code types": 166,
+    "code mean length": 2.7185672514619883,
+    "signs": 21,
+    "found": false
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 21,
+    "ratio": 1.0578982126874494,
+    "steady": 0.5,
+    "kasiski ratio": 0.9625421280693308,
+    "kasiski repeats": 10385,
+    "columns": {
+     "column ioc times signs (lined up)": 1.6385962377308183,
+     "column ioc times signs (inside pages)": 1.6264774135768247,
+     "column ioc (inside pages)": 0.07745130540842023,
+     "signs": 21
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.22104962032687495,
+      "italian": 0.05261499648549882,
+      "german": 0.30342672546951654,
+      "hebrew": 0.29754816334125944,
+      "finnish": 0.15357907533338516
+     },
+     "best": "italian",
+     "gap to second": 0.10096407884788634
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 9.36199472147407,
+    "split after": 10,
+    "p": 0.4527363184079602,
+    "z": -0.1303242947117896,
+    "feature shift (sd units)": [
+     0.35,
+     -1.36,
+     0.24,
+     0.78,
+     -0.05
+    ]
+   },
+   "near copies": -0.004066877541798464,
+   "word tie": 0.38162151924842913,
+   "rigidity": 0.08075571941522863
+  },
+  "seconds": 6.4
+ },
+ {
+  "info": {
+   "kind": "plain_sub",
+   "lang": "german",
+   "seed": 1
+  },
+  "expect": "solved-readable",
+  "verdict": "solved-readable",
+  "language": "german",
+  "method": "simple substitution, spaces kept",
+  "why": "reads as german letter by letter (55% of words found, null 2%); the word list (another book) confirms few long words (17%) but words repeat like real text (long words 32%, word tie 0.623)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 22,
+    "monotone share": 0.6681865914994749,
+    "double share": 0.03887778887778888,
+    "in-word info": 1.1597275535387164,
+    "first-sign skew": 0.20418785585732602,
+    "hapax share": 0.5705209656925032,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.4262381454162276,
+    "code signs": 12,
+    "code token share": 0.40094637223974766,
+    "code types": 158,
+    "code mean length": 3.8190401258851296,
+    "signs": 25,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.06042612644079637,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "italian": {
+     "found": 0.016765630457562,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.5466294097100943,
+     "types5": 0.17024793388429751,
+     "pair gain": 0.03875039444619756,
+     "function share": 0.3138801261829653,
+     "markov found": 0.5644182124789208,
+     "markov types5": 0.1558159722222222,
+     "null found": 0.01781348236115962,
+     "score": -2.018602597864156,
+     "null score": -4.191631411461967,
+     "long repeat": 0.3236151603498542,
+     "word tie": 0.6234334538594366,
+     "status": "unconfirmed"
+    },
+    "hebrew": {
+     "found": 0.09011526370939574,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "finnish": {
+     "found": 0.08627314006287111,
+     "types5": 0.008460236886632826,
+     "pair gain": -9.466708740927737e-05,
+     "function share": 0.0031545741324921135,
+     "markov found": 0.2868803503882142,
+     "markov types5": 0.13139356814701378,
+     "null found": 0.025148445686342998,
+     "score": -3.0504415968483536,
+     "null score": -4.159073542499685,
+     "long repeat": 0.32448377581120946,
+     "word tie": 0.6195996748821164,
+     "status": "no"
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 11.282475956676343,
+    "split after": 9,
+    "p": 0.43283582089552236,
+    "z": -0.13440533843930552,
+    "feature shift (sd units)": [
+     -0.66,
+     0.6,
+     0.2,
+     0.64,
+     -1.2,
+     -0.72
+    ]
+   },
+   "list check": {
+    "function share": 0.3138801261829653,
+    "own function share": 0.2091,
+    "repeated unknown short words": 0.08170347003154574,
+    "found": 0.5466294097100943,
+    "null found": 0.01781348236115962,
+    "long repeat": 0.3236151603498542,
+    "list": false
+   },
+   "verdict": "solved-readable",
+   "why": "reads as german letter by letter (55% of words found, null 2%); the word list (another book) confirms few long words (17%) but words repeat like real text (long words 32%, word tie 0.623)",
+   "confidence": "low",
+   "language": "german",
+   "method": "simple substitution, spaces kept",
+   "plain200": "pfunt alt ist ein newer wagen aber mit altem eisen beschlagen hat man geben zwai pfunt alt von einem newen druhen karren zu beschlagen und viertzig pfenning von einem newen schut karren zu plechen und die rat zu pinden pf von einem newen stein",
+   "check_half": null
+  },
+  "cheap": {
+   "basic": {
+    "words": 3170,
+    "different words": 787,
+    "signs": 25,
+    "signs covering 99%": 22,
+    "ioc": 0.0743020952521348,
+    "ioc times flat": 1.8575523813033699,
+    "h1 (bits, gap counted)": 4.019573286607916,
+    "h2 (bits, gap counted)": 3.022785322125757,
+    "mean word length": 4.789274447949527,
+    "type share (first 3000 words)": 0.252,
+    "gap_pred": 0.5273994115705554,
+    "anagram ratio": 0.9910941475826972,
+    "order excess (bits)": 0.9852659497161381,
+    "hapax share": 0.5705209656925032,
+    "long repeat": 0.3236151603498542,
+    "long types": 343
+   },
+   "numbers": {
+    "signs covering 99%": 22,
+    "monotone share": 0.6681865914994749,
+    "double share": 0.03887778887778888,
+    "in-word info": 1.1597275535387164,
+    "first-sign skew": 0.20418785585732602,
+    "hapax share": 0.5705209656925032,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.4262381454162276,
+    "code signs": 12,
+    "code token share": 0.40094637223974766,
+    "code types": 158,
+    "code mean length": 3.8190401258851296,
+    "signs": 25,
+    "found": false
+   },
+   "period": {
+    "use": "letters only",
+    "period": 25,
+    "ratio": 1.0835645147412833,
+    "steady": 0.5,
+    "kasiski ratio": 1.2673565627456118,
+    "kasiski repeats": 7634,
+    "columns": {
+     "column ioc times signs (lined up)": 1.8909189161455973,
+     "column ioc times signs (inside pages)": 1.8838835939694796,
+     "column ioc (inside pages)": 0.07535534375877918,
+     "signs": 25
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.2440962906736589,
+      "italian": 0.2891927236209576,
+      "german": 0.10474979504272047,
+      "hebrew": 0.1840213015905088,
+      "finnish": 0.3194978722769257
+     },
+     "best": "german",
+     "gap to second": 0.07927150654778833
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 10.645074009048502,
+    "split after": 4,
+    "p": 0.40298507462686567,
+    "z": -0.08240294892107307,
+    "feature shift (sd units)": [
+     0.2,
+     0.21,
+     1.36,
+     -1.0,
+     0.12
+    ]
+   },
+   "near copies": -0.0038421236465246283,
+   "word tie": 0.6290105447522736,
+   "rigidity": 0.07107904703835069
+  },
+  "seconds": 7.0
+ },
+ {
+  "info": {
+   "kind": "plain_sub",
+   "lang": "hebrew",
+   "seed": 1
+  },
+  "expect": "solved-readable",
+  "verdict": "solved-readable",
+  "language": "hebrew",
+  "method": "simple substitution, spaces kept",
+  "why": "reads as hebrew: 74% of words found (null 3%), 44% of long words real, word order carries information (0.111)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 23,
+    "monotone share": 0.6852494752139512,
+    "double share": 0.020492573792066177,
+    "in-word info": 0.613207185886405,
+    "first-sign skew": 0.14093080225717802,
+    "hapax share": 0.6335642802155504,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.45998538278823314,
+    "code signs": 13,
+    "code token share": 0.39737470167064437,
+    "code types": 409,
+    "code mean length": 3.78003003003003,
+    "signs": 27,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.04551724137931035,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "italian": {
+     "found": 0.00896551724137931,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.06896551724137931,
+     "types5": 0.0012626262626262627,
+     "pair gain": -0.0008355714712026261,
+     "function share": 0.017899761336515514,
+     "markov found": 0.5644182124789208,
+     "markov types5": 0.1558159722222222,
+     "null found": 0.01689655172413793,
+     "score": -3.7732737228015316,
+     "null score": -4.238894035694766,
+     "long repeat": 0.24539877300613497,
+     "word tie": 0.2525152729191662,
+     "status": "no"
+    },
+    "hebrew": {
+     "found": 0.7372413793103448,
+     "types5": 0.4356060606060606,
+     "pair gain": 0.11107132199343478,
+     "function share": 0.18466587112171837,
+     "markov found": 0.6969650986342943,
+     "markov types5": 0.3341596430342092,
+     "null found": 0.033448275862068964,
+     "score": -2.0519512372804605,
+     "null score": -3.77663604623657,
+     "long repeat": 0.24539877300613497,
+     "word tie": 0.25369626199298256,
+     "status": "reads"
+    },
+    "finnish": {
+     "found": 0.03793103448275862,
+     "status": "not a finalist",
+     "quick only": true
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 16.7395307918159,
+    "split after": 4,
+    "p": 0.17412935323383086,
+    "z": 0.7426833284472616,
+    "feature shift (sd units)": [
+     0.94,
+     1.29,
+     -1.1,
+     0.88,
+     -0.77,
+     0.14
+    ]
+   },
+   "list check": {
+    "function share": 0.18466587112171837,
+    "own function share": 0.1962,
+    "repeated unknown short words": 0.028042959427207637,
+    "found": 0.7372413793103448,
+    "null found": 0.033448275862068964,
+    "long repeat": 0.24539877300613497,
+    "list": false
+   },
+   "verdict": "solved-readable",
+   "why": "reads as hebrew: 74% of words found (null 3%), 44% of long words real, word order carries information (0.111)",
+   "confidence": "high",
+   "language": "hebrew",
+   "method": "simple substitution, spaces kept",
+   "plain200": "כך יתבאר לו כי הענין כן הוא הנה זאת חקרנוה כן היא שמענה ואתה דע לך ואחר זאת ההזמנה וההצעה אתחיל בזכרון מה שיעדנו בזכרו ובאורו ההקדמות הכוללות אשר הציעום המדברים לפי התחלף דעותם ורוב דרכיהם והם הכרחיות בקיום מה שירצו לקיימו באלו הארבע בקשות שתים עשרה",
+   "check_half": null
+  },
+  "cheap": {
+   "basic": {
+    "words": 3352,
+    "different words": 1299,
+    "signs": 27,
+    "signs covering 99%": 23,
+    "ioc": 0.06360841774434124,
+    "ioc times flat": 1.7174272790972136,
+    "h1 (bits, gap counted)": 4.09085223739736,
+    "h2 (bits, gap counted)": 3.445727831612982,
+    "mean word length": 4.173627684964201,
+    "type share (first 3000 words)": 0.3923333333333333,
+    "gap_pred": 0.5031430531214247,
+    "anagram ratio": 0.9522709776751347,
+    "order excess (bits)": 0.6151896109400946,
+    "hapax share": 0.6335642802155504,
+    "long repeat": 0.24539877300613497,
+    "long types": 163
+   },
+   "numbers": {
+    "signs covering 99%": 23,
+    "monotone share": 0.6852494752139512,
+    "double share": 0.020492573792066177,
+    "in-word info": 0.613207185886405,
+    "first-sign skew": 0.14093080225717802,
+    "hapax share": 0.6335642802155504,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.45998538278823314,
+    "code signs": 13,
+    "code token share": 0.39737470167064437,
+    "code types": 409,
+    "code mean length": 3.78003003003003,
+    "signs": 27,
+    "found": false
+   },
+   "period": {
+    "use": "letters only",
+    "period": 28,
+    "ratio": 1.0919747421108519,
+    "steady": 1.0,
+    "kasiski ratio": 1.058303176517893,
+    "kasiski repeats": 4974,
+    "columns": {
+     "column ioc times signs (lined up)": 1.7512240449431322,
+     "column ioc times signs (inside pages)": 1.7737578934095952,
+     "column ioc (inside pages)": 0.06569473679294797,
+     "signs": 27
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.20697464749282318,
+      "italian": 0.29937575244257963,
+      "german": 0.15561535323735406,
+      "hebrew": 0.06693363739877635,
+      "finnish": 0.40001463346317323
+     },
+     "best": "hebrew",
+     "gap to second": 0.08868171583857772
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 16.69394744180626,
+    "split after": 4,
+    "p": 0.09950248756218906,
+    "z": 1.3628116594422401,
+    "feature shift (sd units)": [
+     0.94,
+     1.29,
+     -1.1,
+     0.88,
+     -0.77
+    ]
+   },
+   "near copies": 0.02827586206896552,
+   "word tie": 0.25224480200623844,
+   "rigidity": 0.07323255586951744
+  },
+  "seconds": 7.8
+ },
+ {
+  "info": {
+   "kind": "plain_sub",
+   "lang": "finnish",
+   "seed": 1
+  },
+  "expect": "solved-readable",
+  "verdict": "cannot-tell",
+  "language": null,
+  "method": null,
+  "why": "no check was decisive",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 17,
+    "monotone share": 0.633371254078975,
+    "double share": 0.0692977681001633,
+    "in-word info": 0.5883049054895011,
+    "first-sign skew": 0.16020743859475148,
+    "hapax share": 0.7941976427923844,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.2444885104397527,
+    "code signs": 9,
+    "code token share": 0.2386780905752754,
+    "code types": 423,
+    "code mean length": 5.374358974358974,
+    "signs": 18,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.021773935318603905,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "italian": {
+     "found": 0.01408901697086135,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.024015369836695485,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "hebrew": {
+     "found": 0.021453730387447967,
+     "types5": 0.0010309278350515464,
+     "pair gain": -6.121824303642486e-05,
+     "function share": 0.006731946144430845,
+     "markov found": 0.6969650986342943,
+     "markov types5": 0.3341596430342092,
+     "null found": 0.0067243035542747355,
+     "score": -3.3281419534052117,
+     "null score": -3.87172948846545,
+     "long repeat": 0.117798796216681,
+     "word tie": 0.12889129963235924,
+     "status": "no"
+    },
+    "finnish": {
+     "found": 0.43163624719820687,
+     "types5": 0.2901740020470829,
+     "pair gain": 0.03562901744719927,
+     "function share": 0.047123623011015914,
+     "markov found": 0.2868803503882142,
+     "markov types5": 0.13139356814701378,
+     "null found": 0.003202049311559398,
+     "score": -2.0574793408103416,
+     "null score": -4.075451574820185,
+     "long repeat": 0.11594202898550725,
+     "word tie": 0.12610443882631373,
+     "status": "partial"
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 19.644309620467606,
+    "split after": 7,
+    "p": 0.0945273631840796,
+    "z": 1.2200483637002513,
+    "feature shift (sd units)": [
+     -0.68,
+     0.29,
+     -0.85,
+     1.44,
+     -0.01,
+     -0.81
+    ]
+   },
+   "list check": {
+    "function share": 0.047123623011015914,
+    "own function share": 0.0974,
+    "repeated unknown short words": 0.022949816401468787,
+    "found": 0.43163624719820687,
+    "null found": 0.003202049311559398,
+    "long repeat": 0.11594202898550725,
+    "list": false
+   },
+   "period": {
+    "by kind": {
+     "letters only": {
+      "period": 21,
+      "ratio": 1.0815574541484059,
+      "steady": 0.5,
+      "kappa": [
+       0.0683,
+       0.0815,
+       0.0862,
+       0.0726,
+       0.1019,
+       0.1011,
+       0.092,
+       0.0883,
+       0.0893,
+       0.0937,
+       0.0976,
+       0.0918,
+       0.0855,
+       0.0843,
+       0.0901,
+       0.0931,
+       0.0935,
+       0.0905,
+       0.0966,
+       0.1004,
+       0.102,
+       0.0963,
+       0.0902,
+       0.088,
+       0.0827,
+       0.0888,
+       0.0938,
+       0.0885,
+       0.0844,
+       0.0869,
+       0.0861,
+       0.082,
+       0.0907,
+       0.0846,
+       0.0875,
+       0.086,
+       0.0902,
+       0.0876,
+       0.0904,
+       0.0951,
+       0.093,
+       0.0895,
+       0.0904,
+       0.0887,
+       0.091,
+       0.0889,
+       0.085,
+       0.0862,
+       0.0876,
+       0.083,
+       0.0824,
+       0.0876,
+       0.081,
+       0.0849,
+       0.0878,
+       0.0863,
+       0.0892,
+       0.0887,
+       0.0847,
+       0.0888
+      ]
+     },
+     "spaces counted": {
+      "period": 23,
+      "ratio": 1.1280725087980932,
+      "steady": 1.0,
+      "kappa": [
+       0.0511,
+       0.0545,
+       0.0751,
+       0.0575,
+       0.0759,
+       0.102,
+       0.1075,
+       0.0884,
+       0.0812,
+       0.0762,
+       0.0923,
+       0.0893,
+       0.0903,
+       0.0863,
+       0.0799,
+       0.0793,
+       0.0846,
+       0.0862,
+       0.0871,
+       0.0844,
+       0.0924,
+       0.0948,
+       0.0968,
+       0.0951,
+       0.0873,
+       0.0848,
+       0.08,
+       0.0831,
+       0.0818,
+       0.0829,
+       0.0855,
+       0.087,
+       0.0816,
+       0.083,
+       0.081,
+       0.0821,
+       0.0797,
+       0.0832,
+       0.0825,
+       0.0822,
+       0.0847,
+       0.0836,
+       0.087,
+       0.086,
+       0.0834,
+       0.091,
+       0.0885,
+       0.085,
+       0.0868,
+       0.084,
+       0.0842,
+       0.0842,
+       0.0841,
+       0.0819,
+       0.0816,
+       0.081,
+       0.0816,
+       0.078,
+       0.0826,
+       0.0797
+      ]
+     }
+    },
+    "use": "spaces counted",
+    "period": 23,
+    "ratio": 1.1280725087980932,
+    "steady": 1.0,
+    "kasiski ratio": 1.2117235922458132,
+    "kasiski repeats": 15166,
+    "columns": {
+     "column ioc times signs (lined up)": 1.5473708533447221,
+     "column ioc times signs (inside pages)": 1.5558149533481338,
+     "column ioc (inside pages)": 0.08643416407489632,
+     "signs": 18
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.31269230141241366,
+      "italian": 0.18026888656542409,
+      "german": 0.37657861908985185,
+      "hebrew": 0.4185739874926869,
+      "finnish": 0.06454111762597924
+     },
+     "best": "finnish",
+     "gap to second": 0.11572776893944485
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "near copies": 0.008645533141210374,
+   "word tie": 0.12778378478976116,
+   "rigidity": 0.050981832542177384,
+   "verdict": "cannot-tell",
+   "why": "no check was decisive",
+   "confidence": "low"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3268,
+    "different words": 2206,
+    "signs": 18,
+    "signs covering 99%": 17,
+    "ioc": 0.08516961906001026,
+    "ioc times flat": 1.5330531430801848,
+    "h1 (bits, gap counted)": 3.829077263470649,
+    "h2 (bits, gap counted)": 3.2207077581132544,
+    "mean word length": 6.621175030599755,
+    "type share (first 3000 words)": 0.685,
+    "gap_pred": 0.39385323990963206,
+    "anagram ratio": 0.9723104857013164,
+    "order excess (bits)": 0.6065653969237887,
+    "hapax share": 0.7941976427923844,
+    "long repeat": 0.11594202898550725,
+    "long types": 1173
+   },
+   "numbers": {
+    "signs covering 99%": 17,
+    "monotone share": 0.633371254078975,
+    "double share": 0.0692977681001633,
+    "in-word info": 0.5883049054895011,
+    "first-sign skew": 0.16020743859475148,
+    "hapax share": 0.7941976427923844,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.2444885104397527,
+    "code signs": 9,
+    "code token share": 0.2386780905752754,
+    "code types": 423,
+    "code mean length": 5.374358974358974,
+    "signs": 18,
+    "found": false
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 23,
+    "ratio": 1.1280725087980932,
+    "steady": 1.0,
+    "kasiski ratio": 1.2117235922458132,
+    "kasiski repeats": 15166,
+    "columns": {
+     "column ioc times signs (lined up)": 1.5473708533447221,
+     "column ioc times signs (inside pages)": 1.5558149533481338,
+     "column ioc (inside pages)": 0.08643416407489632,
+     "signs": 18
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.31269230141241366,
+      "italian": 0.18026888656542409,
+      "german": 0.37657861908985185,
+      "hebrew": 0.4185739874926869,
+      "finnish": 0.06454111762597924
+     },
+     "best": "finnish",
+     "gap to second": 0.11572776893944485
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 17.284781788110546,
+    "split after": 7,
+    "p": 0.13930348258706468,
+    "z": 1.176664935716314,
+    "feature shift (sd units)": [
+     -0.68,
+     0.29,
+     -0.85,
+     1.44,
+     -0.01
+    ]
+   },
+   "near copies": 0.008645533141210374,
+   "word tie": 0.126295151949666,
+   "rigidity": 0.050981832542177384
+  },
+  "seconds": 7.7
+ }
+]

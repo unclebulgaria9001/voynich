@@ -1,0 +1,967 @@
+[
+ {
+  "info": {
+   "codes": 71,
+   "code length": 2,
+   "kind": "nomenclator",
+   "lang": "latin",
+   "seed": 2
+  },
+  "expect": "language-under-cipher",
+  "verdict": "language-under-cipher-not-solved-but-identified",
+  "language": "latin",
+  "method": "nomenclator: code signs for common words, letters for the rest",
+  "why": "code book: 9 signs used only in 134 short frequent words (34% of words); the rest reads as latin (72% of words found, null 0%)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 29,
+    "monotone share": 0.6318640128940365,
+    "double share": 0.02946356001083717,
+    "in-word info": 1.150476079720848,
+    "first-sign skew": 0.19234501559075062,
+    "hapax share": 0.7777139574956922,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.9545273234942162,
+    "code signs": 9,
+    "code token share": 0.34321653189577717,
+    "code types": 134,
+    "code mean length": 2.088132635253054,
+    "signs": 34,
+    "found": true,
+    "numbers in the rest": {
+     "signs covering 99%": 20,
+     "monotone share": 0.6329069495359176,
+     "double share": 0.020592404685518168,
+     "in-word info": 0.7869241598227186,
+     "first-sign skew": 0.14962097245297162,
+     "hapax share": 0.7917737789203085,
+     "kind": null,
+     "found": false
+    },
+    "rest read": {
+     "latin": {
+      "found": 0.7155330882352942,
+      "types5": 0.6031073446327684,
+      "pair gain": 0.03380474452554745,
+      "function share": 0.001823985408116735,
+      "markov found": 0.3570274636510501,
+      "markov types5": 0.14069487444100448,
+      "null found": 0.0027573529411764708,
+      "score": -2.0422124674821527,
+      "null score": -4.54654681630423,
+      "long repeat": 0.1401015228426396,
+      "word tie": 0.01921665056114108,
+      "status": "partial"
+     },
+     "italian": {
+      "found": 0.0078125,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "german": {
+      "found": 0.014246323529411764,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "hebrew": {
+      "found": 0.012867647058823529,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "finnish": {
+      "found": 0.01884191176470588,
+      "types5": 0.0028591851322373124,
+      "pair gain": 0.0,
+      "function share": 0.0,
+      "markov found": 0.2868803503882142,
+      "markov types5": 0.13139356814701378,
+      "null found": 0.003676470588235294,
+      "score": -2.9959320301384396,
+      "null score": -4.217759224388205,
+      "long repeat": 0.1476923076923077,
+      "word tie": 0.02011918529863088,
+      "status": "no"
+     }
+    }
+   },
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "why": "code book: 9 signs used only in 134 short frequent words (34% of words); the rest reads as latin (72% of words found, null 0%)",
+   "confidence": "medium",
+   "language": "latin",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "plain_rest200": "igne aquis dominatur humana ratio astris porro reformato temone jam recedere putaremus surrexit ventus contrarius poterat extra portum educi regressi civitatem unde exivimus comedimus bibimus optimus pinguissimus portus omnibus mundi"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3339,
+    "different words": 1741,
+    "signs": 34,
+    "signs covering 99%": 29,
+    "ioc": 0.05543541028282697,
+    "ioc times flat": 1.8848039496161169,
+    "h1 (bits, gap counted)": 4.360485630085105,
+    "h2 (bits, gap counted)": 3.3386079265947037,
+    "mean word length": 5.421683138664271,
+    "type share (first 3000 words)": 0.5353333333333333,
+    "gap_pred": 0.635134312670594,
+    "anagram ratio": 0.9722703639514731,
+    "order excess (bits)": 0.9983507273206161,
+    "hapax share": 0.7777139574956922,
+    "long repeat": 0.12097560975609756,
+    "long types": 1025
+   },
+   "numbers": {
+    "signs covering 99%": 29,
+    "monotone share": 0.6318640128940365,
+    "double share": 0.02946356001083717,
+    "in-word info": 1.150476079720848,
+    "first-sign skew": 0.19234501559075062,
+    "hapax share": 0.7777139574956922,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.9545273234942162,
+    "code signs": 9,
+    "code token share": 0.34321653189577717,
+    "code types": 134,
+    "code mean length": 2.088132635253054,
+    "signs": 34,
+    "found": true
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 22,
+    "ratio": 1.0617943372538898,
+    "steady": 1.0,
+    "kasiski ratio": 1.1001104528567125,
+    "kasiski repeats": 9959,
+    "columns": {
+     "column ioc times signs (lined up)": 1.9131654213788125,
+     "column ioc times signs (inside pages)": 1.9030633532784922,
+     "column ioc (inside pages)": 0.055972451567014476,
+     "signs": 34
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.3938333702652117,
+      "italian": 0.5062663489393486,
+      "german": 0.3715216784978087,
+      "hebrew": 0.27944344580356817,
+      "finnish": 0.606863941193363
+     },
+     "best": "hebrew",
+     "gap to second": 0.09207823269424054
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 24.17570049638787,
+    "split after": 10,
+    "p": 0.15920398009950248,
+    "z": 0.715275101049819,
+    "feature shift (sd units)": [
+     0.22,
+     -0.1,
+     -0.47,
+     0.71,
+     1.78
+    ]
+   },
+   "near copies": 0.0046868342564976555,
+   "word tie": 0.02179265243043904,
+   "rigidity": 0.07763968734757294
+  },
+  "seconds": 13.6
+ },
+ {
+  "info": {
+   "codes": 89,
+   "code length": 2,
+   "kind": "nomenclator",
+   "lang": "italian",
+   "seed": 2
+  },
+  "expect": "language-under-cipher",
+  "verdict": "language-under-cipher-not-solved-but-identified",
+  "language": "italian",
+  "method": "nomenclator: code signs for common words, letters for the rest",
+  "why": "code book: 15 signs used only in 207 short frequent words (51% of words); the rest reads as italian (65% of words found, null 0%)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 32,
+    "monotone share": 0.6433564516571177,
+    "double share": 0.0408058294042006,
+    "in-word info": 1.4204762685086019,
+    "first-sign skew": 0.2555655634061271,
+    "hapax share": 0.7104276069017255,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.9465400949288034,
+    "code signs": 15,
+    "code token share": 0.5108038029386344,
+    "code types": 207,
+    "code mean length": 2.1370558375634516,
+    "signs": 34,
+    "found": true,
+    "numbers in the rest": {
+     "signs covering 99%": 18,
+     "monotone share": 0.6421564160971905,
+     "double share": 0.04440911499735029,
+     "in-word info": 0.7313759672211493,
+     "first-sign skew": 0.21720770922495564,
+     "hapax share": 0.7118320610687023,
+     "kind": null,
+     "found": false
+    },
+    "rest read": {
+     "latin": {
+      "found": 0.09615384615384616,
+      "types5": 0.0632368703108253,
+      "pair gain": -5.8927519151443724e-05,
+      "function share": 0.001177856301531213,
+      "markov found": 0.3570274636510501,
+      "markov types5": 0.14069487444100448,
+      "null found": 0.005408653846153846,
+      "score": -2.696518666705716,
+      "null score": -4.452747488271633,
+      "long repeat": 0.18739352640545145,
+      "word tie": 0.03543758207597669,
+      "status": "no"
+     },
+     "italian": {
+      "found": 0.6538461538461539,
+      "types5": 0.5314834578441836,
+      "pair gain": 0.02675309369475545,
+      "function share": 0.0,
+      "markov found": 0.42324649298597194,
+      "markov types5": 0.1363825363825364,
+      "null found": 0.002403846153846154,
+      "score": -2.0672709206149915,
+      "null score": -4.410564826627184,
+      "long repeat": 0.18537414965986396,
+      "word tie": 0.0351930107741012,
+      "status": "word salad"
+     },
+     "german": {
+      "found": 0.029447115384615384,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "hebrew": {
+      "found": 0.015024038461538462,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "finnish": {
+      "found": 0.014423076923076924,
+      "status": "not a finalist",
+      "quick only": true
+     }
+    }
+   },
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "why": "code book: 15 signs used only in 207 short frequent words (51% of words); the rest reads as italian (65% of words found, null 0%)",
+   "confidence": "medium",
+   "language": "italian",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "plain_rest200": "terre lasciate cardinale danari pagati mese gennaio allora vidono conto danari aveano raunati trovaronsi contanti cinuecento migliaia fiorini oro molta concordia divisono bottino caporali dividitori currado lupo doge guernieri lando"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3471,
+    "different words": 1333,
+    "signs": 34,
+    "signs covering 99%": 32,
+    "ioc": 0.04769634948605608,
+    "ioc times flat": 1.6216758825259068,
+    "h1 (bits, gap counted)": 4.449423303928856,
+    "h2 (bits, gap counted)": 3.23206580675883,
+    "mean word length": 4.36070296744454,
+    "type share (first 3000 words)": 0.39466666666666667,
+    "gap_pred": 0.7177416436455402,
+    "anagram ratio": 0.9424242424242424,
+    "order excess (bits)": 1.183521400435498,
+    "hapax share": 0.7104276069017255,
+    "long repeat": 0.15838509316770186,
+    "long types": 644
+   },
+   "numbers": {
+    "signs covering 99%": 32,
+    "monotone share": 0.6433564516571177,
+    "double share": 0.0408058294042006,
+    "in-word info": 1.4204762685086019,
+    "first-sign skew": 0.2555655634061271,
+    "hapax share": 0.7104276069017255,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.9465400949288034,
+    "code signs": 15,
+    "code token share": 0.5108038029386344,
+    "code types": 207,
+    "code mean length": 2.1370558375634516,
+    "signs": 34,
+    "found": true
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 3,
+    "ratio": 1.087778444641841,
+    "steady": 0.2,
+    "kasiski ratio": 0.977629151291513,
+    "kasiski repeats": 8672,
+    "columns": {
+     "column ioc times signs (lined up)": 1.6258856473685261,
+     "column ioc times signs (inside pages)": 1.6358752995442611,
+     "column ioc (inside pages)": 0.04811397939836062,
+     "signs": 34
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.5649845132060552,
+      "italian": 0.6778741211912515,
+      "german": 0.501105057217681,
+      "hebrew": 0.4113201510749185,
+      "finnish": 0.7718951750300267
+     },
+     "best": "hebrew",
+     "gap to second": 0.08978490614276247
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 4.65867313951361,
+    "split after": 10,
+    "p": 0.8905472636815921,
+    "z": -0.8868934142246303,
+    "feature shift (sd units)": [
+     0.16,
+     -0.81,
+     0.74,
+     -0.65,
+     0.21
+    ]
+   },
+   "near copies": 0.011077542799597183,
+   "word tie": 0.13022117498543384,
+   "rigidity": 0.10476627411178627
+  },
+  "seconds": 10.4
+ },
+ {
+  "info": {
+   "codes": 62,
+   "code length": 2,
+   "kind": "nomenclator",
+   "lang": "german",
+   "seed": 2
+  },
+  "expect": "language-under-cipher",
+  "verdict": "language-under-cipher-not-solved-but-identified",
+  "language": "german",
+  "method": "nomenclator: code signs for common words, letters for the rest",
+  "why": "code book: 10 signs used only in 115 short frequent words (52% of words); the rest reads as german (27% of words found, null 0%)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 29,
+    "monotone share": 0.63847207620504,
+    "double share": 0.06886999713439679,
+    "in-word info": 1.6422474099210165,
+    "first-sign skew": 0.224586369098763,
+    "hapax share": 0.5865490628445424,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.9817565806619755,
+    "code signs": 10,
+    "code token share": 0.521122599704579,
+    "code types": 115,
+    "code mean length": 2.135487528344671,
+    "signs": 32,
+    "found": true,
+    "numbers in the rest": {
+     "signs covering 99%": 21,
+     "monotone share": 0.6445370338486966,
+     "double share": 0.035493091948546926,
+     "in-word info": 1.0508209171661598,
+     "first-sign skew": 0.21524101784968455,
+     "hapax share": 0.6139896373056994,
+     "kind": null,
+     "found": false
+    },
+    "rest read": {
+     "latin": {
+      "found": 0.024543738200125866,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "italian": {
+      "found": 0.0018879798615481435,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "german": {
+      "found": 0.2668344870988043,
+      "types5": 0.17170111287758347,
+      "pair gain": 0.0026543209876543207,
+      "function share": 0.003701418877236274,
+      "markov found": 0.5644182124789208,
+      "markov types5": 0.1558159722222222,
+      "null found": 0.003775959723096287,
+      "score": -2.2334623943207967,
+      "null score": -4.220870110739919,
+      "long repeat": 0.296,
+      "word tie": 0.09492902868717845,
+      "status": "partial"
+     },
+     "hebrew": {
+      "found": 0.027690371302706105,
+      "types5": 0.003189792663476874,
+      "pair gain": 0.0,
+      "function share": 0.0,
+      "markov found": 0.6969650986342943,
+      "markov types5": 0.3341596430342092,
+      "null found": 0.01195720578980491,
+      "score": -3.2628873879991254,
+      "null score": -3.926629485832185,
+      "long repeat": 0.296,
+      "word tie": 0.09756542971440485,
+      "status": "no"
+     },
+     "finnish": {
+      "found": 0.019509125235997484,
+      "status": "not a finalist",
+      "quick only": true
+     }
+    }
+   },
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "why": "code book: 10 signs used only in 115 short frequent words (52% of words); the rest reads as german (27% of words found, null 0%)",
+   "confidence": "medium",
+   "language": "german",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "plain_rest200": "fuder fuder vorhen widfel fuder reisechs tiern stattgraben sunst raucher eeste hinter ladung iedes dferden gefurt fuder leitter daum fewerhacken daum fuder bucher hebrigel fuder lenckwit iedes dferdengefurt fuder viechter eeste dferde"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3385,
+    "different words": 907,
+    "signs": 32,
+    "signs covering 99%": 29,
+    "ioc": 0.05034748377941993,
+    "ioc times flat": 1.6111194809414378,
+    "h1 (bits, gap counted)": 4.366577219271183,
+    "h2 (bits, gap counted)": 3.109927213070261,
+    "mean word length": 4.092762186115214,
+    "type share (first 3000 words)": 0.2743333333333333,
+    "gap_pred": 0.6397294130439546,
+    "anagram ratio": 0.9577308120133482,
+    "order excess (bits)": 1.2278638113027853,
+    "hapax share": 0.5865490628445424,
+    "long repeat": 0.2780612244897959,
+    "long types": 392
+   },
+   "numbers": {
+    "signs covering 99%": 29,
+    "monotone share": 0.63847207620504,
+    "double share": 0.06886999713439679,
+    "in-word info": 1.6422474099210165,
+    "first-sign skew": 0.224586369098763,
+    "hapax share": 0.5865490628445424,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.9817565806619755,
+    "code signs": 10,
+    "code token share": 0.521122599704579,
+    "code types": 115,
+    "code mean length": 2.135487528344671,
+    "signs": 32,
+    "found": true
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 3,
+    "ratio": 1.082905359010706,
+    "steady": 0.25,
+    "kasiski ratio": 1.0389144331053044,
+    "kasiski repeats": 8917,
+    "columns": {
+     "column ioc times signs (lined up)": 1.6188014937449215,
+     "column ioc times signs (inside pages)": 1.6287157498992053,
+     "column ioc (inside pages)": 0.050897367184350166,
+     "signs": 32
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.5552838139388641,
+      "italian": 0.6601902248799623,
+      "german": 0.4602329970764388,
+      "hebrew": 0.39157281209723194,
+      "finnish": 0.7641649131708954
+     },
+     "best": "hebrew",
+     "gap to second": 0.06866018497920684
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 24.656751090222702,
+    "split after": 5,
+    "p": 0.04477611940298507,
+    "z": 2.1081032978585093,
+    "feature shift (sd units)": [
+     0.3,
+     1.3,
+     -1.54,
+     0.85,
+     0.2
+    ]
+   },
+   "near copies": 0.0035282258064516098,
+   "word tie": 0.3622583643263626,
+   "rigidity": 0.09285449159161374
+  },
+  "seconds": 8.6
+ },
+ {
+  "info": {
+   "codes": 48,
+   "code length": 2,
+   "kind": "nomenclator",
+   "lang": "hebrew",
+   "seed": 2
+  },
+  "expect": "language-under-cipher",
+  "verdict": "language-under-cipher-not-solved-but-identified",
+  "language": "hebrew",
+  "method": "nomenclator: code signs for common words, letters for the rest",
+  "why": "code book: 16 signs used only in 124 short frequent words (25% of words); the rest reads as hebrew (68% of words found, null 3%)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 39,
+    "monotone share": 0.6899243817698754,
+    "double share": 0.03351245725451881,
+    "in-word info": 0.9439631081072957,
+    "first-sign skew": 0.1483609491806175,
+    "hapax share": 0.7280049566294919,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.8756585879873551,
+    "code signs": 16,
+    "code token share": 0.24689863842662632,
+    "code types": 124,
+    "code mean length": 2.036764705882353,
+    "signs": 42,
+    "found": true,
+    "numbers in the rest": {
+     "signs covering 99%": 24,
+     "monotone share": 0.6943177288631028,
+     "double share": 0.02316180487271933,
+     "in-word info": 0.4902857083119887,
+     "first-sign skew": 0.13171621734950587,
+     "hapax share": 0.6911764705882353,
+     "kind": null,
+     "found": false
+    },
+    "rest read": {
+     "latin": {
+      "found": 0.015238879736408566,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "italian": {
+      "found": 0.018533772652388796,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "german": {
+      "found": 0.02471169686985173,
+      "types5": 0.0011363636363636363,
+      "pair gain": 0.0,
+      "function share": 0.008035355564483728,
+      "markov found": 0.5644182124789208,
+      "markov types5": 0.1558159722222222,
+      "null found": 0.013179571663920923,
+      "score": -3.8802847948426606,
+      "null score": -4.257951965349096,
+      "long repeat": 0.13793103448275862,
+      "word tie": 0.14250002057941558,
+      "status": "no"
+     },
+     "hebrew": {
+      "found": 0.679159802306425,
+      "types5": 0.41149943630214203,
+      "pair gain": 0.05108520900321543,
+      "function share": 0.0,
+      "markov found": 0.6969650986342943,
+      "markov types5": 0.3341596430342092,
+      "null found": 0.033360790774299834,
+      "score": -2.175172548452296,
+      "null score": -3.8543499081395303,
+      "long repeat": 0.13793103448275862,
+      "word tie": 0.14204626629914685,
+      "status": "partial"
+     },
+     "finnish": {
+      "found": 0.02759472817133443,
+      "status": "not a finalist",
+      "quick only": true
+     }
+    }
+   },
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "why": "code book: 16 signs used only in 124 short frequent words (25% of words); the rest reads as hebrew (68% of words found, null 3%)",
+   "confidence": "medium",
+   "language": "hebrew",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "plain_rest200": "עצמו הלב בפני עצמו בשר בפני עצמו אי אפשר שימצאו חלקי העולם קצתם מבלתי קצתם המציאות המיושב דברינו שימצא אש מבלתי אר אר מבלתי שמים שמים מבלתי אר וכמו שבאדם כח יקשור אבריו קצתם בקצתם וינהיגם ויתן לכל אבר שצריך שישמור תקונו וידחה שיזיקהו בארו אותו הרופאים"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3305,
+    "different words": 1614,
+    "signs": 42,
+    "signs covering 99%": 39,
+    "ioc": 0.04861864673889741,
+    "ioc times flat": 2.041983163033691,
+    "h1 (bits, gap counted)": 4.498842846371408,
+    "h2 (bits, gap counted)": 3.6599749891069138,
+    "mean word length": 4.096822995461422,
+    "type share (first 3000 words)": 0.504,
+    "gap_pred": 0.63102602535871,
+    "anagram ratio": 0.9514623522090853,
+    "order excess (bits)": 0.7647691328054513,
+    "hapax share": 0.7280049566294919,
+    "long repeat": 0.10407239819004525,
+    "long types": 221
+   },
+   "numbers": {
+    "signs covering 99%": 39,
+    "monotone share": 0.6899243817698754,
+    "double share": 0.03351245725451881,
+    "in-word info": 0.9439631081072957,
+    "first-sign skew": 0.1483609491806175,
+    "hapax share": 0.7280049566294919,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.8756585879873551,
+    "code signs": 16,
+    "code token share": 0.24689863842662632,
+    "code types": 124,
+    "code mean length": 2.036764705882353,
+    "signs": 42,
+    "found": true
+   },
+   "period": {
+    "use": "letters only",
+    "period": 7,
+    "ratio": 1.0546423209886606,
+    "steady": 0.625,
+    "kasiski ratio": 0.9447482014388489,
+    "kasiski repeats": 3475,
+    "columns": {
+     "column ioc times signs (lined up)": 2.058652825390521,
+     "column ioc times signs (inside pages)": 2.096526405942664,
+     "column ioc (inside pages)": 0.04991729537958723,
+     "signs": 42
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.6552315201167669,
+      "italian": 0.7694518730537347,
+      "german": 0.6027891535975878,
+      "hebrew": 0.5095955665778074,
+      "finnish": 0.8652566208201571
+     },
+     "best": "hebrew",
+     "gap to second": 0.09319358701978042
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 7.986873394222067,
+    "split after": 10,
+    "p": 0.6567164179104478,
+    "z": -0.4269441298788653,
+    "feature shift (sd units)": [
+     -0.15,
+     1.22,
+     -0.54,
+     0.83,
+     -0.0
+    ]
+   },
+   "near copies": 0.039808917197452234,
+   "word tie": 0.15449840081897293,
+   "rigidity": 0.07797333795683385
+  },
+  "seconds": 13.1
+ },
+ {
+  "info": {
+   "codes": 78,
+   "code length": 3,
+   "kind": "nomenclator",
+   "lang": "finnish",
+   "seed": 2
+  },
+  "expect": "language-under-cipher",
+  "verdict": "language-under-cipher-not-solved-but-identified",
+  "language": "finnish",
+  "method": "nomenclator: code signs for common words, letters for the rest",
+  "why": "code book: 18 signs used only in 127 short frequent words (19% of words); the rest reads as finnish (50% of words found, null 0%)",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 32,
+    "monotone share": 0.6428960348472231,
+    "double share": 0.06548165137614678,
+    "in-word info": 0.91762329610264,
+    "first-sign skew": 0.21186886851589948,
+    "hapax share": 0.75840233804189,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.8748035620743845,
+    "code signs": 18,
+    "code token share": 0.18573148705599038,
+    "code types": 127,
+    "code mean length": 2.706645056726094,
+    "signs": 36,
+    "found": true,
+    "numbers in the rest": {
+     "signs covering 99%": 17,
+     "monotone share": 0.6433862433862434,
+     "double share": 0.06750061927173644,
+     "in-word info": 0.5755945532190232,
+     "first-sign skew": 0.20634702119057868,
+     "hapax share": 0.7440966501922021,
+     "kind": null,
+     "found": false
+    },
+    "rest read": {
+     "latin": {
+      "found": 0.007900677200902935,
+      "types5": 0.004878048780487805,
+      "pair gain": 0.0003698224852071006,
+      "function share": 0.0011090573012939,
+      "markov found": 0.3570274636510501,
+      "markov types5": 0.14069487444100448,
+      "null found": 0.0026335590669676447,
+      "score": -3.1697241135546017,
+      "null score": -4.47475698626947,
+      "long repeat": 0.18243243243243243,
+      "word tie": 0.17366134444713488,
+      "status": "no"
+     },
+     "italian": {
+      "found": 0.0018811136192626034,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "german": {
+      "found": 0.006019563581640331,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "hebrew": {
+      "found": 0.007900677200902935,
+      "status": "not a finalist",
+      "quick only": true
+     },
+     "finnish": {
+      "found": 0.5022573363431151,
+      "types5": 0.3780339805825243,
+      "pair gain": 0.05625,
+      "function share": 0.0011090573012939,
+      "markov found": 0.2868803503882142,
+      "markov types5": 0.13139356814701378,
+      "null found": 0.0026335590669676447,
+      "score": -2.023536165987186,
+      "null score": -4.105338366567861,
+      "long repeat": 0.18225650916104147,
+      "word tie": 0.1746323808060577,
+      "status": "partial"
+     }
+    }
+   },
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "why": "code book: 18 signs used only in 127 short frequent words (19% of words); the rest reads as finnish (50% of words found, null 0%)",
+   "confidence": "medium",
+   "language": "finnish",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "plain_rest200": "taia sampoa takoa kirajokantta kirjoitella saata mie omille maille tyonnana ilmarisen samposi takovi kirjokannet kalkuttavi neitosi lepyttelevi tyttaresi tyy yttavi sen mokoma ylen taitava takoja jok taivoa takonut kantta kalkutellut"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3322,
+    "different words": 2053,
+    "signs": 36,
+    "signs covering 99%": 32,
+    "ioc": 0.06971158181599539,
+    "ioc times flat": 2.509616945375834,
+    "h1 (bits, gap counted)": 4.236465101760778,
+    "h2 (bits, gap counted)": 3.3519255344565346,
+    "mean word length": 6.249849488260084,
+    "type share (first 3000 words)": 0.6386666666666667,
+    "gap_pred": 0.5165872458778065,
+    "anagram ratio": 0.9843290891283056,
+    "order excess (bits)": 0.8600955053747903,
+    "hapax share": 0.75840233804189,
+    "long repeat": 0.1570915619389587,
+    "long types": 1114
+   },
+   "numbers": {
+    "signs covering 99%": 32,
+    "monotone share": 0.6428960348472231,
+    "double share": 0.06548165137614678,
+    "in-word info": 0.91762329610264,
+    "first-sign skew": 0.21186886851589948,
+    "hapax share": 0.75840233804189,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": true
+   },
+   "code book": {
+    "isolation": 0.8748035620743845,
+    "code signs": 18,
+    "code token share": 0.18573148705599038,
+    "code types": 127,
+    "code mean length": 2.706645056726094,
+    "signs": 36,
+    "found": true
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 23,
+    "ratio": 1.0998469345065425,
+    "steady": 1.0,
+    "kasiski ratio": 1.1602787456445993,
+    "kasiski repeats": 13202,
+    "columns": {
+     "column ioc times signs (lined up)": 2.528264063296581,
+     "column ioc times signs (inside pages)": 2.5288217839931657,
+     "column ioc (inside pages)": 0.07024504955536572,
+     "signs": 36
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.39253973124206054,
+      "italian": 0.4783828680382123,
+      "german": 0.34309102062879815,
+      "hebrew": 0.3234030020488397,
+      "finnish": 0.5215872994305726
+     },
+     "best": "hebrew",
+     "gap to second": 0.019688018579958444
+    },
+    "found": false,
+    "columns like a language": true
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 16.805204518379767,
+    "split after": 4,
+    "p": 0.17412935323383086,
+    "z": 0.7643276443706527,
+    "feature shift (sd units)": [
+     0.4,
+     -0.34,
+     1.58,
+     -1.02,
+     -0.35
+    ]
+   },
+   "near copies": 0.01398156974896727,
+   "word tie": 0.27392123073378727,
+   "rigidity": 0.06319426304542071
+  },
+  "seconds": 13.9
+ }
+]

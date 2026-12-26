@@ -1,0 +1,3 @@
+u64.txt | language-under-cipher-not-solved-but-identified | german | repeating key (Vigenere type), period 9 | medium | repeating key, period 9: signs repeat at multiples of 9 (x1.89, Kasiski x7.32); each column looks like a substitution of a language (column IoC x signs 1.92) | 5.9 s
+
+--- STDERR ---

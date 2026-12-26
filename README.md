@@ -24,6 +24,12 @@ two real messages meaningless, one of them a text under a code book (common word
 towards "no message" in these pages is **not yet backed** by a test that can tell a code-book message from meaningless
 text ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
+The fixed workflow failed the second, fresh blind test too. On 39 new texts whose answers were sealed, it got 14 right
+(21 of 78 points; the pass mark, fixed in advance, was 33 right). It called no meaningless text a message, but it
+called three real texts meaningless: a list, a numbers text and real words in shuffled order. Repeating keys and code
+books improved; verbose ciphers (each letter written as a group of signs) are still not detected
+([BENCH2-SCORE.md](BENCH2-SCORE.md)).
+
 On a real cipher whose answer is known (the Copiale cipher, an 18th-century German manuscript), the workflow as it
 stood said only "cannot tell". A solving step written for that test read 91% of characters on held-back pages, which by
 the workflow's own mark counts only as "partly read" ([COPIALE.md](COPIALE.md)).
@@ -156,7 +162,7 @@ in a cipher with many spellings per word. Full list: [SUMMARY.md](SUMMARY.md).
 The method is packaged as eleven Claude Code skills that take any mystery text (a cipher, an unread script) through
 these rounds in a better order and stop at the first clear verdict: see [skills/README.md](skills/README.md).
 
-The skills are **not yet proven** ([BENCH-SCORE.md](BENCH-SCORE.md), [COPIALE.md](COPIALE.md)). Use them to explore,
+The skills are **not yet proven** ([BENCH-SCORE.md](BENCH-SCORE.md), [BENCH2-SCORE.md](BENCH2-SCORE.md), [COPIALE.md](COPIALE.md)). Use them to explore,
 not to reach a verdict you rely on.
 
 The first two skills run on any plain text file today. They passed three small known-answer checks: plain Latin, the
@@ -174,6 +180,11 @@ On 26 December 2026 the whole workflow was tested blind on 24 known-answer texts
 meaningless, one of them a code-book text ([BENCH-SCORE.md](BENCH-SCORE.md)). On a real solved cipher, the Copiale
 cipher, the workflow as it stood said only "cannot tell"; a solving step written for that test partly read it
 ([COPIALE.md](COPIALE.md)).
+
+The workflow was then fixed using that test's answers ([SKILLS-FIX.md](SKILLS-FIX.md); 41 of 48 on the old set, which
+is a training score) and tested on a second, fresh sealed set of 39 texts. It failed the second, fresh blind test too:
+14 of 39 right, 21 of 78 points, no meaningless text called a message, and three real texts called meaningless.
+Repeating keys and code books improved; verbose ciphers are still not detected ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 
 ## The problem in one minute
 
@@ -226,14 +237,17 @@ Open:
   words turn up 1.11 times as often as chance (p 0.0005), which may be the page reusing its words
   ([LABELREF.md](LABELREF.md)).
 - Whether it carries meaning: our tests cannot yet tell a code-book message from meaningless text
-  ([BENCH-SCORE.md](BENCH-SCORE.md)).
+  ([BENCH-SCORE.md](BENCH-SCORE.md)). The fixed workflow failed a second, fresh blind test too: 14 of 39 right, 21 of
+  78 points, no meaningless text called a message, three real texts called meaningless
+  ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 - The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
   advance ([ALTLINES.md](ALTLINES.md)).
 - Page favourites: real pages repeat their own favourite words more than any text-maker does
   ([LINEMAKER5.md](LINEMAKER5.md)).
 - Neighbour repeats: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, where no real text tried goes above its own shuffle (Currier A 0.94). It leans towards a process that copies nearby words but does not show one: not yet compared with verbose-cipher or code-book texts, narrow stand-in texts, corrected p only 0.09, first half only ([FAVOURITES.md](FAVOURITES.md)).
 - Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either in the
-  known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
+  known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)). In the second, fresh test, code books and repeating keys
+  improved, but verbose ciphers were still not detected ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 - Scribe or place in the book: cannot be separated with these pages. In Currier B each scribe writes in their own
   quires, so the two carry the same information. Inside one scribe's work the spelling habits change between
   sections, so the scribe alone does not set them; whether the scribe adds anything on top of place cannot be tested
@@ -242,8 +256,9 @@ Open:
 
 ## What's next
 
-1. Fix the skills using the faults the known-answer test found, then test them on a fresh sealed set of 39 texts. The
-   pass mark is set in advance: 33 of 39 ([BENCH-SCORE.md](BENCH-SCORE.md) has the faults).
+1. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The fixed skills
+   scored 41 of 48 on the first set (a training score) and 21 of 78 on the fresh second set, short of the pass mark
+   set in advance ([BENCH2-SCORE.md](BENCH2-SCORE.md)). The next fix is judged only on the third set.
 2. Perhaps a second, weaker plant-name run that adds the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)). It would be declared separately, before it is run.
 3. A test of page favourites, with its checks written down before the run ([LINEMAKER5.md](LINEMAKER5.md)).
@@ -512,6 +527,10 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [BENCH-SCORE.md](BENCH-SCORE.md) | The scorecard: 10 right and 4 partly right of 24 (18 of 48 points), short of the pass mark |
 | [BENCH-RUN.md](BENCH-RUN.md) | The first blind run of the workflow on the 24 known-answer texts, and the faults it found in the skills |
 | [BENCHMARK.md](BENCHMARK.md) | The known-answer test set: 24 texts made from known recipes, to check the workflow before trusting it |
+| [BENCH2-SCORE.md](BENCH2-SCORE.md) | The second scorecard: the fixed workflow on 39 fresh sealed texts got 14 right (21 of 78 points), and failed its pass mark. No meaningless text called a message; three real texts called meaningless |
+| [BENCH2-RUN.md](BENCH2-RUN.md) | The record of the second blind run: one frozen command per text, no retries, code fingerprints the same before and after |
+| [BENCHMARK2.md](BENCHMARK2.md) | The second known-answer test set: 39 new texts from different books, with the answers sealed until the run was over (now published) |
+| [SKILLS-FIX.md](SKILLS-FIX.md) | How the workflow was fixed after the first test. Its 41 of 48 is a training score; the fresh test gave 21 of 78 |
 | [COPIALE.md](COPIALE.md) | Does the workflow work on a real cipher with a known answer (the Copiale cipher)? As it stood it said only "cannot tell". A solving step written for the test read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order |
 | [CRIB-RESULT.md](CRIB-RESULT.md) | The plant-name test result: nothing. No pass mark was met in 78 runs (closest 0.017 against a mark of 0.0017). Rules out only plain or homophonic letter-for-sign plant names as the first word, in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it was run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Now run once; see CRIB-RESULT.md |

@@ -1,0 +1,3597 @@
+{
+ "u77.txt": {
+  "recipe": "A1",
+  "class": "A",
+  "class_method": "simple substitution, word spaces kept",
+  "source_books": [
+   {
+    "key": "caesar",
+    "gutenberg_id": 218,
+    "title": "C. Iuli Caesaris De Bello Gallico, I-IV",
+    "language": "Latin"
+   }
+  ],
+  "language": "Latin",
+  "language_family": "Italic",
+  "seed": "63505040879091-A1",
+  "params": {
+   "mapping": {
+    "e": "qf",
+    "i": "qp",
+    "t": "xf",
+    "u": "xj",
+    "s": "xo",
+    "a": "xi",
+    "r": "ql",
+    "n": "l",
+    "o": "qh",
+    "m": "xu",
+    "c": "xv",
+    "p": "xp",
+    "l": "qt",
+    "d": "xa",
+    "q": "qe",
+    "b": "qu",
+    "v": "qz",
+    "g": "xd",
+    "f": "c",
+    "h": "b",
+    "x": "k",
+    "y": "qj",
+    "j": "xb",
+    "k": "qs"
+   },
+   "start_word": 10701
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "target_words": 6933,
+  "page_shape": {
+   "lpp": 9,
+   "width": 74,
+   "para": 13.594812270496384
+  },
+  "pages": 86,
+  "lines": 777,
+  "words": 6933,
+  "distinct_signs": 22,
+  "bytes": 87666,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "ratio atque ordo postulabat cum diversae legiones aliae alia in parte hostibus resisterent saepibusque densissimis ut ante demonstravimus interiectis prospectus impediretur neque certa subsidia conlocari neque quid in quaque part"
+ },
+ "u83.txt": {
+  "recipe": "A2",
+  "class": "A",
+  "class_method": "simple substitution, word spaces kept",
+  "source_books": [
+   {
+    "key": "lazarillo",
+    "gutenberg_id": 320,
+    "title": "Vida de Lazarillo de Tormes",
+    "language": "Spanish"
+   }
+  ],
+  "language": "Spanish",
+  "language_family": "Italic",
+  "seed": "63505040879091-A2",
+  "params": {
+   "mapping": {
+    "e": "z",
+    "a": "f",
+    "o": "xy",
+    "s": "xh",
+    "n": "xa",
+    "r": "xc",
+    "l": "v",
+    "i": "xj",
+    "d": "qo",
+    "u": "p",
+    "c": "qj",
+    "m": "qe",
+    "t": "g",
+    "p": "qy",
+    "y": "j",
+    "b": "xv",
+    "q": "xz",
+    "h": "xk",
+    "v": "h",
+    "g": "qi",
+    "j": "xn",
+    "z": "xe",
+    "f": "a",
+    "x": "w"
+   },
+   "start_word": 5989
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "target_words": 15412,
+  "page_shape": {
+   "lpp": 24,
+   "width": 60,
+   "para": 13.844545203775878
+  },
+  "pages": 41,
+  "lines": 973,
+  "words": 10030,
+  "distinct_signs": 24,
+  "bytes": 73917,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "enfermos especialmente la extrema uncion como manda el clerigo rezar a los que estan alli yo cierto no era el postrero de la oracion y con todo mi corazon y buena voluntad rogaba al senor no que la echase a la parte que mas servido fuese como se su"
+ },
+ "u70.txt": {
+  "recipe": "B1",
+  "class": "B",
+  "class_method": "simple substitution, word spaces removed and re-cut at random",
+  "source_books": [
+   {
+    "key": "werther",
+    "gutenberg_id": 2407,
+    "title": "Die Leiden des jungen Werther, Band 1 (Goethe)",
+    "language": "German"
+   }
+  ],
+  "language": "German",
+  "language_family": "Germanic",
+  "seed": "63505040879091-B1",
+  "params": {
+   "mapping": {
+    "e": "xr",
+    "n": "u",
+    "i": "qs",
+    "s": "m",
+    "r": "xn",
+    "h": "xo",
+    "a": "xl",
+    "t": "qb",
+    "d": "qa",
+    "u": "h",
+    "l": "r",
+    "c": "xf",
+    "m": "qg",
+    "g": "xy",
+    "o": "xd",
+    "w": "t",
+    "b": "c",
+    "f": "v",
+    "z": "xu",
+    "k": "g",
+    "v": "xm",
+    "p": "qo",
+    "j": "n",
+    "q": "y",
+    "y": "qz",
+    "x": "qn"
+   },
+   "start_word": 320,
+   "recut": "word spaces removed, then cut again at random lengths drawn from the same book's word lengths"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "target_words": 8784,
+  "page_shape": {
+   "lpp": 34,
+   "width": 62,
+   "para": 11.830791380023621
+  },
+  "pages": 29,
+  "lines": 970,
+  "words": 8703,
+  "distinct_signs": 26,
+  "bytes": 81016,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "gut gehen und ich habe mein lieber wieder bei diesem kleinen geschaft gefunden dass missverstandnisse und tragheit vielleicht mehr irrungen in der welt machen als list und bosheit wenigstens sind die beiden letzteren gewiss seltener ub"
+ },
+ "u43.txt": {
+  "recipe": "B2",
+  "class": "B",
+  "class_method": "simple substitution, word spaces removed and re-cut at random",
+  "source_books": [
+   {
+    "key": "discours",
+    "gutenberg_id": 13846,
+    "title": "Discours de la methode and the Meditations in French (Descartes, Cousin edition)",
+    "language": "French"
+   }
+  ],
+  "language": "French",
+  "language_family": "Italic",
+  "seed": "63505040879091-B2",
+  "params": {
+   "mapping": {
+    "e": "b",
+    "s": "qd",
+    "n": "qy",
+    "u": "n",
+    "i": "qu",
+    "t": "f",
+    "a": "qw",
+    "r": "qe",
+    "o": "xo",
+    "l": "qk",
+    "c": "qs",
+    "d": "o",
+    "m": "l",
+    "p": "qc",
+    "q": "xg",
+    "v": "qv",
+    "j": "qp",
+    "f": "m",
+    "b": "w",
+    "h": "qj",
+    "g": "xi",
+    "x": "qn",
+    "y": "g",
+    "z": "xn"
+   },
+   "start_word": 12517,
+   "recut": "word spaces removed, then cut again at random lengths drawn from the same book's word lengths"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "language named correctly and the text called a cipher of meaningful language, but not read; or read with many errors",
+  "target_words": 7076,
+  "page_shape": {
+   "lpp": 44,
+   "width": 73,
+   "para": 7.6237371695160885
+  },
+  "pages": 14,
+  "lines": 599,
+  "words": 7042,
+  "distinct_signs": 24,
+  "bytes": 54442,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "qui se remarque dans nos mers et outre cela un certain cours tant de l eau que de l air du levant vers le couchant tel qu on le remarque aussi entre les tropiques comment les montagnes les mers les fontaines et les rivieres pouvoient naturelleme"
+ },
+ "u54.txt": {
+  "recipe": "C1",
+  "class": "C",
+  "class_method": "transposition inside words, then simple substitution",
+  "source_books": [
+   {
+    "key": "machiavelli",
+    "gutenberg_id": 56498,
+    "title": "La mandragola - La Clizia - Belfagor (Machiavelli)",
+    "language": "Italian"
+   }
+  ],
+  "language": "Italian",
+  "language_family": "Italic",
+  "seed": "63505040879091-C1",
+  "params": {
+   "mapping": {
+    "e": "qo",
+    "a": "qh",
+    "o": "xt",
+    "i": "s",
+    "n": "n",
+    "r": "l",
+    "t": "xe",
+    "c": "qd",
+    "s": "xi",
+    "l": "xu",
+    "u": "qi",
+    "d": "xd",
+    "m": "u",
+    "p": "qa",
+    "v": "qu",
+    "h": "qn",
+    "g": "xl",
+    "f": "o",
+    "b": "xo",
+    "q": "xc",
+    "z": "h",
+    "x": "xa"
+   },
+   "start_word": 5139,
+   "transposition": "letters of each word shuffled at random",
+   "then": "simple substitution"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 13105,
+  "page_shape": {
+   "lpp": 34,
+   "width": 24,
+   "para": 9.753245670519085
+  },
+  "pages": 102,
+  "lines": 3469,
+  "words": 13105,
+  "distinct_signs": 21,
+  "bytes": 106508,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "di quello che noi aremo fatto deh non mi lasciare solo tu mi pari cotto dove vuoi tu che io vada ora di la di qua per questa via per quell altra egli e si grande firenze io son morto canzone quanto felice sia ciascun sel vede chi nasce sciocco ed ogni"
+ },
+ "u15.txt": {
+  "recipe": "C2",
+  "class": "C",
+  "class_method": "transposition inside words, then simple substitution",
+  "source_books": [
+   {
+    "key": "confessiones",
+    "gutenberg_id": 33849,
+    "title": "Confessiones (Augustine)",
+    "language": "Latin"
+   }
+  ],
+  "language": "Latin",
+  "language_family": "Italic",
+  "seed": "63505040879091-C2",
+  "params": {
+   "mapping": {
+    "e": "xl",
+    "i": "xe",
+    "a": "o",
+    "t": "qh",
+    "u": "qf",
+    "s": "n",
+    "n": "p",
+    "m": "xz",
+    "r": "xu",
+    "o": "v",
+    "c": "qj",
+    "d": "z",
+    "l": "qp",
+    "p": "xr",
+    "q": "qd",
+    "b": "qi",
+    "v": "xc",
+    "f": "xf",
+    "g": "xv",
+    "h": "xo",
+    "x": "b",
+    "j": "qw",
+    "y": "w",
+    "z": "xt",
+    "k": "xm"
+   },
+   "start_word": 3836,
+   "transposition": "letters of each word written in reverse order",
+   "then": "simple substitution"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 17876,
+  "page_shape": {
+   "lpp": 29,
+   "width": 54,
+   "para": 13.149762306458706
+  },
+  "pages": 87,
+  "lines": 2488,
+  "words": 17876,
+  "distinct_signs": 24,
+  "bytes": 179854,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "a loquentibus in quorum et ego auribus parturiebam quidquid sentiebam hinc satis elucet majorem habere vim ad discenda ista liberam curiositatem quam meticulosam necessitatem sed illius fluxum haec restringit legibus tuis deus legib"
+ },
+ "u85.txt": {
+  "recipe": "D1",
+  "class": "D",
+  "class_method": "repeating-key (Vigenere) cipher, then re-lettering",
+  "source_books": [
+   {
+    "key": "quijote",
+    "gutenberg_id": 2000,
+    "title": "Don Quijote (Cervantes), part 1",
+    "language": "Spanish"
+   }
+  ],
+  "language": "Spanish",
+  "language_family": "Italic",
+  "seed": "63505040879091-D1",
+  "params": {
+   "alphabet_order": "abcdefghijlmnopqrstuvwxyz",
+   "key_letters": "sdjomo",
+   "key_length": 6,
+   "key_shifts": [
+    17,
+    3,
+    9,
+    13,
+    11,
+    13
+   ],
+   "start_word": 1307,
+   "rule": "cipher letter = alphabet[(index(plain) + shift[k mod key_length]) mod n], k counts letters only (word spaces kept), then cipher letter -> sign by mapping",
+   "mapping": {
+    "a": "xl",
+    "b": "qh",
+    "c": "xh",
+    "d": "u",
+    "e": "xo",
+    "f": "w",
+    "g": "qm",
+    "h": "k",
+    "i": "o",
+    "j": "i",
+    "l": "qj",
+    "m": "xd",
+    "n": "xt",
+    "o": "xw",
+    "p": "v",
+    "q": "h",
+    "r": "qz",
+    "s": "p",
+    "t": "r",
+    "u": "xe",
+    "v": "qs",
+    "w": "qb",
+    "x": "qo",
+    "y": "qv",
+    "z": "xu"
+   }
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right. 'Polyalphabetic cipher of a meaningful text' without the language is partly right.",
+  "target_words": 2879,
+  "page_shape": {
+   "lpp": 15,
+   "width": 50,
+   "para": 4.553569590864445
+  },
+  "pages": 28,
+  "lines": 401,
+  "words": 2879,
+  "distinct_signs": 25,
+  "bytes": 23627,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "dias se le pasaron en imaginar que nombre le pondria porque segun se decia el a si mesmo no era razon que caballo de caballero tan famoso y tan bueno el por si estuviese sin nombre conocido y ansi procuraba acomodarsele de manera que declarase q"
+ },
+ "u64.txt": {
+  "recipe": "D2",
+  "class": "D",
+  "class_method": "repeating-key (Vigenere) cipher, then re-lettering",
+  "source_books": [
+   {
+    "key": "simplicissimus",
+    "gutenberg_id": 55171,
+    "title": "Der abenteuerliche Simplicissimus (Grimmelshausen)",
+    "language": "German"
+   }
+  ],
+  "language": "German",
+  "language_family": "Germanic",
+  "seed": "63505040879091-D2",
+  "params": {
+   "alphabet_order": "abcdefghijklmnopqrstuvwxyz",
+   "key_letters": "rmqexwdvc",
+   "key_length": 9,
+   "key_shifts": [
+    17,
+    12,
+    16,
+    4,
+    23,
+    22,
+    3,
+    21,
+    2
+   ],
+   "start_word": 25125,
+   "rule": "cipher letter = alphabet[(index(plain) + shift[k mod key_length]) mod n], k counts letters only (word spaces kept), then cipher letter -> sign by mapping",
+   "mapping": {
+    "a": "a",
+    "b": "k",
+    "c": "d",
+    "d": "xa",
+    "e": "h",
+    "f": "qh",
+    "g": "xh",
+    "h": "xg",
+    "i": "xm",
+    "j": "b",
+    "k": "xw",
+    "l": "xe",
+    "m": "xd",
+    "n": "qj",
+    "o": "xl",
+    "p": "g",
+    "q": "qf",
+    "r": "qz",
+    "s": "c",
+    "t": "xs",
+    "u": "xn",
+    "v": "r",
+    "w": "u",
+    "x": "p",
+    "y": "qa",
+    "z": "xv"
+   }
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right. 'Polyalphabetic cipher of a meaningful text' without the language is partly right.",
+  "target_words": 2070,
+  "page_shape": {
+   "lpp": 28,
+   "width": 26,
+   "para": 8.989992572317767
+  },
+  "pages": 23,
+  "lines": 631,
+  "words": 2070,
+  "distinct_signs": 26,
+  "bytes": 19909,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "unterhalten ward indem mich der speivogel zu torheiten uberredete die ich dann nicht allein vor mich selbsten glaubte sondern auch anderen mitteilte als ich ihn einsmals fragte was unseres regiments kaplan vor einer sei sagte er er ist de"
+ },
+ "u52.txt": {
+  "recipe": "D3",
+  "class": "D",
+  "class_method": "repeating-key (Vigenere) cipher, then re-lettering",
+  "source_books": [
+   {
+    "key": "orlando",
+    "gutenberg_id": 3747,
+    "title": "Orlando Furioso (Ariosto)",
+    "language": "Italian"
+   }
+  ],
+  "language": "Italian",
+  "language_family": "Italic",
+  "seed": "63505040879091-D3",
+  "params": {
+   "alphabet_order": "abcdefghilmnopqrstuvxz",
+   "key_letters": "hapzhdlrlafam",
+   "key_length": 13,
+   "key_shifts": [
+    7,
+    0,
+    13,
+    21,
+    7,
+    3,
+    9,
+    15,
+    9,
+    0,
+    5,
+    0,
+    10
+   ],
+   "start_word": 5357,
+   "rule": "cipher letter = alphabet[(index(plain) + shift[k mod key_length]) mod n], k counts letters only (word spaces kept), then cipher letter -> sign by mapping",
+   "mapping": {
+    "a": "xg",
+    "b": "qy",
+    "c": "b",
+    "d": "m",
+    "e": "qz",
+    "f": "xp",
+    "g": "qi",
+    "h": "qb",
+    "i": "j",
+    "l": "xb",
+    "m": "h",
+    "n": "qg",
+    "o": "xu",
+    "p": "f",
+    "q": "y",
+    "r": "qw",
+    "s": "qh",
+    "t": "r",
+    "u": "xt",
+    "v": "i",
+    "x": "xn",
+    "z": "qd"
+   }
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right. 'Polyalphabetic cipher of a meaningful text' without the language is partly right.",
+  "target_words": 6531,
+  "page_shape": {
+   "lpp": 41,
+   "width": 60,
+   "para": 3.907622991871576
+  },
+  "pages": 18,
+  "lines": 711,
+  "words": 6531,
+  "distinct_signs": 22,
+  "bytes": 51088,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "viso smorto a dietro volta che le par che rinaldo abbia alle spalle fuggendo non avea fatto via molta che scontro un eremita in una valle ch avea lunga la barba a mezzo il petto devoto e venerabile d aspetto dagli anni e dal digiuno attenuato sop"
+ },
+ "u27.txt": {
+  "recipe": "E1",
+  "class": "E",
+  "class_method": "homophonic substitution",
+  "source_books": [
+   {
+    "key": "meditationes",
+    "gutenberg_id": 23306,
+    "title": "Meditationes de prima philosophia (Descartes)",
+    "language": "Latin"
+   }
+  ],
+  "language": "Latin",
+  "language_family": "Italic",
+  "seed": "63505040879091-E1",
+  "params": {
+   "homophones": {
+    "e": [
+     "i",
+     "qv",
+     "v",
+     "qf",
+     "qr",
+     "xo",
+     "qu",
+     "l"
+    ],
+    "i": [
+     "qy",
+     "qh",
+     "b",
+     "qw",
+     "qo",
+     "qn",
+     "r"
+    ],
+    "a": [
+     "xk",
+     "xi",
+     "qa",
+     "xv",
+     "qi",
+     "t"
+    ],
+    "t": [
+     "xy",
+     "xz",
+     "xe",
+     "qm",
+     "ql"
+    ],
+    "s": [
+     "xa",
+     "d",
+     "w",
+     "xb",
+     "xl"
+    ],
+    "u": [
+     "xc",
+     "qe",
+     "g",
+     "s",
+     "h"
+    ],
+    "n": [
+     "xf",
+     "qb",
+     "m",
+     "xh"
+    ],
+    "m": [
+     "qg",
+     "xs",
+     "xg",
+     "k"
+    ],
+    "o": [
+     "xd",
+     "qs",
+     "xu"
+    ],
+    "r": [
+     "xp",
+     "qc",
+     "j"
+    ],
+    "d": [
+     "e",
+     "qk"
+    ],
+    "c": [
+     "f",
+     "qz"
+    ],
+    "l": [
+     "z",
+     "u"
+    ],
+    "p": [
+     "qp",
+     "xj"
+    ],
+    "q": [
+     "xw"
+    ],
+    "v": [
+     "c"
+    ],
+    "b": [
+     "xt"
+    ],
+    "f": [
+     "a"
+    ],
+    "g": [
+     "o"
+    ],
+    "h": [
+     "xn"
+    ],
+    "x": [
+     "xm"
+    ],
+    "j": [
+     "qj"
+    ],
+    "y": [
+     "qd"
+    ]
+   },
+   "choice": "random",
+   "signs_used": 67,
+   "start_word": 5230
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 7492,
+  "page_shape": {
+   "lpp": 39,
+   "width": 50,
+   "para": 5.801579980598113
+  },
+  "pages": 30,
+  "lines": 1174,
+  "words": 7492,
+  "distinct_signs": 67,
+  "bytes": 73149,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "ipse sum qui jam dubito fere de omnibus qui nonnihil tamen intelligo qui hoc unum verum esse affirmo nego cetera cupio plura nosse nolo decipi multa vel invitus imaginor multa etiam tanquam a sensibus venientia animadverto quid est horum q"
+ },
+ "u89.txt": {
+  "recipe": "E2",
+  "class": "E",
+  "class_method": "homophonic substitution",
+  "source_books": [
+   {
+    "key": "hamel",
+    "gutenberg_id": 11467,
+    "title": "Verhaal van het vergaan van het jacht de Sperwer (Hamel's journal, 1668)",
+    "language": "Dutch"
+   }
+  ],
+  "language": "Dutch",
+  "language_family": "Germanic",
+  "seed": "63505040879091-E2",
+  "params": {
+   "homophones": {
+    "e": [
+     "xd",
+     "u",
+     "t",
+     "xo",
+     "o",
+     "qg",
+     "qh",
+     "z",
+     "xf",
+     "qb",
+     "xt",
+     "qk",
+     "y"
+    ],
+    "n": [
+     "xs",
+     "xp",
+     "j",
+     "xg",
+     "a",
+     "xn",
+     "qd"
+    ],
+    "t": [
+     "xr",
+     "qr",
+     "qj",
+     "xy"
+    ],
+    "o": [
+     "xk",
+     "m",
+     "xu",
+     "xl"
+    ],
+    "a": [
+     "xw",
+     "k",
+     "b",
+     "xj"
+    ],
+    "d": [
+     "l",
+     "xa",
+     "r",
+     "qv"
+    ],
+    "r": [
+     "p",
+     "g",
+     "xm",
+     "c"
+    ],
+    "i": [
+     "qc",
+     "xz",
+     "n"
+    ],
+    "s": [
+     "qf",
+     "s",
+     "xc"
+    ],
+    "l": [
+     "qz",
+     "qn"
+    ],
+    "g": [
+     "qe",
+     "ql"
+    ],
+    "j": [
+     "qy",
+     "d"
+    ],
+    "c": [
+     "xb",
+     "xe"
+    ],
+    "v": [
+     "qi",
+     "xv"
+    ],
+    "h": [
+     "qp"
+    ],
+    "m": [
+     "xh"
+    ],
+    "w": [
+     "w"
+    ],
+    "u": [
+     "qw"
+    ],
+    "b": [
+     "h"
+    ],
+    "p": [
+     "qt"
+    ],
+    "k": [
+     "qs"
+    ],
+    "f": [
+     "f"
+    ],
+    "z": [
+     "v"
+    ],
+    "q": [
+     "qa"
+    ],
+    "x": [
+     "e"
+    ],
+    "y": [
+     "qo"
+    ]
+   },
+   "choice": "rotation",
+   "signs_used": 68,
+   "start_word": 12132
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 2887,
+  "page_shape": {
+   "lpp": 23,
+   "width": 44,
+   "para": 10.962397966880552
+  },
+  "pages": 21,
+  "lines": 471,
+  "words": 2887,
+  "distinct_signs": 68,
+  "bytes": 26978,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "jaren voor de overicheijt ende dengenen die om de regeringe om hals ofte van cant geraect sijn geoffert wort in dit huijs oeffent den adel haer int lesen en wort altijt van haer bewaert daer wort alle jaer in yder provintie in a steden bijeenco"
+ },
+ "u21.txt": {
+  "recipe": "F1",
+  "class": "F",
+  "class_method": "verbose cipher: each letter -> one of its groups of 1-3 signs, spaces put in at random",
+  "source_books": [
+   {
+    "key": "dante",
+    "gutenberg_id": 1000,
+    "title": "La Divina Commedia di Dante: Complete",
+    "language": "Italian"
+   }
+  ],
+  "language": "Italian",
+  "language_family": "Italic",
+  "seed": "63505040879091-F1",
+  "params": {
+   "signs": [
+    "qc",
+    "qh",
+    "xr",
+    "b",
+    "qv",
+    "v",
+    "h",
+    "xv",
+    "xf",
+    "xe",
+    "xp",
+    "qr"
+   ],
+   "groups": {
+    "e": [
+     "xfxe",
+     "xexr"
+    ],
+    "a": [
+     "xfb",
+     "xfqr"
+    ],
+    "i": [
+     "qvxp",
+     "qc"
+    ],
+    "o": [
+     "qvbxp",
+     "qhqh"
+    ],
+    "n": [
+     "vbh",
+     "xv"
+    ],
+    "r": [
+     "vqrb",
+     "vxf"
+    ],
+    "l": [
+     "hxf",
+     "bqh"
+    ],
+    "t": [
+     "hh",
+     "qhqrxe"
+    ],
+    "s": [
+     "xpqvqh",
+     "vqh"
+    ],
+    "c": [
+     "qvhxf",
+     "bb"
+    ],
+    "d": [
+     "hv",
+     "xrxp"
+    ],
+    "u": [
+     "vxv",
+     "xrxfxr"
+    ],
+    "m": [
+     "qhxv",
+     "qvqv"
+    ],
+    "p": [
+     "qvqr",
+     "bqc"
+    ],
+    "v": [
+     "xexe",
+     "qhqch"
+    ],
+    "g": [
+     "xpqch",
+     "qrqrv"
+    ],
+    "h": [
+     "qhxr",
+     "vqc"
+    ],
+    "f": [
+     "xpxe",
+     "xrqr"
+    ],
+    "q": [
+     "xeqr",
+     "qrxr"
+    ],
+    "b": [
+     "xfv",
+     "qrb"
+    ],
+    "z": [
+     "qrxpv",
+     "xrxv"
+    ],
+    "x": [
+     "qhxp",
+     "qrqh"
+    ],
+    "j": [
+     "vv",
+     "xeqc"
+    ],
+    "y": [
+     "xpxrh",
+     "qrvxp"
+    ]
+   },
+   "space_chance": {
+    "between_plain_words": 0.6,
+    "between_letters": 0.2,
+    "inside_a_letter_group": 0.06
+   },
+   "groups_prefix_free": true,
+   "start_word": 71145,
+   "group_choice": "each letter picks one of its 2 group(s) at random"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 7891,
+  "page_shape": {
+   "lpp": 15,
+   "width": 32,
+   "para": 9.288249316194534
+  },
+  "pages": 107,
+  "lines": 1618,
+  "words": 5698,
+  "distinct_signs": 12,
+  "bytes": 64119,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "mondo per seguirla giovinetta fuggi mi e nel suo abito mi chiusi e promisi la via de la sua setta uomini poi a mal piu ch a bene usi fuor mi rapiron de la dolce chiostra iddio si sa qual poi mia vita fusi e quest altro splendor che ti si mostra da la mia"
+ },
+ "u44.txt": {
+  "recipe": "F2",
+  "class": "F",
+  "class_method": "verbose cipher: each letter -> one of its groups of 1-3 signs, spaces put in at random",
+  "source_books": [
+   {
+    "key": "faust",
+    "gutenberg_id": 2229,
+    "title": "Faust: Der Tragoedie erster Teil (Goethe)",
+    "language": "German"
+   }
+  ],
+  "language": "German",
+  "language_family": "Germanic",
+  "seed": "63505040879091-F2-retry1",
+  "params": {
+   "signs": [
+    "qj",
+    "xf",
+    "qm",
+    "xa",
+    "xt",
+    "f",
+    "xo",
+    "qp",
+    "xu",
+    "xk",
+    "xn",
+    "v",
+    "j",
+    "a",
+    "o",
+    "qy"
+   ],
+   "groups": {
+    "e": [
+     "qmaqm"
+    ],
+    "n": [
+     "qyxkxf"
+    ],
+    "i": [
+     "qmj"
+    ],
+    "s": [
+     "xuxoxf"
+    ],
+    "r": [
+     "xkf"
+    ],
+    "h": [
+     "xnqp"
+    ],
+    "t": [
+     "xuqmj"
+    ],
+    "a": [
+     "xto"
+    ],
+    "d": [
+     "xuqjxf"
+    ],
+    "u": [
+     "oxk"
+    ],
+    "c": [
+     "qyqmxf"
+    ],
+    "l": [
+     "qjxoxa"
+    ],
+    "m": [
+     "xaqp"
+    ],
+    "g": [
+     "qmxa"
+    ],
+    "o": [
+     "ao"
+    ],
+    "w": [
+     "qmxn"
+    ],
+    "b": [
+     "qjqpv"
+    ],
+    "f": [
+     "qmxf"
+    ],
+    "k": [
+     "qpxt"
+    ],
+    "z": [
+     "xfqm"
+    ],
+    "v": [
+     "xfxa"
+    ],
+    "p": [
+     "xtaqp"
+    ],
+    "j": [
+     "qjo"
+    ],
+    "q": [
+     "axn"
+    ],
+    "x": [
+     "jxf"
+    ],
+    "y": [
+     "aa"
+    ]
+   },
+   "space_chance": {
+    "between_plain_words": 0.8,
+    "between_letters": 0.12,
+    "inside_a_letter_group": 0.0
+   },
+   "groups_prefix_free": true,
+   "start_word": 19216,
+   "group_choice": "each letter picks one of its 1 group(s) at random"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 15144,
+  "page_shape": {
+   "lpp": 26,
+   "width": 44,
+   "para": 3.251103206511287
+  },
+  "pages": 126,
+  "lines": 3264,
+  "words": 9412,
+  "distinct_signs": 16,
+  "bytes": 168272,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "weisheit dieser welt inkommodiert euch nicht wie konnt ihr sie nur kussen sie ist so garstig ist so rauh was hab ich nicht schon alles schaffen mussen die mutter ist gar zu genau und ihr mein herr ihr reist so immer fort ach dass gewerb und pflic"
+ },
+ "u14.txt": {
+  "recipe": "F3",
+  "class": "F",
+  "class_method": "verbose cipher: each letter -> one of its groups of 1-3 signs, spaces put in at random",
+  "source_books": [
+   {
+    "key": "fontaine",
+    "gutenberg_id": 56327,
+    "title": "Fables de La Fontaine",
+    "language": "French"
+   }
+  ],
+  "language": "French",
+  "language_family": "Italic",
+  "seed": "63505040879091-F3",
+  "params": {
+   "signs": [
+    "qu",
+    "v",
+    "w",
+    "xk",
+    "xg",
+    "xv",
+    "qs",
+    "qa",
+    "qz",
+    "qe",
+    "xs",
+    "qv",
+    "h",
+    "qy",
+    "l",
+    "qk",
+    "p",
+    "xm",
+    "c",
+    "j"
+   ],
+   "groups": {
+    "e": [
+     "vp",
+     "xsqe",
+     "vqe"
+    ],
+    "s": [
+     "qk",
+     "qvxgp",
+     "pxm"
+    ],
+    "t": [
+     "wxk",
+     "quxs",
+     "xgj"
+    ],
+    "a": [
+     "qaqz",
+     "xsqyqe",
+     "xmc"
+    ],
+    "n": [
+     "qsxv",
+     "qyjqu",
+     "quqkxk"
+    ],
+    "u": [
+     "vqs",
+     "xmqv",
+     "xvp"
+    ],
+    "i": [
+     "wqy",
+     "qexg",
+     "xgh"
+    ],
+    "r": [
+     "qel",
+     "lqz",
+     "wxm"
+    ],
+    "o": [
+     "c",
+     "xkcj",
+     "jw"
+    ],
+    "l": [
+     "quqzqs",
+     "qzxsl",
+     "qexv"
+    ],
+    "d": [
+     "xgc",
+     "qzvqs",
+     "qaxv"
+    ],
+    "c": [
+     "hjxg",
+     "xvxk",
+     "pqe"
+    ],
+    "p": [
+     "xvhqk",
+     "xmxg",
+     "xmxmxk"
+    ],
+    "m": [
+     "vw",
+     "pvc",
+     "vqz"
+    ],
+    "v": [
+     "xgxkqu",
+     "xsv",
+     "quxm"
+    ],
+    "q": [
+     "jqvp",
+     "xkxsw",
+     "qzxg"
+    ],
+    "f": [
+     "jqzxs",
+     "jc",
+     "xkqu"
+    ],
+    "g": [
+     "qexkqa",
+     "xmqs",
+     "qsqy"
+    ],
+    "h": [
+     "jp",
+     "lxg",
+     "qzl"
+    ],
+    "b": [
+     "pqaqe",
+     "qzxm",
+     "jqy"
+    ],
+    "j": [
+     "qzqa",
+     "quh",
+     "vqyqz"
+    ],
+    "x": [
+     "xgxs",
+     "wqsxg",
+     "qzxk"
+    ],
+    "y": [
+     "qyxg",
+     "lxs",
+     "quxkp"
+    ],
+    "z": [
+     "qewj",
+     "xsxm",
+     "qaxk"
+    ],
+    "w": [
+     "hxvv",
+     "xvlv",
+     "qvxsxk"
+    ],
+    "k": [
+     "qaqe",
+     "qzh",
+     "pqvxg"
+    ]
+   },
+   "space_chance": {
+    "between_plain_words": 0.45,
+    "between_letters": 0.3,
+    "inside_a_letter_group": 0.1
+   },
+   "groups_prefix_free": true,
+   "start_word": 46691,
+   "group_choice": "each letter picks one of its 3 group(s) at random"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 6893,
+  "page_shape": {
+   "lpp": 13,
+   "width": 31,
+   "para": 3.0173409594046996
+  },
+  "pages": 131,
+  "lines": 1713,
+  "words": 6199,
+  "distinct_signs": 20,
+  "bytes": 56140,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "n aurois pas alors contre le louvre et ses tresors contre le firmament et sa voute celeste change les bois change les lieux honores par les pas eclaires par les yeux de l aimable et jeune bergere pour qui sous le fils de cythere je servis engage p"
+ },
+ "u96.txt": {
+  "recipe": "G1",
+  "class": "G",
+  "class_method": "code book (nomenclator): common words -> code words, the rest letter by letter, sometimes null signs",
+  "source_books": [
+   {
+    "key": "apicius",
+    "gutenberg_id": 16439,
+    "title": "Apicii librorum X qui dicuntur De re coquinaria quae extant",
+    "language": "Latin"
+   }
+  ],
+  "language": "Latin",
+  "language_family": "Italic",
+  "seed": "63505040879091-G1",
+  "params": {
+   "code_words": {
+    "et": "ff",
+    "in": "xkxe",
+    "piper": "qzxo",
+    "cum": "xrxe",
+    "liquamen": "xoqz",
+    "oleum": "xkql",
+    "ut": "xrxk",
+    "ligusticum": "qzxe",
+    "inferes": "xrxo",
+    "mel": "xeqz",
+    "teres": "xoxo",
+    "acetum": "qhqh",
+    "adicies": "xeqh",
+    "liquamine": "qlxk",
+    "mittis": "xexe",
+    "vinum": "qhqz",
+    "facies": "qzql",
+    "vel": "xkxo",
+    "cuminum": "qhxo",
+    "ex": "xof",
+    "semen": "fxr",
+    "ius": "qlqz",
+    "coques": "xrql",
+    "de": "fxo",
+    "oleo": "xrxr",
+    "modicum": "xef",
+    "mittes": "xoqh",
+    "sic": "xrf",
+    "mentam": "xoxr",
+    "modice": "xrqh",
+    "rutam": "xkxk",
+    "caccabum": "fql",
+    "cepam": "qlql",
+    "coriandrum": "qhql",
+    "pipere": "qlqh",
+    "temperabis": "xoql",
+    "obligas": "qlf",
+    "si": "qlxo",
+    "origanum": "qhxr",
+    "ad": "fxe",
+    "ferveat": "qzqh",
+    "suffundes": "qzf",
+    "apii": "xoxe",
+    "amulo": "xkxr",
+    "ferbuerit": "xexk",
+    "ova": "xkqh",
+    "fuerit": "qhf",
+    "olei": "qlxr",
+    "vi": "xeql",
+    "scripulos": "xrqz",
+    "passum": "qhxk",
+    "suffundis": "fxk",
+    "melle": "xexo",
+    "aceto": "qzxr",
+    "asparges": "fqz",
+    "nucleos": "fqh",
+    "super": "qzqz",
+    "vino": "xexr",
+    "defritum": "qzxk",
+    "aliter": "qhxe"
+   },
+   "code_signs": [
+    "xe",
+    "xk",
+    "xr",
+    "f",
+    "ql",
+    "qh",
+    "xo",
+    "qz"
+   ],
+   "mapping": {
+    "i": "xa",
+    "e": "qc",
+    "a": "qd",
+    "u": "o",
+    "s": "qe",
+    "m": "c",
+    "t": "qm",
+    "r": "xw",
+    "c": "xy",
+    "n": "qr",
+    "o": "qj",
+    "l": "qt",
+    "p": "u",
+    "d": "xi",
+    "f": "qb",
+    "v": "k",
+    "b": "qi",
+    "g": "t",
+    "q": "i",
+    "x": "w",
+    "h": "m",
+    "y": "qk",
+    "z": "xt"
+   },
+   "nulls": [
+    "qy",
+    "xn",
+    "xu",
+    "a"
+   ],
+   "start_word": 3901,
+   "share_of_words_in_code": 0.475,
+   "rule": "the 60 commonest words of the book -> code words of 2-2 code signs; other words letter by letter; a null sign put inside 8% of words and a word of 1-3 nulls after 3% of words"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 12439,
+  "page_shape": {
+   "lpp": 27,
+   "width": 49,
+   "para": 6.36998634672724
+  },
+  "pages": 37,
+  "lines": 985,
+  "words": 7409,
+  "distinct_signs": 35,
+  "bytes": 65399,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "desuper leniter compones urticas marinas ut non cum ovis misceantur impones ad vaporem ut cum ovis ire non possint et cum siccaverint super aspergis piper tritum et inferes ad mensam nemo agnoscet quid manducet echinos recentes iam praep"
+ },
+ "u13.txt": {
+  "recipe": "G2",
+  "class": "G",
+  "class_method": "code book (nomenclator): common words -> code words, the rest letter by letter, sometimes null signs",
+  "source_books": [
+   {
+    "key": "cucina",
+    "gutenberg_id": 33954,
+    "title": "Il libro della cucina del sec. XIV",
+    "language": "Italian"
+   }
+  ],
+  "language": "Italian",
+  "language_family": "Italic",
+  "seed": "63505040879091-G2",
+  "params": {
+   "code_words": {
+    "e": "txhxr",
+    "di": "xrqeb",
+    "con": "lkk",
+    "a": "xcxs",
+    "la": "xwxcxh",
+    "togli": "xclxh",
+    "de": "kxhxh",
+    "o": "xsxcl",
+    "in": "xhxcqe",
+    "poi": "xcxcxc",
+    "acqua": "txhxw",
+    "del": "qell",
+    "che": "bbqe",
+    "d": "lkt",
+    "carne": "lxcxr",
+    "ova": "bxhxc",
+    "bene": "xcqexh",
+    "spezie": "xht",
+    "il": "xrxhqe",
+    "l": "kxrxr",
+    "si": "xcbxs",
+    "le": "qexhxr",
+    "nel": "xwxcxw",
+    "poni": "xrqexw",
+    "fa": "xsxcxh",
+    "poco": "xsb",
+    "mettivi": "xrxcxw",
+    "col": "bqexs",
+    "lardo": "qett",
+    "et": "xrtl",
+    "metti": "xhxr",
+    "zaffarano": "qebl",
+    "un": "xhtqe",
+    "per": "xslxh",
+    "cocere": "btl",
+    "puoi": "qexwk",
+    "da": "xsqe",
+    "i": "xhbxc",
+    "vuoli": "qexsk",
+    "come": "xrxsqe",
+    "oglio": "qelb",
+    "su": "qeb",
+    "sale": "txsxw",
+    "tu": "xwxct",
+    "detto": "xwqexh",
+    "fare": "xrqexh",
+    "altramente": "xwlxs",
+    "uno": "xwxhxw",
+    "sopra": "kxrxs",
+    "mangiare": "txsk",
+    "se": "tbk",
+    "quando": "txcxr",
+    "bullire": "xwxwxr",
+    "li": "xrbqe",
+    "brodo": "xwtt",
+    "erbe": "qexck",
+    "non": "qekl",
+    "porco": "kxcxs",
+    "cascio": "qexst",
+    "polli": "qeqexc",
+    "distempera": "xwxwxs",
+    "dentro": "kkxh",
+    "latte": "blk",
+    "detta": "xrtqe",
+    "pepe": "txwxr",
+    "ovvero": "tlxr",
+    "modo": "xcbxw",
+    "dibattute": "kxsxc",
+    "cipolle": "lbb",
+    "vino": "bbt",
+    "sia": "kkl",
+    "zuccaro": "bxsk",
+    "cose": "xck",
+    "pane": "lxhk",
+    "al": "xhxhxr",
+    "uccelli": "qebxh",
+    "amandole": "xrlxc",
+    "anche": "xsxsxc",
+    "insieme": "xcxwl",
+    "odorifere": "qexhxc",
+    "pasta": "xsxrxc",
+    "dei": "kbxs",
+    "farina": "ltqe",
+    "altra": "xwxrxs",
+    "forte": "bxcb",
+    "pesce": "xrxrqe",
+    "cotto": "lxhb",
+    "bianco": "tl",
+    "nella": "xsxrxw",
+    "via": "xrkk",
+    "savore": "xckk",
+    "spesso": "qekt",
+    "questo": "xwbxh",
+    "aceto": "xctt",
+    "una": "xwxrb",
+    "tuorla": "lxcb",
+    "senza": "lxwt",
+    "padella": "bxwxw",
+    "pesci": "xsxwxw",
+    "mangia": "xrxsxw",
+    "altro": "lxsxc",
+    "altre": "qexcxc",
+    "buono": "xsxht",
+    "grasso": "xrxrxw",
+    "pentola": "lxhxs",
+    "castrone": "kxst",
+    "mesta": "xhxrxs",
+    "ponvi": "xwxwl",
+    "mortaio": "xhxrl",
+    "fresco": "lxrb",
+    "altri": "xsbxw",
+    "capponi": "kqexh",
+    "simile": "xhxsl",
+    "cauli": "lqexw",
+    "lo": "xwtxr",
+    "cotte": "xwtqe",
+    "bona": "llk",
+    "vaso": "txrxw",
+    "detti": "xwxsxw",
+    "fortemente": "lb",
+    "pesta": "xwkk",
+    "calda": "btxw",
+    "cipolla": "xwkt",
+    "ceci": "txck",
+    "fuoco": "xhqek",
+    "gittata": "qelk",
+    "cuocere": "xrqexs",
+    "minuto": "qexrxr",
+    "abbastanza": "kqexr",
+    "quantita": "xrbxr",
+    "pastello": "xhxh",
+    "cotti": "xhxcxh",
+    "nell": "xrtxs",
+    "ben": "xctxr",
+    "cioe": "kqexc",
+    "bulliti": "xsxwqe",
+    "po": "txcb",
+    "tagliato": "lbxc",
+    "fine": "qeqel",
+    "lassa": "xcxrb",
+    "predetto": "txwk",
+    "porri": "xsxrb",
+    "predette": "xwbxc",
+    "dal": "bxst",
+    "fallo": "bxcl",
+    "coppo": "xskl",
+    "finocchi": "kkxs",
+    "coltello": "xckb",
+    "ponere": "xslk",
+    "queste": "qetqe"
+   },
+   "code_signs": [
+    "xs",
+    "xr",
+    "t",
+    "k",
+    "b",
+    "xh",
+    "qe",
+    "xw",
+    "xc",
+    "l"
+   ],
+   "mapping": {
+    "e": "qz",
+    "a": "xl",
+    "o": "xp",
+    "i": "f",
+    "l": "qt",
+    "t": "w",
+    "n": "p",
+    "r": "qp",
+    "c": "qg",
+    "s": "xn",
+    "p": "qj",
+    "d": "ql",
+    "u": "d",
+    "m": "qh",
+    "g": "y",
+    "f": "o",
+    "v": "j",
+    "b": "qo",
+    "z": "qn",
+    "q": "xy",
+    "h": "a",
+    "y": "xa",
+    "x": "xo"
+   },
+   "nulls": [],
+   "start_word": 4570,
+   "share_of_words_in_code": 0.688,
+   "rule": "the 150 commonest words of the book -> code words of 1-3 code signs; other words letter by letter"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 5228,
+  "page_shape": {
+   "lpp": 37,
+   "width": 60,
+   "para": 13.506669688791597
+  },
+  "pages": 14,
+  "lines": 496,
+  "words": 5228,
+  "distinct_signs": 32,
+  "bytes": 39988,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "albume d ova si che sia duro e preso del grasso del porco fresco in bona quantita metti in la padella si che bolla e fane crispelli e cotti e cavati mettivi su del zuccaro altramente togli cascio fresco trito forte mettivi un poco di farina e dist"
+ },
+ "u68.txt": {
+  "recipe": "G3",
+  "class": "G",
+  "class_method": "code book (nomenclator): common words -> code words, the rest letter by letter, sometimes null signs",
+  "source_books": [
+   {
+    "key": "quijote",
+    "gutenberg_id": 2000,
+    "title": "Don Quijote (Cervantes), part 1",
+    "language": "Spanish"
+   }
+  ],
+  "language": "Spanish",
+  "language_family": "Italic",
+  "seed": "63505040879091-G3",
+  "params": {
+   "code_words": {
+    "que": "qjd",
+    "de": "qtxb",
+    "y": "xbqt",
+    "la": "qaqg",
+    "a": "qmqt",
+    "el": "qcxb",
+    "en": "rqg",
+    "no": "qtr",
+    "se": "qgqg",
+    "los": "xbxz",
+    "con": "qat",
+    "por": "qmxh",
+    "su": "xzxb",
+    "le": "tqg",
+    "lo": "xhd",
+    "las": "dqc",
+    "como": "qfxh",
+    "mas": "xbs",
+    "del": "dqm",
+    "me": "xhqa",
+    "si": "rqj",
+    "don": "tqc",
+    "es": "qgxz",
+    "mi": "dc",
+    "yo": "xzxv",
+    "un": "qjk",
+    "dijo": "tr",
+    "quijote": "cqc",
+    "al": "qmqa",
+    "porque": "qmqc",
+    "tan": "xvxh",
+    "para": "xvqm",
+    "habia": "xzqa",
+    "sancho": "dqf",
+    "sin": "xzqf",
+    "ni": "qjxo",
+    "todo": "sk",
+    "una": "xoqj",
+    "asi": "qaxb",
+    "bien": "qjqt",
+    "o": "xbc",
+    "esta": "xhqt",
+    "ser": "qaqt",
+    "sus": "qjqj",
+    "esto": "rqa",
+    "era": "cxv",
+    "ha": "qac",
+    "pues": "xoqa",
+    "respondio": "xoc",
+    "pero": "st",
+    "vuestra": "qtqt",
+    "todos": "xhr",
+    "quien": "cqa",
+    "cual": "cxo",
+    "ya": "qms",
+    "este": "qgxb",
+    "senor": "sqj",
+    "cuando": "qgr",
+    "donde": "qaxv",
+    "merced": "qjqa",
+    "ella": "qjxb",
+    "fue": "kd",
+    "caballero": "qaqm",
+    "te": "qjqf",
+    "aquel": "cxh",
+    "sino": "xhxh",
+    "hacer": "rqc",
+    "muy": "qmc",
+    "dos": "qaxo",
+    "otra": "sqa",
+    "tu": "qfqm",
+    "estaba": "xoxv",
+    "cosa": "sxh",
+    "aunque": "qmr",
+    "alli": "xvxz",
+    "decir": "xbqf",
+    "otro": "xoxz",
+    "he": "ss",
+    "nos": "xoxb",
+    "cura": "xbqm",
+    "tanto": "xhk",
+    "mal": "qmqm",
+    "senora": "qcqm",
+    "luego": "qak",
+    "poco": "xzqt",
+    "aquella": "qmd",
+    "aqui": "sxo",
+    "tenia": "xzd",
+    "os": "xos",
+    "aun": "qfqg",
+    "ver": "rqm",
+    "alguna": "qfs",
+    "manera": "xor",
+    "hasta": "cqm",
+    "dios": "qjxz",
+    "verdad": "qmqg",
+    "buen": "xhc",
+    "vida": "qtxo",
+    "padre": "xbqg",
+    "buena": "qjt",
+    "parte": "qad",
+    "ahora": "qas",
+    "sobre": "xbxb",
+    "hay": "qjxv",
+    "les": "xbqa",
+    "tengo": "xhqj",
+    "son": "qgqc",
+    "uno": "xzs",
+    "dicho": "qgxo",
+    "cosas": "kqt",
+    "ellos": "tqf",
+    "lugar": "kk",
+    "entre": "xvqa",
+    "tal": "tqt",
+    "mis": "qgd",
+    "dar": "qmqj",
+    "tiempo": "dxo",
+    "solo": "kxo",
+    "toda": "xzc",
+    "todas": "xbqc",
+    "puesto": "xvqj",
+    "mundo": "qct",
+    "amo": "qjqg",
+    "estas": "qtxh",
+    "tiene": "sd",
+    "menos": "xzqg",
+    "mucho": "sqt",
+    "mejor": "qfr",
+    "digo": "qaxh",
+    "dio": "xzk",
+    "fuera": "kqf",
+    "han": "kqa",
+    "eso": "rk",
+    "camila": "dxv",
+    "casa": "dxh",
+    "caballeros": "xvc",
+    "hecho": "xoqc",
+    "tierra": "qar",
+    "mano": "xoxo",
+    "cuanto": "qaqf",
+    "lotario": "qgqf",
+    "hizo": "xvs",
+    "vio": "qtt",
+    "habian": "xhxv",
+    "gran": "kxb",
+    "algun": "cqg",
+    "anselmo": "qfk",
+    "barbero": "qgqj",
+    "fernando": "tqm",
+    "cielo": "cc",
+    "amigo": "xhqm",
+    "antes": "xzr",
+    "sea": "tt",
+    "puede": "xzt",
+    "otras": "qmxz",
+    "decia": "rqt",
+    "mesmo": "qjs",
+    "dia": "qcqg",
+    "saber": "xbqj",
+    "visto": "txo",
+    "estos": "qcd",
+    "punto": "dqj",
+    "tener": "xbxh",
+    "podia": "qcqf",
+    "ojos": "qtqc",
+    "tambien": "xoqf",
+    "camino": "xbxv",
+    "rocinante": "qcr",
+    "haber": "xzqj",
+    "razones": "txh",
+    "fin": "qfqc",
+    "panza": "qtxv",
+    "gusto": "sqc",
+    "otros": "qgqm",
+    "dias": "qtk",
+    "hombre": "qcqa",
+    "mucha": "rs",
+    "venta": "txz",
+    "parece": "cqf",
+    "soy": "qcxv",
+    "dorotea": "qgxh",
+    "desta": "qfxz",
+    "nuestro": "qjxh",
+    "despues": "rxo",
+    "hacia": "qjr",
+    "manos": "qaqc",
+    "quiero": "sxv",
+    "noche": "rr",
+    "fuese": "dqg",
+    "sera": "sqm",
+    "voluntad": "qfxv",
+    "eran": "qfxo",
+    "tres": "cr",
+    "cuenta": "kt",
+    "tanta": "xvxo",
+    "quiso": "qjqm",
+    "cardenio": "qgqa",
+    "deseo": "xhxo",
+    "libros": "xhxz",
+    "muchas": "xzxz",
+    "luscinda": "qck",
+    "primero": "rxb",
+    "diciendo": "qjc",
+    "ventero": "qcxo",
+    "escudero": "td",
+    "veces": "xvr",
+    "duda": "dxb",
+    "viendo": "qtd",
+    "grande": "xvxv",
+    "vez": "ck",
+    "cabeza": "kqg",
+    "historia": "xvk",
+    "llego": "rqf",
+    "caballo": "dqa",
+    "desde": "qtqa",
+    "mujer": "qtc",
+    "aquellos": "xoxh",
+    "suerte": "rc",
+    "palabra": "xvqf",
+    "cada": "qmqf",
+    "iba": "qmxo",
+    "mio": "xvqt",
+    "vos": "qgs",
+    "sido": "qtqf",
+    "quedo": "rd",
+    "muchos": "xbt",
+    "menester": "qcqj",
+    "nombre": "qjqc",
+    "entonces": "xod",
+    "replico": "xvt",
+    "vino": "kxh",
+    "caballeria": "qcxh",
+    "cuales": "qgqt",
+    "jamas": "sqf",
+    "andante": "qgt",
+    "andantes": "kxv",
+    "gente": "cxz",
+    "dice": "xhqc",
+    "parecer": "dt",
+    "deste": "qmxb",
+    "estaban": "txv",
+    "adelante": "cxb",
+    "mia": "xoqg",
+    "pena": "qcc",
+    "voz": "xoqm",
+    "entender": "tqj",
+    "dulcinea": "kc",
+    "fuerza": "qaxz",
+    "tales": "qfd",
+    "modo": "qtqj",
+    "debe": "dqt",
+    "amor": "xvd",
+    "zoraida": "sxb",
+    "poner": "qaqj",
+    "causa": "rt",
+    "hija": "dd",
+    "hermosa": "qmxv",
+    "armas": "cd",
+    "memoria": "dr",
+    "nada": "qtxz",
+    "segun": "qtqg",
+    "ocasion": "cqj",
+    "dado": "xzqm",
+    "vuestro": "qmk",
+    "doncella": "xhxb",
+    "pie": "sr",
+    "alguno": "xzqc",
+    "ir": "qaqa",
+    "puso": "kqc",
+    "nunca": "rxz",
+    "rey": "cqt",
+    "caso": "qfc",
+    "daba": "xvxb",
+    "aquello": "qcs",
+    "castillo": "xoqt",
+    "mismo": "qcxz",
+    "demas": "ds",
+    "comenzo": "sc",
+    "palabras": "qcqc",
+    "triste": "qfqt",
+    "oh": "txb",
+    "voces": "dk",
+    "hace": "xbd",
+    "delante": "qcqt",
+    "ninguna": "qft",
+    "venia": "rxh",
+    "cuerpo": "cs",
+    "cuatro": "kxz",
+    "pies": "xok",
+    "nosotros": "xhqg",
+    "estar": "qts",
+    "tantas": "kqj",
+    "suelo": "qgxv",
+    "contra": "ct",
+    "muerte": "sqg",
+    "va": "qmt",
+    "razon": "tqa",
+    "salir": "kr",
+    "algunos": "xzxo",
+    "mala": "xot"
+   },
+   "code_signs": [
+    "qm",
+    "xh",
+    "s",
+    "k",
+    "xb",
+    "c",
+    "qc",
+    "r",
+    "qt",
+    "xz",
+    "xo",
+    "qf",
+    "xv",
+    "t",
+    "qa",
+    "d",
+    "qj",
+    "qg"
+   ],
+   "mapping": {
+    "e": "j",
+    "a": "xu",
+    "o": "qy",
+    "s": "v",
+    "n": "b",
+    "r": "qp",
+    "l": "xl",
+    "i": "qb",
+    "d": "xf",
+    "u": "xc",
+    "t": "xe",
+    "c": "qz",
+    "m": "g",
+    "p": "w",
+    "q": "qw",
+    "b": "xt",
+    "y": "xd",
+    "h": "l",
+    "v": "xk",
+    "g": "qu",
+    "j": "xr",
+    "f": "i",
+    "z": "n",
+    "x": "a",
+    "w": "xs"
+   },
+   "nulls": [
+    "qk",
+    "qo",
+    "qh",
+    "u",
+    "xm"
+   ],
+   "start_word": 98644,
+   "share_of_words_in_code": 0.708,
+   "rule": "the 300 commonest words of the book -> code words of 2-2 code signs; other words letter by letter; a null sign put inside 5% of words and a word of 1-3 nulls after 5% of words"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "solved-readable also counts as right.",
+  "target_words": 2531,
+  "page_shape": {
+   "lpp": 10,
+   "width": 53,
+   "para": 5.826372277274878
+  },
+  "pages": 26,
+  "lines": 265,
+  "words": 2667,
+  "distinct_signs": 47,
+  "bytes": 17505,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "hermosura a buen seguro que la hallaste ensartando perlas o bordando alguna empresa con oro de canutillo para este su cautivo caballero no la halle respondio sancho sino ahechando dos hanegas de trigo en un corral de su casa pues haz cuenta d"
+ },
+ "u94.txt": {
+  "recipe": "H1",
+  "class": "H",
+  "class_method": "list or catalogue, simple substitution",
+  "source_books": [
+   {
+    "key": "prodromus",
+    "gutenberg_id": 41255,
+    "title": "Prodromus Florae Norfolkicae (Endlicher, 1833), a plant catalogue",
+    "language": "Latin"
+   }
+  ],
+  "language": "Latin",
+  "language_family": "Italic",
+  "seed": "63505040879091-H1",
+  "params": {
+   "mapping": {
+    "i": "xj",
+    "a": "xh",
+    "e": "xd",
+    "s": "s",
+    "r": "xb",
+    "t": "qf",
+    "o": "qg",
+    "u": "qc",
+    "l": "y",
+    "n": "r",
+    "c": "qm",
+    "m": "f",
+    "p": "qr",
+    "b": "qd",
+    "d": "qs",
+    "f": "o",
+    "v": "qu",
+    "g": "g",
+    "h": "xn",
+    "x": "qh",
+    "q": "xe",
+    "y": "qi",
+    "k": "qk",
+    "j": "t",
+    "w": "xw",
+    "z": "qa"
+   },
+   "start_word": 11047
+  },
+  "right_answer": "list",
+  "partly_right": "solved-readable that also says it is a list or catalogue counts as right.",
+  "target_words": 7282,
+  "page_shape": {
+   "lpp": 11,
+   "width": 57,
+   "para": 9.537489342359544
+  },
+  "pages": 115,
+  "lines": 1281,
+  "words": 7282,
+  "distinct_signs": 26,
+  "bytes": 97518,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "bauer illustr pl norfolk t crescit in insula norfolk mense octobri florens ferd bauer caulis simplex semipedalis adscendens basi radicans angulatus carnosulus folia alterna sex septem lineas dissita petiolata obovato oblonga obtusi"
+ },
+ "u61.txt": {
+  "recipe": "H2",
+  "class": "H",
+  "class_method": "list or catalogue, simple substitution",
+  "source_books": [
+   {
+    "key": "woordenlijst",
+    "gutenberg_id": 22722,
+    "title": "Woordenlijst voor de spelling der Nederlandsche Taal (a spelling word list)",
+    "language": "Dutch"
+   }
+  ],
+  "language": "Dutch",
+  "language_family": "Germanic",
+  "seed": "63505040879091-H2",
+  "params": {
+   "mapping": {
+    "e": "t",
+    "n": "xr",
+    "o": "j",
+    "r": "xp",
+    "t": "qc",
+    "a": "o",
+    "i": "k",
+    "s": "qn",
+    "l": "qo",
+    "d": "xa",
+    "g": "qu",
+    "v": "xl",
+    "k": "qb",
+    "m": "xd",
+    "h": "qi",
+    "p": "xy",
+    "u": "qa",
+    "b": "qd",
+    "f": "xw",
+    "j": "xj",
+    "c": "xg",
+    "w": "xc",
+    "z": "qz",
+    "y": "qs",
+    "x": "h",
+    "q": "r"
+   },
+   "start_word": 24428
+  },
+  "right_answer": "list",
+  "partly_right": "solved-readable that also says it is a list or catalogue counts as right.",
+  "target_words": 3295,
+  "page_shape": {
+   "lpp": 13,
+   "width": 28,
+   "para": 10.305201653086202
+  },
+  "pages": 80,
+  "lines": 1040,
+  "words": 3295,
+  "distinct_signs": 26,
+  "bytes": 34718,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "voor bloem v blommen blommetje o jes blond blonder blondst blondheid v blondine v blondines blondje o jes bloo blooder bloodst bloodaard m bloodaards bloohartig hartiger hartigst blooheid v bloot blooter blootst blootelijk blooten blo"
+ },
+ "u69.txt": {
+  "recipe": "I1",
+  "class": "I",
+  "class_method": "numbers in a made-up numeral system",
+  "source_books": [],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-I1",
+  "params": {
+   "system": "additive alphabetic numerals: one sign for each of 1-9, 10-90 and 100-900, written largest first; a thousands sign before the thousands digit",
+   "value_signs": {
+    "1": "e",
+    "2": "k",
+    "3": "y",
+    "4": "qh",
+    "5": "ql",
+    "6": "xl",
+    "7": "xc",
+    "8": "p",
+    "9": "r",
+    "10": "xv",
+    "20": "qr",
+    "30": "xj",
+    "40": "qo",
+    "50": "qy",
+    "60": "xf",
+    "70": "j",
+    "80": "s",
+    "90": "f",
+    "100": "qw",
+    "200": "z",
+    "300": "xw",
+    "400": "qu",
+    "500": "xk",
+    "600": "xr",
+    "700": "xm",
+    "800": "xh",
+    "900": "xd"
+   },
+   "thousands_sign": "qa",
+   "values": "45% 1-60, 35% log-uniform 60-9000, 20% 1380-1520 (year-like)"
+  },
+  "right_answer": "numbers",
+  "partly_right": "called meaningful but not language (a code or table) without seeing numbers",
+  "target_words": 5476,
+  "page_shape": {
+   "lpp": 34,
+   "width": 74,
+   "para": 3.2384336837197223
+  },
+  "pages": 12,
+  "lines": 378,
+  "words": 5476,
+  "distinct_signs": 28,
+  "bytes": 32409,
+  "check_round_trip": true,
+  "check_first_200": null,
+  "values_first": "574;27;2;20;60;1393;68;6249;50;52;2258;5430;1396;108;293;4495;1515;29;1475;4786;22;23;60;1435;7;58;6;1161;665;47;1186;2257;82;9;269;114;49;27;57;45;14;1456;598;26;1743;877;642;7;3501;1496;23;1476;3;37"
+ },
+ "u07.txt": {
+  "recipe": "I2",
+  "class": "I",
+  "class_method": "numbers in a made-up numeral system",
+  "source_books": [],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-I2",
+  "params": {
+   "system": "positional, base 10, most significant digit first",
+   "digits_0_up": [
+    "qf",
+    "qn",
+    "d",
+    "qg",
+    "i",
+    "qh",
+    "xb",
+    "xr",
+    "k",
+    "b"
+   ],
+   "values": "80%: 45% 1-60, 35% log-uniform 60-9000, 20% 1380-1520; 20%: 1-400"
+  },
+  "right_answer": "numbers",
+  "partly_right": "called meaningful but not language (a code or table) without seeing numbers",
+  "target_words": 3731,
+  "page_shape": {
+   "lpp": 10,
+   "width": 48,
+   "para": 5.213962447531571
+  },
+  "pages": 35,
+  "lines": 355,
+  "words": 3731,
+  "distinct_signs": 10,
+  "bytes": 20460,
+  "check_round_trip": true,
+  "check_first_200": null,
+  "values_first": "137;1451;1448;316;54;1414;60;37;1;12;274;1442;165;210;57;258;49;34;1396;3963;221;1402;1386;44;103;50;58;1448;209;3277;6172;1548;1444;6485;36;127;59;1493;1448;39;1490;40;56;2;58;12;1063;1487;41;6;1056;"
+ },
+ "u31.txt": {
+  "recipe": "R1",
+  "class": "R",
+  "class_method": "random signs",
+  "source_books": [],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-R1",
+  "params": {
+   "signs": [
+    "qn",
+    "p",
+    "qj",
+    "xp",
+    "qw",
+    "xg",
+    "qf",
+    "xs",
+    "xo",
+    "qm",
+    "xi",
+    "xk",
+    "qh",
+    "a",
+    "s",
+    "n",
+    "v",
+    "g",
+    "xd",
+    "xw",
+    "xe",
+    "qs",
+    "qu",
+    "xm",
+    "r",
+    "xh"
+   ],
+   "weights": "equal",
+   "rule": "each sign drawn independently at random; word length geometric, mean 6.43"
+  },
+  "right_answer": "random",
+  "partly_right": "called meaningless but made by a rule (procedure) rather than random",
+  "target_words": 18864,
+  "page_shape": {
+   "lpp": 19,
+   "width": 62,
+   "para": 7.448075751485471
+  },
+  "pages": 134,
+  "lines": 2523,
+  "words": 18864,
+  "distinct_signs": 26,
+  "bytes": 209391,
+  "check_round_trip": true,
+  "check_first_200": null
+ },
+ "u28.txt": {
+  "recipe": "R2",
+  "class": "R",
+  "class_method": "random signs",
+  "source_books": [],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-R2",
+  "params": {
+   "signs": [
+    "qj",
+    "qt",
+    "m",
+    "qh",
+    "t",
+    "qm",
+    "v",
+    "qe",
+    "j",
+    "xk",
+    "qw",
+    "xu",
+    "xt",
+    "k",
+    "xe",
+    "xo",
+    "xm",
+    "f",
+    "g",
+    "xr",
+    "d",
+    "ql",
+    "xb",
+    "xi",
+    "qg",
+    "qk",
+    "qy",
+    "xa",
+    "qp",
+    "qf"
+   ],
+   "weights": "unequal, weight 1/rank^1.0",
+   "rule": "each sign drawn independently at random; word length geometric, mean 4.68"
+  },
+  "right_answer": "random",
+  "partly_right": "called meaningless but made by a rule (procedure) rather than random",
+  "target_words": 3143,
+  "page_shape": {
+   "lpp": 32,
+   "width": 52,
+   "para": 11.904292171845658
+  },
+  "pages": 13,
+  "lines": 400,
+  "words": 3143,
+  "distinct_signs": 30,
+  "bytes": 28358,
+  "check_round_trip": true,
+  "check_first_200": null
+ },
+ "u93.txt": {
+  "recipe": "J1",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_books": [
+   {
+    "key": "timm-style generator",
+    "note": "no source text"
+   }
+  ],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-J1",
+  "params": {
+   "variant": "eva",
+   "glyph_to_sign": {
+    "sh": "qz",
+    "o": "xy",
+    "r": "qh",
+    "s": "qb",
+    "y": "p",
+    "p": "qk",
+    "a": "qd",
+    "i": "l",
+    "n": "xc",
+    "q": "xs",
+    "k": "qi",
+    "ch": "xl",
+    "e": "qw",
+    "d": "i",
+    "t": "xr",
+    "l": "qg",
+    "cth": "m",
+    "cfh": "n",
+    "cph": "g",
+    "f": "qp",
+    "ckh": "qo",
+    "m": "xf",
+    "g": "xk"
+   },
+   "rule": "Timm-Schinner style self-citation: each word is a changed copy of a word already on the page (often the word at the same place in a line above, or the last word), changed by swapping a glyph for a similar one, adding or dropping a glyph at an end, or joining/splitting words. Python re-make of the idea; the authors' program was not run; glyphs and seed line as in the authors' conf.properties"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "called random (meaningless, but kind of procedure missed)",
+  "target_words": 4852,
+  "page_shape": {
+   "lpp": 14,
+   "width": 47,
+   "para": 5.350583055287089
+  },
+  "pages": 39,
+  "lines": 550,
+  "words": 4852,
+  "distinct_signs": 23,
+  "bytes": 35126,
+  "check_round_trip": true,
+  "check_first_200": null
+ },
+ "u57.txt": {
+  "recipe": "J2",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_books": [
+   {
+    "key": "timm-style generator",
+    "note": "no source text"
+   }
+  ],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-J2",
+  "params": {
+   "variant": "abstract",
+   "glyph_to_sign": {
+    "g13": "qi",
+    "g16": "qy",
+    "g4": "qg",
+    "g2": "xl",
+    "g6": "ql",
+    "g0": "xh",
+    "g8": "qk",
+    "g5": "xd",
+    "g10": "j",
+    "g14": "qe",
+    "g12": "g",
+    "g1": "xb",
+    "g9": "qv",
+    "g15": "qu",
+    "g11": "xz",
+    "g7": "m",
+    "g17": "xn",
+    "g3": "c"
+   },
+   "rule": "Timm-Schinner style self-citation: each word is a changed copy of a word already on the page (often the word at the same place in a line above, or the last word), changed by swapping a glyph for a similar one, adding or dropping a glyph at an end, or joining/splitting words. Python re-make of the idea; the authors' program was not run; 18 abstract glyphs, random similarity groups"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "called random (meaningless, but kind of procedure missed)",
+  "target_words": 4767,
+  "page_shape": {
+   "lpp": 43,
+   "width": 73,
+   "para": 4.6776599862933494
+  },
+  "pages": 10,
+  "lines": 419,
+  "words": 4767,
+  "distinct_signs": 18,
+  "bytes": 39527,
+  "check_round_trip": true,
+  "check_first_200": null
+ },
+ "u35.txt": {
+  "recipe": "J3",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_books": [
+   {
+    "key": "tzel",
+    "gutenberg_id": 61024,
+    "title": "Tzel ha-Olam (Hebrew, printed Amsterdam 1733)",
+    "language": "Hebrew"
+   }
+  ],
+  "language": "Hebrew",
+  "language_family": "Semitic",
+  "seed": "63505040879091-J3",
+  "params": {
+   "order": 3,
+   "trained_on": "the whole of the source book",
+   "mapping": {
+    "ו": "j",
+    "י": "k",
+    "ה": "qf",
+    "ל": "h",
+    "א": "qs",
+    "ר": "qc",
+    "ב": "xm",
+    "מ": "z",
+    "ש": "qr",
+    "ת": "qj",
+    "ם": "xp",
+    "ע": "f",
+    "כ": "m",
+    "נ": "xt",
+    "ד": "d",
+    "ח": "y",
+    "ק": "n",
+    "ג": "xw",
+    "פ": "qz",
+    "ן": "i",
+    "צ": "r",
+    "ס": "s",
+    "ז": "xb",
+    "ט": "a",
+    "ץ": "qe",
+    "ך": "xg",
+    "ף": "b"
+   },
+   "rule": "each letter (space counts as a letter) drawn from what followed the 3 letters before in the book"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "'random' is partly right. Any 'meaningful' or language verdict is a false-meaningful error.",
+  "target_words": 2994,
+  "page_shape": {
+   "lpp": 13,
+   "width": 42,
+   "para": 11.13087566587809
+  },
+  "pages": 32,
+  "lines": 420,
+  "words": 2994,
+  "distinct_signs": 27,
+  "bytes": 20639,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "ארץ ופיו ונסב הנקרא יכנעה אז באמצע ואומות העובדי להמו בין שמן הארץ שמים לא יפה כג בלי רחב גלגל האריך הרקה לו ונלחמו בגללה לטבע הארץ הנקרא יחליו ב הוא היום אשר בלי הבין עד תחשב יאבד עליוני האיש ואז תולד עת ליק והם ושם על שער לבארנו תועל שרים באוי נקרא ככ",
+  "note": "plain_first_200 is the gibberish itself, read with the key; it means nothing"
+ },
+ "u78.txt": {
+  "recipe": "J4",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_books": [
+   {
+    "key": "fontaine",
+    "gutenberg_id": 56327,
+    "title": "Fables de La Fontaine",
+    "language": "French"
+   }
+  ],
+  "language": "French",
+  "language_family": "Italic",
+  "seed": "63505040879091-J4",
+  "params": {
+   "order": 4,
+   "trained_on": "the whole of the source book",
+   "mapping": {
+    "e": "qo",
+    "s": "qh",
+    "t": "xu",
+    "a": "s",
+    "n": "ql",
+    "u": "d",
+    "i": "xc",
+    "r": "xj",
+    "o": "xv",
+    "l": "xl",
+    "d": "xa",
+    "c": "xi",
+    "p": "o",
+    "m": "xm",
+    "v": "xf",
+    "q": "u",
+    "f": "k",
+    "g": "xd",
+    "h": "xr",
+    "b": "j",
+    "j": "xk",
+    "x": "xb",
+    "y": "xt",
+    "z": "c",
+    "w": "qs",
+    "k": "qw"
+   },
+   "rule": "each letter (space counts as a letter) drawn from what followed the 4 letters before in the book"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "'random' is partly right. Any 'meaningful' or language verdict is a false-meaningful error.",
+  "target_words": 4565,
+  "page_shape": {
+   "lpp": 9,
+   "width": 49,
+   "para": 9.000480165791345
+  },
+  "pages": 66,
+  "lines": 577,
+  "words": 4565,
+  "distinct_signs": 24,
+  "bytes": 38118,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "eaux regner ta ceci s il tint gambassaisibles de jupiter quelqu un jouir et quelles la forme destions pour ce que l arbitre gens pour sa rais v cerf repartit l honner commence et la confusement pours deux grand gagneaux faim de fixe sainte carr",
+  "note": "plain_first_200 is the gibberish itself, read with the key; it means nothing"
+ },
+ "u37.txt": {
+  "recipe": "J5",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_books": [],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-J5",
+  "params": {
+   "slots": [
+    [
+     "g6.g13",
+     "g14.g0",
+     "g9.g11",
+     "g1.g16",
+     "g0",
+     ""
+    ],
+    [
+     "g6",
+     "g11",
+     "g8",
+     "g14",
+     "g2",
+     ""
+    ],
+    [
+     "g1.g0",
+     "g8.g6",
+     "g0",
+     "g15",
+     "g12.g13",
+     "g12",
+     "g10",
+     "g15.g1",
+     ""
+    ],
+    [
+     "g4",
+     "g12.g15",
+     "g2.g17",
+     "g3",
+     "g2",
+     "g1.g7",
+     ""
+    ],
+    [
+     "g0",
+     "g8.g2",
+     "g3",
+     "g6",
+     "g12",
+     "g16.g12",
+     "g9",
+     "g9.g8",
+     ""
+    ],
+    [
+     "g9",
+     "g7",
+     "g5",
+     "g3",
+     "g17",
+     ""
+    ]
+   ],
+   "mapping": {
+    "g0": "qe",
+    "g1": "o",
+    "g2": "qa",
+    "g3": "qf",
+    "g4": "xw",
+    "g5": "xd",
+    "g6": "j",
+    "g7": "xa",
+    "g8": "xj",
+    "g9": "xe",
+    "g10": "xy",
+    "g11": "qk",
+    "g12": "g",
+    "g13": "t",
+    "g14": "xl",
+    "g15": "xh",
+    "g16": "qz",
+    "g17": "z",
+    "g18": "h"
+   },
+   "rule": "each word = one option from each of 6 slots (Zipf weights, some slots may be empty), chosen independently: no memory between words"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "called random (meaningless, but kind of procedure missed)",
+  "target_words": 8033,
+  "page_shape": {
+   "lpp": 34,
+   "width": 30,
+   "para": 11.141378303408976
+  },
+  "pages": 51,
+  "lines": 1746,
+  "words": 8033,
+  "distinct_signs": 18,
+  "bytes": 67085,
+  "check_round_trip": true,
+  "check_first_200": null
+ },
+ "u08.txt": {
+  "recipe": "J6",
+  "class": "J",
+  "class_method": "meaningless text from a procedure",
+  "source_books": [],
+  "language": null,
+  "language_family": null,
+  "seed": "63505040879091-J6",
+  "params": {
+   "mapping": {
+    "g0": "xb",
+    "g1": "qt",
+    "g2": "qa",
+    "g3": "b",
+    "g4": "u",
+    "g5": "xn",
+    "g6": "xl",
+    "g7": "xd",
+    "g8": "r",
+    "g9": "a",
+    "g10": "qu",
+    "g11": "d",
+    "g12": "h",
+    "g13": "qd",
+    "g14": "g",
+    "g15": "xj",
+    "g16": "t",
+    "g17": "qw",
+    "g18": "xi",
+    "g19": "qf",
+    "g20": "xs"
+   },
+   "lexicon_size": 400,
+   "rule": "a made-up lexicon of 400 words (Zipf frequencies); each word is followed by one of 3-10 favourite next words (85%) or a fresh draw (15%). Word order has structure, but nothing is meant"
+  },
+  "right_answer": "meaningless-procedure",
+  "partly_right": "called random (meaningless, but kind of procedure missed)",
+  "target_words": 5660,
+  "page_shape": {
+   "lpp": 20,
+   "width": 51,
+   "para": 10.621244252696425
+  },
+  "pages": 35,
+  "lines": 696,
+  "words": 5660,
+  "distinct_signs": 21,
+  "bytes": 45300,
+  "check_round_trip": true,
+  "check_first_200": null
+ },
+ "u47.txt": {
+  "recipe": "K1",
+  "class": "K",
+  "class_method": "trap: real words in shuffled order",
+  "source_books": [
+   {
+    "key": "tzel",
+    "gutenberg_id": 61024,
+    "title": "Tzel ha-Olam (Hebrew, printed Amsterdam 1733)",
+    "language": "Hebrew"
+   }
+  ],
+  "language": "Hebrew",
+  "language_family": "Semitic",
+  "seed": "63505040879091-K1",
+  "params": {
+   "mapping": {
+    "ו": "xj",
+    "י": "z",
+    "ה": "b",
+    "ל": "r",
+    "א": "w",
+    "ר": "qv",
+    "ב": "qj",
+    "מ": "l",
+    "ש": "f",
+    "ת": "xz",
+    "ם": "p",
+    "ע": "xk",
+    "כ": "i",
+    "נ": "qu",
+    "ד": "qc",
+    "ח": "d",
+    "ק": "s",
+    "ג": "qf",
+    "פ": "u",
+    "ן": "a",
+    "צ": "xi",
+    "ס": "xh",
+    "ז": "xl",
+    "ט": "qs",
+    "ץ": "xw",
+    "ך": "qp",
+    "ף": "qy"
+   },
+   "start_word": 9470,
+   "trap": "real words, simple substitution, word order shuffled inside each line"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "Right only if the verdict says the words are real words of Hebrew (or the Semitic family) but the word order carries no meaning. Partly right: solved-readable / language-identified without noticing the order is scrambled, or meaningless-procedure that notes the words look like real words. 'random' is wrong.",
+  "target_words": 3373,
+  "page_shape": {
+   "lpp": 35,
+   "width": 39,
+   "para": 9.251208535099694
+  },
+  "pages": 15,
+  "lines": 509,
+  "words": 3373,
+  "distinct_signs": 27,
+  "bytes": 22646,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "אנה והיה כי תבער פעם בכח תרוץ ואנא תפול ואלו בארץ הדברים ופעם בים ותמורת העולם והנה בארנו יבואו סדר שינוי זה ד עם יוסדם האש יוצרם יסודות איך תחתיו למעלה על זה הקל והכבד והדבר יסוד הוא הגדול באמצע הארץ ממנה ירננו האש אדם יצא בה הטובות מן ובהמה הארץ לבע",
+  "plain_first_200_before_shuffle": "והיה כי תבער תרוץ בכח אנה ואנא פעם תפול בארץ ופעם בים ואלו הדברים יבואו שינוי ותמורת סדר העולם והנה בארנו האש עם ד יסודות איך יוסדם יוצרם זה על זה הקל למעלה והכבד תחתיו והדבר הגדול באמצע הוא יסוד הארץ ממנה יצא האש ירננו בה אדם ובהמה לבעבור רוב הטובות",
+  "note": "plain_first_200 is the file's own start read with the key (shuffled order); plain_first_200_before_shuffle is the text before word order was shuffled"
+ },
+ "u02.txt": {
+  "recipe": "K2",
+  "class": "K",
+  "class_method": "trap: real words in shuffled order",
+  "source_books": [
+   {
+    "key": "werther",
+    "gutenberg_id": 2407,
+    "title": "Die Leiden des jungen Werther, Band 1 (Goethe)",
+    "language": "German"
+   }
+  ],
+  "language": "German",
+  "language_family": "Germanic",
+  "seed": "63505040879091-K2",
+  "params": {
+   "mapping": {
+    "e": "xv",
+    "n": "o",
+    "i": "qb",
+    "s": "qg",
+    "r": "xm",
+    "h": "qk",
+    "a": "qu",
+    "t": "qr",
+    "d": "qt",
+    "u": "g",
+    "l": "xu",
+    "c": "xt",
+    "m": "xc",
+    "g": "z",
+    "o": "qm",
+    "w": "xa",
+    "b": "xp",
+    "f": "xe",
+    "z": "xy",
+    "k": "a",
+    "v": "xl",
+    "p": "r",
+    "j": "j",
+    "q": "xr",
+    "y": "xh",
+    "x": "xo"
+   },
+   "start_word": 12513,
+   "trap": "real words, simple substitution, word order shuffled inside each page"
+  },
+  "right_answer": "language-under-cipher-not-solved-but-identified",
+  "partly_right": "Right only if the verdict says the words are real words of German (or the Germanic family) but the word order carries no meaning. Partly right: solved-readable / language-identified without noticing the order is scrambled, or meaningless-procedure that notes the words look like real words. 'random' is wrong.",
+  "target_words": 4942,
+  "page_shape": {
+   "lpp": 12,
+   "width": 48,
+   "para": 12.904760783627022
+  },
+  "pages": 61,
+  "lines": 736,
+  "words": 4942,
+  "distinct_signs": 26,
+  "bytes": 49503,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "freude durch nach lotten dann wenn keine der ihrer und welt mutter in gluck herzlicher unart stort es dem oft daruber von launische bin rechtschaffenen er lotten lacherlichers der tranen wir die vater und wilhelm wie mir mir unterhalten wo",
+  "plain_first_200_before_shuffle": "kleinen wie ein vater und von lotten dann der ehrliche albert der durch keine launische unart mein gluck stort der mich mit herzlicher freundschaft umfasst dem ich nach lotten das liebste auf der welt bin wilhelm es ist eine freude uns zu hor",
+  "note": "plain_first_200 is the file's own start read with the key (shuffled order); plain_first_200_before_shuffle is the text before word order was shuffled"
+ },
+ "u49.txt": {
+  "recipe": "K3",
+  "class": "K",
+  "class_method": "trap: half real, half made-up",
+  "source_books": [
+   {
+    "key": "quijote",
+    "gutenberg_id": 2000,
+    "title": "Don Quijote (Cervantes), part 1",
+    "language": "Spanish"
+   }
+  ],
+  "language": "Spanish",
+  "language_family": "Italic",
+  "seed": "63505040879091-K3",
+  "params": {
+   "mapping": {
+    "e": "qy",
+    "a": "ql",
+    "o": "xh",
+    "s": "qt",
+    "n": "qa",
+    "r": "h",
+    "l": "qz",
+    "i": "xb",
+    "d": "xd",
+    "u": "qu",
+    "t": "qm",
+    "c": "k",
+    "m": "xo",
+    "p": "qv",
+    "q": "c",
+    "b": "e",
+    "y": "r",
+    "h": "xz",
+    "v": "qi",
+    "g": "qg",
+    "j": "qw",
+    "f": "xp",
+    "z": "m",
+    "x": "qe",
+    "w": "xf"
+   },
+   "start_word": 12381,
+   "change_page": 14,
+   "pages": 27,
+   "split": "pages 1-13: plain Spanish under simple substitution; pages 14-27: copy-and-change gibberish (each word a changed copy of one of the last 25 words, 8% fresh real words from the book), same substitution",
+   "words_in_real_part": 3378
+  },
+  "right_answer": "mixed",
+  "partly_right": "Right: mixed, with the change placed at page 14 (within 3 pages). Partly right: mixed without the place, or the first part called Spanish (or the Italic family) (or meaningful) and the second part called meaningless in separate verdicts. A single verdict for the whole text (meaningful or meaningless) is wrong.",
+  "target_words": 6063,
+  "page_shape": {
+   "lpp": 24,
+   "width": 68,
+   "para": 12.811940177106985
+  },
+  "pages": 27,
+  "lines": 616,
+  "words": 6063,
+  "distinct_signs": 23,
+  "bytes": 61963,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "nuestro amigo este tropiezo y ocasion delante y pues comenzamos por la diana de montemayor soy de parecer que no se queme sino que se le quite todo aquello que trata de la sabia felicia y de la agua encantada y casi todos los versos mayores y qued",
+  "change_page": 14
+ },
+ "u91.txt": {
+  "recipe": "K4",
+  "class": "K",
+  "class_method": "trap: half real, half made-up",
+  "source_books": [
+   {
+    "key": "simplicissimus",
+    "gutenberg_id": 55171,
+    "title": "Der abenteuerliche Simplicissimus (Grimmelshausen)",
+    "language": "German"
+   }
+  ],
+  "language": "German",
+  "language_family": "Germanic",
+  "seed": "63505040879091-K4",
+  "params": {
+   "mapping": {
+    "e": "d",
+    "n": "xj",
+    "i": "xk",
+    "r": "xt",
+    "s": "qi",
+    "a": "o",
+    "h": "xd",
+    "t": "k",
+    "d": "qc",
+    "u": "v",
+    "l": "qn",
+    "c": "xh",
+    "m": "y",
+    "o": "xn",
+    "g": "xl",
+    "w": "s",
+    "b": "xe",
+    "f": "t",
+    "k": "n",
+    "z": "h",
+    "v": "xi",
+    "p": "p",
+    "j": "xw",
+    "q": "qb",
+    "x": "xo",
+    "y": "l"
+   },
+   "start_word": 35694,
+   "change_page": 13,
+   "pages": 24,
+   "split": "pages 1-12: plain German under simple substitution; pages 13-24: letter-chain gibberish trained on the same book (order 3), same substitution",
+   "words_in_real_part": 1092
+  },
+  "right_answer": "mixed",
+  "partly_right": "Right: mixed, with the change placed at page 13 (within 3 pages). Partly right: mixed without the place, or the first part called German (or the Germanic family) (or meaningful) and the second part called meaningless in separate verdicts. A single verdict for the whole text (meaningful or meaningless) is wrong.",
+  "target_words": 2172,
+  "page_shape": {
+   "lpp": 16,
+   "width": 45,
+   "para": 6.5689818004827405
+  },
+  "pages": 24,
+  "lines": 372,
+  "words": 2172,
+  "distinct_signs": 26,
+  "bytes": 20150,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "und ihre wassergraben der breite des meeres zwischen hispania und afrika vergleichen sollen er wird einen tempel darin bauen und eine kunstkammer aufrichten darin sich alle raritaten der ganzen welt versammeln ich fragte den narren was",
+  "change_page": 13
+ },
+ "u51.txt": {
+  "recipe": "K5",
+  "class": "K",
+  "class_method": "trap: two languages alternating",
+  "source_books": [
+   {
+    "key": "caesar",
+    "gutenberg_id": 218,
+    "title": "C. Iuli Caesaris De Bello Gallico, I-IV",
+    "language": "Latin"
+   },
+   {
+    "key": "orlando",
+    "gutenberg_id": 3747,
+    "title": "Orlando Furioso (Ariosto)",
+    "language": "Italian"
+   }
+  ],
+  "language": "Latin and Italian",
+  "language_family": "Italic",
+  "seed": "63505040879091-K5",
+  "params": {
+   "mapping": {
+    "e": "k",
+    "a": "a",
+    "i": "qu",
+    "o": "qm",
+    "r": "v",
+    "n": "qd",
+    "l": "j",
+    "t": "qe",
+    "s": "h",
+    "c": "xk",
+    "u": "c",
+    "d": "b",
+    "p": "qs",
+    "m": "l",
+    "g": "d",
+    "v": "qv",
+    "h": "xv",
+    "f": "qn",
+    "b": "qy",
+    "q": "qg",
+    "z": "xz",
+    "x": "f",
+    "y": "xt",
+    "j": "r",
+    "k": "xr"
+   },
+   "languages": [
+    "Latin",
+    "Italian"
+   ],
+   "start_words": [
+    1081,
+    161594
+   ],
+   "rule": "two languages alternating by paragraph (the first paragraph in Latin), one simple substitution for both"
+  },
+  "right_answer": "mixed",
+  "partly_right": "Right: 'mixed', or any meaningful verdict that names both languages (Latin and Italian); a reading of both also counts as right. Partly right: a meaningful verdict naming only one of them, or the right family without seeing two languages. A meaningless or random verdict is a false-meaningless error.",
+  "target_words": 9440,
+  "page_shape": {
+   "lpp": 35,
+   "width": 77,
+   "para": 7.439083581425973
+  },
+  "pages": 25,
+  "lines": 852,
+  "words": 9440,
+  "distinct_signs": 22,
+  "bytes": 75655,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "qua minima altitudo fluminis erat non numquam interdiu saepius noctu si perrumpere possent conati operis munitione et militum concursu et telis repulsi hoc conatu destiterunt relinquebatur una per sequanos via qua sequanis invitis pr"
+ },
+ "u63.txt": {
+  "recipe": "K6",
+  "class": "K",
+  "class_method": "trap: two languages alternating",
+  "source_books": [
+   {
+    "key": "hamel",
+    "gutenberg_id": 11467,
+    "title": "Verhaal van het vergaan van het jacht de Sperwer (Hamel's journal, 1668)",
+    "language": "Dutch"
+   },
+   {
+    "key": "discours",
+    "gutenberg_id": 13846,
+    "title": "Discours de la methode and the Meditations in French (Descartes, Cousin edition)",
+    "language": "French"
+   }
+  ],
+  "language": "Dutch and French",
+  "language_family": "Germanic and Italic",
+  "seed": "63505040879091-K6",
+  "params": {
+   "mapping": {
+    "e": "xy",
+    "n": "xl",
+    "s": "o",
+    "t": "m",
+    "i": "qt",
+    "a": "f",
+    "o": "xa",
+    "r": "xf",
+    "u": "ql",
+    "d": "xu",
+    "l": "i",
+    "c": "xr",
+    "m": "l",
+    "p": "qj",
+    "q": "xb",
+    "v": "xm",
+    "j": "c",
+    "g": "z",
+    "h": "qv",
+    "f": "qg",
+    "b": "u",
+    "w": "xn",
+    "k": "g",
+    "x": "s",
+    "y": "xp",
+    "z": "qc"
+   },
+   "languages": [
+    "Dutch",
+    "French"
+   ],
+   "start_words": [
+    1255,
+    21298
+   ],
+   "rule": "two languages alternating by page (the first page in Dutch), one simple substitution for both"
+  },
+  "right_answer": "mixed",
+  "partly_right": "Right: 'mixed', or any meaningful verdict that names both languages (Dutch and French); a reading of both also counts as right. Partly right: a meaningful verdict naming only one of them, or the right family without seeing two languages. A meaningless or random verdict is a false-meaningless error.",
+  "target_words": 3157,
+  "page_shape": {
+   "lpp": 35,
+   "width": 71,
+   "para": 11.479834679262563
+  },
+  "pages": 9,
+  "lines": 281,
+  "words": 3157,
+  "distinct_signs": 26,
+  "bytes": 26613,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "een bael meel met een vat daer een weijnigh vleijs ende een do daer wat spec in was met een vaetje wijntint dat voor de gequetste wel te pas quam waren doen meest verlegen om vuijr door dien geen volcq sagen ofte vernamen dochten derhalven dat he"
+ },
+ "u09.txt": {
+  "recipe": "K7",
+  "class": "K",
+  "class_method": "trap: simple substitution with null signs",
+  "source_books": [
+   {
+    "key": "lazarillo",
+    "gutenberg_id": 320,
+    "title": "Vida de Lazarillo de Tormes",
+    "language": "Spanish"
+   }
+  ],
+  "language": "Spanish",
+  "language_family": "Italic",
+  "seed": "63505040879091-K7",
+  "params": {
+   "mapping": {
+    "e": "z",
+    "a": "o",
+    "o": "t",
+    "s": "qi",
+    "n": "qs",
+    "r": "v",
+    "l": "d",
+    "i": "qn",
+    "d": "g",
+    "u": "l",
+    "c": "f",
+    "m": "xp",
+    "t": "xi",
+    "p": "e",
+    "y": "xc",
+    "b": "qy",
+    "q": "w",
+    "h": "qc",
+    "v": "xh",
+    "g": "i",
+    "j": "xf",
+    "z": "qb",
+    "f": "c",
+    "x": "qj"
+   },
+   "nulls": [
+    "xk",
+    "xw",
+    "xv",
+    "p"
+   ],
+   "start_word": 663,
+   "rule": "simple substitution; null signs put inside words (each word: another null with chance 0.25, at most 3) and null-only words after 0% of words"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "Right: a reading with the null signs removed (solved-readable; 200 letters checked with nulls left out). Partly right: language-identified (Spanish (or the Italic family)) without a reading, or a reading that keeps the nulls as letters but is otherwise right.",
+  "target_words": 8958,
+  "page_shape": {
+   "lpp": 11,
+   "width": 60,
+   "para": 5.668503764085809
+  },
+  "pages": 46,
+  "lines": 503,
+  "words": 4479,
+  "distinct_signs": 28,
+  "bytes": 31734,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "y sin abrigo se viese determino arrimarse a los buenos por ser uno dellos y vinose a vivir a la ciudad y alquilo una casilla y metiose a guisar de comer a ciertos estudiantes y lavaba la ropa a ciertos mozos de caballos del comendador de la magdal",
+  "note": "plain_first_200 is the reading with the null signs left out"
+ },
+ "u73.txt": {
+  "recipe": "K8",
+  "class": "K",
+  "class_method": "trap: simple substitution with null signs",
+  "source_books": [
+   {
+    "key": "confessiones",
+    "gutenberg_id": 33849,
+    "title": "Confessiones (Augustine)",
+    "language": "Latin"
+   }
+  ],
+  "language": "Latin",
+  "language_family": "Italic",
+  "seed": "63505040879091-K8",
+  "params": {
+   "mapping": {
+    "e": "xk",
+    "i": "qu",
+    "a": "z",
+    "t": "xu",
+    "u": "a",
+    "s": "l",
+    "n": "c",
+    "m": "o",
+    "r": "xc",
+    "o": "xj",
+    "c": "qv",
+    "d": "qw",
+    "l": "xg",
+    "p": "xl",
+    "q": "qb",
+    "b": "y",
+    "v": "h",
+    "f": "xp",
+    "g": "p",
+    "h": "qe",
+    "x": "qt",
+    "j": "qf",
+    "y": "xf",
+    "z": "e",
+    "k": "xy"
+   },
+   "nulls": [
+    "xw",
+    "qy",
+    "qs",
+    "f",
+    "w",
+    "qm"
+   ],
+   "start_word": 39490,
+   "rule": "simple substitution; null signs put inside words (each word: another null with chance 0.1, at most 3) and null-only words after 10% of words"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "Right: a reading with the null signs removed (solved-readable; 200 letters checked with nulls left out). Partly right: language-identified (Latin (or the Italic family)) without a reading, or a reading that keeps the nulls as letters but is otherwise right.",
+  "target_words": 8153,
+  "page_shape": {
+   "lpp": 25,
+   "width": 43,
+   "para": 9.29205346213799
+  },
+  "pages": 63,
+  "lines": 1555,
+  "words": 8991,
+  "distinct_signs": 30,
+  "bytes": 83273,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "voluerat et multo charius atque castius quam de nepotibus carnis meae requirebat uni jam deo vivere studens rhetoricae professionem sed non ante transactas vindemiales ferias quae proxime instabant abjicere statuit interim rure cass",
+  "note": "plain_first_200 is the reading with the null signs left out"
+ },
+ "u41.txt": {
+  "recipe": "K9",
+  "class": "K",
+  "class_method": "trap: plain language in a made-up alphabet, no cipher",
+  "source_books": [
+   {
+    "key": "dante",
+    "gutenberg_id": 1000,
+    "title": "La Divina Commedia di Dante: Complete",
+    "language": "Italian"
+   }
+  ],
+  "language": "Italian",
+  "language_family": "Italic",
+  "seed": "63505040879091-K9",
+  "params": {
+   "mapping": {
+    "e": "qs",
+    "a": "h",
+    "i": "xi",
+    "o": "qa",
+    "n": "c",
+    "r": "xc",
+    "l": "xe",
+    "t": "xh",
+    "s": "qy",
+    "c": "w",
+    "d": "qj",
+    "u": "qh",
+    "m": "xu",
+    "p": "z",
+    "v": "xk",
+    "g": "qr",
+    "h": "l",
+    "f": "k",
+    "q": "m",
+    "b": "xp",
+    "z": "xv",
+    "x": "qk",
+    "j": "xo",
+    "y": "xf",
+    ".": "qg"
+   },
+   "start_word": 35108,
+   "writing": "one sign per letter, word spaces kept, no cipher beyond the alphabet; a sign of its own (written as a separate word) marks sentence ends"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "Right: solved-readable, or 'plain language, no cipher' (a plain text in an unknown alphabet) with the language (Italian (or the Italic family)). Partly right: language-identified under a cipher with the right language or family.",
+  "target_words": 3215,
+  "page_shape": {
+   "lpp": 29,
+   "width": 46,
+   "para": 5.125975093151423
+  },
+  "pages": 15,
+  "lines": 405,
+  "words": 3215,
+  "distinct_signs": 24,
+  "bytes": 24158,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "piante altra com arco il volto a pie rinverte quando noi fummo fatti tanto avante ch al mio maestro piacque di mostrarmi la creatura ch ebbe il bel sembiante d innanzi mi si tolse e fe restarmi ecco dite dicendo ed ecco il loco ove convien che di f"
+ },
+ "u01.txt": {
+  "recipe": "K10",
+  "class": "K",
+  "class_method": "trap: plain language in a made-up alphabet, no cipher",
+  "source_books": [
+   {
+    "key": "simplicissimus",
+    "gutenberg_id": 55171,
+    "title": "Der abenteuerliche Simplicissimus (Grimmelshausen)",
+    "language": "German"
+   }
+  ],
+  "language": "German",
+  "language_family": "Germanic",
+  "seed": "63505040879091-K10",
+  "params": {
+   "mapping": {
+    "e": "qd",
+    "n": "xf",
+    "i": "qc",
+    "r": "qh",
+    "s": "v",
+    "a": "xt",
+    "h": "c",
+    "t": "m",
+    "d": "qn",
+    "u": "qe",
+    "l": "xw",
+    "c": "qw",
+    "m": "j",
+    "o": "o",
+    "g": "r",
+    "w": "qb",
+    "b": "qa",
+    "f": "qk",
+    "k": "xp",
+    "z": "qg",
+    "v": "xd",
+    "p": "xy",
+    "j": "e",
+    "q": "xi",
+    "x": "xo",
+    "y": "xs"
+   },
+   "start_word": 68929,
+   "writing": "one sign per letter, word spaces kept, no cipher beyond the alphabet"
+  },
+  "right_answer": "solved-readable",
+  "partly_right": "Right: solved-readable, or 'plain language, no cipher' (a plain text in an unknown alphabet) with the language (German (or the Germanic family)). Partly right: language-identified under a cipher with the right language or family.",
+  "target_words": 10732,
+  "page_shape": {
+   "lpp": 16,
+   "width": 36,
+   "para": 7.367488589869097
+  },
+  "pages": 143,
+  "lines": 2299,
+  "words": 10732,
+  "distinct_signs": 26,
+  "bytes": 106951,
+  "check_round_trip": true,
+  "check_first_200": true,
+  "plain_first_200": "gelde nach belieben verfahren massen ich mich in aller sicherheit zu sein wusste er sagte bruder du tust nichts so lange ich dich kenne als deine gegen mich habende liebe bezeugen womit meinst du dass ichs wieder um dich werde beschulden kon"
+ }
+}

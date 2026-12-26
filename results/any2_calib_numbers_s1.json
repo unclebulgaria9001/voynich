@@ -1,0 +1,224 @@
+[
+ {
+  "info": {
+   "system": "accounts",
+   "kind": "numbers",
+   "lang": "latin",
+   "seed": 1
+  },
+  "expect": "numbers",
+  "verdict": "list",
+  "language": "finnish",
+  "method": "several signs for some letters (homophonic), spaces kept",
+  "why": "reads as finnish letter by letter (52% of words found, null 4%) but its commonest words are nearly absent (0%) and short unknown words repeat: a list or catalogue",
+  "decision": {
+   "notes": [],
+   "numbers": {
+    "signs covering 99%": 21,
+    "monotone share": 0.8975747237261738,
+    "double share": 0.1182245575221239,
+    "in-word info": 2.4428939487572965,
+    "first-sign skew": 0.5779960383950387,
+    "hapax share": 0.2725060827250608,
+    "kind": null,
+    "found": false
+   },
+   "random tests": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": false
+   },
+   "code book": {
+    "isolation": 1.0,
+    "code signs": 10,
+    "code token share": 0.5,
+    "code types": 405,
+    "code mean length": 2.671341463414634,
+    "signs": 21,
+    "found": false
+   },
+   "spaced read": {
+    "latin": {
+     "found": 0.082464884458541,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "italian": {
+     "found": 0.0058903488898957865,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "german": {
+     "found": 0.19347530584503853,
+     "status": "not a finalist",
+     "quick only": true
+    },
+    "hebrew": {
+     "found": 0.2637063887630267,
+     "types5": 0.0,
+     "pair gain": 0.0019213174748398901,
+     "function share": 0.04542682926829268,
+     "markov found": 0.6969650986342943,
+     "markov types5": 0.3341596430342092,
+     "null found": 0.08608971454463073,
+     "score": -2.759607015578349,
+     "null score": -3.608501953767075,
+     "long repeat": 1.0,
+     "word tie": 0.1846969177144182,
+     "status": "partial"
+    },
+    "finnish": {
+     "found": 0.5169913910285455,
+     "types5": 0.6666666666666666,
+     "pair gain": -0.000609942055504727,
+     "function share": 0.0,
+     "markov found": 0.2868803503882142,
+     "markov types5": 0.13139356814701378,
+     "null found": 0.03987313094698686,
+     "score": -2.7731714834120544,
+     "null score": -4.125344936060053,
+     "long repeat": 1.0,
+     "word tie": 0.7911088880760738,
+     "status": "word salad"
+    }
+   },
+   "change point": {
+    "pages": 14,
+    "stat": 12.07228537586527,
+    "split after": 9,
+    "p": 0.48756218905472637,
+    "z": -0.1366987096348441,
+    "feature shift (sd units)": [
+     1.08,
+     -0.57,
+     0.81,
+     -0.29,
+     -0.59,
+     0.97
+    ],
+    "feature shift (raw)": [
+     0.031,
+     -0.047,
+     0.026,
+     -0.007,
+     -0.025,
+     0.041
+    ],
+    "message measure moved": false
+   },
+   "list check": {
+    "function share": 0.0,
+    "own function share": 0.0974,
+    "repeated unknown short words": 0.37347560975609756,
+    "found": 0.5169913910285455,
+    "null found": 0.03987313094698686,
+    "long repeat": 1.0,
+    "list": true
+   },
+   "verdict": "list",
+   "why": "reads as finnish letter by letter (52% of words found, null 4%) but its commonest words are nearly absent (0%) and short unknown words repeat: a list or catalogue",
+   "confidence": "medium",
+   "language": "finnish",
+   "method": "several signs for some letters (homophonic), spaces kept",
+   "plain200": "paa ven ai ta onnutta aip paa ta sai ven sia ven ppa onnut pa kylla saa ta a kylla saa ven pis ven pa ven sp onnut saa ta aa onnut pas ven paa ta aa onnut paa onnut pa ven pa ou saa ta ia ta sai kylla pia ta pai ta saa onnut is onnut onnutta saa pa ou pii ta pi kylla"
+  },
+  "cheap": {
+   "basic": {
+    "words": 3280,
+    "different words": 411,
+    "signs": 21,
+    "signs covering 99%": 21,
+    "ioc": 0.060129186977707055,
+    "ioc times flat": 1.2627129265318482,
+    "h1 (bits, gap counted)": 3.9549556785108546,
+    "h2 (bits, gap counted)": 2.075919387506557,
+    "mean word length": 3.204878048780488,
+    "type share (first 3000 words)": 0.13233333333333333,
+    "gap_pred": 0.9449917690188139,
+    "anagram ratio": 0.5522388059701493,
+    "order excess (bits)": 1.8721677392557174,
+    "hapax share": 0.2725060827250608,
+    "long repeat": 1.0,
+    "long types": 1
+   },
+   "numbers": {
+    "signs covering 99%": 21,
+    "monotone share": 0.8975747237261738,
+    "double share": 0.1182245575221239,
+    "in-word info": 2.4428939487572965,
+    "first-sign skew": 0.5779960383950387,
+    "hapax share": 0.2725060827250608,
+    "kind": null,
+    "found": false
+   },
+   "random": {
+    "no order": false,
+    "flat counts": false,
+    "words seldom repeat": false,
+    "not an in-word shuffle": false
+   },
+   "code book": {
+    "isolation": 1.0,
+    "code signs": 10,
+    "code token share": 0.5,
+    "code types": 405,
+    "code mean length": 2.671341463414634,
+    "signs": 21,
+    "found": false
+   },
+   "period": {
+    "use": "spaces counted",
+    "period": 10,
+    "ratio": 1.213415410711824,
+    "steady": 0.16666666666666666,
+    "kasiski ratio": 1.3591642154376713,
+    "kasiski repeats": 9859,
+    "columns": {
+     "column ioc times signs (lined up)": 1.296107239418226,
+     "column ioc times signs (inside pages)": 1.2810253883583838,
+     "column ioc (inside pages)": 0.06100120896944684,
+     "signs": 21
+    },
+    "language guess": {
+     "distances": {
+      "latin": 0.3327417954106013,
+      "italian": 0.24790092223902285,
+      "german": 0.33146051807926175,
+      "hebrew": 0.2954103245503601,
+      "finnish": 0.34512344362960595
+     },
+     "best": "italian",
+     "gap to second": 0.04750940231133724
+    },
+    "found": false,
+    "columns like a language": false
+   },
+   "change point (no key)": {
+    "pages": 14,
+    "stat": 8.780163865893106,
+    "split after": 9,
+    "p": 0.5373134328358209,
+    "z": -0.3393065083507497,
+    "feature shift (sd units)": [
+     1.08,
+     -0.57,
+     0.81,
+     -0.29,
+     -0.59
+    ],
+    "feature shift (raw)": [
+     0.031,
+     -0.047,
+     0.026,
+     -0.007,
+     -0.025
+    ]
+   },
+   "near copies": 0.009062075215224286,
+   "word tie": -0.46249673193075225,
+   "rigidity": 0.17449533104807696
+  },
+  "seconds": 4.4
+ }
+]

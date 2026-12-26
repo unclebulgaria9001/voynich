@@ -1,0 +1,28 @@
+{
+ "latin": {
+  "words": 93587,
+  "source": "data/compare/latin_1484_travel.train.txt minus its first 15000 words (benchmark source book)",
+  "leak-free": false
+ },
+ "italian": {
+  "words": 18973,
+  "source": "data/compare/italian_1350s_chronicle.train.txt minus its first 15000 words (benchmark source book)",
+  "leak-free": false
+ },
+ "german": {
+  "words": 12864,
+  "source": "data/copiale/raw/copiale-deciphered.txt (whole; not a benchmark source)",
+  "leak-free": true
+ },
+ "hebrew": {
+  "words": 27478,
+  "source": "data/compare/hebrew_1204_philosophy.train.txt minus its first 15000 words (benchmark source book)",
+  "leak-free": false
+ },
+ "finnish": {
+  "words": 15287,
+  "source": "data/compare/finnish_1849_verse.train.txt minus its first 15000 words (benchmark source book)",
+  "leak-free": false
+ },
+ "_note": "Built by src/any2_shelf.py. Only German comes from a book that is not a benchmark source. No catalogue model: the only catalogue in data/ is a benchmark source."
+}

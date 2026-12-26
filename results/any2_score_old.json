@@ -1,0 +1,346 @@
+{
+ "total points": 41,
+ "of": 48,
+ "counts": {
+  "right": 21,
+  "partly": 1,
+  "wrong": 1,
+  "cannot": 1
+ },
+ "false meaningless": [
+  "t23.txt"
+ ],
+ "false meaningful": [],
+ "by kind": {
+  "transposition then simple substitution": {
+   "right": 2
+  },
+  "list (Linnaeus 1753 plant catalogue), simple substitution": {
+   "right": 2
+  },
+  "trap K1": {
+   "right": 1
+  },
+  "simple substitution, word spaces kept": {
+   "right": 2
+  },
+  "repeating-key (Vigenere) cipher then re-lettering": {
+   "right": 2
+  },
+  "meaningless text from a procedure": {
+   "right": 3,
+   "cannot": 1
+  },
+  "simple substitution, word spaces removed and re-cut at random": {
+   "partly": 1,
+   "right": 1
+  },
+  "trap K2": {
+   "right": 1
+  },
+  "nomenclator: 60 commonest words -> two-sign code words, rest substituted, null signs added": {
+   "right": 2
+  },
+  "verbose cipher: each letter -> one of two groups of 1-3 signs, spaces inside and between letters": {
+   "right": 2
+  },
+  "homophonic substitution": {
+   "right": 2
+  },
+  "numbers in a made-up numeral system": {
+   "right": 1,
+   "wrong": 1
+  }
+ },
+ "rows": [
+  {
+   "file": "t01.txt",
+   "kind": "transposition then simple substitution",
+   "language": "Italian",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "solved-readable",
+   "named": "italian",
+   "method": "letters shuffled inside words, then signs for letters",
+   "mark": "right",
+   "points": 2,
+   "note": "reading compared on 166 letters, 35 wrong; reading does not match, marked as language-under-cipher in the language named"
+  },
+  {
+   "file": "t02.txt",
+   "kind": "list (Linnaeus 1753 plant catalogue), simple substitution",
+   "language": "Latin",
+   "right answer": "list",
+   "verdict": "list",
+   "named": "latin",
+   "method": "simple substitution, spaces kept",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t03.txt",
+   "kind": "trap",
+   "language": "Finnish",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "finnish",
+   "method": "language under cipher, identified; real words, word order looks shuffled",
+   "mark": "right",
+   "points": 2,
+   "note": "; says real words, order carries no meaning"
+  },
+  {
+   "file": "t04.txt",
+   "kind": "simple substitution, word spaces kept",
+   "language": "Hebrew",
+   "right answer": "solved-readable",
+   "verdict": "solved-readable",
+   "named": "hebrew",
+   "method": "simple substitution, spaces kept",
+   "mark": "right",
+   "points": 2,
+   "note": "reading compared on 164 letters, 0 wrong"
+  },
+  {
+   "file": "t05.txt",
+   "kind": "repeating-key (Vigenere) cipher then re-lettering",
+   "language": "Finnish",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "finnish",
+   "method": "repeating key (Vigenere type), period 7",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t06.txt",
+   "kind": "meaningless text from a procedure",
+   "language": "German",
+   "right answer": "meaningless-procedure",
+   "verdict": "meaningless-procedure",
+   "named": "german",
+   "method": "letter-by-letter gibberish (letter chain) trained on a language",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t07.txt",
+   "kind": "transposition then simple substitution",
+   "language": "Latin",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "latin",
+   "method": "transposition (letters moved, not changed)",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t08.txt",
+   "kind": "list (Linnaeus 1753 plant catalogue), simple substitution",
+   "language": "Latin",
+   "right answer": "list",
+   "verdict": "list",
+   "named": "latin",
+   "method": "simple substitution, spaces kept",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t09.txt",
+   "kind": "simple substitution, word spaces kept",
+   "language": "Latin",
+   "right answer": "solved-readable",
+   "verdict": "solved-readable",
+   "named": "latin",
+   "method": "simple substitution, spaces kept",
+   "mark": "right",
+   "points": 2,
+   "note": "reading compared on 173 letters, 0 wrong"
+  },
+  {
+   "file": "t10.txt",
+   "kind": "simple substitution, word spaces removed and re-cut at random",
+   "language": "German",
+   "right answer": "solved-readable",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "german",
+   "method": "spaces removed and put back at random (not read)",
+   "mark": "partly",
+   "points": 1,
+   "note": "; key: language named, cipher, not read = partly"
+  },
+  {
+   "file": "t11.txt",
+   "kind": "trap",
+   "language": "Hebrew",
+   "right answer": "mixed",
+   "verdict": "mixed",
+   "named": null,
+   "method": null,
+   "mark": "right",
+   "points": 2,
+   "note": "; change placed at page 31"
+  },
+  {
+   "file": "t12.txt",
+   "kind": "repeating-key (Vigenere) cipher then re-lettering",
+   "language": "Hebrew",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "hebrew",
+   "method": "repeating key (Vigenere type), period 11",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t13.txt",
+   "kind": "nomenclator: 60 commonest words -> two-sign code words, rest substituted, null signs added",
+   "language": "Latin",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "latin",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t14.txt",
+   "kind": "simple substitution, word spaces removed and re-cut at random",
+   "language": "Finnish",
+   "right answer": "solved-readable",
+   "verdict": "solved-readable",
+   "named": "finnish",
+   "method": "spaces removed and put back at random, then signs for letters",
+   "mark": "right",
+   "points": 2,
+   "note": "reading compared on 175 letters, 0 wrong"
+  },
+  {
+   "file": "t15.txt",
+   "kind": "meaningless text from a procedure",
+   "language": null,
+   "right answer": "random",
+   "verdict": "random",
+   "named": null,
+   "method": null,
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t16.txt",
+   "kind": "verbose cipher: each letter -> one of two groups of 1-3 signs, spaces inside and between letters",
+   "language": "Italian",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "italian",
+   "method": "verbose: each letter as one of several groups of signs; spaces not word breaks",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t17.txt",
+   "kind": "homophonic substitution",
+   "language": "German",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "solved-readable",
+   "named": "german",
+   "method": "several signs for some letters (homophonic), spaces kept",
+   "mark": "right",
+   "points": 2,
+   "note": "reading compared on 160 letters, 10 wrong; reading does not match, marked as language-under-cipher in the language named"
+  },
+  {
+   "file": "t18.txt",
+   "kind": "homophonic substitution",
+   "language": "Italian",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "solved-readable",
+   "named": "italian",
+   "method": "several signs for some letters (homophonic), spaces kept",
+   "mark": "right",
+   "points": 2,
+   "note": "reading compared on 166 letters, 1 wrong"
+  },
+  {
+   "file": "t19.txt",
+   "kind": "nomenclator: 60 commonest words -> two-sign code words, rest substituted, null signs added",
+   "language": "German",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "german",
+   "method": "nomenclator: code signs for common words, letters for the rest",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t20.txt",
+   "kind": "numbers in a made-up numeral system",
+   "language": null,
+   "right answer": "numbers",
+   "verdict": "numbers",
+   "named": null,
+   "method": "adding (signs in a fixed order)",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t21.txt",
+   "kind": "meaningless text from a procedure",
+   "language": null,
+   "right answer": "meaningless-procedure",
+   "verdict": "meaningless-procedure",
+   "named": null,
+   "method": "copy-and-change (each word a changed copy of a recent word)",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t22.txt",
+   "kind": "verbose cipher: each letter -> one of two groups of 1-3 signs, spaces inside and between letters",
+   "language": "Latin",
+   "right answer": "language-under-cipher-not-solved-but-identified",
+   "verdict": "language-under-cipher-not-solved-but-identified",
+   "named": "latin",
+   "method": "verbose: each letter as one of several groups of signs; spaces not word breaks",
+   "mark": "right",
+   "points": 2,
+   "note": ""
+  },
+  {
+   "file": "t23.txt",
+   "kind": "numbers in a made-up numeral system",
+   "language": null,
+   "right answer": "numbers",
+   "verdict": "meaningless-procedure",
+   "named": "german",
+   "method": "letter-by-letter gibberish (letter chain) trained on a language",
+   "mark": "wrong",
+   "points": -2,
+   "note": ""
+  },
+  {
+   "file": "t24.txt",
+   "kind": "meaningless text from a procedure",
+   "language": null,
+   "right answer": "meaningless-procedure",
+   "verdict": "cannot-tell",
+   "named": null,
+   "method": null,
+   "mark": "cannot",
+   "points": 0,
+   "note": ""
+  }
+ ],
+ "note": "Training score on the OLD benchmark (answers public). Not a test."
+}

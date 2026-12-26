@@ -245,3 +245,33 @@ The project page states no terms of use, so the transcription and the German tex
 exact download links, sizes, checksums and the steps to fetch them yourself are in
 [data/copiale/README.md](data/copiale/README.md). The public result files had their decoded text samples taken out
 for the same reason.
+
+## The second known-answer test set (26 December 2026)
+
+Used in [BENCHMARK2.md](BENCHMARK2.md), [BENCH2-RUN.md](BENCH2-RUN.md) and [BENCH2-SCORE.md](BENCH2-SCORE.md).
+
+| What | Source |
+|---|---|
+| C. Iuli Caesaris De Bello Gallico, I-IV (Latin) | Project Gutenberg, https://www.gutenberg.org/ebooks/218 , public domain in the USA |
+| Apicii librorum X qui dicuntur De re coquinaria quae extant (Latin) | Project Gutenberg, https://www.gutenberg.org/ebooks/16439 , public domain in the USA |
+| Confessiones (Augustine) (Latin) | Project Gutenberg, https://www.gutenberg.org/ebooks/33849 , public domain in the USA |
+| Meditationes de prima philosophia (Descartes) (Latin) | Project Gutenberg, https://www.gutenberg.org/ebooks/23306 , public domain in the USA |
+| Prodromus Florae Norfolkicae (Endlicher, 1833), a plant catalogue (Latin) | Project Gutenberg, https://www.gutenberg.org/ebooks/41255 , public domain in the USA |
+| La Divina Commedia di Dante: Complete (Italian) | Project Gutenberg, https://www.gutenberg.org/ebooks/1000 , public domain in the USA |
+| Orlando Furioso (Ariosto) (Italian) | Project Gutenberg, https://www.gutenberg.org/ebooks/3747 , public domain in the USA |
+| La mandragola - La Clizia - Belfagor (Machiavelli) (Italian) | Project Gutenberg, https://www.gutenberg.org/ebooks/56498 , public domain in the USA |
+| Il libro della cucina del sec. XIV (Italian) | Project Gutenberg, https://www.gutenberg.org/ebooks/33954 , public domain in the USA |
+| Don Quijote (Cervantes), part 1 (Spanish) | Project Gutenberg, https://www.gutenberg.org/ebooks/2000 , public domain in the USA |
+| Vida de Lazarillo de Tormes (Spanish) | Project Gutenberg, https://www.gutenberg.org/ebooks/320 , public domain in the USA |
+| Discours de la methode and the Meditations in French (Descartes, Cousin edition) (French) | Project Gutenberg, https://www.gutenberg.org/ebooks/13846 , public domain in the USA |
+| Fables de La Fontaine (French) | Project Gutenberg, https://www.gutenberg.org/ebooks/56327 , public domain in the USA |
+| Der abenteuerliche Simplicissimus (Grimmelshausen) (German) | Project Gutenberg, https://www.gutenberg.org/ebooks/55171 , public domain in the USA |
+| Faust: Der Tragoedie erster Teil (Goethe) (German) | Project Gutenberg, https://www.gutenberg.org/ebooks/2229 , public domain in the USA |
+| Die Leiden des jungen Werther, Band 1 (Goethe) (German) | Project Gutenberg, https://www.gutenberg.org/ebooks/2407 , public domain in the USA |
+| Verhaal van het vergaan van het jacht de Sperwer (Hamel's journal, 1668) (Dutch) | Project Gutenberg, https://www.gutenberg.org/ebooks/11467 , public domain in the USA |
+| Woordenlijst voor de spelling der Nederlandsche Taal (a spelling word list) (Dutch) | Project Gutenberg, https://www.gutenberg.org/ebooks/22722 , public domain in the USA |
+| Tzel ha-Olam (Hebrew, printed Amsterdam 1733) (Hebrew) | Project Gutenberg, https://www.gutenberg.org/ebooks/61024 , public domain in the USA |
+| Copy-and-change maker | A Python re-make of the method of Timm and Schinner 2019, https://doi.org/10.1080/01611194.2019.1596999 ; their program, https://github.com/TorstenTimm/SelfCitationTextgenerator , is under the MIT licence (copyright 2019 Torsten Timm; licence text in `data/timm_schinner/LICENSE`). Their program was not run |
+| Word lists used by the fixed workflow (`data/shelf3/`) | Latin, Italian, Hebrew and Finnish come from the public-domain texts already in `data/compare` (see the first table on this page). The German list is the decoded Copiale text, which has no stated licence, so `data/shelf3/german.txt` is not in this repository; fetch the source with the steps in [data/copiale/README.md](data/copiale/README.md) |
+
+The Project Gutenberg licence header and footer were cut off when the test texts were made. The downloaded files, with the licence text kept, are in `data/benchmark2_key/raw/`; download links, sizes and SHA-256 checks are in `data/benchmark2_key/bench2_make.log`.
