@@ -317,6 +317,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Mostly no; they go with the section of the book more than the scribe |
 | [ROUND11.md](ROUND11.md) | Round 11 (all 13 models): what sets a page's spelling, a shared design for the next text-maker, and a test of where once-only words come from |
 | [WIDTH.md](WIDTH.md) | Are long spellings padding for cramped writing? No: inside a page narrow lines do not use more long forms; `sh` sits early in a line and `t` late |
+| [PLACE.md](PLACE.md) | `sh` early and `t` late in a line: first reported by Feaster in 2022; it survives matched words, holds in every section, and none of our text-makers has it |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |

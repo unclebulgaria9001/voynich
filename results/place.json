@@ -1,0 +1,4390 @@
+{
+ "settings": {
+  "seed": 20261226,
+  "shuffles": 1000,
+  "lines of at least": 5,
+  "first and last word of each line": "left out unless said",
+  "place": "word index / (words in line - 1), 0 = first word, 1 = last word",
+  "r": "correlation of place with the 0/1 form, each page's mean taken out of both"
+ },
+ "a and e: shuffle nulls": {
+  "ch / sh, Currier B": {
+   "words": 5700,
+   "pages": 66,
+   "share of second form": 0.321,
+   "share by third (left, middle, right)": [
+    0.402,
+    0.307,
+    0.24
+   ],
+   "r": -0.15,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0131,
+    "r left over (seen minus expected)": -0.149,
+    "z": -11.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.321,
+     0.322,
+     0.32
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.1,
+    "sd of shuffles": 0.0083,
+    "r left over (seen minus expected)": -0.05,
+    "z": -6.1,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.381,
+     0.304,
+     0.273
+    ]
+   },
+   "shuffled inside page and previous word's last sign": {
+    "r expected (mean of shuffles)": -0.013,
+    "sd of shuffles": 0.0129,
+    "r left over (seen minus expected)": -0.137,
+    "z": -10.6,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.327,
+     0.321,
+     0.314
+    ]
+   },
+   "shuffled inside page and next word's first sign": {
+    "r expected (mean of shuffles)": -0.039,
+    "sd of shuffles": 0.0115,
+    "r left over (seen minus expected)": -0.111,
+    "z": -9.6,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.339,
+     0.322,
+     0.297
+    ]
+   },
+   "shuffled inside page, stem and previous word's last sign": {
+    "r expected (mean of shuffles)": -0.125,
+    "sd of shuffles": 0.0064,
+    "r left over (seen minus expected)": -0.025,
+    "z": -3.9,
+    "share of shuffles as far out (one side)": 0.002,
+    "share by third expected": [
+     0.392,
+     0.304,
+     0.257
+    ]
+   }
+  },
+  "k / t, Currier B": {
+   "words": 6741,
+   "pages": 66,
+   "share of second form": 0.314,
+   "share by third (left, middle, right)": [
+    0.253,
+    0.302,
+    0.388
+   ],
+   "r": 0.126,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0119,
+    "r left over (seen minus expected)": 0.125,
+    "z": 10.5,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.317,
+     0.312,
+     0.314
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.082,
+    "sd of shuffles": 0.0077,
+    "r left over (seen minus expected)": 0.044,
+    "z": 5.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.277,
+     0.302,
+     0.365
+    ]
+   },
+   "shuffled inside page and previous word's last sign": {
+    "r expected (mean of shuffles)": 0.01,
+    "sd of shuffles": 0.0122,
+    "r left over (seen minus expected)": 0.115,
+    "z": 9.5,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.314,
+     0.31,
+     0.319
+    ]
+   },
+   "shuffled inside page and next word's first sign": {
+    "r expected (mean of shuffles)": 0.017,
+    "sd of shuffles": 0.0111,
+    "r left over (seen minus expected)": 0.108,
+    "z": 9.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.311,
+     0.307,
+     0.326
+    ]
+   },
+   "shuffled inside page, stem and previous word's last sign": {
+    "r expected (mean of shuffles)": 0.099,
+    "sd of shuffles": 0.006,
+    "r left over (seen minus expected)": 0.026,
+    "z": 4.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.269,
+     0.301,
+     0.375
+    ]
+   }
+  },
+  "ch / sh, Currier A": {
+   "words": 2585,
+   "pages": 84,
+   "share of second form": 0.267,
+   "share by third (left, middle, right)": [
+    0.339,
+    0.25,
+    0.21
+   ],
+   "r": -0.113,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0207,
+    "r left over (seen minus expected)": -0.112,
+    "z": -5.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.27,
+     0.265,
+     0.268
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.091,
+    "sd of shuffles": 0.0099,
+    "r left over (seen minus expected)": -0.021,
+    "z": -2.1,
+    "share of shuffles as far out (one side)": 0.017,
+    "share by third expected": [
+     0.328,
+     0.252,
+     0.22
+    ]
+   },
+   "shuffled inside page and previous word's last sign": {
+    "r expected (mean of shuffles)": -0.032,
+    "sd of shuffles": 0.0179,
+    "r left over (seen minus expected)": -0.08,
+    "z": -4.5,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.287,
+     0.266,
+     0.246
+    ]
+   },
+   "shuffled inside page and next word's first sign": {
+    "r expected (mean of shuffles)": -0.052,
+    "sd of shuffles": 0.0163,
+    "r left over (seen minus expected)": -0.06,
+    "z": -3.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.295,
+     0.267,
+     0.235
+    ]
+   },
+   "shuffled inside page, stem and previous word's last sign": {
+    "r expected (mean of shuffles)": -0.11,
+    "sd of shuffles": 0.0058,
+    "r left over (seen minus expected)": -0.003,
+    "z": -0.5,
+    "share of shuffles as far out (one side)": 0.3317,
+    "share by third expected": [
+     0.337,
+     0.251,
+     0.21
+    ]
+   }
+  },
+  "k / t, Currier A": {
+   "words": 1869,
+   "pages": 84,
+   "share of second form": 0.383,
+   "share by third (left, middle, right)": [
+    0.318,
+    0.392,
+    0.433
+   ],
+   "r": 0.103,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0238,
+    "r left over (seen minus expected)": 0.102,
+    "z": 4.3,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.376,
+     0.384,
+     0.388
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.104,
+    "sd of shuffles": 0.0095,
+    "r left over (seen minus expected)": -0.001,
+    "z": -0.2,
+    "share of shuffles as far out (one side)": 0.4466,
+    "share by third expected": [
+     0.323,
+     0.387,
+     0.436
+    ]
+   },
+   "shuffled inside page and previous word's last sign": {
+    "r expected (mean of shuffles)": 0.033,
+    "sd of shuffles": 0.0218,
+    "r left over (seen minus expected)": 0.07,
+    "z": 3.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.365,
+     0.381,
+     0.404
+    ]
+   },
+   "shuffled inside page and next word's first sign": {
+    "r expected (mean of shuffles)": 0.048,
+    "sd of shuffles": 0.018,
+    "r left over (seen minus expected)": 0.055,
+    "z": 3.1,
+    "share of shuffles as far out (one side)": 0.003,
+    "share by third expected": [
+     0.351,
+     0.381,
+     0.419
+    ]
+   },
+   "shuffled inside page, stem and previous word's last sign": {
+    "r expected (mean of shuffles)": 0.104,
+    "sd of shuffles": 0.0054,
+    "r left over (seen minus expected)": -0.001,
+    "z": -0.2,
+    "share of shuffles as far out (one side)": 0.4066,
+    "share by third expected": [
+     0.318,
+     0.393,
+     0.431
+    ]
+   }
+  }
+ },
+ "b: count from the left, from the right, or relative place": {
+  "ch / sh, Currier B": {
+   "tables": {
+    "by word number from the left": {
+     "2": [
+      0.462,
+      915
+     ],
+     "3": [
+      0.364,
+      766
+     ],
+     "4": [
+      0.313,
+      757
+     ],
+     "5": [
+      0.308,
+      682
+     ],
+     "6": [
+      0.293,
+      685
+     ],
+     "7": [
+      0.282,
+      595
+     ],
+     "8": [
+      0.277,
+      477
+     ],
+     "9+": [
+      0.219,
+      823
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.242,
+      633
+     ],
+     "3": [
+      0.243,
+      647
+     ],
+     "4": [
+      0.295,
+      739
+     ],
+     "5": [
+      0.323,
+      712
+     ],
+     "6": [
+      0.307,
+      677
+     ],
+     "7": [
+      0.363,
+      663
+     ],
+     "8": [
+      0.339,
+      545
+     ],
+     "9+": [
+      0.404,
+      1084
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.375,
+      104
+     ],
+     "7-8": [
+      0.456,
+      149
+     ],
+     "9-10": [
+      0.495,
+      303
+     ],
+     "11+": [
+      0.462,
+      359
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.264,
+      87
+     ],
+     "7-8": [
+      0.307,
+      114
+     ],
+     "9-10": [
+      0.237,
+      211
+     ],
+     "11+": [
+      0.204,
+      221
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.3,
+     0.274,
+     2589
+    ]
+   },
+   "fits": {
+    "page only": {
+     "extra numbers": 0,
+     "gain in log-likelihood over page only": 0.0,
+     "AIC gain (higher is better)": 0.0
+    },
+    "count from the left, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 60.15,
+     "AIC gain (higher is better)": 118.3,
+     "slopes (log-odds per step)": [
+      -0.1313
+     ]
+    },
+    "count from the right, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 49.72,
+     "AIC gain (higher is better)": 97.44,
+     "slopes (log-odds per step)": [
+      0.1136
+     ]
+    },
+    "relative place, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 65.16,
+     "AIC gain (higher is better)": 128.32,
+     "slopes (log-odds per step)": [
+      -1.3678
+     ]
+    },
+    "line length only": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 0.37,
+     "AIC gain (higher is better)": -1.26,
+     "slopes (log-odds per step)": [
+      -0.0144
+     ]
+    },
+    "count from the left and from the right, straight lines": {
+     "extra numbers": 2,
+     "gain in log-likelihood over page only": 63.29,
+     "AIC gain (higher is better)": 122.59,
+     "slopes (log-odds per step)": [
+      -0.0964,
+      0.0439
+     ]
+    },
+    "count from the left, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 67.54,
+     "AIC gain (higher is better)": 125.09
+    },
+    "count from the right, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 46.43,
+     "AIC gain (higher is better)": 82.86
+    },
+    "relative place, six bins": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 74.7,
+     "AIC gain (higher is better)": 139.4
+    },
+    "both counts, each word number its own": {
+     "extra numbers": 10,
+     "gain in log-likelihood over page only": 74.42,
+     "AIC gain (higher is better)": 128.84
+    }
+   },
+   "tables, first and last word kept": {
+    "by word number from the left": {
+     "2": [
+      0.462,
+      915
+     ],
+     "3": [
+      0.364,
+      766
+     ],
+     "4": [
+      0.313,
+      757
+     ],
+     "5": [
+      0.305,
+      728
+     ],
+     "6": [
+      0.284,
+      728
+     ],
+     "7": [
+      0.279,
+      631
+     ],
+     "8": [
+      0.268,
+      538
+     ],
+     "9+": [
+      0.209,
+      1112
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.242,
+      633
+     ],
+     "3": [
+      0.243,
+      647
+     ],
+     "4": [
+      0.295,
+      739
+     ],
+     "5": [
+      0.33,
+      751
+     ],
+     "6": [
+      0.306,
+      728
+     ],
+     "7": [
+      0.363,
+      711
+     ],
+     "8": [
+      0.349,
+      636
+     ],
+     "9+": [
+      0.406,
+      1664
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.375,
+      104
+     ],
+     "7-8": [
+      0.456,
+      149
+     ],
+     "9-10": [
+      0.495,
+      303
+     ],
+     "11+": [
+      0.462,
+      359
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.264,
+      87
+     ],
+     "7-8": [
+      0.307,
+      114
+     ],
+     "9-10": [
+      0.237,
+      211
+     ],
+     "11+": [
+      0.204,
+      221
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.3,
+     0.274,
+     2589
+    ]
+   }
+  },
+  "k / t, Currier B": {
+   "tables": {
+    "by word number from the left": {
+     "2": [
+      0.237,
+      709
+     ],
+     "3": [
+      0.258,
+      926
+     ],
+     "4": [
+      0.279,
+      935
+     ],
+     "5": [
+      0.288,
+      872
+     ],
+     "6": [
+      0.307,
+      772
+     ],
+     "7": [
+      0.352,
+      741
+     ],
+     "8": [
+      0.387,
+      666
+     ],
+     "9+": [
+      0.393,
+      1120
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.401,
+      900
+     ],
+     "3": [
+      0.368,
+      913
+     ],
+     "4": [
+      0.338,
+      861
+     ],
+     "5": [
+      0.289,
+      871
+     ],
+     "6": [
+      0.305,
+      804
+     ],
+     "7": [
+      0.285,
+      720
+     ],
+     "8": [
+      0.255,
+      644
+     ],
+     "9+": [
+      0.254,
+      1028
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.261,
+      88
+     ],
+     "7-8": [
+      0.254,
+      122
+     ],
+     "9-10": [
+      0.204,
+      245
+     ],
+     "11+": [
+      0.252,
+      254
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.359,
+      92
+     ],
+     "7-8": [
+      0.372,
+      156
+     ],
+     "9-10": [
+      0.436,
+      319
+     ],
+     "11+": [
+      0.393,
+      333
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.28,
+     0.344,
+     3081
+    ]
+   },
+   "fits": {
+    "page only": {
+     "extra numbers": 0,
+     "gain in log-likelihood over page only": 0.0,
+     "AIC gain (higher is better)": 0.0
+    },
+    "count from the left, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 48.73,
+     "AIC gain (higher is better)": 95.45,
+     "slopes (log-odds per step)": [
+      0.1049
+     ]
+    },
+    "count from the right, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 37.03,
+     "AIC gain (higher is better)": 72.05,
+     "slopes (log-odds per step)": [
+      -0.0934
+     ]
+    },
+    "relative place, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 53.34,
+     "AIC gain (higher is better)": 104.68,
+     "slopes (log-odds per step)": [
+      1.1343
+     ]
+    },
+    "line length only": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 2.19,
+     "AIC gain (higher is better)": 2.38,
+     "slopes (log-odds per step)": [
+      0.0336
+     ]
+    },
+    "count from the left and from the right, straight lines": {
+     "extra numbers": 2,
+     "gain in log-likelihood over page only": 49.79,
+     "AIC gain (higher is better)": 95.58,
+     "slopes (log-odds per step)": [
+      0.0855,
+      -0.0254
+     ]
+    },
+    "count from the left, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 53.84,
+     "AIC gain (higher is better)": 97.69
+    },
+    "count from the right, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 43.08,
+     "AIC gain (higher is better)": 76.16
+    },
+    "relative place, six bins": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 51.47,
+     "AIC gain (higher is better)": 92.93
+    },
+    "both counts, each word number its own": {
+     "extra numbers": 10,
+     "gain in log-likelihood over page only": 59.81,
+     "AIC gain (higher is better)": 99.62
+    }
+   },
+   "tables, first and last word kept": {
+    "by word number from the left": {
+     "2": [
+      0.237,
+      709
+     ],
+     "3": [
+      0.258,
+      926
+     ],
+     "4": [
+      0.279,
+      935
+     ],
+     "5": [
+      0.295,
+      907
+     ],
+     "6": [
+      0.31,
+      823
+     ],
+     "7": [
+      0.35,
+      772
+     ],
+     "8": [
+      0.38,
+      742
+     ],
+     "9+": [
+      0.398,
+      1607
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.401,
+      900
+     ],
+     "3": [
+      0.368,
+      913
+     ],
+     "4": [
+      0.338,
+      861
+     ],
+     "5": [
+      0.292,
+      917
+     ],
+     "6": [
+      0.306,
+      844
+     ],
+     "7": [
+      0.294,
+      758
+     ],
+     "8": [
+      0.276,
+      727
+     ],
+     "9+": [
+      0.32,
+      1518
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.261,
+      88
+     ],
+     "7-8": [
+      0.254,
+      122
+     ],
+     "9-10": [
+      0.204,
+      245
+     ],
+     "11+": [
+      0.252,
+      254
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.359,
+      92
+     ],
+     "7-8": [
+      0.372,
+      156
+     ],
+     "9-10": [
+      0.436,
+      319
+     ],
+     "11+": [
+      0.393,
+      333
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.28,
+     0.344,
+     3081
+    ]
+   }
+  },
+  "ch / sh, Currier A": {
+   "tables": {
+    "by word number from the left": {
+     "2": [
+      0.332,
+      500
+     ],
+     "3": [
+      0.275,
+      448
+     ],
+     "4": [
+      0.264,
+      436
+     ],
+     "5": [
+      0.279,
+      326
+     ],
+     "6": [
+      0.252,
+      278
+     ],
+     "7": [
+      0.249,
+      209
+     ],
+     "8": [
+      0.209,
+      153
+     ],
+     "9+": [
+      0.179,
+      235
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.195,
+      389
+     ],
+     "3": [
+      0.23,
+      400
+     ],
+     "4": [
+      0.233,
+      420
+     ],
+     "5": [
+      0.272,
+      368
+     ],
+     "6": [
+      0.318,
+      321
+     ],
+     "7": [
+      0.302,
+      252
+     ],
+     "8": [
+      0.366,
+      175
+     ],
+     "9+": [
+      0.319,
+      260
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.263,
+      156
+     ],
+     "7-8": [
+      0.335,
+      161
+     ],
+     "9-10": [
+      0.386,
+      140
+     ],
+     "11+": [
+      0.395,
+      43
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.171,
+      117
+     ],
+     "7-8": [
+      0.25,
+      128
+     ],
+     "9-10": [
+      0.181,
+      105
+     ],
+     "11+": [
+      0.128,
+      39
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.29,
+     0.225,
+     713
+    ]
+   },
+   "fits": {
+    "page only": {
+     "extra numbers": 0,
+     "gain in log-likelihood over page only": 0.0,
+     "AIC gain (higher is better)": 0.0
+    },
+    "count from the left, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 11.38,
+     "AIC gain (higher is better)": 20.76,
+     "slopes (log-odds per step)": [
+      -0.0887
+     ]
+    },
+    "count from the right, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 11.74,
+     "AIC gain (higher is better)": 21.47,
+     "slopes (log-odds per step)": [
+      0.0886
+     ]
+    },
+    "relative place, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 16.42,
+     "AIC gain (higher is better)": 30.84,
+     "slopes (log-odds per step)": [
+      -1.0858
+     ]
+    },
+    "line length only": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 0.01,
+     "AIC gain (higher is better)": -1.98,
+     "slopes (log-odds per step)": [
+      0.0042
+     ]
+    },
+    "count from the left and from the right, straight lines": {
+     "extra numbers": 2,
+     "gain in log-likelihood over page only": 12.98,
+     "AIC gain (higher is better)": 21.95,
+     "slopes (log-odds per step)": [
+      -0.0473,
+      0.0523
+     ]
+    },
+    "count from the left, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 15.06,
+     "AIC gain (higher is better)": 20.11
+    },
+    "count from the right, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 16.52,
+     "AIC gain (higher is better)": 23.04
+    },
+    "relative place, six bins": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 17.1,
+     "AIC gain (higher is better)": 24.21
+    },
+    "both counts, each word number its own": {
+     "extra numbers": 10,
+     "gain in log-likelihood over page only": 20.05,
+     "AIC gain (higher is better)": 20.11
+    }
+   },
+   "tables, first and last word kept": {
+    "by word number from the left": {
+     "2": [
+      0.332,
+      500
+     ],
+     "3": [
+      0.275,
+      448
+     ],
+     "4": [
+      0.264,
+      436
+     ],
+     "5": [
+      0.259,
+      363
+     ],
+     "6": [
+      0.244,
+      320
+     ],
+     "7": [
+      0.244,
+      246
+     ],
+     "8": [
+      0.218,
+      202
+     ],
+     "9+": [
+      0.188,
+      320
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.195,
+      389
+     ],
+     "3": [
+      0.23,
+      400
+     ],
+     "4": [
+      0.233,
+      420
+     ],
+     "5": [
+      0.277,
+      441
+     ],
+     "6": [
+      0.332,
+      389
+     ],
+     "7": [
+      0.299,
+      321
+     ],
+     "8": [
+      0.355,
+      256
+     ],
+     "9+": [
+      0.324,
+      432
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.263,
+      156
+     ],
+     "7-8": [
+      0.335,
+      161
+     ],
+     "9-10": [
+      0.386,
+      140
+     ],
+     "11+": [
+      0.395,
+      43
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.171,
+      117
+     ],
+     "7-8": [
+      0.25,
+      128
+     ],
+     "9-10": [
+      0.181,
+      105
+     ],
+     "11+": [
+      0.128,
+      39
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.29,
+     0.225,
+     713
+    ]
+   }
+  },
+  "k / t, Currier A": {
+   "tables": {
+    "by word number from the left": {
+     "2": [
+      0.328,
+      262
+     ],
+     "3": [
+      0.335,
+      319
+     ],
+     "4": [
+      0.381,
+      312
+     ],
+     "5": [
+      0.456,
+      263
+     ],
+     "6": [
+      0.469,
+      226
+     ],
+     "7": [
+      0.456,
+      160
+     ],
+     "8": [
+      0.406,
+      128
+     ],
+     "9+": [
+      0.266,
+      199
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.47,
+      287
+     ],
+     "3": [
+      0.423,
+      307
+     ],
+     "4": [
+      0.405,
+      291
+     ],
+     "5": [
+      0.399,
+      273
+     ],
+     "6": [
+      0.388,
+      232
+     ],
+     "7": [
+      0.319,
+      163
+     ],
+     "8": [
+      0.323,
+      127
+     ],
+     "9+": [
+      0.217,
+      189
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.313,
+      83
+     ],
+     "7-8": [
+      0.432,
+      81
+     ],
+     "9-10": [
+      0.284,
+      74
+     ],
+     "11+": [
+      0.167,
+      24
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.506,
+      79
+     ],
+     "7-8": [
+      0.505,
+      93
+     ],
+     "9-10": [
+      0.427,
+      82
+     ],
+     "11+": [
+      0.394,
+      33
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.301,
+     0.381,
+     596
+    ]
+   },
+   "fits": {
+    "page only": {
+     "extra numbers": 0,
+     "gain in log-likelihood over page only": 0.0,
+     "AIC gain (higher is better)": 0.0
+    },
+    "count from the left, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 6.41,
+     "AIC gain (higher is better)": 10.82,
+     "slopes (log-odds per step)": [
+      0.0744
+     ]
+    },
+    "count from the right, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 5.52,
+     "AIC gain (higher is better)": 9.04,
+     "slopes (log-odds per step)": [
+      -0.0708
+     ]
+    },
+    "relative place, straight line": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 9.98,
+     "AIC gain (higher is better)": 17.96,
+     "slopes (log-odds per step)": [
+      0.9706
+     ]
+    },
+    "line length only": {
+     "extra numbers": 1,
+     "gain in log-likelihood over page only": 0.13,
+     "AIC gain (higher is better)": -1.74,
+     "slopes (log-odds per step)": [
+      0.0175
+     ]
+    },
+    "count from the left and from the right, straight lines": {
+     "extra numbers": 2,
+     "gain in log-likelihood over page only": 6.67,
+     "AIC gain (higher is better)": 9.33,
+     "slopes (log-odds per step)": [
+      0.0537,
+      -0.0263
+     ]
+    },
+    "count from the left, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 13.51,
+     "AIC gain (higher is better)": 17.03
+    },
+    "count from the right, each word number its own (2 to 7+)": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 6.4,
+     "AIC gain (higher is better)": 2.79
+    },
+    "relative place, six bins": {
+     "extra numbers": 5,
+     "gain in log-likelihood over page only": 10.27,
+     "AIC gain (higher is better)": 10.53
+    },
+    "both counts, each word number its own": {
+     "extra numbers": 10,
+     "gain in log-likelihood over page only": 13.93,
+     "AIC gain (higher is better)": 7.87
+    }
+   },
+   "tables, first and last word kept": {
+    "by word number from the left": {
+     "2": [
+      0.328,
+      262
+     ],
+     "3": [
+      0.335,
+      319
+     ],
+     "4": [
+      0.381,
+      312
+     ],
+     "5": [
+      0.461,
+      308
+     ],
+     "6": [
+      0.479,
+      259
+     ],
+     "7": [
+      0.452,
+      199
+     ],
+     "8": [
+      0.48,
+      175
+     ],
+     "9+": [
+      0.305,
+      292
+     ]
+    },
+    "by word number from the right": {
+     "2": [
+      0.47,
+      287
+     ],
+     "3": [
+      0.423,
+      307
+     ],
+     "4": [
+      0.405,
+      291
+     ],
+     "5": [
+      0.421,
+      323
+     ],
+     "6": [
+      0.394,
+      284
+     ],
+     "7": [
+      0.362,
+      229
+     ],
+     "8": [
+      0.37,
+      192
+     ],
+     "9+": [
+      0.367,
+      357
+     ]
+    },
+    "word 2 from the left, by line length": {
+     "5-6": [
+      0.313,
+      83
+     ],
+     "7-8": [
+      0.432,
+      81
+     ],
+     "9-10": [
+      0.284,
+      74
+     ],
+     "11+": [
+      0.167,
+      24
+     ]
+    },
+    "word 2 from the right, by line length": {
+     "5-6": [
+      0.506,
+      79
+     ],
+     "7-8": [
+      0.505,
+      93
+     ],
+     "9-10": [
+      0.427,
+      82
+     ],
+     "11+": [
+      0.394,
+      33
+     ]
+    },
+    "words at least 4 from both ends in lines of 9+, by relative place (left half, right half)": [
+     0.301,
+     0.381,
+     596
+    ]
+   }
+  }
+ },
+ "c: where in the book": {
+  "ch / sh, Currier B, section balneological": {
+   "words": 1378,
+   "pages": 15,
+   "share of second form": 0.442,
+   "share by third (left, middle, right)": [
+    0.529,
+    0.432,
+    0.347
+   ],
+   "r": -0.155,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0263,
+    "r left over (seen minus expected)": -0.154,
+    "z": -5.9,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.441,
+     0.442,
+     0.443
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.081,
+    "sd of shuffles": 0.0188,
+    "r left over (seen minus expected)": -0.074,
+    "z": -4.0,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.498,
+     0.419,
+     0.406
+    ]
+   }
+  },
+  "ch / sh, Currier B, section cosmological": {
+   "words": 117,
+   "note": "too few"
+  },
+  "ch / sh, Currier B, section herbal": {
+   "words": 751,
+   "pages": 24,
+   "share of second form": 0.252,
+   "share by third (left, middle, right)": [
+    0.327,
+    0.243,
+    0.163
+   ],
+   "r": -0.156,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.037,
+    "r left over (seen minus expected)": -0.155,
+    "z": -4.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.253,
+     0.254,
+     0.246
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.136,
+    "sd of shuffles": 0.0165,
+    "r left over (seen minus expected)": -0.02,
+    "z": -1.2,
+    "share of shuffles as far out (one side)": 0.1189,
+    "share by third expected": [
+     0.315,
+     0.241,
+     0.183
+    ]
+   }
+  },
+  "ch / sh, Currier B, section stars": {
+   "words": 2809,
+   "pages": 18,
+   "share of second form": 0.263,
+   "share by third (left, middle, right)": [
+    0.344,
+    0.247,
+    0.184
+   ],
+   "r": -0.158,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0188,
+    "r left over (seen minus expected)": -0.158,
+    "z": -8.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.265,
+     0.265,
+     0.259
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.116,
+    "sd of shuffles": 0.0117,
+    "r left over (seen minus expected)": -0.043,
+    "z": -3.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.327,
+     0.248,
+     0.206
+    ]
+   }
+  },
+  "ch / sh, Currier B, section text only": {
+   "words": 645,
+   "pages": 5,
+   "share of second form": 0.395,
+   "share by third (left, middle, right)": [
+    0.487,
+    0.374,
+    0.321
+   ],
+   "r": -0.117,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0389,
+    "r left over (seen minus expected)": -0.117,
+    "z": -3.0,
+    "share of shuffles as far out (one side)": 0.003,
+    "share by third expected": [
+     0.394,
+     0.395,
+     0.397
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.047,
+    "sd of shuffles": 0.0261,
+    "r left over (seen minus expected)": -0.071,
+    "z": -2.7,
+    "share of shuffles as far out (one side)": 0.005,
+    "share by third expected": [
+     0.454,
+     0.367,
+     0.374
+    ]
+   }
+  },
+  "ch / sh, Currier B, hand (none)": {
+   "words": 191,
+   "pages": 1,
+   "share of second form": 0.105,
+   "share by third (left, middle, right)": [
+    0.134,
+    0.068,
+    0.118
+   ],
+   "r": -0.043,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.003,
+    "sd of shuffles": 0.072,
+    "r left over (seen minus expected)": -0.046,
+    "z": -0.6,
+    "share of shuffles as far out (one side)": 0.2547,
+    "share by third expected": [
+     0.104,
+     0.104,
+     0.107
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.076,
+    "sd of shuffles": 0.0562,
+    "r left over (seen minus expected)": 0.033,
+    "z": 0.6,
+    "share of shuffles as far out (one side)": 0.2797,
+    "share by third expected": [
+     0.141,
+     0.086,
+     0.083
+    ]
+   }
+  },
+  "ch / sh, Currier B, hand 2": {
+   "words": 2475,
+   "pages": 36,
+   "share of second form": 0.387,
+   "share by third (left, middle, right)": [
+    0.471,
+    0.373,
+    0.304
+   ],
+   "r": -0.143,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0207,
+    "r left over (seen minus expected)": -0.144,
+    "z": -6.9,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.388,
+     0.384,
+     0.391
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.079,
+    "sd of shuffles": 0.0133,
+    "r left over (seen minus expected)": -0.063,
+    "z": -4.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.443,
+     0.366,
+     0.351
+    ]
+   }
+  },
+  "ch / sh, Currier B, hand 3": {
+   "words": 2788,
+   "pages": 23,
+   "share of second form": 0.275,
+   "share by third (left, middle, right)": [
+    0.36,
+    0.262,
+    0.185
+   ],
+   "r": -0.166,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0183,
+    "r left over (seen minus expected)": -0.166,
+    "z": -9.1,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.276,
+     0.277,
+     0.271
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.12,
+    "sd of shuffles": 0.0114,
+    "r left over (seen minus expected)": -0.047,
+    "z": -4.1,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.34,
+     0.261,
+     0.212
+    ]
+   }
+  },
+  "ch / sh, Currier B, hand 4": {
+   "words": 1,
+   "note": "too few"
+  },
+  "ch / sh, Currier B, hand 5": {
+   "words": 245,
+   "pages": 5,
+   "share of second form": 0.347,
+   "share by third (left, middle, right)": [
+    0.427,
+    0.307,
+    0.319
+   ],
+   "r": -0.126,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.002,
+    "sd of shuffles": 0.067,
+    "r left over (seen minus expected)": -0.124,
+    "z": -1.8,
+    "share of shuffles as far out (one side)": 0.035,
+    "share by third expected": [
+     0.338,
+     0.355,
+     0.346
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.1,
+    "sd of shuffles": 0.0339,
+    "r left over (seen minus expected)": -0.026,
+    "z": -0.8,
+    "share of shuffles as far out (one side)": 0.2288,
+    "share by third expected": [
+     0.419,
+     0.303,
+     0.334
+    ]
+   }
+  },
+  "k / t, Currier B, section balneological": {
+   "words": 1615,
+   "pages": 15,
+   "share of second form": 0.293,
+   "share by third (left, middle, right)": [
+    0.225,
+    0.269,
+    0.387
+   ],
+   "r": 0.126,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0239,
+    "r left over (seen minus expected)": 0.126,
+    "z": 5.3,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.29,
+     0.295,
+     0.292
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.09,
+    "sd of shuffles": 0.0158,
+    "r left over (seen minus expected)": 0.036,
+    "z": 2.3,
+    "share of shuffles as far out (one side)": 0.014,
+    "share by third expected": [
+     0.248,
+     0.274,
+     0.359
+    ]
+   }
+  },
+  "k / t, Currier B, section cosmological": {
+   "words": 126,
+   "note": "too few"
+  },
+  "k / t, Currier B, section herbal": {
+   "words": 865,
+   "pages": 24,
+   "share of second form": 0.266,
+   "share by third (left, middle, right)": [
+    0.245,
+    0.248,
+    0.309
+   ],
+   "r": 0.079,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.003,
+    "sd of shuffles": 0.0345,
+    "r left over (seen minus expected)": 0.082,
+    "z": 2.4,
+    "share of shuffles as far out (one side)": 0.008,
+    "share by third expected": [
+     0.275,
+     0.264,
+     0.26
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.067,
+    "sd of shuffles": 0.0149,
+    "r left over (seen minus expected)": 0.012,
+    "z": 0.8,
+    "share of shuffles as far out (one side)": 0.2138,
+    "share by third expected": [
+     0.246,
+     0.245,
+     0.311
+    ]
+   }
+  },
+  "k / t, Currier B, section stars": {
+   "words": 3435,
+   "pages": 18,
+   "share of second form": 0.313,
+   "share by third (left, middle, right)": [
+    0.233,
+    0.314,
+    0.388
+   ],
+   "r": 0.145,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0169,
+    "r left over (seen minus expected)": 0.146,
+    "z": 8.6,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.316,
+     0.312,
+     0.312
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.092,
+    "sd of shuffles": 0.0108,
+    "r left over (seen minus expected)": 0.054,
+    "z": 5.0,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.266,
+     0.31,
+     0.362
+    ]
+   }
+  },
+  "k / t, Currier B, section text only": {
+   "words": 700,
+   "pages": 5,
+   "share of second form": 0.384,
+   "share by third (left, middle, right)": [
+    0.356,
+    0.354,
+    0.456
+   ],
+   "r": 0.088,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0397,
+    "r left over (seen minus expected)": 0.088,
+    "z": 2.2,
+    "share of shuffles as far out (one side)": 0.017,
+    "share by third expected": [
+     0.388,
+     0.373,
+     0.397
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.034,
+    "sd of shuffles": 0.0236,
+    "r left over (seen minus expected)": 0.054,
+    "z": 2.3,
+    "share of shuffles as far out (one side)": 0.013,
+    "share by third expected": [
+     0.377,
+     0.362,
+     0.423
+    ]
+   }
+  },
+  "k / t, Currier B, hand (none)": {
+   "words": 146,
+   "note": "too few"
+  },
+  "k / t, Currier B, hand 2": {
+   "words": 2842,
+   "pages": 36,
+   "share of second form": 0.32,
+   "share by third (left, middle, right)": [
+    0.281,
+    0.289,
+    0.4
+   ],
+   "r": 0.107,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.0,
+    "sd of shuffles": 0.0184,
+    "r left over (seen minus expected)": 0.107,
+    "z": 5.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.326,
+     0.316,
+     0.32
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.074,
+    "sd of shuffles": 0.012,
+    "r left over (seen minus expected)": 0.034,
+    "z": 2.8,
+    "share of shuffles as far out (one side)": 0.002,
+    "share by third expected": [
+     0.296,
+     0.296,
+     0.376
+    ]
+   }
+  },
+  "k / t, Currier B, hand 3": {
+   "words": 3512,
+   "pages": 23,
+   "share of second form": 0.312,
+   "share by third (left, middle, right)": [
+    0.226,
+    0.319,
+    0.382
+   ],
+   "r": 0.144,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0172,
+    "r left over (seen minus expected)": 0.144,
+    "z": 8.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.313,
+     0.311,
+     0.311
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.092,
+    "sd of shuffles": 0.0105,
+    "r left over (seen minus expected)": 0.053,
+    "z": 5.0,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.26,
+     0.313,
+     0.359
+    ]
+   }
+  },
+  "k / t, Currier B, hand 4": {
+   "words": 2,
+   "note": "too few"
+  },
+  "k / t, Currier B, hand 5": {
+   "words": 239,
+   "pages": 5,
+   "share of second form": 0.234,
+   "share by third (left, middle, right)": [
+    0.258,
+    0.196,
+    0.268
+   ],
+   "r": 0.018,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.002,
+    "sd of shuffles": 0.065,
+    "r left over (seen minus expected)": 0.02,
+    "z": 0.3,
+    "share of shuffles as far out (one side)": 0.3656,
+    "share by third expected": [
+     0.234,
+     0.236,
+     0.233
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.004,
+    "sd of shuffles": 0.0362,
+    "r left over (seen minus expected)": 0.021,
+    "z": 0.6,
+    "share of shuffles as far out (one side)": 0.2747,
+    "share by third expected": [
+     0.251,
+     0.203,
+     0.264
+    ]
+   }
+  },
+  "ch / sh, Currier A, section herbal": {
+   "words": 1848,
+   "pages": 71,
+   "share of second form": 0.262,
+   "share by third (left, middle, right)": [
+    0.313,
+    0.253,
+    0.213
+   ],
+   "r": -0.091,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0242,
+    "r left over (seen minus expected)": -0.092,
+    "z": -3.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.262,
+     0.259,
+     0.267
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.084,
+    "sd of shuffles": 0.011,
+    "r left over (seen minus expected)": -0.007,
+    "z": -0.6,
+    "share of shuffles as far out (one side)": 0.2697,
+    "share by third expected": [
+     0.314,
+     0.251,
+     0.217
+    ]
+   }
+  },
+  "ch / sh, Currier A, section pharmaceutical": {
+   "words": 484,
+   "pages": 10,
+   "share of second form": 0.25,
+   "share by third (left, middle, right)": [
+    0.368,
+    0.198,
+    0.203
+   ],
+   "r": -0.14,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0455,
+    "r left over (seen minus expected)": -0.139,
+    "z": -3.1,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.258,
+     0.244,
+     0.251
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.088,
+    "sd of shuffles": 0.0257,
+    "r left over (seen minus expected)": -0.052,
+    "z": -2.0,
+    "share of shuffles as far out (one side)": 0.019,
+    "share by third expected": [
+     0.327,
+     0.217,
+     0.219
+    ]
+   }
+  },
+  "ch / sh, Currier A, section stars": {
+   "words": 189,
+   "pages": 2,
+   "share of second form": 0.286,
+   "share by third (left, middle, right)": [
+    0.434,
+    0.267,
+    0.152
+   ],
+   "r": -0.217,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.003,
+    "sd of shuffles": 0.0728,
+    "r left over (seen minus expected)": -0.214,
+    "z": -2.9,
+    "share of shuffles as far out (one side)": 0.002,
+    "share by third expected": [
+     0.29,
+     0.282,
+     0.288
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.123,
+    "sd of shuffles": 0.043,
+    "r left over (seen minus expected)": -0.094,
+    "z": -2.2,
+    "share of shuffles as far out (one side)": 0.018,
+    "share by third expected": [
+     0.376,
+     0.266,
+     0.221
+    ]
+   }
+  },
+  "ch / sh, Currier A, section text only": {
+   "words": 64,
+   "note": "too few"
+  },
+  "ch / sh, Currier A, hand 1": {
+   "words": 2396,
+   "pages": 82,
+   "share of second form": 0.266,
+   "share by third (left, middle, right)": [
+    0.332,
+    0.249,
+    0.214
+   ],
+   "r": -0.104,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0216,
+    "r left over (seen minus expected)": -0.104,
+    "z": -4.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.269,
+     0.263,
+     0.267
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.088,
+    "sd of shuffles": 0.0105,
+    "r left over (seen minus expected)": -0.016,
+    "z": -1.5,
+    "share of shuffles as far out (one side)": 0.0699,
+    "share by third expected": [
+     0.325,
+     0.251,
+     0.22
+    ]
+   }
+  },
+  "ch / sh, Currier A, hand 3": {
+   "words": 189,
+   "pages": 2,
+   "share of second form": 0.286,
+   "share by third (left, middle, right)": [
+    0.434,
+    0.267,
+    0.152
+   ],
+   "r": -0.217,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0743,
+    "r left over (seen minus expected)": -0.216,
+    "z": -2.9,
+    "share of shuffles as far out (one side)": 0.002,
+    "share by third expected": [
+     0.289,
+     0.282,
+     0.289
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.122,
+    "sd of shuffles": 0.0405,
+    "r left over (seen minus expected)": -0.094,
+    "z": -2.3,
+    "share of shuffles as far out (one side)": 0.012,
+    "share by third expected": [
+     0.374,
+     0.267,
+     0.22
+    ]
+   }
+  },
+  "k / t, Currier A, section herbal": {
+   "words": 1180,
+   "pages": 71,
+   "share of second form": 0.45,
+   "share by third (left, middle, right)": [
+    0.362,
+    0.448,
+    0.541
+   ],
+   "r": 0.16,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0291,
+    "r left over (seen minus expected)": 0.159,
+    "z": 5.5,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.449,
+     0.443,
+     0.463
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.164,
+    "sd of shuffles": 0.0093,
+    "r left over (seen minus expected)": -0.004,
+    "z": -0.4,
+    "share of shuffles as far out (one side)": 0.3197,
+    "share by third expected": [
+     0.359,
+     0.447,
+     0.544
+    ]
+   }
+  },
+  "k / t, Currier A, section pharmaceutical": {
+   "words": 370,
+   "pages": 10,
+   "share of second form": 0.216,
+   "share by third (left, middle, right)": [
+    0.217,
+    0.213,
+    0.219
+   ],
+   "r": 0.053,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0542,
+    "r left over (seen minus expected)": 0.052,
+    "z": 1.0,
+    "share of shuffles as far out (one side)": 0.1608,
+    "share by third expected": [
+     0.219,
+     0.215,
+     0.216
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.064,
+    "sd of shuffles": 0.0212,
+    "r left over (seen minus expected)": -0.012,
+    "z": -0.5,
+    "share of shuffles as far out (one side)": 0.2937,
+    "share by third expected": [
+     0.213,
+     0.206,
+     0.232
+    ]
+   }
+  },
+  "k / t, Currier A, section stars": {
+   "words": 273,
+   "pages": 2,
+   "share of second form": 0.337,
+   "share by third (left, middle, right)": [
+    0.309,
+    0.365,
+    0.316
+   ],
+   "r": -0.038,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.003,
+    "sd of shuffles": 0.0619,
+    "r left over (seen minus expected)": -0.036,
+    "z": -0.6,
+    "share of shuffles as far out (one side)": 0.2917,
+    "share by third expected": [
+     0.343,
+     0.329,
+     0.345
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.062,
+    "sd of shuffles": 0.0368,
+    "r left over (seen minus expected)": 0.024,
+    "z": 0.6,
+    "share of shuffles as far out (one side)": 0.2617,
+    "share by third expected": [
+     0.365,
+     0.342,
+     0.305
+    ]
+   }
+  },
+  "k / t, Currier A, section text only": {
+   "words": 46,
+   "note": "too few"
+  },
+  "k / t, Currier A, hand 1": {
+   "words": 1596,
+   "pages": 82,
+   "share of second form": 0.391,
+   "share by third (left, middle, right)": [
+    0.32,
+    0.397,
+    0.454
+   ],
+   "r": 0.128,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0247,
+    "r left over (seen minus expected)": 0.129,
+    "z": 5.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.383,
+     0.394,
+     0.394
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.134,
+    "sd of shuffles": 0.0085,
+    "r left over (seen minus expected)": -0.006,
+    "z": -0.7,
+    "share of shuffles as far out (one side)": 0.2368,
+    "share by third expected": [
+     0.317,
+     0.395,
+     0.46
+    ]
+   }
+  },
+  "k / t, Currier A, hand 3": {
+   "words": 273,
+   "pages": 2,
+   "share of second form": 0.337,
+   "share by third (left, middle, right)": [
+    0.309,
+    0.365,
+    0.316
+   ],
+   "r": -0.038,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.002,
+    "sd of shuffles": 0.06,
+    "r left over (seen minus expected)": -0.04,
+    "z": -0.7,
+    "share of shuffles as far out (one side)": 0.2627,
+    "share by third expected": [
+     0.342,
+     0.326,
+     0.35
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.064,
+    "sd of shuffles": 0.0367,
+    "r left over (seen minus expected)": 0.026,
+    "z": 0.7,
+    "share of shuffles as far out (one side)": 0.2358,
+    "share by third expected": [
+     0.368,
+     0.341,
+     0.304
+    ]
+   }
+  },
+  "ch / sh, Currier B, paragraph-first lines left out": {
+   "words": 4297,
+   "pages": 66,
+   "share of second form": 0.31,
+   "share by third (left, middle, right)": [
+    0.379,
+    0.297,
+    0.238
+   ],
+   "r": -0.143,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0166,
+    "r left over (seen minus expected)": -0.144,
+    "z": -8.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.308,
+     0.311,
+     0.311
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.091,
+    "sd of shuffles": 0.01,
+    "r left over (seen minus expected)": -0.053,
+    "z": -5.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.359,
+     0.293,
+     0.271
+    ]
+   }
+  },
+  "ch / sh, Currier B, first and last word kept": {
+   "words": 6984,
+   "pages": 66,
+   "share of second form": 0.321,
+   "share by third (left, middle, right)": [
+    0.402,
+    0.307,
+    0.228
+   ],
+   "r": -0.165,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.0,
+    "sd of shuffles": 0.0121,
+    "r left over (seen minus expected)": -0.165,
+    "z": -13.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.32,
+     0.323,
+     0.321
+    ]
+   }
+  },
+  "ch / sh, Currier B, lines of 8 or more words": {
+   "words": 5172,
+   "pages": 65,
+   "share of second form": 0.319,
+   "share by third (left, middle, right)": [
+    0.404,
+    0.303,
+    0.234
+   ],
+   "r": -0.155,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0143,
+    "r left over (seen minus expected)": -0.154,
+    "z": -10.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.319,
+     0.319,
+     0.317
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.105,
+    "sd of shuffles": 0.0087,
+    "r left over (seen minus expected)": -0.051,
+    "z": -5.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.383,
+     0.298,
+     0.268
+    ]
+   }
+  },
+  "k / t, Currier B, paragraph-first lines left out": {
+   "words": 5292,
+   "pages": 66,
+   "share of second form": 0.296,
+   "share by third (left, middle, right)": [
+    0.243,
+    0.285,
+    0.356
+   ],
+   "r": 0.106,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0141,
+    "r left over (seen minus expected)": 0.106,
+    "z": 7.5,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.299,
+     0.293,
+     0.296
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.076,
+    "sd of shuffles": 0.0079,
+    "r left over (seen minus expected)": 0.029,
+    "z": 3.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.262,
+     0.283,
+     0.343
+    ]
+   }
+  },
+  "k / t, Currier B, first and last word kept": {
+   "words": 8118,
+   "pages": 66,
+   "share of second form": 0.332,
+   "share by third (left, middle, right)": [
+    0.305,
+    0.302,
+    0.39
+   ],
+   "r": 0.064,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.011,
+    "r left over (seen minus expected)": 0.063,
+    "z": 5.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.333,
+     0.329,
+     0.333
+    ]
+   }
+  },
+  "k / t, Currier B, lines of 8 or more words": {
+   "words": 6150,
+   "pages": 65,
+   "share of second form": 0.316,
+   "share by third (left, middle, right)": [
+    0.254,
+    0.304,
+    0.391
+   ],
+   "r": 0.129,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0126,
+    "r left over (seen minus expected)": 0.129,
+    "z": 10.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.319,
+     0.314,
+     0.316
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.087,
+    "sd of shuffles": 0.0079,
+    "r left over (seen minus expected)": 0.042,
+    "z": 5.3,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.275,
+     0.306,
+     0.368
+    ]
+   }
+  },
+  "ch / sh, Currier A, paragraph-first lines left out": {
+   "words": 2028,
+   "pages": 84,
+   "share of second form": 0.228,
+   "share by third (left, middle, right)": [
+    0.287,
+    0.213,
+    0.179
+   ],
+   "r": -0.107,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0226,
+    "r left over (seen minus expected)": -0.107,
+    "z": -4.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.232,
+     0.226,
+     0.226
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.09,
+    "sd of shuffles": 0.011,
+    "r left over (seen minus expected)": -0.017,
+    "z": -1.6,
+    "share of shuffles as far out (one side)": 0.0629,
+    "share by third expected": [
+     0.279,
+     0.215,
+     0.185
+    ]
+   }
+  },
+  "ch / sh, Currier A, first and last word kept": {
+   "words": 3298,
+   "pages": 84,
+   "share of second form": 0.271,
+   "share by third (left, middle, right)": [
+    0.336,
+    0.25,
+    0.206
+   ],
+   "r": -0.119,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.0,
+    "sd of shuffles": 0.0174,
+    "r left over (seen minus expected)": -0.119,
+    "z": -6.8,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.272,
+     0.27,
+     0.27
+    ]
+   }
+  },
+  "ch / sh, Currier A, lines of 8 or more words": {
+   "words": 1797,
+   "pages": 82,
+   "share of second form": 0.279,
+   "share by third (left, middle, right)": [
+    0.355,
+    0.262,
+    0.218
+   ],
+   "r": -0.126,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.001,
+    "sd of shuffles": 0.0247,
+    "r left over (seen minus expected)": -0.127,
+    "z": -5.1,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.283,
+     0.275,
+     0.281
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.104,
+    "sd of shuffles": 0.0118,
+    "r left over (seen minus expected)": -0.021,
+    "z": -1.8,
+    "share of shuffles as far out (one side)": 0.029,
+    "share by third expected": [
+     0.347,
+     0.261,
+     0.229
+    ]
+   }
+  },
+  "k / t, Currier A, paragraph-first lines left out": {
+   "words": 1609,
+   "pages": 84,
+   "share of second form": 0.354,
+   "share by third (left, middle, right)": [
+    0.299,
+    0.361,
+    0.398
+   ],
+   "r": 0.09,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.0,
+    "sd of shuffles": 0.0242,
+    "r left over (seen minus expected)": 0.09,
+    "z": 3.7,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.349,
+     0.355,
+     0.358
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.09,
+    "sd of shuffles": 0.0099,
+    "r left over (seen minus expected)": -0.0,
+    "z": -0.0,
+    "share of shuffles as far out (one side)": 0.5075,
+    "share by third expected": [
+     0.305,
+     0.355,
+     0.401
+    ]
+   }
+  },
+  "k / t, Currier A, first and last word kept": {
+   "words": 2527,
+   "pages": 84,
+   "share of second form": 0.412,
+   "share by third (left, middle, right)": [
+    0.397,
+    0.392,
+    0.45
+   ],
+   "r": 0.036,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.002,
+    "sd of shuffles": 0.0198,
+    "r left over (seen minus expected)": 0.038,
+    "z": 1.9,
+    "share of shuffles as far out (one side)": 0.033,
+    "share by third expected": [
+     0.415,
+     0.404,
+     0.418
+    ]
+   }
+  },
+  "k / t, Currier A, lines of 8 or more words": {
+   "words": 1360,
+   "pages": 80,
+   "share of second form": 0.372,
+   "share by third (left, middle, right)": [
+    0.305,
+    0.391,
+    0.412
+   ],
+   "r": 0.095,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0272,
+    "r left over (seen minus expected)": 0.096,
+    "z": 3.5,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.366,
+     0.369,
+     0.383
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.105,
+    "sd of shuffles": 0.0105,
+    "r left over (seen minus expected)": -0.009,
+    "z": -0.9,
+    "share of shuffles as far out (one side)": 0.1788,
+    "share by third expected": [
+     0.31,
+     0.382,
+     0.419
+    ]
+   }
+  }
+ },
+ "d: other switches and later places in the word": {
+  "-ain / -aiin, Currier B": {
+   "words": 2252,
+   "pages": 66,
+   "share of second form": 0.622,
+   "share by third (left, middle, right)": [
+    0.616,
+    0.603,
+    0.652
+   ],
+   "r": 0.031,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0212,
+    "r left over (seen minus expected)": 0.031,
+    "z": 1.4,
+    "share of shuffles as far out (one side)": 0.0769,
+    "share by third expected": [
+     0.625,
+     0.611,
+     0.633
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.011,
+    "sd of shuffles": 0.0148,
+    "r left over (seen minus expected)": 0.02,
+    "z": 1.3,
+    "share of shuffles as far out (one side)": 0.0859,
+    "share by third expected": [
+     0.623,
+     0.604,
+     0.644
+    ]
+   }
+  },
+  "one e / two e, Currier B": {
+   "words": 4515,
+   "pages": 66,
+   "share of second form": 0.363,
+   "share by third (left, middle, right)": [
+    0.39,
+    0.349,
+    0.354
+   ],
+   "r": -0.032,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0143,
+    "r left over (seen minus expected)": -0.032,
+    "z": -2.2,
+    "share of shuffles as far out (one side)": 0.018,
+    "share by third expected": [
+     0.362,
+     0.363,
+     0.367
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.032,
+    "sd of shuffles": 0.0095,
+    "r left over (seen minus expected)": -0.0,
+    "z": -0.0,
+    "share of shuffles as far out (one side)": 0.5065,
+    "share by third expected": [
+     0.377,
+     0.366,
+     0.344
+    ]
+   }
+  },
+  "ch / sh, every one in the word, Currier B": {
+   "words": 5842,
+   "pages": 66,
+   "share of second form": 0.318,
+   "share by third (left, middle, right)": [
+    0.398,
+    0.303,
+    0.237
+   ],
+   "r": -0.15,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0131,
+    "r left over (seen minus expected)": -0.15,
+    "z": -11.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.317,
+     0.318,
+     0.317
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.1,
+    "sd of shuffles": 0.0079,
+    "r left over (seen minus expected)": -0.05,
+    "z": -6.3,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.377,
+     0.299,
+     0.27
+    ]
+   }
+  },
+  "ch / sh, second or later in the word, Currier B": {
+   "words": 142,
+   "pages": 48,
+   "share of second form": 0.176,
+   "share by third (left, middle, right)": [
+    0.26,
+    0.143,
+    0.103
+   ],
+   "r": -0.12,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.1118,
+    "r left over (seen minus expected)": -0.119,
+    "z": -1.1,
+    "share of shuffles as far out (one side)": 0.1548,
+    "share by third expected": [
+     0.23,
+     0.145,
+     0.151
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.12,
+    "sd of shuffles": 0.0,
+    "r left over (seen minus expected)": -0.0,
+    "z": -2.0,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.26,
+     0.143,
+     0.103
+    ]
+   }
+  },
+  "k / t, every one in the word, Currier B": {
+   "words": 6798,
+   "pages": 66,
+   "share of second form": 0.313,
+   "share by third (left, middle, right)": [
+    0.253,
+    0.301,
+    0.387
+   ],
+   "r": 0.125,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0121,
+    "r left over (seen minus expected)": 0.125,
+    "z": 10.3,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.316,
+     0.311,
+     0.313
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.082,
+    "sd of shuffles": 0.0073,
+    "r left over (seen minus expected)": 0.043,
+    "z": 5.9,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.276,
+     0.302,
+     0.364
+    ]
+   }
+  },
+  "k / t, second or later in the word, Currier B": {
+   "words": 57,
+   "pages": 27,
+   "share of second form": 0.228,
+   "share by third (left, middle, right)": [
+    0.167,
+    0.217,
+    0.273
+   ],
+   "r": 0.241,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.002,
+    "sd of shuffles": 0.1988,
+    "r left over (seen minus expected)": 0.244,
+    "z": 1.2,
+    "share of shuffles as far out (one side)": 0.1159,
+    "share by third expected": [
+     0.182,
+     0.235,
+     0.246
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.241,
+    "sd of shuffles": 0.0,
+    "r left over (seen minus expected)": 0.0,
+    "z": 0.5,
+    "share of shuffles as far out (one side)": 1.0,
+    "share by third expected": [
+     0.167,
+     0.217,
+     0.273
+    ]
+   }
+  },
+  "ckh / cth, Currier B": {
+   "words": 571,
+   "pages": 63,
+   "share of second form": 0.345,
+   "share by third (left, middle, right)": [
+    0.304,
+    0.347,
+    0.39
+   ],
+   "r": 0.094,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0442,
+    "r left over (seen minus expected)": 0.096,
+    "z": 2.2,
+    "share of shuffles as far out (one side)": 0.02,
+    "share by third expected": [
+     0.342,
+     0.352,
+     0.338
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.073,
+    "sd of shuffles": 0.0237,
+    "r left over (seen minus expected)": 0.021,
+    "z": 0.9,
+    "share of shuffles as far out (one side)": 0.1808,
+    "share by third expected": [
+     0.313,
+     0.347,
+     0.379
+    ]
+   }
+  },
+  "cph / cfh, Currier B": {
+   "words": 70,
+   "pages": 40,
+   "share of second form": 0.286,
+   "share by third (left, middle, right)": [
+    0.273,
+    0.333,
+    0.176
+   ],
+   "r": 0.042,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.003,
+    "sd of shuffles": 0.2104,
+    "r left over (seen minus expected)": 0.039,
+    "z": 0.2,
+    "share of shuffles as far out (one side)": 0.4446,
+    "share by third expected": [
+     0.279,
+     0.33,
+     0.18
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.112,
+    "sd of shuffles": 0.0621,
+    "r left over (seen minus expected)": -0.07,
+    "z": -1.1,
+    "share of shuffles as far out (one side)": 0.2687,
+    "share by third expected": [
+     0.228,
+     0.345,
+     0.176
+    ]
+   }
+  },
+  "p / f, Currier B": {
+   "words": 591,
+   "pages": 65,
+   "share of second form": 0.249,
+   "share by third (left, middle, right)": [
+    0.244,
+    0.267,
+    0.228
+   ],
+   "r": 0.011,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0444,
+    "r left over (seen minus expected)": 0.012,
+    "z": 0.3,
+    "share of shuffles as far out (one side)": 0.4096,
+    "share by third expected": [
+     0.262,
+     0.258,
+     0.229
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.002,
+    "sd of shuffles": 0.0142,
+    "r left over (seen minus expected)": 0.008,
+    "z": 0.6,
+    "share of shuffles as far out (one side)": 0.2937,
+    "share by third expected": [
+     0.244,
+     0.273,
+     0.219
+    ]
+   }
+  },
+  "k or t / p or f (first gallows: plain or with loop), Currier B": {
+   "words": 7305,
+   "pages": 66,
+   "share of second form": 0.079,
+   "share by third (left, middle, right)": [
+    0.059,
+    0.083,
+    0.092
+   ],
+   "r": 0.051,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0119,
+    "r left over (seen minus expected)": 0.05,
+    "z": 4.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.08,
+     0.079,
+     0.079
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.038,
+    "sd of shuffles": 0.0046,
+    "r left over (seen minus expected)": 0.013,
+    "z": 2.8,
+    "share of shuffles as far out (one side)": 0.004,
+    "share by third expected": [
+     0.066,
+     0.081,
+     0.088
+    ]
+   }
+  },
+  "-ain / -aiin, Currier A": {
+   "words": 706,
+   "pages": 82,
+   "share of second form": 0.848,
+   "share by third (left, middle, right)": [
+    0.861,
+    0.857,
+    0.827
+   ],
+   "r": -0.031,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.002,
+    "sd of shuffles": 0.0401,
+    "r left over (seen minus expected)": -0.029,
+    "z": -0.7,
+    "share of shuffles as far out (one side)": 0.2408,
+    "share by third expected": [
+     0.86,
+     0.839,
+     0.85
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.023,
+    "sd of shuffles": 0.0259,
+    "r left over (seen minus expected)": -0.008,
+    "z": -0.3,
+    "share of shuffles as far out (one side)": 0.3796,
+    "share by third expected": [
+     0.86,
+     0.852,
+     0.835
+    ]
+   }
+  },
+  "one e / two e, Currier A": {
+   "words": 532,
+   "pages": 80,
+   "share of second form": 0.393,
+   "share by third (left, middle, right)": [
+    0.414,
+    0.335,
+    0.466
+   ],
+   "r": 0.024,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0472,
+    "r left over (seen minus expected)": 0.025,
+    "z": 0.5,
+    "share of shuffles as far out (one side)": 0.2947,
+    "share by third expected": [
+     0.378,
+     0.392,
+     0.413
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.001,
+    "sd of shuffles": 0.0216,
+    "r left over (seen minus expected)": 0.025,
+    "z": 1.2,
+    "share of shuffles as far out (one side)": 0.1319,
+    "share by third expected": [
+     0.421,
+     0.344,
+     0.442
+    ]
+   }
+  },
+  "ch / sh, every one in the word, Currier A": {
+   "words": 2690,
+   "pages": 84,
+   "share of second form": 0.262,
+   "share by third (left, middle, right)": [
+    0.326,
+    0.249,
+    0.209
+   ],
+   "r": -0.105,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0195,
+    "r left over (seen minus expected)": -0.105,
+    "z": -5.4,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.264,
+     0.26,
+     0.264
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.084,
+    "sd of shuffles": 0.0097,
+    "r left over (seen minus expected)": -0.021,
+    "z": -2.1,
+    "share of shuffles as far out (one side)": 0.016,
+    "share by third expected": [
+     0.316,
+     0.25,
+     0.219
+    ]
+   }
+  },
+  "ch / sh, second or later in the word, Currier A": {
+   "words": 105,
+   "pages": 54,
+   "share of second form": 0.143,
+   "share by third (left, middle, right)": [
+    0.054,
+    0.194,
+    0.188
+   ],
+   "r": 0.238,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.003,
+    "sd of shuffles": 0.1396,
+    "r left over (seen minus expected)": 0.234,
+    "z": 1.7,
+    "share of shuffles as far out (one side)": 0.0549,
+    "share by third expected": [
+     0.072,
+     0.224,
+     0.133
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.238,
+    "sd of shuffles": 0.0,
+    "r left over (seen minus expected)": -0.0,
+    "z": -1.0,
+    "share of shuffles as far out (one side)": 1.0,
+    "share by third expected": [
+     0.054,
+     0.194,
+     0.188
+    ]
+   }
+  },
+  "k / t, every one in the word, Currier A": {
+   "words": 1882,
+   "pages": 84,
+   "share of second form": 0.382,
+   "share by third (left, middle, right)": [
+    0.318,
+    0.39,
+    0.43
+   ],
+   "r": 0.1,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.0,
+    "sd of shuffles": 0.0236,
+    "r left over (seen minus expected)": 0.1,
+    "z": 4.2,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.375,
+     0.382,
+     0.386
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.101,
+    "sd of shuffles": 0.0091,
+    "r left over (seen minus expected)": -0.001,
+    "z": -0.1,
+    "share of shuffles as far out (one side)": 0.4685,
+    "share by third expected": [
+     0.322,
+     0.386,
+     0.433
+    ]
+   }
+  },
+  "k / t, second or later in the word, Currier A": {
+   "words": 13,
+   "pages": 13,
+   "share of second form": 0.154,
+   "share by third (left, middle, right)": [
+    0.0,
+    0.167,
+    0.167
+   ],
+   "r": null
+  },
+  "ckh / cth, Currier A": {
+   "words": 461,
+   "pages": 81,
+   "share of second form": 0.638,
+   "share by third (left, middle, right)": [
+    0.547,
+    0.655,
+    0.709
+   ],
+   "r": 0.142,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.0,
+    "sd of shuffles": 0.0523,
+    "r left over (seen minus expected)": 0.142,
+    "z": 2.7,
+    "share of shuffles as far out (one side)": 0.003,
+    "share by third expected": [
+     0.625,
+     0.641,
+     0.647
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.108,
+    "sd of shuffles": 0.0251,
+    "r left over (seen minus expected)": 0.034,
+    "z": 1.4,
+    "share of shuffles as far out (one side)": 0.1029,
+    "share by third expected": [
+     0.578,
+     0.639,
+     0.701
+    ]
+   }
+  },
+  "cph / cfh, Currier A": {
+   "words": 92,
+   "pages": 53,
+   "share of second form": 0.261,
+   "share by third (left, middle, right)": [
+    0.267,
+    0.25,
+    0.273
+   ],
+   "r": 0.043,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.009,
+    "sd of shuffles": 0.1454,
+    "r left over (seen minus expected)": 0.034,
+    "z": 0.2,
+    "share of shuffles as far out (one side)": 0.4156,
+    "share by third expected": [
+     0.208,
+     0.347,
+     0.177
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": 0.092,
+    "sd of shuffles": 0.0677,
+    "r left over (seen minus expected)": -0.048,
+    "z": -0.7,
+    "share of shuffles as far out (one side)": 0.2507,
+    "share by third expected": [
+     0.233,
+     0.288,
+     0.249
+    ]
+   }
+  },
+  "p / f, Currier A": {
+   "words": 197,
+   "pages": 66,
+   "share of second form": 0.279,
+   "share by third (left, middle, right)": [
+    0.468,
+    0.204,
+    0.262
+   ],
+   "r": -0.189,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": 0.004,
+    "sd of shuffles": 0.0948,
+    "r left over (seen minus expected)": -0.193,
+    "z": -2.0,
+    "share of shuffles as far out (one side)": 0.016,
+    "share by third expected": [
+     0.321,
+     0.253,
+     0.299
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.167,
+    "sd of shuffles": 0.0235,
+    "r left over (seen minus expected)": -0.022,
+    "z": -0.9,
+    "share of shuffles as far out (one side)": 0.001,
+    "share by third expected": [
+     0.458,
+     0.204,
+     0.273
+    ]
+   }
+  },
+  "k or t / p or f (first gallows: plain or with loop), Currier A": {
+   "words": 2061,
+   "pages": 84,
+   "share of second form": 0.094,
+   "share by third (left, middle, right)": [
+    0.082,
+    0.114,
+    0.073
+   ],
+   "r": -0.017,
+   "shuffled inside page": {
+    "r expected (mean of shuffles)": -0.0,
+    "sd of shuffles": 0.023,
+    "r left over (seen minus expected)": -0.017,
+    "z": -0.7,
+    "share of shuffles as far out (one side)": 0.2368,
+    "share by third expected": [
+     0.094,
+     0.093,
+     0.096
+    ]
+   },
+   "shuffled inside page and stem": {
+    "r expected (mean of shuffles)": -0.015,
+    "sd of shuffles": 0.0075,
+    "r left over (seen minus expected)": -0.002,
+    "z": -0.3,
+    "share of shuffles as far out (one side)": 0.4026,
+    "share by third expected": [
+     0.082,
+     0.113,
+     0.074
+    ]
+   }
+  }
+ },
+ "e: previous word's last sign": {
+  "ch / sh, Currier B": {
+   "y": {
+    "words": 2291,
+    "share of second form": 0.285,
+    "share of left-third words with this before": 0.363,
+    "share of right-third words with this before": 0.416
+   },
+   "n": {
+    "words": 1233,
+    "share of second form": 0.317,
+    "share of left-third words with this before": 0.236,
+    "share of right-third words with this before": 0.215
+   },
+   "l": {
+    "words": 956,
+    "share of second form": 0.359,
+    "share of left-third words with this before": 0.17,
+    "share of right-third words with this before": 0.17
+   },
+   "r": {
+    "words": 865,
+    "share of second form": 0.391,
+    "share of left-third words with this before": 0.161,
+    "share of right-third words with this before": 0.149
+   },
+   "s": {
+    "words": 97,
+    "share of second form": 0.412,
+    "share of left-third words with this before": 0.021,
+    "share of right-third words with this before": 0.012
+   },
+   "d": {
+    "words": 79,
+    "share of second form": 0.253,
+    "share of left-third words with this before": 0.013,
+    "share of right-third words with this before": 0.015
+   },
+   "o": {
+    "words": 79,
+    "share of second form": 0.165,
+    "share of left-third words with this before": 0.023,
+    "share of right-third words with this before": 0.008
+   },
+   "k": {
+    "words": 29,
+    "share of second form": 0.276,
+    "share of left-third words with this before": 0.004,
+    "share of right-third words with this before": 0.004
+   }
+  },
+  "k / t, Currier B": {
+   "y": {
+    "words": 3871,
+    "share of second form": 0.305,
+    "share of left-third words with this before": 0.554,
+    "share of right-third words with this before": 0.556
+   },
+   "n": {
+    "words": 1004,
+    "share of second form": 0.355,
+    "share of left-third words with this before": 0.157,
+    "share of right-third words with this before": 0.147
+   },
+   "l": {
+    "words": 830,
+    "share of second form": 0.28,
+    "share of left-third words with this before": 0.122,
+    "share of right-third words with this before": 0.127
+   },
+   "r": {
+    "words": 670,
+    "share of second form": 0.363,
+    "share of left-third words with this before": 0.103,
+    "share of right-third words with this before": 0.117
+   },
+   "o": {
+    "words": 115,
+    "share of second form": 0.122,
+    "share of left-third words with this before": 0.024,
+    "share of right-third words with this before": 0.017
+   },
+   "d": {
+    "words": 103,
+    "share of second form": 0.34,
+    "share of left-third words with this before": 0.017,
+    "share of right-third words with this before": 0.013
+   },
+   "s": {
+    "words": 69,
+    "share of second form": 0.348,
+    "share of left-third words with this before": 0.013,
+    "share of right-third words with this before": 0.009
+   },
+   "m": {
+    "words": 25,
+    "share of second form": 0.52,
+    "share of left-third words with this before": 0.002,
+    "share of right-third words with this before": 0.006
+   }
+  }
+ },
+ "f: texts not from the book": {
+  "blind reading 2, text X (real)": {
+   "ch / sh": {
+    "words": 1800,
+    "pages": 15,
+    "share of second form": 0.342,
+    "share by third (left, middle, right)": [
+     0.432,
+     0.323,
+     0.257
+    ],
+    "r": -0.149,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0233,
+     "r left over (seen minus expected)": -0.149,
+     "z": -6.4,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.345,
+      0.341,
+      0.339
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.106,
+     "sd of shuffles": 0.0156,
+     "r left over (seen minus expected)": -0.043,
+     "z": -2.8,
+     "share of shuffles as far out (one side)": 0.004,
+     "share by third expected": [
+      0.415,
+      0.317,
+      0.288
+     ]
+    }
+   },
+   "k / t": {
+    "words": 2328,
+    "pages": 15,
+    "share of second form": 0.331,
+    "share by third (left, middle, right)": [
+     0.238,
+     0.321,
+     0.431
+    ],
+    "r": 0.173,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.001,
+     "sd of shuffles": 0.02,
+     "r left over (seen minus expected)": 0.172,
+     "z": 8.6,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.334,
+      0.33,
+      0.329
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.098,
+     "sd of shuffles": 0.0132,
+     "r left over (seen minus expected)": 0.075,
+     "z": 5.7,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.279,
+      0.326,
+      0.385
+     ]
+    }
+   }
+  },
+  "blind reading 2, text Y (line maker 2)": {
+   "ch / sh": {
+    "words": 1760,
+    "pages": 15,
+    "share of second form": 0.351,
+    "share by third (left, middle, right)": [
+     0.347,
+     0.351,
+     0.356
+    ],
+    "r": 0.004,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0243,
+     "r left over (seen minus expected)": 0.005,
+     "z": 0.2,
+     "share of shuffles as far out (one side)": 0.4172,
+     "share by third expected": [
+      0.351,
+      0.351,
+      0.35
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.009,
+     "sd of shuffles": 0.0121,
+     "r left over (seen minus expected)": -0.005,
+     "z": -0.4,
+     "share of shuffles as far out (one side)": 0.3533,
+     "share by third expected": [
+      0.342,
+      0.351,
+      0.36
+     ]
+    }
+   },
+   "k / t": {
+    "words": 2027,
+    "pages": 15,
+    "share of second form": 0.381,
+    "share by third (left, middle, right)": [
+     0.37,
+     0.372,
+     0.404
+    ],
+    "r": 0.017,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0226,
+     "r left over (seen minus expected)": 0.018,
+     "z": 0.8,
+     "share of shuffles as far out (one side)": 0.2315,
+     "share by third expected": [
+      0.377,
+      0.381,
+      0.384
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.015,
+     "sd of shuffles": 0.0121,
+     "r left over (seen minus expected)": 0.001,
+     "z": 0.1,
+     "share of shuffles as far out (one side)": 0.4451,
+     "share by third expected": [
+      0.372,
+      0.374,
+      0.399
+     ]
+    }
+   }
+  },
+  "the same 15 real pages read straight from the transliteration (check)": {
+   "ch / sh": {
+    "words": 1800,
+    "pages": 15,
+    "share of second form": 0.342,
+    "share by third (left, middle, right)": [
+     0.432,
+     0.323,
+     0.257
+    ],
+    "r": -0.149,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.0,
+     "sd of shuffles": 0.0225,
+     "r left over (seen minus expected)": -0.149,
+     "z": -6.6,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.345,
+      0.34,
+      0.34
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.106,
+     "sd of shuffles": 0.0141,
+     "r left over (seen minus expected)": -0.043,
+     "z": -3.1,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.416,
+      0.317,
+      0.288
+     ]
+    }
+   },
+   "k / t": {
+    "words": 2328,
+    "pages": 15,
+    "share of second form": 0.331,
+    "share by third (left, middle, right)": [
+     0.238,
+     0.321,
+     0.431
+    ],
+    "r": 0.173,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.0,
+     "sd of shuffles": 0.0209,
+     "r left over (seen minus expected)": 0.173,
+     "z": 8.2,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.334,
+      0.33,
+      0.329
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.098,
+     "sd of shuffles": 0.0134,
+     "r left over (seen minus expected)": 0.075,
+     "z": 5.6,
+     "share of shuffles as far out (one side)": 0.002,
+     "share by third expected": [
+      0.279,
+      0.326,
+      0.385
+     ]
+    }
+   }
+  },
+  "Timm and Schinner published sample (pages of 29 lines)": {
+   "ch / sh": {
+    "words": 3561,
+    "pages": 42,
+    "share of second form": 0.202,
+    "share by third (left, middle, right)": [
+     0.207,
+     0.202,
+     0.197
+    ],
+    "r": -0.012,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0168,
+     "r left over (seen minus expected)": -0.011,
+     "z": -0.6,
+     "share of shuffles as far out (one side)": 0.2475,
+     "share by third expected": [
+      0.201,
+      0.203,
+      0.202
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.013,
+     "sd of shuffles": 0.0104,
+     "r left over (seen minus expected)": 0.001,
+     "z": 0.1,
+     "share of shuffles as far out (one side)": 0.481,
+     "share by third expected": [
+      0.214,
+      0.196,
+      0.199
+     ]
+    }
+   },
+   "k / t": {
+    "words": 1080,
+    "pages": 42,
+    "share of second form": 0.354,
+    "share by third (left, middle, right)": [
+     0.365,
+     0.347,
+     0.354
+    ],
+    "r": -0.024,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.002,
+     "sd of shuffles": 0.0286,
+     "r left over (seen minus expected)": -0.026,
+     "z": -0.9,
+     "share of shuffles as far out (one side)": 0.1796,
+     "share by third expected": [
+      0.343,
+      0.354,
+      0.364
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.003,
+     "sd of shuffles": 0.0188,
+     "r left over (seen minus expected)": -0.022,
+     "z": -1.2,
+     "share of shuffles as far out (one side)": 0.1297,
+     "share by third expected": [
+      0.351,
+      0.348,
+      0.365
+     ]
+    }
+   }
+  },
+  "line maker 1, seed 1 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5392,
+    "pages": 66,
+    "share of second form": 0.306,
+    "share by third (left, middle, right)": [
+     0.318,
+     0.299,
+     0.303
+    ],
+    "r": -0.005,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0134,
+     "r left over (seen minus expected)": -0.005,
+     "z": -0.3,
+     "share of shuffles as far out (one side)": 0.3613,
+     "share by third expected": [
+      0.308,
+      0.306,
+      0.303
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0055,
+     "r left over (seen minus expected)": -0.003,
+     "z": -0.6,
+     "share of shuffles as far out (one side)": 0.2455,
+     "share by third expected": [
+      0.314,
+      0.301,
+      0.305
+     ]
+    }
+   },
+   "k / t": {
+    "words": 5443,
+    "pages": 66,
+    "share of second form": 0.342,
+    "share by third (left, middle, right)": [
+     0.339,
+     0.347,
+     0.336
+    ],
+    "r": -0.003,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0131,
+     "r left over (seen minus expected)": -0.002,
+     "z": -0.2,
+     "share of shuffles as far out (one side)": 0.4072,
+     "share by third expected": [
+      0.341,
+      0.342,
+      0.341
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.008,
+     "sd of shuffles": 0.0053,
+     "r left over (seen minus expected)": 0.004,
+     "z": 0.8,
+     "share of shuffles as far out (one side)": 0.2136,
+     "share by third expected": [
+      0.344,
+      0.342,
+      0.34
+     ]
+    }
+   }
+  },
+  "line maker 1, seed 2 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5449,
+    "pages": 66,
+    "share of second form": 0.317,
+    "share by third (left, middle, right)": [
+     0.323,
+     0.322,
+     0.305
+    ],
+    "r": -0.016,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.014,
+     "r left over (seen minus expected)": -0.016,
+     "z": -1.1,
+     "share of shuffles as far out (one side)": 0.1457,
+     "share by third expected": [
+      0.319,
+      0.316,
+      0.317
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.012,
+     "sd of shuffles": 0.0057,
+     "r left over (seen minus expected)": -0.004,
+     "z": -0.7,
+     "share of shuffles as far out (one side)": 0.2615,
+     "share by third expected": [
+      0.322,
+      0.32,
+      0.309
+     ]
+    }
+   },
+   "k / t": {
+    "words": 5430,
+    "pages": 65,
+    "share of second form": 0.322,
+    "share by third (left, middle, right)": [
+     0.321,
+     0.312,
+     0.336
+    ],
+    "r": 0.008,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.001,
+     "sd of shuffles": 0.0134,
+     "r left over (seen minus expected)": 0.007,
+     "z": 0.6,
+     "share of shuffles as far out (one side)": 0.3194,
+     "share by third expected": [
+      0.324,
+      0.318,
+      0.324
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.008,
+     "sd of shuffles": 0.0055,
+     "r left over (seen minus expected)": -0.0,
+     "z": -0.0,
+     "share of shuffles as far out (one side)": 0.505,
+     "share by third expected": [
+      0.32,
+      0.315,
+      0.332
+     ]
+    }
+   }
+  },
+  "line maker 2, seed 1 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5539,
+    "pages": 66,
+    "share of second form": 0.307,
+    "share by third (left, middle, right)": [
+     0.312,
+     0.305,
+     0.304
+    ],
+    "r": -0.008,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.001,
+     "sd of shuffles": 0.0135,
+     "r left over (seen minus expected)": -0.009,
+     "z": -0.6,
+     "share of shuffles as far out (one side)": 0.2715,
+     "share by third expected": [
+      0.308,
+      0.307,
+      0.306
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.003,
+     "sd of shuffles": 0.0064,
+     "r left over (seen minus expected)": -0.004,
+     "z": -0.7,
+     "share of shuffles as far out (one side)": 0.2615,
+     "share by third expected": [
+      0.311,
+      0.303,
+      0.309
+     ]
+    }
+   },
+   "k / t": {
+    "words": 6031,
+    "pages": 66,
+    "share of second form": 0.36,
+    "share by third (left, middle, right)": [
+     0.369,
+     0.359,
+     0.354
+    ],
+    "r": -0.005,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0128,
+     "r left over (seen minus expected)": -0.005,
+     "z": -0.4,
+     "share of shuffles as far out (one side)": 0.3573,
+     "share by third expected": [
+      0.361,
+      0.36,
+      0.36
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.007,
+     "sd of shuffles": 0.0069,
+     "r left over (seen minus expected)": 0.002,
+     "z": 0.2,
+     "share of shuffles as far out (one side)": 0.4052,
+     "share by third expected": [
+      0.369,
+      0.361,
+      0.352
+     ]
+    }
+   }
+  },
+  "line maker 2, seed 2 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5696,
+    "pages": 66,
+    "share of second form": 0.318,
+    "share by third (left, middle, right)": [
+     0.321,
+     0.313,
+     0.325
+    ],
+    "r": 0.003,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.0,
+     "sd of shuffles": 0.0133,
+     "r left over (seen minus expected)": 0.003,
+     "z": 0.2,
+     "share of shuffles as far out (one side)": 0.4132,
+     "share by third expected": [
+      0.319,
+      0.318,
+      0.318
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.003,
+     "sd of shuffles": 0.0066,
+     "r left over (seen minus expected)": 0.007,
+     "z": 1.0,
+     "share of shuffles as far out (one side)": 0.1637,
+     "share by third expected": [
+      0.323,
+      0.314,
+      0.32
+     ]
+    }
+   },
+   "k / t": {
+    "words": 5915,
+    "pages": 66,
+    "share of second form": 0.329,
+    "share by third (left, middle, right)": [
+     0.342,
+     0.319,
+     0.332
+    ],
+    "r": -0.006,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.001,
+     "sd of shuffles": 0.0129,
+     "r left over (seen minus expected)": -0.007,
+     "z": -0.6,
+     "share of shuffles as far out (one side)": 0.3014,
+     "share by third expected": [
+      0.327,
+      0.331,
+      0.329
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0074,
+     "r left over (seen minus expected)": -0.006,
+     "z": -0.8,
+     "share of shuffles as far out (one side)": 0.2196,
+     "share by third expected": [
+      0.335,
+      0.32,
+      0.337
+     ]
+    }
+   }
+  },
+  "line maker 3, seed 1 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5274,
+    "pages": 66,
+    "share of second form": 0.304,
+    "share by third (left, middle, right)": [
+     0.316,
+     0.3,
+     0.297
+    ],
+    "r": -0.013,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0135,
+     "r left over (seen minus expected)": -0.012,
+     "z": -0.9,
+     "share of shuffles as far out (one side)": 0.1816,
+     "share by third expected": [
+      0.302,
+      0.307,
+      0.3
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.01,
+     "sd of shuffles": 0.0085,
+     "r left over (seen minus expected)": -0.002,
+     "z": -0.3,
+     "share of shuffles as far out (one side)": 0.4012,
+     "share by third expected": [
+      0.309,
+      0.306,
+      0.295
+     ]
+    }
+   },
+   "k / t": {
+    "words": 6114,
+    "pages": 66,
+    "share of second form": 0.363,
+    "share by third (left, middle, right)": [
+     0.361,
+     0.37,
+     0.353
+    ],
+    "r": -0.006,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0128,
+     "r left over (seen minus expected)": -0.006,
+     "z": -0.4,
+     "share of shuffles as far out (one side)": 0.3453,
+     "share by third expected": [
+      0.361,
+      0.366,
+      0.36
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.01,
+     "sd of shuffles": 0.0077,
+     "r left over (seen minus expected)": -0.016,
+     "z": -2.1,
+     "share of shuffles as far out (one side)": 0.018,
+     "share by third expected": [
+      0.354,
+      0.366,
+      0.366
+     ]
+    }
+   }
+  },
+  "line maker 3, seed 2 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5324,
+    "pages": 66,
+    "share of second form": 0.305,
+    "share by third (left, middle, right)": [
+     0.295,
+     0.325,
+     0.287
+    ],
+    "r": -0.011,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.001,
+     "sd of shuffles": 0.0141,
+     "r left over (seen minus expected)": -0.01,
+     "z": -0.7,
+     "share of shuffles as far out (one side)": 0.2395,
+     "share by third expected": [
+      0.304,
+      0.305,
+      0.306
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.004,
+     "sd of shuffles": 0.0083,
+     "r left over (seen minus expected)": -0.007,
+     "z": -0.8,
+     "share of shuffles as far out (one side)": 0.2056,
+     "share by third expected": [
+      0.296,
+      0.319,
+      0.294
+     ]
+    }
+   },
+   "k / t": {
+    "words": 6336,
+    "pages": 66,
+    "share of second form": 0.345,
+    "share by third (left, middle, right)": [
+     0.351,
+     0.346,
+     0.337
+    ],
+    "r": -0.02,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0125,
+     "r left over (seen minus expected)": -0.02,
+     "z": -1.6,
+     "share of shuffles as far out (one side)": 0.0659,
+     "share by third expected": [
+      0.347,
+      0.343,
+      0.346
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.018,
+     "sd of shuffles": 0.0078,
+     "r left over (seen minus expected)": -0.001,
+     "z": -0.2,
+     "share of shuffles as far out (one side)": 0.4351,
+     "share by third expected": [
+      0.352,
+      0.345,
+      0.337
+     ]
+    }
+   }
+  },
+  "line maker 4, seed 1 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 5096,
+    "pages": 66,
+    "share of second form": 0.338,
+    "share by third (left, middle, right)": [
+     0.354,
+     0.334,
+     0.329
+    ],
+    "r": -0.023,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.001,
+     "sd of shuffles": 0.0133,
+     "r left over (seen minus expected)": -0.024,
+     "z": -1.8,
+     "share of shuffles as far out (one side)": 0.0479,
+     "share by third expected": [
+      0.336,
+      0.338,
+      0.34
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.011,
+     "sd of shuffles": 0.0073,
+     "r left over (seen minus expected)": -0.012,
+     "z": -1.7,
+     "share of shuffles as far out (one side)": 0.0499,
+     "share by third expected": [
+      0.345,
+      0.337,
+      0.333
+     ]
+    }
+   },
+   "k / t": {
+    "words": 6040,
+    "pages": 66,
+    "share of second form": 0.35,
+    "share by third (left, middle, right)": [
+     0.334,
+     0.359,
+     0.352
+    ],
+    "r": 0.023,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": 0.001,
+     "sd of shuffles": 0.0132,
+     "r left over (seen minus expected)": 0.022,
+     "z": 1.7,
+     "share of shuffles as far out (one side)": 0.0539,
+     "share by third expected": [
+      0.348,
+      0.35,
+      0.351
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": 0.012,
+     "sd of shuffles": 0.0069,
+     "r left over (seen minus expected)": 0.011,
+     "z": 1.6,
+     "share of shuffles as far out (one side)": 0.0579,
+     "share by third expected": [
+      0.342,
+      0.356,
+      0.349
+     ]
+    }
+   }
+  },
+  "line maker 4, seed 2 (all open Currier B page shapes)": {
+   "ch / sh": {
+    "words": 4917,
+    "pages": 66,
+    "share of second form": 0.279,
+    "share by third (left, middle, right)": [
+     0.296,
+     0.268,
+     0.277
+    ],
+    "r": -0.015,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0143,
+     "r left over (seen minus expected)": -0.015,
+     "z": -1.1,
+     "share of shuffles as far out (one side)": 0.1517,
+     "share by third expected": [
+      0.28,
+      0.279,
+      0.278
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.01,
+     "sd of shuffles": 0.0072,
+     "r left over (seen minus expected)": -0.005,
+     "z": -0.7,
+     "share of shuffles as far out (one side)": 0.2355,
+     "share by third expected": [
+      0.29,
+      0.27,
+      0.281
+     ]
+    }
+   },
+   "k / t": {
+    "words": 6041,
+    "pages": 66,
+    "share of second form": 0.353,
+    "share by third (left, middle, right)": [
+     0.357,
+     0.361,
+     0.336
+    ],
+    "r": -0.011,
+    "shuffled inside page": {
+     "r expected (mean of shuffles)": -0.0,
+     "sd of shuffles": 0.0125,
+     "r left over (seen minus expected)": -0.011,
+     "z": -0.9,
+     "share of shuffles as far out (one side)": 0.2116,
+     "share by third expected": [
+      0.35,
+      0.355,
+      0.353
+     ]
+    },
+    "shuffled inside page and stem": {
+     "r expected (mean of shuffles)": -0.006,
+     "sd of shuffles": 0.0063,
+     "r left over (seen minus expected)": -0.005,
+     "z": -0.8,
+     "share of shuffles as far out (one side)": 0.2275,
+     "share by third expected": [
+      0.358,
+      0.355,
+      0.345
+     ]
+    }
+   }
+  }
+ },
+ "tests run (shuffle comparisons and fits, counted roughly)": 186
+}

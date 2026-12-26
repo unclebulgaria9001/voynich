@@ -144,3 +144,14 @@ How it is cut:
 | Source | Lisa Fagin Davis, "How Many Glyphs and How Many Scribes? Digital Paleography and the Voynich Manuscript", *Manuscript Studies* 5(1), 2020 |
 | How we have it | The hand of each page is carried in the Zandbergen-Landini transliteration file; nothing else was taken |
 | Used for | `HANDS.md` |
+
+## Place in the line (26 December 2026)
+
+Used in [PLACE.md](PLACE.md) and [WIDTH.md](WIDTH.md). Read on the web; nothing was copied into this repository.
+
+| Work | What we took from it | Link |
+|---|---|---|
+| P. Feaster, "Rightward and Downward Grapheme Distributions in the Voynich Manuscript", 2022 | The first report that `sh` words sit left of `ch` words and `t` words right of `k` words in a line. We found the same drift later and then found his paper | https://ceur-ws.org/Vol-3313/paper12.pdf |
+| E. M. Smith with M. Ponzi, "Word Position in Quire 20", 2017 | Extra `ch` and `sh` on the second word of a line | https://agnosticvoynich.wordpress.com/2017/01/17/word-position-in-quire-20/ |
+| Stafford, "Seven Habits of Highly Eccentric Paragraphs", 2022 | Tall signs by scribe and place; searched by keyword only | https://ceur-ws.org/Vol-3313/paper13.pdf |
+| P. Currier, papers of 1976 | "The line is a functional entity" | https://www.voynich.nu/extra/curr_main.html |

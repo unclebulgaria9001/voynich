@@ -1,0 +1,25 @@
+B ch / sh {"words": 5700, "pages": 66, "share of second form": 0.321, "share by third (left, middle, right)": [0.402, 0.307, 0.24], "r": -0.15, "shuffled inside page": {"r expected (mean of shuffles)": -0.001, "sd of shuffles": 0.0131, "r left over (seen minus expected)": -0.149, "z": -11.4, "share of shuffles as far out (one side)": 0.001, "share by third expected": [0.321, 0.322, 0.32]}, "shuffled inside 
+B k / t {"words": 6741, "pages": 66, "share of second form": 0.314, "share by third (left, middle, right)": [0.253, 0.302, 0.388], "r": 0.126, "shuffled inside page": {"r expected (mean of shuffles)": 0.001, "sd of shuffles": 0.0119, "r left over (seen minus expected)": 0.125, "z": 10.5, "share of shuffles as far out (one side)": 0.001, "share by third expected": [0.317, 0.312, 0.314]}, "shuffled inside p
+A ch / sh {"words": 2585, "pages": 84, "share of second form": 0.267, "share by third (left, middle, right)": [0.339, 0.25, 0.21], "r": -0.113, "shuffled inside page": {"r expected (mean of shuffles)": -0.001, "sd of shuffles": 0.0207, "r left over (seen minus expected)": -0.112, "z": -5.4, "share of shuffles as far out (one side)": 0.001, "share by third expected": [0.27, 0.265, 0.268]}, "shuffled inside p
+A k / t {"words": 1869, "pages": 84, "share of second form": 0.383, "share by third (left, middle, right)": [0.318, 0.392, 0.433], "r": 0.103, "shuffled inside page": {"r expected (mean of shuffles)": 0.001, "sd of shuffles": 0.0238, "r left over (seen minus expected)": 0.102, "z": 4.3, "share of shuffles as far out (one side)": 0.001, "share by third expected": [0.376, 0.384, 0.388]}, "shuffled inside pa
+[10s] a, e done
+[11s] b done
+[28s] c done
+[37s] d done
+  line maker 1: 5s
+  line maker 2: 10s
+  line maker 3: 5s
+  line maker 4: 5s
+blind reading 2, text X (real) {'ch / sh': -0.149, 'k / t': 0.173}
+blind reading 2, text Y (line maker 2) {'ch / sh': 0.004, 'k / t': 0.017}
+the same 15 real pages read straight from the transliteration (check) {'ch / sh': -0.149, 'k / t': 0.173}
+Timm and Schinner published sample (pages of 29 lines) {'ch / sh': -0.012, 'k / t': -0.024}
+line maker 1, seed 1 (all open Currier B page shapes) {'ch / sh': -0.005, 'k / t': -0.003}
+line maker 1, seed 2 (all open Currier B page shapes) {'ch / sh': -0.016, 'k / t': 0.008}
+line maker 2, seed 1 (all open Currier B page shapes) {'ch / sh': -0.008, 'k / t': -0.005}
+line maker 2, seed 2 (all open Currier B page shapes) {'ch / sh': 0.003, 'k / t': -0.006}
+line maker 3, seed 1 (all open Currier B page shapes) {'ch / sh': -0.013, 'k / t': -0.006}
+line maker 3, seed 2 (all open Currier B page shapes) {'ch / sh': -0.011, 'k / t': -0.02}
+line maker 4, seed 1 (all open Currier B page shapes) {'ch / sh': -0.023, 'k / t': 0.023}
+line maker 4, seed 2 (all open Currier B page shapes) {'ch / sh': -0.015, 'k / t': -0.011}
+[77s] wrote C:\projects\voynich\results\place.json; about 186 tests

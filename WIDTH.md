@@ -67,8 +67,8 @@ because they have their own habits ([LINESTARTS.md](LINESTARTS.md)). Share of th
 **The two same-length choices do follow place in the line, and strongly.** `sh` is commoner early in a line and `t`
 is commoner late, even with the first and last words left out. Neither changes a word's length, so this is not
 about fitting the line. It is one more sign that the line is a unit with a shape of its own
-([LINEBREAK.md](LINEBREAK.md)). That words differ by place in the line is known in general; I have not checked
-whether these two drifts have been reported before.
+([LINEBREAK.md](LINEBREAK.md)). **Both drifts were reported before us**, by P. Feaster in 2022
+(https://ceur-ws.org/Vol-3313/paper12.pdf). The follow-up, with checks he left open, is [PLACE.md](PLACE.md).
 
 ## 4. Across pages: line width and how much fits
 
