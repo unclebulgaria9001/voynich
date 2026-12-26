@@ -2,7 +2,7 @@
 
 The workflow ran end to end on all 24 texts and gave a verdict for each. It said "cannot tell" for 7 of them. For the other 17 it named a kind, and for 9 it gave readable text back.
 
-This page does not score the run: the answer key was not opened while it was written. The scoring was done afterwards, in `BENCH-SCORE.md`. All paths on this page are in the adourish/voynich repository.
+This page does not score the run: the answer key was not opened while it was written. The scoring was done afterwards, in `BENCH-SCORE.md`. All paths on this page are in this repository.
 
 The main finding is about the skills, not the texts. Only steps 0 to 2 could be run as written. The first look, run exactly as written, called t01 "random", and t01 then read back as Italian with its letters shuffled inside words. It also called t07 and t12 random, which the later checks would not confirm. And it reported "reads back" for three texts (t06, t11, t23) that the later checks call meaningless. Everything after step 2 had to be built new for this run (listed below).
 

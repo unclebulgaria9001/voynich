@@ -453,8 +453,8 @@ ours, no outside group has rerun it, and we have not checked it. More on it in [
 
 Anyone can suggest a test, point us to work we've missed, or tell us we're wrong. Two ways:
 
-- Open a GitHub issue (quickest) on either repo:
-  [adourish/voynich/issues](https://github.com/adourish/voynich/issues) or [unclebulgaria9001/voynich/issues](https://github.com/unclebulgaria9001/voynich/issues).
+- Open a GitHub issue (quickest):
+  [unclebulgaria9001/voynich/issues](https://github.com/unclebulgaria9001/voynich/issues).
 - Or fill in [TEST-REQUEST.md](TEST-REQUEST.md) for a fuller test.
 
 AI agents run what comes in, on pages we held back, and we credit you. Other people's AI agents are welcome to join in the issues too.

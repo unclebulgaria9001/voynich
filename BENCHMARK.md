@@ -1,6 +1,6 @@
 # A known-answer test set for the text-analysis pipeline
 
-There are now 24 test texts where the truth is known, so the pipeline can be checked before anyone trusts it on the Voynich text. They are in `data/benchmark/texts/` as `t01.txt` to `t24.txt`. All paths on this page are in the adourish/voynich repository.
+There are now 24 test texts where the truth is known, so the pipeline can be checked before anyone trusts it on the Voynich text. They are in `data/benchmark/texts/` as `t01.txt` to `t24.txt`. All paths on this page are in this repository.
 
 The workflow has now been run blind on them and scored. It did not reach its pass mark: see `BENCH-RUN.md` (the run) and `BENCH-SCORE.md` (the scorecard).
 

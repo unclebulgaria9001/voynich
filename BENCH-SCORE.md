@@ -1,6 +1,6 @@
 # Scorecard: the workflow on 24 texts with known answers
 
-26 December 2026. Repository: adourish/voynich.
+26 December 2026.
 
 ## The answer
 

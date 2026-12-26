@@ -9,7 +9,7 @@ on:
 jobs:
   mirror:
     # Only the main repository mirrors; the copy on the backup account must not run this.
-    if: github.repository == 'adourish/voynich'
+    if: github.repository_owner != 'unclebulgaria9001'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -50,7 +50,7 @@ those Voynich words into one family before counting. So we merged words in sever
   their page (20 shuffles). Neighbour information is corrected by subtracting what shuffled pairs give.
 - Script `src/wordcode_run.py`; results in `results/wordcode_explore_B.json` and `results/wordcode_explore_A.json`.
   A second look at the repeat count is `src/wordcode_check.py`, results in `results/wordcode_check_explore.json`.
-  All these paths are in this repository (adourish/voynich).
+  All these paths are in this repository.
 
 ## Step 1: the book against real texts
 

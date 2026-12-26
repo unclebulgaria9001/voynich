@@ -266,7 +266,7 @@ File: `results/ciphers2_direct_break_B_*_explore.json`.
 
 ## Files
 
-All paths below are in this repository (adourish/voynich).
+All paths below are in this repository.
 
 - `src/ciphers2_make.py`: the ciphers, with self-checks (`python -I src/ciphers2_make.py`).
 - `src/ciphers2_run.py`: measures, distance and direct tests (first half only; it has no path to the second half).
