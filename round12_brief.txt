@@ -1,0 +1,21 @@
+You are one of 13 AI models on a panel advising a statistical study of the Voynich manuscript (Beinecke MS 408, early 1400s, unread script). Answer on your own. Be concrete and brief: about 500 words in total. Plain English. Do not propose meanings for any word and do not claim a solution.
+
+WHERE THE STUDY STANDS (all measured on the typed text; mostly the "Currier B" pages)
+- Not a plain language letter for letter; not a simple substitution, repeating-key cipher, numbers, recipes, or a sorted list / glossary / inventory with one entry per line.
+- Each line is a unit: the link between a word and the next is cut to a fifth or less at a line end, while real Latin, Italian and German prose wrapped into the same lines keeps it.
+- Words are often one sign away from a nearby word. Each page leans toward certain spellings (-ain or -aiin, one e or two, k or t, ch or sh); the lean is visible in the ink; it does not follow the scribe; it goes with the section or place in the book. "sh" is commoner early in a line and "t" late (first reported by Feaster, 2022).
+- Picture labels do not behave like names: a label word turns up in its own section's text no more often than elsewhere.
+- A text-maker with no message matches 5 or 6 of 7 hard measures, but no version yet gets heavy reuse, many once-only words and near copies right together. An earlier panel put "no message" at about 75%.
+- We have harvested 916 published plant identifications for 125 plant pages (about 5 different plants per page). Unrelated sources agree on the species for only 24 pages. Most plant pages have a paragraph beside the plant, not a label; the first word of each such page is usually unique to it.
+- A friendly critic says: the workflow has never been shown to get a right answer on a text where the truth is known, so its verdicts mean nothing yet. We are now running it blind on 24 texts we made with a sealed answer key (real languages under various ciphers, a list, numbers, several kinds of gibberish).
+
+THE OWNER'S IDEA
+"Brute-force dictionary match: keep assigning a meaning to every Voynich word, the same word always getting the same meaning, in every way possible. Then use our measures to throw out the assignments that don't make sense, and let the panel vote on the rest. With many plant pictures and several candidate names each, we also have many possible cribs to look for patterns in."
+Our first reaction: a one-to-one word code leaves word order and repeats unchanged, so we can test all such assignments at once by measuring those on the text as it is; and AI readers will see sense in almost any word string, so voting on "does it make sense" cannot be trusted without controls.
+
+QUESTIONS
+1. THE DICTIONARY MATCH. How would you design this so it cannot fool us? Give the search (what is assigned to what), the score, and the controls that tell a real signal from the fit any large search finds. Is our first reaction right, and what does it miss?
+2. THE PLANT CRIBS. Given the candidate names (several per page, in Latin, Italian, German and possibly other languages), how exactly would you test whether the text beside a plant contains its name? Say which word(s) on the page you would test, how you would handle several candidates per page, and what the comparison against chance should be.
+3. THE PANEL'S OWN ROLE. Where can a panel of AI models be trusted in this (and where not)? Give one protocol for using models as blind judges that would survive a sceptic.
+4. PROVING THE METHOD. Name the three most useful known-answer texts or tests the workflow should pass before anyone believes its verdict on an unknown text (real historical ciphers or hoaxes welcome), and the pass mark you would set.
+5. YOUR NUMBER. What chance do you give that ANY dictionary or crib approach finds a real, checkable signal in this text? One percentage and one sentence.

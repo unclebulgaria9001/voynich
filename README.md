@@ -149,6 +149,7 @@ question, the agreed answer and every model's reply in full.
 | 9: [ROUND9.md](ROUND9.md) | More blind-reading tests | [BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md), [LINEMAKER.md](LINEMAKER.md) |
 | 10: [ROUND10.md](ROUND10.md) | Back to the page photographs: is a finding the book's or the typist's? | [STROKES.md](STROKES.md), [UNDER.md](UNDER.md), [INK.md](INK.md). Also a second blind reading: [BLIND4.md](BLIND4.md) |
 | 11: [ROUND11.md](ROUND11.md) (all 13 models) | What sets a page's spelling, and how to give the text-maker both heavy reuse and many once-only words | Where once-only words come from (in the round's page); the section test in [HANDS.md](HANDS.md); [WIDTH.md](WIDTH.md), [SHEETS.md](SHEETS.md); line maker version 4 in [LINEMAKER.md](LINEMAKER.md) |
+| 12: [ROUND12.md](ROUND12.md) | Can a dictionary match or plant names find anything, and how to keep such a test honest | The word-family test and the blind run on 24 sealed texts (both running); the plant-crib test (designed, not run) |
 
 A short record of what each round asked, what came of it, and every idea still untested is at the end of
 [BRAINSTORM.md](BRAINSTORM.md).
@@ -407,6 +408,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [LISTS.md](LISTS.md) | Could it be a list, a dictionary or an inventory? Mostly no: lines are not sorted, line-first words are not unique, and there is no marker word |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 plant pages; unrelated sources agree on the species for only 24 pages. Data gathering only |
 | [skills/README.md](skills/README.md) | Eleven Claude Code skills that take another mystery text through the same method; the first two run on any text today |
+| [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work, and what to try next |
 | [PLAN.md](PLAN.md) | The steps, with predictions and pass marks written before each result |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
