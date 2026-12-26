@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-26, before any HANDS2 numbers were looked at",
+ "question": "Are a page's spelling habits set by the scribe (hand), by place in the book (section, quire, sheet, page order), or by neither?",
+ "pages": {
+  "explore set": "pages on the 'explore' leaves of data/tie_split.json only (the first half). The 'check' leaves and the held-back leaves are not used for anything new.",
+  "exception": "Step 1 reproduces the published HANDS.md figures, which were made on all open Currier B pages, so step 1 uses all open Currier B pages exactly as HANDS.md did.",
+  "loader": "from loader import load; load() with defaults (open pages only).",
+  "text": "paragraph lines only (line.kind[:1] == 'P')",
+  "languages": "both Currier A and Currier B pages, so that language can be a factor; pages with no language tag are labelled 'none'",
+  "missing hand": "pages with no hand tag are labelled 'none'"
+ },
+ "factors": {
+  "hand": "page.hand (Davis 2020 as carried in the transliteration)",
+  "language": "page.language (A, B, none)",
+  "section": "page.section as tagged in the transliteration; 'text only' kept as its own level",
+  "quire": "page.quire",
+  "sheet": "page.quire + page.bifolio (the folded sheet)",
+  "position": "page order in the bound book (index in the full load() list), standardised; entered as a cubic curve (t, t^2, t^3)"
+ },
+ "switches": {
+  "definitions": "SWITCHES in src/pagetail_run.py, unchanged",
+  "stem control": "each token's value minus its stem's own rate, the stem rate taken over all explore-set tokens of that stem (both languages pooled, so language differences stay visible). Tokens whose stem occurs only once in the explore set are dropped. Page value = mean leftover over the page's tokens.",
+  "page minimum": "15 kept tokens (pagetail MIN_PAGE) for the variance analysis; 5 for the prediction features (fewer -> value set to 0, the stem-controlled average)"
+ },
+ "extra habits (step 4), raw page rates, no stem control": {
+  "qo- start": "share of paragraph words starting 'qo'",
+  "-dy end": "share of paragraph words ending 'dy'",
+  "mean word length": "mean number of signs per paragraph word (glyphs())",
+  "line starts with a tall sign": "share of paragraph lines, not counting the first line of a paragraph, whose first word's first sign is k, t, p, f, ckh, cth, cph or cfh",
+  "line ends in -m": "share of paragraph lines whose last word ends in 'm'",
+  "repeat of previous word": "share of paragraph words (2nd word of a line onward) identical to the word before it on the same line",
+  "page minimum": "50 paragraph words and 5 paragraph lines"
+ },
+ "step 2 model": {
+  "weighting": "every page counts once (equal weights)",
+  "fit": "ordinary least squares with dummy columns for each categorical factor plus the position cubic",
+  "a": "cross-tables of pages (and words): hand by section, hand by quire, hand by language",
+  "b alone": "R^2 of each factor alone, adjusted R^2, and the mean R^2 with that factor's labels shuffled among pages (1,000 shuffles) with its p",
+  "b unique": "drop-one share: R^2(full) - R^2(full without the factor). Main full model = hand + language + section + quire + position. A second full model adds sheet; it is shown but expected to be nearly saturated.",
+  "c structured shuffles (2,000 each)": [
+   "hand beyond section: statistic R^2(section+hand) - R^2(section); hand labels shuffled among pages of the same section",
+   "hand beyond quire: statistic R^2(quire+hand) - R^2(quire); hand labels shuffled among pages of the same quire",
+   "section beyond hand: statistic R^2(hand+section) - R^2(hand); section labels shuffled among pages of the same hand"
+  ],
+  "also reported": "how many groups are mixed and how many distinct shuffles exist, so a test that cannot move is visible"
+ },
+ "step 3 natural experiments": {
+  "contrasts listed automatically": [
+   "two hands in the same section",
+   "two hands in the same quire",
+   "two hands on one sheet",
+   "one hand in two sections",
+   "one hand in two languages"
+  ],
+  "pages": "every explore page with paragraph words, no page minimum; tokens pooled within each side",
+  "difference": "token-weighted mean leftover (switches) or pooled rate (extra habits), side 1 minus side 2",
+  "uncertainty": "SE = sqrt(sum over sides of token variance / tokens + tau^2 / pages), tau^2 = page-to-page variance beyond token noise, pooled inside hand-and-section groups of the explore set. 95% interval = diff +/- 1.96 SE; two-sided normal p.",
+  "second check": "where each side has 2 or more pages: exact (or 2,000-draw) shuffle of pages between the two sides",
+  "also shown": "words on each side, and which other factors differ between the two sides"
+ },
+ "step 4 prediction": {
+  "features": "the 4 stem-controlled switch values and the 6 extra habits, z-scored without the held-out page",
+  "method": "leave-one-page-out nearest centroid (Euclidean)",
+  "targets": "hand, section, quire; only classes with 3 or more pages",
+  "sets": "all explore pages meeting the 50-word minimum; and Currier B pages only",
+  "nulls (1,000 shuffles each)": "labels shuffled among all pages; for hand also shuffled inside section and inside quire; for section also shuffled inside hand",
+  "baseline": "always guessing the largest class"
+ },
+ "step 5 planted answer": {
+  "pages and tokens": "the real explore pages, their real labels and their real (page, stem) tokens for each switch",
+  "designs": {
+   "neither": "page effect = page noise only",
+   "scribe": "page effect = hand effect + page noise",
+   "place": "page effect = section effect + page noise",
+   "both": "hand effect + section effect + page noise, each group effect at 0.7 of the single-design size"
+  },
+  "sizes": "logit scale: group effects drawn N(0, 0.6^2) for each replicate; page noise N(0, 0.8^2); stem base rate clipped to 0.02..0.98",
+  "replicates": "30 per design per switch; 199 shuffles per structured test",
+  "read out": "share of replicates where each structured test gives p <= 0.05, and the mean unique shares"
+ },
+ "tests and correction": "every p on the real book is listed; Holm correction across all of them together (step 1 reproduction kept as its own family of 4). Simulated data in step 5 are not counted as tests on the book.",
+ "seed": 20261226,
+ "shuffles": "1,000 for alone-factor and prediction nulls, 2,000 for structured tests and step 1"
+}

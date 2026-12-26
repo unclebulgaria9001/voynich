@@ -49,8 +49,10 @@ that we now have a fairly sharp picture of how the text was put on the page.
    gets close to a cipher we planted ourselves ([POWER.md](POWER.md)).
 11. **Two of the four page settings do not follow the scribe; the other two partly do** (19% and 41% of the variation
    between scribes, against 2% and 3% for the first two). Much goes with the section of the book, and section cannot be
-   told apart from place in the book ([HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)). They are not padding for a cramped
-   line ([WIDTH.md](WIDTH.md)).
+   told apart from place in the book ([HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)). Scribe or place in the book: cannot be separated with these pages, because in Currier B each scribe writes in their
+   own quires. Inside one scribe's work the settings change between sections, so the scribe alone does not set them
+   (exploratory, first half only; [HANDS2.md](HANDS2.md)). They are not padding
+   for a cramped line ([WIDTH.md](WIDTH.md)).
 12. **Currier A works mostly like Currier B**, with three apparent differences: no page setting for `-ain` / `-aiin`, no
    extra near copies, and `m` words less tied to the line end ([CURRIER-A.md](CURRIER-A.md)). They come from about 140
    comparisons with no correction for running many tests, and Currier A is mostly one section and one scribe, so some
@@ -101,7 +103,7 @@ The results of 26 December:
 
 | Test | Result |
 |---|---|
-| Do the page settings follow the scribe? | Two of the four do not; the other two partly do (19% and 41%). Much goes with the section of the book, which cannot be told apart from place in the book ([HANDS.md](HANDS.md)) |
+| Do the page settings follow the scribe? | Two of the four do not; the other two partly do (19% and 41%). Much goes with the section of the book, which cannot be told apart from place in the book ([HANDS.md](HANDS.md)). Open: scribe or place in the book cannot be separated with these pages; inside one scribe's work the settings change between sections (exploratory, first half only; [HANDS2.md](HANDS2.md)) |
 | Are long spellings padding for a cramped line? | No. Inside a page, narrow lines do not use more long forms ([WIDTH.md](WIDTH.md)) |
 | `sh` early and `t` late in a line | Real, and found first by Feaster in 2022; it survives matched words ([PLACE.md](PLACE.md)) |
 | Section, place in the book or folded sheet? | Section and place cannot be told apart; a weak sign that the two leaves of one sheet agree ([SHEETS.md](SHEETS.md)) |
@@ -162,6 +164,11 @@ Done:
 - **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. Two of the
   four settings do not follow the hand, and the other two partly do (19% and 41%); a fifth to nearly a half of the variation goes with the section of the book
   ([HANDS.md](HANDS.md)), and section cannot be told apart from place in the book ([SHEETS.md](SHEETS.md)).
+  Scribe or place in the book: cannot be separated with these pages, because in Currier B each scribe writes in their
+  own quires. Inside one scribe's work the settings change between sections, so the scribe alone does not set them;
+  whether the scribe adds anything on top of place cannot be tested here. The method finds a planted scribe effect only
+  10 to 25% of the time in Currier B, so "no clear scribe effect" is weak evidence, not a no (exploratory, first half
+  only; [HANDS2.md](HANDS2.md)).
 - **The narrow-letter lead.** STROKES.md first reported that pages with narrower letters use more of the long forms.
   Followed up in [WIDTH.md](WIDTH.md): it holds across pages for `-aiin` only, and not at all inside a page, so long
   forms are not padding for a cramped line.

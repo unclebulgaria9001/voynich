@@ -142,6 +142,8 @@ three are about the same. So the same-leaf link beyond section may be real for `
 cannot be told apart in Currier B, so "goes with the section" on this page could as well read "goes with where the
 page is in the book".
 
+Follow-up, 26 December 2026: [HANDS2.md](HANDS2.md) puts scribe, section, quire and place in one model and finds that scribe and place in the book cannot be separated with these pages (exploratory, first half only).
+
 ## Sources and credit
 
 - **Hand of each page:** the five-scribe study by Lisa Fagin Davis, "How Many Glyphs and How Many Scribes? Digital

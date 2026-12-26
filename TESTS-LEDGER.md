@@ -14,6 +14,8 @@ Update, 26 December 2026: the favourites test adds 123 book tests in one Holm fa
 
 Update, 26 December 2026: the near-copy follow-up adds 68 tests in one Holm family, 18 under 0.05 raw and 2 after Holm, both failing the own-third yardstick ([UNDER2.md](UNDER2.md)), so the floor rises to at least about 4,526 (4,230 stated + 68 = 4,298 stated, plus the 228 estimated).
 
+Update, 26 December 2026: the scribe-or-place test adds 682 tests, 217 under 0.05 raw and 22 after Holm when pooled (592 planned, plus 90 in a Currier-B-only run added after seeing the planned results) ([HANDS2.md](HANDS2.md)), so the floor rises to at least about 5,208 (4,298 stated + 682 = 4,980 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.
@@ -206,7 +208,7 @@ These rest on exploratory-only or reused-data evidence, or the README leaves som
 
 Items 1 to 5 were reworded on 26 December 2026 in README.md, SUMMARY.md and STATUS.md, using the numbers below, re-checked against the write-ups. The near-copy claim and the label claim also moved under "Open" in the README. Items 6 to 8 are not yet reworded.
 
-1. The README says near copies "do not sit under the word they copy". UNDER.md says that, and GEOMETRY.md finds aligned look-alikes 1.13 to 1.28 times the strictest yardstick (z 3.0 and 8.5). Both pages say the two tests "have not been reconciled". The claim should say the tests disagree.
+1. The README says near copies "do not sit under the word they copy". UNDER.md says that, and GEOMETRY.md finds aligned look-alikes 1.13 to 1.28 times the strictest yardstick (z 3.0 and 8.5). Both pages say the two tests "have not been reconciled". The claim should say the tests disagree. Settled since, 26 December 2026: [UNDER2.md](UNDER2.md) finds that a near copy does not sit directly under the word it copies; look-alikes line up just as much five lines apart as one (exploratory, first half only).
 2. "The page settings mostly do not follow the scribe: 2% to 3% for two of the four." HANDS.md's own table shows the other two do partly (19% for ch/sh, 41% for one e / two e), and section and place in the book cannot be told apart (SHEETS.md). Say "two of four".
 3. The label row quotes only the section-level figure (0.99). LABELREF.md also finds the page level at 1.11 times chance (p 0.0005) and calls it same-page word reuse. The README should give both.
 4. "6 of 7 hard measures on pages it was not fitted on." The second half has been scored three times, and version 2 is the best of the versions scored on it. The README table says the half "is no longer a fresh check", but the opening paragraph and "The problem in one minute" do not.

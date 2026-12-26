@@ -53,7 +53,7 @@ book's two writing styles. "The tie" is the last sign of a word leaning on the f
 | A paragraph's first word is a once-only word, but with the tall sign taken off it is an ordinary word | Once-only 3 to 4 times chance; residue a known word at the matched rate | CONFIRMED, then NEW? for the second half | lit1337's Evidence Ledger, 2026 (the first half) | [OPENER.md](OPENER.md) |
 | In B each page leans one way on four spelling choices, and unrelated words on the page lean together | Stems move together r 0.41 to 0.65 | NEW? | Section-level differences are long known; page level not found | [PAGETAIL.md](PAGETAIL.md) |
 | That page lean is in the ink, not the typist's reading | Strokes counted from the photographs: r 0.70 against the typing | NEW | - | [STROKES.md](STROKES.md) |
-| Two of the four page settings do not follow the scribe; the other two partly do. Much of the rest goes with the section of the book, which cannot be told apart from place in the book | Share of page variation between scribes: 2% and 3% for `-ain` / `-aiin` and k / t (chance about 5%); 19% for ch / sh (p 0.01) and 41% for one e / two e (p 0.0005). No correction for running many tests | NEW? | - | [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md) |
+| Two of the four page settings do not follow the scribe; the other two partly do. Scribe or place in the book: cannot be separated with these pages, because in Currier B each scribe writes in their own quires. Inside one scribe's work the settings change between sections, so the scribe alone does not set them; whether the scribe adds anything on top of place cannot be tested here. Exploratory, first half only | Share of page variation between scribes: 2% and 3% for `-ain` / `-aiin` and k / t (chance about 5%); 19% for ch / sh (p 0.01) and 41% for one e / two e (p 0.0005). One model for all factors: 682 tests, 22 pass after Holm (14 the A against B split, 6 section changes inside one scribe, 2 on one 39-word panel). The method finds a planted scribe effect only 10 to 25% of the time in Currier B, so "no clear scribe effect" is weak evidence, not a no | NEW?; open (scribe or place in the book) | - | [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md), [HANDS2.md](HANDS2.md) |
 | Long spellings are padding for a cramped line | No link line by line inside a page | RULED OUT | Padding idea: [Petersen 2020](https://voynichportal.com/2020/07/31/medieval-padding/) | [WIDTH.md](WIDTH.md) |
 | Near copies of nearby words are common, but most of that is chance. A near copy does not sit directly under the word it copies: look-alikes line up a little, but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for. Exploratory, first half only | B 1.04 times a shuffle; A none. Look-alikes directly under, one line up: 1.17 times chance, the same five lines up; 1.06 to 1.07 once each word's part of the line is allowed for. Planted straight-down copying of 2% of words is caught clearly, so any real straight-down copying is well under one word in 50. 68 tests, 2 pass after Holm, both failing the own-third yardstick; the old geometry yardstick used the third of the page, not the line ([UNDER2.md](UNDER2.md)) | CONFIRMED (near copies); not found, exploratory, first half only (sitting directly under) | [Timm 2014](https://arxiv.org/abs/1407.6639) | [NEARCOPY.md](NEARCOPY.md), [GEOMETRY.md](GEOMETRY.md), [UNDER.md](UNDER.md), [UNDER2.md](UNDER2.md) |
 | A made text with no message can meet most measures | Our line maker: 6 of 7 hard measures on the second half of the open pages, which it was not fitted on. Reused pages, best of several versions: that half was scored three times (versions 1, 2 and 3 got 4, 6 and 5 of 7), and the best is the one quoted here. Best cipher: 1 | CONFIRMED (the point); NEW (our maker) | [Timm and Schinner 2020](https://doi.org/10.1080/01611194.2019.1596999); [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf) | [LINEMAKER.md](LINEMAKER.md); version 5 came no closer: [LINEMAKER5.md](LINEMAKER5.md) |
@@ -73,7 +73,10 @@ As far as our searches went (see the limits in [CLAIMS.md](CLAIMS.md)):
   photographs ([STROKES.md](STROKES.md)).
 - Page spelling settings move unrelated words together. Two of the four do not follow the scribe and the other two
   partly do (19% and 41% of the variation); section of the book cannot be told apart from place in the book
-  ([PAGETAIL.md](PAGETAIL.md), [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)).
+  ([PAGETAIL.md](PAGETAIL.md), [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)). Scribe or place in the book cannot be
+  separated with these pages either: in Currier B each scribe writes in their own quires. Inside one scribe's work the
+  settings change between sections, so the scribe alone does not set them (exploratory, first half only;
+  [HANDS2.md](HANDS2.md)).
 - The word-level tie stops at the line break, tested against prose wrapped the same way, and undoing the marks at line
   edges does not bring it back ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)).
 - Three apparent differences between Currier A and B, from about 140 comparisons with no correction for running many
@@ -142,6 +145,9 @@ in a cipher with many spellings per word. Full list: [SUMMARY.md](SUMMARY.md).
 - Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either kind
   in the known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
+- Scribe or place in the book: cannot be separated with these pages. Whether the scribe adds anything on top of place
+  cannot be tested here; the method finds a planted scribe effect only 10 to 25% of the time in Currier B
+  (exploratory, first half only; [HANDS2.md](HANDS2.md)).
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Whether the two leaves of one folded sheet share their settings (a weak lead, [SHEETS.md](SHEETS.md)).
 
@@ -228,6 +234,11 @@ Open:
 - Neighbour repeats: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, where no real text tried goes above its own shuffle (Currier A 0.94). It leans towards a process that copies nearby words but does not show one: not yet compared with verbose-cipher or code-book texts, narrow stand-in texts, corrected p only 0.09, first half only ([FAVOURITES.md](FAVOURITES.md)).
 - Ciphers with many spellings per letter in other designs, and code books: our workflow could not detect either in the
   known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
+- Scribe or place in the book: cannot be separated with these pages. In Currier B each scribe writes in their own
+  quires, so the two carry the same information. Inside one scribe's work the spelling habits change between
+  sections, so the scribe alone does not set them; whether the scribe adds anything on top of place cannot be tested
+  here. The method finds a planted scribe effect only 10 to 25% of the time in Currier B, so "no clear scribe effect"
+  is weak evidence, not a no. Exploratory, first half only; 682 tests, 22 after Holm ([HANDS2.md](HANDS2.md)).
 
 ## What's next
 
@@ -315,8 +326,9 @@ once-only words — after stripping the opening flourish that may just make them
 brainstorm stays open, so new ideas from people and other agents can still come in.
 
 *Note, 26 December 2026:* the paragraph above stops at round 7 and is kept as a record. Later tests narrowed the copying
-story. A later test found no sign that a near copy sits under the word it copies ([UNDER.md](UNDER.md)); it has not been
-reconciled with the geometry test, so where near copies sit is unresolved. Currier A has no extra near copies from
+story. A later test found no sign that a near copy sits under the word it copies ([UNDER.md](UNDER.md)), and a follow-up
+settled it against the geometry test: a near copy does not sit directly under the word it copies (exploratory, first
+half only; [UNDER2.md](UNDER2.md)). Currier A has no extra near copies from
 the lines above, so the earlier "a touch sharper in Currier A" was withdrawn ([CURRIER-A.md](CURRIER-A.md)). Rounds 8 to
 12 are in the table above. Where things stand now is at the top of this page and under
 [What we know now, and what we do not](#what-we-know-now-and-what-we-do-not). The workflow behind all of this later
@@ -420,7 +432,9 @@ Round 4's test, with a tougher yardstick. Look-alike words sit aligned one line 
 1.3 times), and that excess fades as you look further up. Currier A fades more steeply, but its excess over the strictest yardstick is the smaller
 one (1.13 against 1.28 in Currier B), and a later test finds no extra near copies in Currier A
 ([CURRIER-A.md](CURRIER-A.md)). A later sideways test found no sign that a near copy sits under its source
-([UNDER.md](UNDER.md)); the two tests have not been reconciled, so this is unresolved. See [GEOMETRY.md](GEOMETRY.md).
+([UNDER.md](UNDER.md)), and a follow-up settled the two: a near copy does not sit directly under the word it copies,
+and look-alikes line up just as much five lines apart as one (exploratory, first half only; [UNDER2.md](UNDER2.md)).
+See [GEOMETRY.md](GEOMETRY.md).
 
 ![Aligned twins by distance, and above the vocabulary-preserving null](results/geometry.png)
 
@@ -503,6 +517,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it was run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Now run once; see CRIB-RESULT.md |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
+| [HANDS2.md](HANDS2.md) | Who sets a page's spelling habits, the scribe or the place in the book? These pages cannot separate them: in Currier B each scribe writes in their own quires. Inside one scribe's work the habits change between sections. The method finds a planted scribe effect only 10 to 25% of the time in Currier B. Exploratory, first half only; 682 tests, 22 after Holm |
 | [UNDER2.md](UNDER2.md) | Does a near copy sit directly under the word it copies? No. Look-alikes line up a little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07). Settles UNDER.md against GEOMETRY.md. Exploratory, first half only |
 | [FAVOURITES.md](FAVOURITES.md) | Do pages lean on their own favourite words? Nothing special: about as much as prose (1.26 against 1.04 to 1.56). Unusual: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does; not yet compared with verbose-cipher or code-book texts. First half only |
 | [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
@@ -531,7 +546,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [LINEMAKER.md](LINEMAKER.md) | The panel's making process built as a text-maker with no message, and scored on every measure |
 | [ROUND10.md](ROUND10.md) | Round 10: back to the page images. Which findings could be the typists' and not the book's, and the tests to check |
 | [STROKES.md](STROKES.md) | Counting strokes from the page photographs: the `-ain` / `-aiin` and one e / two e page leans in Currier B are in the ink, not the typist |
-| [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No sign of it sideways, but this has not been reconciled with GEOMETRY.md, so it is unresolved |
+| [UNDER.md](UNDER.md) | Does a near copy sit under the word it copies? No sign of it sideways. [UNDER2.md](UNDER2.md) later settled it against GEOMETRY.md: a near copy does not sit directly under the word it copies (exploratory, first half only) |
 | [INK.md](INK.md) | Pen refills from ink darkness: the test could not see them (line-edge words are simply paler) |
 | [BLIND4.md](BLIND4.md) | Fifteen sheets, real against machine-made, read by eight models: they could not pick the real one, but their 18 counted claims show what the line maker gets wrong |
 | [HANDS.md](HANDS.md) | Do the page settings follow the scribe's hand? Two of the four do not; the other two partly do (19% and 41% of the variation). Much goes with the section of the book, which cannot be told apart from place in the book |

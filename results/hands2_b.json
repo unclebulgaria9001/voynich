@@ -1,0 +1,1404 @@
+{
+ "status": "added after the planned run; exploratory; explore half only; Currier B pages",
+ "free columns hand adds": {
+  "all explore pages, after quire + language": 2,
+  "all explore pages, after quire + language + section": 1,
+  "Currier B, after quire": 0,
+  "Currier B, after section": 2,
+  "section adds in Currier B, after hand": 4,
+  "quire adds in Currier B, after hand": 4
+ },
+ "models": {
+  "-ain / -aiin": {
+   "pages": 28,
+   "alone": {
+    "hand": {
+     "R2": 0.059,
+     "adjusted R2": -0.016,
+     "columns": 2,
+     "shuffled mean R2": 0.073,
+     "p": 0.4705
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.445,
+     "adjusted R2": 0.348,
+     "columns": 4,
+     "shuffled mean R2": 0.144,
+     "p": 0.007
+    },
+    "quire": {
+     "R2": 0.423,
+     "adjusted R2": 0.292,
+     "columns": 5,
+     "shuffled mean R2": 0.189,
+     "p": 0.021
+    },
+    "sheet": {
+     "R2": 0.684,
+     "adjusted R2": 0.499,
+     "columns": 10,
+     "shuffled mean R2": 0.369,
+     "p": 0.012
+    },
+    "position": {
+     "R2": 0.115,
+     "adjusted R2": 0.004,
+     "columns": 3,
+     "shuffled mean R2": 0.112,
+     "p": 0.3976
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.011,
+     "shuffled mean": 0.024,
+     "p": 0.5237,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 2.45
+    },
+    "hand beyond quire": {
+     "extra share": -0.0,
+     "shuffled mean": -0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.397,
+     "shuffled mean": 0.177,
+     "p": 0.041,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 9.49
+    }
+   }
+  },
+  "one e / two e": {
+   "pages": 26,
+   "alone": {
+    "hand": {
+     "R2": 0.26,
+     "adjusted R2": 0.195,
+     "columns": 2,
+     "shuffled mean R2": 0.08,
+     "p": 0.039
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.377,
+     "adjusted R2": 0.259,
+     "columns": 4,
+     "shuffled mean R2": 0.155,
+     "p": 0.026
+    },
+    "quire": {
+     "R2": 0.474,
+     "adjusted R2": 0.307,
+     "columns": 6,
+     "shuffled mean R2": 0.243,
+     "p": 0.038
+    },
+    "sheet": {
+     "R2": 0.66,
+     "adjusted R2": 0.433,
+     "columns": 10,
+     "shuffled mean R2": 0.403,
+     "p": 0.036
+    },
+    "position": {
+     "R2": 0.412,
+     "adjusted R2": 0.331,
+     "columns": 3,
+     "shuffled mean R2": 0.118,
+     "p": 0.01
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.022,
+     "shuffled mean": 0.071,
+     "p": 0.8276,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 2.38
+    },
+    "hand beyond quire": {
+     "extra share": -0.0,
+     "shuffled mean": -0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.14,
+     "shuffled mean": 0.125,
+     "p": 0.3688,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 7.0
+    }
+   }
+  },
+  "k / t": {
+   "pages": 35,
+   "alone": {
+    "hand": {
+     "R2": 0.106,
+     "adjusted R2": 0.02,
+     "columns": 3,
+     "shuffled mean R2": 0.089,
+     "p": 0.3227
+    },
+    "language": {
+     "R2": -0.0,
+     "adjusted R2": -0.0,
+     "columns": 0,
+     "shuffled mean R2": -0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.454,
+     "adjusted R2": 0.381,
+     "columns": 4,
+     "shuffled mean R2": 0.116,
+     "p": 0.001
+    },
+    "quire": {
+     "R2": 0.643,
+     "adjusted R2": 0.567,
+     "columns": 6,
+     "shuffled mean R2": 0.173,
+     "p": 0.001
+    },
+    "sheet": {
+     "R2": 0.705,
+     "adjusted R2": 0.564,
+     "columns": 11,
+     "shuffled mean R2": 0.318,
+     "p": 0.002
+    },
+    "position": {
+     "R2": 0.393,
+     "adjusted R2": 0.334,
+     "columns": 3,
+     "shuffled mean R2": 0.088,
+     "p": 0.002
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.11,
+     "shuffled mean": 0.069,
+     "p": 0.1744,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 6.4
+    },
+    "hand beyond quire": {
+     "extra share": 0.013,
+     "shuffled mean": 0.016,
+     "p": 0.8416,
+     "mixed groups": 1,
+     "log10 distinct shuffles": 0.78
+    },
+    "section beyond hand": {
+     "extra share": 0.457,
+     "shuffled mean": 0.149,
+     "p": 0.0055,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  },
+  "ch / sh": {
+   "pages": 32,
+   "alone": {
+    "hand": {
+     "R2": 0.176,
+     "adjusted R2": 0.119,
+     "columns": 2,
+     "shuffled mean R2": 0.066,
+     "p": 0.0549
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.375,
+     "adjusted R2": 0.282,
+     "columns": 4,
+     "shuffled mean R2": 0.129,
+     "p": 0.009
+    },
+    "quire": {
+     "R2": 0.337,
+     "adjusted R2": 0.177,
+     "columns": 6,
+     "shuffled mean R2": 0.199,
+     "p": 0.0829
+    },
+    "sheet": {
+     "R2": 0.488,
+     "adjusted R2": 0.207,
+     "columns": 11,
+     "shuffled mean R2": 0.362,
+     "p": 0.1419
+    },
+    "position": {
+     "R2": 0.338,
+     "adjusted R2": 0.267,
+     "columns": 3,
+     "shuffled mean R2": 0.098,
+     "p": 0.006
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.013,
+     "shuffled mean": 0.052,
+     "p": 0.8336,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.04
+    },
+    "hand beyond quire": {
+     "extra share": -0.0,
+     "shuffled mean": -0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.212,
+     "shuffled mean": 0.104,
+     "p": 0.0825,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.51
+    }
+   }
+  },
+  "qo- start": {
+   "pages": 34,
+   "alone": {
+    "hand": {
+     "R2": 0.059,
+     "adjusted R2": -0.001,
+     "columns": 2,
+     "shuffled mean R2": 0.06,
+     "p": 0.3846
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.721,
+     "adjusted R2": 0.682,
+     "columns": 4,
+     "shuffled mean R2": 0.124,
+     "p": 0.001
+    },
+    "quire": {
+     "R2": 0.811,
+     "adjusted R2": 0.77,
+     "columns": 6,
+     "shuffled mean R2": 0.183,
+     "p": 0.001
+    },
+    "sheet": {
+     "R2": 0.863,
+     "adjusted R2": 0.795,
+     "columns": 11,
+     "shuffled mean R2": 0.325,
+     "p": 0.001
+    },
+    "position": {
+     "R2": 0.335,
+     "adjusted R2": 0.268,
+     "columns": 3,
+     "shuffled mean R2": 0.093,
+     "p": 0.01
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.068,
+     "shuffled mean": 0.026,
+     "p": 0.0575,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.92
+    },
+    "hand beyond quire": {
+     "extra share": 0.0,
+     "shuffled mean": 0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.729,
+     "shuffled mean": 0.165,
+     "p": 0.0005,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  },
+  "-dy end": {
+   "pages": 34,
+   "alone": {
+    "hand": {
+     "R2": 0.297,
+     "adjusted R2": 0.252,
+     "columns": 2,
+     "shuffled mean R2": 0.06,
+     "p": 0.006
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.084,
+     "adjusted R2": -0.043,
+     "columns": 4,
+     "shuffled mean R2": 0.123,
+     "p": 0.6014
+    },
+    "quire": {
+     "R2": 0.466,
+     "adjusted R2": 0.347,
+     "columns": 6,
+     "shuffled mean R2": 0.182,
+     "p": 0.008
+    },
+    "sheet": {
+     "R2": 0.533,
+     "adjusted R2": 0.3,
+     "columns": 11,
+     "shuffled mean R2": 0.337,
+     "p": 0.0579
+    },
+    "position": {
+     "R2": 0.218,
+     "adjusted R2": 0.14,
+     "columns": 3,
+     "shuffled mean R2": 0.093,
+     "p": 0.0739
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.319,
+     "shuffled mean": 0.084,
+     "p": 0.0025,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.92
+    },
+    "hand beyond quire": {
+     "extra share": 0.0,
+     "shuffled mean": 0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.105,
+     "shuffled mean": 0.091,
+     "p": 0.3388,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  },
+  "mean word length": {
+   "pages": 34,
+   "alone": {
+    "hand": {
+     "R2": 0.228,
+     "adjusted R2": 0.178,
+     "columns": 2,
+     "shuffled mean R2": 0.065,
+     "p": 0.03
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.172,
+     "adjusted R2": 0.057,
+     "columns": 4,
+     "shuffled mean R2": 0.119,
+     "p": 0.2118
+    },
+    "quire": {
+     "R2": 0.572,
+     "adjusted R2": 0.477,
+     "columns": 6,
+     "shuffled mean R2": 0.19,
+     "p": 0.003
+    },
+    "sheet": {
+     "R2": 0.639,
+     "adjusted R2": 0.458,
+     "columns": 11,
+     "shuffled mean R2": 0.332,
+     "p": 0.017
+    },
+    "position": {
+     "R2": 0.289,
+     "adjusted R2": 0.217,
+     "columns": 3,
+     "shuffled mean R2": 0.092,
+     "p": 0.019
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.33,
+     "shuffled mean": 0.086,
+     "p": 0.0025,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.92
+    },
+    "hand beyond quire": {
+     "extra share": 0.0,
+     "shuffled mean": 0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.274,
+     "shuffled mean": 0.124,
+     "p": 0.0465,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  },
+  "line starts with a tall sign": {
+   "pages": 34,
+   "alone": {
+    "hand": {
+     "R2": 0.022,
+     "adjusted R2": -0.041,
+     "columns": 2,
+     "shuffled mean R2": 0.059,
+     "p": 0.7113
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.467,
+     "adjusted R2": 0.394,
+     "columns": 4,
+     "shuffled mean R2": 0.123,
+     "p": 0.006
+    },
+    "quire": {
+     "R2": 0.663,
+     "adjusted R2": 0.588,
+     "columns": 6,
+     "shuffled mean R2": 0.184,
+     "p": 0.001
+    },
+    "sheet": {
+     "R2": 0.79,
+     "adjusted R2": 0.684,
+     "columns": 11,
+     "shuffled mean R2": 0.336,
+     "p": 0.002
+    },
+    "position": {
+     "R2": 0.561,
+     "adjusted R2": 0.517,
+     "columns": 3,
+     "shuffled mean R2": 0.091,
+     "p": 0.001
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.19,
+     "shuffled mean": 0.055,
+     "p": 0.0165,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.92
+    },
+    "hand beyond quire": {
+     "extra share": 0.0,
+     "shuffled mean": 0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.635,
+     "shuffled mean": 0.134,
+     "p": 0.0005,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  },
+  "line ends in -m": {
+   "pages": 34,
+   "alone": {
+    "hand": {
+     "R2": 0.046,
+     "adjusted R2": -0.016,
+     "columns": 2,
+     "shuffled mean R2": 0.06,
+     "p": 0.4795
+    },
+    "language": {
+     "R2": -0.0,
+     "adjusted R2": -0.0,
+     "columns": 0,
+     "shuffled mean R2": -0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.21,
+     "adjusted R2": 0.101,
+     "columns": 4,
+     "shuffled mean R2": 0.126,
+     "p": 0.1518
+    },
+    "quire": {
+     "R2": 0.282,
+     "adjusted R2": 0.123,
+     "columns": 6,
+     "shuffled mean R2": 0.183,
+     "p": 0.1528
+    },
+    "sheet": {
+     "R2": 0.41,
+     "adjusted R2": 0.116,
+     "columns": 11,
+     "shuffled mean R2": 0.337,
+     "p": 0.2647
+    },
+    "position": {
+     "R2": 0.118,
+     "adjusted R2": 0.029,
+     "columns": 3,
+     "shuffled mean R2": 0.093,
+     "p": 0.3117
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.012,
+     "shuffled mean": 0.09,
+     "p": 0.8931,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.92
+    },
+    "hand beyond quire": {
+     "extra share": 0.0,
+     "shuffled mean": 0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.176,
+     "shuffled mean": 0.124,
+     "p": 0.2119,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  },
+  "repeat of previous word": {
+   "pages": 34,
+   "alone": {
+    "hand": {
+     "R2": 0.02,
+     "adjusted R2": -0.043,
+     "columns": 2,
+     "shuffled mean R2": 0.06,
+     "p": 0.7193
+    },
+    "language": {
+     "R2": 0.0,
+     "adjusted R2": 0.0,
+     "columns": 0,
+     "shuffled mean R2": 0.0,
+     "p": 1.0
+    },
+    "section": {
+     "R2": 0.176,
+     "adjusted R2": 0.063,
+     "columns": 4,
+     "shuffled mean R2": 0.117,
+     "p": 0.1948
+    },
+    "quire": {
+     "R2": 0.173,
+     "adjusted R2": -0.011,
+     "columns": 6,
+     "shuffled mean R2": 0.183,
+     "p": 0.4835
+    },
+    "sheet": {
+     "R2": 0.376,
+     "adjusted R2": 0.065,
+     "columns": 11,
+     "shuffled mean R2": 0.331,
+     "p": 0.3536
+    },
+    "position": {
+     "R2": 0.017,
+     "adjusted R2": -0.082,
+     "columns": 3,
+     "shuffled mean R2": 0.095,
+     "p": 0.9161
+    }
+   },
+   "structured": {
+    "hand beyond section": {
+     "extra share": 0.023,
+     "shuffled mean": 0.077,
+     "p": 0.7591,
+     "mixed groups": 2,
+     "log10 distinct shuffles": 5.92
+    },
+    "hand beyond quire": {
+     "extra share": 0.0,
+     "shuffled mean": 0.0,
+     "p": 1.0,
+     "mixed groups": 0,
+     "log10 distinct shuffles": 0.0
+    },
+    "section beyond hand": {
+     "extra share": 0.179,
+     "shuffled mean": 0.113,
+     "p": 0.1539,
+     "mixed groups": 3,
+     "log10 distinct shuffles": 10.98
+    }
+   }
+  }
+ },
+ "planted answer, Currier B only (20 runs per design)": {
+  "-ain / -aiin": {
+   "neither": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.059
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.132
+    }
+   },
+   "scribe": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.1,
+     "mean extra share": 0.105
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.126
+    }
+   },
+   "place": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.041
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.25,
+     "mean extra share": 0.232
+    }
+   },
+   "both": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.09
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.1,
+     "mean extra share": 0.178
+    }
+   }
+  },
+  "one e / two e": {
+   "neither": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.084
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.158
+    }
+   },
+   "scribe": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.15,
+     "mean extra share": 0.134
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.126
+    }
+   },
+   "place": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.061
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.25,
+     "mean extra share": 0.26
+    }
+   },
+   "both": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.1,
+     "mean extra share": 0.097
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.15,
+     "mean extra share": 0.2
+    }
+   }
+  },
+  "k / t": {
+   "neither": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.097
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.04
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.113
+    }
+   },
+   "scribe": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.1,
+     "mean extra share": 0.129
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.044
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.113
+    }
+   },
+   "place": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.07
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.046
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.55,
+     "mean extra share": 0.279
+    }
+   },
+   "both": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.25,
+     "mean extra share": 0.144
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.057
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.3,
+     "mean extra share": 0.163
+    }
+   }
+  },
+  "ch / sh": {
+   "neither": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.1,
+     "mean extra share": 0.066
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.113
+    }
+   },
+   "scribe": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.25,
+     "mean extra share": 0.128
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.1,
+     "mean extra share": 0.101
+    }
+   },
+   "place": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.059
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.45,
+     "mean extra share": 0.275
+    }
+   },
+   "both": {
+    "hand beyond section": {
+     "share of runs with p <= 0.05": 0.05,
+     "mean extra share": 0.075
+    },
+    "hand beyond quire": {
+     "share of runs with p <= 0.05": 0.0,
+     "mean extra share": 0.0
+    },
+    "section beyond hand": {
+     "share of runs with p <= 0.05": 0.2,
+     "mean extra share": 0.196
+    }
+   }
+  }
+ },
+ "tests": {
+  "count": 90,
+  "raw p <= 0.05": 36,
+  "Holm p <= 0.05 (inside this family)": 2,
+  "list": [
+   {
+    "test": "B only alone | -ain / -aiin | hand",
+    "p": 0.4705,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | -ain / -aiin | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | -ain / -aiin | section",
+    "p": 0.007,
+    "holm p": 0.497
+   },
+   {
+    "test": "B only alone | -ain / -aiin | quire",
+    "p": 0.021,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | -ain / -aiin | sheet",
+    "p": 0.012,
+    "holm p": 0.792
+   },
+   {
+    "test": "B only alone | -ain / -aiin | position",
+    "p": 0.3976,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | -ain / -aiin | hand beyond section",
+    "p": 0.5237,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | -ain / -aiin | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | -ain / -aiin | section beyond hand",
+    "p": 0.041,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | one e / two e | hand",
+    "p": 0.039,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | one e / two e | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | one e / two e | section",
+    "p": 0.026,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | one e / two e | quire",
+    "p": 0.038,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | one e / two e | sheet",
+    "p": 0.036,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | one e / two e | position",
+    "p": 0.01,
+    "holm p": 0.68
+   },
+   {
+    "test": "B only structured | one e / two e | hand beyond section",
+    "p": 0.8276,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | one e / two e | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | one e / two e | section beyond hand",
+    "p": 0.3688,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | k / t | hand",
+    "p": 0.3227,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | k / t | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | k / t | section",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only alone | k / t | quire",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only alone | k / t | sheet",
+    "p": 0.002,
+    "holm p": 0.162
+   },
+   {
+    "test": "B only alone | k / t | position",
+    "p": 0.002,
+    "holm p": 0.162
+   },
+   {
+    "test": "B only structured | k / t | hand beyond section",
+    "p": 0.1744,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | k / t | hand beyond quire",
+    "p": 0.8416,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | k / t | section beyond hand",
+    "p": 0.0055,
+    "holm p": 0.4125
+   },
+   {
+    "test": "B only alone | ch / sh | hand",
+    "p": 0.0549,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | ch / sh | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | ch / sh | section",
+    "p": 0.009,
+    "holm p": 0.621
+   },
+   {
+    "test": "B only alone | ch / sh | quire",
+    "p": 0.0829,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | ch / sh | sheet",
+    "p": 0.1419,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | ch / sh | position",
+    "p": 0.006,
+    "holm p": 0.444
+   },
+   {
+    "test": "B only structured | ch / sh | hand beyond section",
+    "p": 0.8336,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | ch / sh | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | ch / sh | section beyond hand",
+    "p": 0.0825,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | qo- start | hand",
+    "p": 0.3846,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | qo- start | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | qo- start | section",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only alone | qo- start | quire",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only alone | qo- start | sheet",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only alone | qo- start | position",
+    "p": 0.01,
+    "holm p": 0.68
+   },
+   {
+    "test": "B only structured | qo- start | hand beyond section",
+    "p": 0.0575,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | qo- start | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | qo- start | section beyond hand",
+    "p": 0.0005,
+    "holm p": 0.045
+   },
+   {
+    "test": "B only alone | -dy end | hand",
+    "p": 0.006,
+    "holm p": 0.444
+   },
+   {
+    "test": "B only alone | -dy end | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | -dy end | section",
+    "p": 0.6014,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | -dy end | quire",
+    "p": 0.008,
+    "holm p": 0.56
+   },
+   {
+    "test": "B only alone | -dy end | sheet",
+    "p": 0.0579,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | -dy end | position",
+    "p": 0.0739,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | -dy end | hand beyond section",
+    "p": 0.0025,
+    "holm p": 0.195
+   },
+   {
+    "test": "B only structured | -dy end | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | -dy end | section beyond hand",
+    "p": 0.3388,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | mean word length | hand",
+    "p": 0.03,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | mean word length | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | mean word length | section",
+    "p": 0.2118,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | mean word length | quire",
+    "p": 0.003,
+    "holm p": 0.228
+   },
+   {
+    "test": "B only alone | mean word length | sheet",
+    "p": 0.017,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | mean word length | position",
+    "p": 0.019,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | mean word length | hand beyond section",
+    "p": 0.0025,
+    "holm p": 0.195
+   },
+   {
+    "test": "B only structured | mean word length | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | mean word length | section beyond hand",
+    "p": 0.0465,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line starts with a tall sign | hand",
+    "p": 0.7113,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line starts with a tall sign | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line starts with a tall sign | section",
+    "p": 0.006,
+    "holm p": 0.444
+   },
+   {
+    "test": "B only alone | line starts with a tall sign | quire",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only alone | line starts with a tall sign | sheet",
+    "p": 0.002,
+    "holm p": 0.162
+   },
+   {
+    "test": "B only alone | line starts with a tall sign | position",
+    "p": 0.001,
+    "holm p": 0.088
+   },
+   {
+    "test": "B only structured | line starts with a tall sign | hand beyond section",
+    "p": 0.0165,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | line starts with a tall sign | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | line starts with a tall sign | section beyond hand",
+    "p": 0.0005,
+    "holm p": 0.045
+   },
+   {
+    "test": "B only alone | line ends in -m | hand",
+    "p": 0.4795,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line ends in -m | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line ends in -m | section",
+    "p": 0.1518,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line ends in -m | quire",
+    "p": 0.1528,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line ends in -m | sheet",
+    "p": 0.2647,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | line ends in -m | position",
+    "p": 0.3117,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | line ends in -m | hand beyond section",
+    "p": 0.8931,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | line ends in -m | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | line ends in -m | section beyond hand",
+    "p": 0.2119,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | repeat of previous word | hand",
+    "p": 0.7193,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | repeat of previous word | language",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | repeat of previous word | section",
+    "p": 0.1948,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | repeat of previous word | quire",
+    "p": 0.4835,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | repeat of previous word | sheet",
+    "p": 0.3536,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only alone | repeat of previous word | position",
+    "p": 0.9161,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | repeat of previous word | hand beyond section",
+    "p": 0.7591,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | repeat of previous word | hand beyond quire",
+    "p": 1.0,
+    "holm p": 1.0
+   },
+   {
+    "test": "B only structured | repeat of previous word | section beyond hand",
+    "p": 0.1539,
+    "holm p": 1.0
+   }
+  ]
+ }
+}

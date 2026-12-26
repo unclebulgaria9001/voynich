@@ -65,7 +65,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | p and f on a paragraph's first line | About 14 times the usual rate; a swap for t or k in Currier A, mostly an added sign in Currier B | [SWAP.md](SWAP.md) |
 | A page picks its spelling | In Currier B a page leans to `-ain` or `-aiin`, one e or two, k or t, ch or sh, across unrelated words; barely in Currier A | [PAGETAIL.md](PAGETAIL.md) |
 | The page lean is in the ink | Strokes counted from the photographs agree with the typing for `-ain` / `-aiin` and one e / two e in Currier B | [STROKES.md](STROKES.md) |
-| The page settings and the scribe | Two of the four settings do not follow the scribe; the other two partly do (19% and 41% of the variation). Much goes with the section of the book, which cannot be told apart from place in the book | [HANDS.md](HANDS.md) |
+| The page settings and the scribe | Two of the four settings do not follow the scribe; the other two partly do (19% and 41% of the variation). Much goes with the section of the book, which cannot be told apart from place in the book. Open: scribe or place in the book cannot be separated with these pages, because in Currier B each scribe writes in their own quires; inside one scribe's work the settings change between sections (exploratory, first half only) | [HANDS.md](HANDS.md), [HANDS2.md](HANDS2.md) |
 | Section, place in the book, folded sheet | Section and place in the book cannot be told apart; a weak sign that the two leaves of one folded sheet agree; gathering joins too few to tell | [SHEETS.md](SHEETS.md) |
 | Long spellings as padding for a cramped line | No: inside a page, narrow lines do not use more long forms. Across pages, narrow letters go with more `-aiin` only | [WIDTH.md](WIDTH.md) |
 | `sh` early and `t` late in a line | Real, found first by Feaster in 2022; survives matched words, holds in every section; none of our text-makers has it | [PLACE.md](PLACE.md) |
@@ -128,6 +128,9 @@ analysis and a large independent audit, and converged on testing whether the lin
   known-answer test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 - The word `qokedy` coming back two lines down on the bathing pages: unexplained, not a lead ([ALTLINES.md](ALTLINES.md)).
 - What sets a page's spelling, beyond the part that goes with the section or place in the book.
+- Scribe or place in the book: cannot be separated with these pages. Whether the scribe adds anything on top of place
+  cannot be tested here; the method finds a planted scribe effect only 10 to 25% of the time in Currier B
+  (exploratory, first half only; [HANDS2.md](HANDS2.md)).
 - Where the book's near copies, and its mix of heavy reuse and many once-only words, come from.
 - Every untested idea from the panel rounds is listed at the end of [BRAINSTORM.md](BRAINSTORM.md).
 
