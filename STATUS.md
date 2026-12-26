@@ -33,9 +33,11 @@ that we now have a fairly sharp picture of how the text was put on the page.
 7. **Copying from nearby lines is small at most.** Near copies of nearby words are common, but most of that is chance
    ([NEARCOPY.md](NEARCOPY.md)); look-alikes sit aligned one line up a little more than the strictest yardstick gives
    ([GEOMETRY.md](GEOMETRY.md)). *Corrected 26 December 2026:* this item used to say "there is a thin layer of copying
-   from nearby lines". Later tests weaken that. Whether a near copy sits under the word it copies is unresolved: a
-   sideways test finds no sign of it ([UNDER.md](UNDER.md)), the geometry test finds look-alikes straight above 1.13 to
-   1.28 times its strictest yardstick, and the two have not been reconciled. Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the line maker's fit
+   from nearby lines". Later tests weaken that. A near copy does not sit directly under the word it copies
+   (exploratory, first half only): look-alikes line up a little (about 1.17 times chance), but just as much five lines
+   apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07); planted
+   straight-down copying of 2% of words is caught clearly. This settles [UNDER.md](UNDER.md) against the geometry
+   test, whose strictest yardstick used the third of the page, not the line ([UNDER2.md](UNDER2.md)). Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the line maker's fit
    set copying from the line above to zero ([LINEMAKER.md](LINEMAKER.md)).
 8. **Picture labels do not behave like names of their picture section** (0.99 times chance, p 0.68). On their own
    page, label words do turn up a little more than chance (1.11 times, p 0.0005), which may be the page reusing its
@@ -88,7 +90,8 @@ yet backed by a test ([BENCH-SCORE.md](BENCH-SCORE.md)).
   tell Latin from shuffled Latin, so it said nothing about the lines ([BLIND2.md](BLIND2.md), [BLIND3.md](BLIND3.md)).
 - **Round 10:** back to the page photographs ([ROUND10.md](ROUND10.md)). The `-ain` / `-aiin` and one e / two e leans
   are in the ink ([STROKES.md](STROKES.md)); a sideways test found no sign that near copies sit under their source
-  ([UNDER.md](UNDER.md)), though this is not reconciled with [GEOMETRY.md](GEOMETRY.md) and stays unresolved; the
+  ([UNDER.md](UNDER.md)), and a later run settled this against [GEOMETRY.md](GEOMETRY.md): a near copy does not sit
+  directly under the word it copies (exploratory, first half only, [UNDER2.md](UNDER2.md)); the
   pen-refill test could not see refills ([INK.md](INK.md)). In a second blind reading, 4 of 8 models picked the real
   text, and 18 of 22 counted claims held ([BLIND4.md](BLIND4.md)).
 - **Round 11:** all 13 models asked what sets a page's spelling ([ROUND11.md](ROUND11.md)). Twelve said the state of
@@ -153,8 +156,9 @@ Done:
   settings as the finding most likely to be a typist's habit, because `-ain` against `-aiin` rests on counting short
   strokes. **For `-ain` / `-aiin` in Currier B the lean is in the ink** ([STROKES.md](STROKES.md)), and the same holds
   for one e or two. The counter passed a check on made-up cut-outs, and cramped writing does not explain the result.
-  A sideways test found no sign that near copies sit under their source ([UNDER.md](UNDER.md)), but it has not been
-  reconciled with [GEOMETRY.md](GEOMETRY.md), so whether glancing up the page explains them is unresolved. The pen-refill test could not see refills ([INK.md](INK.md)).
+  A sideways test found no sign that near copies sit under their source ([UNDER.md](UNDER.md)). A later run settled
+  this against [GEOMETRY.md](GEOMETRY.md): a near copy does not sit directly under the word it copies, so glancing up
+  the page does not explain them (exploratory, first half only, [UNDER2.md](UNDER2.md)). The pen-refill test could not see refills ([INK.md](INK.md)).
 - **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. Two of the
   four settings do not follow the hand, and the other two partly do (19% and 41%); a fifth to nearly a half of the variation goes with the section of the book
   ([HANDS.md](HANDS.md)), and section cannot be told apart from place in the book ([SHEETS.md](SHEETS.md)).

@@ -1,5 +1,7 @@
 # Does a near copy sit under its source?
 
+*Follow-up, 26 December 2026:* this test is now set side by side with GEOMETRY.md in [UNDER2.md](UNDER2.md).
+
 Round 10, test 3 ([ROUND10.md](ROUND10.md)). Exploratory. No decoding. Open pages only.
 
 ## The short answer

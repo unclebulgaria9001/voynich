@@ -1,0 +1,128 @@
+{
+ "note": "UNDER2 step 1, all open pages (as the old tests). Fresh reimplementation.",
+ "seed": 20261227,
+ "UNDER": {
+  "B, one sign away, source 1 to 3 lines above": {
+   "pairs": 8712,
+   "share close": 0.1919,
+   "null share": 0.1634,
+   "z": 8.0
+  },
+  "B, one sign away, source 6 to 10 lines above": {
+   "pairs": 10722,
+   "share close": 0.1842,
+   "null share": 0.1572,
+   "z": 8.2
+  },
+  "B, exact repeat, source 1 to 3 lines above": {
+   "pairs": 2385,
+   "share close": 0.1996,
+   "null share": 0.1616,
+   "z": 5.2
+  },
+  "B, exact repeat, source 6 to 10 lines above": {
+   "pairs": 2835,
+   "share close": 0.2042,
+   "null share": 0.1595,
+   "z": 6.1
+  },
+  "A, one sign away, source 1 to 3 lines above": {
+   "pairs": 2494,
+   "share close": 0.2041,
+   "null share": 0.1866,
+   "z": 2.4
+  },
+  "A, one sign away, source 6 to 10 lines above": {
+   "pairs": 1654,
+   "share close": 0.2122,
+   "null share": 0.1835,
+   "z": 3.2
+  },
+  "A, exact repeat, source 1 to 3 lines above": {
+   "pairs": 834,
+   "share close": 0.2134,
+   "null share": 0.1885,
+   "z": 1.8
+  },
+  "A, exact repeat, source 6 to 10 lines above": {
+   "pairs": 522,
+   "share close": 0.2241,
+   "null share": 0.1808,
+   "z": 2.8
+  }
+ },
+ "GEOMETRY": {
+  "Currier B": {
+   "pages": 66,
+   "aligned one line up": 898,
+   "raw count by gap": [
+    898,
+    806,
+    776,
+    660,
+    638,
+    592,
+    537,
+    546
+   ],
+   "share of eligible words by gap": [
+    0.051,
+    0.0476,
+    0.0476,
+    0.0421,
+    0.0423,
+    0.0408,
+    0.0386,
+    0.0409
+   ],
+   "raw near/far (old measure)": 1.55,
+   "per-word near/far": 1.25,
+   "old page-third shuffle": {
+    "null mean": 701.0,
+    "ratio": 1.281,
+    "z": 8.52
+   },
+   "within-line shuffle": {
+    "null mean": 755.7,
+    "ratio": 1.188,
+    "z": 7.52
+   }
+  },
+  "Currier A": {
+   "pages": 84,
+   "aligned one line up": 378,
+   "raw count by gap": [
+    378,
+    296,
+    278,
+    271,
+    203,
+    181,
+    150,
+    118
+   ],
+   "share of eligible words by gap": [
+    0.0529,
+    0.0461,
+    0.0483,
+    0.0527,
+    0.045,
+    0.046,
+    0.0447,
+    0.0418
+   ],
+   "raw near/far (old measure)": 2.32,
+   "per-word near/far": 1.19,
+   "old page-third shuffle": {
+    "null mean": 332.7,
+    "ratio": 1.136,
+    "z": 3.24
+   },
+   "within-line shuffle": {
+    "null mean": 357.7,
+    "ratio": 1.057,
+    "z": 1.71
+   }
+  }
+ }
+}

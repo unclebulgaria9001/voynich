@@ -1,0 +1,53 @@
+{
+ "name": "UNDER2 plan: does a near copy sit directly under the word it copies?",
+ "written": "2026-12-26, after step 1 (reproducing UNDER.md and GEOMETRY.md on all open pages) and before any step-2 run",
+ "honesty": "Step 1 already looked at all open pages with the two old tests and two added nulls (results/under2_repro.json). Step 2 uses only the 'explore' leaves of data/tie_split.json. The 'check' leaves are worn out (used by earlier work) and the held-back leaves are closed; no clean confirmation is possible here. Results are exploratory. A clean check on the held-back leaves is proposed, using this plan unchanged.",
+ "data": {
+  "pages": "loader.load() open pages whose leaf is in tie_split 'explore'; Currier A and B kept apart; pages with no language left out",
+  "lines": "paragraph lines only (kind starts with P), in file order on each page; 'the line above' = the previous paragraph line on the same page",
+  "words": "signs by loader.glyphs; target and source words of 2 or more signs"
+ },
+ "relations": {"exact": "same sign sequence", "one sign": "exactly one sign changed, added or dropped"},
+ "counted": "every pair (target word on line n, source word on line n-1) in the relation",
+ "positions": {
+  "share": "middle of the word in signs, divided by the line's total signs (0 = left edge, 1 = right edge)",
+  "index_left": "word number from the left",
+  "index_right": "word number from the right",
+  "pixel": "middle of the word's box on the photograph (glyph map, C:/projects/voynich-gaps/open/words.tsv), signs re-split with loader.glyphs; only lines the map covers"
+ },
+ "offset_bins": {
+  "share": "|source - target| in [0,0.05) [0.05,0.15) [0.15,0.25) [0.25,0.35) [0.35,0.5) [0.5,1]",
+  "index": "|difference| 0, 1, 2, 3+",
+  "pixel": "|difference| <75, 75-150, 150-300, 300-600, 600+"
+ },
+ "zero_bin": {"share": "[0,0.05)", "index": "0", "pixel": "<75"},
+ "nulls": {
+  "a": "words of the line above dealt at random among that line's word slots",
+  "b": "the same, but only within the slot's third of the line by word number (start, middle, end)",
+  "c": "the line above rotated by a random number of slots (1 to m-1), so neighbours stay neighbours",
+  "note": "slot positions are kept; only which word sits in which slot changes. The set of pairs in the relation is therefore the same in the data and in every null draw: the test is only about where the pairs sit, not how many there are."
+ },
+ "statistic": "number of pairs in the zero bin; one-sided p = (draws with at least as many + 1) / (draws + 1); 2000 draws; also z and ratio data/null for every bin",
+ "seed": 20261228,
+ "tests": {
+  "F1 main": "language (A, B) x relation (exact, one sign) x position (share, index_left, index_right) x null (a, b, c) = 36",
+  "F2 splits, share, null b": "language x relation x target word (first or last of its line / neither, lines of 4+ words) = 8; language x relation x line lengths (signs differ by at most 15% / more) = 8",
+  "F3 pixel, nulls a and b": "language x relation x null = 8",
+  "F4 distant control, share, nulls a and b, source line 5 above instead of 1": "language x relation x null = 8",
+  "total": 68,
+  "correction": "Holm over all 68, alpha 0.05"
+ },
+ "reading_rules": {
+  "ii (real peak directly under)": "zero-bin excess significant after Holm against null b AND null c, in share and in at least one index measure, AND clearly larger at 1 line above than at 5 lines above (F4)",
+  "iii (artefact of line edges or measure)": "zero-bin excess against null a but not against null b, or only for edge words, or only in one position measure, or the same at 5 lines above as at 1",
+  "i (no vertical alignment beyond shared words)": "no zero-bin excess after Holm against any null"
+ },
+ "planted": {
+  "base": "explore-half pages, all words of a page shuffled across its paragraph lines (line lengths kept) = model 0, no copying",
+  "model 1 (directly under)": "top to bottom, each word on line n (n >= 2nd line) is, with probability q, replaced by the word of line n-1 whose share-middle is nearest; exact copy or one random sign changed, half and half",
+  "model 2 (anywhere above)": "as model 1 but the source is a uniformly random word of line n-1",
+  "q": [0.02, 0.05, 0.10],
+  "read with": "share position, nulls a and b, both relations pooled, both languages pooled; 500 draws",
+  "pass": "model 1 peaks at zero offset for q >= 0.05 (p < 0.01); model 2 and model 0 do not (p > 0.01)"
+ }
+}

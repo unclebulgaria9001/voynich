@@ -55,7 +55,7 @@ book's two writing styles. "The tie" is the last sign of a word leaning on the f
 | That page lean is in the ink, not the typist's reading | Strokes counted from the photographs: r 0.70 against the typing | NEW | - | [STROKES.md](STROKES.md) |
 | Two of the four page settings do not follow the scribe; the other two partly do. Much of the rest goes with the section of the book, which cannot be told apart from place in the book | Share of page variation between scribes: 2% and 3% for `-ain` / `-aiin` and k / t (chance about 5%); 19% for ch / sh (p 0.01) and 41% for one e / two e (p 0.0005). No correction for running many tests | NEW? | - | [HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md) |
 | Long spellings are padding for a cramped line | No link line by line inside a page | RULED OUT | Padding idea: [Petersen 2020](https://voynichportal.com/2020/07/31/medieval-padding/) | [WIDTH.md](WIDTH.md) |
-| Near copies of nearby words are common, but most of that is chance. Whether a near copy sits under the word it copies is unresolved: two tests point different ways and have not been reconciled | B 1.04 times a shuffle; A none. Look-alikes straight above, one line up: 1.13 (A) and 1.28 (B) times the strictest yardstick ([GEOMETRY.md](GEOMETRY.md)). Sideways closeness: no more for a source 1 to 3 lines up than for one 6 to 10 lines up ([UNDER.md](UNDER.md)) | CONFIRMED (near copies), OPEN (where they sit) | [Timm 2014](https://arxiv.org/abs/1407.6639) | [NEARCOPY.md](NEARCOPY.md), [GEOMETRY.md](GEOMETRY.md), [UNDER.md](UNDER.md) |
+| Near copies of nearby words are common, but most of that is chance. A near copy does not sit directly under the word it copies: look-alikes line up a little, but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for. Exploratory, first half only | B 1.04 times a shuffle; A none. Look-alikes directly under, one line up: 1.17 times chance, the same five lines up; 1.06 to 1.07 once each word's part of the line is allowed for. Planted straight-down copying of 2% of words is caught clearly, so any real straight-down copying is well under one word in 50. 68 tests, 2 pass after Holm, both failing the own-third yardstick; the old geometry yardstick used the third of the page, not the line ([UNDER2.md](UNDER2.md)) | CONFIRMED (near copies); not found, exploratory, first half only (sitting directly under) | [Timm 2014](https://arxiv.org/abs/1407.6639) | [NEARCOPY.md](NEARCOPY.md), [GEOMETRY.md](GEOMETRY.md), [UNDER.md](UNDER.md), [UNDER2.md](UNDER2.md) |
 | A made text with no message can meet most measures | Our line maker: 6 of 7 hard measures on the second half of the open pages, which it was not fitted on. Reused pages, best of several versions: that half was scored three times (versions 1, 2 and 3 got 4, 6 and 5 of 7), and the best is the one quoted here. Best cipher: 1 | CONFIRMED (the point); NEW (our maker) | [Timm and Schinner 2020](https://doi.org/10.1080/01611194.2019.1596999); [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf) | [LINEMAKER.md](LINEMAKER.md); version 5 came no closer: [LINEMAKER5.md](LINEMAKER5.md) |
 | A cipher with many spellings per letter, as we built it, does not fit, and the search had the power to find one. Other designs of this kind stay open: our workflow could not see a verbose cipher in the known-answer test | 1 of 7 on the book; 3 to 6 of 7 on ciphers we planted | RULED OUT (this family) | - | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md), [BENCH-SCORE.md](BENCH-SCORE.md) |
 | It is not a sorted list, glossary or inventory with one entry a line | Neighbouring lines share a first sign 0.07 to 0.09 (chance 0.12 to 0.14; a sorted glossary near 1.0); 46% to 56% of line-first words come back as line-first words (glossary 2%) | RULED OUT (first half of the pages only) | No earlier test of this kind found | [LISTS.md](LISTS.md) |
@@ -82,9 +82,11 @@ As far as our searches went (see the limits in [CLAIMS.md](CLAIMS.md)):
   the place of a `t` or `k`, in B it is added ([SWAP.md](SWAP.md)).
 - Checks on the `sh` / `t` drift that its finder left open: it survives matched words and follows the share of the line
   ([PLACE.md](PLACE.md)).
-- Whether near copies sit under their source is unresolved: one test finds no extra sideways closeness
-  ([UNDER.md](UNDER.md)), another finds look-alikes straight above 1.13 to 1.28 times its strictest yardstick
-  ([GEOMETRY.md](GEOMETRY.md)), and the two have not been reconciled.
+- A near copy does not sit directly under the word it copies (exploratory, first half only). Look-alikes line up a
+  little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's
+  usual part of the line is allowed for (1.06 to 1.07). Planted straight-down copying of 2% of words is caught
+  clearly. This settles [UNDER.md](UNDER.md) against [GEOMETRY.md](GEOMETRY.md), whose strictest yardstick used the
+  third of the page, not the line ([UNDER2.md](UNDER2.md)).
 - The lines do not behave like the entries of a sorted list, a glossary or an inventory, one entry a line. This was
   tested on the first half of the open pages only; a list hidden by a cipher, or with entries longer than a line, is
   still open ([LISTS.md](LISTS.md)).
@@ -206,13 +208,14 @@ Looked for and not found:
 - A sorted list, glossary or inventory with one entry a line: mostly not, first half only ([LISTS.md](LISTS.md)).
 - The plant-name test: nothing. No pass mark was met in 78 runs; this rules out only plant names as the first word in a plain or homophonic letter-for-sign system in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more, and not verbose ciphers, word codes or other languages ([CRIB-RESULT.md](CRIB-RESULT.md)).
 - Pages lean on their own favourite words more than prose does: no, about the same (1.26 against 1.04 to 1.56), first half only ([FAVOURITES.md](FAVOURITES.md)).
+- Near copies sitting directly under their source: not found, exploratory, first half only. Look-alikes line up a
+  little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's
+  usual part of the line is allowed for (1.06 to 1.07). Planted straight-down copying of 2% of words is caught
+  clearly, so any real straight-down copying is well under one word in 50. The pass mark for a later held-back check
+  was written after seeing these results, so it must be fixed again first ([UNDER2.md](UNDER2.md)).
 
 Open:
 
-- Whether a near copy sits under the word it copies. Look-alikes straight above, one line up, run 1.13 (Currier A) and
-  1.28 (Currier B) times the strictest yardstick ([GEOMETRY.md](GEOMETRY.md)), but a near copy is no closer sideways to
-  a source 1 to 3 lines up than to one 6 to 10 lines up ([UNDER.md](UNDER.md)). The two tests count different things
-  and have not been reconciled.
 - Picture labels do not behave like names of their section (0.99 times chance, p 0.68), but on their own page label
   words turn up 1.11 times as often as chance (p 0.0005), which may be the page reusing its words
   ([LABELREF.md](LABELREF.md)).
@@ -500,6 +503,7 @@ All the tests should pass, in about a minute. To carry on the work, read [CONTRI
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, planned and published before it was run: the frozen command, the fixed pass marks, and its proof on a planted herbal. Now run once; see CRIB-RESULT.md |
 | [ROUND12.md](ROUND12.md) | Round 12: how to test a dictionary match and plant-name cribs without fooling ourselves; the panel's middle guess that either finds a signal is 5% |
 | [PLANTS-AI.md](PLANTS-AI.md) | Three AI models suggested plant names for 88 plant pages. They agree with each other and with published names far more than chance, but a model naming a plant is a guess from a stylised drawing and the models may remember the published names. Candidates for a later test only |
+| [UNDER2.md](UNDER2.md) | Does a near copy sit directly under the word it copies? No. Look-alikes line up a little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07). Settles UNDER.md against GEOMETRY.md. Exploratory, first half only |
 | [FAVOURITES.md](FAVOURITES.md) | Do pages lean on their own favourite words? Nothing special: about as much as prose (1.26 against 1.04 to 1.56). Unusual: Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does; not yet compared with verbose-cipher or code-book texts. First half only |
 | [LINEMAKER5.md](LINEMAKER5.md) | Text-maker version 5: does not come closer to the book than versions 2 to 4, but it is the first maker to copy the slide of `sh` and `t` across a line (about 80 to 85% of the book's size). First half only |
 | [ALTLINES.md](ALTLINES.md) | Does a bathing-page word come back every second line? One word, `qokedy`, comes back two lines down (not one or three): an unexplained pattern, not a lead by the rule fixed in advance, and real texts give single words like this now and then |

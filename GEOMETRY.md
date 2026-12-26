@@ -1,5 +1,10 @@
 # The geometry test
 
+*Correction, 26 December 2026:* the strictest yardstick below used the third of the page (top, middle or bottom rows),
+not the third of the line as the text says. And the fade with distance was a raw count: counted per word that has a
+line that far above, it is 1.25 (Currier B) and 1.19 (Currier A), not 1.55 and 2.32. See [UNDER2.md](UNDER2.md). The
+rest of this page is kept as it was.
+
 This was the brainstorm's round-4 pick (see [ROUND4.md](ROUND4.md)). It supersedes both earlier copying tests — stacking
 ([STACK.md](STACK.md)) and near-copy ([NEARCOPY.md](NEARCOPY.md)) — by asking *where* a word's look-alike sits, and
 checking it against a tougher yardstick.

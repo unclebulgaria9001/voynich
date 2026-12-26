@@ -69,7 +69,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Section, place in the book, folded sheet | Section and place in the book cannot be told apart; a weak sign that the two leaves of one folded sheet agree; gathering joins too few to tell | [SHEETS.md](SHEETS.md) |
 | Long spellings as padding for a cramped line | No: inside a page, narrow lines do not use more long forms. Across pages, narrow letters go with more `-aiin` only | [WIDTH.md](WIDTH.md) |
 | `sh` early and `t` late in a line | Real, found first by Feaster in 2022; survives matched words, holds in every section; none of our text-makers has it | [PLACE.md](PLACE.md) |
-| Does a near copy sit under its source? | Unresolved. No extra sideways closeness for a near source, but look-alikes straight above run 1.13 to 1.28 times the strictest yardstick; the two tests have not been reconciled | [UNDER.md](UNDER.md), [GEOMETRY.md](GEOMETRY.md) |
+| Does a near copy sit under its source? | No, exploratory, first half only. Look-alikes line up a little (about 1.17 times chance), but just as much five lines apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07). Planted straight-down copying of 2% of words is caught clearly, so any real straight-down copying is well under one word in 50. The geometry test's strictest yardstick used the third of the page, not the line | [UNDER2.md](UNDER2.md), [UNDER.md](UNDER.md), [GEOMETRY.md](GEOMETRY.md) |
 | Pen refills from ink darkness | The test could not see them | [INK.md](INK.md) |
 | Currier A against Currier B | Mostly the same line habits; three apparent differences: no page setting for `-ain` / `-aiin`, no extra near copies, `m` words less tied to the line end. About 140 comparisons with no correction, and Currier A is mostly one section and one scribe | [CURRIER-A.md](CURRIER-A.md) |
 
@@ -105,8 +105,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
   excess fades with distance — at the time read as a light layer of copying from nearby lines, in both hands, on
   top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md). (*Corrected 26 December 2026:* this used to add
   "a touch sharper in Currier A". Currier A has no extra near copies from the lines above ([CURRIER-A.md](CURRIER-A.md)),
-  and whether a near copy sits under its source is unresolved: [UNDER.md](UNDER.md) finds no sign of it sideways, and
-  the two tests have not been reconciled.) The grid test (Kober's Linear B method aimed at the
+  and a near copy does not sit directly under its source: [UNDER.md](UNDER.md) finds no sign of it sideways, and
+  [UNDER2.md](UNDER2.md) settles the two tests (exploratory, first half only).) The grid test (Kober's Linear B method aimed at the
   tie) then found that most of the tie is a single-sign boundary rule, with a real but smaller word-level part that is local
   and resets at line ends — not long-range grammar; see [GRID.md](GRID.md). And the label-reference test checked the crib
   route: the picture labels do not behave like names of their section (0.99 times chance, p 0.68), though label words turn up
