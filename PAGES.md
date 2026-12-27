@@ -8,6 +8,7 @@ Every picture is served by Yale University Library (Beinecke Rare Book and Manus
 - **The descriptions were written by AI models (Claude Sonnet) looking at the photographs only.** They were told to describe shapes and not to name plants, and not to read the writing. They did not see our typed copy of the text or any of our results.
 - **Trust the layout and colours more than the counts.** Each count says how sure the describer was (high, medium, low). Where two counters checked the same recipe pages separately, they agreed on rows every time and on the number of drawings two times in three.
 - **"It may show" lines are cautious guesses,** not findings.
+- **Possible plant matches are guesses too.** They merge names put forward in published work with names three AI models suggested from the drawings. After each name is how many published sources and how many of the three models gave it. Up to four are shown, most-named first. The drawings are stylised, nobody has confirmed any of them, and no name was used to write the descriptions. Full list, sources and method: [PLANTS-AI.md](PLANTS-AI.md) and [PLANTS-SOURCES.md](PLANTS-SOURCES.md).
 - **Held-back pages are not described yet.** Our tests set aside 25 leaves that are not looked at until one planned run. Their links are here so you can look; their descriptions will be added after that run.
 
 ## The pages, in book order
@@ -66,6 +67,8 @@ One plant fills the page. A thick central stem rises from the bottom and splits 
 
 **Not sure about:** The leaf count is a rough guess; leaves overlap.
 
+**Possible plant matches (guesses, not identifications):** *Atropa belladonna* (deadly nightshade) — 8 published, 2 AI; *Hypericum* (St John's wort) — 2 published; *Ipomoea arborescens* (morning glory) — 2 published; *Solanum* (nightshade) — 2 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006077/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg)
 
 ### 2r
@@ -79,6 +82,8 @@ One tall plant with three thistle-like flower heads at the top. Each flower head
 **Counts:** plants: 1 (high); flowers: 3 (high); leaves: 7 (medium); roots: 1 (high)
 
 **Not sure about:** The pale round wash may be show-through or a deliberate background.
+
+**Possible plant matches (guesses, not identifications):** *Centaurea* (knapweed) — 2 published, 3 AI; *Centaurea cyanus* (cornflower) — 2 published; *Carthamus tinctorius* (safflower) — 2 AI; *Arctium* (burdock) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006078/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg)
 
@@ -94,6 +99,8 @@ A very large, round, flat green leaf fills the middle of the page. It has a deep
 
 **Not sure about:** The root lumps are small and the dots on them may or may not be faces.
 
+**Possible plant matches (guesses, not identifications):** *Nymphoides* (floating heart) — 3 published; *Nymphaea alba* (white water lily) — 3 AI; *Colocasia esculenta* (taro) — 2 published; *Nymphaea* (water lily) — 2 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006079/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg)
 
 ### 3r
@@ -107,6 +114,8 @@ A plant on the right with a tall, narrow top made of stacked, wavy, curling leaf
 **Counts:** plants: 1 (high); roots: 1 (high); striped leaf bands: 14 (low)
 
 **Not sure about:** The ghost shape on the left is probably show-through from the page behind.
+
+**Possible plant matches (guesses, not identifications):** *Polypodium vulgare* (common polypody) — 1 published, 2 AI; *Aconitum napellus* (monkshood) — 1 published; *Amaranthus tricolor* (Joseph's Coat) — 1 published; *Celosia argentea* (Feathery amaranth) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006080/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006080/full/full/0/default.jpg)
 
@@ -122,6 +131,8 @@ A plant grows along the right side. A straight green stem carries six large gree
 
 **Not sure about:** The yellow patterned pieces could be part of the flowers or something separate.
 
+**Possible plant matches (guesses, not identifications):** *Aconitum* (monkshood) — 1 published, 1 AI; *Helleborus* (hellebore) — 1 published, 1 AI; *Helleborus foetidus* (stinking hellebore) — 1 published; *Helleborus niger* (black hellebore) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006081/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006081/full/full/0/default.jpg)
 
 ### 4r
@@ -135,6 +146,8 @@ A bushy plant with many thin branches, each covered in small paired leaves, pain
 **Counts:** plants: 1 (high); flowers or buds: 11 (low); main branches: 7 (medium)
 
 **Not sure about:** Leaves are too many to count.
+
+**Possible plant matches (guesses, not identifications):** *Hypericum* (St John's wort) — 4 published; *Linum usitatissimum* (flax) — 3 published, 1 AI; *Saxifraga cespitosa* (alpine saxifrage) — 2 published; *Erica* (heath) — 2 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006082/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006082/full/full/0/default.jpg)
 
@@ -150,6 +163,8 @@ A plant on the right with a thick, bumpy, lumpy brown root at the bottom with th
 
 **Not sure about:** The leaf count is a rough guess.
 
+**Possible plant matches (guesses, not identifications):** *Campanula rapunculus* (rampion) — 1 published, 2 AI; *Gentiana* (gentian) — 3 AI; *Ipomoea* (morning glory) — 2 published; *Nigella damascena* (love-in-a-mist) — 2 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006083/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006083/full/full/0/default.jpg)
 
 ### 5r
@@ -164,6 +179,8 @@ A plant whose leaves form a round, bowl-like cluster in the middle of the page. 
 
 **Not sure about:** The leaf count is a guess because the leaves overlap.
 
+**Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 5 published, 2 AI; *Arnica montana* (arnica) — 2 published; *Medeola virginiana* (Indian cucumber root) — 2 published; *Colocasia esculenta* (Taro) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006084/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006084/full/full/0/default.jpg)
 
 ### 5v
@@ -177,6 +194,8 @@ A bushy plant with a pale tan, branching stem. Its leaves are green and spiky-ed
 **Counts:** plants: 1 (high); flowers: 5 (high); leaves: 25 (low); roots: 1 (high)
 
 **Not sure about:** The big grey smudge may be show-through from the other side.
+
+**Possible plant matches (guesses, not identifications):** *Geranium* (cranesbill) — 2 published, 2 AI; *Malva sylvestris* (mallow) — 3 published; *Agrimonia eupatoria* (agrimony) — 1 published; *Bryonia* (bryony) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006085/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006085/full/full/0/default.jpg)
 
@@ -202,6 +221,8 @@ A large star-shaped plant. About eight long, pointed green leaves spread out fro
 
 **Counts:** plants: 1 (high); leaf-arms: 8 (medium); roots: 2 (high)
 
+**Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 2 AI; *Lysimachia europaea* (chickweed wintergreen) — 1 published; *Nymphaea alba* (white water lily) — 1 published; *Paeonia* (peony) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006088/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006088/full/full/0/default.jpg)
 
 ### 7v
@@ -213,6 +234,8 @@ A low plant with a ring of leaves near the bottom and a thin tall stem rising fr
 **The writing:** One block of writing at the top, about 9 lines in two paragraphs, which runs close to the buds. No labels beside drawings.
 
 **Counts:** plants: 1 (high); leaves: 15 (low); red leaves: 2 (high); buds: 4 (high)
+
+**Possible plant matches (guesses, not identifications):** *Pulmonaria officinalis* (lungwort) — 1 published, 3 AI; *Polygonum* (knotweed) — 2 published; *Draba* (whitlow-grass (with Silene, Arabis)) — 1 published; *Erigeron acris* (blue fleabane) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006089/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006089/full/full/0/default.jpg)
 
@@ -240,6 +263,8 @@ A plant with about twelve rounded, frilly teal-green leaves, each with wavy edge
 
 **Not sure about:** The seed clusters are small and tangled.
 
+**Possible plant matches (guesses, not identifications):** *Rheum* (rhubarb) — 1 published, 3 AI; *Ricinus communis* (castor oil plant) — 2 published, 1 AI; *Brassica napus* (Russian kale) — 1 published; *Chelidonium majus* (greater celandine) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006092/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006092/full/full/0/default.jpg)
 
 ### 9v
@@ -252,6 +277,8 @@ A tall, upright plant on the right of the page with a thin pale stem. It has lon
 
 **Counts:** plants: 1 (high); flowers: 5 (high); leaves: 17 (low); roots: 1 (high)
 
+**Possible plant matches (guesses, not identifications):** *Viola tricolor* (pansy) — 5 published, 3 AI; *Viola arvensis* (violet / pansy) — 1 published, 2 AI; *Viola* (violet / pansy) — 2 published; *Viola bicolor* (violet / pansy) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006093/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg)
 
 ### 10r
@@ -263,6 +290,8 @@ A plant made of two stacked tiers of broad green leaves, some with olive-brown t
 **The writing:** Two blocks of writing at the top, about 5 lines across the page and about 6 lines in two columns running down to the flower. No labels beside drawings.
 
 **Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (low); red pods: 2 (high)
+
+**Possible plant matches (guesses, not identifications):** *Centaurea cyanus* (cornflower) — 1 published, 3 AI; *Cichorium intybus* (chicory) — 2 AI; *Cichorium pumilum* (chicory) — 1 published; *Scabiosa* (scabious) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006094/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg)
 
@@ -278,6 +307,8 @@ A plant with two main branches, each carrying about four or five large, curved g
 
 **Not sure about:** A strip of see-through paper runs down the left edge.
 
+**Possible plant matches (guesses, not identifications):** *Helleborus* (hellebore) — 2 published; *Linnaea borealis* (Twinflower) — 2 published; *Campanula* (bellflower) — 2 AI; *Polygonatum* (Solomon's seal) — 2 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006095/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg)
 
 ### 11r
@@ -292,6 +323,8 @@ A plant with a big round bushy head made of overlapping scalloped leaf scales. T
 
 **Not sure about:** The flower count is rough; they are small and spread over the head.
 
+**Possible plant matches (guesses, not identifications):** *Rosmarinus officinalis* (Rosemary) — 1 published, 1 AI; *Petroselinum crispum* (parsley) — 1 published; *Salix herbacea* (willow) — 1 published; *Salix reticulata* (willow) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006096/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006096/full/full/0/default.jpg)
 
 ### 11v
@@ -304,6 +337,8 @@ A large, tall, rounded head made of overlapping scale-like leaves, painted in al
 
 **Counts:** plants: 1 (high); scale leaves: 150 (low); stumps: 6 (low)
 
+**Possible plant matches (guesses, not identifications):** *Curcuma longa* (Turmeric) — 2 published; *Cynara cardunculus* (cardoon / artichoke) — 2 AI; *Leonurus* (motherwort) — 1 published; *Rhododendron ferrugineum* (rhododendron) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006097/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006097/full/full/0/default.jpg)
 
 ### 13r
@@ -315,6 +350,8 @@ A plant with five or six large green leaves with toothed edges, some patched wit
 **The writing:** One block of writing at the top, about 9 lines in two paragraphs. No labels beside drawings.
 
 **Counts:** plants: 1 (high); big leaves: 6 (medium); bud cluster: 1 (high); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Petasites hybridus* (butterbur) — 1 published, 3 AI; *Musa* (banana) — 2 published; *Petasites* (butterbur) — 1 published; *Petasites frigidus* (butterbur) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006098/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006098/full/full/0/default.jpg)
 
@@ -330,6 +367,8 @@ Two tall, cone-shaped plant heads rise side by side. Each is built from overlapp
 
 **Not sure about:** It is not clear if this is one plant with two stems or two plants sharing a root.
 
+**Possible plant matches (guesses, not identifications):** *Lonicera periclymenum* (honeysuckle) — 2 published; *Euphorbia apios* (spurge) — 1 published; *Euphorbia cyparissias* (spurge) — 1 published; *Euphorbia helioscopia* (spurge) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006099/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg)
 
 ### 14r
@@ -341,6 +380,8 @@ A tall plant with a thick red central stem. About fourteen long, pointed green l
 **The writing:** Two blocks of writing at the left: about 7 lines at the top and about 7 lines lower down, plus a few short lines on the right of the root tubes. No labels beside drawings.
 
 **Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (medium); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Sagittaria sagittifolia* (arrowhead (German Pfeilkraut)) — 1 published; *Scorzonera* (Black Salsify or Viper’s grass) — 1 published; *Bistorta officinalis* (Bistort) — 1 AI; *Centaurea nigra* (Black Knapweed) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006100/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006100/full/full/0/default.jpg)
 
@@ -356,6 +397,8 @@ A plant of two large spiky green fans, each shaped like a feather or fir branch 
 
 **Not sure about:** The face-like marks on the round heads are tiny and may just be pattern.
 
+**Possible plant matches (guesses, not identifications):** *Osmunda regalis* (royal fern (Osmunda)) — 1 published, 1 AI; *Dryopteris filix-mas* (male fern) — 2 AI; *Botrychium lunaria* (moonwort) — 1 published; *Stachys* (Wood Betony) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006101/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006101/full/full/0/default.jpg)
 
 ### 15r
@@ -370,6 +413,8 @@ A tall plant with two long pale blue-grey buds on curved stalks. At the top is a
 
 **Not sure about:** A strip of see-through paper crosses the right side.
 
+**Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 AI; *Carduus* (thistle) — 1 published; *Carlina vulgaris* (Carline Thistle) — 1 published; *Crataegus* (hawthorn) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006102/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006102/full/full/0/default.jpg)
 
 ### 15v
@@ -381,6 +426,8 @@ A small plant with four big round green leaves, each with a tail-like point, aro
 **The writing:** One block of writing at the upper left, about 12 lines. No labels beside drawings.
 
 **Counts:** plants: 1 (high); big leaves: 4 (high); yellow clubs: 30 (low); roots: 4 (medium)
+
+**Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 3 published, 2 AI; *Spigelia anthelmia* (pinkroot) — 2 published; *Arum maculatum* (lords-and-ladies) — 2 AI; *Juniperus* (juniper) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006103/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg)
 
@@ -394,6 +441,8 @@ A tall plant with about eight green leaves, each shaped like a spiky star or han
 
 **Counts:** plants: 1 (high); star leaves: 8 (medium); berry spikes: 5 (medium); root arms: 4 (high)
 
+**Possible plant matches (guesses, not identifications):** *Cannabis sativa* (hemp) — 4 published, 3 AI; *Lupinus* (lupin) — 2 AI; *Vitex agnus-castus* (chaste tree) — 2 AI; *Aconitum* (monkshood) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006104/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg)
 
 ### 16v
@@ -405,6 +454,8 @@ No leaves are drawn. Five large flowers sit on thin pale stems that rise from a 
 **The writing:** One block of writing at the upper left, about 14 lines in two paragraphs. No labels beside drawings.
 
 **Counts:** plants: 1 (high); flowers: 5 (high); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Eryngium* (eryngo) — 2 published, 2 AI; *Achillea millefolium* (red yarrow) — 1 published; *Centaurea nigra* (knapweed) — 1 published; *Chrysanthemum* (chrysanthemum) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006105/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006105/full/full/0/default.jpg)
 
@@ -420,6 +471,8 @@ A straight plant with a thin green stem and twelve long, narrow green leaves in 
 
 **Not sure about:** The line at the top edge is in a different hand and was not read.
 
+**Possible plant matches (guesses, not identifications):** *Catananche caerulea* (Cupid's dart) — 2 published; *Scabiosa* (scabious) — 2 AI; *Artemisia dracunculus* (Wild Tarragon/Estragon) — 1 published; *Cephalaria syriaca* — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006106/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006106/full/full/0/default.jpg)
 
 ### 17v
@@ -431,6 +484,8 @@ A plant that climbs up the right side and then loops over the top of the page. T
 **The writing:** One large block of writing, about 23 lines, running down the middle and left, inside the curve of the stem. No labels beside drawings.
 
 **Counts:** plants: 1 (high); leaves: 10 (high); berry clusters: 20 (low); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Dioscorea communis* (black bryony) — 4 published, 2 AI; *Fallopia convolvulus* (black bindweed / wild buckwheat) — 3 published; *Dioscorea* (yam) — 2 published; *Smilax aspera* (smilax) — 2 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006107/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006107/full/full/0/default.jpg)
 
@@ -470,6 +525,8 @@ A low bush that fans out from the bottom centre in about seven long, thin branch
 
 **Not sure about:** The root is partly cut off at the bottom edge.
 
+**Possible plant matches (guesses, not identifications):** *Galega officinalis* (goat's rue) — 2 AI; *Arctostaphylos* (bearberry) — 1 published; *Astragalus hypoglottis* (Milk vetch) — 1 published; *Lavandula angustifolia* (lavender) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006112/full/full/0/default.jpg)
 
 ### 20v
@@ -483,6 +540,8 @@ A plant with a thick pale green stem that forks into branches. Three bands of lo
 **Counts:** plants: 1 (high); flower heads: 11 (medium); leaf bands: 4 (low); roots: 1 (medium)
 
 **Not sure about:** The root is cut off at the page edge.
+
+**Possible plant matches (guesses, not identifications):** *Tragopogon porrifolius* (salsify) — 2 published; *Cynara cardunculus* (artichoke / cardoon) — 1 published, 1 AI; *Cichorium intybus* (chicory) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006113/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006113/full/full/0/default.jpg)
 
@@ -498,6 +557,8 @@ A round bush that spreads out like a starburst from a dense green centre. About 
 
 **Not sure about:** The branches overlap, so the count is rough.
 
+**Possible plant matches (guesses, not identifications):** *Polygonum aviculare* (knotweed) — 2 published, 2 AI; *Herniaria* (rupturewort) — 2 published; *Thymus serpyllum* (wild thyme) — 2 AI; *Anagallis arvensis* (Pimpernel) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006114/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006114/full/full/0/default.jpg)
 
 ### 21v
@@ -512,6 +573,8 @@ A tall plant with a long pale stem. On each side, three branches carry rows of c
 
 **Not sure about:** The root is cut off at the bottom edge.
 
+**Possible plant matches (guesses, not identifications):** *Polemonium caeruleum* (Jacob's ladder) — 2 AI; *Crassula* (crassula) — 1 published; *Dictamnus albus* (Burning bush, False Dittany, White Dittany or Gas-plant) — 1 published; *Phedimus spurius* (Stonecrop) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006115/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006115/full/full/0/default.jpg)
 
 ### 22r
@@ -524,6 +587,8 @@ A plant with a tall thin pale stem. At the top are three dark blue rounded buds.
 
 **Counts:** plants: 1 (high); blue buds: 3 (high); berry chains: 24 (low); leaves: 11 (medium)
 
+**Possible plant matches (guesses, not identifications):** *Hylotelephium maximum* (Sedum) — 1 published; *Verbena officinalis* (vervain) — 1 published; *Alchemilla vulgaris* (Lady's mantle) — 1 AI; *Botrychium lunaria* (Moonwort) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006116/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006116/full/full/0/default.jpg)
 
 ### 22v
@@ -535,6 +600,8 @@ A plant with a tall pale stem and a large closed, tulip-like bud at the top with
 **The writing:** One block of writing at the upper left, about 19 lines in two paragraphs, partly around the bud. No labels beside drawings.
 
 **Counts:** plants: 1 (high); flowers or buds: 1 (high); big leaves: 8 (medium); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Paeonia officinalis* (peony) — 1 published; *Pulsatilla alpina* (pasque flower) — 1 published; *Sedum* (stonecrop) — 1 published; *Tulipa* (tulip) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006117/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg)
 
@@ -550,6 +617,8 @@ Two matching plants grow side by side from one long, horizontal root. The root l
 
 **Not sure about:** It is not clear if this is one plant or two.
 
+**Possible plant matches (guesses, not identifications):** *Geranium pratense* (meadow cranesbill) — 3 AI; *Veronica* (speedwell) — 2 published; *Aconitum napellus* (monkshood) — 2 AI; *Borago officinalis* (borage) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006118/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg)
 
 ### 23v
@@ -561,6 +630,8 @@ A plant with a tall, pale central trunk topped by a rounded crown of toothed lea
 **The writing:** One block of writing at the top, about 12 lines, with the top flower set into the middle of the text. No labels beside drawings.
 
 **Counts:** plants: 1 (high); flowers: 3 (high); leaf clumps: 3 (high); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Borago officinalis* (borage) — 2 published, 3 AI; *Passiflora morifolia* — 1 published; *Anchusa officinalis* (alkanet / bugloss) — 1 AI; *Centaurea cyanus* (Cornflower) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006119/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg)
 
@@ -576,6 +647,8 @@ Two tall stems stand side by side, twisting around each other at the bottom. Eac
 
 **Not sure about:** The tan centre of each flower may or may not be meant as a face.
 
+**Possible plant matches (guesses, not identifications):** *Leucanthemum vulgare* (ox-eye daisy) — 3 AI; *Cucumis sativus* (Cucumber) — 1 published; *Silene* (campion (old genus Lychnis)) — 1 published; *Silene latifolia* (campion) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006120/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006120/full/full/0/default.jpg)
 
 ### 24v
@@ -590,6 +663,8 @@ A plant whose stem carries about ten round, green leaves, each with a long curve
 
 **Not sure about:** The red mark at the bottom edge belongs to the next page's drawing or the book, not this one.
 
+**Possible plant matches (guesses, not identifications):** *Ficus religiosa* (Sacred Fig or Bo-Tree) — 1 published; *Silene* (campion (old genus Lychnis)) — 1 published; *Vincetoxicum nigrum* (black swallow-wort) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006121/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006121/full/full/0/default.jpg)
 
 ### 25r
@@ -601,6 +676,8 @@ A simple plant with a long thin stem. About twelve plain, solid green leaves wit
 **The writing:** One block of writing at the top, about 6 lines across the page. No labels beside drawings.
 
 **Counts:** plants: 1 (high); leaves: 12 (medium); red buds: 8 (low); roots: 1 (high)
+
+**Possible plant matches (guesses, not identifications):** *Urtica* (nettle) — 2 published; *Mercurialis annua* (annual mercury) — 1 published, 1 AI; *Commiphora wightii* (Bdellium) — 1 published; *Marrubium vulgare* (white horehound) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006122/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg)
 
@@ -616,6 +693,8 @@ One large plant fills the lower two thirds of the page, drawn in green paint wit
 
 **Not sure about:** The leaf count is a rough guess because the leaves overlap in the middle. The small animal is faint.
 
+**Possible plant matches (guesses, not identifications):** *Plantago* (plantain) — 5 published; *Isatis tinctoria* (woad) — 2 published, 1 AI; *Leontopodium nivale* (edelweiss) — 2 published; *Dracunculus vulgaris* (dragon arum) — 1 published, 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006123/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006123/full/full/0/default.jpg)
 
 ### 26r
@@ -629,6 +708,8 @@ One tall plant with a pale, thick stem that splits into two branches near the to
 **Counts:** plants: 1 (high); leaves: 16 (medium); flower clusters: 2 (high); roots: 6 (low)
 
 **Not sure about:** Some leaves overlap, so the leaf count may be off by two or three.
+
+**Possible plant matches (guesses, not identifications):** *Gnaphalium* (cudweed) — 1 published; *Prunella vulgaris* (self-heal) — 1 published; *Veronica austriaca* (speedwell) — 1 published; *Campanula rapunculus* (Rampion bellflower) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006124/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006124/full/full/0/default.jpg)
 
@@ -644,6 +725,8 @@ One wide plant. A bundle of thick brown roots at the bottom, with several long c
 
 **Not sure about:** The number of round flower heads is rough. They crowd each other.
 
+**Possible plant matches (guesses, not identifications):** *Cicer arietinum* (chickpea) — 1 published; *Lens culinaris* (Lentil) — 1 published; *Senecio vulgaris* (groundsel (German Kreuzwurz)) — 1 published; *Verbena officinalis* (vervain) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006125/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg)
 
 ### 27r
@@ -657,6 +740,8 @@ A tall thin plant with two parts. In the middle, a long straight stem carries th
 **Counts:** plants: 2 (high); big leaves: 3 (high); flowers: 2 (high); small round leaves: 3 (high)
 
 **Not sure about:** The small plant at the lower right may be a second plant or a branch of the first.
+
+**Possible plant matches (guesses, not identifications):** *Asarum europaeum* (asarabacca) — 1 published, 1 AI; *Gentiana lutea* (great yellow gentian) — 2 AI; *Veratrum album* (white hellebore) — 2 AI; *Colchicum autumnale* (autumn crocus) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006126/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg)
 
@@ -672,6 +757,8 @@ One plant with a pale stem that splits into three flowering branches and two lea
 
 **Not sure about:** The leaf count is a rough guess.
 
+**Possible plant matches (guesses, not identifications):** *Agrimonia* (agrimony) — 1 published; *Clematis vitalba* (Traveler's Joy) — 1 published; *Dianthus superbus* (pink) — 1 published; *Tagetes patula* (French marigold) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006127/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg)
 
 ### 28r
@@ -685,6 +772,8 @@ A tall, straight stem, pale pink, runs from a red-brown root at the bottom to th
 **Counts:** plants: 1 (high); leaves: 9 (medium); ribbed cones: 3 (high); root arms: 4 (medium)
 
 **Not sure about:** The faint green shapes on the left are paint showing through from the other side. I did not count them.
+
+**Possible plant matches (guesses, not identifications):** *Arisaema triphyllum* (Jack-in-the-pulpit) — 1 published; *Arisarum vulgare* (friar's cowl (Arisarum)) — 1 published; *Aristolochia* (birthwort) — 1 published; *Arum* (arum) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006128/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006128/full/full/0/default.jpg)
 
@@ -700,6 +789,8 @@ A plant on the right side with a thick green stem. At the bottom, a few pale yel
 
 **Not sure about:** The left side shows ghost marks from other pages. Leaf count is rough.
 
+**Possible plant matches (guesses, not identifications):** *Arnica montana* (arnica) — 1 published; *Dahlia imperialis* (tree dahlia) — 1 published; *Jasminum angustifolium* (Jasmine) — 1 published; *Rhododendron* (rhododendron) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006129/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006129/full/full/0/default.jpg)
 
 ### 29r
@@ -714,6 +805,8 @@ A plant with eight large, curved leaves that fan out in two rows, four on each s
 
 **Not sure about:** The lower part is faint lines, so I am not sure if they are roots.
 
+**Possible plant matches (guesses, not identifications):** *Arctium* (burdock) — 2 published; *Arctium lappa* (greater burdock) — 1 published; *Lactuca sativa* (lettuce) — 1 published; *Ptilostemon casabonae* (Fishbone thistle) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006130/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006130/full/full/0/default.jpg)
 
 ### 29v
@@ -725,6 +818,8 @@ A plant on the right side of the page. At the bottom is a small brown, twisted r
 **The writing:** Two blocks of text on the left, about four and eleven lines. The lines stop where the stems cross them. No labels.
 
 **Counts:** plants: 1 (high); big leaves: 2 (high); green buds: 6 (high); blue flowers: 1 (medium)
+
+**Possible plant matches (guesses, not identifications):** *Nigella sativa* (black cumin) — 3 published; *Campanula* (bellflower) — 2 AI; *Centaurea* (Knapweed / Cornflower) — 1 AI; *Cichorium intybus* (Chicory) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006131/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg)
 
@@ -740,6 +835,8 @@ One plant on the right side. A long, pale, curving stem rises from a few thin ro
 
 **Not sure about:** The leaves overlap and I could not count them exactly.
 
+**Possible plant matches (guesses, not identifications):** *Polygonatum* (Solomon's seal) — 3 AI; *Menyanthes trifoliata* (bogbean) — 2 published; *Convallaria majalis* (lily of the valley) — 2 AI; *Lathraea squamaria* (toothwort (German Schuppenwurz)) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006132/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006132/full/full/0/default.jpg)
 
 ### 30v
@@ -753,6 +850,8 @@ One small plant on the right half of the page. A thin pale stem rises from a wav
 **Counts:** plants: 1 (high); leaves: 6 (high); round buds: 30 (low)
 
 **Not sure about:** The bud count is a rough guess.
+
+**Possible plant matches (guesses, not identifications):** *Mercurialis perennis* (dog's mercury) — 2 published, 1 AI; *Cuscuta europaea* (dodder) — 2 published; *Circaea lutetiana* (enchanter's nightshade) — 1 published, 1 AI; *Actaea* (baneberry) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006133/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006133/full/full/0/default.jpg)
 
@@ -792,6 +891,8 @@ One plant with a pale central root bundle and long orange-brown roots. Two long 
 
 **Not sure about:** The faces are faint pen sketches. I am not sure they are meant as faces.
 
+**Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 published, 3 AI; *Mandragora officinarum* (mandrake) — 2 published; *Silene vulgaris* (campion) — 1 published, 1 AI; *Hyoscyamus niger* (henbane) — 2 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006138/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006138/full/full/0/default.jpg)
 
 ### 33v
@@ -803,6 +904,8 @@ A plant with two huge oval flower heads at the top, drawn tilted, each with a ye
 **The writing:** Writing in three loose columns, about ten lines each, wrapped round the stems and under the left flower. No labels.
 
 **Counts:** plants: 1 (high); big flower heads: 2 (high); small flower heads: 1 (medium); star leaves: 6 (high); round root knobs: 3 (high)
+
+**Possible plant matches (guesses, not identifications):** *Scabiosa* (scabious) — 3 published; *Knautia* (field scabious) — 1 published; *Psacalium peltigerum* — 1 published; *Tanacetum parthenium* (feverfew) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006139/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006139/full/full/0/default.jpg)
 
@@ -818,6 +921,8 @@ A tall plant with a central stem and many long orange-pink roots spread across t
 
 **Not sure about:** Root count is a rough guess.
 
+**Possible plant matches (guesses, not identifications):** *Scabiosa* (scabious) — 2 published, 1 AI; *Astrantia major* (great masterwort) — 2 published; *Centaurea* (knapweed) — 2 AI; *Cynara cardunculus* (cardoon) — 2 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006140/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006140/full/full/0/default.jpg)
 
 ### 34v
@@ -831,6 +936,8 @@ One plant. At the bottom, a pale orange-brown root spreads wide, with thick stra
 **Counts:** plants: 1 (high); round cups or fruits: 30 (low); scaly buds: 3 (high)
 
 **Not sure about:** Round fruit count is rough.
+
+**Possible plant matches (guesses, not identifications):** *Lunaria annua* (honesty) — 2 published; *Quercus* (oak (acorns)) — 2 AI; *Arctium lappa* (burdock) — 1 published; *Eryngium* (eryngo) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006141/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg)
 
@@ -846,6 +953,8 @@ One large bold plant on the right. A long pink-red stem rises from two flat, vei
 
 **Not sure about:** I am not sure what the bowl shape stands for. It could be a big leaf, a flower or a seed head.
 
+**Possible plant matches (guesses, not identifications):** *Asteraceae* (Radicchio) — 1 published; *Caryota urens* (Fishtail Palm) — 1 published; *Cichorium intybus* (chicory) — 1 published; *Leonurus* (motherwort) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006142/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006142/full/full/0/default.jpg)
 
 ### 35v
@@ -859,6 +968,8 @@ A plant on the right of the page. At the bottom, a lumpy red-brown root with sev
 **Counts:** plants: 1 (high); berry clusters: 15 (low); lobed leaves: 2 (high)
 
 **Not sure about:** The cluster count is rough.
+
+**Possible plant matches (guesses, not identifications):** *Vitis vinifera* (grapevine) — 1 published, 3 AI; *Quercus* (oak ('uva quercina', grapes of oak)) — 3 published; *Hedera helix* (ivy) — 1 published, 2 AI; *Cuscuta* (dodder) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006143/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg)
 
@@ -886,6 +997,8 @@ A tall plant on the right. At the bottom a brown bulb with many thin brown roots
 
 **Not sure about:** Leaf count is rough.
 
+**Possible plant matches (guesses, not identifications):** *Sambucus ebulus* (dwarf elder) — 1 published, 2 AI; *Eupatorium cannabinum* (hemp-agrimony) — 1 published, 1 AI; *Blitum capitatum* (Strawberry Blite) — 1 published; *Mentha longifolia* (mint) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006146/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006146/full/full/0/default.jpg)
 
 ### 37v
@@ -897,6 +1010,8 @@ A tall plant on the right side. At the base is a thick brown root with six or so
 **The writing:** One long block of about 28 lines on the left side, with a gap after the seventh and eighth lines, running down beside the plant. No labels.
 
 **Counts:** plants: 1 (high); leaves: 12 (medium); blue buds: 3 (high)
+
+**Possible plant matches (guesses, not identifications):** *Emilia fosbergii* (Tassel flower) — 1 published; *Kalanchoe fedtschenkoi* (kalanchoe) — 1 published; *Brassica oleracea* (Wild cabbage) — 1 AI; *Campanula medium* (Canterbury bells) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006147/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006147/full/full/0/default.jpg)
 
@@ -912,6 +1027,8 @@ One very large, tall, feather-shaped green leaf fills the upper left of the page
 
 **Not sure about:** The big leaf may be two leaves joined at the bottom.
 
+**Possible plant matches (guesses, not identifications):** *Asarum europaeum* (asarabacca) — 1 published; *Aster* (aster) — 1 published; *Commiphora* (myrrh / balm) — 1 published; *Etlingera elatior* (Torch Ginger) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006148/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg)
 
 ### 38v
@@ -925,6 +1042,8 @@ One tall plant on the right. At the bottom a wavy olive-brown root curls like a 
 **Counts:** plants: 1 (high); blue flowers: 1 (high); scale-like leaves: 60 (low)
 
 **Not sure about:** The scale count is a very rough guess.
+
+**Possible plant matches (guesses, not identifications):** *Cichorium intybus* (chicory) — 1 published; *Cynara* (artichoke / cardoon) — 1 published; *Euphorbia myrsinites* (Myrtle Spurge or Donkey tail) — 1 published; *Lactuca* (lettuce) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006149/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006149/full/full/0/default.jpg)
 
@@ -940,6 +1059,8 @@ A row of about ten separate green plants stand side by side along a flat, oval g
 
 **Not sure about:** The leaves overlap, so the count of separate plants may be off by one.
 
+**Possible plant matches (guesses, not identifications):** *Pulmonaria officinalis* (lungwort) — 3 AI; *Colchicum autumnale* (autumn crocus) — 1 published; *Crocus* (crocus) — 1 published; *Erythronium dens-canis* (Dogtooth violet) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006150/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg)
 
 ### 39v
@@ -951,6 +1072,8 @@ One plant. A thick bundle of orange-brown roots spreads down and outwards at the
 **The writing:** One block of about six lines across the top, and two small blocks of about eight lines each on both sides of the stem, above the roots. No labels.
 
 **Counts:** plants: 1 (high); big leaves: 10 (medium); flower bunches: 2 (high); small flowers: 18 (low)
+
+**Possible plant matches (guesses, not identifications):** *Cichorium intybus* (chicory) — 3 AI; *Primula* (primrose) — 1 published; *Anchusa* (alkanet) — 1 AI; *Anemone blanda* (Balkan anemone) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006151/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg)
 
@@ -966,6 +1089,8 @@ One plant. At the top is a single round flower with about a dozen blue petals ed
 
 **Not sure about:** The fan leaves overlap and may be six or eight.
 
+**Possible plant matches (guesses, not identifications):** *Erodium malacoides* (Stork’s bill) — 1 published; *Primula* (primrose) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI; *Cichorium intybus* (Chicory) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006152/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg)
 
 ### 40v
@@ -979,6 +1104,8 @@ Two plants. The right plant has a tall stem and a wide, round flower head at the
 **Counts:** plants: 2 (high); big flower heads: 1 (high); bulbs: 10 (medium); big leaves: 5 (medium)
 
 **Not sure about:** The bulb count is approximate.
+
+**Possible plant matches (guesses, not identifications):** *Carduus* (thistle) — 1 published; *Celosia argentea* (cockscomb) — 1 published; *Crocus vernus* (crocus) — 1 published; *Epiphyllum oxypetalum* (queen of the night) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006153/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006153/full/full/0/default.jpg)
 
@@ -994,6 +1121,8 @@ One tall plant with a straight pale stem. About fourteen fan-shaped leaves in pa
 
 **Not sure about:** The top cone is partly covered by text.
 
+**Possible plant matches (guesses, not identifications):** *Carduus* (thistle) — 2 published; *Anethum graveolens* (Dill) — 1 published; *Cnicus benedictus* (blessed thistle) — 1 published; *Ferula assa-foetida* (asafoetida) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006154/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg)
 
 ### 41v
@@ -1007,6 +1136,8 @@ One plant. At the bottom are two big, dark red-brown, bulb-like roots shaped lik
 **Counts:** plants: 1 (high); big roots: 2 (high); cut leaves: 7 (high); blue buds: 100 (low)
 
 **Not sure about:** The number of blue buds is a very rough guess.
+
+**Possible plant matches (guesses, not identifications):** *Daucus carota* (wild carrot) — 2 published, 3 AI; *Coriandrum sativum* (coriander) — 3 published; *Achillea millefolium* (yarrow) — 1 published; *Adiantum capillus-veneris* (maidenhair fern) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006155/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg)
 
@@ -1034,6 +1165,8 @@ A row of about nine plants growing from one long shared ground strip, drawn as a
 
 **Not sure about:** I am not sure how many separate plants there are, because the leaves run together.
 
+**Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 AI; *Antennaria dioica* (cat's-foot) — 1 published; *Bellis perennis* (daisy) — 1 published; *Cupressus* (cypress (or ebony)) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006158/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006158/full/full/0/default.jpg)
 
 ### 43v
@@ -1047,6 +1180,8 @@ Two plants. The big one on the right has a mass of thin pale roots spreading out
 **Counts:** plants: 2 (high); curled leaves: 7 (medium); blue-green buds: 12 (low); narrow leaves: 5 (medium)
 
 **Not sure about:** The coiled root looks like an animal, but I could only say it is a coiled root shape.
+
+**Possible plant matches (guesses, not identifications):** *Bistorta officinalis* (bistort) — 2 published, 1 AI; *Polygonum* (knotweed) — 2 published; *Bupleurum* (hare's-ear) — 1 published; *Dipsacus fullonum* (wild teasel) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006159/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg)
 
@@ -1158,6 +1293,8 @@ One main plant at centre right, with a thick red-brown root drawn like a loop wi
 
 **Not sure about:** I am not sure the root shape is meant as a face. It only has dots in a face-like pattern.
 
+**Possible plant matches (guesses, not identifications):** *Anemone coronaria* (Poppy Anemone) — 1 published; *Aristolochia* (birthwort) — 1 published; *Centaurea* (Cornflower or Knapweed) — 1 AI; *Eryngium* (Sea holly or Eryngo) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006176/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg)
 
 ### 52v
@@ -1171,6 +1308,8 @@ One tall plant on the right side. A pale green stem rises from a pale orange, tw
 **Counts:** plants: 1 (high); curled prickly shapes: 9 (medium); flowers: 0 (medium)
 
 **Not sure about:** I could not tell if the curled shapes are leaves or fruit. I only describe the shape.
+
+**Possible plant matches (guesses, not identifications):** *Acanthus mollis* (bear's breeches) — 1 published; *Heliotropium europaeum* (Turnsole) — 1 published; *Polypodiopsida* (fern) — 1 published; *Medicago polymorpha* (toothed bur clover) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006177/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006177/full/full/0/default.jpg)
 
@@ -1186,6 +1325,8 @@ A tall plant with a thin, branching stem and two kinds of parts. At the top, abo
 
 **Not sure about:** The blocky root at the bottom is unusual and I am not sure what it shows.
 
+**Possible plant matches (guesses, not identifications):** *Inula helenium* (elecampane) — 2 published; *Achillea ptarmica* (yarrow) — 1 published; *Anchusa variegata* (bugloss) — 1 published; *Carlina* (carline thistle) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006178/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg)
 
 ### 53v
@@ -1197,6 +1338,8 @@ A tall plant on the right half of the page. A thin pale stem rises from a short 
 **The writing:** One block of about thirteen lines in the upper left, which stops where the flowers and leaves begin. No labels.
 
 **Counts:** plants: 1 (high); leaves: 8 (medium); flowers: 3 (high)
+
+**Possible plant matches (guesses, not identifications):** *Epilobium alpestre* (Willowherb) — 1 published; *Hieracium* (hawkweed) — 1 published; *Pilosella aurantiaca* (Hawkweed) — 1 published; *Aster* (Aster) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006179/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006179/full/full/0/default.jpg)
 
@@ -1212,6 +1355,8 @@ A tall plant with a pale central stem that splits in two at the top. Each branch
 
 **Not sure about:** Leaf count is a rough guess.
 
+**Possible plant matches (guesses, not identifications):** *Carduus* (thistle) — 2 published; *Carthamus tinctorius* (safflower) — 1 published; *Cirsium oleraceum* (Cabbage thistle) — 1 published; *Eupatorium* (boneset) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006180/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006180/full/full/0/default.jpg)
 
 ### 54v
@@ -1224,6 +1369,8 @@ A plant on the right. At the bottom, a chain of five dark red-brown lumps, like 
 
 **Counts:** plants: 1 (high); leaves: 12 (medium); blue buds: 30 (low); root lumps: 5 (medium)
 
+**Possible plant matches (guesses, not identifications):** *Solanum dulcamara* (bittersweet) — 2 published; *Polygonatum* (Solomon's seal) — 2 AI; *Atriplex* (orache) — 1 published; *Dioscorea polystachya* (cinnamon vine) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006181/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006181/full/full/0/default.jpg)
 
 ### 55r
@@ -1235,6 +1382,8 @@ One plant with three main stems that rise from a round, pale brown, bowl-like ro
 **The writing:** One block of about eleven lines across the top. No labels.
 
 **Counts:** plants: 1 (high); main stems: 3 (high); leaves: 22 (low); red bulbs: 3 (high); flowers: 3 (high)
+
+**Possible plant matches (guesses, not identifications):** *Aquilegia atrata* (columbine) — 1 published; *Fumaria officinalis* (fumitory) — 1 published; *Centaurea scabiosa* (Greater Knapweed) — 1 AI; *Cynara cardunculus* (Cardoon or Artichoke) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006182/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006182/full/full/0/default.jpg)
 
@@ -1250,6 +1399,8 @@ One plant. The root at the bottom is orange-brown and sprawls wide, with several
 
 **Not sure about:** The big green shape could be several leaves pressed together. It is painted as one block.
 
+**Possible plant matches (guesses, not identifications):** *Allium ursinum* (Wild Leek) — 1 published; *Brassica oleracea* (cauliflower or broccoli) — 1 published; *Colocasia esculenta* (elephant's ear) — 1 published; *Veltheimia bracteata* (forest lily) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006183/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg)
 
 ### 56r
@@ -1263,6 +1414,8 @@ A plant with a long, straight, pale yellow stem. At the bottom the stem looks br
 **Counts:** plants: 1 (high); spiky bursts: 2 (high); blue flowers: 2 (medium); ray petals around spiral: 20 (low)
 
 **Not sure about:** The spiral shape is unusual and may not be a flower.
+
+**Possible plant matches (guesses, not identifications):** *Borago officinalis* (borage) — 3 published; *Drosera* (sundew) — 2 published; *Convolvulus* (bindweed) — 1 published; *Dianthus* (pink) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006184/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg)
 
@@ -1278,6 +1431,8 @@ A plant at the right. At the bottom, a short, brown, curling root with several c
 
 **Not sure about:** The three big leaves merge into each other.
 
+**Possible plant matches (guesses, not identifications):** *Aristolochia* (birthwort) — 1 published; *Cycas revoluta* (Sago Palm) — 1 published; *Carduus nutans* (Musk Thistle) — 1 AI; *Centaurea scabiosa* (Greater Knapweed) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006185/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg)
 
 ### 57r
@@ -1289,6 +1444,8 @@ A plant whose stem branches into three levels. About twelve green leaves with de
 **The writing:** One block of about eight lines across the top, and the flower pushes into it. No labels.
 
 **Counts:** plants: 1 (high); leaves: 13 (medium); blue flowers: 5 (medium)
+
+**Possible plant matches (guesses, not identifications):** *Geranium* (cranesbill) — 1 published, 1 AI; *Geranium pratense* (meadow cranesbill) — 2 AI; *Sherardia arvensis* (Blue Field Madder) — 1 published; *Aconitum* (monkshood) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006186/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg)
 
@@ -1348,6 +1505,8 @@ One large plant fills the page. At the bottom is a thick, round, red-brown root 
 
 **Not sure about:** The flower count is rough because they are small and pale and some are creased.
 
+**Possible plant matches (guesses, not identifications):** *Filipendula vulgaris* (dropwort) — 1 published, 2 AI; *Alchemilla vulgaris* (lady's mantle) — 1 published; *Astrantia* (masterwort) — 1 published; *Comarum palustre* (marsh cinquefoil) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006190/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg)
 
 ### 65v
@@ -1361,6 +1520,8 @@ One tall plant with a green stem that splits into many thin branches. It has alm
 **Counts:** plants: 1 (high); flower heads: 35 (low); blue flowers: 1 (high); roots main: 6 (low)
 
 **Not sure about:** Flower head count is approximate. The right-edge writing may belong to the facing page.
+
+**Possible plant matches (guesses, not identifications):** *Matricaria chamomilla* (chamomile) — 2 published; *Scandix pecten-veneris* (Venus' comb) — 2 published; *Centaurea cyanus* (cornflower) — 1 published, 1 AI; *Anthemis* (chamomile) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006191/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006191/full/full/0/default.jpg)
 
@@ -1389,6 +1550,8 @@ A small plant under a block of writing. A thick green stem rises from a red-brow
 **Counts:** plants: 1 (high); leaf groups: 3 (high); flowers: 2 (high); root prongs: 5 (medium)
 
 **Not sure about:** The faint pencil marks at the lower left were hard to make out.
+
+**Possible plant matches (guesses, not identifications):** *Aristolochia* (birthwort) — 1 published; *Primula* (primrose) — 1 published; *Satureja montana* (Winter Savory) — 1 published; *Aconitum napellus* (Monkshood) — 1 AI
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006193/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg)
 
@@ -1872,6 +2035,8 @@ One plant runs up the right side of the page. At the bottom is a thick brown roo
 
 **Not sure about:** The leaves overlap so the leaf count is rough.
 
+**Possible plant matches (guesses, not identifications):** *Satureja hortensis* (Summer savory) — 1 published; *Centaurea* (Knapweed or Cornflower) — 1 AI; *Cichorium intybus* (chicory) — 1 AI; *Mandragora officinarum* (Mandrake) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006232/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006232/full/full/0/default.jpg)
 
 ### 87v
@@ -1885,6 +2050,8 @@ Two plants share the page. The right plant has about five tall, feathery, toothe
 **Counts:** plants: 2 (high); red flowers: 35 (low); fronds right plant: 5 (medium); leaves left plant: 10 (low); round flower heads: 1 (high)
 
 **Not sure about:** The red flowers are packed tightly, so the count is rough.
+
+**Possible plant matches (guesses, not identifications):** *Achillea millefolium* (yarrow (German Schafgarbe)) — 1 published, 3 AI; *Tanacetum vulgare* (tansy) — 1 published, 1 AI; *Bellis perennis* (daisy) — 2 AI; *Dianthus* (pink) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1043429/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1043429/full/full/0/default.jpg)
 
@@ -1962,6 +2129,8 @@ One tall plant fills the right two thirds of the page. It has a thick brown root
 
 **Not sure about:** The left edge shows parts of the neighbouring page; I ignored those.
 
+**Possible plant matches (guesses, not identifications):** *Erigeron bonariensis* (fleabane) — 2 published; *Cephalaria uralensis* — 1 published; *Scabiosa arvensis* (scabious) — 1 published; *Scabiosa canescens* (scabious) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006236/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg)
 
 ### 90v (part)
@@ -1990,6 +2159,8 @@ A tall, upright plant on the right. A pale stem with fine red lines runs up the 
 
 **Not sure about:** Number of text lines is approximate because of the stain.
 
+**Possible plant matches (guesses, not identifications):** *Helianthus annuus* (sunflower) — 5 published, 1 AI; *Asteraceae* (gerbera-type daisy) — 1 published; *Celosia argentea* (cockscomb) — 1 published; *Cynara cardunculus* (artichoke / cardoon) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006238/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006238/full/full/0/default.jpg)
 
 ### 93v
@@ -2001,6 +2172,8 @@ A plant with a thin pale stem standing in the middle of a cup-shaped orange-brow
 **The writing:** One block of about nine lines across the top, broken in the middle where the plant's top and the berries rise through it. No labels.
 
 **Counts:** plants: 1; leaf clusters: 6 (high); berry bunches: 3 (high); root shapes: 4 (high); text lines: 9 (medium)
+
+**Possible plant matches (guesses, not identifications):** *Lupinus* (lupine) — 2 published; *Bryonia dioica* (white bryony) — 1 published, 1 AI; *Aconitum* (monkshood) — 1 published; *Arum* (arum) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006239/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg)
 
@@ -2015,6 +2188,8 @@ A plant with five leafy upright branches fanning out from a brown, knotted root.
 **Counts:** plants: 1; branches: 5 (high); berries: 6 (high); text lines: 8 (high)
 
 **Not sure about:** The bottom edge shows another page's roots peeking through.
+
+**Possible plant matches (guesses, not identifications):** *Botrychium lunaria* (moonwort) — 4 published, 1 AI; *Adiantum capillus-veneris* (maidenhair fern) — 2 AI; *Hedera helix* (ivy) — 1 published; *Lunaria annua* (honesty) — 1 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006240/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg)
 
@@ -2058,6 +2233,8 @@ A bushy plant with a thick, wavy red-brown root along the bottom with about six 
 
 **Not sure about:** Flower count is a rough estimate.
 
+**Possible plant matches (guesses, not identifications):** *Fumaria officinalis* (fumitory) — 2 published; *Alcea rosea* (Hollyhock) — 1 published
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006243/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg)
 
 ### 96r
@@ -2072,6 +2249,8 @@ A plant with a tall central stem and eight green, many-armed leaf clusters, like
 
 **Not sure about:** Hard to say what the top head is made of.
 
+**Possible plant matches (guesses, not identifications):** *Angelica archangelica* (Garden Angelica) — 1 published; *Dipsacus* (teasel) — 1 published; *Aconitum* (Monkshood) — 1 AI; *Cannabis sativa* (Hemp) — 1 AI
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006244/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006244/full/full/0/default.jpg)
 
 ### 96v
@@ -2085,6 +2264,8 @@ A plant with three tall, thin green stems, the left and right ones curving over 
 **Counts:** plants: 1; stems: 3 (high); berry bunches: 8 (medium); leaves: 40 (low); text lines: 15 (medium)
 
 **Not sure about:** Bunch and leaf counts are rough.
+
+**Possible plant matches (guesses, not identifications):** *Dioscorea communis* (black bryony) — 3 published, 2 AI; *Rumex acetosa* (common sorrel) — 3 AI; *Blitum bonus-henricus* (good King Henry) — 2 published; *Smilax aspera* (smilax) — 2 published
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006245/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006245/full/full/0/default.jpg)
 
