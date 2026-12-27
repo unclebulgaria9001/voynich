@@ -2523,6 +2523,10 @@ A page packed with writing around a green drawing. At the top is a canopy-shaped
 
 **Not sure about:** The count of women in the tall strip is uncertain.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** a canopy at the top; a tall green strip with 5 figures one above the other; it opens into a green pool with 3 more (one lying back, one standing on the rim, one in a small tub at the pool's lower edge); a thin pipe runs to a second green pool at the lower right with 6 figures. 14 figures. Text: one 26-line paragraph split left and right of the strip, then two full-width paragraphs (5 and 15 lines). A separate block of 7 very short lines sits inside a blue bracket shape left of the strip.
+
+**Correction to the description above:** the strip has 5 figures; the page has 14. The left and right columns are one 26-line paragraph split by the drawing. The small block of 7 short lines is inside a blue bracket shape left of the strip, not in the canopy.
+
 **What others say (their claims, summarised in our words):**
 
 - Two pools of green water, each filled with small female figures standing in them. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f75r), René Zandbergen.
@@ -2542,6 +2546,10 @@ A page with a large drawing across its middle. A long tube with a wavy pattern c
 
 **Not sure about:** The lower pool women overlap, so the count is rough.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** a patterned tube comes down from the top right into a wide blue pond; under the pond hang **10 jar shapes, each with two words written inside it**; a thin line runs from each jar to the head of one of 10 women sitting in a long green trough. A pipe leads to a pale blue pool at the lower left crowded with 19 figures. Text: 11 lines at the top (split by the tube), 5 and 7 lines under the trough, 3 short lines left of the lower pool, 11 lines right of it. Six single signs stand at the right ends of the top lines. 7 short labels around the lower pool.
+
+**Correction to the description above:** the lower pool has 19 figures (medium confidence), not about twenty. Each jar has two words. Text blocks are 11, 5, 7, 3 and 11 lines. Six single signs at the right of the top lines are not mentioned.
+
 **What others say (their claims, summarised in our words):**
 
 - A tube ends at a blue canopy over a green pool of standing figures; a larger blue pool crowded with figures lies at the bottom. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f75v), René Zandbergen.
@@ -2558,6 +2566,10 @@ A page filled entirely with brown handwriting. There is no picture at all. A loo
 **The writing:** One column of about 42 lines in three paragraphs: about 27 lines, then 5 lines, then 10 lines. About eight single signs in the left margin. No labels.
 
 **Counts:** text blocks: 3 (high); lines of text: 42 (medium); margin signs: 8 (low)
+
+**A closer look (a second reader, at full size, with the typed text beside it):** no drawing. 4 paragraphs (29, 5, 7, 6 lines). A large looped first sign. A column of 9 single signs in the left margin beside the first paragraph, one every two to four lines.
+
+**Correction to the description above:** four paragraphs of 29, 5, 7 and 6 lines (47 lines), not three; nine margin signs, not about eight.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2578,6 +2590,10 @@ Writing fills most of the page. Five small drawings sit around it. At the top ri
 
 **Not sure about:** The lower left coiled shape is hard to read. It may contain a fifth or sixth small figure.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 5 figures. One stands in a tub at the top right holding up something that sprays dots off the edge of the page. Down the left margin, joined top to bottom: a tower of scales with a blue stream and a woman beside it holding a small sprig; a woman standing in the mouth of a tube holding a red bag-like thing; a woman with a wreath standing on a scaly coil; a figure lying head-down inside the scaly tube; then a scaly funnel that lets out two kinds of drops (small rings on the left, dashes on the right). 6 typed paragraphs (9, 6, 9, 9, 3, 5). No labels.
+
+**Correction to the description above:** five figures, not four. The fifth lies head-down inside the scaly tube. Six typed paragraphs (9, 6, 9, 9, 3, 5). One catalogue calls this page text only; that is wrong.
+
 **What others say (their claims, summarised in our words):**
 
 - Four female figures stand in the left margin among tube structures, some holding objects, another at upper right. Spraying liquid crosses the binding onto f83r. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f76v), René Zandbergen.
@@ -2594,6 +2610,10 @@ A page of writing with several linked drawings of water. An olive-green pipe arc
 **The writing:** Three blocks of text: about 17 lines under the pipe, about 13 lines beside the middle drawing and about 12 lines beside the lower drawing. Short words are written next to the spouts and figures.
 
 **Counts:** women: 4 (high); spouts on top pipe: 6 (medium); text blocks: 3 (high); lines of text: 42 (medium)
+
+**A closer look (a second reader, at full size, with the typed text beside it):** an arched olive pipe across the top with 5 spouts under it and a figure at each end, each in a tall tub. Four spouts let something out (thin wavy strands, a blue stream, a red lump, a dotted spray); one lets out nothing. Down the left the first figure's tub drains to a woman in a bowl holding a curled pipe with spray heads, then to a woman in a tall tub with a blue blob, then to a scaly spout with drops. 4 figures. 3 paragraphs (16, 13, 11), one beside each of the three levels. 10 labels: 6 between the spouts, 4 by the figures.
+
+**Correction to the description above:** five spouts under the pipe, not six. Paragraphs are 16, 13 and 11 lines.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2614,6 +2634,10 @@ A page of writing with seven small women drawn in linked water scenes. Across th
 
 **Not sure about:** The faint figures at the left edge are from another leaf showing through or a neighbouring page.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 7 figures in three rows. Top: three women joined by one pipe with two open stubs hanging from it. Middle: a woman in a bowl holding a pipe that sprays (left), a woman at a coiled tube that drops a stream (right). Bottom: a woman with a tall crown in a goblet (left), a woman in a green tub under a scaly waterfall (right). 3 paragraphs (10, 13, 14), one beside each row. 8 labels, **one of them written on the band of the middle-left bowl**.
+
+**Correction to the description above:** a word is written on the band of the middle-left bowl. Paragraphs are 10, 13 and 14 lines.
+
 **What others say (their claims, summarised in our words):**
 
 - Nymphs across the top and side margins in shapes resembling human organs. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f77v), René Zandbergen.
@@ -2632,6 +2656,10 @@ A page with water pipes and two green pools. At the top left and top right are t
 **Counts:** pools: 2 (high); women upper pool: 8 (medium); women lower pool: 8 (medium); pipe sections: 8 (medium); canopies: 2 (high)
 
 **Not sure about:** The women in the upper pool overlap, so the count is approximate.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** two umbrella-like canopies in the top corners; 7 barrel sections threaded on twisted cords (4 on the left line, 1 on the right, 2 after the lines join); a green pool with 7 figures; a thin stream down to a second green pool with 8. 15 figures. 2 paragraphs (25, 16); the second starts level with the bottom of the first pool. 6 labels: 2 by the canopies, 2 by the last two barrels, 2 by the stream. None by a figure.
+
+**Correction to the description above:** seven barrel sections, not eight. The upper pool has 7 figures, not about eight. Two paragraphs (25 and 16), not one block.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2652,6 +2680,10 @@ A page with writing above and below one wide drawing. In the middle is a long gr
 
 **Not sure about:** The number of blue arches is rough because the right ones are hidden in shadow.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** one long green tub, bent like a boot, with 9 women; a thin pipe comes in from the top left; a pale base with 7 blue arched openings; two pipe stubs leave at the right edge. 2 paragraphs (19 above, 13 below). No labels.
+
+**Correction to the description above:** paragraphs are 19 and 13 lines, not 15 and 12.
+
 **What others say (their claims, summarised in our words):**
 
 - Blue water flows from a tube into a green bathtub-like pool with side openings; two tubes leave at the right edge and continue on f81r. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f78v), René Zandbergen.
@@ -2671,6 +2703,10 @@ A page of writing with a chain of small drawings down the left margin. At the to
 
 **Not sure about:** Some small figures are hard to tell apart from the tubes.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** a chain down the left margin: a figure reaching up to a curled spray; a scaly cone; a figure standing over a dark blue basin with a hand on a pipe ring; two figures in two cups either side of a stream; two figures in one blue tub; a funnel; a green pool with a small figure holding a long pipe. 7 figures. 8 short paragraphs (6, 6, 8, 5, 5, 4, 4, 6). No labels.
+
+**Correction to the description above:** eight paragraphs, not seven. One catalogue mentions a few labels; none is typed and I saw none.
+
 **What others say (their claims, summarised in our words):**
 
 - A vertical column of tubes with female figures runs down the left margin into a green pool; one figure holds a floating device. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f79r), René Zandbergen.
@@ -2689,6 +2725,10 @@ A page of writing with a long chain of water drawings down the left. At the top 
 **Counts:** women: 4 (medium); small animals: 5 (low); green pools: 1 (high); text blocks: 7 (medium); lines of text: 42 (medium)
 
 **Not sure about:** The animals are small and pale and hard to make out. Faint figures show through along the left edge.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** a blue canopy over a figure in a tub who holds out a cross-shaped thing; a figure lying on a pipe bend holding a ring; a blue basin; a small figure on a pedestal bowl with a blue blob at her hand; pipe joints; a goblet shape with knobs; a green pool with a woman whose lower body is in a fish's mouth, and 4 animals in and round the pool. 4 figures. 7 paragraphs (9, 2, 11, 5, 5, 4, 6). No labels.
+
+**Correction to the description above:** four animals and a fish.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2719,6 +2759,10 @@ A page with two green pools joined by a long wavy blue pipe. At the top is a wid
 
 **Counts:** pools: 2 (high); women top pool: 7 (high); women bottom pool: 6 (high); lines of text: 33 (medium)
 
+**A closer look (a second reader, at full size, with the typed text beside it):** a green pool at the top with 7 women holding hands, a green pool at the bottom with 6; a blue pipe down the left joins them, and two more pipe lines come in from the left edge. 13 figures. 2 paragraphs (15, 16) in a column between the pools. No labels. The right edge of the text is ragged, as if it kept clear of something.
+
+**Correction to the description above:** paragraphs are 15 and 16 lines, not 14 and 19.
+
 **What others say (their claims, summarised in our words):**
 
 - Two green bathtub-like pools of figures linked by tubes in the left margin. The ragged right margin is unexplained. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f81r), René Zandbergen.
@@ -2735,6 +2779,10 @@ A page with writing above and one large pool below. The pool is a rounded rectan
 **The writing:** Two blocks of text above the pool: about 7 lines and about 15 lines. A two-word label sits to the left of the pool.
 
 **Counts:** pools: 1 (high); women: 16 (high); rows of women: 2 (high); text blocks: 2 (high); lines of text: 22 (medium)
+
+**A closer look (a second reader, at full size, with the typed text beside it):** one large green pool with 16 women in two rows of 8; a green line comes in at the top left, a pipe leaves at the lower right. 2 paragraphs (9, 18) above it. One two-word label left of the pool.
+
+**Correction to the description above:** paragraphs are 9 and 18 lines, not 7 and 15. The small crowned face at the top left looks to me like part of a leaf showing behind, not this page. Not sure.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2755,6 +2803,10 @@ A page with writing in the middle and water drawings above and below. At the top
 
 **Not sure about:** Women in the bottom pool overlap, so the count is rough.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** top: a figure in a tub at each corner, joined by thin arched pipes to a small pillar. Middle left: one woman in a blue cap, standing in a goblet with a heart-shaped foot, holding a ring on a pipe; **a word is written inside that pipe**. Middle right: a figure lying in a green-covered funnel bed, near a blue star. Bottom: a green pool with a wavy edge; 4 figures stand along its top edge (two in tubs) and 7 are in it; two tall spouts rise from it. 15 figures. 3 paragraphs (9, 8 plus one short line set to the right, 14). 12 labels at the bottom.
+
+**Correction to the description above:** the middle left is one figure (blue cap, standing in the goblet with the heart-shaped foot), not two. The bottom scene has 11 figures. A word is written inside the middle pipe. Paragraphs are 9, 8 plus a short right-set line, and 14.
+
 **What others say (their claims, summarised in our words):**
 
 - Nymphs at the top margins joined by tubes, wavy green pool with figures at bottom. A bottom tear was stitched (thread removed) and a small hole sits in the right margin. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f82r), René Zandbergen.
@@ -2773,6 +2825,10 @@ A page of writing with small water scenes around it. At the top left a woman in 
 **Counts:** women: 8 (medium); basins or tubs: 6 (medium); green pools: 1 (high); arched pipes: 4 (low); lines of text: 34 (medium)
 
 **Not sure about:** Some details at the right edge are from the neighbouring page.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 8 figures. Top: a woman in a red cap in a goblet drinking from or pouring a blue pipe; a woman sitting in a blue pond beside a rainbow-like arch; a woman in a basin. Middle: a woman under a green arch pipe (left), a woman in a basin with a clawed foot (right). Bottom: a green pool with 2 women at the left and 1 in a tub at the right holding a forked green pipe, and two rainbow arches **each with a word written under it**. 6 paragraphs (6, 4, 5, 8, 5, 6). 14 labels.
+
+**Correction to the description above:** six paragraphs (6, 4, 5, 8, 5, 6), not two blocks. Words are written under both arches at the bottom.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2805,6 +2861,10 @@ A page with three pools of women, linked by a long wavy blue pipe on the left. A
 
 **Not sure about:** Women in the middle and bottom pools overlap, so those counts are rough.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** three pools joined by a blue pipe down the left. Top: a scaly roof with 7 hanging points, and under it a green trough with 12 women; a small blue pot at the left end. Middle: a green pool with 10; one bends over a blue ball, one over a red bucket, one holds a yellow thing. Bottom left: a pool washed pale blue, not green, with 11. 33 figures. Text in three blocks between the pools: 14 lines (typed as 4 paragraphs), 9 lines, then one long line and a 10-line block right of the bottom pool. 12 label words under the roof, one by the pot and one at the left margin.
+
+**Correction to the description above:** 12 figures under the roof, not about 14. The first text block is 14 lines.
+
 **What others say (their claims, summarised in our words):**
 
 - Green pool-roof across the top with nymphs mostly in pairs; a blue tube leads to a central pool and a red bucket sits by a crowded round pool at the bottom. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f84r), René Zandbergen.
@@ -2823,6 +2883,10 @@ A page with a block of writing on the left and two round pools on the right, bot
 **Counts:** pools: 2 (high); women top pool: 8 (low); women bottom pool: 8 (low); lines of text: 33 (medium)
 
 **Not sure about:** The women in both pools overlap and the blue wash hides some of them.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** a small canopy at the top right; two round pools washed blue, 7 figures in the upper and 8 in the lower; a thin pipe runs down past both. Text in a column on the left: a 2-line heading at the top right, then 3 paragraphs (4, 14, 21). At the right edge two stacks of single words: 4 beside the pipe above the lower pool, 6 below that pool (typed as paragraph text, not labels). On every page the writing goes round the drawings. Unlike the plant pages, some writing here sits **inside** a drawn thing (75v jars, 77v bowl band, 82r pipe, 82v arches).
+
+**Correction to the description above:** 7 and 8 figures (medium confidence). Paragraphs are 4, 14 and 21 lines with a 2-line heading; the stacks at the right edge are 4 and 6 single words.
 
 **What others say (their claims, summarised in our words):**
 
