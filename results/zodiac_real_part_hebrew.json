@@ -1,0 +1,114 @@
+{
+ "hebrew/a/labels": {
+  "language": "hebrew",
+  "family": "a",
+  "unit": "labels",
+  "signs matched": 1,
+  "pages matched": 1,
+  "matched pages": [
+   "f70v1"
+  ],
+  "letters fixed": 5,
+  "word-name pairs in the graph": 149,
+  "p words moved (main)": 1.0,
+  "word shuffles at or above": 4000,
+  "p wrong signs (check)": 1.0,
+  "wrong-sign shuffles at or above": 1000,
+  "seconds": 0.7
+ },
+ "hebrew/a/all": {
+  "language": "hebrew",
+  "family": "a",
+  "unit": "all",
+  "signs matched": 3,
+  "pages matched": 3,
+  "matched pages": [
+   "f70v2",
+   "f71v",
+   "f73v"
+  ],
+  "letters fixed": 10,
+  "word-name pairs in the graph": 445,
+  "p words moved (main)": 0.13646588352911773,
+  "word shuffles at or above": 545,
+  "p wrong signs (check)": 0.01898101898101898,
+  "wrong-sign shuffles at or above": 18,
+  "seconds": 2.3
+ },
+ "hebrew/b/labels": {
+  "language": "hebrew",
+  "family": "b",
+  "unit": "labels",
+  "signs matched": 3,
+  "pages matched": 3,
+  "matched pages": [
+   "f70v2",
+   "f71v",
+   "f73v"
+  ],
+  "letters fixed": 9,
+  "word-name pairs in the graph": 178,
+  "p words moved (main)": 0.9052736815796051,
+  "word shuffles at or above": 3621,
+  "p wrong signs (check)": 0.14785214785214784,
+  "wrong-sign shuffles at or above": 147,
+  "seconds": 1.4
+ },
+ "hebrew/b/all": {
+  "language": "hebrew",
+  "family": "b",
+  "unit": "all",
+  "signs matched": 4,
+  "pages matched": 4,
+  "matched pages": [
+   "f70v2",
+   "f71v",
+   "f73r",
+   "f73v"
+  ],
+  "letters fixed": 11,
+  "word-name pairs in the graph": 657,
+  "p words moved (main)": 0.2889277680579855,
+  "word shuffles at or above": 1155,
+  "p wrong signs (check)": 0.04695304695304695,
+  "wrong-sign shuffles at or above": 46,
+  "seconds": 4.8
+ },
+ "hebrew/c/labels": {
+  "language": "hebrew",
+  "family": "c",
+  "unit": "labels",
+  "signs matched": 2,
+  "pages matched": 2,
+  "matched pages": [
+   "f70v2",
+   "f71v"
+  ],
+  "letters fixed": 8,
+  "word-name pairs in the graph": 1141,
+  "p words moved (main)": 0.5598600349912521,
+  "word shuffles at or above": 2239,
+  "p wrong signs (check)": 0.4115884115884116,
+  "wrong-sign shuffles at or above": 411,
+  "seconds": 3.0
+ },
+ "hebrew/c/all": {
+  "language": "hebrew",
+  "family": "c",
+  "unit": "all",
+  "signs matched": 3,
+  "pages matched": 3,
+  "matched pages": [
+   "f70v2",
+   "f71v",
+   "f73v"
+  ],
+  "letters fixed": 10,
+  "word-name pairs in the graph": 3386,
+  "p words moved (main)": 0.14571357160709822,
+  "word shuffles at or above": 582,
+  "p wrong signs (check)": 0.028971028971028972,
+  "wrong-sign shuffles at or above": 28,
+  "seconds": 9.8
+ }
+}

@@ -1,3 +1,5 @@
+Run on 26 December 2026 (27 December UTC): result in [ZODIAC-RESULT.md](ZODIAC-RESULT.md).
+
 # The zodiac-name test: plan, proof on fake pages, and fixed pass marks
 
 Plan written 26 December 2026.

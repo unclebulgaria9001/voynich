@@ -26,6 +26,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: a zodiac-name test is planned and frozen, but not yet run. It asks whether one shared letter-for-sign code makes the names of the signs (or their months or ruling planets, in eight languages) fit the six open zodiac pages better than chance. Its only possible verdicts are "lead", "cannot tell" or "nothing", it counts as 48 tests, and nothing has been searched on the real pages yet ([ZODIAC-PLAN.md](ZODIAC-PLAN.md)).
 
+26 December 2026: the zodiac-name test, run once by the plan published first in [ZODIAC-PLAN.md](ZODIAC-PLAN.md), found nothing: none of 48 runs passed the Holm mark (closest 0.040 against a mark of 0.00104, from the vowel-less family, which by the plan can only say "cannot tell"). This rules out only sign, month or planet names on nearly every open zodiac page under one shared plain letter-for-sign code, in the eight languages tried; names on half the pages, other codes, other spellings and the six held-back zodiac panels stay open ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
+
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
@@ -130,6 +132,7 @@ The results of 26 December:
 | Does the workflow work on a real cipher with a known answer, the Copiale cipher? (26 December 2026) | Partly. As it stood it said only "cannot tell", and a check written for the test named the wrong kind. A new solving step read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read" (45% of words found, mark 50%) ([COPIALE.md](COPIALE.md)) |
 | Plant names from three AI models (26 December 2026) | On 39 of 88 plant pages at least two models named the same species (about 3 by chance). This shows the drawings carry consistent detail, not that the names are right, and memory of published names cannot be ruled out. Candidates for a later test only ([PLANTS-AI.md](PLANTS-AI.md)) |
 | Do proposed plant names fit the first words of the herbal pages? (26 December 2026) | Nothing: no pass mark met in 78 runs fixed in advance (closest 0.017 against a mark of 0.0017). Rules out only plain or homophonic letter-for-sign plant names in Latin, Italian or German with the right name on roughly 30 to 40% of pages or more; not verbose ciphers, word codes or other languages ([CRIB-RESULT.md](CRIB-RESULT.md)) |
+| Do the names of the zodiac signs, their months or their planets fit the six open zodiac pages under one shared code? (26 December 2026) | Nothing: none of 48 runs fixed in advance passed Holm (closest 0.040 against 0.00104). Rules out only such names on nearly every open zodiac page in a plain letter-for-sign code, in eight languages; not names on half the pages, other codes or the six held-back panels ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |
 | Text-maker version 5 (26 December 2026) | No closer to the book than versions 2 to 4 (distance 0.53 against 0.24 for version 2); the first maker to copy the slide of `sh` and `t` across a line, at about 80 to 85% of the book's size; still misses split words and near copies; first half only ([LINEMAKER5.md](LINEMAKER5.md)) |
 
 ## How the panel's predictions did

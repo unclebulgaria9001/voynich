@@ -22,12 +22,13 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 - Both times it never called a meaningless text a message, but it did call real texts meaningless. So any lean towards
   "no message" in these pages is not yet backed by a test that can tell a code-book message from meaningless text.
 - The plant-name test found nothing: none of 78 runs met its pass mark ([CRIB-RESULT.md](CRIB-RESULT.md)).
+- The zodiac-name test found nothing: none of 48 runs met its pass mark ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
 - On a real solved cipher (the Copiale cipher, an 18th-century German manuscript) the workflow said only "cannot tell".
   A solving step written for that test read 91% of characters, which by the workflow's own mark is only "partly read"
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,408 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,456 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -70,6 +71,9 @@ Looked for and not found:
 - Plant names as the first word of each herbal page: nothing. This rules out only a plain or homophonic letter-for-sign
   system in Latin, Italian or German with the right name on roughly 30 to 40% of pages or more
   ([CRIB-RESULT.md](CRIB-RESULT.md)).
+- Sign, month or planet names on the six open zodiac pages under one shared letter-for-sign code: nothing. This rules
+  out only such names on nearly every open zodiac page in a plain code, in the eight languages tried
+  ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
 - Pages leaning on their own favourite words more than prose does: no, about the same (1.26 against 1.04 to 1.56),
   first half only ([FAVOURITES.md](FAVOURITES.md)).
 - A near copy sitting directly under the word it copies: not found, first half only ([UNDER2.md](UNDER2.md)).
@@ -207,6 +211,7 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 pages. Data only |
 | [PLANTS-AI.md](PLANTS-AI.md) | Plant names suggested by three AI models: candidates for a later test only |
 | [CRIB-RESULT.md](CRIB-RESULT.md) | The plant-name test result: nothing |
+| [ZODIAC-RESULT.md](ZODIAC-RESULT.md) | The zodiac-name test result: nothing in 48 runs |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
 | [graph/overview.png](graph/overview.png) | A still picture of the map |
 | [results/where-it-lands.png](results/where-it-lands.png) | Chart: the manuscript against real books, codes and nonsense on ten measures ([RESULTS.md](RESULTS.md)) |
@@ -241,8 +246,8 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
 
 | Document | What it is |
 |---|---|
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,408), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (339 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,456), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (341 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -269,7 +274,7 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
 | Document | What it is |
 |---|---|
 | [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 claims on 21 leaves, 4 kept sealed. Not run yet |
-| [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Not run yet |
+| [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Run once: nothing ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

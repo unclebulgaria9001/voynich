@@ -1,0 +1,111 @@
+{
+ "french/a/labels": {
+  "language": "french",
+  "family": "a",
+  "unit": "labels",
+  "signs matched": 1,
+  "pages matched": 1,
+  "matched pages": [
+   "f70v2"
+  ],
+  "letters fixed": 6,
+  "word-name pairs in the graph": 79,
+  "p words moved (main)": 0.7848037990502374,
+  "word shuffles at or above": 3139,
+  "p wrong signs (check)": 0.8201798201798202,
+  "wrong-sign shuffles at or above": 820,
+  "seconds": 0.7
+ },
+ "french/a/all": {
+  "language": "french",
+  "family": "a",
+  "unit": "all",
+  "signs matched": 2,
+  "pages matched": 2,
+  "matched pages": [
+   "f70v2",
+   "f71v"
+  ],
+  "letters fixed": 7,
+  "word-name pairs in the graph": 261,
+  "p words moved (main)": 0.5151212196950762,
+  "word shuffles at or above": 2060,
+  "p wrong signs (check)": 0.8241758241758241,
+  "wrong-sign shuffles at or above": 824,
+  "seconds": 2.1
+ },
+ "french/b/labels": {
+  "language": "french",
+  "family": "b",
+  "unit": "labels",
+  "signs matched": 3,
+  "pages matched": 3,
+  "matched pages": [
+   "f70v2",
+   "f71v",
+   "f73v"
+  ],
+  "letters fixed": 11,
+  "word-name pairs in the graph": 204,
+  "p words moved (main)": 0.04023994001499625,
+  "word shuffles at or above": 160,
+  "p wrong signs (check)": 0.013986013986013986,
+  "wrong-sign shuffles at or above": 13,
+  "seconds": 1.5
+ },
+ "french/b/all": {
+  "language": "french",
+  "family": "b",
+  "unit": "all",
+  "signs matched": 3,
+  "pages matched": 4,
+  "matched pages": [
+   "f70v2",
+   "f70v1",
+   "f71r",
+   "f71v"
+  ],
+  "letters fixed": 10,
+  "word-name pairs in the graph": 688,
+  "p words moved (main)": 0.8387903024243939,
+  "word shuffles at or above": 3355,
+  "p wrong signs (check)": 0.38161838161838163,
+  "wrong-sign shuffles at or above": 381,
+  "seconds": 4.1
+ },
+ "french/c/labels": {
+  "language": "french",
+  "family": "c",
+  "unit": "labels",
+  "signs matched": 1,
+  "pages matched": 1,
+  "matched pages": [
+   "f70v2"
+  ],
+  "letters fixed": 6,
+  "word-name pairs in the graph": 616,
+  "p words moved (main)": 0.7940514871282179,
+  "word shuffles at or above": 3176,
+  "p wrong signs (check)": 0.8151848151848152,
+  "wrong-sign shuffles at or above": 815,
+  "seconds": 1.6
+ },
+ "french/c/all": {
+  "language": "french",
+  "family": "c",
+  "unit": "all",
+  "signs matched": 2,
+  "pages matched": 2,
+  "matched pages": [
+   "f70v2",
+   "f71v"
+  ],
+  "letters fixed": 7,
+  "word-name pairs in the graph": 2044,
+  "p words moved (main)": 0.538365408647838,
+  "word shuffles at or above": 2153,
+  "p wrong signs (check)": 0.8181818181818182,
+  "wrong-sign shuffles at or above": 818,
+  "seconds": 6.5
+ }
+}
