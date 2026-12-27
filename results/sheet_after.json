@@ -1,0 +1,673 @@
+{
+ "note": "after the run, not part of the plan",
+ "shuffles": 10000,
+ "per_sheet": [
+  {
+   "sheet": "q01s2",
+   "a": "f2",
+   "b": "f7",
+   "gathering": 1,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 5,
+   "c1": 0.43436000206911385,
+   "rank": 6,
+   "pairs": 10
+  },
+  {
+   "sheet": "q01s4",
+   "a": "f4",
+   "b": "f5",
+   "gathering": 1,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 1,
+   "c1": 1.0268079643984447,
+   "rank": 1,
+   "pairs": 10
+  },
+  {
+   "sheet": "q02s1",
+   "a": "f9",
+   "b": "f16",
+   "gathering": 2,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 7,
+   "c1": 0.42270754327565185,
+   "rank": 3,
+   "pairs": 21
+  },
+  {
+   "sheet": "q02s2",
+   "a": "f10",
+   "b": "f15",
+   "gathering": 2,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 5,
+   "c1": 0.17422813972173257,
+   "rank": 10,
+   "pairs": 21
+  },
+  {
+   "sheet": "q02s3",
+   "a": "f11",
+   "b": "f14",
+   "gathering": 2,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 3,
+   "c1": 0.06866424303364538,
+   "rank": 12,
+   "pairs": 21
+  },
+  {
+   "sheet": "q03s1",
+   "a": "f17",
+   "b": "f24",
+   "gathering": 3,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 7,
+   "c1": 0.9928644221938139,
+   "rank": 2,
+   "pairs": 15
+  },
+  {
+   "sheet": "q03s4",
+   "a": "f20",
+   "b": "f21",
+   "gathering": 3,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 1,
+   "c1": 1.3074977345160932,
+   "rank": 1,
+   "pairs": 15
+  },
+  {
+   "sheet": "q04s3",
+   "a": "f27",
+   "b": "f30",
+   "gathering": 4,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 3,
+   "c1": 0.14602148362790002,
+   "rank": 5,
+   "pairs": 10
+  },
+  {
+   "sheet": "q04s4",
+   "a": "f28",
+   "b": "f29",
+   "gathering": 4,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 1,
+   "c1": 0.6848159668626845,
+   "rank": 1,
+   "pairs": 10
+  },
+  {
+   "sheet": "q05s1",
+   "a": "f33",
+   "b": "f40",
+   "gathering": 5,
+   "section": "herbal",
+   "style": "B",
+   "scribe": "2",
+   "distance": 7,
+   "c1": -0.10835899570648838,
+   "rank": 4,
+   "pairs": 6
+  },
+  {
+   "sheet": "q05s2",
+   "a": "f34",
+   "b": "f39",
+   "gathering": 5,
+   "section": "herbal",
+   "style": "B",
+   "scribe": "2",
+   "distance": 5,
+   "c1": -0.20465595044969476,
+   "rank": 5,
+   "pairs": 6
+  },
+  {
+   "sheet": "q05s3",
+   "a": "f35",
+   "b": "f38",
+   "gathering": 5,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 3,
+   "c1": 0.32951016919567516,
+   "rank": 1,
+   "pairs": 3
+  },
+  {
+   "sheet": "q07s4",
+   "a": "f52",
+   "b": "f53",
+   "gathering": 7,
+   "section": "herbal",
+   "style": "A",
+   "scribe": "1",
+   "distance": 1,
+   "c1": 0.383224316709076,
+   "rank": 2,
+   "pairs": 6
+  },
+  {
+   "sheet": "q13s1",
+   "a": "f75",
+   "b": "f84",
+   "gathering": 13,
+   "section": "balneological",
+   "style": "B",
+   "scribe": "2",
+   "distance": 9,
+   "c1": 0.25156688824481965,
+   "rank": 6,
+   "pairs": 21
+  },
+  {
+   "sheet": "q13s3",
+   "a": "f77",
+   "b": "f82",
+   "gathering": 13,
+   "section": "balneological",
+   "style": "B",
+   "scribe": "2",
+   "distance": 5,
+   "c1": 0.15638886720655942,
+   "rank": 8,
+   "pairs": 21
+  },
+  {
+   "sheet": "q13s4",
+   "a": "f78",
+   "b": "f81",
+   "gathering": 13,
+   "section": "balneological",
+   "style": "B",
+   "scribe": "2",
+   "distance": 3,
+   "c1": 0.48065307310937255,
+   "rank": 1,
+   "pairs": 21
+  },
+  {
+   "sheet": "q20s4",
+   "a": "f106",
+   "b": "f113",
+   "gathering": 20,
+   "section": "stars",
+   "style": "B",
+   "scribe": "3",
+   "distance": 7,
+   "c1": 0.29930757302368627,
+   "rank": 3,
+   "pairs": 28
+  },
+  {
+   "sheet": "q20s5",
+   "a": "f107",
+   "b": "f112",
+   "gathering": 20,
+   "section": "stars",
+   "style": "B",
+   "scribe": "3",
+   "distance": 5,
+   "c1": 0.051288322269081865,
+   "rank": 13,
+   "pairs": 28
+  },
+  {
+   "sheet": "q20s6",
+   "a": "f108",
+   "b": "f111",
+   "gathering": 20,
+   "section": "stars",
+   "style": "B",
+   "scribe": "3",
+   "distance": 3,
+   "c1": 0.3241595634844121,
+   "rank": 1,
+   "pairs": 28
+  }
+ ],
+ "positive": 17,
+ "top_of_block": 6,
+ "all": {
+  "sheets": 19,
+  "observed": 0.38005533298871463,
+  "at_or_above": 0,
+  "p": 9.999000099990002e-05
+ },
+ "leave_one_sheet_out": {
+  "f2": {
+   "sheets": 18,
+   "observed": 0.3770384069286925,
+   "at_or_above": 1,
+   "p": 0.0009995002498750624
+  },
+  "f4": {
+   "sheets": 18,
+   "observed": 0.3441246312437297,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f9": {
+   "sheets": 18,
+   "observed": 0.3776857657505515,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f10": {
+   "sheets": 18,
+   "observed": 0.39149017705910255,
+   "at_or_above": 1,
+   "p": 0.0009995002498750624
+  },
+  "f11": {
+   "sheets": 18,
+   "observed": 0.3973548379862185,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f17": {
+   "sheets": 18,
+   "observed": 0.3460103835884314,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f20": {
+   "sheets": 18,
+   "observed": 0.32853075512608254,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f27": {
+   "sheets": 18,
+   "observed": 0.39305721350875994,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f28": {
+   "sheets": 18,
+   "observed": 0.363124186662383,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f33": {
+   "sheets": 18,
+   "observed": 0.4071894623606704,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f34": {
+   "sheets": 18,
+   "observed": 0.41253929317973737,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f35": {
+   "sheets": 18,
+   "observed": 0.3828633976438835,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f52": {
+   "sheets": 18,
+   "observed": 0.3798792783375835,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f75": {
+   "sheets": 18,
+   "observed": 0.3871935799189311,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f77": {
+   "sheets": 18,
+   "observed": 0.39248124775439,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f78": {
+   "sheets": 18,
+   "observed": 0.37446656964867814,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f106": {
+   "sheets": 18,
+   "observed": 0.38454131965343846,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f107": {
+   "sheets": 18,
+   "observed": 0.3983201669175831,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "f108": {
+   "sheets": 18,
+   "observed": 0.38316065351673145,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  }
+ },
+ "leave_one_gathering_out": {
+  "1": {
+   "sheets": 17,
+   "observed": 0.3388166682540013,
+   "at_or_above": 1,
+   "p": 0.0009995002498750624
+  },
+  "2": {
+   "sheets": 16,
+   "observed": 0.40971571254715927,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "3": {
+   "sheets": 17,
+   "observed": 0.28945230412209844,
+   "at_or_above": 4,
+   "p": 0.0024987506246876563
+  },
+  "4": {
+   "sheets": 17,
+   "observed": 0.3758949338997055,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "5": {
+   "sheets": 16,
+   "observed": 0.4502847564841304,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "7": {
+   "sheets": 18,
+   "observed": 0.3798792783375835,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  },
+  "13": {
+   "sheets": 16,
+   "observed": 0.3957776561390517,
+   "at_or_above": 1,
+   "p": 0.0009995002498750624
+  },
+  "20": {
+   "sheets": 16,
+   "observed": 0.4091434917505249,
+   "at_or_above": 0,
+   "p": 0.0004997501249375312
+  }
+ },
+ "style_A": {
+  "sheets": 11,
+  "observed": 0.5427910896003483,
+  "at_or_above": 5,
+  "p": 0.0005999400059994001
+ },
+ "style_B": {
+  "sheets": 8,
+  "observed": 0.1562936676477186,
+  "at_or_above": 219,
+  "p": 0.021997800219978002
+ },
+ "depth": {
+  "leaves": 30,
+  "means": {
+   "same gathering, other sheet": 0.18446383562971397,
+   "same sheet": 0.7966891334801975,
+   "other gathering, other depth": -0.03582107941886738,
+   "other gathering, same depth": -0.09340874475895976
+  },
+  "pairs": {
+   "same gathering, other sheet": 54,
+   "same sheet": 11,
+   "other gathering, other depth": 275,
+   "other gathering, same depth": 95
+  },
+  "same_depth_minus_other_depth": -0.05758766534009238,
+  "p_depth": 0.6677332266773323,
+  "same_sheet_minus_same_depth": 0.8900978782391573,
+  "p_sheet_over_depth": 0.0020997900209979003
+ },
+ "depth_profile": {
+  "all": {
+   "0": {
+    "mean": 0.3206442690644187,
+    "pairs": 19
+   },
+   "1": {
+    "mean": -0.041913500044205375,
+    "pairs": 46
+   },
+   "2": {
+    "mean": -0.10347354575702761,
+    "pairs": 29
+   },
+   "3": {
+    "mean": -0.06297301647187156,
+    "pairs": 18
+   },
+   "4": {
+    "mean": -0.08006199171167798,
+    "pairs": 6
+   },
+   "5": {
+    "mean": 0.22519948176352578,
+    "pairs": 2
+   }
+  },
+  "A": {
+   "0": {
+    "mean": 0.4487993456135235,
+    "pairs": 11
+   },
+   "1": {
+    "mean": -0.06852880948220719,
+    "pairs": 27
+   },
+   "2": {
+    "mean": -0.0715315395418005,
+    "pairs": 17
+   },
+   "3": {
+    "mean": -0.1870478773518557,
+    "pairs": 10
+   }
+  },
+  "B": {
+   "0": {
+    "mean": 0.1444310388093995,
+    "pairs": 8
+   },
+   "1": {
+    "mean": -0.004091744527044872,
+    "pairs": 19
+   },
+   "2": {
+    "mean": -0.14872472122859934,
+    "pairs": 12
+   },
+   "3": {
+    "mean": 0.09212055962810857,
+    "pairs": 8
+   },
+   "4": {
+    "mean": -0.08006199171167798,
+    "pairs": 6
+   },
+   "5": {
+    "mean": 0.22519948176352578,
+    "pairs": 2
+   }
+  }
+ },
+ "pages_names_ok": 19,
+ "pages": {
+  "sheets": 19,
+  "page_sample": {
+   "herbal/A/1": 44,
+   "herbal/B/2": 74,
+   "balneological/B/2": 200,
+   "stars/B/3": 200
+  },
+  "means": {
+   "same_side": 0.0746782615714003,
+   "cross_side": -0.09385698860060325,
+   "same_leaf": 0.01917872702920606
+  },
+  "tests": {
+   "same_side_minus_cross_side": {
+    "observed": 0.16853525017200352,
+    "p": 0.07839216078392161,
+    "sheets_positive": 11
+   },
+   "same_leaf_minus_other_leaf": {
+    "observed": 0.028768090543807544,
+    "p": 0.3848615138486151,
+    "sheets_positive": 11
+   }
+  },
+  "per_sheet": [
+   {
+    "sheet": "q01s2",
+    "same_side": -0.2590708457993722,
+    "cross_side": 0.07509108993753447,
+    "same_leaf": -0.00700761169602071
+   },
+   {
+    "sheet": "q01s4",
+    "same_side": 0.3610756363885729,
+    "cross_side": -0.6321852813682107,
+    "same_leaf": -0.6310590252645359
+   },
+   {
+    "sheet": "q02s1",
+    "same_side": 0.3758167930267654,
+    "cross_side": 0.560003443613669,
+    "same_leaf": 0.2682482184616931
+   },
+   {
+    "sheet": "q02s2",
+    "same_side": 0.8087175895873351,
+    "cross_side": 0.3943631321579959,
+    "same_leaf": 0.7208172945173001
+   },
+   {
+    "sheet": "q02s3",
+    "same_side": 0.357264838917376,
+    "cross_side": 0.12109275903208663,
+    "same_leaf": 0.1766752433169224
+   },
+   {
+    "sheet": "q03s1",
+    "same_side": -0.4009121332728505,
+    "cross_side": -0.6246857731958712,
+    "same_leaf": -1.1156321126359374
+   },
+   {
+    "sheet": "q03s4",
+    "same_side": 0.5391283694655183,
+    "cross_side": 0.31965945535805235,
+    "same_leaf": 0.4721574659851919
+   },
+   {
+    "sheet": "q04s3",
+    "same_side": -0.6134900331997793,
+    "cross_side": -0.8549492621625363,
+    "same_leaf": -0.47173875091851786
+   },
+   {
+    "sheet": "q04s4",
+    "same_side": 0.42685619914734496,
+    "cross_side": 0.055083152868913854,
+    "same_leaf": 0.6094437591333287
+   },
+   {
+    "sheet": "q05s1",
+    "same_side": 0.7146146260825631,
+    "cross_side": -0.30071628129703015,
+    "same_leaf": 0.39192330153410593
+   },
+   {
+    "sheet": "q05s2",
+    "same_side": -0.26077975114575447,
+    "cross_side": -0.4467997893410372,
+    "same_leaf": -0.09824210583285159
+   },
+   {
+    "sheet": "q05s3",
+    "same_side": 0.41150708402297287,
+    "cross_side": 0.2533510017715109,
+    "same_leaf": 0.8085465082063803
+   },
+   {
+    "sheet": "q07s4",
+    "same_side": -0.7742736973667248,
+    "cross_side": -0.5300494508063093,
+    "same_leaf": -1.1998450572297399
+   },
+   {
+    "sheet": "q13s1",
+    "same_side": -0.27580213856317404,
+    "cross_side": 0.2161012139416193,
+    "same_leaf": 0.3702254405548926
+   },
+   {
+    "sheet": "q13s3",
+    "same_side": -0.23121429192920107,
+    "cross_side": 0.34083094537143466,
+    "same_leaf": -0.32372872615120557
+   },
+   {
+    "sheet": "q13s4",
+    "same_side": 0.854850852089174,
+    "cross_side": -0.4274551453826405,
+    "same_leaf": -0.5238081499308627
+   },
+   {
+    "sheet": "q20s4",
+    "same_side": -0.18934101616979973,
+    "cross_side": -0.0030019871824989997,
+    "same_leaf": -0.1696320565434974
+   },
+   {
+    "sheet": "q20s5",
+    "same_side": -0.2533118819187499,
+    "cross_side": -0.2522536671366732,
+    "same_leaf": 0.9371353344426375
+   },
+   {
+    "sheet": "q20s6",
+    "same_side": -0.1727492295056109,
+    "cross_side": -0.04676233959147118,
+    "same_leaf": 0.14991684360563173
+   }
+  ]
+ }
+}

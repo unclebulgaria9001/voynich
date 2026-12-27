@@ -52,12 +52,17 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   the two late plant sheets (folio 87 on) lean towards the recipe pages more than 229 of 231 pairs of plant sheets
   (1 test; p 0.0087). It rests on two sheets, and these pages sit close together in the book, so "written at the same
   time" is the plain explanation still to rule out ([TWICE-RESULT.md](TWICE-RESULT.md)).
+- The sheet test gave a lead, which means "look closer", not a finding: inside one gathering, section, writing style
+  and scribe, the two leaves of one folded sheet are more alike in their spelling habits than leaves on different
+  sheets (3 tests; p 0.0001 and 0.0012 on the two that counted; 17 of 19 sheets). If it holds, the text was written
+  sheet by sheet before the sheets were nested. It says nothing about meaning, and later page tests should treat the
+  sheet as the unit ([SHEET-RESULT.md](SHEET-RESULT.md)).
 - On a real solved cipher (the Copiale cipher, an 18th-century German manuscript) the workflow said only "cannot tell".
   A solving step written for that test read 91% of characters, which by the workflow's own mark is only "partly read"
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,474 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,477 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -136,6 +141,9 @@ Open:
 - The late plant pages (folio 87 on) lean towards the recipe pages in word beginnings and endings: a lead from one
   planned test on two sheets. Same sitting, the known `t` habit, or something about the pages? Not yet told apart
   ([TWICE-RESULT.md](TWICE-RESULT.md)).
+- The two leaves of one folded sheet are more alike in their spelling habits than leaves on different sheets: a lead
+  from one planned run, mainly in Currier A. Same sheet or same depth in the gathering? Not split by the test
+  ([SHEET-RESULT.md](SHEET-RESULT.md)).
 - Music notation: cannot tell; the test was blind even to real chant, first half only ([MUSIC.md](MUSIC.md)).
 - A text that copies itself, and where the book's mix of heavy reuse and many once-only words comes from
   ([LINEMAKER.md](LINEMAKER.md)).
@@ -263,6 +271,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROWLAB-RESULT.md](ROWLAB-RESULT.md) | The row-label test result: nothing in 9 tests; labels in one row are not more alike than chance |
 | [PICREC-RESULT.md](PICREC-RESULT.md) | The picture-count test result: nothing in 1 test; passages do not grow with the number of drawings, as far as a strong link goes |
 | [TWICE-RESULT.md](TWICE-RESULT.md) | The plants-come-twice test result: a lead in 1 test; the late plant pages lean towards the recipe pages in word beginnings and endings, on two sheets; same sitting not ruled out |
+| [SHEET-RESULT.md](SHEET-RESULT.md) | The sheet test result: a lead in 2 of 3 tests; the two leaves of one folded sheet are more alike in their spelling habits than leaves on different sheets, with gathering, section, style and scribe held fixed |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
 | [graph/overview.png](graph/overview.png) | A still picture of the map |
 | [results/where-it-lands.png](results/where-it-lands.png) | Chart: the manuscript against real books, codes and nonsense on ten measures ([RESULTS.md](RESULTS.md)) |
@@ -297,8 +306,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 
 | Document | What it is |
 |---|---|
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,474), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (345 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,477), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (346 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -335,6 +344,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROWLAB-PLAN.md](ROWLAB-PLAN.md) | The frozen plan for a row-label test: do the labels in one row of a recipe page look more alike than labels in other rows? 9 tests. Run once: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) |
 | [PICREC-PLAN.md](PICREC-PLAN.md) | The frozen plan for a picture-count test: does a recipe row with more drawings get a longer passage? 1 test. Run once: nothing ([PICREC-RESULT.md](PICREC-RESULT.md)) |
 | [TWICE-PLAN.md](TWICE-PLAN.md) | The frozen plan for the plants-come-twice test: is the text of the late plant pages closer to the recipe text, in word beginnings and endings? 1 test and 3 nearness checks. Run once: lead ([TWICE-RESULT.md](TWICE-RESULT.md)) |
+| [SHEET-PLAN.md](SHEET-PLAN.md) | The frozen plan for the sheet test: are the two leaves of one folded sheet more alike in their mix of words, with gathering, section, style and scribe held fixed? 3 tests. Run once: lead ([SHEET-RESULT.md](SHEET-RESULT.md)) |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

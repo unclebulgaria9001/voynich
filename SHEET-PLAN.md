@@ -1,3 +1,5 @@
+Run on 27 December 2026 (UTC): result in [SHEET-RESULT.md](SHEET-RESULT.md)
+
 # The sheet test: plan, proof on fake leaves, and fixed pass marks
 
 Plan written 27 December 2026.

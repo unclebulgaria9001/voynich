@@ -199,7 +199,7 @@ There are exceptions, and they are noted here so the thread is not overstated:
 ### Tests that came out of the round
 
 - The plants-come-twice test checked lead 2 (also raised by round 14), with its plan published first: [TWICE-PLAN.md](TWICE-PLAN.md). Its result was a lead, on two sheets, with "written at the same time" not ruled out: [TWICE-RESULT.md](TWICE-RESULT.md). Lead 37 was noted while that test waited to run; it did not shape the test.
-- A sheet test is being planned: do pages of one sheet, and pages facing each other across a fold, share their mix of words more than other pages? Its plan and pass mark will be published before it is run.
+- The sheet test checked the sheet half of the top group, with its plan published first: [SHEET-PLAN.md](SHEET-PLAN.md). Its result was a lead: the two leaves of one sheet are more alike in their spelling habits than leaves on different sheets, with gathering, section, style and scribe held fixed. The readers' own measures were too weak to count, and this is not independent of the readers, who had seen these leaves: [SHEET-RESULT.md](SHEET-RESULT.md). Pages facing each other across a fold were not part of the planned test.
 - The other top-group leads, and a third count of labels against drawings on the recipe pages, are in [BACKLOG.md](BACKLOG.md).
 
 AI wrote this, and no person has checked it.
