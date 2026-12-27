@@ -1,6 +1,6 @@
 # The pages: links to the library's own images
 
-Every image here is served by Yale University Library (Beinecke Rare Book and Manuscript Library, MS 408). Nothing is copied into this repository: the pictures below load straight from the library, and each link opens the library's full-size image. Whole book in the library's viewer: [collections.library.yale.edu/catalog/2002046](https://collections.library.yale.edu/catalog/2002046).
+Every image here is served by Yale University Library (Beinecke Rare Book and Manuscript Library, MS 408). Nothing is copied into this repository: each link opens the picture on the library's own server. A picture can take 5 to 20 seconds to appear, because the library makes it when asked. That is also why the pictures are not shown inside this page: GitHub gives up waiting after a few seconds. Whole book in the library's viewer: [collections.library.yale.edu/catalog/2002046](https://collections.library.yale.edu/catalog/2002046).
 
 Page names: "99r" is folio (leaf) 99, recto (the front); "v" is verso (the back). Some leaves fold out, so one photograph can show two pages, and one page can be spread over two photographs.
 
@@ -10,75 +10,51 @@ A note for anyone repeating our tests: leaves 99 and 102 are among the pages we 
 
 ### 88r
 
-[![Voynich manuscript, page 88r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1037112/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1037112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg)
 
 ### 88v and 89r
 
-[![Voynich manuscript, page 88v and 89r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006233/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006233/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg)
 
 ### 89v (part)
 
-[![Voynich manuscript, page 89v (part), from Yale University Library](https://collections.library.yale.edu/iiif/2/1006234/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006234/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg)
 
 ### 89v (part) and 90r
 
-[![Voynich manuscript, page 89v (part) and 90r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006235/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006235/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg)
 
 ### 99r
 
-[![Voynich manuscript, page 99r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006246/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006246/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg)
 
 ### 99v
 
-[![Voynich manuscript, page 99v, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006247/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006247/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg)
 
 ### 100r
 
-[![Voynich manuscript, page 100r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006248/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006248/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg)
 
 ### 100v and 101r
 
-[![Voynich manuscript, page 100v and 101r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006249/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006249/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg)
 
 ### 101v (part)
 
-[![Voynich manuscript, page 101v (part), from Yale University Library](https://collections.library.yale.edu/iiif/2/1006250/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006250/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg)
 
 ### 101v (part) and 102r
 
-[![Voynich manuscript, page 101v (part) and 102r, from Yale University Library](https://collections.library.yale.edu/iiif/2/1006251/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006251/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg)
 
 ### 102v (part)
 
-[![Voynich manuscript, page 102v (part), from Yale University Library](https://collections.library.yale.edu/iiif/2/1006252/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006252/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg)
 
 ### 102v (part)
 
-[![Voynich manuscript, page 102v (part), from Yale University Library](https://collections.library.yale.edu/iiif/2/1006253/full/!900,900/0/default.jpg)](https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg)
-
-[Full-size image](https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg)
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006253/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg)
 
 ## Every page
 
