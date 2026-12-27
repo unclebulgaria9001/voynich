@@ -13,6 +13,7 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 ## See the pages yourself
 
+- **The recipe pages shown on one page, with a direct link to every page's full-size image:** [PAGES.md](PAGES.md). The pictures load straight from the library.
 - **Every page, in full detail:** [Yale's Beinecke Library scans](https://collections.library.yale.edu/catalog/2002046). The library owns the book and lets anyone view and zoom every page.
 - **The whole book as one strip you can scroll and zoom:** [the Voynich Manuscript Voyager](https://www.jasondavies.com/voynich/), by Jason Davies, built on the same scans. Easier on a phone.
 - **The library's own introduction to the book:** [Beinecke highlights: the Voynich manuscript](https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript).
