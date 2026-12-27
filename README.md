@@ -34,7 +34,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   with the scribe and writing style, far more than with what is drawn on the page. Three separate looks point the same
   way: a planned test ([SHEET-RESULT.md](SHEET-RESULT.md)), six readers who looked at every open page
   ([ROUND15.md](ROUND15.md)), and nine AI models given the text with no pictures, whose breaks fell on changes of
-  writing style, not changes of subject (round 16, write-up to come). All three are leads, not findings.
+  writing style, not changes of subject ([ROUND16.md](ROUND16.md)). All three are leads, not findings.
 - A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
   back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
   comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
@@ -373,6 +373,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND13.md](ROUND13.md) | Panel round 13: tests that tie the pictures to the text, without reading any word (nothing tested yet) |
 | [ROUND14.md](ROUND14.md) | Panel round 14: thirteen models tell the story the pictures show, and where they could not make it fit (leads only) |
 | [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
+| [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
 | [RELAY-NOTES.md](RELAY-NOTES.md) | Round 15's full relay notes: what each of the six readers saw, page by page, its verdict on every lead, and the final ranking (leads and observations only) |
 | [WHOLE-LOOK.md](WHOLE-LOOK.md) | Round 15's first step: one reader's look at the whole book, which ran out of room; its 8 leads went into the relay |
 | `src/`, `tests/` | The code and its tests |
