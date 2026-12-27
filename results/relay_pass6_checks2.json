@@ -1,0 +1,559 @@
+{
+ "near_repeat_control": {
+  "first line of a paragraph with the line above": {
+   "pairs": 15614,
+   "exact_per_1000": 4.2,
+   "near_per_1000": 28.4
+  },
+  "first line of a paragraph with far lines": {
+   "pairs": 218969,
+   "exact_per_1000": 3.5,
+   "near_per_1000": 26.2
+  },
+  "other line with the line above": {
+   "pairs": 69739,
+   "exact_per_1000": 6.9,
+   "near_per_1000": 42.8
+  },
+  "other line with far lines": {
+   "pairs": 639705,
+   "exact_per_1000": 5.5,
+   "near_per_1000": 37.4
+  }
+ },
+ "near_repeat_control_first_word_dropped": {
+  "first line of a paragraph with the line above": {
+   "pairs": 12086,
+   "exact_per_1000": 4.9,
+   "near_per_1000": 32.4
+  },
+  "first line of a paragraph with far lines": {
+   "pairs": 178678,
+   "exact_per_1000": 4.0,
+   "near_per_1000": 29.5
+  },
+  "other line with the line above": {
+   "pairs": 57004,
+   "exact_per_1000": 7.8,
+   "near_per_1000": 46.7
+  },
+  "other line with far lines": {
+   "pairs": 518046,
+   "exact_per_1000": 6.2,
+   "near_per_1000": 40.5
+  }
+ },
+ "f108v_right_set_line": [
+  [
+   "olchar",
+   2
+  ],
+  [
+   "ol",
+   469
+  ],
+  [
+   "chedy",
+   410
+  ],
+  [
+   "lshy",
+   3
+  ],
+  [
+   "otedy",
+   138
+  ]
+ ],
+ "facing_now": [
+  [
+   "f103v",
+   "f104r",
+   0.55,
+   136
+  ],
+  [
+   "f106v",
+   "f107r",
+   0.807,
+   7
+  ],
+  [
+   "f107v",
+   "f108r",
+   0.569,
+   125
+  ],
+  [
+   "f108v",
+   "f111r",
+   0.853,
+   2
+  ],
+  [
+   "f111v",
+   "f112r",
+   0.597,
+   112
+  ],
+  [
+   "f112v",
+   "f113r",
+   0.731,
+   38
+  ]
+ ],
+ "same_face_of_one_sheet": [
+  [
+   "f108v",
+   "f111r",
+   0.853,
+   2
+  ],
+  [
+   "f108r",
+   "f111v",
+   0.524,
+   141
+  ],
+  [
+   "f107v",
+   "f112r",
+   0.675,
+   65
+  ],
+  [
+   "f107r",
+   "f112v",
+   0.712,
+   51
+  ],
+  [
+   "f106v",
+   "f113r",
+   0.741,
+   33
+  ],
+  [
+   "f106r",
+   "f113v",
+   0.757,
+   24
+  ],
+  [
+   "f104v",
+   "f115r",
+   0.805,
+   8
+  ],
+  [
+   "f104r",
+   "f115v",
+   0.628,
+   90
+  ]
+ ],
+ "pairs_total": 153,
+ "median_all_pairs": 0.654,
+ "m_not_line_final": [
+  [
+   "f103r",
+   "10",
+   6,
+   14,
+   "okam"
+  ],
+  [
+   "f103r",
+   "21",
+   1,
+   12,
+   "pcheam"
+  ],
+  [
+   "f103v",
+   "21",
+   9,
+   10,
+   "otam"
+  ],
+  [
+   "f103v",
+   "25",
+   9,
+   10,
+   "aram"
+  ],
+  [
+   "f104r",
+   "13",
+   9,
+   10,
+   "qodam"
+  ],
+  [
+   "f106r",
+   "7",
+   4,
+   7,
+   "qokam"
+  ],
+  [
+   "f106v",
+   "4",
+   7,
+   8,
+   "chdam"
+  ],
+  [
+   "f107r",
+   "14",
+   5,
+   10,
+   "alam"
+  ],
+  [
+   "f108r",
+   "12",
+   7,
+   11,
+   "chlam"
+  ],
+  [
+   "f108r",
+   "25",
+   11,
+   14,
+   "lkeam"
+  ],
+  [
+   "f108r",
+   "27",
+   9,
+   10,
+   "okedam"
+  ],
+  [
+   "f108r",
+   "40",
+   5,
+   11,
+   "okeeom"
+  ],
+  [
+   "f108r",
+   "44",
+   4,
+   6,
+   "charam"
+  ],
+  [
+   "f108r",
+   "44",
+   5,
+   6,
+   "otam"
+  ],
+  [
+   "f108r",
+   "50",
+   7,
+   10,
+   "okaram"
+  ],
+  [
+   "f108v",
+   "1",
+   11,
+   12,
+   "am"
+  ],
+  [
+   "f108v",
+   "9",
+   3,
+   12,
+   "chedam"
+  ],
+  [
+   "f108v",
+   "10",
+   8,
+   11,
+   "om"
+  ],
+  [
+   "f111r",
+   "1",
+   10,
+   11,
+   "am"
+  ],
+  [
+   "f111r",
+   "12",
+   10,
+   11,
+   "shedam"
+  ],
+  [
+   "f111r",
+   "14",
+   8,
+   12,
+   "tedam"
+  ],
+  [
+   "f111r",
+   "19",
+   5,
+   12,
+   "lcheoekam"
+  ],
+  [
+   "f111r",
+   "34",
+   7,
+   12,
+   "akeom"
+  ],
+  [
+   "f111r",
+   "44",
+   4,
+   11,
+   "okeam"
+  ],
+  [
+   "f111r",
+   "48",
+   9,
+   10,
+   "chepcham"
+  ],
+  [
+   "f111v",
+   "2",
+   10,
+   11,
+   "qokedam"
+  ],
+  [
+   "f112r",
+   "4",
+   6,
+   7,
+   "taim"
+  ],
+  [
+   "f112r",
+   "5",
+   8,
+   10,
+   "am"
+  ],
+  [
+   "f112r",
+   "34",
+   7,
+   11,
+   "aram"
+  ],
+  [
+   "f112r",
+   "37",
+   1,
+   10,
+   "pam"
+  ],
+  [
+   "f112v",
+   "18",
+   8,
+   10,
+   "qotam"
+  ],
+  [
+   "f112v",
+   "26",
+   6,
+   7,
+   "qoteosam"
+  ],
+  [
+   "f112v",
+   "39",
+   5,
+   9,
+   "otam"
+  ],
+  [
+   "f112v",
+   "46",
+   7,
+   12,
+   "am"
+  ],
+  [
+   "f113r",
+   "10",
+   10,
+   12,
+   "otam"
+  ],
+  [
+   "f113r",
+   "12",
+   8,
+   10,
+   "otam"
+  ],
+  [
+   "f113r",
+   "43",
+   13,
+   14,
+   "am"
+  ],
+  [
+   "f113v",
+   "1",
+   1,
+   13,
+   "folorarom"
+  ],
+  [
+   "f113v",
+   "1",
+   12,
+   13,
+   "chsom"
+  ],
+  [
+   "f113v",
+   "7",
+   5,
+   12,
+   "lchealaim"
+  ],
+  [
+   "f113v",
+   "8",
+   4,
+   11,
+   "olkam"
+  ],
+  [
+   "f113v",
+   "8",
+   5,
+   11,
+   "chokam"
+  ],
+  [
+   "f113v",
+   "16",
+   11,
+   12,
+   "olkam"
+  ],
+  [
+   "f113v",
+   "39",
+   10,
+   11,
+   "qotam"
+  ],
+  [
+   "f115r",
+   "6",
+   11,
+   12,
+   "chedam"
+  ]
+ ],
+ "long_blocks_vs_short": {
+  "f108v": {
+   "paragraphs_of_8_lines_or_more [words, ed, family 1]": [
+    380,
+    28.2,
+    16.6
+   ],
+   "shorter paragraphs": [
+    201,
+    37.8,
+    14.4
+   ]
+  },
+  "f111r": {
+   "paragraphs_of_8_lines_or_more [words, ed, family 1]": [
+    451,
+    30.2,
+    12.2
+   ],
+   "shorter paragraphs": [
+    173,
+    18.5,
+    13.3
+   ]
+  },
+  "f111v": {
+   "paragraphs_of_8_lines_or_more [words, ed, family 1]": [
+    377,
+    18.6,
+    9.8
+   ],
+   "shorter paragraphs": [
+    191,
+    7.3,
+    2.6
+   ]
+  },
+  "f108r": {
+   "paragraphs_of_8_lines_or_more [words, ed, family 1]": [
+    0,
+    0.0,
+    0.0
+   ],
+   "shorter paragraphs": [
+    494,
+    36.2,
+    16.8
+   ]
+  },
+  "f103r": {
+   "paragraphs_of_8_lines_or_more [words, ed, family 1]": [
+    0,
+    0.0,
+    0.0
+   ],
+   "shorter paragraphs": [
+    532,
+    19.2,
+    15.2
+   ]
+  }
+ },
+ "lines_starting_y_by_place_in_paragraph": {
+  "first": [
+   4,
+   232
+  ],
+  "second": [
+   43,
+   186
+  ],
+  "middle": [
+   37,
+   223
+  ],
+  "last": [
+   66,
+   232
+  ]
+ },
+ "words_with_p_or_f_after_first_word": {
+  "first_lines_per_100": 14.2,
+  "other_lines_per_100": 0.6
+ }
+}

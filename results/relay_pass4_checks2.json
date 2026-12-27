@@ -1,0 +1,558 @@
+{
+ "top8_pairs_top30": [
+  [
+   0.913,
+   "f78v",
+   "f81r"
+  ],
+  [
+   0.884,
+   "f77r",
+   "f82r"
+  ],
+  [
+   0.871,
+   "f78v",
+   "f81v"
+  ],
+  [
+   0.857,
+   "f77v",
+   "f82v"
+  ],
+  [
+   0.851,
+   "f84r",
+   "f84v"
+  ],
+  [
+   0.849,
+   "f81r",
+   "f81v"
+  ],
+  [
+   0.846,
+   "f81v",
+   "f84v"
+  ],
+  [
+   0.836,
+   "f78r",
+   "f78v"
+  ]
+ ],
+ "ranks_top30": {
+  "f78v-f81r": 1,
+  "f77r-f82r": 2,
+  "f77v-f82v": 4,
+  "f77r-f82v": 66,
+  "f77v-f82r": 57,
+  "f77r-f77v": 69,
+  "f82r-f82v": 60,
+  "f79r-f79v": 52,
+  "f76r-f76v": 34,
+  "f76v-f79r": 120,
+  "f76v-f79v": 99,
+  "f75v-f76r": 83
+ },
+ "n_pairs": 120,
+ "top8_pairs_top60": [
+  [
+   0.881,
+   "f78v",
+   "f81r"
+  ],
+  [
+   0.857,
+   "f77r",
+   "f82r"
+  ],
+  [
+   0.848,
+   "f78v",
+   "f81v"
+  ],
+  [
+   0.836,
+   "f77v",
+   "f82v"
+  ],
+  [
+   0.828,
+   "f81v",
+   "f84v"
+  ],
+  [
+   0.825,
+   "f84r",
+   "f84v"
+  ],
+  [
+   0.813,
+   "f78r",
+   "f84r"
+  ],
+  [
+   0.811,
+   "f78r",
+   "f78v"
+  ]
+ ],
+ "ranks_top60": {
+  "f78v-f81r": 1,
+  "f77r-f82r": 2,
+  "f77v-f82v": 4,
+  "f77r-f82v": 59,
+  "f77v-f82r": 53,
+  "f77r-f77v": 63,
+  "f82r-f82v": 55,
+  "f79r-f79v": 39,
+  "f76r-f76v": 45,
+  "f76v-f79r": 120,
+  "f76v-f79v": 99,
+  "f75v-f76r": 88
+ },
+ "top8_pairs_top150": [
+  [
+   0.838,
+   "f78v",
+   "f81r"
+  ],
+  [
+   0.828,
+   "f77r",
+   "f82r"
+  ],
+  [
+   0.801,
+   "f78v",
+   "f81v"
+  ],
+  [
+   0.792,
+   "f77v",
+   "f82v"
+  ],
+  [
+   0.789,
+   "f84r",
+   "f84v"
+  ],
+  [
+   0.778,
+   "f78r",
+   "f78v"
+  ],
+  [
+   0.777,
+   "f75v",
+   "f78v"
+  ],
+  [
+   0.775,
+   "f78r",
+   "f84r"
+  ]
+ ],
+ "ranks_top150": {
+  "f78v-f81r": 1,
+  "f77r-f82r": 2,
+  "f77v-f82v": 4,
+  "f77r-f82v": 66,
+  "f77v-f82r": 52,
+  "f77r-f77v": 60,
+  "f82r-f82v": 62,
+  "f79r-f79v": 39,
+  "f76r-f76v": 36,
+  "f76v-f79r": 119,
+  "f76v-f79v": 96,
+  "f75v-f76r": 80
+ },
+ "has_e": {
+  "f75r": 43.1,
+  "f75v": 44.9,
+  "f76r": 44.9,
+  "f76v": 61.4,
+  "f77r": 54.2,
+  "f77v": 48.6,
+  "f78r": 44.5,
+  "f78v": 46.1,
+  "f79r": 43.2,
+  "f79v": 50.1,
+  "f81r": 48.6,
+  "f81v": 42.9,
+  "f82r": 60.8,
+  "f82v": 44.1,
+  "f84r": 46.9,
+  "f84v": 52.8
+ },
+ "has_dal_dar": {
+  "f75r": 5.0,
+  "f75v": 4.0,
+  "f76r": 4.1,
+  "f76v": 2.5,
+  "f77r": 3.7,
+  "f77v": 9.3,
+  "f78r": 4.1,
+  "f78v": 3.4,
+  "f79r": 1.3,
+  "f79v": 1.7,
+  "f81r": 1.9,
+  "f81v": 4.0,
+  "f82r": 2.5,
+  "f82v": 4.9,
+  "f84r": 5.6,
+  "f84v": 2.9
+ },
+ "dal_dar_bath_paragraphs_pct": 3.8,
+ "start_d_bath_paragraphs_pct": 8.7,
+ "jar_words_75v": {
+  "n": 21,
+  "dal_dar": 7,
+  "start_d": 9,
+  "start_o": 5
+ },
+ "label_in_text": {
+  "labels": 100,
+  "in_own_page": 21,
+  "mean_share_in_another_bath_page": 0.233
+ },
+ "label_book_count_median": 6,
+ "bath_label_also_label_elsewhere": [
+  [
+   "dal",
+   "astronomical"
+  ],
+  [
+   "dar",
+   "astronomical"
+  ],
+  [
+   "dary",
+   "pharmaceutical"
+  ],
+  [
+   "dary",
+   "text only"
+  ],
+  [
+   "dchdy",
+   "pharmaceutical"
+  ],
+  [
+   "okain",
+   "astronomical"
+  ],
+  [
+   "okain",
+   "pharmaceutical"
+  ],
+  [
+   "okal",
+   "astronomical"
+  ],
+  [
+   "okal",
+   "zodiac"
+  ],
+  [
+   "okchdy",
+   "cosmological"
+  ],
+  [
+   "okedy",
+   "cosmological"
+  ],
+  [
+   "okeey",
+   "zodiac"
+  ],
+  [
+   "okol",
+   "astronomical"
+  ],
+  [
+   "okol",
+   "pharmaceutical"
+  ],
+  [
+   "okol",
+   "zodiac"
+  ],
+  [
+   "okoldy",
+   "astronomical"
+  ],
+  [
+   "okolshy",
+   "zodiac"
+  ],
+  [
+   "okor",
+   "cosmological"
+  ],
+  [
+   "olaiin",
+   "pharmaceutical"
+  ],
+  [
+   "olkeedal",
+   "cosmological"
+  ],
+  [
+   "otal",
+   "zodiac"
+  ],
+  [
+   "otaly",
+   "pharmaceutical"
+  ],
+  [
+   "otaly",
+   "zodiac"
+  ],
+  [
+   "otchdy",
+   "astronomical"
+  ],
+  [
+   "otchdy",
+   "cosmological"
+  ],
+  [
+   "otedal",
+   "cosmological"
+  ],
+  [
+   "otedy",
+   "cosmological"
+  ],
+  [
+   "otedy",
+   "zodiac"
+  ],
+  [
+   "oteedy",
+   "cosmological"
+  ],
+  [
+   "oteedy",
+   "zodiac"
+  ],
+  [
+   "oteey",
+   "cosmological"
+  ],
+  [
+   "otol",
+   "astronomical"
+  ],
+  [
+   "otol",
+   "cosmological"
+  ],
+  [
+   "otol",
+   "pharmaceutical"
+  ],
+  [
+   "otolor",
+   "astronomical"
+  ],
+  [
+   "otoly",
+   "pharmaceutical"
+  ],
+  [
+   "oty",
+   "zodiac"
+  ],
+  [
+   "qokal",
+   "cosmological"
+  ],
+  [
+   "qokal",
+   "text only"
+  ],
+  [
+   "ykedy",
+   "cosmological"
+  ]
+ ],
+ "para_lines": {
+  "f75r": [
+   "pool",
+   [
+    26,
+    5,
+    15,
+    7
+   ]
+  ],
+  "f75v": [
+   "pool",
+   [
+    11,
+    5,
+    7,
+    3,
+    11
+   ]
+  ],
+  "f76r": [
+   "text",
+   [
+    29,
+    5,
+    7,
+    6
+   ]
+  ],
+  "f76v": [
+   "chain",
+   [
+    9,
+    6,
+    9,
+    9,
+    3,
+    5
+   ]
+  ],
+  "f77r": [
+   "singles",
+   [
+    16,
+    13,
+    11
+   ]
+  ],
+  "f77v": [
+   "singles",
+   [
+    10,
+    13,
+    14
+   ]
+  ],
+  "f78r": [
+   "pool",
+   [
+    25,
+    16
+   ]
+  ],
+  "f78v": [
+   "pool",
+   [
+    19,
+    13
+   ]
+  ],
+  "f79r": [
+   "chain",
+   [
+    6,
+    6,
+    8,
+    5,
+    5,
+    4,
+    4,
+    6
+   ]
+  ],
+  "f79v": [
+   "chain",
+   [
+    9,
+    2,
+    11,
+    5,
+    5,
+    4,
+    6
+   ]
+  ],
+  "f81r": [
+   "pool",
+   [
+    15,
+    16
+   ]
+  ],
+  "f81v": [
+   "pool",
+   [
+    9,
+    18
+   ]
+  ],
+  "f82r": [
+   "mixed",
+   [
+    9,
+    9,
+    14
+   ]
+  ],
+  "f82v": [
+   "mixed",
+   [
+    6,
+    4,
+    5,
+    8,
+    5,
+    6
+   ]
+  ],
+  "f84r": [
+   "pool",
+   [
+    4,
+    3,
+    2,
+    5,
+    9,
+    11
+   ]
+  ],
+  "f84v": [
+   "pool",
+   [
+    2,
+    4,
+    14,
+    31
+   ]
+  ]
+ },
+ "single_sign_labels": {
+  "f66r": "yosydof\ue0a9xdyffyodsfc\ue0acxto\ue0c3lrtoxpd",
+  "f67r2": "sygss",
+  "f75v": "sllors",
+  "f76r": "sdqsolkrs",
+  "fRos": "odl"
+ },
+ "p_start_share_book_B": null,
+ "pol_by_style": {
+  "A": [
+   5,
+   166
+  ],
+  "B": [
+   58,
+   387
+  ],
+  "": [
+   0,
+   26
+  ]
+ },
+ "pol_words_anywhere_bath": [
+  22,
+  5406
+ ]
+}

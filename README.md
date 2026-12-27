@@ -316,7 +316,9 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND12.md](ROUND12.md) | Panel round 12: how to test a dictionary match and plant names honestly |
 | [ROUND13.md](ROUND13.md) | Panel round 13: tests that tie the pictures to the text, without reading any word (nothing tested yet) |
 | [ROUND14.md](ROUND14.md) | Panel round 14: thirteen models tell the story the pictures show, and where they could not make it fit (leads only) |
-| [ROUND15.md](ROUND15.md) | Round 15: one reader takes in the whole book at once, then a relay goes through it section by section (in progress) |
+| [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
+| [RELAY-NOTES.md](RELAY-NOTES.md) | Round 15's full relay notes: what each of the six readers saw, page by page, its verdict on every lead, and the final ranking (leads and observations only) |
+| [WHOLE-LOOK.md](WHOLE-LOOK.md) | Round 15's first step: one reader's look at the whole book, which ran out of room; its 8 leads went into the relay |
 | `src/`, `tests/` | The code and its tests |
 | `check/`, `check2/` | A second AI agent's own code and output, repeating the main numbers |
 | `data/` | The manuscript text, the comparison books and the made-up texts |
