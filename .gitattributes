@@ -137,3 +137,9 @@ src/flair_power.py -text
 src/flair_power2.py -text
 results/flair_plan_structure.json -text
 results/flair/RULES.md -text
+FLAIR-PLAN.md -text
+src/flair_merge.py -text
+src/flair_core.py -text
+src/flair_proof.py -text
+src/flair_real.py -text
+results/flair_proof.json -text
