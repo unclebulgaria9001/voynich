@@ -8,7 +8,7 @@ Every one of these needs something counted from the pictures. Those counts must 
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
-Last updated: 27 December 2026 (UTC), after the picture-count test.
+Last updated: 27 December 2026 (UTC), after the plants-come-twice test.
 
 ## First in line
 
@@ -35,7 +35,8 @@ Last updated: 27 December 2026 (UTC), after the picture-count test.
 
 | Status | Test | What is compared | From |
 |---|---|---|---|
-| backlog | The plants come twice | Does the second run of plant pages (folio 87 on) read differently from the first run, and is it closer to the recipe pages? | Story round: 7 of 12 models put a chapter break there. [FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md) |
+| done: lead ([TWICE-RESULT.md](TWICE-RESULT.md)) | The plants come twice | Does the second run of plant pages (folio 87 on) read differently from the first run, and is it closer to the recipe pages? Closer in word beginnings and endings: lead (p 0.0087, two sheets). Reads differently: cannot tell (fixed by the plan) | Story round: 7 of 12 models put a chapter break there. [FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md); plan [TWICE-PLAN.md](TWICE-PLAN.md) |
+| backlog | Same sitting or same subject? | Separate "written at the same time" from "about the same subject": do plant sheets folded round or next to recipe sheets in the same gathering lean towards the recipe text more than plant sheets in gatherings with no recipe sheet? Second part: does the lead survive with the tall signs `t` and `k` set aside? Needs its own plan, fake-book proof and pass mark first | [TWICE-RESULT.md](TWICE-RESULT.md): the lead rests on two sheets close to the recipe pages, and one early sheet (f54) leans as much |
 | backlog | Folio 66 recto as a hinge | Does the text before and after the page with the lying figure differ sharply? | Story round: 7 of 12 could not fit this page; outside sources disagree on it too |
 | backlog | Folios 58 recto and verso: sky text or list? | Line-by-line repetition on these pages against the starred pages at the back | Story round: split 6 to 4 |
 | backlog | Do the writing's changes fall at the pictures' turning points? | Folios 57 verso, 75 recto, 87 recto and 103 recto, against other places in the book | Story round: the four breaks most models chose |

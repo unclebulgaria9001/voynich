@@ -48,12 +48,16 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   spelling more than chance; none of 9 tests met its pass mark ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)).
 - The picture-count test found nothing: on the recipe pages, a row with more drawings does not get a longer passage,
   as far as a strong link goes (1 test; p 0.49 and 0.14 on the two picture counts) ([PICREC-RESULT.md](PICREC-RESULT.md)).
+- The plants-come-twice test gave a lead, which means "look closer", not a finding: in word beginnings and endings,
+  the two late plant sheets (folio 87 on) lean towards the recipe pages more than 229 of 231 pairs of plant sheets
+  (1 test; p 0.0087). It rests on two sheets, and these pages sit close together in the book, so "written at the same
+  time" is the plain explanation still to rule out ([TWICE-RESULT.md](TWICE-RESULT.md)).
 - On a real solved cipher (the Copiale cipher, an 18th-century German manuscript) the workflow said only "cannot tell".
   A solving step written for that test read 91% of characters, which by the workflow's own mark is only "partly read"
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,473 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,474 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -129,6 +133,9 @@ Open:
 - The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
   advance ([ALTLINES.md](ALTLINES.md)).
 - Scribe or place in the book: these pages cannot separate them, first half only ([HANDS2.md](HANDS2.md)).
+- The late plant pages (folio 87 on) lean towards the recipe pages in word beginnings and endings: a lead from one
+  planned test on two sheets. Same sitting, the known `t` habit, or something about the pages? Not yet told apart
+  ([TWICE-RESULT.md](TWICE-RESULT.md)).
 - Music notation: cannot tell; the test was blind even to real chant, first half only ([MUSIC.md](MUSIC.md)).
 - A text that copies itself, and where the book's mix of heavy reuse and many once-only words comes from
   ([LINEMAKER.md](LINEMAKER.md)).
@@ -255,6 +262,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RECIPE-RESULT.md](RECIPE-RESULT.md) | The recipe-label test result: three claims nothing; one lead, labels are rare words |
 | [ROWLAB-RESULT.md](ROWLAB-RESULT.md) | The row-label test result: nothing in 9 tests; labels in one row are not more alike than chance |
 | [PICREC-RESULT.md](PICREC-RESULT.md) | The picture-count test result: nothing in 1 test; passages do not grow with the number of drawings, as far as a strong link goes |
+| [TWICE-RESULT.md](TWICE-RESULT.md) | The plants-come-twice test result: a lead in 1 test; the late plant pages lean towards the recipe pages in word beginnings and endings, on two sheets; same sitting not ruled out |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
 | [graph/overview.png](graph/overview.png) | A still picture of the map |
 | [results/where-it-lands.png](results/where-it-lands.png) | Chart: the manuscript against real books, codes and nonsense on ten measures ([RESULTS.md](RESULTS.md)) |
@@ -289,8 +297,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 
 | Document | What it is |
 |---|---|
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,473), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (344 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,474), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (345 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -324,6 +332,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Run once: three nothing, one lead ([RECIPE-RESULT.md](RECIPE-RESULT.md)) |
 | [ROWLAB-PLAN.md](ROWLAB-PLAN.md) | The frozen plan for a row-label test: do the labels in one row of a recipe page look more alike than labels in other rows? 9 tests. Run once: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) |
 | [PICREC-PLAN.md](PICREC-PLAN.md) | The frozen plan for a picture-count test: does a recipe row with more drawings get a longer passage? 1 test. Run once: nothing ([PICREC-RESULT.md](PICREC-RESULT.md)) |
+| [TWICE-PLAN.md](TWICE-PLAN.md) | The frozen plan for the plants-come-twice test: is the text of the late plant pages closer to the recipe text, in word beginnings and endings? 1 test and 3 nearness checks. Run once: lead ([TWICE-RESULT.md](TWICE-RESULT.md)) |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

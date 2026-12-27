@@ -1,3 +1,5 @@
+Run on 27 December 2026 (UTC): result in [TWICE-RESULT.md](TWICE-RESULT.md)
+
 # The plants come twice: plan, proof on fake pages, and fixed pass marks
 
 Plan written 27 December 2026.
