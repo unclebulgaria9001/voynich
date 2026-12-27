@@ -1,0 +1,514 @@
+{
+ "chosen statistic": "onoff",
+ "null": {
+  "drift20": {
+   "books": 200,
+   "return": {
+    "0.01": 0.005,
+    "0.02": 0.01,
+    "0.05": 0.045
+   },
+   "onoff": {
+    "0.01": 0.01,
+    "0.02": 0.04,
+    "0.05": 0.105
+   },
+   "sized": {
+    "0.01": 0.005,
+    "0.02": 0.015,
+    "0.05": 0.07
+   }
+  },
+  "drift5": {
+   "books": 200,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.005,
+    "0.05": 0.02
+   },
+   "onoff": {
+    "0.01": 0.015,
+    "0.02": 0.025,
+    "0.05": 0.1
+   },
+   "sized": {
+    "0.01": 0.015,
+    "0.02": 0.015,
+    "0.05": 0.04
+   }
+  },
+  "even": {
+   "books": 200,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.01
+   },
+   "onoff": {
+    "0.01": 0.025,
+    "0.02": 0.065,
+    "0.05": 0.09
+   },
+   "sized": {
+    "0.01": 0.02,
+    "0.02": 0.05,
+    "0.05": 0.08
+   }
+  },
+  "linked": {
+   "books": 200,
+   "return": {
+    "0.01": 0.015,
+    "0.02": 0.015,
+    "0.05": 0.05
+   },
+   "onoff": {
+    "0.01": 0.02,
+    "0.02": 0.035,
+    "0.05": 0.105
+   },
+   "sized": {
+    "0.01": 0.015,
+    "0.02": 0.05,
+    "0.05": 0.11
+   }
+  },
+  "none": {
+   "books": 200,
+   "return": {
+    "0.01": 0.055,
+    "0.02": 0.085,
+    "0.05": 0.195
+   },
+   "onoff": {
+    "0.01": 0.055,
+    "0.02": 0.09,
+    "0.05": 0.215
+   },
+   "sized": {
+    "0.01": 0.015,
+    "0.02": 0.04,
+    "0.05": 0.065
+   }
+  },
+  "smooth": {
+   "books": 200,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.04
+   },
+   "onoff": {
+    "0.01": 0.025,
+    "0.02": 0.05,
+    "0.05": 0.155
+   },
+   "sized": {
+    "0.01": 0.01,
+    "0.02": 0.015,
+    "0.05": 0.08
+   }
+  },
+  "tails": {
+   "books": 200,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.01,
+    "0.05": 0.035
+   },
+   "onoff": {
+    "0.01": 0.025,
+    "0.02": 0.055,
+    "0.05": 0.13
+   },
+   "sized": {
+    "0.01": 0.01,
+    "0.02": 0.015,
+    "0.05": 0.055
+   }
+  }
+ },
+ "power": {
+  "by page, K2": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.01
+   },
+   "onoff": {
+    "0.01": 0.35,
+    "0.02": 0.39,
+    "0.05": 0.51
+   },
+   "sized": {
+    "0.01": 0.27,
+    "0.02": 0.34,
+    "0.05": 0.45
+   }
+  },
+  "by page, K3": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.05
+   },
+   "onoff": {
+    "0.01": 0.14,
+    "0.02": 0.18,
+    "0.05": 0.32
+   },
+   "sized": {
+    "0.01": 0.21,
+    "0.02": 0.28,
+    "0.05": 0.4
+   }
+  },
+  "by page, K3 half": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.02
+   },
+   "onoff": {
+    "0.01": 0.02,
+    "0.02": 0.06,
+    "0.05": 0.12
+   },
+   "sized": {
+    "0.01": 0.02,
+    "0.02": 0.05,
+    "0.05": 0.1
+   }
+  },
+  "by page, K4": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.02,
+    "0.05": 0.03
+   },
+   "onoff": {
+    "0.01": 0.14,
+    "0.02": 0.16,
+    "0.05": 0.28
+   },
+   "sized": {
+    "0.01": 0.11,
+    "0.02": 0.14,
+    "0.05": 0.22
+   }
+  },
+  "K2": {
+   "books": 100,
+   "return": {
+    "0.01": 0.01,
+    "0.02": 0.01,
+    "0.05": 0.06
+   },
+   "onoff": {
+    "0.01": 0.18,
+    "0.02": 0.22,
+    "0.05": 0.34
+   },
+   "sized": {
+    "0.01": 0.15,
+    "0.02": 0.19,
+    "0.05": 0.34
+   }
+  },
+  "K2 half": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.02
+   },
+   "onoff": {
+    "0.01": 0.04,
+    "0.02": 0.07,
+    "0.05": 0.11
+   },
+   "sized": {
+    "0.01": 0.04,
+    "0.02": 0.05,
+    "0.05": 0.14
+   }
+  },
+  "K3 all sheet": {
+   "books": 100,
+   "return": {
+    "0.01": 0.02,
+    "0.02": 0.02,
+    "0.05": 0.1
+   },
+   "onoff": {
+    "0.01": 0.76,
+    "0.02": 0.86,
+    "0.05": 0.89
+   },
+   "sized": {
+    "0.01": 0.56,
+    "0.02": 0.67,
+    "0.05": 0.76
+   }
+  },
+  "K3 all sheet, double": {
+   "books": 100,
+   "return": {
+    "0.01": 0.38,
+    "0.02": 0.58,
+    "0.05": 0.75
+   },
+   "onoff": {
+    "0.01": 0.95,
+    "0.02": 0.99,
+    "0.05": 0.99
+   },
+   "sized": {
+    "0.01": 0.7,
+    "0.02": 0.82,
+    "0.05": 0.88
+   }
+  },
+  "K3 half": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.01
+   },
+   "onoff": {
+    "0.01": 0.04,
+    "0.02": 0.09,
+    "0.05": 0.16
+   },
+   "sized": {
+    "0.01": 0.03,
+    "0.02": 0.04,
+    "0.05": 0.11
+   }
+  },
+  "K3 more copying": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.0,
+    "0.05": 0.03
+   },
+   "onoff": {
+    "0.01": 0.03,
+    "0.02": 0.04,
+    "0.05": 0.09
+   },
+   "sized": {
+    "0.01": 0.04,
+    "0.02": 0.05,
+    "0.05": 0.12
+   }
+  },
+  "K3 small": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.02,
+    "0.05": 0.08
+   },
+   "onoff": {
+    "0.01": 0.03,
+    "0.02": 0.06,
+    "0.05": 0.11
+   },
+   "sized": {
+    "0.01": 0.01,
+    "0.02": 0.03,
+    "0.05": 0.06
+   }
+  },
+  "K4": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.01,
+    "0.05": 0.09
+   },
+   "onoff": {
+    "0.01": 0.07,
+    "0.02": 0.13,
+    "0.05": 0.19
+   },
+   "sized": {
+    "0.01": 0.04,
+    "0.02": 0.09,
+    "0.05": 0.14
+   }
+  },
+  "K4 half": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.01,
+    "0.05": 0.03
+   },
+   "onoff": {
+    "0.01": 0.06,
+    "0.02": 0.1,
+    "0.05": 0.18
+   },
+   "sized": {
+    "0.01": 0.01,
+    "0.02": 0.03,
+    "0.05": 0.12
+   }
+  },
+  "reference": {
+   "books": 100,
+   "return": {
+    "0.01": 0.0,
+    "0.02": 0.02,
+    "0.05": 0.02
+   },
+   "onoff": {
+    "0.01": 0.07,
+    "0.02": 0.1,
+    "0.05": 0.23
+   },
+   "sized": {
+    "0.01": 0.1,
+    "0.02": 0.19,
+    "0.05": 0.3
+   }
+  }
+ },
+ "best possible test": {
+  "reference": {
+   "books": 200,
+   "found": 0.365,
+   "gap over noise (one sheet, median over choices)": 0.6583057319895077
+  },
+  "K2": {
+   "books": 200,
+   "found": 0.63,
+   "gap over noise (one sheet, median over choices)": 0.6759316691523529
+  },
+  "K4": {
+   "books": 200,
+   "found": 0.245,
+   "gap over noise (one sheet, median over choices)": 0.6481919997906613
+  },
+  "K2 half": {
+   "books": 200,
+   "found": 0.125,
+   "gap over noise (one sheet, median over choices)": 0.6780671884778963
+  },
+  "K3 half": {
+   "books": 200,
+   "found": 0.125,
+   "gap over noise (one sheet, median over choices)": 0.6593053727365215
+  },
+  "K4 half": {
+   "books": 200,
+   "found": 0.025,
+   "gap over noise (one sheet, median over choices)": 0.6748049611905427
+  },
+  "K3 small": {
+   "books": 200,
+   "found": 0.14,
+   "gap over noise (one sheet, median over choices)": 0.4992098286456442
+  },
+  "K3 more copying": {
+   "books": 200,
+   "found": 0.365,
+   "gap over noise (one sheet, median over choices)": 0.6010216502919548
+  },
+  "K3 all sheet": {
+   "books": 200,
+   "found": 0.98,
+   "gap over noise (one sheet, median over choices)": 1.3708751746933359
+  },
+  "K3 sheet share 0.5": {
+   "books": 200,
+   "found": 0.75,
+   "gap over noise (one sheet, median over choices)": 0.7818157948777378
+  },
+  "K3 sheet share 0.6": {
+   "books": 200,
+   "found": 0.82,
+   "gap over noise (one sheet, median over choices)": 0.9027595731826334
+  },
+  "K3 sheet share 0.7": {
+   "books": 200,
+   "found": 0.945,
+   "gap over noise (one sheet, median over choices)": 1.023611620409679
+  },
+  "K3 sheet share 0.8": {
+   "books": 200,
+   "found": 0.95,
+   "gap over noise (one sheet, median over choices)": 1.1663962870740727
+  },
+  "by page, K3": {
+   "books": 200,
+   "found": 0.725,
+   "gap over noise (one sheet, median over choices)": 0.8072573936098304
+  },
+  "by page, K3 half": {
+   "books": 200,
+   "found": 0.15,
+   "gap over noise (one sheet, median over choices)": 0.8009937657709523
+  },
+  "by page, K2": {
+   "books": 200,
+   "found": 0.78,
+   "gap over noise (one sheet, median over choices)": 0.8020625015223801
+  },
+  "by page, K2 half": {
+   "books": 200,
+   "found": 0.04,
+   "gap over noise (one sheet, median over choices)": 0.7977769027099452
+  },
+  "by page, K4": {
+   "books": 200,
+   "found": 0.6,
+   "gap over noise (one sheet, median over choices)": 0.8407706945600882
+  },
+  "by page, K4 half": {
+   "books": 200,
+   "found": 0.18,
+   "gap over noise (one sheet, median over choices)": 0.8080717034873163
+  },
+  "by page, K3 small": {
+   "books": 200,
+   "found": 0.25,
+   "gap over noise (one sheet, median over choices)": 0.5289826534805399
+  },
+  "by page, K3 share 0.3": {
+   "books": 200,
+   "found": 0.555,
+   "gap over noise (one sheet, median over choices)": 0.7012092036249552
+  },
+  "leaf unit, by page, K3": {
+   "books": 200,
+   "found": 0.625,
+   "gap over noise (one sheet, median over choices)": 0.7333240816799576
+  },
+  "leaf unit, by page, K2": {
+   "books": 200,
+   "found": 0.8,
+   "gap over noise (one sheet, median over choices)": 0.7274100425390921
+  },
+  "leaf unit, by page, K4": {
+   "books": 200,
+   "found": 0.435,
+   "gap over noise (one sheet, median over choices)": 0.7311920671908039
+  }
+ },
+ "marks": {
+  "worst false lead share": 0.215,
+  "false leads at most 5% everywhere": false,
+  "power at the reference": 0.23,
+  "power at least 60%": false
+ },
+ "verdict": "cannot tell"
+}

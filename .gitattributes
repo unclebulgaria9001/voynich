@@ -143,3 +143,11 @@ src/flair_core.py -text
 src/flair_proof.py -text
 src/flair_real.py -text
 results/flair_proof.json -text
+src/mild_core.py -text
+src/mild_plant.py -text
+src/mild_proof.py -text
+src/mild_limit.py -text
+src/mild_marks.py -text
+src/mild_summary.py -text
+results/mild_marks.json -text
+results/mild_planted.json -text
