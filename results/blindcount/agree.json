@@ -1,0 +1,569 @@
+{
+ "plant_pages": {
+  "pages_counter_one": 93,
+  "pages_counter_two": 93,
+  "pages_both": 93,
+  "pages_only_one_side": [],
+  "table": [
+   {
+    "count": "plants",
+    "pages": 93,
+    "exact": 89,
+    "within_one": 90,
+    "exact_share": 0.957,
+    "within_one_share": 0.968
+   },
+   {
+    "count": "leaves",
+    "pages": 93,
+    "exact": 44,
+    "within_one": 61,
+    "exact_share": 0.473,
+    "within_one_share": 0.656
+   },
+   {
+    "count": "leaflets_typical",
+    "pages": 93,
+    "exact": 86,
+    "within_one": 87,
+    "exact_share": 0.925,
+    "within_one_share": 0.935
+   },
+   {
+    "count": "lobes_typical",
+    "pages": 93,
+    "exact": 80,
+    "within_one": 82,
+    "exact_share": 0.86,
+    "within_one_share": 0.882
+   },
+   {
+    "count": "flowers",
+    "pages": 93,
+    "exact": 73,
+    "within_one": 83,
+    "exact_share": 0.785,
+    "within_one_share": 0.892
+   },
+   {
+    "count": "petals_typical",
+    "pages": 93,
+    "exact": 67,
+    "within_one": 74,
+    "exact_share": 0.72,
+    "within_one_share": 0.796
+   },
+   {
+    "count": "fruits",
+    "pages": 93,
+    "exact": 88,
+    "within_one": 89,
+    "exact_share": 0.946,
+    "within_one_share": 0.957
+   },
+   {
+    "count": "stems",
+    "pages": 93,
+    "exact": 80,
+    "within_one": 86,
+    "exact_share": 0.86,
+    "within_one_share": 0.925
+   },
+   {
+    "count": "branch_points",
+    "pages": 93,
+    "exact": 43,
+    "within_one": 68,
+    "exact_share": 0.462,
+    "within_one_share": 0.731
+   },
+   {
+    "count": "root_parts",
+    "pages": 93,
+    "exact": 44,
+    "within_one": 63,
+    "exact_share": 0.473,
+    "within_one_share": 0.677
+   },
+   {
+    "count": "root_tips",
+    "pages": 93,
+    "exact": 39,
+    "within_one": 64,
+    "exact_share": 0.419,
+    "within_one_share": 0.688
+   },
+   {
+    "count": "colours",
+    "pages": 93,
+    "exact": 82,
+    "within_one": 93,
+    "exact_share": 0.882,
+    "within_one_share": 1.0
+   },
+   {
+    "count": "text_blocks",
+    "pages": 93,
+    "exact": 73,
+    "within_one": 88,
+    "exact_share": 0.785,
+    "within_one_share": 0.946
+   },
+   {
+    "count": "text_lines",
+    "pages": 93,
+    "exact": 64,
+    "within_one": 80,
+    "exact_share": 0.688,
+    "within_one_share": 0.86
+   },
+   {
+    "count": "other_things",
+    "pages": 93,
+    "exact": 91,
+    "within_one": 93,
+    "exact_share": 0.978,
+    "within_one_share": 1.0
+   }
+  ]
+ },
+ "recipe_counter_three_totals": {
+  "page_parts": 10,
+  "rows": 31,
+  "drawings": 138,
+  "short_writings": 124,
+  "drawings_with_clear_own_writing": 62,
+  "rows_one_to_one": 2,
+  "jars": 27
+ },
+ "recipe_counter_three_pages": [
+  {
+   "page": "88r",
+   "drawings_by_row": [
+    5,
+    5,
+    2,
+    1
+   ],
+   "writings_by_row": [
+    7,
+    6,
+    3,
+    0
+   ],
+   "clear": 5,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "88v (left page of the photo 88v_and_89r)",
+   "drawings_by_row": [
+    4,
+    3,
+    3
+   ],
+   "writings_by_row": [
+    5,
+    4,
+    4
+   ],
+   "clear": 5,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "89r, first panel (middle page of the photo 88v_and_89r)",
+   "drawings_by_row": [
+    4,
+    2,
+    3
+   ],
+   "writings_by_row": [
+    5,
+    4,
+    4
+   ],
+   "clear": 4,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "89r, fold-out panel (right part of the photo 88v_and_89r)",
+   "drawings_by_row": [
+    4,
+    2,
+    6,
+    3
+   ],
+   "writings_by_row": [
+    5,
+    3,
+    6,
+    5
+   ],
+   "clear": 9,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "89v, part 1 (photo 89v_part)",
+   "drawings_by_row": [
+    5,
+    3,
+    6
+   ],
+   "writings_by_row": [
+    6,
+    4,
+    6
+   ],
+   "clear": 8,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "89v, part 2 (left page of the photo 89v_part_and_90r; the plant pages of 90r ignored)",
+   "drawings_by_row": [
+    3,
+    3
+   ],
+   "writings_by_row": [
+    4,
+    4
+   ],
+   "clear": 3,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "100r",
+   "drawings_by_row": [
+    5,
+    6,
+    5
+   ],
+   "writings_by_row": [
+    6,
+    6,
+    6
+   ],
+   "clear": 12,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "100v (left page of the photo 100v_and_101r)",
+   "drawings_by_row": [
+    4,
+    5,
+    4
+   ],
+   "writings_by_row": [
+    4,
+    5,
+    4
+   ],
+   "clear": 12,
+   "rows_one_to_one": 2
+  },
+  {
+   "page": "101r (middle page and fold-out of the photo 100v_and_101r, counted as one page; rows run across both halves)",
+   "drawings_by_row": [
+    10,
+    10,
+    9
+   ],
+   "writings_by_row": [
+    0,
+    0,
+    0
+   ],
+   "clear": 0,
+   "rows_one_to_one": 0
+  },
+  {
+   "page": "101v (photo 101v_part)",
+   "drawings_by_row": [
+    4,
+    4,
+    5
+   ],
+   "writings_by_row": [
+    6,
+    2,
+    0
+   ],
+   "clear": 4,
+   "rows_one_to_one": 0
+  }
+ ],
+ "recipe_counter_one_panels": [
+  {
+   "file": "160_88r.jpg",
+   "panel": "88r",
+   "drawings_by_row": [
+    5,
+    5,
+    2,
+    1
+   ],
+   "with_word_by_row": [
+    5,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panel": "88v",
+   "drawings_by_row": [
+    4,
+    3,
+    3
+   ],
+   "with_word_by_row": [
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panel": "89r (first part)",
+   "drawings_by_row": [
+    4,
+    3,
+    3
+   ],
+   "with_word_by_row": [
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panel": "89r (second part, fold-out)",
+   "drawings_by_row": [
+    4,
+    2,
+    7,
+    3
+   ],
+   "with_word_by_row": [
+    4,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "file": "162_89v_part.jpg",
+   "panel": "89v (part)",
+   "drawings_by_row": [
+    5,
+    3,
+    5
+   ],
+   "with_word_by_row": [
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "file": "163_89v_part_and_90r.jpg",
+   "panel": "89v (another part)",
+   "drawings_by_row": [
+    3,
+    3
+   ],
+   "with_word_by_row": [
+    3,
+    3
+   ]
+  },
+  {
+   "file": "176_100r.jpg",
+   "panel": "100r",
+   "drawings_by_row": [
+    5,
+    6,
+    5
+   ],
+   "with_word_by_row": [
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "file": "177_100v_and_101r.jpg",
+   "panel": "100v",
+   "drawings_by_row": [
+    5,
+    4,
+    4
+   ],
+   "with_word_by_row": [
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "file": "177_100v_and_101r.jpg",
+   "panel": "101r (fold-out)",
+   "drawings_by_row": [
+    10,
+    10,
+    9
+   ],
+   "with_word_by_row": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "file": "178_101v_part.jpg",
+   "panel": "101v (part)",
+   "drawings_by_row": [
+    4,
+    4,
+    5
+   ],
+   "with_word_by_row": [
+    4,
+    2,
+    0
+   ]
+  }
+ ],
+ "recipe_counter_two_panels": [
+  {
+   "file": "160_88r.jpg",
+   "panel": "88r",
+   "drawings_by_row": [
+    6,
+    4,
+    2,
+    1
+   ],
+   "with_word_by_row": [
+    6,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panel": "88v",
+   "drawings_by_row": [
+    3,
+    3,
+    3
+   ],
+   "with_word_by_row": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panel": "89r (left part)",
+   "drawings_by_row": [
+    4,
+    2,
+    3
+   ],
+   "with_word_by_row": [
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panel": "89r (fold-out part)",
+   "drawings_by_row": [
+    4,
+    2,
+    6,
+    4
+   ],
+   "with_word_by_row": [
+    4,
+    1,
+    6,
+    4
+   ]
+  },
+  {
+   "file": "162_89v_part.jpg",
+   "panel": "89v",
+   "drawings_by_row": [
+    5,
+    3,
+    5
+   ],
+   "with_word_by_row": [
+    5,
+    3,
+    3
+   ]
+  },
+  {
+   "file": "176_100r.jpg",
+   "panel": "100r",
+   "drawings_by_row": [
+    5,
+    6,
+    5
+   ],
+   "with_word_by_row": [
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "file": "177_100v_and_101r.jpg",
+   "panel": "100v",
+   "drawings_by_row": [
+    5,
+    4,
+    4
+   ],
+   "with_word_by_row": [
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "file": "177_100v_and_101r.jpg",
+   "panel": "101r",
+   "drawings_by_row": [
+    10,
+    10,
+    10
+   ],
+   "with_word_by_row": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "file": "178_101v_part.jpg",
+   "panel": "101v",
+   "drawings_by_row": [
+    4,
+    4,
+    5
+   ],
+   "with_word_by_row": [
+    4,
+    4,
+    0
+   ]
+  }
+ ]
+}

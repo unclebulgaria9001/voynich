@@ -1,0 +1,2345 @@
+[
+ {
+  "page": "88r",
+  "note": "Three jars down the left edge, one per row. Bottom plant along the foot of the page has no jar and no writing; recorded as row 4.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 5,
+    "short_writings": 7,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale root with green leafy top",
+      "nearest_writing": 1,
+      "where": "left, at top of stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "dark brown root",
+      "nearest_writing": 2,
+      "where": "left, upper",
+      "clarity": "shared"
+     },
+     {
+      "d": 3,
+      "what": "forked root with green leafy top",
+      "nearest_writing": 3,
+      "where": "left, upper",
+      "clarity": "shared"
+     },
+     {
+      "d": 4,
+      "what": "oval brown tuber",
+      "nearest_writing": 4,
+      "where": "left, upper",
+      "clarity": "shared"
+     },
+     {
+      "d": 5,
+      "what": "pale tangled roots with one long green leaf on a curved stalk",
+      "nearest_writing": 6,
+      "where": "on it (on the crown)",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2 (about as near drawing 1)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3 (about as near drawing 2)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4 (about as near drawing 3)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 5 (about as near drawing 4)"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 5"
+     },
+     {
+      "w": 7,
+      "nearest": "drawing 5 (under its leaf)"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (7 vs 5); writings 2 to 5 sit in the gaps between drawings, so shared",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      5
+     ]
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "rough",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 sits just right of the jar top, but is nearer drawing 1"
+      }
+     ]
+    },
+    "drawings": 5,
+    "short_writings": 6,
+    "drawings_note": "Counted as 5 whole plants. A green sprig above drawing 1 and a heart-shaped leaf beside drawing 4 seem joined to them by stalks; the leafy branch at the right seems to grow from drawing 5's top. Counted as separate pieces it would be 8.",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "large tangled root, with green sprig at top",
+      "nearest_writing": 1,
+      "where": "left, at top",
+      "clarity": "shared (also near jar top)"
+     },
+     {
+      "d": 2,
+      "what": "dark brown root",
+      "nearest_writing": 3,
+      "where": "above-left",
+      "clarity": "shared (also near the sprig of drawing 1)"
+     },
+     {
+      "d": 3,
+      "what": "green spiky club on a short stalk",
+      "nearest_writing": 4,
+      "where": "right, at top",
+      "clarity": "shared (also near drawing 4's stalk)"
+     },
+     {
+      "d": 4,
+      "what": "root with flat cut top, two stalks, heart-shaped leaf",
+      "nearest_writing": 5,
+      "where": "below its leaf",
+      "clarity": "shared (also above drawing 5)"
+     },
+     {
+      "d": 5,
+      "what": "long scaly dotted root with finger-like leaves and leafy branch",
+      "nearest_writing": 6,
+      "where": "above-right, at end of branch",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 (jar top close too)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 (under its sprig)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4 (its leaf)"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 5"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (6 vs 5); drawing 1 has two writings; several shared",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      5
+     ]
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1, just right of the jar top"
+      }
+     ]
+    },
+    "drawings": 2,
+    "short_writings": 3,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "root with cut top, three green spiky leaves, red-brown rootlets",
+      "nearest_writing": 2,
+      "where": "below its left leaf",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "plant with four round spiky green leaves and very large pale wavy roots",
+      "nearest_writing": 3,
+      "where": "right of the top leaf",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings, but only because the jar has its own writing; drawings 1 and 2 each have one clear writing",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      6
+     ]
+    }
+   },
+   {
+    "row": 4,
+    "confidence": "sure",
+    "jar": {
+     "count": 0,
+     "jars": []
+    },
+    "drawings": 1,
+    "short_writings": 0,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "plant lying along the foot of the page: long green leaves, pale cut top, pinkish root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     }
+    ],
+    "writing_detail": [],
+    "one_to_one": "no",
+    "one_to_one_reason": "drawing with no writing at all",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   }
+  ]
+ },
+ {
+  "page": "88v (left page of the photo 88v_and_89r)",
+  "note": "Three jars down the left edge, one per row.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 4,
+    "short_writings": 5,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale forked root, stem branching to a green leafy clump",
+      "nearest_writing": 1,
+      "where": "left, at stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "pale root with curved stem and green leafy top",
+      "nearest_writing": 3,
+      "where": "right of stem",
+      "clarity": "shared (also above drawing 3)"
+     },
+     {
+      "d": 3,
+      "what": "red root with bulb top, fibres and a star-shaped green leaf on a stalk",
+      "nearest_writing": 4,
+      "where": "right, under the star leaf",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "long orange-red root lying sideways, star leaf hanging from bent stem",
+      "nearest_writing": 5,
+      "where": "above-left of its stem",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 (jar top also near)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 (under its leaf clump; drawing 2 stem about as near)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2 (drawing 3 about as near)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3 (two words)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (5 vs 4); writing 2 sits between drawings 1 and 2",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      5
+     ]
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is right of the jar top but nearer drawing 1"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 4,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale root with lumpy cut top, stalks, one green leaf on a stalk",
+      "nearest_writing": 1,
+      "where": "left, at top",
+      "clarity": "shared (also near jar)"
+     },
+     {
+      "d": 2,
+      "what": "red root with fibre top and spiky green star",
+      "nearest_writing": 2,
+      "where": "left, at head",
+      "clarity": "shared (also beside drawing 1's leaf)"
+     },
+     {
+      "d": 3,
+      "what": "large pale root with knotted crown, big green leaf left and green leaf right",
+      "nearest_writing": 4,
+      "where": "above-right",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1's leaf / drawing 2 (equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2 (drawing 3's leaf about as near)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (4 vs 3); writings 2 and 3 sit in gaps, shared",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      6
+     ]
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1, below the jar foot"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 4,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale bulb root with long tail and two green leaves",
+      "nearest_writing": 2,
+      "where": "above-right, over its right leaf",
+      "clarity": "shared (also above drawing 2's left leaf)"
+     },
+     {
+      "d": 2,
+      "what": "beaded pinkish root with green leaves",
+      "nearest_writing": 3,
+      "where": "right, beyond its leaves",
+      "clarity": "shared (also left of drawing 3's top)"
+     },
+     {
+      "d": 3,
+      "what": "large root with spreading base and tall green leaf",
+      "nearest_writing": 4,
+      "where": "right of crown",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2 / drawing 3 (about equal)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "writings 2 and 3 sit between drawings (shared); jar has its own writing",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      6
+     ],
+     "note": "This block sits above the row's drawings, directly under row 2's block; it could belong to row 2, which would give row 2 two blocks (6 and 6)."
+    }
+   }
+  ]
+ },
+ {
+  "page": "89r, first panel (middle page of the photo 88v_and_89r)",
+  "note": "Three jars down the left edge, one per row.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is just right of the jar top but nearer drawing 1's stem"
+      }
+     ]
+    },
+    "drawings": 4,
+    "short_writings": 5,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "orange-pink root with long tail and green leafy top",
+      "nearest_writing": 1,
+      "where": "left, at stem",
+      "clarity": "shared (also near jar); writing 2 sits right of the same stem"
+     },
+     {
+      "d": 2,
+      "what": "small pale plant with forked root and green feathery leaves",
+      "nearest_writing": 2,
+      "where": "above-left",
+      "clarity": "shared (writing 2 is nearer drawing 1's stem)"
+     },
+     {
+      "d": 3,
+      "what": "hairy pinkish root with branching stem and round green leaf",
+      "nearest_writing": 3,
+      "where": "above-left",
+      "clarity": "shared (also near drawing 2)"
+     },
+     {
+      "d": 4,
+      "what": "long greenish root lying sideways with bird-like head and stalk to a leaf",
+      "nearest_writing": 5,
+      "where": "below the stalk",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 (jar near too)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 (drawing 2 about as near)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3 / drawing 2 (equal)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3's stem / drawing 4's head (equal)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (5 vs 4); writings 2 to 4 sit between drawings",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      5
+     ]
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is right of the jar's middle, but next to drawing 1's stem"
+      }
+     ]
+    },
+    "drawings": 2,
+    "short_writings": 4,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "striped bulb root with stems, one green leaf, roots sweeping right",
+      "nearest_writing": 2,
+      "where": "on it (between its stems)",
+      "clarity": "clear; writing 1 also on its left"
+     },
+     {
+      "d": 2,
+      "what": "long twisted pale root lying sideways, top stalk to a leaf at the upper right corner, roots trailing down the right edge",
+      "nearest_writing": 4,
+      "where": "above",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 (jar about as near)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 1's roots / drawing 2 (about equal)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 2 (two words)"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (4 vs 2)",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ]
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1, right of the jar stem"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 4,
+    "drawings_note": "A jagged green leaf by drawing 1, a green club leaf whose stalk runs to drawing 2's top, and a cluster of round green berries on a stem from drawing 3's top are counted as parts of those plants. Counted separately it would be 6.",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pinkish root with jagged green leaf",
+      "nearest_writing": 2,
+      "where": "right, under its leaf",
+      "clarity": "shared (also near drawing 2's roots)"
+     },
+     {
+      "d": 2,
+      "what": "big pinkish root with small faces among the roots, green club leaf",
+      "nearest_writing": 3,
+      "where": "below its club leaf",
+      "clarity": "shared (also near drawing 3's roots)"
+     },
+     {
+      "d": 3,
+      "what": "large pale branching root with berry cluster",
+      "nearest_writing": 4,
+      "where": "right of crown",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2's leaf (drawing 3's roots close)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "writings 2 and 3 shared between drawings; jar has its own writing",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      5
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "page": "89r, fold-out panel (right part of the photo 88v_and_89r)",
+  "note": "Two halves joined at a fold; four jars down the left edge only, one per row; rows run across both halves. The top-right plant's long root runs down the right edge past rows 2 and 3.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 4,
+    "short_writings": 5,
+    "drawings_note": "Round spiky leaves on a stalk from drawing 2's top and a pointed green leaf on a stalk from drawing 4 are counted as parts of those plants (6 pieces if counted apart).",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pinkish root with green lobed leaves",
+      "nearest_writing": 1,
+      "where": "left, under its leaves",
+      "clarity": "clear (jar a little further off)"
+     },
+     {
+      "d": 2,
+      "what": "hairy pinkish root with stalk to two round spiky green leaves",
+      "nearest_writing": 3,
+      "where": "right",
+      "clarity": "clear; writing 2 also on its left"
+     },
+     {
+      "d": 3,
+      "what": "pale round bulb with long roots and a big green leafy crown",
+      "nearest_writing": 4,
+      "where": "below the crown, right",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "plant on right half: knobbly root top, two pointed green leaves, long stalk-root down the right edge",
+      "nearest_writing": 5,
+      "where": "right of the root top",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3 (two words)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (5 vs 4); writing 2 shared between drawings 1 and 2",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ],
+     "note": "3 lines at the left, 4 at the right where the lines slope; I'm not sure whether it is 3 or 4"
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1, just right of the jar's top knob (drawing 1's leaf a little further)"
+      }
+     ]
+    },
+    "drawings": 2,
+    "short_writings": 3,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "big pale cage-like root lying sideways, hairy crown, large green leaf clump on a stalk",
+      "nearest_writing": 2,
+      "where": "above",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "right half: pale fuzzy root with two double green leaves on stalks",
+      "nearest_writing": 3,
+      "where": "above the head",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar (drawing 1's leaf clump close too)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 (two words, alone under row 1's block)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "each drawing has its own clear writing; the only extra writing is the jar's",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ]
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is right of the jar's middle, but about as near drawing 1"
+      }
+     ]
+    },
+    "drawings": 6,
+    "short_writings": 6,
+    "drawings_note": "A spiky green star on a stalk of drawing 4, a green caterpillar-like leaf on a stalk of drawing 5 and a spiky green pod on a stalk of drawing 6 are counted as parts of those plants (9 pieces if counted apart).",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale crossed root with curved green leaves",
+      "nearest_writing": 1,
+      "where": "left",
+      "clarity": "shared (also near jar)"
+     },
+     {
+      "d": 2,
+      "what": "red root with three green curved leaves",
+      "nearest_writing": 2,
+      "where": "left",
+      "clarity": "shared (also right of drawing 1)"
+     },
+     {
+      "d": 3,
+      "what": "pale bulb root with one round green leaf",
+      "nearest_writing": 3,
+      "where": "left, below its leaf",
+      "clarity": "shared (also right of drawing 2)"
+     },
+     {
+      "d": 4,
+      "what": "red many-legged root with stalks and a spiky green star",
+      "nearest_writing": 4,
+      "where": "below its star",
+      "clarity": "clear"
+     },
+     {
+      "d": 5,
+      "what": "pale root with hand-like rootlets, green caterpillar leaf on a stalk",
+      "nearest_writing": 5,
+      "where": "left",
+      "clarity": "shared (also right of drawing 4)"
+     },
+     {
+      "d": 6,
+      "what": "right half: red bulb root with long red roots, branching stalk and spiky green pod",
+      "nearest_writing": 6,
+      "where": "left, beside its pod",
+      "clarity": "shared (also right of drawing 5)"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 / jar"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2 / drawing 3"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4 (its star)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4 / drawing 5"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 5 / drawing 6's pod"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "counts match (6 and 6) and each writing sits just left of one drawing, but by distance five of the six are about equally near two things (shared)",
+    "text_block": {
+     "count": 2,
+     "lines": [
+      7,
+      6
+     ],
+     "note": "left half 7 lines, right half 6 lines; lines do not line up across the fold"
+    }
+   },
+   {
+    "row": 4,
+    "confidence": "rough",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1 (two words, one above the other), right of the jar; drawing 1's leaf about as near"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 5,
+    "drawings_note": "A green caterpillar leaf whose long stalk runs right to the faint plant is counted as part of drawing 2. The faint plant is very pale and hard to see.",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "round green leaf sitting on a brown-orange curved root",
+      "nearest_writing": 1,
+      "where": "left",
+      "clarity": "shared (writing 1 is the jar's too)"
+     },
+     {
+      "d": 2,
+      "what": "faint pale plant with small brown root, green leafy patch and caterpillar leaf on long stalk",
+      "nearest_writing": 3,
+      "where": "below its leafy patch",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "right half: large pale root with many roots, stalk to a big round spiky green leaf",
+      "nearest_writing": 5,
+      "where": "below the leaf, left of the root",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar / drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2's caterpillar leaf / drawing 1's root (about equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3's leaf (drawing 2's faint lines close)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (5 vs 3); drawing 1 has no clear writing of its own",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   }
+  ]
+ },
+ {
+  "page": "89v, part 1 (photo 89v_part)",
+  "note": "Two halves joined at a fold; three jars down the left edge, one per row. The bottom row is faint and hard to read; some faint lines between drawings may be ink showing through from the other side and were not counted.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is right of the jar's blue band, about as near drawing 1"
+      }
+     ]
+    },
+    "drawings": 5,
+    "short_writings": 6,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale root with spreading brown rootlets and a grey-green leaf on a stem",
+      "nearest_writing": 2,
+      "where": "below",
+      "clarity": "shared (also near drawing 2's lower curves); writing 1 on its left is shared with the jar"
+     },
+     {
+      "d": 2,
+      "what": "pale outlined root with curving stems under a large green wash",
+      "nearest_writing": 3,
+      "where": "below-right",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "three red joined tubers on green stems",
+      "nearest_writing": 4,
+      "where": "below",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "pale root with many thin roots under green blobs",
+      "nearest_writing": 5,
+      "where": "below",
+      "clarity": "clear"
+     },
+     {
+      "d": 5,
+      "what": "brown-crowned root with long roots and two green lobed leaves",
+      "nearest_writing": 6,
+      "where": "left, below",
+      "clarity": "shared (also near drawing 4)"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar / drawing 1 (equal)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (about equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 5 / drawing 4 (about equal); sits under an empty gap"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (6 vs 5); writings 1, 2 and 6 shared",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ]
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is right of the jar top, about as near drawing 1's stem"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 4,
+    "drawings_note": "The right-hand plant has two green leaf clumps, one on a long stalk; counted as one plant (4 pieces if the far clump is counted apart).",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "red looped root with pale stems and a green pear-shaped leaf",
+      "nearest_writing": 2,
+      "where": "below the leaf",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "pink looped root with pale stalks and a pale leaf outline",
+      "nearest_writing": 3,
+      "where": "right of its stalks",
+      "clarity": "shared (also near drawing 3's left clump)"
+     },
+     {
+      "d": 3,
+      "what": "red animal-like root with two lobed green clumps, one on a long stalk",
+      "nearest_writing": 4,
+      "where": "left of its head, under the stalk",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar / drawing 1 (equal)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 (two words)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (4 vs 3); drawing 1 has two writings near it (writing 1 shared with the jar)",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ]
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "rough",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1, right of the jar foot"
+      }
+     ]
+    },
+    "drawings": 6,
+    "short_writings": 6,
+    "drawings_note": "Below the jar is a pale wide shape with a zigzag edge; I took it as the jar's base, not a drawing. The big green leaf (drawing 3) has no stem I can see; it may belong to the faint roots under it.",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "faint spiky grey-green ball with fibres",
+      "nearest_writing": 2,
+      "where": "below",
+      "clarity": "shared (also beside drawing 2)"
+     },
+     {
+      "d": 2,
+      "what": "faint branched sprig with long pale roots",
+      "nearest_writing": 2,
+      "where": "left, low",
+      "clarity": "shared"
+     },
+     {
+      "d": 3,
+      "what": "large lobed green leaf, no visible stem",
+      "nearest_writing": 3,
+      "where": "below",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "red root with a spiky green leaf on a stalk",
+      "nearest_writing": 4,
+      "where": "below its leaf",
+      "clarity": "clear"
+     },
+     {
+      "d": 5,
+      "what": "pale roots with three round green leaves on stalks",
+      "nearest_writing": 6,
+      "where": "on it, among its roots",
+      "clarity": "clear"
+     },
+     {
+      "d": 6,
+      "what": "large pale root with fibrous top, greenish stems left, two green hand-like leaves right",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4 (very faint)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4 / drawing 5 (faint, just under writing 4)"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 5"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "counts match (6 and 6) only by chance: the jar has one, drawing 4 has two, drawings 1 and 2 share one, drawing 6 has none",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ],
+     "note": "sits above the drawings beside the jar, after a gap under row 2's block; could be counted with row 2 instead"
+    }
+   }
+  ]
+ },
+ {
+  "page": "89v, part 2 (left page of the photo 89v_part_and_90r; the plant pages of 90r ignored)",
+  "note": "Only two jars: a short one top left and a tall one running from the middle to the bottom row. Two 8-line blocks fill the middle of the page with no drawings beside them.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": "maybe: writing 1 is right of the jar's lid, but closer to drawing 1's stem"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 4,
+    "drawings_note": "A green oak-like leaf on a curved stalk from drawing 1 and a big green leaf on a stalk from drawing 2 are counted with those plants; two green claw-like leaves are counted with drawing 3 (6 pieces if counted apart).",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "yellow-brown root with forked stem and oak-like green leaf",
+      "nearest_writing": 1,
+      "where": "above-left",
+      "clarity": "shared (also near jar)"
+     },
+     {
+      "d": 2,
+      "what": "orange root with fibrous roots and long wavy green leaf",
+      "nearest_writing": 3,
+      "where": "right of stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "lumpy brown root with stem and two green claw-like leaves",
+      "nearest_writing": 4,
+      "where": "right",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 (jar near too)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (about equal)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (4 vs 3); writing 2 shared between drawings 1 and 2",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      8
+     ]
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": true,
+       "which": "writing 1, below the jar foot"
+      }
+     ]
+    },
+    "drawings": 3,
+    "short_writings": 4,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "pale root with two green oval leaves on stalks",
+      "nearest_writing": 2,
+      "where": "right of stem",
+      "clarity": "shared (also near drawing 2)"
+     },
+     {
+      "d": 2,
+      "what": "tan root with curled rootlets and stalk to one green leaf",
+      "nearest_writing": 3,
+      "where": "right, under its leaf",
+      "clarity": "shared (also near drawing 3's leaf)"
+     },
+     {
+      "d": 3,
+      "what": "large brown root with many long roots and two round green leaves on stalks",
+      "nearest_writing": 4,
+      "where": "right of stem, under its right leaf",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "jar"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 1 / drawing 2 (two words)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2 / drawing 3's leaf (two words)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "each writing sits just right of one drawing, but by distance writings 2 and 3 are shared; jar has its own writing",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      8
+     ],
+     "note": "this block is above the drawings beside the tall jar, directly under row 1's 8-line block; it could be counted with row 1 instead"
+    }
+   }
+  ]
+ },
+ {
+  "page": "100r",
+  "note": "Two jars. The top jar has two tiers of plants beside and under it before the first block; the second tier has no jar of its own and is recorded as row 2. Writings here sit mostly above or right of each plant.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 5,
+    "short_writings": 6,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "lobed green plant with roots",
+      "nearest_writing": 1,
+      "where": "above",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "plant with brown spiral stem and arrow-shaped leaves",
+      "nearest_writing": 2,
+      "where": "above",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "tall plant with paired toothed leaves",
+      "nearest_writing": 3,
+      "where": "above (on the top, in a small box)",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "small plant with one lobed leaf cluster",
+      "nearest_writing": 4,
+      "where": "above",
+      "clarity": "clear"
+     },
+     {
+      "d": 5,
+      "what": "plant with three swollen leaves with blue tips",
+      "nearest_writing": 5,
+      "where": "above-left",
+      "clarity": "clear; writing 6 also on its right"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 5 (drawing 4 a little further)"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 5"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (6 vs 5); drawing 5 has two",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 0,
+     "jars": []
+    },
+    "drawings": 6,
+    "short_writings": 6,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "three-leaf plant with spotted leaves and brown-tipped root",
+      "nearest_writing": 1,
+      "where": "above",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "arched stem lined with small leaves",
+      "nearest_writing": 2,
+      "where": "on it (inside the arch)",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "spiky leaf on a short brown root",
+      "nearest_writing": 3,
+      "where": "right, low",
+      "clarity": "shared (also near drawing 4's leaf tips)"
+     },
+     {
+      "d": 4,
+      "what": "dark green hand-shaped plant with brown root",
+      "nearest_writing": 4,
+      "where": "right",
+      "clarity": "shared (also left of drawing 5)"
+     },
+     {
+      "d": 5,
+      "what": "plant with curled leaves and brown roots",
+      "nearest_writing": 5,
+      "where": "right",
+      "clarity": "shared (also left of drawing 6)"
+     },
+     {
+      "d": 6,
+      "what": "large plant with two big green leaves",
+      "nearest_writing": 6,
+      "where": "above",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3 / drawing 4"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4 / drawing 5"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 5 / drawing 6"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 6 (sits between row 1's last plant and this one)"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "counts match (6 and 6) and each writing goes with one plant by order, but writings 3 to 5 sit in gaps (shared)",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      4
+     ]
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 5,
+    "short_writings": 6,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "plant with long wavy leaves and pale root",
+      "nearest_writing": 1,
+      "where": "right of stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "plant with a dense green crown on a long bent root",
+      "nearest_writing": 2,
+      "where": "above the crown",
+      "clarity": "clear; writing 3 also left of its stem"
+     },
+     {
+      "d": 3,
+      "what": "one big green leaf hanging from a curved stalk with roots",
+      "nearest_writing": 4,
+      "where": "right of the stalk",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "round bushy green plant on a thin stem",
+      "nearest_writing": 6,
+      "where": "right of stem",
+      "clarity": "clear; writing 5 above it is shared"
+     },
+     {
+      "d": 5,
+      "what": "large plant with toothed leaves and red-brown roots",
+      "nearest_writing": 5,
+      "where": "above-left",
+      "clarity": "shared (writing 5 is about as near drawing 4)"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 4 / drawing 5 (just under row 2's block)"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 4"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (6 vs 5); drawings 2 and 4 have two each, drawing 5 has none of its own",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      6
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "page": "100v (left page of the photo 100v_and_101r)",
+  "note": "One jar only, at the top left. Three tiers of plants and one long block at the bottom. Tiers 2 and 3 have no jar. Writings sit to the right of each plant's stem or root.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 4,
+    "short_writings": 4,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "bushy plant with spiky green leaves standing in a small cup on a horn-like stand",
+      "nearest_writing": 1,
+      "where": "below-right of the cup",
+      "clarity": "shared (also just above row 2's drawing 2)"
+     },
+     {
+      "d": 2,
+      "what": "plant with crescent leaves, pale flower top and red root",
+      "nearest_writing": 2,
+      "where": "right of root",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "leafy bush with yellow-brown root",
+      "nearest_writing": 3,
+      "where": "right of root",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "tall arching stem with long green leaves and pale root",
+      "nearest_writing": 4,
+      "where": "right of root",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 / row 2 drawing 2 (about equal)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "counts match (4 and 4) and the order fits, but writing 1 is about equally near a drawing in the row below (shared)",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 0,
+     "jars": []
+    },
+    "drawings": 5,
+    "short_writings": 5,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "plant with olive curled leaves and a knobbly bar on top",
+      "nearest_writing": 1,
+      "where": "right of stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "branching plant with many small narrow leaves",
+      "nearest_writing": 2,
+      "where": "right of stem, under leaves",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "plant with tufted leaf clusters and orange root",
+      "nearest_writing": 3,
+      "where": "right of root",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "tree-like plant with dense green crown",
+      "nearest_writing": 4,
+      "where": "right of trunk",
+      "clarity": "clear"
+     },
+     {
+      "d": 5,
+      "what": "tall thin plant with two stacked pale-olive crowns",
+      "nearest_writing": 5,
+      "where": "right of stem",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 5"
+     }
+    ],
+    "one_to_one": "yes",
+    "one_to_one_reason": "",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "sure",
+    "jar": {
+     "count": 0,
+     "jars": []
+    },
+    "drawings": 4,
+    "short_writings": 4,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "plant with one tall wavy green leaf, two blue leaves, red root",
+      "nearest_writing": 1,
+      "where": "right of stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 2,
+      "what": "bushy plant with many green leaves and orange rootlets",
+      "nearest_writing": 2,
+      "where": "right of root",
+      "clarity": "clear"
+     },
+     {
+      "d": 3,
+      "what": "feathery green spray on a pale root",
+      "nearest_writing": 3,
+      "where": "right of stem",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "dense feathery green plant on a bent pale root",
+      "nearest_writing": 4,
+      "where": "right of stem",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 3"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 4 (two words)"
+     }
+    ],
+    "one_to_one": "yes",
+    "one_to_one_reason": "",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "page": "101r (middle page and fold-out of the photo 100v_and_101r, counted as one page; rows run across both halves)",
+  "note": "No short writings anywhere on this page: every drawing has none. Three jars, all in the left half: a pale one top left, a tall blue-banded one beside the text blocks, and a small plain pale one standing among the bottom-row plants. The right half has no jars.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 10,
+    "short_writings": 0,
+    "drawings_note": "Left half 5, right half 5. A blue tube-like shape at the top of drawing 5 looks like a flower on its stem; it could be read as a small vessel.",
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "left half: olive curled leaves on red root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 2,
+      "what": "left half: tall stem with green lobed leaves and beaded pink root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 3,
+      "what": "left half: curved stem with blue-green comb-like leaves",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 4,
+      "what": "left half: green leafy bush with bent orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 5,
+      "what": "left half: blue star-shaped flowers, blue tube at top, orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 6,
+      "what": "right half: pale outlined plant with curled leaves and bud",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 7,
+      "what": "right half: green and olive banded leaves on pink root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 8,
+      "what": "right half: blue bud cluster over pale scalloped leaves",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 9,
+      "what": "right half: big round flower head with a broad green leaf",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 10,
+      "what": "right half: pale plant with buds, blue leaf, pink root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     }
+    ],
+    "writing_detail": [],
+    "one_to_one": "no",
+    "one_to_one_reason": "no short writings at all",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false,
+       "note": "tall blue-banded jar; it stands below this row's first plant, beside the two text blocks, so it could belong to row 3 instead"
+      }
+     ]
+    },
+    "drawings": 10,
+    "short_writings": 0,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "left half: tall narrow green leaves",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 2,
+      "what": "left half: pale feathery plant on long orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 3,
+      "what": "left half: large clump of green pointed leaves, pink root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 4,
+      "what": "left half: olive claw-shaped leaves with a blue flower on a stalk",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 5,
+      "what": "left half: pale toothed plant with a bud on a long stalk, orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 6,
+      "what": "right half: blue toothed branching plant on pink root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 7,
+      "what": "right half: green toothed leaf on a long orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 8,
+      "what": "right half: olive heart-shaped leaves on a winding stem",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 9,
+      "what": "right half: round green leaves on a small tree",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 10,
+      "what": "right half: pale plant with buds and lobed leaves",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     }
+    ],
+    "writing_detail": [],
+    "one_to_one": "no",
+    "one_to_one_reason": "no short writings at all",
+    "text_block": {
+     "count": 2,
+     "lines": [
+      6,
+      4
+     ],
+     "note": "both blocks run across the fold; the second has 4 lines at the left and 5 at the right, I'm not sure which is right. They sit between rows 2 and 3."
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "sure",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false,
+       "note": "small plain pale jar standing between drawings 2 and 3"
+      }
+     ]
+    },
+    "drawings": 9,
+    "short_writings": 0,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "left half: bush with small leaves and blue flowers, brown root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 2,
+      "what": "left half: flat-topped green tree on thin stem",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 3,
+      "what": "left half: stem with two green leaf pairs and a drooping blue-grey flower",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 4,
+      "what": "left half: green tree with round scalloped leaves",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 5,
+      "what": "right half: green leafy plant with brown root (on the fold)",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 6,
+      "what": "right half: arching stem with small blue leaves",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 7,
+      "what": "right half: one large green toothed leaf on orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 8,
+      "what": "right half: clover-like green leaves on orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 9,
+      "what": "right half: olive long leaves with blue flowers, orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     }
+    ],
+    "writing_detail": [],
+    "one_to_one": "no",
+    "one_to_one_reason": "no short writings at all",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   }
+  ]
+ },
+ {
+  "page": "101v (photo 101v_part)",
+  "note": "Three jars down the left edge, one per row. A strip of another leaf with jar pieces shows at the far left edge of the photo; not counted. Row 3 has no short writings; a single small curl mark right of drawing 4's root was not counted as a writing.",
+  "rows": [
+   {
+    "row": 1,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 4,
+    "short_writings": 6,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "leafy plant with lobed leaves on a horizontal knobbly root",
+      "nearest_writing": 1,
+      "where": "above-right",
+      "clarity": "shared (also beside drawing 2's flower)"
+     },
+     {
+      "d": 2,
+      "what": "palm-like plant with a small flower on top and orange root",
+      "nearest_writing": 3,
+      "where": "right of root",
+      "clarity": "clear; writing 2 also right of its top, shared"
+     },
+     {
+      "d": 3,
+      "what": "radial plant with six arrow-shaped leaves in rings and two orange roots",
+      "nearest_writing": 4,
+      "where": "right of roots",
+      "clarity": "clear"
+     },
+     {
+      "d": 4,
+      "what": "plant with lobed green leaves on a tall stem",
+      "nearest_writing": 6,
+      "where": "right, at the page edge",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 / drawing 2 (equal)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 2 / drawing 3 (faint)"
+     },
+     {
+      "w": 3,
+      "nearest": "drawing 2 (row 2's drawing 3 about as near below)"
+     },
+     {
+      "w": 4,
+      "nearest": "drawing 3 (sits just above row 2's drawing 3)"
+     },
+     {
+      "w": 5,
+      "nearest": "drawing 3 / drawing 4 (equal)"
+     },
+     {
+      "w": 6,
+      "nearest": "drawing 4 (partly hidden at the edge)"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more writings than drawings (6 vs 4); writings 1, 2 and 5 shared; writings 3 and 4 sit between this row and the next",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   },
+   {
+    "row": 2,
+    "confidence": "rough",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 4,
+    "short_writings": 2,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "one large curled green leaf with a thin root",
+      "nearest_writing": 1,
+      "where": "above-right",
+      "clarity": "shared (also near drawing 2)"
+     },
+     {
+      "d": 2,
+      "what": "plant with scalloped green leaves on a tan root",
+      "nearest_writing": 1,
+      "where": "above-left",
+      "clarity": "shared"
+     },
+     {
+      "d": 3,
+      "what": "one big round scalloped green leaf on a long orange root",
+      "nearest_writing": null,
+      "where": "row 1's writing 4 sits just above its top",
+      "clarity": "none in this row"
+     },
+     {
+      "d": 4,
+      "what": "pale outlined plant with star-shaped flowers and a lumpy root",
+      "nearest_writing": 2,
+      "where": "right, at the page edge",
+      "clarity": "clear"
+     }
+    ],
+    "writing_detail": [
+     {
+      "w": 1,
+      "nearest": "drawing 1 / drawing 2 (equal)"
+     },
+     {
+      "w": 2,
+      "nearest": "drawing 4 (partly hidden at the edge)"
+     }
+    ],
+    "one_to_one": "no",
+    "one_to_one_reason": "more drawings than writings (4 vs 2); drawing 3 has none in its row; writing 1 shared",
+    "text_block": {
+     "count": 0,
+     "lines": []
+    }
+   },
+   {
+    "row": 3,
+    "confidence": "about",
+    "jar": {
+     "count": 1,
+     "jars": [
+      {
+       "jar": 1,
+       "short_writing_beside": false
+      }
+     ]
+    },
+    "drawings": 5,
+    "short_writings": 0,
+    "drawing_detail": [
+     {
+      "d": 1,
+      "what": "feathery green plant on orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 2,
+      "what": "tall plant with paired olive leaves and green leafy top, orange root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 3,
+      "what": "plant with two blue-topped flower heads and a green fan leaf, red root",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     },
+     {
+      "d": 4,
+      "what": "branching plant with oak-like leaves and a small face drawn at the root",
+      "nearest_writing": null,
+      "where": "only a single curl mark to its right",
+      "clarity": "none"
+     },
+     {
+      "d": 5,
+      "what": "green feathery plant at the right edge",
+      "nearest_writing": null,
+      "where": null,
+      "clarity": "none"
+     }
+    ],
+    "writing_detail": [],
+    "one_to_one": "no",
+    "one_to_one_reason": "no short writings in this row",
+    "text_block": {
+     "count": 1,
+     "lines": [
+      10
+     ],
+     "note": "the 10th line is a short tail at the right; there may be a paragraph break after line 3"
+    }
+   }
+  ]
+ }
+]
