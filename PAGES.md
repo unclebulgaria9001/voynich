@@ -1,6 +1,6 @@
 # The pages: what is drawn on each one, with links to the library's images
 
-Every picture is served by Yale University Library (Beinecke Rare Book and Manuscript Library, MS 408). Nothing is copied into this repository: each link opens the picture on the library's own server, and can take 5 to 20 seconds to appear. Whole book in the library's viewer: [collections.library.yale.edu/catalog/2002046](https://collections.library.yale.edu/catalog/2002046).
+Every picture is served by Yale University Library (Beinecke Rare Book and Manuscript Library, MS 408). Each link opens the picture on the library's own server, and can take 5 to 20 seconds to appear. Seven photographs of the open recipe pages (folios 88, 89, 100 and 101) are also shown inside this page, as smaller copies kept in `docs/pages/`, because the library's server answers too slowly for GitHub to display its pictures directly. No other page photograph is copied here. Whole book in the library's viewer: [collections.library.yale.edu/catalog/2002046](https://collections.library.yale.edu/catalog/2002046).
 
 ## How to read this page
 
@@ -2900,6 +2900,10 @@ Two plants share the page. The right plant has about five tall, feathery, toothe
 
 ### 88r
 
+![Voynich manuscript, page 88r: plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/88r.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
+
 **Kind:** plant-parts-and-jars page
 
 A page of separate small drawings of roots, leaves and leafy twigs, with three tall jars down the left side. Each jar is built from stacked red, green and cream bands with frilled edges, on a footed base. At the top is a row of five roots with short stems, plus one big green leaf. The middle row has about five more roots and a long branch with about eight green leaves. The bottom row has a root cluster with a crown, four toothed green leaves, curled green leaves, a big pale root spreading to the right and long green leaves along the bottom edge. Colours are brown, tan, green and red.
@@ -2920,6 +2924,10 @@ A page of separate small drawings of roots, leaves and leafy twigs, with three t
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1037112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg)
 
 ### 88v and 89r
+
+![Voynich manuscript, page 88v and 89r: plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/88v_and_89r.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
 
 **Kind:** fold-out with several panels
 
@@ -2944,6 +2952,10 @@ A fold-out with three panels from left to right. Each panel has a column of tall
 
 ### 89v (part)
 
+![Voynich manuscript, page 89v (part): plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/89v_part.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
+
 **Kind:** plant-parts-and-jars page
 
 A page of separate small drawings of roots and leaves with three tall jars at the left. The first jar is green with a gold lid, the second is blue and cream with a pointed top, and the third is blue and cream with a round belly. The drawings include several tan root bundles with many thin strands, a red-brown ribbon-like root tied in a loop, a tangle of pale red root strands, a red-brown root shaped like a small animal with a green leaf clump above it, and several round green leaf clumps with lobed edges. Patches of blue-green wash show along the top.
@@ -2964,6 +2976,10 @@ A page of separate small drawings of roots and leaves with three tall jars at th
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006234/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg)
 
 ### 89v (part) and 90r
+
+![Voynich manuscript, page 89v (part) and 90r: plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/89v_part_and_90r.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
 
 **Kind:** fold-out with several panels
 
@@ -3202,6 +3218,10 @@ Not described yet (held back).
 
 ### 100r
 
+![Voynich manuscript, page 100r: plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/100r.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
+
 **Kind:** plant-parts-and-jars page
 
 Three rows of small separate drawings, each of one plant piece, with a red jar at the left end of two of the rows. Top row: a red jar, then five small green plants, some with thin brown roots, one with a spiral root ringed by arrow-shaped leaves, one with blue-tipped leaves. Middle row: six pieces, such as a leaf with a stalk, a ring of small oval leaves, a spiky dark-green leaf with a red root, a fan of leaves, and one big folded leaf. Lower row: a stack of red jars, then four plants with leaf and root, one a green bush on a thin stalk, one a large toothed leaf. Lower third of the page is empty. Page number at top right.
@@ -3222,6 +3242,10 @@ Three rows of small separate drawings, each of one plant piece, with a red jar a
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006248/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg)
 
 ### 100v and 101r
+
+![Voynich manuscript, page 100v and 101r: plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/100v_and_101r.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
 
 **Kind:** fold-out with several panels
 
@@ -3245,6 +3269,10 @@ Three panels left to right. Left panel (100v): a red-and-blue jar at the top lef
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006249/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg)
 
 ### 101v (part)
+
+![Voynich manuscript, page 101v (part): plant parts and jars. Photograph: Beinecke Rare Book and Manuscript Library, Yale University](docs/pages/101v_part.jpg)
+
+*Photograph: Beinecke Rare Book and Manuscript Library, Yale University (MS 408), made smaller. The full-size picture is linked below.*
 
 **Kind:** plant-parts-and-jars page
 

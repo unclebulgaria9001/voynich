@@ -325,3 +325,11 @@ Used for the "What others say" lines in [PAGES.md](PAGES.md). Each line there is
 - Jorge Stolfi's descriptive catalogue of the pages, with the contributors it credits: https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt
 - Wikipedia, "Voynich manuscript": https://en.wikipedia.org/wiki/Voynich_manuscript
 - One post on Cipher Mysteries and one thread on the Voynich Ninja forum, linked beside the two pages they are used for (57v and 66r).
+
+## Page photographs shown inside the pages list (27 December 2026 UTC)
+
+Seven photographs of the open recipe pages (folios 88 recto; 88 verso and 89 recto; two of 89 verso; 100 recto; 100 verso and 101 recto; 101 verso) are kept in `docs/pages/` as smaller copies, at most 1,200 dots on the longer side, and shown in [PAGES.md](PAGES.md).
+
+- Source: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University, https://collections.library.yale.edu/catalog/2002046
+- The library's notice on these images says their use may be subject to copyright law or other terms, and that the person using an image is responsible. The manuscript itself dates from the 1400s. If the library asks, these copies will be taken down and the links kept.
+- No photograph of a held-back leaf is included.
