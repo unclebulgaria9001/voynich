@@ -49,6 +49,7 @@ Last updated: 27 December 2026 (UTC), after the picture-count test.
 | backlog | Zodiac figures: clothing or tub against the label's shape | A drawn feature of each figure against the form of its label | Round 13 (two models) |
 | backlog | Bathing tubes against how often a word repeats | Count of tubes against repeats in the nearby text | Round 13 (two models) |
 | backlog | Ideas from one model each | Fold-out rosettes; star diagrams; root shape against where the label falls | Round 13 |
+| backlog | Made-up text from a reader's generator, as a hard test of our tools | A reader says a process with no language in it makes text that counts cannot tell apart from the manuscript's, and that all five scribes share it ([issue 1](https://github.com/unclebulgaria9001/voynich/issues/1), with their own repository linked there). Two uses, each needing a plan first: (1) put their generated text through our reading tool and our published tests, to see whether any of them can tell it from the real pages; a test that cannot is not telling us much about the real pages either; (2) check their "all scribes share one process" claim against the sheet and scribe leads from round 15. Their files are someone else's work: read and credited, not copied here | A reader, 26 December 2026 |
 
 ## Waiting on a decision, not on work
 
