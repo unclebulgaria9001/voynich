@@ -7,6 +7,11 @@ the whole previous word tells us a little about the next word's first sign, beyo
 In running prose a line break is only where the page ran out, so the link should carry across it in full. If each line was
 built on its own, the link should stop at the break.
 
+*Added 27 December 2026:* two later checks on the first half of the pages limit this test. At that size it does not separate the
+book from wrapped text ([CIPHERS2.md](CIPHERS2.md)). With a different measure, one of two Latin stretches also showed no
+link across the break ([WORDCODE.md](WORDCODE.md)). The clear result below needs all the open pages. And where this page says
+the tie "resets" at line ends, "cut to a fifth or less" is the fair wording ([TIE.md](TIE.md)).
+
 ## The method
 
 We measure the same "extra" information as the grid test (in bits, each read against its own shuffle within the page) for

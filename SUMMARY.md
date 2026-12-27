@@ -13,7 +13,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: the plant-name test, run once by the plan fixed first in [CRIB-PLAN.md](CRIB-PLAN.md), found nothing: no pass mark was met in 78 runs ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
-26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94). This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts have not been tried yet. First half only ([FAVOURITES.md](FAVOURITES.md)).
+26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that, inside a line, Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94), and nor do Currier B's herbal and text-only pages. This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts were tried later the same day, and none gave it ([NEIGHREP.md](NEIGHREP.md)). First half only ([FAVOURITES.md](FAVOURITES.md)).
 
 26 December 2026: is the text music notation? "Cannot tell" on both parts: Gregorian chant written as signs looks no more like the book than ordinary prose does, and the random-key test was blind even to real chant. The poster's own keys were not tested, because the forum posts could not be read. First half only ([MUSIC.md](MUSIC.md)).
 
@@ -48,10 +48,13 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 ## How to read the verdict
 
 - **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept
-  back for the check. It is our judgement, not proof.
+  back for the check. Those pages have been used many times since, so they are no longer fresh. It is our judgement, not
+  proof.
+- **Does not fit** is weaker: the idea was tried only as we built it, or only on the first half of the pages.
 - **No nearer** means it lands no closer than things we already had.
 - **Open** means we could not rule it out.
-- "The tie" is the way the last sign of a word leans on the first sign of the next. It is the hardest thing to copy.
+- "The tie" is the way the last sign of a word leans on the first sign of the next. Plain texts and
+  simple ciphers miss it, but a maker given a simple rule for it can copy it ([TIE.md](TIE.md)).
 
 ## What kind of text is it?
 
@@ -61,15 +64,15 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | A simple one-sign-per-letter code | The letters stay too easy to guess | Ruled out | [KNOWN.md](KNOWN.md) |
 | A many-signs-per-letter code, fixed | Built it, fitted it, scored it | No nearer: misses the tie and split words | [RESULTS.md](RESULTS.md) |
 | Copy-and-change nonsense | Our stand-in, and the authors' own sample | No single maker fits everything | [RESULTS.md](RESULTS.md) |
-| A table and a card with holes | Built it, scored it | Worse than copying | [KNOWN.md](KNOWN.md) |
+| A table and a card with holes | Built it, scored it on the ten measures | A little worse than our own copying text; others also found it worse ([KNOWN.md](KNOWN.md)) | [our scores](results/numbers_closest_summary_explore.csv) |
 | Numbers or data (16 kinds) | Counts, lists, star tables, accounts, number codes | Ruled out for plain numbers. A number code gets close only by cutting numbers in two, which cannot be read | [NUMBERS.md](NUMBERS.md), [VERBOSE.md](VERBOSE.md) |
 | Recipes or remedies | Against 286 real recipes from about 1390 | Ruled out: the book hardly repeats itself | [RECIPES.md](RECIPES.md) |
 | Shortened Latin | Built by the scribes' own rules | Ruled out: letters get harder, not easier | [IDEAS.md](IDEAS.md) |
 | Each word is one symbol (like a Chinese character) | Free, and built from parts | No nearer: no tie, word shape too stiff | [IDEAS.md](IDEAS.md) |
-| A code with many, changing spellings per letter | Built our own, 3,200 settings; then planted ciphers of the same family to check the search could find one | Dead as we built it (this family), and the search had the power to find one. Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md) |
+| A code with many, changing spellings per letter | Built our own, 800 settings for each Currier style; then planted ciphers of the same family to check the search could find one | Dead as we built it (this family), and the search had the power to find one. Whether a cipher of this kind with another design could reach the book: cannot say, about 6 in 10 against | [VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md) |
 | Line-by-line making with no message (the "line maker") | Page settings, sign-chain words, a tie that restarts each line, copying from above, marks by place | Closest so far: 6 of 7 hard measures on pages it was not fitted on (version 2; reused pages, best of several versions: that half was scored three times, and versions 1 to 3 got 4, 6 and 5 of 7); still misses near copies and is too free in word shape. Version 3 gets near copies but re-uses words too much (5 of 7); version 4 was no better on the first half (5 of 7) | [LINEMAKER.md](LINEMAKER.md) |
-| A sorted list, a glossary or an inventory, one entry a line | Line starts, repeated headwords, marker words, and list texts we built, on the first half of the pages | Mostly ruled out, first half of the pages only. A list hidden by a cipher, or with entries longer than a line, is open | [LISTS.md](LISTS.md) |
-| Ciphers with a memory or that mix letters in pairs (autokey, running key, Alberti disk, Playfair, Bifid, Trifid, nomenclator), 26 December 2026 | Built 306 cipher texts and scored them on the ten measures and three direct tests | None fits; ruled out as built, first half only | [CIPHERS2.md](CIPHERS2.md) |
+| A sorted list, a glossary or an inventory, one entry a line | Line starts, repeated headwords, marker words, and list texts we built, on the first half of the pages | Mostly does not fit, first half of the pages only. A list hidden by a cipher, or with entries longer than a line, is open | [LISTS.md](LISTS.md) |
+| Ciphers with a memory or that mix letters in pairs (autokey, running key, Alberti disk, Playfair, Bifid, Trifid, nomenclator), 26 December 2026 | Built 306 cipher texts and scored them on the ten measures and three direct tests | None fits as built, first half only | [CIPHERS2.md](CIPHERS2.md) |
 | Each Voynich word stands for one dictionary word, 26 December 2026 | 14 counts that a one-to-one word code cannot change, against five real texts; merging words into families | Mostly cannot tell; Currier B repeats words in a row more than chance, which real prose does not. First half only | [WORDCODE.md](WORDCODE.md) |
 | Text-maker version 5 copies the book more closely, 26 December 2026 | Five additions to version 2, each tried alone and stacked, 20 seeds each, scored on the ten measures of CIPHERS2.md and NUMBERS.md; first half only | No. Further from the book than versions 2 to 4 (distance 0.53 against 0.24). The never-repeat rule alone helps a little; the slide of `sh` and `t` across a line is copied for the first time, at about 80 to 85% of the book's size; split words, near copies and the repeat of the word just before are still missed | [LINEMAKER5.md](LINEMAKER5.md) |
 | The workflow works on a real cipher with a known answer (the Copiale cipher), 26 December 2026 | Blind pass, then a solving attempt with three seeds and a shuffled-sign null, both saved before the answer was opened; scored on a held-back quarter of pages | Partly. As it stood the workflow said only "cannot tell"; a check written for the test named the wrong kind. A new solving step read 91% of characters on held-back pages, but one seed in three failed, and by the workflow's own mark it counts as "partly read". Copiale shows none of the Voynich's extra order, so "not like a homophonic cipher" holds for the Voynich; nothing is learnt about verbose ciphers | [COPIALE.md](COPIALE.md) |
@@ -83,7 +86,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 | Fillers (signs with no meaning) | Took out q and others, measured what was left | q is not a filler | [IDEAS.md](IDEAS.md) |
 | A different way to split the signs (pen strokes) | Two stroke mappings | No: does not explain the tie | [IDEAS.md](IDEAS.md) |
 | Read another way (columns, backwards, mirror) | Six reading orders | No hidden order found | [IDEAS.md](IDEAS.md) |
-| A repeating key, found by a peak over all the text | Autocorrelation, index of coincidence, Kasiski | No repeating key of any length up to a page | [PERIOD.md](PERIOD.md) |
+| A repeating key, found by a peak over all the text | Autocorrelation, index of coincidence, Kasiski | No repeating key found of 2 to 120 signs, 2 to 40 words, 2 to 5 lines or 2 to 6 pages. A key that changes under a few percent of the signs, or one under a step that writes letters as a varying number of signs, could be missed | [PERIOD.md](PERIOD.md) |
 
 ## Habits we measured (true of the book, whatever it is)
 
@@ -141,13 +144,13 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
   self-similar the words already are, the "copied from the line above" signal is tiny in Currier B and absent in Currier A;
   see [NEARCOPY.md](NEARCOPY.md). The geometry test then checked *where* a word's look-alike sits, against a tougher
   slot-grammar null: look-alike words do sit aligned one line up a little more than chance (about 1.1 to 1.3 times) and the
-  excess fades with distance — at the time read as a light layer of copying from nearby lines, in both hands, on
+  excess fades with distance — at the time read as a light layer of copying from nearby lines, in both writing styles, on
   top of a very repetitive word-stock; see [GEOMETRY.md](GEOMETRY.md). (*Corrected 26 December 2026:* this used to add
   "a touch sharper in Currier A". Currier A has no extra near copies from the lines above ([CURRIER-A.md](CURRIER-A.md)),
   and a near copy does not sit directly under its source: [UNDER.md](UNDER.md) finds no sign of it sideways, and
   [UNDER2.md](UNDER2.md) settles the two tests (exploratory, first half only).) The grid test (Kober's Linear B method aimed at the
   tie) then found that most of the tie is a single-sign boundary rule, with a real but smaller word-level part that is local
-  and resets at line ends — not long-range grammar; see [GRID.md](GRID.md). And the label-reference test checked the crib
+  and mostly resets at line ends — not long-range grammar; see [GRID.md](GRID.md). And the label-reference test checked the crib
   route: the picture labels do not behave like names of their section (0.99 times chance, p 0.68), though label words turn up
   on their own page or sheet a little more than elsewhere (a weak hint: first given as 1.11 times, p 0.0005, then p 0.0285
   when re-checked, [RESHEET-RESULT.md](RESHEET-RESULT.md)), so a crib is not supported; see [LABELREF.md](LABELREF.md). In round 6 the panel audited all of this and caught a page-drift

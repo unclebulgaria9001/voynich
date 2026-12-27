@@ -35,6 +35,12 @@ Most of points 1 and 3 were already in print for the whole book; see "What other
 pairs stand as far apart as other words do. It may be right for the spaces the typist was unsure of. And the tie as a whole
 gets stronger the closer two words stand.
 
+*Correction, 27 December 2026:* three more points on this page are too strong as written. The table of confidence below still gives "about 6 in
+10" for the second group; that was before the gaps were measured. The tie is not quite the same on every kind of page:
+in the first half the bath pages were higher (0.34) and herbal lower (0.20), though the second half was level. And "would
+not stop for a plant stalk" holds only if the scribe wrote straight across the drawing, which we do not know (see the
+question for an expert near the end).
+
 ## How sure
 
 | Statement | How sure | Why |

@@ -3,6 +3,9 @@
 Exploratory. No decoding. Open pages only. Currier A and Currier B are the book's two writing styles ("languages"),
 first told apart by Prescott Currier in 1976. Almost every result on this site so far was measured on Currier B.
 
+*Correction, 27 December 2026:* read "three clear exceptions" below as three apparent ones. They come from about 140 comparisons with no
+correction for running many, and Currier A is mostly one section and one scribe, as the caveats on this page say.
+
 ## The short answer
 
 **Mostly yes, with three clear exceptions.** The line works as a unit in both styles: the tie between neighbouring

@@ -2,6 +2,10 @@
 
 26 December 2026. All paths are in this repository.
 
+*Correction, 27 December 2026:* this page calls the verbose cipher "the design that best fits the book's look". That is too strong. The
+one kind we built does not fit ([VERBOSE.md](VERBOSE.md)); other designs are open. The workflow cannot detect them, but that
+is a separate matter from our direct test of the kind we built.
+
 ## The answer
 
 **The fixed workflow did not reach the pass mark.** It got 14 of 39 right. The mark, set before the run, was at least 33 right, no meaningless text called a message, and at most one real message called meaningless.

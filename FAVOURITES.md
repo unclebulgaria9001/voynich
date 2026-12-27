@@ -28,6 +28,13 @@ Limits to keep in mind (all set out under Caveats):
   (corrected p 0.09).
 - There is no clean confirming set: the second half has been used before.
 - The 1.45 does not match the 1.32 in [WORDCODE.md](WORDCODE.md), and I'm not sure why.
+  *Found, 27 December 2026:* the two count different pairs. This page counts neighbours inside a line only. WORDCODE.md
+  also counts the last word of a line with the first word of the next, where repeats hardly ever happen.
+  An earlier count shuffled each line and not the page, and found the repeat at about chance on all open pages
+  ([RESULTS.md](RESULTS.md)). So part of the 1.45 may be the same words gathering in one line.
+- *Added 27 December 2026:* the sheet test later found the two leaves of one sheet more alike in spelling habits. This page
+  found no more shared top words on a sheet. Both can be right, because they measure different things
+  ([SHEET-RESULT.md](SHEET-RESULT.md)).
 - Tests: 123 in one family; 90 pass at the raw level and 33 after the Holm correction (a standard way of allowing for
   many tests).
 
@@ -348,6 +355,7 @@ code-book message from a meaningless text.
 - One transliteration, with uncertain spaces split.
 - The Currier B repeat ratio here (1.45) matches LINEMAKER5.md (0.0096 against 0.0067) but is higher than
   WORDCODE.md's 1.32. I'm not sure why; WORDCODE.md's chance figure was counted a different way.
+  (The reason has since been found; see the note under "The answer".)
 
 ## Files
 

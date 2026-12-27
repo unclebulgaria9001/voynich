@@ -4,7 +4,8 @@ These are ideas we have not tested. Each is marked "backlog" until it has a plan
 pages, and one run. Being here does not mean we expect it to work. The panel's middle guess that any picture-and-text
 test finds a real link is 15% (range 5% to 25%, [ROUND13.md](ROUND13.md)).
 
-Every one of these needs something counted from the pictures. Those counts must be gathered first by counters who
+Many of these need something counted from the pictures; others use the typed text only. Any picture counts must be
+gathered first by counters who
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
@@ -14,7 +15,7 @@ Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving 
 
 | Status | What would be done | Why it is first | From |
 |---|---|---|---|
-| backlog | **Blind recount of jars, rows, drawings and passages** on the open recipe pages | Six of 13 models said this would change their mind most, and every test below needs these counts | Round 13 |
+| done in part: two separate counts of all four ([FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md), section 3) and a third of drawings and writings ([BLINDCOUNT.md](BLINDCOUNT.md)). In the first two the writing was not covered | **Blind recount of jars, rows, drawings and passages** on the open recipe pages | Six of 13 models said this would change their mind most, and every test below needs these counts | Round 13 |
 | done in part ([GERARD-PROOF.md](GERARD-PROOF.md)): proven on Gerard's herbal of 1633 instead, with its captions disguised step by step; the 1400s herbal is not done | **Prove the test on a readable book first:** a European herbal of the 1400s (a Tractatus de herbis copy), with the Badianus Manuscript as a one-page check, and the same book with its pictures shuffled as a control that must give "nothing" | Our tests are proven only on fake pages we made ourselves | Round 13; [community note](community/recipe-section-jars-and-passages.md) |
 
 ## Recipe section (jars and plant parts)
@@ -109,4 +110,5 @@ settings, was run once and found nothing ([SALT-RESULT.md](SALT-RESULT.md)). It 
 2. Prove the test on fake pages, and where possible on a readable book.
 3. Run once. The verdict is "lead", "nothing" or "cannot tell".
 4. Add it to [TRIED.csv](TRIED.csv) and the count in [TESTS-LEDGER.md](TESTS-LEDGER.md), whatever it gave.
-5. Held-back leaves are never used. Recipe leaves f99 and f102 are among them.
+5. Held-back leaves are never used for anything on this list. Recipe leaves f99 and f102 are among them. The only plans
+   that may open them are [HELDBACK-PLAN.md](HELDBACK-PLAN.md) and [HELDBACK2-PLAN.md](HELDBACK2-PLAN.md).

@@ -2,6 +2,10 @@
 
 Follow-up 10, 25 December 2026. Exploratory. No decoding was tried. The held-back leaves were never loaded.
 
+*Correction, 27 December 2026:* the line below that says the finder "finds every planted key and gives its length" is too strong. By the
+table on this page, one key was flagged with the wrong length (11, not 7), and very weak keys were missed. Later,
+[VERBOSE.md](VERBOSE.md) found that one of 27 keys under a changing-length step slipped past.
+
 ## The answer
 
 **No.** We found no repeating period in the open pages: not every N signs, not every N words, not every N

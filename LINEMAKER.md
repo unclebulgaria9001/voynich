@@ -7,6 +7,10 @@ it never saw (version 2, lower down). Version 1 hit 4. Our best cipher hit 1.** 
 fitting, but it has since been used for scoring several times, so it is no longer a fresh check.) It still misses near copies and is a
 little too free in word shape, so it is not a match for the book.
 
+*Correction, 27 December 2026:* "our best cipher" on this page means the many-spellings cipher. The number code in the same write-up
+([VERBOSE.md](VERBOSE.md)) hit 4 of the 7 in Currier B, so "no cipher we built came close" is too strong. It is still
+behind version 2.
+
 ## What it is
 
 In round 8 the 13-model panel described how the text might have been made ([ROUND8.md](ROUND8.md)). This is that

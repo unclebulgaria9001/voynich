@@ -2,6 +2,10 @@
 
 **Complete.** The plan is below as it was written, and the results are at the end. Nothing here is a finding: it is a list of leads, and each one still needs a test planned in advance.
 
+*Added 27 December 2026:* the "39 drawn pieces and 39 piece labels" below is one reader's count and should not be read as firm. A third
+count with fixed rules has since been made. It found only 2 of 31 rows that pair one for one, closer to the two earlier
+counters ([BLINDCOUNT.md](BLINDCOUNT.md)).
+
 ## The idea
 
 Every earlier round asked a narrow question. This one asks a single reader to take in everything about the open pages together and say what stands out: the pictures, the descriptions, what older catalogues say, the full typed text and the word list.

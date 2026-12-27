@@ -11,9 +11,9 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
-## Everything from the latest session, on one page
+## Most of the latest session, on one page
 
-[FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md): the tests run, the plain counts, two separate counts of the recipe-page pictures, the description of every page, thirteen models' stories of what the pictures show, and the leads that came out of it.
+[FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md): the tests run, the plain counts, two separate counts of the recipe-page pictures, the description of every page, thirteen models' stories of what the pictures show, and the leads that came out of it. It does not cover the later work: the sheet re-checks, the salt and wheel searches, and rounds 16 to 19. Those are listed below.
 
 ## The word list
 
@@ -30,16 +30,21 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
 
 ## Where things stand, 27 December 2026
 
-- The clearest thing from the latest session: the text's spelling habits go with the physical sheet a page is on, and
-  with the scribe and writing style, far more than with what is drawn on the page. Three separate looks point the same
-  way: a planned test ([SHEET-RESULT.md](SHEET-RESULT.md)), six readers who looked at every open page
-  ([ROUND15.md](ROUND15.md)), and nine AI models given the text with no pictures, whose breaks fell on changes of
-  writing style, not changes of subject ([ROUND16.md](ROUND16.md)). All three are leads, not findings.
+- The clearest thing from the latest session: the text's spelling habits seem to go with the physical sheet a page is
+  on and with the writing style, and one of the four habits we measured goes partly with the scribe
+  ([RESHEET-RESULT.md](RESHEET-RESULT.md)). What is drawn on the page seems to matter less, but the sheet test could
+  not check that.
+- Three looks point that way: a planned test ([SHEET-RESULT.md](SHEET-RESULT.md)), six readers who looked at every open
+  page ([ROUND15.md](ROUND15.md)), and nine AI models given the text with no pictures, whose breaks fell on changes of
+  writing style, not changes of subject ([ROUND16.md](ROUND16.md)). They are not independent: the idea for the planned
+  test came from the six readers, who had seen the same leaves. The readers' own first sheet lead, about words with
+  `e`, was contradicted by three of them. All of these are leads, not findings.
 - A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
   back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
   comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
 - The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
-  ([SALT-RESULT.md](SALT-RESULT.md)). The labels on two sky wheels fit no list of months, zodiac signs, numbers or
+  ([SALT-RESULT.md](SALT-RESULT.md)). One of that test's two pass rules was close (p 0.011 against 0.010, and 0.0054 on a
+  recount). The "nothing" rests on the other rule, which was added after seeing made-up books. The labels on two sky wheels fit no list of months, zodiac signs, numbers or
   weekdays under a simple code, in 65,272 tries ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Milder keys, and codes where a
   letter becomes several signs, are not ruled out.
 - Our reading workflow failed two blind tests on texts whose answers were sealed. The first: 18 of 48 points on 24
@@ -86,21 +91,28 @@ Some words used below:
 - "First half only" means tested only on the half of the open pages kept for exploring, so the result is a lead, not a
   confirmed finding.
 
-Holds up so far (checked on both halves of the open pages, or against texts with known answers; two items were
-measured on all open pages with no split, and are marked):
+Holds up so far. Most items were checked on both halves of the open pages, or against texts with known answers. Items
+measured without a split are marked. The second half has been used 11 times as a check, so it is no longer fresh, and
+the halves were split by leaf, not by sheet, so for page habits they are not fully separate
+([SHEET-AUDIT.md](SHEET-AUDIT.md)):
 
 - It is not a plain language written letter for letter: its letters are far too easy to guess, against 311 languages
-  ([RESULTS.md](RESULTS.md)).
+  (all open pages, no split; the 311 were measured by others, and we have not yet run a planted check of our own)
+  ([RESULTS.md](RESULTS.md), [KNOWN.md](KNOWN.md)).
 - Neighbouring words are tied, and the tie is cut to a fifth or less at a line end ([TIE.md](TIE.md)).
 - The word-level part of the tie does not cross a line break, while wrapped prose does; all open pages, no split
-  ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)).
-- In Currier B the page spelling leans are in the ink, not a typist's habit; all open pages, no split
+  ([LINEBREAK.md](LINEBREAK.md), [UNDRESS.md](UNDRESS.md)). On half the pages the test is too weak to tell the book from
+  wrapped text ([CIPHERS2.md](CIPHERS2.md)).
+- In Currier B two of the four page spelling leans (`-ain` or `-aiin`, one e or two) are in the ink, not a typist's
+  habit; the other two were not checked; all open pages, no split
   ([STROKES.md](STROKES.md)).
-- There is no repeating key of 2 to 120 signs; every key we planted was found ([PERIOD.md](PERIOD.md)).
+- We found no repeating key of 2 to 120 signs that changes a few percent of the signs or more. Planted keys that strong
+  were flagged, with two weak spots when each letter becomes a varying number of signs: one key was given the wrong
+  length, and one in 27 slipped past ([PERIOD.md](PERIOD.md), [VERBOSE.md](VERBOSE.md)).
 - A cipher with many spellings per letter, as we built it, does not fit, and the search found ones we planted
   ([VERBOSE.md](VERBOSE.md), [POWER.md](POWER.md)).
 - It does not behave like a homophonic cipher (several signs for each common letter): Copiale shows none of its extra
-  order ([COPIALE.md](COPIALE.md)).
+  order. This rests on one real cipher ([COPIALE.md](COPIALE.md)).
 
 Counted from the photographs (round 15: six readers looked at all 161 photographs of the open pages at full size;
 counts by one reader each, not yet repeated by blind counters, so each is an observation):
@@ -168,11 +180,15 @@ Open:
   ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 - Verbose ciphers (each letter written as a group of signs) of other designs: our workflow still cannot detect them
   ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
-- Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried
-  does; no kind of text tried gives it either, first half only ([FAVOURITES.md](FAVOURITES.md), [NEIGHREP.md](NEIGHREP.md)).
+- Inside a line, Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real
+  text tried does; no kind of text tried gives it either, first half only ([FAVOURITES.md](FAVOURITES.md),
+  [NEIGHREP.md](NEIGHREP.md)). Its herbal and text-only pages do not show it (1.00 and 1.01). Counted across line ends
+  too, the figure is 1.32 ([WORDCODE.md](WORDCODE.md)). Against a shuffle of each line, not of the page, an earlier count
+  on all open pages found it at about chance, so it may be the same words gathering in one line ([RESULTS.md](RESULTS.md)).
 - Picture labels do not behave like names of their section, but turn up on their own page or sheet a little more than
   elsewhere; page and sheet cannot be told apart. It is a weak hint only ([LABELREF.md](LABELREF.md),
-  [RESHEET-RESULT.md](RESHEET-RESULT.md)).
+  [RESHEET-RESULT.md](RESHEET-RESULT.md)). That is over the whole book; on the ten open recipe pages alone it did not
+  show ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
 - The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
   advance ([ALTLINES.md](ALTLINES.md)).
 - Scribe or place in the book: these pages cannot separate them, first half only ([HANDS2.md](HANDS2.md)).
@@ -391,7 +407,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,485), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (347 rows) |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (350 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -410,7 +426,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND13.md](ROUND13.md) | Panel round 13: tests that tie the pictures to the text, without reading any word (three such tests have since been run; see the note at its top) |
 | [ROUND14.md](ROUND14.md) | Panel round 14: thirteen models tell the story the pictures show, and where they could not make it fit (leads only) |
 | [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
-| [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
+| [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says (nine answered blind, eleven with pictures), once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
 | [ROUND17.md](ROUND17.md) | Round 17, finished: a reader asked whether anyone has seen a key and whether anything can be brute-forced. The two picture-and-word questions are "cannot tell" ([PICWORD-PLAN.md](PICWORD-PLAN.md)). The two wheel searches (the twelve moon words, the star wheels) found nothing ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Says what is searched, what is not, and why |
 | [WHEEL-PLAN.md](WHEEL-PLAN.md) | The frozen plan for round 17's wheel searches: 65,272 combinations of names, starts and codes, two counted tests, proved on fake wheels |
 | [WHEEL-RESULT.md](WHEEL-RESULT.md) | The result: nothing. The labels do not fit months, signs, numbers or weekdays under a simple code |
@@ -432,6 +448,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | Document | What it is |
 |---|---|
 | [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 claims on 21 leaves, 4 kept sealed. Not run yet |
+| [CORRECTIONS.md](CORRECTIONS.md) | Where our own pages contradicted each other, and what was changed |
 | [HELDBACK-NOTE.md](HELDBACK-NOTE.md) | Written before the run: how some results will be read, and what happens after a crash |
 | [HELDBACK2-PLAN.md](HELDBACK2-PLAN.md) | Approved, not run yet: a second plan for the same 21 held-back leaves, 7 newer leads, run straight after the first plan; the owner has said yes. Published before any held-back leaf is opened |
 | [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Run once: nothing ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |

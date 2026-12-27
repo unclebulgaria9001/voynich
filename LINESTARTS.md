@@ -2,6 +2,10 @@
 
 Follow-up 9, 24 December 2026. Exploratory. No decoding was tried. The held-back leaves were never loaded.
 
+*Correction, 27 December 2026:* this page says the rest of the line "does look copied from nearby (near copies 1.1 to 1.2)". Later tests
+with a shuffle that allows for how alike the words are found much less: 1.04 times chance in Currier B and no clear extra
+in Currier A ([NEARCOPY.md](NEARCOPY.md), [CURRIER-A.md](CURRIER-A.md)).
+
 ## The answer
 
 The habit survived every fair attempt to kill it. A line starts with the same sign as the line right above

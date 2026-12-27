@@ -12,7 +12,7 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: the plant-name test, run once by the plan published first in [CRIB-PLAN.md](CRIB-PLAN.md), found nothing: no pass mark was met in 78 runs. This rules out only plain or homophonic letter-for-sign plant names as the first word, in Latin, Italian or German, with the right name on roughly 30 to 40% of pages or more ([CRIB-RESULT.md](CRIB-RESULT.md)).
 
-26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94). This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts have not been tried yet. First half only ([FAVOURITES.md](FAVOURITES.md)).
+26 December 2026: pages lean on their own favourite words no more than prose does (1.26 against 1.04 to 1.56). What is unusual is that, inside a line, Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried does (0.01 to 0.75); Currier A shows none (0.94), and nor do Currier B's herbal and text-only pages. This leans towards a process that copies nearby words but does not show one: verbose-cipher and code-book texts were tried later the same day, and none gave it ([NEIGHREP.md](NEIGHREP.md)). First half only ([FAVOURITES.md](FAVOURITES.md)).
 
 26 December 2026: is the text music notation? "Cannot tell" on both parts. Gregorian chant written as signs looks no more like the book than ordinary prose does (Currier B layout 1.66 to 1.84 against prose at 1.63; Currier A layout 2.8 to 4.9 against 2.71), and the random-key test was blind even to real chant, so its "no" is worth nothing. The forum posts behind the idea could not be read, so the poster's own keys were not tested. First half only ([MUSIC.md](MUSIC.md)).
 
@@ -55,16 +55,19 @@ that we now have a fairly sharp picture of how the text was put on the page.
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
-   one-sign-per-letter code ([RESULTS.md](RESULTS.md), [KNOWN.md](KNOWN.md)).
+   one-sign-per-letter code ([RESULTS.md](RESULTS.md), [KNOWN.md](KNOWN.md)). The strong support is from outside work;
+   our own planted check is still owed (see "Still to do").
 2. **Words are built from slots**: a front part, a middle and an ending.
 3. **Neighbouring words are tied, and the tie is cut to a fifth or less at a line end** (a full stop there is not
    shown; [TIE.md](TIE.md)). The last sign of a word limits how the next word starts. A smaller part of that tie
    depends on the whole word ([GRID.md](GRID.md)).
 4. **The line is a unit.** The word-level tie stops at the line break. In Latin, Italian and German prose wrapped the
    same way it carries straight across ([LINEBREAK.md](LINEBREAK.md)). Undoing the marks at line edges does not bring
-   it back ([UNDRESS.md](UNDRESS.md)).
-5. **A word's place changes how it is dressed.** A paragraph's first word gets a tall sign in front of an ordinary word
-   ([OPENER.md](OPENER.md)). A paragraph's first line is packed with p and f ([SWAP.md](SWAP.md)). Line-first words often
+   it back ([UNDRESS.md](UNDRESS.md)). Lines are not wholly separate, though: a line avoids the first sign of the line
+   above ([LINESTARTS.md](LINESTARTS.md)), and one smaller layer of the tie did seem to cross in Currier B (z 2.9).
+5. **A word's place changes how it is dressed.** A paragraph's first word mostly has a tall sign in front. With that
+   sign off, it turns up elsewhere in the book about as often as like words do ([OPENER.md](OPENER.md)), though only 85 of
+   387 in Currier B then match a plain word of their own page ([UNDRESS.md](UNDRESS.md)). A paragraph's first line is packed with p and f ([SWAP.md](SWAP.md)). Line-first words often
    carry an extra d, y or s. Words ending in m sit at the line end.
 6. **In Currier B a page has settings.** A page leans to `-ain` or `-aiin`, to one e or two, to k or t, to ch or sh, and
    unrelated words on the page lean the same way ([PAGETAIL.md](PAGETAIL.md)). Currier A barely does this.
@@ -75,14 +78,15 @@ that we now have a fairly sharp picture of how the text was put on the page.
    (exploratory, first half only): look-alikes line up a little (about 1.17 times chance), but just as much five lines
    apart as one, and not significantly once each word's usual part of the line is allowed for (1.06 to 1.07); planted
    straight-down copying of 2% of words is caught clearly. This settles [UNDER.md](UNDER.md) against the geometry
-   test, whose strictest yardstick used the third of the page, not the line ([UNDER2.md](UNDER2.md)). Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the line maker's fit
-   set copying from the line above to zero ([LINEMAKER.md](LINEMAKER.md)).
+   test, whose strictest yardstick used the third of the page, not the line ([UNDER2.md](UNDER2.md)). Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the fit of line maker
+   version 2 set copying from the line above to zero ([LINEMAKER.md](LINEMAKER.md)).
 8. **Picture labels do not behave like names of their picture section** (0.99 times chance, p 0.68). On their
    own page or sheet, label words turn up a little more than elsewhere; page and sheet cannot be told apart. First given
    as 1.11 times, p 0.0005; with each page's labels kept together it is a weak hint, p 0.0285
    ([LABELREF.md](LABELREF.md), [RESHEET-RESULT.md](RESHEET-RESULT.md)).
-9. **A text-maker with no message gets further than any cipher we built**: 6 of the 7 hard measures on pages it was not
-   fitted on ([LINEMAKER.md](LINEMAKER.md)). Reused pages, best of several versions: that half was scored three times
+9. **A text-maker with no message gets further than any cipher we built**: 6 of the 7 hard measures in Currier B on pages
+   it was not fitted on ([LINEMAKER.md](LINEMAKER.md)). There our many-spellings cipher hit 1 and our number code 4; in
+   Currier A, where the maker has not been tried, they hit 3 and 5 ([VERBOSE.md](VERBOSE.md)). Reused pages, best of several versions: that half was scored three times
    (versions 1, 2 and 3 got 4, 6 and 5 of 7), and the best is the one quoted. It is still not a match.
 10. **A cipher with many changing spellings, as we built it, does not fit**, and that "no" has teeth: the same search
    gets close to a cipher we planted ourselves ([POWER.md](POWER.md)).
@@ -98,7 +102,7 @@ that we now have a fairly sharp picture of how the text was put on the page.
    extra near copies, and `m` words less tied to the line end ([CURRIER-A.md](CURRIER-A.md)). They come from about 140
    comparisons with no correction for running many tests, and Currier A is mostly one section and one scribe, so some
    of the gap may be section or scribe.
-13. **It is not a sorted list, glossary or inventory with one entry a line**, tested on the first half of the pages only
+13. **It does not behave like a sorted list, glossary or inventory with one entry a line**, tested on the first half of the pages only
    ([LISTS.md](LISTS.md)).
 
 Put together: **line-by-line, locally built text with page-level habits.** Not readable prose, and not noise. This does
@@ -125,7 +129,7 @@ yet backed by a test ([BENCH-SCORE.md](BENCH-SCORE.md)).
 |---|---|
 | Are first-line p words the page's t and k words in disguise? | Partly. Yes in Currier A; in Currier B the p is mostly an added sign ([SWAP.md](SWAP.md)) |
 | Does a page pick its word-ending? | Yes in Currier B, clearly. Barely in Currier A ([PAGETAIL.md](PAGETAIL.md)) |
-| With the dressing undone, does the tie cross the line break? | No. The line stays a fresh start ([UNDRESS.md](UNDRESS.md)) |
+| With the dressing undone, does the tie cross the line break? | No. For this tie the line stays a fresh start ([UNDRESS.md](UNDRESS.md)) |
 
 - **The line maker:** the round 8 making process was built as a text-maker with no message. Version 2 hit 6 of 7 hard
   measures on pages it was not fitted on (reused pages, best of several versions); versions 3 and 4 did not beat it ([LINEMAKER.md](LINEMAKER.md)).
@@ -233,14 +237,15 @@ Done:
   times in 10. A follow-up ([BLIND3.md](BLIND3.md)) asked what they saw, counted it, and found that a maker which
   chooses each sign from the one before is no longer told apart in short passages.
 
-Still to do:
+Still to do (the one-time run on the held-back leaves comes before all of these; see [README.md](README.md),
+"What's next"):
 
 1. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix is
    judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 2. Perhaps a second, weaker plant-name run with the names suggested by AI models
    ([PLANTS-AI.md](PLANTS-AI.md)), declared separately before it is run.
 3. **Finish the line maker.** Version 2 hits 6 of the 7 hard measures in Currier B on pages it was not fitted on (reused
-   pages, best of several versions: that half was scored three times); our best cipher hit 1.
+   pages, best of several versions: that half was scored three times); our many-spellings cipher hit 1 and our number code 4.
    Version 2 misses near copies; version 3 gets them but re-uses words too much; no version yet has the book's heavy
    reuse, its many once-only words and its near copies all at once ([LINEMAKER.md](LINEMAKER.md)). Grok 4.7's
    rule that a built word may never repeat was tried in version 5 and helps only a little

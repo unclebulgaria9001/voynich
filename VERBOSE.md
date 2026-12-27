@@ -2,6 +2,9 @@
 
 Follow-up 11, 25 December 2026. Exploratory. No decoding was tried. The held-back leaves were never loaded.
 
+*Correction, 27 December 2026:* "given 3,200 tries" below counts both makers and both Currier styles. The many-spellings cipher itself
+had 800 tries for each style.
+
 ## The answer
 
 **The many-spellings cipher is dead, as we built it.** Given 3,200 tries, its best version reaches 3 of the

@@ -34,7 +34,7 @@ search found that most of this had been done: see `SEARCH.md`.
 |---|---|---|
 | Letters are very predictable ("h2": how unsure you are of the next letter, in bits; lower is easier) | 2.11, against 2.77 to 6.14 in 311 Wikipedia languages | [Lindemann and Bowern 2020](https://arxiv.org/abs/2010.14697): the parts on entropy and the tables |
 | Word counts follow the usual language curve (Zipf's law: a few words are very common, most are rare). Nonsense can do this too. | - | [Reddy and Knight 2011](https://aclanthology.org/W11-1511.pdf): opening and word-order section; [Gaskell and Bowern 2022](https://ceur-ws.org/Vol-3313/paper4.pdf): summary |
-| A word tells you almost nothing about the next word | under 1% of the uncertainty, against 2 to 10% in normal texts | Rozanova and Temerev, above |
+| A word tells you almost nothing about the next word | under 1% of the uncertainty, against 2 to 10% in normal texts. Our own later count, on the 200 commonest words, gives 1.1% to 2.2% against 4.2% in Latin ([RESULTS.md](RESULTS.md)), so: weak, not absent | Rozanova and Temerev, above |
 | Words repeat straight after each other, and many neighbours differ by one sign | repeats above all 64 invented-script language texts tested | Zhang and Sheng, above |
 | Word pairs that share a line come back elsewhere only weakly | 0.071; the weakest of 28 real texts scored 0.139 | Zhang and Sheng, above |
 | Signs prefer places in the line, and the line acts as a unit | - | Currier 1976, as reported by the papers above; not read |
@@ -51,7 +51,7 @@ search found that most of this had been done: see `SEARCH.md`.
 **A real language, written plainly**
 - For: word counts look normal; words cluster by topic
   ([Montemurro and Zanette 2013](https://doi.org/10.1371/journal.pone.0066344): summary and introduction).
-- Against: letters far too predictable, almost no word order. 64 real texts in invented scripts all sat far away.
+- Against: letters far too predictable, very weak word order. 64 real texts in invented scripts all sat far away.
 
 **A cipher of a language**
 - For: turning one letter into several signs lowers the letter figure to the right level

@@ -3,6 +3,9 @@
 Follow-up, 26 December 2026. Exploratory. No word was given a meaning, and no decoding was tried. Only the first
 ("explore") half of the open leaves was used; the second half and the held-back leaves were never loaded.
 
+*Added 27 December 2026:* the 132% here and the 1.45 in [FAVOURITES.md](FAVOURITES.md) count different pairs. This page also counts
+the last word of a line with the first word of the next. FAVOURITES.md counts inside a line only.
+
 ## The answer
 
 Mostly "cannot tell", with one clear warning sign in Currier B.

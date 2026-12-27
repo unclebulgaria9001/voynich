@@ -1,5 +1,8 @@
 # The paragraph-opener effect: new words, or a decorated capital?
 
+*Correction, 27 December 2026:* "hands" on this page means the two writing styles, Currier A and B, not the five scribes. The second typed
+copy, called "Landini-Stolfi (IT)" here, is Takahashi's (the file named IT2a), as in [KNOWN.md](KNOWN.md).
+
 This is round 7's first test (see [ROUND7.md](ROUND7.md)). The large independent audit (lit1337's Evidence Ledger, see
 [community/evidence-ledger-findings.md](community/evidence-ledger-findings.md)) found one big, replicated positive: the
 first word of a paragraph is a **once-only word** — a word that appears just once in the whole book — far more often than

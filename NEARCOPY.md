@@ -1,5 +1,7 @@
 # The near-copy test
 
+*Added 27 December 2026:* "hands" on this page means the two writing styles, Currier A and B, not the five scribes.
+
 This was the brainstorm's round-3 pick (see [ROUND3.md](ROUND3.md)), and it tempers the hopeful read of the stacking
 test.
 

@@ -4,9 +4,9 @@
 
 ## The answer
 
-We have run at least about 4,250 tests on the real book. That number is a floor, not a total: the true number is higher.
+We have run at least about 5,485 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
-It is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
+The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
 Update, 26 December 2026: the plant-name test has now run its 78 counted runs ([CRIB-RESULT.md](CRIB-RESULT.md)), so the floor rises to at least about 4,335 (4,029 stated + 78 = 4,107 stated, plus the 228 estimated). It used a Bonferroni rule fixed in advance, and no run passed.
 
@@ -42,11 +42,11 @@ Update, 27 December 2026 (UTC): the salt loop adds 1 counted test on the book (d
 
 Update, 27 December 2026 (UTC): the wheel search adds 2 counted tests on the book (do the labels of folio 67 recto's right wheel fit month or sign names, and those of folio 68 recto's star wheels fit numbers or weekdays, under a simple code? 65,272 combinations against 2,000 fake wheels each; p 0.25 and 0.94; nothing) ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Round 17's other two planned tests were fixed at "cannot tell" and never run, so they are not counted. The fake wheels and the recount are not counted. So the floor rises to at least about 5,485 (5,255 stated + 2 = 5,257 stated, plus the 228 estimated).
 
-If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
+If every one of the first 4,257 tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.
 
-Only two write-ups used a correction for running many tests (the Holm method: ALTLINES.md and CYCLES.md). One more used a Bonferroni rule fixed in advance (CRIB-PLAN.md, run once afterwards: nothing passed, see CRIB-RESULT.md). The other 44 write-ups that run tests use none.
+When this page was first written, only two write-ups used a correction for running many tests (the Holm method: ALTLINES.md and CYCLES.md). One more used a Bonferroni rule fixed in advance (CRIB-PLAN.md, run once afterwards: nothing passed, see CRIB-RESULT.md). The other 44 write-ups that run tests used none. Since then, most of the newer planned tests listed in the updates above have used one.
 
 No claim is graded "confirmed on fresh held-back data". The 25 held-back leaves have never been opened for analysis. Every "confirmed" claim rests on the second half of the open leaves, and that half has now been used 11 times as a confirming set (by 9 write-ups), and by about 22 more write-ups that used all open leaves without a split. So it is no longer fresh.
 
@@ -129,7 +129,7 @@ Each write-up gets one of five grades. A few rules I kept to:
 | 5 | GAPS.md (follow-up 7) | 24 Dec | What are the real gaps between words, measured from traced ink? | 9 claims; about 82,000 inside-word gaps measured; 26 TRIED rows (GAPS.md "What was tried, counted") | Yes | Second half, measured once | None | 8 of 9 held | Three sizes of gap; sure spaces are real; the tie grows as the gap shrinks; this corrected TIE.md's two-habit reading | Confirmed on reused data |
 | 6 | RECIPES.md (follow-up 8) | 24 Dec | Does the text behave like recipes? | 8 claims; about 650 texts measured (RECIPES.md "What was tried, counted") | Yes ("0 tests changed after a score") | Second half, once | None | 5 of 8 held (the 3 misses were narrow or about a badly made mark) | Not plain recipes; one medieval cookery book stands for "recipes" | Null result |
 | 7 | LINESTARTS.md (follow-up 9) | 24 Dec | Why does a line avoid the first sign of the line above? | Not stated; 83 TRIED rows (rows 197 to 279, TRIED.csv) | Partly: checks, predictions and kill marks committed; three checks added after seeing numbers (LINESTARTS.md "What failed or is weak") | None fresh: "both halves had already been used" (LINESTARTS.md) | None | Habit survived the kill attempts; one kill mark was met and set aside by the authors | Lines start like the line above 6.0% of the time in A (13.4% expected) and 10.7% in B (16.0%); found first by others | Confirmed on reused data |
-| 8 | PERIOD.md (follow-up 10) | 25 Dec | Is there a repeating key or period? | 6 claims; 56 made-up texts scanned; 9 or 10 scans per half (PERIOD.md "Counted") | Yes (PLAN.md) | Second half. Its access log is not in the public copy | None | 4 of 6 held (the 2 misses were side claims) | No repeating key of 2 to 120 signs that changes a few percent of signs; planted keys were all found | Null result |
+| 8 | PERIOD.md (follow-up 10) | 25 Dec | Is there a repeating key or period? | 6 claims; 56 made-up texts scanned; 9 or 10 scans per half (PERIOD.md "Counted") | Yes (PLAN.md) | Second half. Its access log is not in the public copy | None | 4 of 6 held (the 2 misses were side claims) | No repeating key of 2 to 120 signs that changes a few percent of signs; planted keys that strong were all flagged, one with the wrong length | Null result |
 | 9 | VERBOSE.md (follow-up 11) | 25 Dec | Does a many-spellings cipher, or a number code in the book's sign order, fit? | 7 claims; 3,200 settings; 400 texts per half (VERBOSE.md "Counted") | Yes | Second half, once per language. Its access log is not in the public copy | None | 7 of 7 held | Many-spellings cipher "dead as we built it" (3 of 7 hard measures in A, 1 of 7 in B) | Null result |
 | 10 | POWER.md | Not dated (round 7) | Could our cipher search have found a planted cipher? | 3 planted ciphers, each scored as truth and as search (POWER.md table); no total | Not stated | First half of the B layout only | None | The true method hit 7 of 7; the search hit 3 to 6 on plants against 0 or 1 on the book | The VERBOSE "no" has power | Method test (known answer) |
 
@@ -219,7 +219,7 @@ This table quotes README.md as it stood before 26 December's rewording. Rows 12,
 | 19 | Picture labels do not behave like names | 0.99 times, section level | LABELREF.md | Null result (section level) |
 | 20 | Who proposed which plant | 916 proposals for 125 pages | PLANTS-SOURCES.md | Not graded (data only) |
 | 21 | The workflow did not reach its pass mark on 24 known-answer texts | 10 of 24 right; 18 of 48 points | BENCH-SCORE.md | Method test (known answer) |
-| 22 | No repeating key of 2 to 120 signs | Both halves; planted keys all found | PERIOD.md | Null result |
+| 22 | No repeating key of 2 to 120 signs | Both halves; planted keys of a few percent of the signs all flagged, one with the wrong length; weaker ones missed | PERIOD.md | Null result |
 | 23 | A real homophonic cipher (Copiale) shows none of the Voynich's extra order | One cipher | COPIALE.md | Method test (known answer) |
 | 24 | No 28, 29 or 30 day count (bathing tests weak) | 3,014 tests, Holm | CYCLES.md | Null result |
 | 25 | Nine ciphers with a memory do not fit (first half only) | 1.6 to 2.7 of 10 measures | CIPHERS2.md | Null result |

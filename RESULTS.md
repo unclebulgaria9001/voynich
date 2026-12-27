@@ -30,8 +30,8 @@ Full write-up, tables and picture: `TIE.md`. In short:
 
 - The tie is at least two habits. In Currier B nearly half of it is one pair: a word ending in `y`, then a
   word starting with `q`. A second group (`r` then `a`, `l` then `k` and others) looks like the inside of a
-  word carrying on over a narrow space.
-- It reaches one word only, is the same all along the line and on every page, and falls to a third or less
+  word carrying on over a narrow space. (Withdrawn the same evening for sure spaces; see follow-up 7.)
+- It reaches one word only, is the same all along the line, is not explained by page, section or scribe, and falls to a third or less
   across a drawing in the line. So it is made while writing, by what stands next to what on the page.
 - `q` words look picked to follow `y`, not changed to fit. We are only a little over 6 in 10 sure.
 - A copy-and-change maker and a cipher were each given the same simple change and 300 tries. Both then make
@@ -86,11 +86,13 @@ lean at all. With hint 1 withdrawn, we no longer lean either way.
 
 The hints we had against a running message:
 
-1. Withdrawn. Nothing carries over a line end, and our made-up cipher of running prose did leak there. But verse in its
-   own lines does not leak either, so a message in closed lines would look the same.
+1. Withdrawn. Little or nothing carries over a line end, and our made-up cipher of running prose did leak there. But verse
+   in its own lines does not leak either, so a message in closed lines would look the same. (This first said "nothing".
+   Follow-up 4 later found about a fifth of the habit there in Currier B's second half.)
 2. Words that are near copies of the words just before them. Only copy-and-change nonsense made these; no
    cipher of ours did. Way out: our ciphers are simple, and the hand-made Naibbe cipher is reported to make
    them too. And the authors' own program makes about twice too many.
+   (Weaker since: in follow-up 6 a text with one group of signs for each word made near copies too.)
 3. Word order is weak: a quarter to a half of what the Latin book shows. Way out: it is not zero.
 
 Against nonsense: the one published nonsense program we could measure has almost no join between
@@ -382,7 +384,8 @@ It agreed with us on:
   the other transliteration, unsure spaces ignored, two other ways of cutting words into signs, each section,
   each scribe, the first and last word of each line left out, equal sample sizes. It is weaker in Currier A
   (about 0.13) in every cut. Mixing A and B makes nothing new.
-- The join is gone across line ends (-0.02 to -0.01, inside noise of about 0.02).
+- The join is gone across line ends (-0.02 to -0.01, inside noise of about 0.02). (Added 27 December 2026: follow-up 4,
+  with a finer measure, found a small leftover in Currier B, so "cut to a fifth or less" is the fair wording.)
 - Its own small version of step 5 (8 kinds of fake, 20 each) found the same as ours: no kind matched the split
   words, and cipher streams made the join 2 to 6 times too strong.
 
@@ -397,6 +400,10 @@ It disagreed with us, or went further, on:
 
 It also saw that the book repeats a word straight after itself about as often as chance would (1.0%), where
 the language texts avoid doing so (0.1% against 0.6% by chance).
+
+Added 27 December 2026: this does not clash with the 1.45 times chance in `FAVOURITES.md`. Here "chance" shuffled each
+line, which keeps words in their own line. There it shuffled the whole page, on the first half only. So part of what that page counts is the same
+words gathering in one line, not only standing next to each other.
 
 ## What is new, and what others already found
 
@@ -621,7 +628,8 @@ Full write-up: `PERIOD.md`. Picture: `results/period.png`. Plan and claims: `PLA
 
 - No. The whole text was set against shifted copies of itself, the way a repeating-key cipher is broken.
   No period showed: not in signs, single letters or words, not by the line, not by the page.
-- The finder was built on made-up texts first. It found every planted key and gave its length, and left
+- The finder was built on made-up texts first. It flagged every planted key of a few percent of the
+  signs or more and nearly always gave its length (one, under a changing-length step, came out as 11 and not 7), and left
   prose alone. It also flags verse and copying from the line above, so a flag alone would not mean a key.
 - Ruled out: a repeating key of 2 to 120 signs or 2 to 40 words that changes a few percent of the signs or
   more, and a table that comes round after 2 to 5 lines or 2 to 6 pages.

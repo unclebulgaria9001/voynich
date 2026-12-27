@@ -1,5 +1,7 @@
 # The grid test: is the tie grammar, or just the boundary sign?
 
+*Added 27 December 2026:* "hands" on this page means the two writing styles, Currier A and B, not the five scribes.
+
 This is the brainstorm's round-5 pick (see [ROUND5.md](ROUND5.md)). Alice Kober cracked Linear B by showing that word
 endings changed in a patterned, grammar-like way. We ask the same of our strongest and oddest signal — the **tie**, where the
 last sign of a word constrains the first sign of the next.

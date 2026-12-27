@@ -334,6 +334,7 @@ Sure spaces, lines of six words or more, each sign's usual width taken off.
 ## What this changes in `TIE.md`
 
 `TIE.md` itself was not edited. These are the changes it needs.
+(Note, 27 December 2026: `TIE.md` has since had a correction added near its top. Its body is still as first written.)
 
 | Where | It says | It should say |
 |---|---|---|
