@@ -1,0 +1,1521 @@
+{
+ "round": 18,
+ "note": "Ideas only; nothing was tested. Model answers are data. Groups were coded by hand by one AI reader.",
+ "answered": {
+  "key": [
+   "FABLE5",
+   "FABLE52",
+   "HAIKU45",
+   "HAIKU55",
+   "OPUS41",
+   "OPUS45",
+   "OPUS48",
+   "OPUS55",
+   "SONNET46",
+   "SONNET55"
+  ],
+  "key_no_answer": {
+   "OPUS47": "stopped by the service on both tries; nothing used"
+  },
+  "salt": [
+   "FABLE5",
+   "FABLE52",
+   "HAIKU45",
+   "HAIKU55",
+   "OPUS41",
+   "OPUS45",
+   "OPUS47",
+   "OPUS48",
+   "OPUS55",
+   "SONNET46",
+   "SONNET55"
+  ]
+ },
+ "new_facts": {
+  "plant_count_agreement": {
+   "plants": 0.97,
+   "stems": 0.86,
+   "flowers": 0.79,
+   "text_blocks": 0.79,
+   "petals": 0.72,
+   "text_lines": 0.69,
+   "leaves": 0.47,
+   "root_parts": 0.48,
+   "root_tips": 0.42,
+   "branch_points": 0.44,
+   "pages": 90
+  },
+  "recipe_third_count": {
+   "drawings": 138,
+   "short_labels": 124,
+   "drawings_with_own_label": 62,
+   "rows_one_to_one": 2,
+   "rows": 31
+  }
+ },
+ "groups": [
+  {
+   "id": "K1",
+   "kind": "key",
+   "statement": "One fixed method, turned or swapped once per folded sheet (disc turn, alphabet shift, small sign swap)",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "sheet lead; 17-sign ring f57v; no repeating key",
+   "test": "undo per sheet and check sheets agree; settings moved between sheets as chance",
+   "cost": "planned test",
+   "status": "planned (round 19 loop: disc, table row, swap); partly tested",
+   "project_files": "PERIOD.md; CIPHERS2.md; SHEET-RESULT.md",
+   "notes": ""
+  },
+  {
+   "id": "K2",
+   "kind": "key",
+   "statement": "The 17-sign ring on f57v is the key table or disc order",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "written four times; f/p and I/c changing slots; two rare signs shared with f66r",
+   "test": "ring order vs random orders on steps; changing slot vs opener; decode as alphabet (not allowed)",
+   "cost": "cheap count plus photograph check",
+   "status": "partly planned (one of three disc orders in round 19); otherwise not tested",
+   "project_files": "README.md Open; ROUND17.md family D",
+   "notes": "typed text confirms the two changing slots; ink not checked"
+  },
+  {
+   "id": "K3",
+   "kind": "key",
+   "statement": "Same short word list relabelled per sheet",
+   "models": [
+    "OPUS48",
+    "SONNET55"
+   ],
+   "count": 2,
+   "proposed_in_key_run": [
+    "OPUS48",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "sheet lead",
+   "test": "match top words between sheets by follow-on counts; consistency",
+   "cost": "planned test",
+   "status": "new, but argued against (shared words carry almost no sheet effect)",
+   "project_files": "SHEET-RESULT.md",
+   "notes": ""
+  },
+  {
+   "id": "K4",
+   "kind": "key",
+   "statement": "Transposition or grille per sheet or paragraph",
+   "models": [
+    "HAIKU45",
+    "OPUS45",
+    "OPUS48"
+   ],
+   "count": 3,
+   "proposed_in_key_run": [
+    "HAIKU45",
+    "OPUS45",
+    "OPUS48"
+   ],
+   "proposed_in_salt_run": [
+    "OPUS48"
+   ],
+   "pointed_to": "sheet lead; columns as template",
+   "test": "column readings scored on a language",
+   "cost": "planned test",
+   "status": "against tested facts (slot order, tie, reading order)",
+   "project_files": "IDEAS.md; CIPHERS2.md",
+   "notes": "not worth"
+  },
+  {
+   "id": "K5",
+   "kind": "key",
+   "statement": "Repeating key inside each sheet (period 17)",
+   "models": [
+    "SONNET46"
+   ],
+   "count": 1,
+   "proposed_in_key_run": [
+    "SONNET46"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "17-sign ring",
+   "test": "per-sheet Kasiski and index of coincidence",
+   "cost": "cheap count",
+   "status": "partly tested",
+   "project_files": "PERIOD.md",
+   "notes": "not worth"
+  },
+  {
+   "id": "K6",
+   "kind": "key",
+   "statement": "Each word made from the one before, chain restarted each line",
+   "models": [
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "SONNET55"
+   ],
+   "count": 4,
+   "proposed_in_key_run": [
+    "FABLE52"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "SONNET55"
+   ],
+   "pointed_to": "tie stops at line end",
+   "test": "change stream; pair tables by sheet; last sign to next line",
+   "cost": "planned test",
+   "status": "partly tested",
+   "project_files": "CIPHERS2.md; TIE.md; LINESTARTS.md",
+   "notes": ""
+  },
+  {
+   "id": "K7",
+   "kind": "key",
+   "statement": "Wheel labels are numbers or an ordered list",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 7,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS48",
+    "SONNET55"
+   ],
+   "pointed_to": "12 moons, 29 stars, 30 figures; f70v2 labels changing one part",
+   "test": "neighbour similarity; cross-ring alignment under shifts",
+   "cost": "cheap count",
+   "status": "planned (round 17 families A and C); partly tested; cross-page alignment of f73r/f73v new",
+   "project_files": "CYCLES.md; NUMBERS.md; ZODIAC-RESULT.md; ROUND17.md",
+   "notes": ""
+  },
+  {
+   "id": "K8",
+   "kind": "key",
+   "statement": "The two writing styles are two keys of one system",
+   "models": [
+    "FABLE52",
+    "HAIKU45",
+    "OPUS47",
+    "SONNET46"
+   ],
+   "count": 4,
+   "proposed_in_key_run": [
+    "FABLE52",
+    "HAIKU45"
+   ],
+   "proposed_in_salt_run": [
+    "OPUS47",
+    "SONNET46"
+   ],
+   "pointed_to": "plant pages in both styles",
+   "test": "small rewrite-rule search A to B vs scrambled",
+   "cost": "planned test",
+   "status": "partly (no rewrite map tried)",
+   "project_files": "CURRIER-A.md",
+   "notes": ""
+  },
+  {
+   "id": "K9",
+   "kind": "key",
+   "statement": "Words built in fixed slots (tally, number, class flags, skeleton plus filler)",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "SONNET55"
+   ],
+   "count": 6,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "labels; p/f first lines; m line ends",
+   "test": "sorted-word share; slot dependence within vs across words",
+   "cost": "cheap count",
+   "status": "partly tested",
+   "project_files": "CIPHERS2.md; VERBOSE.md",
+   "notes": ""
+  },
+  {
+   "id": "K10",
+   "kind": "key",
+   "statement": "Decode with a guessed alphabet scored by language words",
+   "models": [
+    "HAIKU45",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "SONNET46"
+   ],
+   "count": 5,
+   "proposed_in_key_run": [
+    "HAIKU45",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "SONNET46"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "17-sign ring; m words as Latin endings; o as A",
+   "test": "dictionary hits",
+   "cost": "planned test",
+   "status": "ruled out as built; project does not decode",
+   "project_files": "RESULTS.md; CRIB-RESULT.md; ZODIAC-RESULT.md",
+   "notes": "not worth"
+  },
+  {
+   "id": "K11",
+   "kind": "key",
+   "statement": "Every other line backwards, or two streams woven by line",
+   "models": [
+    "FABLE5",
+    "HAIKU55"
+   ],
+   "count": 2,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "HAIKU55"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "tie stops at line end; qokedy two lines down",
+   "test": "tie on odd vs even lines; line distance profile",
+   "cost": "cheap count",
+   "status": "partly tested",
+   "project_files": "IDEAS.md; PERIOD.md; ALTLINES.md",
+   "notes": ""
+  },
+  {
+   "id": "K12",
+   "kind": "key",
+   "statement": "Lines are records with fixed fields; message in fixed slots",
+   "models": [
+    "FABLE5",
+    "OPUS48"
+   ],
+   "count": 2,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "OPUS48"
+   ],
+   "proposed_in_salt_run": [
+    "OPUS48"
+   ],
+   "pointed_to": "line is a real unit",
+   "test": "vocabulary concentration by position",
+   "cost": "cheap count",
+   "status": "partly tested",
+   "project_files": "LISTS.md; TRIED.csv row 186; PERIOD.md",
+   "notes": ""
+  },
+  {
+   "id": "K13",
+   "kind": "key",
+   "statement": "No message: copy-and-change, or a table word-maker reseeded per sheet",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 9,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "OPUS41"
+   ],
+   "pointed_to": "heavy reuse; near copies; sheet effect",
+   "test": "copy distance; one-way lean of nearest relative; decay across sheet boundaries",
+   "cost": "cheap count",
+   "status": "partly tested; one-way lean tested for once-only words: no more than chance (68.6% vs 67.7%)",
+   "project_files": "UNDER2.md; PERIOD.md; LINEMAKER.md; NEIGHREP.md; CURRIER-A.md; ROUND11.md",
+   "notes": ""
+  },
+  {
+   "id": "K14",
+   "kind": "key",
+   "statement": "One-offs: shared rare signs as sheet tag; back-cover insert photo; botanists on f100r; invented languages",
+   "models": [
+    "HAIKU55",
+    "SONNET46"
+   ],
+   "count": 2,
+   "proposed_in_key_run": [
+    "HAIKU55",
+    "SONNET46"
+   ],
+   "proposed_in_salt_run": [
+    "SONNET46"
+   ],
+   "pointed_to": "f57v/f66r rare signs; back cover; f100r",
+   "test": "count sheet-only signs; outside help",
+   "cost": "cheap count or new data",
+   "status": "rare-sign pair known (ROUND15 lead 21); rest outside project tools",
+   "project_files": "ROUND15.md",
+   "notes": ""
+  },
+  {
+   "id": "K15",
+   "kind": "key",
+   "statement": "Shared code list plus a small extra word list per sheet",
+   "models": [
+    "OPUS41"
+   ],
+   "count": 1,
+   "proposed_in_key_run": [
+    "OPUS41"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "heavy reuse with many once-only words; labels absent from running text",
+   "test": "words used 2 or 3 times recur on the same sheet vs neighbouring sheets",
+   "cost": "cheap count",
+   "status": "new as a test; shared words carried almost no sheet effect",
+   "project_files": "SHEET-RESULT.md",
+   "notes": ""
+  },
+  {
+   "id": "S1",
+   "kind": "salt",
+   "statement": "First word or tall first sign of each paragraph is its setting",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "p and f crowd first lines; one-off openers; Alberti index letter",
+   "test": "bodies grouped by opener class, sheet held fixed; shuffle classes within page",
+   "cost": "cheap count",
+   "status": "planned (round 19 salt source); partly tested; opener-class body test new",
+   "project_files": "PERIOD.md; LINESTARTS.md; BACKLOG.md lead 35",
+   "notes": "Sonnet 5.5 notes f76r bodies do not flip with opener"
+  },
+  {
+   "id": "S2",
+   "kind": "salt",
+   "statement": "First word or sign of the page or of the sheet's first page, or the drawn shape of the large first sign",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 10,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "HAIKU45",
+    "OPUS41",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "pointed_to": "fachys, kydainy, tsheos; large initials",
+   "test": "group pages by first sign across sheets",
+   "cost": "cheap count; drawn shape needs new data",
+   "status": "planned (round 19 salt source); first word as plant name tested",
+   "project_files": "CRIB-RESULT.md",
+   "notes": ""
+  },
+  {
+   "id": "S3",
+   "kind": "salt",
+   "statement": "Place in the book: sheet number, depth, gathering, folio number, page cycles",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "HAIKU55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "gatherings; folio numbers",
+   "test": "group by position; shuffle position labels",
+   "cost": "cheap count",
+   "status": "planned (round 19); depth partly tested; page rounds tested",
+   "project_files": "SHEET-RESULT.md look c; PERIOD.md",
+   "notes": "mod 17 and 12/29/30 lags not worth"
+  },
+  {
+   "id": "S4",
+   "kind": "salt",
+   "statement": "A count from the drawing sets the page",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "HAIKU45",
+    "OPUS41",
+    "OPUS45",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "wheel counts; leaves, roots, petals, flowers",
+   "test": "count vs ending mix, sheet held fixed",
+   "cost": "cheap once counts exist",
+   "status": "planned slot in round 19; leaves and roots now unusable",
+   "project_files": "PICREC-RESULT.md",
+   "notes": "new fact: agreement leaves 47%, root parts 48%, root tips 42%; plants 97%, stems 86%, flowers 79%, petals 72%"
+  },
+  {
+   "id": "S5",
+   "kind": "salt",
+   "statement": "Margin stars set or count the stretch beside them",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "268 stars vs 232 paragraphs; steady pace f108v f111r f111v; star kinds",
+   "test": "text change at star vs random line; star kind vs text",
+   "cost": "new data",
+   "status": "partly (star count in round 19; ROUND15 leads 43-47; backlog)",
+   "project_files": "ROUND15.md; BACKLOG.md",
+   "notes": ""
+  },
+  {
+   "id": "S6",
+   "kind": "salt",
+   "statement": "Single-sign columns f66r f75v f76r set the line or block beside them",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 11,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "about 31 signs by 32 lines on f66r; 6 on f75v; 9 on f76r",
+   "test": "group lines by margin sign; rotate column as chance",
+   "cost": "new data (blind alignment)",
+   "status": "new; low power (about 45 lines)",
+   "project_files": "README.md Open; ROUND17.md family D",
+   "notes": ""
+  },
+  {
+   "id": "S7",
+   "kind": "salt",
+   "statement": "First sign of each line (or an extra sign in front) is the line's setting",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 6,
+   "proposed_in_key_run": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS55"
+   ],
+   "pointed_to": "dshedy, sshedy, yshedy",
+   "test": "first sign predicts rest of line",
+   "cost": "cheap count",
+   "status": "tested: nothing",
+   "project_files": "LINESTARTS.md; TRIED.csv rows 245 246 278",
+   "notes": "Opus 4.1 variant (first sign changes the tie inside its line) not tested"
+  },
+  {
+   "id": "S8",
+   "kind": "salt",
+   "statement": "Key restarting or stepping each line, or line number as setting",
+   "models": [
+    "HAIKU55",
+    "OPUS47",
+    "OPUS48",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 5,
+   "proposed_in_key_run": [
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "HAIKU55",
+    "OPUS47",
+    "OPUS48",
+    "SONNET46"
+   ],
+   "pointed_to": "m at line ends; tie stops at line end",
+   "test": "period from line start; line-number groups",
+   "cost": "cheap count",
+   "status": "tested: nothing",
+   "project_files": "PERIOD.md",
+   "notes": ""
+  },
+  {
+   "id": "S9",
+   "kind": "salt",
+   "statement": "One column of a spelling table per sheet: one swap of word endings for the whole sheet",
+   "models": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS55"
+   ],
+   "count": 3,
+   "proposed_in_key_run": [
+    "FABLE52",
+    "OPUS55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS55"
+   ],
+   "pointed_to": "f58 -al; f26 -edy",
+   "test": "ending map explaining all fronts; steady combined share",
+   "cost": "cheap count",
+   "status": "partly planned (round 19 switch covers four choices); full ending map new",
+   "project_files": "SALT-PLAN draft; PAGETAIL.md",
+   "notes": ""
+  },
+  {
+   "id": "S10",
+   "kind": "salt",
+   "statement": "A label or caption is the keyword for nearby text",
+   "models": [
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS45",
+    "OPUS55"
+   ],
+   "count": 4,
+   "proposed_in_key_run": [
+    "HAIKU45",
+    "OPUS55"
+   ],
+   "proposed_in_salt_run": [
+    "HAIKU55",
+    "OPUS45"
+   ],
+   "pointed_to": "labels on own page slightly above chance",
+   "test": "label signs over-used in page text after label words removed",
+   "cost": "cheap count",
+   "status": "mostly tested",
+   "project_files": "RECIPE-RESULT.md; ROWLAB-RESULT.md; LABELREF.md",
+   "notes": "new fact: 62 of 138 recipe drawings have their own label; 2 of 31 rows one to one"
+  },
+  {
+   "id": "S11",
+   "kind": "salt",
+   "statement": "Wheel labels reused as setting words at page or paragraph starts; f67r rim words cycling at line starts",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS55"
+   ],
+   "count": 5,
+   "proposed_in_key_run": [
+    "HAIKU55",
+    "OPUS41"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS55"
+   ],
+   "pointed_to": "openers like podaiin, tokar",
+   "test": "match opening words against wheel labels vs labels from other pages",
+   "cost": "cheap count",
+   "status": "new",
+   "project_files": "",
+   "notes": ""
+  },
+  {
+   "id": "S12",
+   "kind": "salt",
+   "statement": "Date of writing or calendar position is the setting",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 7,
+   "proposed_in_key_run": [
+    "OPUS41"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "pointed_to": "12, 29, 30 on wheels",
+   "test": "clusters near 12 or 30 states; label steps",
+   "cost": "cheap count",
+   "status": "partly tested",
+   "project_files": "CYCLES.md; ZODIAC-RESULT.md",
+   "notes": ""
+  },
+  {
+   "id": "S13",
+   "kind": "salt",
+   "statement": "Paragraph place on page, paragraph count mod k, null words stepping a counter",
+   "models": [
+    "HAIKU55",
+    "SONNET46"
+   ],
+   "count": 2,
+   "proposed_in_key_run": [
+    "HAIKU55"
+   ],
+   "proposed_in_salt_run": [
+    "SONNET46"
+   ],
+   "pointed_to": "paragraph structure",
+   "test": "group by position; before/after frequent words",
+   "cost": "cheap count",
+   "status": "partly tested",
+   "project_files": "PERIOD.md",
+   "notes": ""
+  },
+  {
+   "id": "S14",
+   "kind": "salt",
+   "statement": "A visible mark (drawing or container colour, ink, flourish, red marks)",
+   "models": [
+    "FABLE52",
+    "HAIKU45",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 8,
+   "proposed_in_key_run": [
+    "OPUS41"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE52",
+    "HAIKU45",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "f1r red marks; flower and container colours",
+   "test": "group pages by mark",
+   "cost": "new data",
+   "status": "new; no reason given to expect one mark",
+   "project_files": "",
+   "notes": ""
+  },
+  {
+   "id": "F1",
+   "kind": "find",
+   "statement": "Best small sign swap per pair of sheets, then check the swaps chain (A to B then B to C equals A to C)",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 10,
+   "proposed_in_key_run": [
+    "FABLE5",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS48",
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS47",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "pointed_to": "sheet lead",
+   "test": "chain share vs fake sheets dealt at random within style; planted swaps",
+   "cost": "planned test",
+   "status": "new",
+   "project_files": "",
+   "notes": "shortlist 1; needs a no-swap drifting-habit control, since a plain habit change could also chain"
+  },
+  {
+   "id": "F2",
+   "kind": "find",
+   "statement": "Compare sheets on word shapes (repeat patterns), which a sign swap cannot change",
+   "models": [
+    "HAIKU55",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 3,
+   "proposed_in_key_run": [],
+   "proposed_in_salt_run": [
+    "HAIKU55",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "pointed_to": "sheet lead",
+   "test": "sheet test on shape shares; raw/shape ratio",
+   "cost": "cheap count",
+   "status": "new",
+   "project_files": "SHEET-RESULT.md",
+   "notes": "shortlist 2; e vs ee changes shape"
+  },
+  {
+   "id": "F3",
+   "kind": "find",
+   "statement": "Do sheet habits recur on far-apart sheets (few settings) or drift smoothly",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "OPUS45",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 6,
+   "proposed_in_key_run": [],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "OPUS45",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "pointed_to": "sheet lead; -m habit on several sheets",
+   "test": "cluster leftovers after removing sheet jump and smooth fall; fake books keep the fall",
+   "cost": "cheap count",
+   "status": "partly (jump at sheet, flat for neighbours)",
+   "project_files": "SHEET-RESULT.md look c",
+   "notes": "shortlist 5"
+  },
+  {
+   "id": "F4",
+   "kind": "find",
+   "statement": "Line each unit up to one shared profile, one fitted shift per unit",
+   "models": [
+    "FABLE5",
+    "OPUS47",
+    "OPUS48"
+   ],
+   "count": 3,
+   "proposed_in_key_run": [
+    "FABLE5"
+   ],
+   "proposed_in_salt_run": [
+    "OPUS47",
+    "OPUS48"
+   ],
+   "pointed_to": "sheet lead",
+   "test": "fit shift per unit; sharpening vs scrambled units",
+   "cost": "planned test",
+   "status": "new (close to F1 and round 19)",
+   "project_files": "",
+   "notes": ""
+  },
+  {
+   "id": "F5",
+   "kind": "find",
+   "statement": "One ending map explains the difference between two sheets for every word front at once",
+   "models": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS55"
+   ],
+   "count": 3,
+   "proposed_in_key_run": [],
+   "proposed_in_salt_run": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS55"
+   ],
+   "pointed_to": "sheet lead",
+   "test": "shared map vs per-front changes; endings shuffled within unit",
+   "cost": "cheap count",
+   "status": "new",
+   "project_files": "",
+   "notes": "shortlist 3 with S9"
+  },
+  {
+   "id": "F6",
+   "kind": "find",
+   "statement": "Index of coincidence within vs between sheets",
+   "models": [
+    "SONNET46"
+   ],
+   "count": 1,
+   "proposed_in_key_run": [],
+   "proposed_in_salt_run": [
+    "SONNET46"
+   ],
+   "pointed_to": "sheet lead",
+   "test": "within vs between averages",
+   "cost": "cheap count",
+   "status": "done in effect",
+   "project_files": "SHEET-RESULT.md; PERIOD.md",
+   "notes": ""
+  },
+  {
+   "id": "F7",
+   "kind": "find",
+   "statement": "Scan unit sizes for the sharpest break",
+   "models": [
+    "HAIKU45",
+    "OPUS55",
+    "SONNET46"
+   ],
+   "count": 3,
+   "proposed_in_key_run": [],
+   "proposed_in_salt_run": [
+    "HAIKU45",
+    "OPUS55",
+    "SONNET46"
+   ],
+   "pointed_to": "sheet, page, paragraph, line",
+   "test": "within/between contrast by unit size",
+   "cost": "cheap count",
+   "status": "partly (pages too short)",
+   "project_files": "SHEET-RESULT.md look d",
+   "notes": ""
+  },
+  {
+   "id": "F8",
+   "kind": "find",
+   "statement": "Plant a known salt in made-up text first",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "SONNET55"
+   ],
+   "count": 5,
+   "proposed_in_key_run": [
+    "SONNET55"
+   ],
+   "proposed_in_salt_run": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU55",
+    "OPUS41",
+    "SONNET55"
+   ],
+   "pointed_to": "project practice",
+   "test": "planted proof",
+   "cost": "part of any plan",
+   "status": "already the project's rule",
+   "project_files": "",
+   "notes": ""
+  },
+  {
+   "id": "F9",
+   "kind": "find",
+   "statement": "Same side of the unfolded sheet vs opposite sides (sitting vs setting)",
+   "models": [
+    "OPUS41"
+   ],
+   "count": 1,
+   "proposed_in_key_run": [
+    "OPUS41"
+   ],
+   "proposed_in_salt_run": [],
+   "pointed_to": "sheet lead",
+   "test": "same-side vs opposite-side page likeness",
+   "cost": "cheap count",
+   "status": "partly tested after the sheet run (11 of 19 sheets, p 0.08; low power); backlog",
+   "project_files": "SHEET-RESULT.md look d; BACKLOG.md",
+   "notes": ""
+  }
+ ],
+ "cribs": [
+  {
+   "id": "C1",
+   "place": "f67r twelve rim and moon words",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 10,
+   "status": "planned round 17 family A"
+  },
+  {
+   "id": "C2",
+   "place": "f57v 17-sign string",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 10,
+   "status": "see K2"
+  },
+  {
+   "id": "C3",
+   "place": "f73r and f73v 30 labels; f70v1 and f71r halves",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 9,
+   "status": "names and day counts tested; alignment new"
+  },
+  {
+   "id": "C4",
+   "place": "recipe jars and plant-part labels (f88r, f100r, f101v)",
+   "models": [
+    "FABLE5",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS45",
+    "OPUS48",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 8,
+   "status": "tested; weakened by new recipe count"
+  },
+  {
+   "id": "C5",
+   "place": "f75v ten jars with two words",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS41",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 8,
+   "status": "ROUND15 lead 32; first vs second words new"
+  },
+  {
+   "id": "C6",
+   "place": "f66r column",
+   "models": [
+    "FABLE5",
+    "HAIKU45",
+    "HAIKU55",
+    "OPUS45",
+    "SONNET46",
+    "SONNET55"
+   ],
+   "count": 6,
+   "status": "see S6"
+  },
+  {
+   "id": "C7",
+   "place": "29-star wheel f68r",
+   "models": [
+    "FABLE5",
+    "FABLE52",
+    "OPUS41",
+    "OPUS48",
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 6,
+   "status": "planned round 17 family C"
+  },
+  {
+   "id": "C8",
+   "place": "zodiac sign names or numbers",
+   "models": [
+    "FABLE5",
+    "HAIKU45",
+    "OPUS41",
+    "OPUS48",
+    "OPUS55",
+    "SONNET46"
+   ],
+   "count": 6,
+   "status": "shared code tested; per-page code untested"
+  },
+  {
+   "id": "C9",
+   "place": "f1r first word as title",
+   "models": [
+    "FABLE5",
+    "OPUS45",
+    "SONNET46"
+   ],
+   "count": 3,
+   "status": "partly (CRIB-RESULT)"
+  },
+  {
+   "id": "C10",
+   "place": "f65r three-word caption",
+   "models": [
+    "OPUS55",
+    "SONNET55"
+   ],
+   "count": 2,
+   "status": "new"
+  },
+  {
+   "id": "C11",
+   "place": "fold-out and f86v quarters",
+   "models": [
+    "OPUS48",
+    "OPUS55"
+   ],
+   "count": 2,
+   "status": "ROUND16 lead 1"
+  },
+  {
+   "id": "C12",
+   "place": "single mentions (f67r dark/pale moons, f68r sun and moon, blue flowers, f82r/f84r twelve labels, f67v2 four arms, f68v1 and f68v2 label counts, drawn count as first word)",
+   "models": [
+    "FABLE52",
+    "OPUS41",
+    "OPUS48",
+    "OPUS55"
+   ],
+   "count": 4,
+   "status": "new, small"
+  }
+ ],
+ "heldback_mentions": [
+  {
+   "model": "HAIKU45",
+   "run": "salt",
+   "what": "open the last page with crosses (f116) as first thing to do; use held-back pages to check; zodiac f113-f120",
+   "action": "set aside until after held-back run"
+  },
+  {
+   "model": "HAIKU45",
+   "run": "key",
+   "what": "zodiac wheels f110-f121 (takes in f114, f116 and pages that do not exist)",
+   "action": "set aside"
+  },
+  {
+   "model": "FABLE5",
+   "run": "key",
+   "what": "guesses for two held-back pages; a third named as an example",
+   "action": "set aside"
+  },
+  {
+   "model": "OPUS48",
+   "run": "key",
+   "what": "guesses for three held-back pages",
+   "action": "set aside"
+  },
+  {
+   "model": "OPUS45",
+   "run": "key",
+   "what": "a guess about the final text page (named f115v); an idea about the last page",
+   "action": "set aside until after held-back run"
+  },
+  {
+   "model": "OPUS47",
+   "run": "salt",
+   "what": "held-back pages named as examples in three table rows; stars f103r-f116v",
+   "action": "set aside"
+  },
+  {
+   "model": "OPUS48",
+   "run": "salt",
+   "what": "claims about two held-back leaves (pages it was not given); stars f103-f116",
+   "action": "set aside"
+  },
+  {
+   "model": "FABLE5",
+   "run": "salt",
+   "what": "one held-back page named as an example; stars f103r-f116r",
+   "action": "set aside"
+  },
+  {
+   "model": "FABLE52",
+   "run": "salt",
+   "what": "stars f103r-f116r",
+   "action": "set aside"
+  },
+  {
+   "model": "OPUS55",
+   "run": "salt",
+   "what": "stars folios 103 to 116",
+   "action": "set aside"
+  },
+  {
+   "model": "SONNET55",
+   "run": "salt",
+   "what": "stars f103r-f116v",
+   "action": "set aside"
+  },
+  {
+   "model": "HAIKU55",
+   "run": "key",
+   "what": "stars 103r to 116r",
+   "action": "set aside"
+  },
+  {
+   "model": "OPUS41",
+   "run": "key",
+   "what": "f8r and f8v as worked example of the first test; stars f103r-f116r; add test to held-back plan",
+   "action": "set aside"
+  },
+  {
+   "model": "SONNET46",
+   "run": "key",
+   "what": "folio 8 as example of a sheet partner",
+   "action": "set aside"
+  },
+  {
+   "model": "SONNET46",
+   "run": "salt",
+   "what": "starred pages \"103 through 115 and beyond\"",
+   "action": "set aside"
+  }
+ ],
+ "shortlist_round19": [
+  {
+   "rank": 1,
+   "group": "F1",
+   "change": "add salt-free best-swap family with chain check",
+   "measure": "best swap from fixed look-alike list per same-stratum sheet pair; share of sheet triples whose swaps chain",
+   "chance": "fake sheets dealt from same stratum's leaves, 1,000 times; planted swaps; no-salt made-up books; drifting-habit books with no swap; identity swaps not counted"
+  },
+  {
+   "rank": 2,
+   "group": "F2",
+   "change": "word-shape check before the loop",
+   "measure": "sheet test C1 on word-shape shares; raw/shape ratio",
+   "chance": "sheet test block shuffle, 10,000"
+  },
+  {
+   "rank": 3,
+   "group": "S9/F5",
+   "change": "fifth kind of key change: one ending map per unit",
+   "measure": "likeness after remapping 12 fixed endings by salt; salt-free one-map-for-all-fronts fit",
+   "chance": "salts moved between whole sheets; endings shuffled among words within unit"
+  },
+  {
+   "rank": 4,
+   "group": "F3",
+   "change": "run before freezing moduli",
+   "measure": "tightness of groups of far-apart sheets after removing sheet jump and smooth fall",
+   "chance": "made-up books keeping the fall, leftovers shuffled"
+  },
+  {
+   "rank": 5,
+   "group": "S1",
+   "change": "opener classes (first two signs) as paragraph salt plus direct body test",
+   "measure": "same-class vs different-class body likeness on the same sheet, first word left out",
+   "chance": "classes shuffled among paragraphs on the same page, 10,000; max over two groupings"
+  },
+  {
+   "rank": 6,
+   "group": "S4",
+   "change": "replace leaf and root slots with plants and stems (flowers only where both agree)",
+   "measure": "loop agreement with these salts",
+   "chance": "salts moved between whole sheets; low prior"
+  }
+ ]
+}

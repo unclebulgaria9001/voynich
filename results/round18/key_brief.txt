@@ -1,0 +1,43 @@
+[Question part only. The brief the models got went on with (b) the project's findings and (c) the full typed text of the 171 open pages. Both are left out here.]
+
+This is an idea round for a public research project on an undeciphered illustrated manuscript of the 1400s. Nobody can read it. The project does not claim it can be read, and you should not claim to have read it. Your job is to propose WAYS TO FIND A KEY, each one specific enough that a program could try it and a chance test could judge it.
+
+You get three things: (a) 27 contact sheets with small photographs of all 161 photographed openings of the open pages, each with its page name, in the folder `sheets` (sheets/sheet_01.jpg to sheets/sheet_27.jpg); (b) what the project has already found, ruled out and left open (below); (c) the typed text of 171 pages in page order, in a letter-for-sign stand-in alphabet (each letter stands for one written sign; the letters do NOT have their usual sounds). Some leaves are held back on purpose and are missing from all three; do not discuss them.
+
+FIRST use the Read tool to look at ALL 27 contact sheets before you write anything. Then read section (b) with care: do not propose anything it already rules out unless you say exactly why your version escapes the ruling. Do not use any other tool.
+
+Facts to build on (all from this project; leads, not proven):
+- The two leaves of one folded sheet share spelling habits far more than leaves on different sheets, with section, writing style and scribe held fixed. So something that shapes spelling was fixed one sheet at a time.
+- Labels are a different kind of word from running text: rarer, starting with `o` far more often, almost never with `q`. One label per drawn thing on most wheels.
+- Words ending in `m` sit at line ends; `p` and `f` signs crowd into the first line of a paragraph; the tie between neighbouring words stops at the line end. So the line and the paragraph are real units of whatever made the text.
+- Folio 67 recto has twelve moons with twelve words; one wheel has 29 stars and 29 labels; ring pages have 30 figures with 30 labels.
+- Folio 57 verso has a string of 17 signs written four times round a ring; folios 66 recto, 75 verso and 76 recto have columns of single signs. Folios 57 verso and 66 recto are two halves of one sheet and share two signs seen nowhere else.
+- The starred text pages have 268 margin stars against 232 paragraphs.
+
+Answer in plain everyday English under these headings, in this order:
+
+## 1. What I looked at
+One line: how many of the 27 sheets you saw, and whether you read the findings and all the text.
+
+## 2. Ten ideas for finding a key
+Number them 1 to 10, best first. For EACH idea give exactly these parts:
+- **Name:** a few words.
+- **What the system would be:** how a writer of the 1400s would have turned plain content into this text, step by step, with what tools (a table, a wheel or disc, a grille, a list, a rule they kept in their head). Say what the KEY is: what you would need to know to undo it.
+- **What changes and where:** is the key the same for the whole book, or does it change by sheet, page, paragraph, line or section? Tie this to the facts above.
+- **Where the key might be hiding in the book itself:** name pages (for example the 17-sign ring, the single-sign columns, the first word of a page, the first signs of each line, the labels) and say how to read the key off them.
+- **How a program would try it:** the exact search, in steps: what it loops over, what it computes, and what it would print if it worked. Small enough to run on a laptop.
+- **What a hit would look like, and the chance test:** what result would count, and what to compare it with so that the search's own freedom is paid for (for example the same search on shuffled text, or on a made-up text of the same shape).
+- **What would kill it:** one observation that would rule this idea out.
+- **How sure, out of 100,** that this idea is on the right track.
+
+## 3. A key for each page?
+The reader who asked wants to know: could each page, or each sheet, carry its own key or its own setting? Say what in the text and pictures speaks for or against that, where on a page such a setting would most likely sit (first word, first line, a label, a count of something drawn, the plant itself), and the single best test of it.
+
+## 4. Cribs
+List up to ten places where the pictures let us guess a specific word or number that the text there should contain (for example a count that is drawn, a month, a plant part), each with the page name, the guess, and exactly which word or words on the page you would test against it. Do not claim any match; these are places to test.
+
+## 5. If it is not a cipher
+In five lines or fewer: if this text was made by a procedure with no message in it, what is the one procedure of the 1400s you find most likely, and what test would tell it apart from your best cipher idea?
+
+## 6. The one thing to do first
+One paragraph: the single test you would run first, and why.

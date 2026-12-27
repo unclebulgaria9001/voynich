@@ -197,6 +197,9 @@ Open:
   ([issue 1](https://github.com/unclebulgaria9001/voynich/issues/1)). On reading it, it has no pages, labels or
   line ends, so it cannot make the sheet, label or line-end effects above; a planned test of its text waits until
   after the held-back run.
+- Whether one fixed method with a setting that changes from sheet to sheet or page to page (a "salt") could have made
+  the text. Eleven Claude models suggested ways to look for one: ideas only, nothing tested
+  ([ROUND18.md](ROUND18.md)).
 - What the last page says (the lines with crosses, in ordinary letters mixed with the book's script). It is on a
   held-back leaf and has not been opened.
 - Music notation: cannot tell; the test was blind even to real chant, first half only ([MUSIC.md](MUSIC.md)).
@@ -211,6 +214,8 @@ Open:
 2. Round 17, being planned and not yet run: a search of the few places where the pictures suggest what the text says
    (the twelve moon words, the wheels with counted labels, the 17-sign string), and two picture-and-word tests: does
    every page with stars drawn on it share a word, and do pages with similar pictures on different sheets share words?
+   Beside it, round 18 collected ideas for a key and for a setting that changes through the book
+   ([ROUND18.md](ROUND18.md)); the new ones are in the backlog.
 3. Proposed, not approved: a second held-back plan that would check 7 newer leads on the same 21 leaves, straight
    after the first run. It runs only if the project's owner says yes; otherwise the first plan runs alone and this one
    lapses ([HELDBACK2-PLAN.md](HELDBACK2-PLAN.md)).
@@ -397,6 +402,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
 | [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
 | [ROUND17.md](ROUND17.md) | Round 17, being planned and not run: a reader asked whether anyone has seen a key and whether anything can be brute-forced. A search of the few places where a picture suggests what the words should be (the twelve moon words, the star wheels), and a test of whether plant pages with alike pictures on different sheets share words. Says what is searched, what is not, and why |
+| [ROUND18.md](ROUND18.md) | Round 18: eleven Claude models suggested ways to find a key, and ways the book could use a "salt" (a setting that changes from one part to the next). Their ideas grouped, checked against what is already tested, and a shortlist. Ideas only, nothing tested, one model family |
 | [RELAY-NOTES.md](RELAY-NOTES.md) | Round 15's full relay notes: what each of the six readers saw, page by page, its verdict on every lead, and the final ranking (leads and observations only) |
 | [WHOLE-LOOK.md](WHOLE-LOOK.md) | Round 15's first step: one reader's look at the whole book, which ran out of room; its 8 leads went into the relay |
 | `src/`, `tests/` | The code and its tests |

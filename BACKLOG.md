@@ -8,7 +8,7 @@ Every one of these needs something counted from the pictures. Those counts must 
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
-Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving run and the blind plant counts.
+Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving run, the blind plant counts and round 18.
 
 ## First in line
 
@@ -78,6 +78,19 @@ Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving 
 | backlog | Section changes inside one scribe's pages, with sheets kept together | Each side-minus-side difference given a range that allows for sheet-to-sheet as well as page-to-page variation, and a whole-sheet shuffle; recount which of the 6 changes still pass | [SHEET-AUDIT.md](SHEET-AUDIT.md), re-run 5 |
 | rule from now on | Label tests use the whole-text shuffle | Any label test hands each unit another unit's whole text, keeping each unit's labels together, rather than dealing label words one at a time. The one-at-a-time shuffle looked too tidy when a label word repeats inside a unit, and let a true "nothing" pass | [GERARD-PROOF.md](GERARD-PROOF.md), "A flaw found in the label test's chance test" |
 | rule from now on | Leaf and root counts are not usable as a setting | In tests that need something counted from the plant pictures, use flowers, petals, stems, plants or text blocks. Leaves, root parts, root tips and branch points disagreed between two blind counters on about half the pages | [BLINDCOUNT.md](BLINDCOUNT.md) |
+
+## Ideas from round 18 (27 December 2026)
+
+Ideas from eleven Claude models, one model family. Nothing here has been tested. Round 19, a planned loop over changing
+settings that is not published yet, does not cover these as written.
+
+| Status | Test | What is compared | From |
+|---|---|---|---|
+| backlog | Do small sign swaps between sheets chain together? | For each pair of sheets in one style, scribe and section, the best swap from a short fixed list; then whether the swap from sheet A to B followed by B to C equals A to C. Against leaves dealt into fake sheets, and made-up books whose habits drift with no swap | [ROUND18.md](ROUND18.md), shortlist 1 |
+| backlog | Is the sheet effect still there in word shapes? | The sheet test's main number worked out on the pattern of repeated signs in each word, which no sign-for-sign swap can change. A swap for each sheet predicts a smaller effect; a habit predicts the same | [ROUND18.md](ROUND18.md), shortlist 2 |
+| backlog | Does one swap of word endings explain a whole sheet? | Whether one map of endings explains the difference between two sheets for every word front at once, against endings shuffled among the words of each unit | [ROUND18.md](ROUND18.md), shortlist 3 |
+| backlog | Do sheet habits come back on far-apart sheets, or drift? | After taking out the sheet effect and the smooth fall with distance, whether what is left falls into groups that include far-apart sheets, against made-up books that only drift | [ROUND18.md](ROUND18.md), shortlist 4 |
+| backlog | Do paragraphs that open alike read alike? | Paragraphs grouped by the first two signs of their first word, that word left out: are bodies in one group more alike than other bodies on the same sheet? Openers shuffled within a page. Round 19 uses only the first sign, as a setting; this direct comparison is separate | [ROUND18.md](ROUND18.md), shortlist 5 |
 
 ## Waiting on a decision, not on work
 
