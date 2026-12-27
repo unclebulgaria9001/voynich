@@ -1,0 +1,62 @@
+{
+ "what": "made-up books only; invented shapes; see FLAIR-PLAN.md",
+ "reps": 60,
+ "shuffles": 199,
+ "paragraphs with body of 15+ words": 415,
+ "cells": [
+  {
+   "cell": "shape habit 0.10, even, cell page",
+   "p<=0.05": 0.5,
+   "p<=0.01": 0.26666666666666666,
+   "paragraphs in mixed cells, mean": 240.2
+  },
+  {
+   "cell": "shape habit 0.10, even, cell page+letter",
+   "p<=0.05": 0.6333333333333333,
+   "p<=0.01": 0.36666666666666664,
+   "paragraphs in mixed cells, mean": 129.51666666666668
+  },
+  {
+   "cell": "shape habit 0.20, even, cell page",
+   "p<=0.05": 0.9166666666666666,
+   "p<=0.01": 0.8333333333333334,
+   "paragraphs in mixed cells, mean": 243.51666666666668
+  },
+  {
+   "cell": "shape habit 0.20, even, cell page+letter",
+   "p<=0.05": 0.8666666666666667,
+   "p<=0.01": 0.6833333333333333,
+   "paragraphs in mixed cells, mean": 129.83333333333334
+  },
+  {
+   "cell": "shape habit 0.20, skewed, cell page",
+   "p<=0.05": 0.6166666666666667,
+   "p<=0.01": 0.43333333333333335,
+   "paragraphs in mixed cells, mean": 216.23333333333332
+  },
+  {
+   "cell": "shape habit 0.40, skewed, cell page",
+   "p<=0.05": 0.95,
+   "p<=0.01": 0.8833333333333333,
+   "paragraphs in mixed cells, mean": 213.05
+  },
+  {
+   "cell": "shape habit 0.20, even, half kept, cell page",
+   "p<=0.05": 0.6833333333333333,
+   "p<=0.01": 0.5666666666666667,
+   "paragraphs in mixed cells, mean": 141.56666666666666
+  },
+  {
+   "cell": "two common signs trade places, even, cell page",
+   "p<=0.05": 0.9833333333333333,
+   "p<=0.01": 0.9833333333333333,
+   "paragraphs in mixed cells, mean": 241.53333333333333
+  },
+  {
+   "cell": "two common signs trade places, skewed, cell page",
+   "p<=0.05": 0.9833333333333333,
+   "p<=0.01": 0.85,
+   "paragraphs in mixed cells, mean": 218.1
+  }
+ ]
+}

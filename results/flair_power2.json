@@ -1,0 +1,261 @@
+{
+ "what": "made-up signs and lines only; see FLAIR-PLAN.md",
+ "order test (share of next-door steps q, share of ring shapes, share of signs lost): p<=0.05, p<=0.01": {
+  "n=34 q=0.0 ring share=0.8 lost=0.0": [
+   0.02,
+   0.0
+  ],
+  "n=34 q=0.0 ring share=0.8 lost=0.2": [
+   0.0225,
+   0.005
+  ],
+  "n=34 q=0.15 ring share=0.8 lost=0.0": [
+   0.49,
+   0.245
+  ],
+  "n=34 q=0.15 ring share=0.8 lost=0.2": [
+   0.3525,
+   0.16
+  ],
+  "n=34 q=0.3 ring share=0.8 lost=0.0": [
+   0.91,
+   0.78
+  ],
+  "n=34 q=0.3 ring share=0.8 lost=0.2": [
+   0.7725,
+   0.5725
+  ],
+  "n=34 q=0.5 ring share=0.8 lost=0.0": [
+   1.0,
+   1.0
+  ],
+  "n=34 q=0.5 ring share=0.8 lost=0.2": [
+   0.9775,
+   0.8975
+  ],
+  "n=34 q=1.0 ring share=0.8 lost=0.0": [
+   1.0,
+   1.0
+  ],
+  "n=34 q=1.0 ring share=0.8 lost=0.2": [
+   1.0,
+   1.0
+  ],
+  "n=15 q=0.0 ring share=0.8 lost=0.0": [
+   0.0175,
+   0.0025
+  ],
+  "n=15 q=0.0 ring share=0.8 lost=0.2": [
+   0.0175,
+   0.0025
+  ],
+  "n=15 q=0.15 ring share=0.8 lost=0.0": [
+   0.2025,
+   0.08
+  ],
+  "n=15 q=0.15 ring share=0.8 lost=0.2": [
+   0.1225,
+   0.0475
+  ],
+  "n=15 q=0.3 ring share=0.8 lost=0.0": [
+   0.545,
+   0.32
+  ],
+  "n=15 q=0.3 ring share=0.8 lost=0.2": [
+   0.3775,
+   0.155
+  ],
+  "n=15 q=0.5 ring share=0.8 lost=0.0": [
+   0.8825,
+   0.72
+  ],
+  "n=15 q=0.5 ring share=0.8 lost=0.2": [
+   0.685,
+   0.475
+  ],
+  "n=15 q=1.0 ring share=0.8 lost=0.0": [
+   1.0,
+   1.0
+  ],
+  "n=15 q=1.0 ring share=0.8 lost=0.2": [
+   0.965,
+   0.8875
+  ],
+  "n=9 q=0.0 ring share=0.8 lost=0.0": [
+   0.03,
+   0.005
+  ],
+  "n=9 q=0.0 ring share=0.8 lost=0.2": [
+   0.0025,
+   0.0
+  ],
+  "n=9 q=0.15 ring share=0.8 lost=0.0": [
+   0.125,
+   0.0325
+  ],
+  "n=9 q=0.15 ring share=0.8 lost=0.2": [
+   0.055,
+   0.0125
+  ],
+  "n=9 q=0.3 ring share=0.8 lost=0.0": [
+   0.2575,
+   0.085
+  ],
+  "n=9 q=0.3 ring share=0.8 lost=0.2": [
+   0.15,
+   0.0325
+  ],
+  "n=9 q=0.5 ring share=0.8 lost=0.0": [
+   0.5825,
+   0.325
+  ],
+  "n=9 q=0.5 ring share=0.8 lost=0.2": [
+   0.3525,
+   0.1675
+  ],
+  "n=9 q=1.0 ring share=0.8 lost=0.0": [
+   1.0,
+   0.945
+  ],
+  "n=9 q=1.0 ring share=0.8 lost=0.2": [
+   0.72,
+   0.47
+  ],
+  "n=6 q=0.0 ring share=0.8 lost=0.0": [
+   0.0,
+   0.0
+  ],
+  "n=6 q=0.0 ring share=0.8 lost=0.2": [
+   0.0,
+   0.0
+  ],
+  "n=6 q=0.15 ring share=0.8 lost=0.0": [
+   0.0175,
+   0.0075
+  ],
+  "n=6 q=0.15 ring share=0.8 lost=0.2": [
+   0.015,
+   0.0025
+  ],
+  "n=6 q=0.3 ring share=0.8 lost=0.0": [
+   0.105,
+   0.0025
+  ],
+  "n=6 q=0.3 ring share=0.8 lost=0.2": [
+   0.035,
+   0.0
+  ],
+  "n=6 q=0.5 ring share=0.8 lost=0.0": [
+   0.2175,
+   0.04
+  ],
+  "n=6 q=0.5 ring share=0.8 lost=0.2": [
+   0.0775,
+   0.01
+  ],
+  "n=6 q=1.0 ring share=0.8 lost=0.0": [
+   0.625,
+   0.24
+  ],
+  "n=6 q=1.0 ring share=0.8 lost=0.2": [
+   0.2925,
+   0.0675
+  ]
+ },
+ "rare ring shapes: chance of k or more among n signs at a rate": {
+  "n=34 k=3 rate=0.01": 0.0047,
+  "n=34 k=3 rate=0.02": 0.0302,
+  "n=34 k=3 rate=0.05": 0.2407,
+  "n=34 k=3 rate=0.1": 0.6745,
+  "n=34 k=3 rate=0.2": 0.9774,
+  "n=34 k=3 rate=0.41": 1.0,
+  "n=34 k=4 rate=0.01": 0.0004,
+  "n=34 k=4 rate=0.02": 0.0046,
+  "n=34 k=4 rate=0.05": 0.0881,
+  "n=34 k=4 rate=0.1": 0.4462,
+  "n=34 k=4 rate=0.2": 0.93,
+  "n=34 k=4 rate=0.41": 1.0,
+  "n=15 k=2 rate=0.01": 0.0096,
+  "n=15 k=2 rate=0.02": 0.0353,
+  "n=15 k=2 rate=0.05": 0.171,
+  "n=15 k=2 rate=0.1": 0.451,
+  "n=15 k=2 rate=0.2": 0.8329,
+  "n=15 k=2 rate=0.41": 0.9958,
+  "n=15 k=3 rate=0.01": 0.0004,
+  "n=15 k=3 rate=0.02": 0.003,
+  "n=15 k=3 rate=0.05": 0.0362,
+  "n=15 k=3 rate=0.1": 0.1841,
+  "n=15 k=3 rate=0.2": 0.602,
+  "n=15 k=3 rate=0.41": 0.9773
+ },
+ "table test (share of lines that obey): p<=0.05, p<=0.01": {
+  "n=34 f=0.0": [
+   0.0225,
+   0.0025
+  ],
+  "n=34 f=0.3": [
+   0.3125,
+   0.1425
+  ],
+  "n=34 f=0.5": [
+   0.805,
+   0.65
+  ],
+  "n=34 f=0.8": [
+   1.0,
+   0.9975
+  ],
+  "n=15 f=0.0": [
+   0.0175,
+   0.0075
+  ],
+  "n=15 f=0.3": [
+   0.0925,
+   0.0275
+  ],
+  "n=15 f=0.5": [
+   0.29,
+   0.1325
+  ],
+  "n=15 f=0.8": [
+   0.85,
+   0.69
+  ]
+ },
+ "f66r paragraph lines": 32,
+ "f66r words per line, first word left out, median": 8.0,
+ "line test: p<=0.05, p<=0.01": {
+  "habit 0.0": [
+   0.04,
+   0.005
+  ],
+  "disc 1.0": [
+   1.0,
+   1.0
+  ],
+  "disc 0.5": [
+   0.87,
+   0.625
+  ],
+  "disc 0.25": [
+   0.27,
+   0.105
+  ],
+  "habit 0.4": [
+   0.43,
+   0.2
+  ],
+  "habit 0.2": [
+   0.23,
+   0.075
+  ],
+  "disc 1.0, only 9 lines": [
+   0.955,
+   0.715
+  ],
+  "disc 1.0, only 6 lines": [
+   0.325,
+   0.005
+  ]
+ }
+}
