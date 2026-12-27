@@ -1,0 +1,21 @@
+{
+ "what": "rank correlation of alphabet position with commonness rank (positive = earlier letters commoner)",
+ "alphabet": "abcdefghiklmnopqrstuxyz",
+ "results": {
+  "latin": {
+   "all letters": 0.168,
+   "first letters": 0.367,
+   "last letters": 0.209
+  },
+  "italian": {
+   "all letters": 0.274,
+   "first letters": 0.525,
+   "last letters": 0.308
+  },
+  "german": {
+   "all letters": 0.208,
+   "first letters": 0.243,
+   "last letters": 0.057
+  }
+ }
+}

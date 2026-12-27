@@ -1,0 +1,610 @@
+{
+"family": "A",
+"cell": "scrambled",
+"types": [
+"T1",
+"T2"
+],
+"cases": [
+{
+"set": "A_moon",
+"list": "signs_greek",
+"scores": [
+4.015,
+0.575
+],
+"p per type": [
+0.001,
+0.003
+],
+"family p": 0.000999000999000999,
+"check p": 0.04918032786885246,
+"lead": true
+},
+{
+"set": "A_moon",
+"list": "months_greek",
+"scores": [
+5.015,
+0.372
+],
+"p per type": [
+0.001,
+0.6753
+],
+"family p": 0.000999000999000999,
+"check p": 0.14754098360655737,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_arabic_syriac",
+"scores": [
+3.012,
+0.419
+],
+"p per type": [
+0.001,
+0.2188
+],
+"family p": 0.000999000999000999,
+"check p": 0.5901639344262295,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_italian",
+"scores": [
+3.011,
+0.433
+],
+"p per type": [
+0.001,
+0.1389
+],
+"family p": 0.000999000999000999,
+"check p": 0.3442622950819672,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_occitan",
+"scores": [
+3.012,
+0.479
+],
+"p per type": [
+0.001,
+0.034
+],
+"family p": 0.000999000999000999,
+"check p": 0.06557377049180328,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_spanish",
+"scores": [
+3.011,
+0.344
+],
+"p per type": [
+0.001,
+0.9241
+],
+"family p": 0.000999000999000999,
+"check p": 0.9344262295081968,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_hebrew",
+"scores": [
+4.011,
+0.396
+],
+"p per type": [
+0.001,
+0.4016
+],
+"family p": 0.000999000999000999,
+"check p": 0.4426229508196721,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_greek",
+"scores": [
+3.012,
+0.558
+],
+"p per type": [
+0.001,
+0.003
+],
+"family p": 0.000999000999000999,
+"check p": 0.01639344262295082,
+"lead": true
+},
+{
+"set": "A_moon",
+"list": "months_czech",
+"scores": [
+2.011,
+0.356
+],
+"p per type": [
+0.015,
+0.8342
+],
+"family p": 0.028971028971028972,
+"check p": null,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_spanish",
+"scores": [
+3.009,
+0.374
+],
+"p per type": [
+0.004,
+0.6494
+],
+"family p": 0.006993006993006993,
+"check p": 0.9344262295081968,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_spanish",
+"scores": [
+3.011,
+0.425
+],
+"p per type": [
+0.001,
+0.1788
+],
+"family p": 0.000999000999000999,
+"check p": 0.6065573770491803,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_greek",
+"scores": [
+3.014,
+0.471
+],
+"p per type": [
+0.001,
+0.045
+],
+"family p": 0.000999000999000999,
+"check p": 0.45901639344262296,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_german",
+"scores": [
+4.015,
+0.314
+],
+"p per type": [
+0.001,
+0.996
+],
+"family p": 0.000999000999000999,
+"check p": 0.3770491803278688,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_hebrew",
+"scores": [
+6.012,
+0.366
+],
+"p per type": [
+0.001,
+0.7323
+],
+"family p": 0.000999000999000999,
+"check p": 0.04918032786885246,
+"lead": true
+},
+{
+"set": "A_moon",
+"list": "signs_greek",
+"scores": [
+4.015,
+0.53
+],
+"p per type": [
+0.001,
+0.004
+],
+"family p": 0.000999000999000999,
+"check p": 0.22950819672131148,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_italian",
+"scores": [
+3.011,
+0.397
+],
+"p per type": [
+0.001,
+0.3896
+],
+"family p": 0.000999000999000999,
+"check p": 0.7868852459016393,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_occitan",
+"scores": [
+3.012,
+0.387
+],
+"p per type": [
+0.001,
+0.4935
+],
+"family p": 0.000999000999000999,
+"check p": 0.9016393442622951,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_greek",
+"scores": [
+4.014,
+0.434
+],
+"p per type": [
+0.001,
+0.1369
+],
+"family p": 0.000999000999000999,
+"check p": 0.5081967213114754,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_catalan",
+"scores": [
+3.012,
+0.355
+],
+"p per type": [
+0.001,
+0.8472
+],
+"family p": 0.000999000999000999,
+"check p": 0.8852459016393442,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_hebrew",
+"scores": [
+3.011,
+0.359
+],
+"p per type": [
+0.001,
+0.8182
+],
+"family p": 0.000999000999000999,
+"check p": 0.7868852459016393,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_latin",
+"scores": [
+3.012,
+0.375
+],
+"p per type": [
+0.001,
+0.6464
+],
+"family p": 0.000999000999000999,
+"check p": 0.7704918032786885,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_latin",
+"scores": [
+5.014,
+0.423
+],
+"p per type": [
+0.001,
+0.1908
+],
+"family p": 0.000999000999000999,
+"check p": 0.16393442622950818,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_italian",
+"scores": [
+4.012,
+0.414
+],
+"p per type": [
+0.001,
+0.2597
+],
+"family p": 0.000999000999000999,
+"check p": 0.3770491803278688,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_czech",
+"scores": [
+2.009,
+0.433
+],
+"p per type": [
+0.2567,
+0.1399
+],
+"family p": 0.15684315684315683,
+"check p": null,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_hebrew",
+"scores": [
+3.011,
+0.345
+],
+"p per type": [
+0.001,
+0.9211
+],
+"family p": 0.000999000999000999,
+"check p": 1.0,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_catalan",
+"scores": [
+3.012,
+0.39
+],
+"p per type": [
+0.001,
+0.4745
+],
+"family p": 0.000999000999000999,
+"check p": 0.8688524590163934,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_czech",
+"scores": [
+4.013,
+0.469
+],
+"p per type": [
+0.001,
+0.046
+],
+"family p": 0.000999000999000999,
+"check p": 0.26229508196721313,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_french",
+"scores": [
+4.012,
+0.384
+],
+"p per type": [
+0.001,
+0.5455
+],
+"family p": 0.000999000999000999,
+"check p": 0.4918032786885246,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_german",
+"scores": [
+3.009,
+0.366
+],
+"p per type": [
+0.004,
+0.7293
+],
+"family p": 0.006993006993006993,
+"check p": 1.0,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_venetian",
+"scores": [
+4.009,
+0.371
+],
+"p per type": [
+0.001,
+0.6873
+],
+"family p": 0.000999000999000999,
+"check p": 0.7540983606557377,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_catalan",
+"scores": [
+3.01,
+0.357
+],
+"p per type": [
+0.002,
+0.8312
+],
+"family p": 0.002997002997002997,
+"check p": 0.9344262295081968,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_spanish",
+"scores": [
+4.012,
+0.422
+],
+"p per type": [
+0.001,
+0.1968
+],
+"family p": 0.000999000999000999,
+"check p": 0.39344262295081966,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_catalan",
+"scores": [
+4.011,
+0.432
+],
+"p per type": [
+0.001,
+0.1429
+],
+"family p": 0.000999000999000999,
+"check p": 0.6065573770491803,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_arabic",
+"scores": [
+4.012,
+0.46
+],
+"p per type": [
+0.001,
+0.0649
+],
+"family p": 0.000999000999000999,
+"check p": 0.22950819672131148,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_french",
+"scores": [
+4.014,
+0.377
+],
+"p per type": [
+0.001,
+0.6214
+],
+"family p": 0.000999000999000999,
+"check p": 0.22950819672131148,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_greek",
+"scores": [
+4.015,
+0.479
+],
+"p per type": [
+0.001,
+0.034
+],
+"family p": 0.000999000999000999,
+"check p": 0.3114754098360656,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_occitan",
+"scores": [
+3.013,
+0.401
+],
+"p per type": [
+0.001,
+0.3497
+],
+"family p": 0.000999000999000999,
+"check p": 0.8360655737704918,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_latin",
+"scores": [
+3.012,
+0.359
+],
+"p per type": [
+0.001,
+0.8192
+],
+"family p": 0.000999000999000999,
+"check p": 0.9672131147540983,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_catalan",
+"scores": [
+3.012,
+0.388
+],
+"p per type": [
+0.001,
+0.4835
+],
+"family p": 0.000999000999000999,
+"check p": 0.8852459016393442,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_occitan",
+"scores": [
+4.012,
+0.419
+],
+"p per type": [
+0.001,
+0.2228
+],
+"family p": 0.000999000999000999,
+"check p": 0.6229508196721312,
+"lead": false
+}
+]
+}

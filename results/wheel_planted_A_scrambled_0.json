@@ -1,0 +1,694 @@
+{
+"family": "A",
+"cell": "scrambled",
+"setting": [
+"sub",
+"scramble",
+"random"
+],
+"start": 0,
+"count": 40,
+"seconds": 114.9,
+"cases": [
+{
+"set": "A_rim",
+"list": "signs_german",
+"alignment": [
+2,
+-1,
+0
+],
+"scores": [
+4.014,
+0.3717
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.6119402985074627,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_german",
+"alignment": [
+11,
+-1,
+0
+],
+"scores": [
+3.015,
+0.3892
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.7711442786069652,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_italian",
+"alignment": [
+1,
+-1,
+0
+],
+"scores": [
+3.012,
+0.3764
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.8557213930348259,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_czech",
+"alignment": [
+1,
+1,
+0
+],
+"scores": [
+4.009,
+0.4483
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5621890547263682,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_czech",
+"alignment": [
+11,
+-1,
+0
+],
+"scores": [
+3.011,
+0.4283
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.6119402985074627,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_arabic",
+"alignment": [
+5,
+1,
+0
+],
+"scores": [
+3.009,
+0.4072
+],
+"minp": 0.003996003996003996,
+"family_p": 0.006993006993006993,
+"check_p": 0.6766169154228856,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_arabic",
+"alignment": [
+6,
+-1,
+0
+],
+"scores": [
+4.011,
+0.3894
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5174129353233831,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_italian",
+"alignment": [
+10,
+1,
+0
+],
+"scores": [
+5.014,
+0.48
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.1044776119402985,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_czech",
+"alignment": [
+4,
+1,
+0
+],
+"scores": [
+3.012,
+0.3865
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.8009950248756219,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_czech",
+"alignment": [
+4,
+1,
+0
+],
+"scores": [
+4.012,
+0.4464
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.19900497512437812,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_venetian",
+"alignment": [
+7,
+1,
+0
+],
+"scores": [
+3.013,
+0.4041
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.7412935323383084,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_spanish",
+"alignment": [
+9,
+1,
+0
+],
+"scores": [
+4.013,
+0.4316
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.30845771144278605,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_catalan",
+"alignment": [
+3,
+1,
+0
+],
+"scores": [
+4.011,
+0.3541
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.582089552238806,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_french",
+"alignment": [
+9,
+1,
+0
+],
+"scores": [
+3.011,
+0.417
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5124378109452736,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_french",
+"alignment": [
+0,
+-1,
+0
+],
+"scores": [
+4.012,
+0.3591
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5771144278606966,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_greek",
+"alignment": [
+1,
+-1,
+0
+],
+"scores": [
+3.012,
+0.3989
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.7711442786069652,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_french",
+"alignment": [
+10,
+1,
+0
+],
+"scores": [
+4.011,
+0.4766
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.22388059701492538,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_italian",
+"alignment": [
+0,
+-1,
+0
+],
+"scores": [
+3.013,
+0.4262
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.44776119402985076,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_czech",
+"alignment": [
+10,
+1,
+0
+],
+"scores": [
+4.011,
+0.36
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5621890547263682,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_spanish",
+"alignment": [
+10,
+-1,
+0
+],
+"scores": [
+3.011,
+0.4063
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.6019900497512438,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_spanish",
+"alignment": [
+6,
+1,
+0
+],
+"scores": [
+3.013,
+0.3888
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5771144278606966,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_german",
+"alignment": [
+2,
+-1,
+0
+],
+"scores": [
+3.012,
+0.3263
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.9950248756218906,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_hebrew",
+"alignment": [
+0,
+-1,
+0
+],
+"scores": [
+4.01,
+0.3703
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.43283582089552236,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_greek",
+"alignment": [
+8,
+-1,
+0
+],
+"scores": [
+4.013,
+0.3858
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.5920398009950248,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_french",
+"alignment": [
+4,
+1,
+0
+],
+"scores": [
+3.012,
+0.3519
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.9154228855721394,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_spanish",
+"alignment": [
+2,
+1,
+0
+],
+"scores": [
+5.012,
+0.4416
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.21393034825870647,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_hebrew",
+"alignment": [
+0,
+1,
+0
+],
+"scores": [
+3.01,
+0.4181
+],
+"minp": 0.001998001998001998,
+"family_p": 0.002997002997002997,
+"check_p": 0.6119402985074627,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_german",
+"alignment": [
+3,
+-1,
+0
+],
+"scores": [
+3.014,
+0.5163
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.0945273631840796,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_venetian",
+"alignment": [
+10,
+-1,
+0
+],
+"scores": [
+3.011,
+0.3325
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.9751243781094527,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_spanish",
+"alignment": [
+8,
+1,
+0
+],
+"scores": [
+3.011,
+0.4025
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.8059701492537313,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_occitan",
+"alignment": [
+4,
+1,
+0
+],
+"scores": [
+3.01,
+0.3555
+],
+"minp": 0.001998001998001998,
+"family_p": 0.002997002997002997,
+"check_p": 0.9701492537313433,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "months_german",
+"alignment": [
+8,
+1,
+0
+],
+"scores": [
+4.012,
+0.4704
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.26865671641791045,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_spanish",
+"alignment": [
+3,
+1,
+0
+],
+"scores": [
+3.012,
+0.3947
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.7611940298507462,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_french",
+"alignment": [
+5,
+-1,
+0
+],
+"scores": [
+4.013,
+0.3531
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.4129353233830846,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_occitan",
+"alignment": [
+6,
+-1,
+0
+],
+"scores": [
+4.012,
+0.5876
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.029850746268656716,
+"lead": true
+},
+{
+"set": "A_rim",
+"list": "months_venetian",
+"alignment": [
+9,
+1,
+0
+],
+"scores": [
+3.012,
+0.4145
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.7014925373134329,
+"lead": false
+},
+{
+"set": "A_rim",
+"list": "signs_catalan",
+"alignment": [
+2,
+-1,
+0
+],
+"scores": [
+4.012,
+0.3001
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.43781094527363185,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "signs_arabic",
+"alignment": [
+1,
+-1,
+0
+],
+"scores": [
+7.015,
+0.5246
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.004975124378109453,
+"lead": true
+},
+{
+"set": "A_rim",
+"list": "months_arabic_lunar",
+"alignment": [
+0,
+1,
+0
+],
+"scores": [
+2.01,
+0.3941
+],
+"minp": 0.022977022977022976,
+"family_p": 0.04395604395604396,
+"check_p": 0.7711442786069652,
+"lead": false
+},
+{
+"set": "A_moon",
+"list": "months_catalan",
+"alignment": [
+9,
+-1,
+0
+],
+"scores": [
+5.014,
+0.4971
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.14925373134328357,
+"lead": false
+}
+]
+}

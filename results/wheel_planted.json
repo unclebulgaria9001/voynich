@@ -1,0 +1,415 @@
+{
+ "what": "round 17 wheel search, planted proof summary (fake wheels only)",
+ "lead rule": "family p <= 0.0125 and check p <= 0.05",
+ "cells": {
+  "A/edges_copy": {
+   "setting": [
+    "edges",
+    "copy",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/homo_copy": {
+   "setting": [
+    "homo",
+    "copy",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 39,
+   "lead rate": 0.975,
+   "family p <= 0.0125 (before the check)": 0.975,
+   "family p <= 0.05": 0.975
+  },
+  "A/null_decoy": {
+   "setting": [
+    null,
+    null,
+    null
+   ],
+   "cases": 480,
+   "lead": 5,
+   "lead rate": 0.01,
+   "family p <= 0.0125 (before the check)": 0.013,
+   "family p <= 0.05": 0.044
+  },
+  "A/null_like": {
+   "setting": [
+    null,
+    "like",
+    null
+   ],
+   "cases": 200,
+   "lead": 0,
+   "lead rate": 0.0,
+   "family p <= 0.0125 (before the check)": 0.0,
+   "family p <= 0.05": 0.0
+  },
+  "A/null_page": {
+   "setting": [
+    null,
+    "page",
+    null
+   ],
+   "cases": 320,
+   "lead": 0,
+   "lead rate": 0.0,
+   "family p <= 0.0125 (before the check)": 0.0,
+   "family p <= 0.05": 0.006
+  },
+  "A/scrambled": {
+   "setting": [
+    "sub",
+    "scramble",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 2,
+   "lead rate": 0.05,
+   "family p <= 0.0125 (before the check)": 0.975,
+   "family p <= 0.05": 1.0
+  },
+  "A/subI2_ref": {
+   "setting": [
+    "subI2",
+    "copy1",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_copy": {
+   "setting": [
+    "sub",
+    "copy",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_none": {
+   "setting": [
+    "sub",
+    "none",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_ref": {
+   "setting": [
+    "sub",
+    "copy1",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_sign1": {
+   "setting": [
+    "sub",
+    "sign1",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_sign2": {
+   "setting": [
+    "sub",
+    "sign2",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_sign3": {
+   "setting": [
+    "sub",
+    "sign3",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/sub_swap": {
+   "setting": [
+    "sub",
+    "swap",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "A/unlisted_copy": {
+   "setting": [
+    "sub",
+    "copy",
+    "unlisted"
+   ],
+   "cases": 40,
+   "lead": 40,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/edges_copy": {
+   "setting": [
+    "edges",
+    "copy",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/homo_copy": {
+   "setting": [
+    "homo",
+    "copy",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/latin_ref": {
+   "setting": [
+    "sub",
+    "copy1",
+    "numbers_latin"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/null_decoy": {
+   "setting": [
+    null,
+    null,
+    null
+   ],
+   "cases": 300,
+   "lead": 5,
+   "lead rate": 0.017,
+   "family p <= 0.0125 (before the check)": 0.017,
+   "family p <= 0.05": 0.047
+  },
+  "C/null_like": {
+   "setting": [
+    null,
+    "like",
+    null
+   ],
+   "cases": 200,
+   "lead": 2,
+   "lead rate": 0.01,
+   "family p <= 0.0125 (before the check)": 0.1,
+   "family p <= 0.05": 0.165
+  },
+  "C/roman_ref": {
+   "setting": [
+    "sub",
+    "copy1",
+    "numerals_roman"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/scrambled": {
+   "setting": [
+    "sub",
+    "scramble",
+    "random"
+   ],
+   "cases": 40,
+   "lead": 3,
+   "lead rate": 0.075,
+   "family p <= 0.0125 (before the check)": 0.975,
+   "family p <= 0.05": 1.0
+  },
+  "C/subI2_ref": {
+   "setting": [
+    "subI2",
+    "copy1",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_copy": {
+   "setting": [
+    "sub",
+    "copy",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_none": {
+   "setting": [
+    "sub",
+    "none",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_ref": {
+   "setting": [
+    "sub",
+    "copy1",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_sign1": {
+   "setting": [
+    "sub",
+    "sign1",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_sign2": {
+   "setting": [
+    "sub",
+    "sign2",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_sign3": {
+   "setting": [
+    "sub",
+    "sign3",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/sub_swap": {
+   "setting": [
+    "sub",
+    "swap",
+    "random"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/unlisted_copy": {
+   "setting": [
+    "sub",
+    "copy",
+    "unlisted"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  },
+  "C/week_ref": {
+   "setting": [
+    "sub",
+    "copy1",
+    "week_latin"
+   ],
+   "cases": 20,
+   "lead": 20,
+   "lead rate": 1.0,
+   "family p <= 0.0125 (before the check)": 1.0,
+   "family p <= 0.05": 1.0
+  }
+ },
+ "power at the reference setting (sub_ref)": {
+  "A": 1.0,
+  "C": 1.0
+ },
+ "cells still to run": [],
+ "proof complete": true,
+ "false leads per family": {
+  "A": {
+   "null_decoy": 0.01,
+   "null_like": 0.0
+  },
+  "C": {
+   "null_decoy": 0.017,
+   "null_like": 0.01
+  }
+ },
+ "false-lead bar": 0.05,
+ "families kept for the real run": [
+  "A",
+  "C"
+ ],
+ "families fixed at cannot tell": {
+  "B": "zodiac pages: already searched by ZODIAC-PLAN.md (names, months, planets; result nothing, 48 tests) and CYCLES.md tests C and F (same place, running count; nothing); ring order of labels not known",
+  "D": "single-sign strings and columns: no fixed prediction for the ordered-alphabet reading; strings hold rare-sign codes; too few items on 75v and 76r"
+ }
+}

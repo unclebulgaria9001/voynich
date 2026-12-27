@@ -1,0 +1,691 @@
+{
+"family": "C",
+"cell": "scrambled",
+"types": [
+"T1",
+"T2",
+"T4"
+],
+"cases": [
+{
+"set": "C_29",
+"list": "numerals_roman",
+"scores": [
+4.003,
+0.355,
+0.012
+],
+"p per type": [
+0.001,
+0.1249,
+0.5524
+],
+"family p": 0.000999000999000999,
+"check p": 0.06557377049180328,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_greek",
+"scores": [
+4.011,
+0.294,
+-0.04
+],
+"p per type": [
+0.001,
+0.7782,
+0.994
+],
+"family p": 0.000999000999000999,
+"check p": 0.5573770491803278,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numerals_hebrew",
+"scores": [
+9.01,
+0.352,
+0.124
+],
+"p per type": [
+0.001,
+0.1439,
+0.001
+],
+"family p": 0.000999000999000999,
+"check p": 0.01639344262295082,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_german",
+"scores": [
+5.012,
+0.316,
+-0.003
+],
+"p per type": [
+0.001,
+0.5005,
+0.7872
+],
+"family p": 0.000999000999000999,
+"check p": 0.09836065573770492,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_german",
+"scores": [
+4.013,
+0.264,
+-0.022
+],
+"p per type": [
+0.001,
+0.985,
+0.966
+],
+"family p": 0.000999000999000999,
+"check p": 0.819672131147541,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_german",
+"scores": [
+4.013,
+0.305,
+0.019
+],
+"p per type": [
+0.001,
+0.6474,
+0.4236
+],
+"family p": 0.000999000999000999,
+"check p": 0.6721311475409836,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_italian",
+"scores": [
+4.011,
+0.264,
+0.031
+],
+"p per type": [
+0.001,
+0.984,
+0.2448
+],
+"family p": 0.000999000999000999,
+"check p": 0.7540983606557377,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_german",
+"scores": [
+4.012,
+0.261,
+-0.004
+],
+"p per type": [
+0.001,
+0.991,
+0.7912
+],
+"family p": 0.000999000999000999,
+"check p": 0.819672131147541,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numerals_positional",
+"scores": [
+10.008,
+0.338,
+0.006
+],
+"p per type": [
+0.001,
+0.2607,
+0.6533
+],
+"family p": 0.000999000999000999,
+"check p": 0.3114754098360656,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_italian",
+"scores": [
+4.011,
+0.291,
+0.025
+],
+"p per type": [
+0.001,
+0.8142,
+0.3427
+],
+"family p": 0.000999000999000999,
+"check p": 0.5245901639344263,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_arabic",
+"scores": [
+5.01,
+0.285,
+0.067
+],
+"p per type": [
+0.001,
+0.8731,
+0.028
+],
+"family p": 0.000999000999000999,
+"check p": 0.2786885245901639,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_czech",
+"scores": [
+4.011,
+0.393,
+0.059
+],
+"p per type": [
+0.001,
+0.021,
+0.0549
+],
+"family p": 0.000999000999000999,
+"check p": 0.06557377049180328,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_french",
+"scores": [
+4.011,
+0.336,
+0.033
+],
+"p per type": [
+0.001,
+0.2737,
+0.2258
+],
+"family p": 0.000999000999000999,
+"check p": 0.3442622950819672,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_french",
+"scores": [
+4.013,
+0.259,
+-0.023
+],
+"p per type": [
+0.001,
+0.993,
+0.969
+],
+"family p": 0.000999000999000999,
+"check p": 0.7213114754098361,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_czech",
+"scores": [
+4.01,
+0.32,
+0.018
+],
+"p per type": [
+0.001,
+0.4466,
+0.4555
+],
+"family p": 0.000999000999000999,
+"check p": 0.2459016393442623,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_czech",
+"scores": [
+3.013,
+0.291,
+0.018
+],
+"p per type": [
+0.002,
+0.8152,
+0.4476
+],
+"family p": 0.003996003996003996,
+"check p": 0.639344262295082,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_german",
+"scores": [
+4.01,
+0.3,
+0.016
+],
+"p per type": [
+0.001,
+0.7113,
+0.4755
+],
+"family p": 0.000999000999000999,
+"check p": 0.7540983606557377,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_spanish",
+"scores": [
+4.013,
+0.285,
+0.027
+],
+"p per type": [
+0.001,
+0.8761,
+0.3027
+],
+"family p": 0.000999000999000999,
+"check p": 0.4426229508196721,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_german",
+"scores": [
+4.011,
+0.276,
+-0.0
+],
+"p per type": [
+0.001,
+0.9421,
+0.7522
+],
+"family p": 0.000999000999000999,
+"check p": 0.8360655737704918,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_latin",
+"scores": [
+3.014,
+0.308,
+0.002
+],
+"p per type": [
+0.001,
+0.6054,
+0.7193
+],
+"family p": 0.000999000999000999,
+"check p": 0.21311475409836064,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numerals_hebrew",
+"scores": [
+8.009,
+0.334,
+0.037
+],
+"p per type": [
+0.001,
+0.2957,
+0.1788
+],
+"family p": 0.000999000999000999,
+"check p": 0.01639344262295082,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_catalan",
+"scores": [
+4.012,
+0.285,
+0.065
+],
+"p per type": [
+0.001,
+0.8731,
+0.035
+],
+"family p": 0.000999000999000999,
+"check p": 0.2786885245901639,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_hebrew",
+"scores": [
+5.009,
+0.263,
+-0.002
+],
+"p per type": [
+0.001,
+0.987,
+0.7772
+],
+"family p": 0.000999000999000999,
+"check p": 0.4098360655737705,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_czech",
+"scores": [
+4.012,
+0.314,
+0.023
+],
+"p per type": [
+0.001,
+0.5195,
+0.3776
+],
+"family p": 0.000999000999000999,
+"check p": 0.5409836065573771,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_german",
+"scores": [
+5.012,
+0.305,
+0.014
+],
+"p per type": [
+0.001,
+0.6404,
+0.5095
+],
+"family p": 0.000999000999000999,
+"check p": 0.36065573770491804,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numerals_greek",
+"scores": [
+9.009,
+0.356,
+0.011
+],
+"p per type": [
+0.001,
+0.1199,
+0.5754
+],
+"family p": 0.000999000999000999,
+"check p": 0.16393442622950818,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_hebrew",
+"scores": [
+4.009,
+0.3,
+0.038
+],
+"p per type": [
+0.001,
+0.7163,
+0.1698
+],
+"family p": 0.000999000999000999,
+"check p": 0.3114754098360656,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_greek",
+"scores": [
+4.012,
+0.304,
+0.061
+],
+"p per type": [
+0.001,
+0.6503,
+0.05
+],
+"family p": 0.000999000999000999,
+"check p": 0.4098360655737705,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_greek",
+"scores": [
+3.012,
+0.317,
+0.043
+],
+"p per type": [
+0.002,
+0.4835,
+0.1329
+],
+"family p": 0.003996003996003996,
+"check p": 0.13114754098360656,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_spanish",
+"scores": [
+5.011,
+0.332,
+0.059
+],
+"p per type": [
+0.001,
+0.3227,
+0.0539
+],
+"family p": 0.000999000999000999,
+"check p": 0.06557377049180328,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numbers_latin",
+"scores": [
+3.01,
+0.323,
+-0.023
+],
+"p per type": [
+0.008,
+0.4126,
+0.968
+],
+"family p": 0.02197802197802198,
+"check p": null,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_hebrew",
+"scores": [
+3.012,
+0.32,
+-0.032
+],
+"p per type": [
+0.002,
+0.4496,
+0.986
+],
+"family p": 0.003996003996003996,
+"check p": 0.2786885245901639,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_czech",
+"scores": [
+4.014,
+0.329,
+0.01
+],
+"p per type": [
+0.001,
+0.3506,
+0.5914
+],
+"family p": 0.000999000999000999,
+"check p": 0.32786885245901637,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_spanish",
+"scores": [
+5.009,
+0.287,
+0.004
+],
+"p per type": [
+0.001,
+0.8591,
+0.6863
+],
+"family p": 0.000999000999000999,
+"check p": 0.4262295081967213,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numerals_positional",
+"scores": [
+8.008,
+0.342,
+0.012
+],
+"p per type": [
+0.001,
+0.2178,
+0.5465
+],
+"family p": 0.000999000999000999,
+"check p": 0.01639344262295082,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numbers_spanish",
+"scores": [
+4.011,
+0.262,
+-0.014
+],
+"p per type": [
+0.001,
+0.99,
+0.9111
+],
+"family p": 0.000999000999000999,
+"check p": 0.7868852459016393,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numerals_greek",
+"scores": [
+10.009,
+0.336,
+0.028
+],
+"p per type": [
+0.001,
+0.2717,
+0.2997
+],
+"family p": 0.000999000999000999,
+"check p": 0.18032786885245902,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_latin",
+"scores": [
+4.013,
+0.261,
+0.003
+],
+"p per type": [
+0.001,
+0.991,
+0.7143
+],
+"family p": 0.000999000999000999,
+"check p": 0.9180327868852459,
+"lead": false
+},
+{
+"set": "C_24",
+"list": "numerals_hebrew",
+"scores": [
+9.01,
+0.305,
+0.056
+],
+"p per type": [
+0.001,
+0.6484,
+0.0659
+],
+"family p": 0.000999000999000999,
+"check p": 0.4262295081967213,
+"lead": false
+},
+{
+"set": "C_29",
+"list": "numbers_french",
+"scores": [
+4.013,
+0.36,
+0.061
+],
+"p per type": [
+0.001,
+0.1049,
+0.049
+],
+"family p": 0.000999000999000999,
+"check p": 0.11475409836065574,
+"lead": false
+}
+]
+}

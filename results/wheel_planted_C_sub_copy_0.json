@@ -1,0 +1,184 @@
+{
+"family": "C",
+"cell": "sub_copy",
+"setting": [
+"sub",
+"copy",
+"random"
+],
+"start": 0,
+"count": 10,
+"seconds": 70.2,
+"cases": [
+{
+"set": "C_29",
+"list": "week_spanish",
+"alignment": [
+23,
+-1,
+5
+],
+"scores": [
+23.015,
+0.9756
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_arabic",
+"alignment": [
+0,
+1,
+0
+],
+"scores": [
+19.014,
+0.953
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numerals_hebrew",
+"alignment": [
+21,
+-1,
+0
+],
+"scores": [
+22.011,
+0.9429
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_catalan",
+"alignment": [
+16,
+-1,
+6
+],
+"scores": [
+24.015,
+0.6667
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "week_latin",
+"alignment": [
+14,
+-1,
+3
+],
+"scores": [
+27.012,
+0.9835
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numbers_catalan",
+"alignment": [
+20,
+1,
+0
+],
+"scores": [
+27.013,
+0.9991
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numerals_positional",
+"alignment": [
+14,
+-1,
+0
+],
+"scores": [
+29.01,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "week_catalan",
+"alignment": [
+7,
+1,
+3
+],
+"scores": [
+27.015,
+0.6667
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numbers_french",
+"alignment": [
+18,
+-1,
+0
+],
+"scores": [
+28.018,
+0.9996
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_czech",
+"alignment": [
+22,
+1,
+3
+],
+"scores": [
+21.016,
+0.9595
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+}
+]
+}

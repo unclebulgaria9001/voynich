@@ -1,0 +1,184 @@
+{
+"family": "C",
+"cell": "sub_sign3",
+"setting": [
+"sub",
+"sign3",
+"random"
+],
+"start": 0,
+"count": 10,
+"seconds": 88.7,
+"cases": [
+{
+"set": "C_24",
+"list": "week_occitan",
+"alignment": [
+11,
+-1,
+2
+],
+"scores": [
+7.015,
+0.6271
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_catalan",
+"alignment": [
+18,
+1,
+0
+],
+"scores": [
+6.008,
+0.754
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_french",
+"alignment": [
+17,
+1,
+4
+],
+"scores": [
+6.012,
+0.7679
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "week_greek",
+"alignment": [
+17,
+1,
+1
+],
+"scores": [
+7.012,
+0.8785
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_french",
+"alignment": [
+1,
+-1,
+5
+],
+"scores": [
+7.011,
+0.8632
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numerals_greek",
+"alignment": [
+26,
+-1,
+0
+],
+"scores": [
+11.01,
+0.5144
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "week_french",
+"alignment": [
+4,
+-1,
+0
+],
+"scores": [
+7.01,
+0.8569
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numerals_positional",
+"alignment": [
+19,
+-1,
+0
+],
+"scores": [
+11.011,
+0.5871
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numerals_greek",
+"alignment": [
+12,
+-1,
+0
+],
+"scores": [
+10.011,
+0.4938
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_arabic",
+"alignment": [
+18,
+1,
+1
+],
+"scores": [
+7.011,
+0.8935
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+}
+]
+}

@@ -1,0 +1,184 @@
+{
+"family": "C",
+"cell": "sub_none",
+"setting": [
+"sub",
+"none",
+"random"
+],
+"start": 10,
+"count": 10,
+"seconds": 65.2,
+"cases": [
+{
+"set": "C_29",
+"list": "numbers_spanish",
+"alignment": [
+17,
+-1,
+0
+],
+"scores": [
+29.014,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "numerals_hebrew",
+"alignment": [
+8,
+1,
+0
+],
+"scores": [
+29.011,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "week_french",
+"alignment": [
+8,
+-1,
+5
+],
+"scores": [
+29.012,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_hebrew",
+"alignment": [
+11,
+-1,
+1
+],
+"scores": [
+24.013,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_french",
+"alignment": [
+12,
+-1,
+0
+],
+"scores": [
+24.018,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_german",
+"alignment": [
+2,
+-1,
+0
+],
+"scores": [
+24.018,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "week_czech",
+"alignment": [
+0,
+1,
+3
+],
+"scores": [
+24.016,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_latin",
+"alignment": [
+23,
+1,
+0
+],
+"scores": [
+24.016,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_29",
+"list": "week_hebrew",
+"alignment": [
+8,
+1,
+5
+],
+"scores": [
+29.013,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+},
+{
+"set": "C_24",
+"list": "numbers_latin",
+"alignment": [
+7,
+1,
+0
+],
+"scores": [
+24.016,
+1.0
+],
+"minp": 0.000999000999000999,
+"family_p": 0.000999000999000999,
+"check_p": 0.008264462809917356,
+"lead": true
+}
+]
+}

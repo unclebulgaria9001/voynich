@@ -9,7 +9,7 @@ The run script, `src/picword_real.py`, was not run, and the go file it needs was
 - Family E, "a drawn thing has a word", is fixed at "cannot tell" before any word is read. On the open pages, every drawn thing we can list (stars, moon faces, sun faces, stars in a wheel, women in water, jars) sits on too few sheets, or inside one section and one scribe, so a word "of the thing" cannot be told apart from a word of that sheet, section or scribe.
 - Family F, "similar pictures, shared words", could be asked on one group only: the plant pages in Currier A by scribe 1 (71 pages on 22 sheets). But the planted proof shows the test is too weak there: at the reference strength it finds a planted link only 4 times in 100, far under the bar of 60 in 100. **So family F is fixed at "cannot tell" as well**, and the real run would compute nothing.
 
-Families A to D (guessed words on the wheels) are in a separate wheel plan. It is still being proved on fake wheels and is not published yet. The round as a whole is described in [ROUND17.md](ROUND17.md).
+Families A to D (guessed words on the wheels) are in a separate plan, [WHEEL-PLAN.md](WHEEL-PLAN.md). The round as a whole is described in [ROUND17.md](ROUND17.md).
 
 ## In short
 
