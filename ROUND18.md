@@ -287,7 +287,8 @@ proposed the same ideas in its salt answer or did not name them.
   counts per group would move by one or two.
 - Opus 4.7 gave no key answer, so the key run has ten voices, not eleven.
 - Some answers are weak: Haiku 4.5 often names the wrong page, and Sonnet 4.6 did not follow the asked layout.
-- The round 19 plan named here is still being written and has not been published.
+- The round 19 plan named here has since been published ([SALT-PLAN.md](SALT-PLAN.md)) and run once. It found nothing
+  ([SALT-RESULT.md](SALT-RESULT.md)).
 
 ## Files
 

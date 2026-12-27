@@ -1,0 +1,38 @@
+{
+ "what": "salt loop, one real run on the open pages (plan: SALT-PLAN.md)",
+ "frozen loop": {
+  "types": [
+   "T1 disc",
+   "T2 table row"
+  ],
+  "sources": [
+   "depth",
+   "folio",
+   "lines",
+   "paragraphs",
+   "page_first",
+   "drawn_flowers"
+  ],
+  "combinations": 432,
+  "p mark": 0.01,
+  "power for the verdict": 0.875
+ },
+ "fall floor": -1.0,
+ "shuffles": 999,
+ "seed": 19191919,
+ "test count": 1,
+ "max z": 4.58248982731678,
+ "p": 0.011,
+ "verdict": "nothing",
+ "far-pairs p": 0.413,
+ "best combination (description only)": {
+  "type": "T2 table row",
+  "source": "lines",
+  "combo": {
+   "order": "freq",
+   "m": 2
+  },
+  "z": 4.58248982731678,
+  "fall": -4.925679804982984
+ }
+}

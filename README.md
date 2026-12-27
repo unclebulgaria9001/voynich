@@ -67,7 +67,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,482 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,483 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -204,7 +204,8 @@ Open:
   line ends, so it cannot make the sheet, label or line-end effects above; a planned test of its text waits until
   after the held-back run.
 - Whether one fixed method with a setting that changes from sheet to sheet or page to page (a "salt") could have made
-  the text. Eleven Claude models suggested ways to look for one: ideas only, nothing tested
+  the text. We tried 432 bold forms (a turning disc or a table row, set by a page feature) and found nothing
+  ([SALT-RESULT.md](SALT-RESULT.md)). The mild form, a few spellings chosen sheet by sheet, is still untested
   ([ROUND18.md](ROUND18.md)).
 - What the last page says (the lines with crosses, in ordinary letters mixed with the book's script). It is on a
   held-back leaf and has not been opened.
@@ -386,7 +387,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,482), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,483), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (347 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
@@ -409,8 +410,9 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
 | [ROUND17.md](ROUND17.md) | Round 17, part finished, nothing run on the real pages: a reader asked whether anyone has seen a key and whether anything can be brute-forced. The two picture-and-word questions are "cannot tell" ([PICWORD-PLAN.md](PICWORD-PLAN.md)). The two wheel searches (the twelve moon words, the star wheels) are still being proved on fake wheels. Says what is searched, what is not, and why |
 | [ROUND18.md](ROUND18.md) | Round 18: eleven Claude models suggested ways to find a key, and ways the book could use a "salt" (a setting that changes from one part to the next). Their ideas grouped, checked against what is already tested, and a shortlist. Ideas only, nothing tested, one model family |
-| [ROUND19.md](ROUND19.md) | Round 19, planned: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
+| [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
 | [SALT-PLAN.md](SALT-PLAN.md) | The plan for round 19: 432 combinations, one counted test, proved on made-up books |
+| [SALT-RESULT.md](SALT-RESULT.md) | The result of round 19: nothing. No combination made the pages agree better. Says which rule was close and what the loop cannot see |
 | [RELAY-NOTES.md](RELAY-NOTES.md) | Round 15's full relay notes: what each of the six readers saw, page by page, its verdict on every lead, and the final ranking (leads and observations only) |
 | [WHOLE-LOOK.md](WHOLE-LOOK.md) | Round 15's first step: one reader's look at the whole book, which ran out of room; its 8 leads went into the relay |
 | `src/`, `tests/` | The code and its tests |

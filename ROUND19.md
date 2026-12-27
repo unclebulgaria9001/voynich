@@ -1,6 +1,6 @@
 # Round 19: a loop over keys and salts
 
-**Planned, not run.** The plan is written, proved on made-up books and published before anything is run on the real pages. Results: not run yet.
+**Run once. Result: nothing.** The plan was proved on made-up books and published first. No way of undoing a changing key made the pages agree better ([SALT-RESULT.md](SALT-RESULT.md)).
 
 ## The idea
 
@@ -56,6 +56,10 @@ no false lead in 220 books.
 
 ## Results
 
-Not run yet.
+Nothing ([SALT-RESULT.md](SALT-RESULT.md)). All 432 combinations made the pages agree worse, the best by 2.00 and the
+highest-scoring one by 4.93. A lead needed -1 or better. The other rule was close: p 0.011 against a mark of 0.010.
+
+This makes the bold form of the idea unlikely. The mild form, a few spellings chosen sheet by sheet, is still
+untested.
 
 AI wrote this, and no person has checked it.

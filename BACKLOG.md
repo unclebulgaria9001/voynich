@@ -83,8 +83,8 @@ Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving 
 
 ## Ideas from round 18 (27 December 2026)
 
-Ideas from eleven Claude models, one model family. Nothing here has been tested. Round 19, a planned loop over changing
-settings ([SALT-PLAN.md](SALT-PLAN.md), published, not run), does not cover these as written.
+Ideas from eleven Claude models, one model family. Nothing here has been tested. Round 19, a loop over changing
+settings, was run once and found nothing ([SALT-RESULT.md](SALT-RESULT.md)). It does not cover these as written.
 
 | Status | Test | What is compared | From |
 |---|---|---|---|

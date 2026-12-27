@@ -1,0 +1,91 @@
+{
+ "what": "recount of the salt loop's one real run, separate code",
+ "combinations": 432,
+ "shuffles": 9999,
+ "seed": 7310,
+ "max z": 4.754887021775526,
+ "p": 0.0054,
+ "95 in 100 mark on max z": 3.826658540278908,
+ "named": {
+  "kind": "row",
+  "source": "lines",
+  "order": "eva",
+  "modulus": 2,
+  "way": 1,
+  "z": 4.27088238921292,
+  "fall": -4.148426279094595,
+  "chance_mean": -4.173360186373659,
+  "chance_sd": 0.0058381161096920904
+ },
+ "combinations past that mark": 2,
+ "largest fall of any combination": {
+  "kind": "row",
+  "source": "page_first",
+  "order": "eva",
+  "modulus": 3,
+  "way": 1,
+  "z": 1.701050082211117,
+  "fall": -2.00073970199513,
+  "chance_mean": -2.0669903400543985,
+  "chance_sd": 0.0389469062387349
+ },
+ "combinations with fall at least -1": 0,
+ "combinations with fall above 0": 0,
+ "best five by z": [
+  {
+   "kind": "row",
+   "source": "lines",
+   "order": "freq",
+   "modulus": 2,
+   "way": 1,
+   "z": 4.754887021775526,
+   "fall": -4.92567980963355,
+   "chance_mean": -4.951813021384449,
+   "chance_sd": 0.005496074171945477
+  },
+  {
+   "kind": "row",
+   "source": "lines",
+   "order": "eva",
+   "modulus": 2,
+   "way": 1,
+   "z": 4.27088238921292,
+   "fall": -4.148426279094595,
+   "chance_mean": -4.173360186373659,
+   "chance_sd": 0.0058381161096920904
+  },
+  {
+   "kind": "disc",
+   "source": "lines",
+   "order": "eva",
+   "modulus": 2,
+   "way": -1,
+   "z": 3.2070623135456895,
+   "fall": -4.31787959718344,
+   "chance_mean": -4.437441205171398,
+   "chance_sd": 0.03728072494349881
+  },
+  {
+   "kind": "disc",
+   "source": "lines",
+   "order": "freq",
+   "modulus": 2,
+   "way": 1,
+   "z": 3.014667915430191,
+   "fall": -3.1856189760778904,
+   "chance_mean": -3.298355094316596,
+   "chance_sd": 0.037395866278232534
+  },
+  {
+   "kind": "disc",
+   "source": "folio",
+   "order": "freq",
+   "modulus": 5,
+   "way": -1,
+   "z": 2.7409586590630077,
+   "fall": -9.094048951410208,
+   "chance_mean": -9.255708361226976,
+   "chance_sd": 0.05897914924117477
+  }
+ ]
+}

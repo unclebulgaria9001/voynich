@@ -2,6 +2,9 @@
 
 Plan written 27 December 2026. Round 19 ([ROUND19.md](ROUND19.md)).
 
+**Update, 27 December 2026: the loop has now been run once. The result is in [SALT-RESULT.md](SALT-RESULT.md). The rest
+of this page is the plan as it stood before the run.**
+
 **This is a plan. The loop has not been scored on the real pages.** The facts about the real pages used here are
 structure: leaves, sheets, pages, paragraphs, how many lines and words each has, the sign string on folio 57 verso, how
 common each sign is overall, and blind counts of drawn flowers. Real words were used only as raw material for made-up
