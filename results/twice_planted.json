@@ -1,0 +1,522 @@
+{
+ "what": "plants-come-twice test, planted proof on fake books (TWICE-PLAN.md). No real test page read.",
+ "own plant of each candidate test": {
+  "Q2_words": "vocab",
+  "Q2_form": "form",
+  "Q2_length": "length",
+  "Q1_words": "language",
+  "Q1_form": "language",
+  "Q1_length": "language"
+ },
+ "step 1: power at strong with Holm over all six candidates": {
+  "Q1_words": 0.125,
+  "Q1_form": 0.38,
+  "Q1_length": 0.01,
+  "Q2_words": 0.535,
+  "Q2_form": 0.725,
+  "Q2_length": 0.025
+ },
+ "counted family": [
+  "Q2_form"
+ ],
+ "power at the strong effect (each test's own plant)": {
+  "Q2_form": 0.965
+ },
+ "false alarm (null, any question lead)": 0.014,
+ "cells": {
+  "null/none": {
+   "cases": 1000,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.014,
+   "Q2 nothing": 0.986,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.014,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.019,
+    "Q1_form": 0.02,
+    "Q1_length": 0.022,
+    "Q2_words": 0.019,
+    "Q2_form": 0.014,
+    "Q2_length": 0.019
+   },
+   "gate tripped, each family": {
+    "words": 0.027,
+    "form": 0.039,
+    "length": 0.06
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.014
+   }
+  },
+  "vocab/strong": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.81,
+   "Q2 nothing": 0.155,
+   "Q2 cannot tell": 0.035,
+   "any question lead": 0.81,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.0,
+    "Q1_form": 0.0,
+    "Q1_length": 0.005,
+    "Q2_words": 0.965,
+    "Q2_form": 0.845,
+    "Q2_length": 0.155
+   },
+   "gate tripped, each family": {
+    "words": 0.05,
+    "form": 0.045,
+    "length": 0.045
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.81
+   }
+  },
+  "vocab/medium": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.27,
+   "Q2 nothing": 0.725,
+   "Q2 cannot tell": 0.005,
+   "any question lead": 0.27,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.0,
+    "Q1_form": 0.005,
+    "Q1_length": 0.0,
+    "Q2_words": 0.485,
+    "Q2_form": 0.275,
+    "Q2_length": 0.085
+   },
+   "gate tripped, each family": {
+    "words": 0.02,
+    "form": 0.045,
+    "length": 0.045
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.27
+   }
+  },
+  "vocab/weak": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.055,
+   "Q2 nothing": 0.935,
+   "Q2 cannot tell": 0.01,
+   "any question lead": 0.055,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.01,
+    "Q1_form": 0.015,
+    "Q1_length": 0.0,
+    "Q2_words": 0.135,
+    "Q2_form": 0.065,
+    "Q2_length": 0.06
+   },
+   "gate tripped, each family": {
+    "words": 0.04,
+    "form": 0.055,
+    "length": 0.02
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.055
+   }
+  },
+  "form/strong": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.965,
+   "Q2 nothing": 0.005,
+   "Q2 cannot tell": 0.03,
+   "any question lead": 0.965,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 1.0,
+    "Q1_form": 0.045,
+    "Q1_length": 0.02,
+    "Q2_words": 0.28,
+    "Q2_form": 0.995,
+    "Q2_length": 0.02
+   },
+   "gate tripped, each family": {
+    "words": 0.025,
+    "form": 0.03,
+    "length": 0.065
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.965
+   }
+  },
+  "form/medium": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.67,
+   "Q2 nothing": 0.29,
+   "Q2 cannot tell": 0.04,
+   "any question lead": 0.67,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 1.0,
+    "Q1_form": 0.055,
+    "Q1_length": 0.025,
+    "Q2_words": 0.13,
+    "Q2_form": 0.71,
+    "Q2_length": 0.02
+   },
+   "gate tripped, each family": {
+    "words": 0.025,
+    "form": 0.065,
+    "length": 0.045
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.67
+   }
+  },
+  "form/weak": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.21,
+   "Q2 nothing": 0.765,
+   "Q2 cannot tell": 0.025,
+   "any question lead": 0.21,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.795,
+    "Q1_form": 0.04,
+    "Q1_length": 0.025,
+    "Q2_words": 0.065,
+    "Q2_form": 0.235,
+    "Q2_length": 0.02
+   },
+   "gate tripped, each family": {
+    "words": 0.07,
+    "form": 0.065,
+    "length": 0.05
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.21
+   }
+  },
+  "length/strong": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.005,
+   "Q2 nothing": 0.995,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.005,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.0,
+    "Q1_form": 0.015,
+    "Q1_length": 0.0,
+    "Q2_words": 0.005,
+    "Q2_form": 0.005,
+    "Q2_length": 0.38
+   },
+   "gate tripped, each family": {
+    "words": 0.02,
+    "form": 0.06,
+    "length": 0.05
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.005
+   }
+  },
+  "length/medium": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.005,
+   "Q2 nothing": 0.995,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.005,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.0,
+    "Q1_form": 0.005,
+    "Q1_length": 0.005,
+    "Q2_words": 0.015,
+    "Q2_form": 0.005,
+    "Q2_length": 0.17
+   },
+   "gate tripped, each family": {
+    "words": 0.025,
+    "form": 0.025,
+    "length": 0.04
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.005
+   }
+  },
+  "length/weak": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.015,
+   "Q2 nothing": 0.985,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.015,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.015,
+    "Q1_form": 0.02,
+    "Q1_length": 0.005,
+    "Q2_words": 0.01,
+    "Q2_form": 0.015,
+    "Q2_length": 0.06
+   },
+   "gate tripped, each family": {
+    "words": 0.045,
+    "form": 0.05,
+    "length": 0.045
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.015
+   }
+  },
+  "other/strong": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.09,
+   "Q2 nothing": 0.905,
+   "Q2 cannot tell": 0.005,
+   "any question lead": 0.09,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.035,
+    "Q1_form": 0.095,
+    "Q1_length": 0.025,
+    "Q2_words": 0.14,
+    "Q2_form": 0.095,
+    "Q2_length": 0.07
+   },
+   "gate tripped, each family": {
+    "words": 0.01,
+    "form": 0.03,
+    "length": 0.035
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.09
+   }
+  },
+  "other/medium": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.05,
+   "Q2 nothing": 0.95,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.05,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.015,
+    "Q1_form": 0.04,
+    "Q1_length": 0.02,
+    "Q2_words": 0.045,
+    "Q2_form": 0.05,
+    "Q2_length": 0.045
+   },
+   "gate tripped, each family": {
+    "words": 0.03,
+    "form": 0.01,
+    "length": 0.035
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.05
+   }
+  },
+  "other/weak": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.025,
+   "Q2 nothing": 0.975,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.025,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.03,
+    "Q1_form": 0.025,
+    "Q1_length": 0.02,
+    "Q2_words": 0.04,
+    "Q2_form": 0.025,
+    "Q2_length": 0.025
+   },
+   "gate tripped, each family": {
+    "words": 0.03,
+    "form": 0.015,
+    "length": 0.055
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.025
+   }
+  },
+  "language/strong": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.0,
+   "Q2 nothing": 1.0,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.0,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.43,
+    "Q1_form": 0.895,
+    "Q1_length": 0.04,
+    "Q2_words": 0.03,
+    "Q2_form": 0.0,
+    "Q2_length": 0.27
+   },
+   "gate tripped, each family": {
+    "words": 0.03,
+    "form": 0.025,
+    "length": 0.045
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.0
+   }
+  },
+  "language/medium": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.01,
+   "Q2 nothing": 0.99,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.01,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.14,
+    "Q1_form": 0.28,
+    "Q1_length": 0.02,
+    "Q2_words": 0.025,
+    "Q2_form": 0.01,
+    "Q2_length": 0.07
+   },
+   "gate tripped, each family": {
+    "words": 0.03,
+    "form": 0.035,
+    "length": 0.025
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.01
+   }
+  },
+  "language/weak": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.015,
+   "Q2 nothing": 0.985,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.015,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.075,
+    "Q1_form": 0.085,
+    "Q1_length": 0.03,
+    "Q2_words": 0.02,
+    "Q2_form": 0.015,
+    "Q2_length": 0.015
+   },
+   "gate tripped, each family": {
+    "words": 0.04,
+    "form": 0.055,
+    "length": 0.025
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.015
+   }
+  },
+  "common/none": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.055,
+   "Q2 nothing": 0.945,
+   "Q2 cannot tell": 0.0,
+   "any question lead": 0.055,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.0,
+    "Q1_form": 0.0,
+    "Q1_length": 0.28,
+    "Q2_words": 0.02,
+    "Q2_form": 0.055,
+    "Q2_length": 0.425
+   },
+   "gate tripped, each family": {
+    "words": 0.04,
+    "form": 0.035,
+    "length": 0.05
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.055
+   }
+  },
+  "near_short/none": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.005,
+   "Q2 nothing": 0.98,
+   "Q2 cannot tell": 0.015,
+   "any question lead": 0.005,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.035,
+    "Q1_form": 0.03,
+    "Q1_length": 0.015,
+    "Q2_words": 0.05,
+    "Q2_form": 0.02,
+    "Q2_length": 0.02
+   },
+   "gate tripped, each family": {
+    "words": 0.355,
+    "form": 0.65,
+    "length": 0.085
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.005
+   }
+  },
+  "near_long/none": {
+   "cases": 200,
+   "Q1 lead": 0.0,
+   "Q1 nothing": 0.0,
+   "Q1 cannot tell": 1.0,
+   "Q2 lead": 0.065,
+   "Q2 nothing": 0.885,
+   "Q2 cannot tell": 0.05,
+   "any question lead": 0.065,
+   "raw p <= 0.05, each candidate test": {
+    "Q1_words": 0.1,
+    "Q1_form": 0.06,
+    "Q1_length": 0.01,
+    "Q2_words": 0.47,
+    "Q2_form": 0.115,
+    "Q2_length": 0.025
+   },
+   "gate tripped, each family": {
+    "words": 0.455,
+    "form": 0.47,
+    "length": 0.075
+   },
+   "each counted test would lead": {
+    "Q2_form": 0.065
+   }
+  }
+ }
+}

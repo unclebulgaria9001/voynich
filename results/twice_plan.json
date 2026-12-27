@@ -1,0 +1,503 @@
+{
+ "what": "plants-come-twice test, frozen plan (TWICE-PLAN.md). Structure only: no statistic on any real early plant, late plant or recipe page.",
+ "shape": {
+  "early pages": [
+   "f1v",
+   "f2r",
+   "f2v",
+   "f3r",
+   "f3v",
+   "f4r",
+   "f4v",
+   "f5r",
+   "f5v",
+   "f7r",
+   "f7v",
+   "f9r",
+   "f9v",
+   "f10r",
+   "f10v",
+   "f11r",
+   "f11v",
+   "f13r",
+   "f13v",
+   "f14r",
+   "f14v",
+   "f15r",
+   "f15v",
+   "f16r",
+   "f16v",
+   "f17r",
+   "f17v",
+   "f20r",
+   "f20v",
+   "f21r",
+   "f21v",
+   "f22r",
+   "f22v",
+   "f23r",
+   "f23v",
+   "f24r",
+   "f24v",
+   "f25r",
+   "f25v",
+   "f27r",
+   "f27v",
+   "f28r",
+   "f28v",
+   "f29r",
+   "f29v",
+   "f30r",
+   "f30v",
+   "f35r",
+   "f35v",
+   "f37r",
+   "f37v",
+   "f38r",
+   "f38v",
+   "f52r",
+   "f52v",
+   "f53r",
+   "f53v",
+   "f54r",
+   "f54v",
+   "f56r",
+   "f56v"
+  ],
+  "late pages": [
+   "f87r",
+   "f87v",
+   "f90r1",
+   "f90r2",
+   "f90v2",
+   "f90v1",
+   "f93r",
+   "f93v",
+   "f96r",
+   "f96v"
+  ],
+  "recipe pages": [
+   "f88r",
+   "f88v",
+   "f89r1",
+   "f89r2",
+   "f89v2",
+   "f89v1",
+   "f100r",
+   "f100v",
+   "f101r",
+   "f101v"
+  ],
+  "running words by page": {
+   "f1v": 92,
+   "f2r": 101,
+   "f2v": 61,
+   "f3r": 114,
+   "f3v": 85,
+   "f4r": 64,
+   "f4v": 84,
+   "f5r": 54,
+   "f5v": 48,
+   "f7r": 66,
+   "f7v": 78,
+   "f9r": 85,
+   "f9v": 86,
+   "f10r": 92,
+   "f10v": 57,
+   "f11r": 59,
+   "f11v": 49,
+   "f13r": 76,
+   "f13v": 69,
+   "f14r": 76,
+   "f14v": 75,
+   "f15r": 94,
+   "f15v": 70,
+   "f16r": 84,
+   "f16v": 76,
+   "f17r": 78,
+   "f17v": 135,
+   "f20r": 89,
+   "f20v": 86,
+   "f21r": 104,
+   "f21v": 58,
+   "f22r": 111,
+   "f22v": 77,
+   "f23r": 109,
+   "f23v": 94,
+   "f24r": 109,
+   "f24v": 85,
+   "f25r": 47,
+   "f25v": 60,
+   "f27r": 94,
+   "f27v": 61,
+   "f28r": 68,
+   "f28v": 68,
+   "f29r": 65,
+   "f29v": 94,
+   "f30r": 99,
+   "f30v": 63,
+   "f35r": 94,
+   "f35v": 91,
+   "f37r": 78,
+   "f37v": 89,
+   "f38r": 44,
+   "f38v": 68,
+   "f52r": 69,
+   "f52v": 78,
+   "f53r": 61,
+   "f53v": 73,
+   "f54r": 110,
+   "f54v": 93,
+   "f56r": 103,
+   "f56v": 91,
+   "f87r": 102,
+   "f87v": 92,
+   "f88r": 134,
+   "f88v": 131,
+   "f89r1": 126,
+   "f89r2": 211,
+   "f89v2": 164,
+   "f89v1": 145,
+   "f90r1": 69,
+   "f90r2": 47,
+   "f90v2": 67,
+   "f90v1": 96,
+   "f93r": 152,
+   "f93v": 87,
+   "f96r": 84,
+   "f96v": 56,
+   "f100r": 90,
+   "f100v": 79,
+   "f101r": 227,
+   "f101v": 183
+  },
+  "sheet of each page": {
+   "f1v": "A1",
+   "f2r": "A2",
+   "f2v": "A2",
+   "f3r": "A3",
+   "f3v": "A3",
+   "f4r": "A4",
+   "f4v": "A4",
+   "f5r": "A4",
+   "f5v": "A4",
+   "f7r": "A2",
+   "f7v": "A2",
+   "f9r": "B1",
+   "f9v": "B1",
+   "f10r": "B2",
+   "f10v": "B2",
+   "f11r": "B3",
+   "f11v": "B3",
+   "f13r": "B4",
+   "f13v": "B4",
+   "f14r": "B3",
+   "f14v": "B3",
+   "f15r": "B2",
+   "f15v": "B2",
+   "f16r": "B1",
+   "f16v": "B1",
+   "f17r": "C1",
+   "f17v": "C1",
+   "f20r": "C4",
+   "f20v": "C4",
+   "f21r": "C4",
+   "f21v": "C4",
+   "f22r": "C3",
+   "f22v": "C3",
+   "f23r": "C2",
+   "f23v": "C2",
+   "f24r": "C1",
+   "f24v": "C1",
+   "f25r": "D1",
+   "f25v": "D1",
+   "f27r": "D3",
+   "f27v": "D3",
+   "f28r": "D4",
+   "f28v": "D4",
+   "f29r": "D4",
+   "f29v": "D4",
+   "f30r": "D3",
+   "f30v": "D3",
+   "f35r": "E3",
+   "f35v": "E3",
+   "f37r": "E4",
+   "f37v": "E4",
+   "f38r": "E3",
+   "f38v": "E3",
+   "f52r": "G4",
+   "f52v": "G4",
+   "f53r": "G4",
+   "f53v": "G4",
+   "f54r": "G3",
+   "f54v": "G3",
+   "f56r": "G1",
+   "f56v": "G1",
+   "f87r": "O1",
+   "f87v": "O1",
+   "f88r": "O2",
+   "f88v": "O2",
+   "f89r1": "O2",
+   "f89r2": "O2",
+   "f89v2": "O2",
+   "f89v1": "O2",
+   "f90r1": "O1",
+   "f90r2": "O1",
+   "f90v2": "O1",
+   "f90v1": "O1",
+   "f93r": "Q1",
+   "f93v": "Q1",
+   "f96r": "Q1",
+   "f96v": "Q1",
+   "f100r": "S2",
+   "f100v": "S2",
+   "f101r": "S2",
+   "f101v": "S2"
+  },
+  "early sheets": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "D1",
+   "D3",
+   "D4",
+   "E3",
+   "E4",
+   "G1",
+   "G3",
+   "G4"
+  ],
+  "late sheets": [
+   "O1",
+   "Q1"
+  ],
+  "reference size (words per draw)": 579,
+  "recipe pages each late page may be compared with": {
+   "f87r": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f87v": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f90r1": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f90r2": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f90v2": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f90v1": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f93r": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f93v": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "f96r": [
+    "f88r",
+    "f88v",
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1"
+   ],
+   "f96v": [
+    "f88r",
+    "f88v",
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1"
+   ]
+  }
+ },
+ "left out": {
+  "f26r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f26v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f33r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f33v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f34r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f34v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f39r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f39v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f40r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f40v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f41r": {
+   "language": "B",
+   "hand": "5"
+  },
+  "f41v": {
+   "language": "B",
+   "hand": "5"
+  },
+  "f43r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f43v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f55r": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f55v": {
+   "language": "B",
+   "hand": "2"
+  },
+  "f57r": {
+   "language": "B",
+   "hand": "5"
+  },
+  "f65r": {
+   "language": "",
+   "hand": "3"
+  },
+  "f65v": {
+   "language": "",
+   "hand": "3"
+  },
+  "f66v": {
+   "language": "B",
+   "hand": "5"
+  },
+  "f94r": {
+   "language": "B",
+   "hand": "3"
+  },
+  "f94v": {
+   "language": "B",
+   "hand": "3"
+  },
+  "f95r1": {
+   "language": "B",
+   "hand": "3"
+  },
+  "f95r2": {
+   "language": "B",
+   "hand": "3"
+  },
+  "f95v2": {
+   "language": "B",
+   "hand": "3"
+  },
+  "f95v1": {
+   "language": "B",
+   "hand": "3"
+  }
+ },
+ "candidate tests": [
+  "Q1_words",
+  "Q1_form",
+  "Q1_length",
+  "Q2_words",
+  "Q2_form",
+  "Q2_length"
+ ],
+ "counted family": [
+  "Q2_form"
+ ],
+ "test count": {
+  "decisions under Holm": 1,
+  "nearness gates": 3
+ },
+ "alpha (Holm over the counted family)": 0.05,
+ "gate alpha (uncorrected)": 0.05,
+ "power gate": 0.6,
+ "leaves excluded either side": 5,
+ "gate near and far (leaves)": [
+  [
+   6,
+   14
+  ],
+  30
+ ],
+ "reference draws": 20,
+ "smoothing": 0.5,
+ "real seed": 20261241,
+ "power at the strong effect (from the proof)": {
+  "Q2_form": 0.965
+ },
+ "false alarm (from the proof)": 0.014,
+ "sha256": {
+  "src/twice_real.py": "a51d0513bd5149ed5730161efd6fd1873723fde73bb054cd6be3cccae06544b6",
+  "src/twice_core.py": "e380e4c3fcbad938136ae6eec237387e04339b1640faa477e2fc9eb73e26b7b8",
+  "src/loader.py": "a9f70aab54527d3f1601826ffde2f0e4e8f6f1cd1b357642f4e53f8261dfe9ea",
+  "results/twice_planted.json": "af742728fd3203bd0dff44d25bd1267f51fbb7b918125de09ecf7523598dd194"
+ },
+ "sha256 for the record (not checked by the run)": {
+  "src/twice_plant.py": "8a5f9ab25abcb5e363d08f60a839bf9c6ef13b297008e48b4c86e24011fe1e2d",
+  "src/twice_plan.py": "20ac759cfac6bafc015b5e93f9743da3f8be538f9a902c1c69cefc33d854a7c6",
+  "src/twice_planted_summary.py": "76fa2c85ced7cb2872a6a5173bddff807c4f8519f1f6bb36ce61104a362d6400",
+  "src/twice_structure.py": "01d98370a9483c226d6051315659ea3d2e9554e5474874148110dadb472baeb9",
+  "results/twice_structure.json": "9ef0649a81cd069e0231c6a0f41da385b3b691e13130b309990d31150bd4f1fd"
+ }
+}
