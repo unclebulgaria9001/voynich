@@ -14,6 +14,7 @@ two AI readings of the page images. We do not have a link to the video yet; we w
   rows, 4 jars and 4 passages.
 - **The text does not grow with the drawings.** On folio 99r the first entry has 12 drawings and about 4 lines of text;
   the last has 1 drawing and about the same.
+- **Two drawn shapes come back in the same place.** The video's closing slide lists this as a checked fact: two plant-part shapes are drawn again, in the same position, in another entry. It then asks, as a claim and not a fact, whether those are two recipes with a common base.
 - **A readable book to compare with:** the Badianus Manuscript (Mexico, 1552, by Martin de la Cruz and Juan Badiano),
   folio 7v. Three plants are drawn with their names above, and the Latin recipe below names the same three, in the
   order right, middle, left.
@@ -30,6 +31,8 @@ ourselves. They are still useful.
 - The Badianus page is a yardstick, not a source. The Voynich parchment is carbon-dated to the early 1400s, more than a
   century before that book. Its value to us is as a real recipe page where the answer is known: a test that looks for
   label words in the passage beside them ought to fire on a book like it.
+- The repeated shapes give the cleanest check of all: if a label names what is drawn, the same drawing should carry the same word both times. That needs someone other than us to say which drawings are repeats. It is the mirror of the idea linked below, where the same word sits beside different plants.
+- The video keeps "verified facts" and "claims" apart on its last slide, which is the right habit.
 - Row counts depend on who counts them, as the video itself shows, so any test of ours needs jar and row counts from a
   source that has not seen our results.
 - A related idea is already here: [same-word-different-images.md](same-word-different-images.md), on the same word
