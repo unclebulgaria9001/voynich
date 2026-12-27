@@ -185,13 +185,17 @@ Open:
   are fixed at "cannot tell". These are re-checks on pages already seen, not fresh evidence
   ([RESHEET-RESULT.md](RESHEET-RESULT.md)).
 - Whether any word goes with a drawn thing. Three planned tests on the recipe pages found nothing, and readers of the
-  text alone barely notice a change of subject. A page of stars or moons may still share a word; that test is being
-  planned and has not been run.
+  text alone barely notice a change of subject. A word shared by all pages of stars or moons cannot be tested on the
+  open pages: each drawn thing keeps to a few sheets, one section or one scribe, so its word could not be told apart
+  from theirs. Fixed at "cannot tell", not run ([PICWORD-PLAN.md](PICWORD-PLAN.md)).
+- Whether pages with alike pictures share words: cannot tell. On fake plant pages the planned test found a planted
+  link only 4 times in 100, so it was not run on the real ones ([PICWORD-PLAN.md](PICWORD-PLAN.md)).
 - Whether the wheels are calendars. The counts (12, 29, 30) fit one; an earlier test found no month, sign or planet
   names on the zodiac pages ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)). The twelve moon words on folio 67 recto have not
   been tested.
 - Whether the 17-sign string on folio 57 verso and the columns of single signs are an alphabet, numbers or a key. Not
-  tested.
+  tested: round 17 fixed the alphabet and numbers idea at "cannot tell", because it makes no fixed prediction
+  ([ROUND17.md](ROUND17.md)).
 - Whether labels match drawings one for one on the recipe pages: one reader counted 39 labels for 39 drawn pieces on
   four pages. A third blind count with fixed rules found 138 drawings and 124 short writings in 31 rows, but only 2
   rows that pair one for one, closer to the two earlier blind counters ([BLINDCOUNT.md](BLINDCOUNT.md)).
@@ -213,10 +217,10 @@ Open:
 1. The one-time run on the held-back leaves, after the 24-hour wait for comments
    ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)). After it, the held-back pages are described and added to
    [PAGES.md](PAGES.md).
-2. Round 17, being planned and not yet run: a search of the few places where the pictures suggest what the text says
-   (the twelve moon words, the wheels with counted labels, the 17-sign string), and two picture-and-word tests: does
-   every page with stars drawn on it share a word, and do pages with similar pictures on different sheets share words?
-   Beside it, round 18 collected ideas for a key and for a setting that changes through the book
+2. Finish the proof of round 17's wheel plan, on fake wheels only: a search of two places where the pictures suggest
+   what the text says (the twelve moon words, and the wheels with 29 and 24 stars). It is not run until the proof is
+   done and the plan is published. Round 17's two picture-and-word questions are closed as "cannot tell"
+   ([ROUND17.md](ROUND17.md)). Beside it, round 18 collected ideas for a key and for a setting that changes through the book
    ([ROUND18.md](ROUND18.md)); the new ones are in the backlog.
 3. Proposed, not approved: a second held-back plan that would check 7 newer leads on the same 21 leaves, straight
    after the first run. It runs only if the project's owner says yes; otherwise the first plan runs alone and this one
@@ -403,7 +407,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND14.md](ROUND14.md) | Panel round 14: thirteen models tell the story the pictures show, and where they could not make it fit (leads only) |
 | [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
 | [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
-| [ROUND17.md](ROUND17.md) | Round 17, being planned and not run: a reader asked whether anyone has seen a key and whether anything can be brute-forced. A search of the few places where a picture suggests what the words should be (the twelve moon words, the star wheels), and a test of whether plant pages with alike pictures on different sheets share words. Says what is searched, what is not, and why |
+| [ROUND17.md](ROUND17.md) | Round 17, part finished, nothing run on the real pages: a reader asked whether anyone has seen a key and whether anything can be brute-forced. The two picture-and-word questions are "cannot tell" ([PICWORD-PLAN.md](PICWORD-PLAN.md)). The two wheel searches (the twelve moon words, the star wheels) are still being proved on fake wheels. Says what is searched, what is not, and why |
 | [ROUND18.md](ROUND18.md) | Round 18: eleven Claude models suggested ways to find a key, and ways the book could use a "salt" (a setting that changes from one part to the next). Their ideas grouped, checked against what is already tested, and a shortlist. Ideas only, nothing tested, one model family |
 | [ROUND19.md](ROUND19.md) | Round 19, planned: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
 | [SALT-PLAN.md](SALT-PLAN.md) | The plan for round 19: 432 combinations, one counted test, proved on made-up books |
@@ -425,6 +429,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Run once: three nothing, one lead ([RECIPE-RESULT.md](RECIPE-RESULT.md)) |
 | [ROWLAB-PLAN.md](ROWLAB-PLAN.md) | The frozen plan for a row-label test: do the labels in one row of a recipe page look more alike than labels in other rows? 9 tests. Run once: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) |
 | [PICREC-PLAN.md](PICREC-PLAN.md) | The frozen plan for a picture-count test: does a recipe row with more drawings get a longer passage? 1 test. Run once: nothing ([PICREC-RESULT.md](PICREC-RESULT.md)) |
+| [PICWORD-PLAN.md](PICWORD-PLAN.md) | The plan for two picture-and-word questions: is there a word for a drawn thing, and do plant pages with alike pictures share words? Both fixed at "cannot tell" at the planning stage; nothing was scored on the real pages |
 | [TWICE-PLAN.md](TWICE-PLAN.md) | The frozen plan for the plants-come-twice test: is the text of the late plant pages closer to the recipe text, in word beginnings and endings? 1 test and 3 nearness checks. Run once: lead ([TWICE-RESULT.md](TWICE-RESULT.md)) |
 | [SHEET-PLAN.md](SHEET-PLAN.md) | The frozen plan for the sheet test: are the two leaves of one folded sheet more alike in their mix of words, with gathering, section, style and scribe held fixed? 3 tests. Run once: lead ([SHEET-RESULT.md](SHEET-RESULT.md)) |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |

@@ -1,0 +1,1142 @@
+{
+ "what": "family F picture table, frozen before any word likeness was worked out (PICWORD-PLAN.md)",
+ "made by": "src/picword_pairs.py --features",
+ "source": "data/plants/candidates_merged.json (published identifications and AI-model guesses from the drawings, see data/plants/README.md and PLANTS-AI.md); rows marked negative left out; genus = first word of the Latin name",
+ "likeness": "Jaccard of the two pages' genus sets",
+ "rows used": 1159,
+ "genera": {
+  "f10r": [
+   "centaurea",
+   "cichorium",
+   "knautia",
+   "scabiosa",
+   "symphytum"
+  ],
+  "f10v": [
+   "campanula",
+   "convallaria",
+   "galanthus",
+   "helleborus",
+   "linnaea",
+   "polemonium",
+   "polygonatum",
+   "pulmonaria",
+   "symphytum"
+  ],
+  "f11r": [
+   "brassica",
+   "echinops",
+   "eryngium",
+   "lavandula",
+   "petroselinum",
+   "rosmarinus",
+   "salix",
+   "silene"
+  ],
+  "f11v": [
+   "ananas",
+   "curcuma",
+   "cynara",
+   "humulus",
+   "leonurus",
+   "pinus",
+   "rhododendron"
+  ],
+  "f13r": [
+   "arctium",
+   "malva",
+   "mandragora",
+   "musa",
+   "petasites",
+   "saxifraga",
+   "tussilago"
+  ],
+  "f13v": [
+   "cynara",
+   "euphorbia",
+   "hylotelephium",
+   "lonicera",
+   "orobanche",
+   "phyteuma",
+   "prunella",
+   "sempervivum"
+  ],
+  "f14r": [
+   "bistorta",
+   "centaurea",
+   "iris",
+   "lilium",
+   "sagittaria",
+   "scorzonera"
+  ],
+  "f14v": [
+   "acanthus",
+   "botrychium",
+   "dryopteris",
+   "echium",
+   "heliotropium",
+   "osmunda",
+   "polypodium",
+   "silybum",
+   "stachys",
+   "symphytum",
+   "urtica"
+  ],
+  "f15r": [
+   "carduus",
+   "carlina",
+   "centaurea",
+   "crataegus",
+   "nigella",
+   "papaver",
+   "sonchus",
+   "taraxacum",
+   "tragopogon"
+  ],
+  "f15v": [
+   "allium",
+   "arum",
+   "asclepias",
+   "heliotropium",
+   "juniperus",
+   "lilium",
+   "paris",
+   "spigelia",
+   "vincetoxicum"
+  ],
+  "f16r": [
+   "aconitum",
+   "cannabis",
+   "juniperus",
+   "lupinus",
+   "ricinus",
+   "vitex"
+  ],
+  "f16v": [
+   "achillea",
+   "carlina",
+   "centaurea",
+   "chrysanthemum",
+   "eryngium",
+   "nigella",
+   "ricinus"
+  ],
+  "f17r": [
+   "anaphalis",
+   "artemisia",
+   "catananche",
+   "centaurea",
+   "cephalaria",
+   "dianthus",
+   "gentiana",
+   "mesembryanthemum",
+   "phylica",
+   "scabiosa",
+   "valeriana",
+   "vernonia"
+  ],
+  "f17v": [
+   "bryonia",
+   "centranthus",
+   "cornus",
+   "dioscorea",
+   "fallopia",
+   "phytolacca",
+   "rumex",
+   "scrophularia",
+   "smilax",
+   "solanum"
+  ],
+  "f1v": [
+   "aristolochia",
+   "atropa",
+   "daphne",
+   "hypericum",
+   "ipomoea",
+   "lonicera",
+   "lysimachia",
+   "quercus",
+   "scopolia",
+   "solanum",
+   "triadenum"
+  ],
+  "f20r": [
+   "arctostaphylos",
+   "astragalus",
+   "galega",
+   "lavandula",
+   "onobrychis",
+   "polemonium",
+   "polytrichum",
+   "sanguisorba",
+   "vaccinium",
+   "vicia"
+  ],
+  "f20v": [
+   "centaurea",
+   "cichorium",
+   "cynara",
+   "dipsacus",
+   "gentiana",
+   "nigella",
+   "scabiosa",
+   "tragopogon"
+  ],
+  "f21r": [
+   "anagallis",
+   "calluna",
+   "euphorbia",
+   "herniaria",
+   "lythrum",
+   "polygonum",
+   "thymus",
+   "verbena"
+  ],
+  "f21v": [
+   "crassula",
+   "delphinium",
+   "dictamnus",
+   "echium",
+   "phedimus",
+   "polemonium",
+   "pulmonaria",
+   "salvia",
+   "saxifraga",
+   "sedum"
+  ],
+  "f22r": [
+   "alchemilla",
+   "botrychium",
+   "hylotelephium",
+   "papaver",
+   "ribes",
+   "sanguisorba",
+   "verbena"
+  ],
+  "f22v": [
+   "cynara",
+   "nelumbo",
+   "nymphaea",
+   "paeonia",
+   "pulsatilla",
+   "sedum",
+   "tulipa"
+  ],
+  "f23r": [
+   "aconitum",
+   "anemone",
+   "borago",
+   "dasiphora",
+   "geranium",
+   "helleborus",
+   "lupinus",
+   "polygonatum",
+   "pulsatilla",
+   "ribes",
+   "veronica"
+  ],
+  "f23v": [
+   "anchusa",
+   "borago",
+   "centaurea",
+   "malva",
+   "passiflora",
+   "symphytum"
+  ],
+  "f24r": [
+   "anthemis",
+   "cucumis",
+   "doronicum",
+   "hieracium",
+   "leucanthemum",
+   "matricaria",
+   "silene",
+   "tussilago"
+  ],
+  "f24v": [
+   "centaurea",
+   "ficus",
+   "silene",
+   "symphytum",
+   "vincetoxicum"
+  ],
+  "f25r": [
+   "commiphora",
+   "cornus",
+   "gentiana",
+   "lamium",
+   "lonicera",
+   "marrubium",
+   "melissa",
+   "mentha",
+   "mercurialis",
+   "parietaria",
+   "saponaria",
+   "thymus",
+   "urtica"
+  ],
+  "f25v": [
+   "arisaema",
+   "cypripedium",
+   "dracaena",
+   "dracunculus",
+   "echinacea",
+   "echium",
+   "gentiana",
+   "helleborus",
+   "isatis",
+   "leontopodium",
+   "lilium",
+   "mandragora",
+   "plantago",
+   "rumex",
+   "scorzonera",
+   "trillium",
+   "veratrum"
+  ],
+  "f26r": [
+   "campanula",
+   "glechoma",
+   "gnaphalium",
+   "prunella",
+   "veronica"
+  ],
+  "f26v": [
+   "anemone",
+   "cicer",
+   "lens",
+   "sanguisorba",
+   "scabiosa",
+   "senecio",
+   "verbena"
+  ],
+  "f27r": [
+   "asarum",
+   "atropa",
+   "campanula",
+   "colchicum",
+   "crocus",
+   "datura",
+   "gentiana",
+   "spinacia",
+   "symphytum",
+   "veratrum"
+  ],
+  "f27v": [
+   "agrimonia",
+   "aster",
+   "clematis",
+   "dianthus",
+   "filipendula",
+   "geum",
+   "inula",
+   "sanguisorba",
+   "scabiosa",
+   "tagetes"
+  ],
+  "f28r": [
+   "arisaema",
+   "arisarum",
+   "aristolochia",
+   "arum",
+   "dipsacus",
+   "mandragora",
+   "plantago",
+   "rumex"
+  ],
+  "f28v": [
+   "arnica",
+   "calendula",
+   "dahlia",
+   "helianthus",
+   "inula",
+   "jasminum",
+   "rhododendron"
+  ],
+  "f29r": [
+   "arctium",
+   "arum",
+   "carthamus",
+   "cirsium",
+   "cynara",
+   "dipsacus",
+   "lactuca",
+   "ptilostemon",
+   "rhaponticum",
+   "xanthium"
+  ],
+  "f29v": [
+   "campanula",
+   "centaurea",
+   "cichorium",
+   "hyoscyamus",
+   "nigella"
+  ],
+  "f2r": [
+   "arctium",
+   "carduus",
+   "carlina",
+   "carthamus",
+   "centaurea",
+   "centaurium",
+   "cirsium",
+   "cnicus",
+   "eryngium",
+   "ferula"
+  ],
+  "f2v": [
+   "caltha",
+   "calystegia",
+   "colocasia",
+   "malva",
+   "menyanthes",
+   "nelumbo",
+   "nuphar",
+   "nymphaea",
+   "nymphoides",
+   "ornduffia",
+   "soldanella",
+   "tussilago"
+  ],
+  "f30r": [
+   "campanula",
+   "convallaria",
+   "gentiana",
+   "hyacinthoides",
+   "lathraea",
+   "lupinus",
+   "menyanthes",
+   "polygonatum",
+   "prunella"
+  ],
+  "f30v": [
+   "actaea",
+   "borago",
+   "circaea",
+   "cuscuta",
+   "filipendula",
+   "lithospermum",
+   "lunaria",
+   "mercurialis",
+   "penthorum",
+   "scrophularia",
+   "thlaspi",
+   "toxicodendron",
+   "urtica"
+  ],
+  "f33r": [
+   "helianthus",
+   "hyoscyamus",
+   "mandragora",
+   "nymphaeaceae",
+   "papaver",
+   "sagittaria",
+   "silene"
+  ],
+  "f33v": [
+   "centaurea",
+   "eryngium",
+   "helianthus",
+   "knautia",
+   "psacalium",
+   "ricinus",
+   "scabiosa",
+   "tanacetum"
+  ],
+  "f34r": [
+   "anemone",
+   "astrantia",
+   "carduus",
+   "carlina",
+   "centaurea",
+   "cynara",
+   "eryngium",
+   "sanicula",
+   "scabiosa"
+  ],
+  "f34v": [
+   "arctium",
+   "centaurea",
+   "cynara",
+   "eryngium",
+   "lunaria",
+   "quercus",
+   "seseli"
+  ],
+  "f35r": [
+   "asteraceae",
+   "caryota",
+   "cichorium",
+   "dipsacus",
+   "leonurus",
+   "orchidaceae",
+   "urginea"
+  ],
+  "f35v": [
+   "bryonia",
+   "cuscuta",
+   "hedera",
+   "quercus",
+   "ribes",
+   "solanum",
+   "vitis"
+  ],
+  "f37r": [
+   "blitum",
+   "centranthus",
+   "eupatorium",
+   "mentha",
+   "rubia",
+   "sambucus",
+   "saponaria",
+   "succisa",
+   "valeriana"
+  ],
+  "f37v": [
+   "brassica",
+   "campanula",
+   "cynara",
+   "emilia",
+   "kalanchoe",
+   "papaver"
+  ],
+  "f38r": [
+   "acanthus",
+   "arum",
+   "asarum",
+   "aster",
+   "commiphora",
+   "dipsacus",
+   "etlingera",
+   "phoenix",
+   "polypodium"
+  ],
+  "f38v": [
+   "centaurea",
+   "cichorium",
+   "cynara",
+   "eryngium",
+   "euphorbia",
+   "lactuca",
+   "sempervivum"
+  ],
+  "f39r": [
+   "arum",
+   "colchicum",
+   "crocus",
+   "cyclamen",
+   "dactylorhiza",
+   "erythronium",
+   "gentiana",
+   "orchis",
+   "pulmonaria"
+  ],
+  "f39v": [
+   "anchusa",
+   "anemone",
+   "cichorium",
+   "lactuca",
+   "primula",
+   "scabiosa"
+  ],
+  "f3r": [
+   "aconitum",
+   "amaranthus",
+   "beta",
+   "botrychium",
+   "celosia",
+   "codiaeum",
+   "crassulaceae",
+   "dictamnus",
+   "origanum",
+   "polypodium",
+   "saxifraga",
+   "sempervivum"
+  ],
+  "f3v": [
+   "aconitum",
+   "helleborus",
+   "nymphaea",
+   "papaver",
+   "sagittaria"
+  ],
+  "f40r": [
+   "centaurea",
+   "cichorium",
+   "erodium",
+   "nigella",
+   "primula",
+   "scabiosa"
+  ],
+  "f40v": [
+   "carduus",
+   "carlina",
+   "celosia",
+   "crocus",
+   "cynara",
+   "epiphyllum",
+   "helianthus",
+   "ranunculus"
+  ],
+  "f41r": [
+   "anethum",
+   "angelica",
+   "carduus",
+   "cnicus",
+   "cynara",
+   "eryngium",
+   "ferula",
+   "gnaphalium",
+   "origanum",
+   "plantago"
+  ],
+  "f41v": [
+   "achillea",
+   "adiantum",
+   "apiaceae",
+   "apium",
+   "arracacia",
+   "astrantia",
+   "carum",
+   "conopodium",
+   "coriandrum",
+   "crambe",
+   "daucus",
+   "filipendula",
+   "ipomoea",
+   "levisticum",
+   "myrrhis",
+   "pastinaca",
+   "petasites",
+   "petroselinum",
+   "pimpinella",
+   "polypodiopsida",
+   "sium",
+   "tanacetum"
+  ],
+  "f43r": [
+   "antennaria",
+   "bellis",
+   "cupressus",
+   "gnaphalium",
+   "marchantia",
+   "nelumbo",
+   "nuphar",
+   "papaver",
+   "stellaria",
+   "tanacetum"
+  ],
+  "f43v": [
+   "aconitum",
+   "bistorta",
+   "botrychium",
+   "bupleurum",
+   "dipsacus",
+   "elymus",
+   "polygonum",
+   "scorpiurus"
+  ],
+  "f4r": [
+   "andromeda",
+   "arctostaphylos",
+   "centaurium",
+   "erica",
+   "hypericum",
+   "hyssopus",
+   "kalmia",
+   "linum",
+   "loiseleuria",
+   "lythrum",
+   "saxifraga",
+   "sedum",
+   "vaccinium"
+  ],
+  "f4v": [
+   "campanula",
+   "clematis",
+   "cobaea",
+   "convolvulus",
+   "galium",
+   "gentiana",
+   "ipomoea",
+   "nigella",
+   "polemonium",
+   "sedum"
+  ],
+  "f52r": [
+   "anemone",
+   "aristolochia",
+   "centaurea",
+   "eryngium",
+   "succisa"
+  ],
+  "f52v": [
+   "acanthus",
+   "heliotropium",
+   "medicago",
+   "polypodiopsida",
+   "scorpiurus"
+  ],
+  "f53r": [
+   "achillea",
+   "anchusa",
+   "carlina",
+   "centaurea",
+   "cynara",
+   "ecballium",
+   "inula",
+   "silybum"
+  ],
+  "f53v": [
+   "aster",
+   "bellis",
+   "centaurea",
+   "dianthus",
+   "epilobium",
+   "hieracium",
+   "pilosella",
+   "saponaria",
+   "scabiosa"
+  ],
+  "f54r": [
+   "carduus",
+   "carthamus",
+   "centaurea",
+   "cirsium",
+   "cynara",
+   "eupatorium",
+   "serratula",
+   "silene"
+  ],
+  "f54v": [
+   "atriplex",
+   "dioscorea",
+   "perovskia",
+   "polygonatum",
+   "rumex",
+   "salvia",
+   "solanum",
+   "symphytum"
+  ],
+  "f55r": [
+   "aquilegia",
+   "centaurea",
+   "cynara",
+   "fumaria"
+  ],
+  "f55v": [
+   "allium",
+   "brassica",
+   "colocasia",
+   "mandragora",
+   "primula",
+   "sempervivum",
+   "veltheimia"
+  ],
+  "f56r": [
+   "borago",
+   "centaurea",
+   "convolvulus",
+   "dianthus",
+   "drosera",
+   "echium",
+   "nigella",
+   "phacelia",
+   "pteridium"
+  ],
+  "f56v": [
+   "aristolochia",
+   "carduus",
+   "centaurea",
+   "cycas",
+   "cynara"
+  ],
+  "f57r": [
+   "aconitum",
+   "anemone",
+   "aquilegia",
+   "campanula",
+   "geranium",
+   "sherardia"
+  ],
+  "f5r": [
+   "arnica",
+   "colocasia",
+   "eranthis",
+   "lysimachia",
+   "medeola",
+   "nymphaea",
+   "panax",
+   "papaver",
+   "paris",
+   "petasites",
+   "plantago"
+  ],
+  "f5v": [
+   "aconitum",
+   "adonis",
+   "agrimonia",
+   "anemone",
+   "bryonia",
+   "comarum",
+   "convolvulus",
+   "cortusa",
+   "geranium",
+   "jatropha",
+   "malva",
+   "manihot",
+   "osmorhiza",
+   "paeonia",
+   "parietaria",
+   "potentilla",
+   "ranunculus"
+  ],
+  "f65r": [
+   "alchemilla",
+   "astrantia",
+   "comarum",
+   "filipendula",
+   "geranium",
+   "oenanthe",
+   "paeonia",
+   "ruta",
+   "sanicula",
+   "valeriana"
+  ],
+  "f65v": [
+   "anthemis",
+   "astrantia",
+   "carduus",
+   "centaurea",
+   "cichorium",
+   "daucus",
+   "eryngium",
+   "globularia",
+   "jacobaea",
+   "matricaria",
+   "sanguisorba",
+   "scabiosa",
+   "scandix",
+   "scorzonera",
+   "tragopogon"
+  ],
+  "f66v": [
+   "aconitum",
+   "aristolochia",
+   "campanula",
+   "polemonium",
+   "primula",
+   "pulsatilla",
+   "satureja"
+  ],
+  "f7r": [
+   "astrantia",
+   "carlina",
+   "lysimachia",
+   "nymphaea",
+   "paeonia",
+   "paris",
+   "tragopogon"
+  ],
+  "f7v": [
+   "dactylorhiza",
+   "draba",
+   "drosera",
+   "erigeron",
+   "euphorbia",
+   "hieracium",
+   "myrica",
+   "persicaria",
+   "pilosella",
+   "polygonum",
+   "potentilla",
+   "primula",
+   "pulmonaria",
+   "rhododendron",
+   "ruscus"
+  ],
+  "f87r": [
+   "centaurea",
+   "cichorium",
+   "mandragora",
+   "satureja",
+   "sempervivum",
+   "silene"
+  ],
+  "f87v": [
+   "achillea",
+   "bellis",
+   "daucus",
+   "dianthus",
+   "filipendula",
+   "mandragora",
+   "pedicularis",
+   "primula",
+   "tanacetum"
+  ],
+  "f90r1": [
+   "papaver"
+  ],
+  "f90r2": [
+   "artemisia"
+  ],
+  "f90v1": [
+   "heracleum"
+  ],
+  "f90v2": [
+   "osmunda",
+   "xeranthemum"
+  ],
+  "f93r": [
+   "asteraceae",
+   "botrychium",
+   "celosia",
+   "cynara",
+   "helianthus",
+   "helichrysum",
+   "inula"
+  ],
+  "f93v": [
+   "aconitum",
+   "arum",
+   "asparagus",
+   "bryonia",
+   "delphinium",
+   "filipendula",
+   "geranium",
+   "helianthus",
+   "lupinus",
+   "manihot",
+   "oxalis",
+   "paeonia",
+   "rubia"
+  ],
+  "f94r": [
+   "adiantum",
+   "asplenium",
+   "botrychium",
+   "hedera",
+   "lunaria",
+   "sanguisorba",
+   "vaccinium"
+  ],
+  "f94v": [
+   "apios",
+   "armoracia",
+   "asphodelus",
+   "curcuma",
+   "cyperus",
+   "harpagophytum",
+   "senecio",
+   "silene"
+  ],
+  "f95v1": [
+   "artemisia"
+  ],
+  "f95v2": [
+   "actaea"
+  ],
+  "f96r": [
+   "aconitum",
+   "angelica",
+   "cannabis",
+   "dipsacus",
+   "helleborus",
+   "ricinus"
+  ],
+  "f96v": [
+   "arum",
+   "atriplex",
+   "blitum",
+   "bryonia",
+   "chenopodium",
+   "dioscorea",
+   "fagopyrum",
+   "fallopia",
+   "rumex",
+   "smilax",
+   "solanum"
+  ],
+  "f9r": [
+   "artemisia",
+   "brassica",
+   "chelidonium",
+   "delphinium",
+   "geranium",
+   "macleaya",
+   "morus",
+   "rheum",
+   "ricinus",
+   "rumex",
+   "vitis"
+  ],
+  "f9v": [
+   "consolida",
+   "geranium",
+   "malva",
+   "nigella",
+   "viola"
+  ]
+ },
+ "groups": {
+  "herbal/A/1": {
+   "pages": 71,
+   "sheets": 22,
+   "cross-sheet pairs": 2390,
+   "sheet shuffles": 19313344512000,
+   "kept": true
+  },
+  "herbal/B/2": {
+   "pages": 14,
+   "sheets": 5,
+   "cross-sheet pairs": 76,
+   "sheet shuffles": 12,
+   "kept": false
+  },
+  "herbal/B/3": {
+   "pages": 4,
+   "sheets": 1,
+   "cross-sheet pairs": 0,
+   "sheet shuffles": 1,
+   "kept": false
+  },
+  "herbal/B/5": {
+   "pages": 4,
+   "sheets": 2,
+   "cross-sheet pairs": 4,
+   "sheet shuffles": 2,
+   "kept": false
+  },
+  "herbal/none/3": {
+   "pages": 2,
+   "sheets": 1,
+   "cross-sheet pairs": 0,
+   "sheet shuffles": 1,
+   "kept": false
+  }
+ },
+ "kept groups": [
+  {
+   "group": "herbal/A/1",
+   "pages": [
+    "f1v",
+    "f2r",
+    "f2v",
+    "f3r",
+    "f3v",
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v",
+    "f7r",
+    "f7v",
+    "f9r",
+    "f9v",
+    "f10r",
+    "f10v",
+    "f11r",
+    "f11v",
+    "f13r",
+    "f13v",
+    "f14r",
+    "f14v",
+    "f15r",
+    "f15v",
+    "f16r",
+    "f16v",
+    "f17r",
+    "f17v",
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v",
+    "f22r",
+    "f22v",
+    "f23r",
+    "f23v",
+    "f24r",
+    "f24v",
+    "f25r",
+    "f25v",
+    "f27r",
+    "f27v",
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v",
+    "f30r",
+    "f30v",
+    "f35r",
+    "f35v",
+    "f37r",
+    "f37v",
+    "f38r",
+    "f38v",
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v",
+    "f54r",
+    "f54v",
+    "f56r",
+    "f56v",
+    "f87r",
+    "f87v",
+    "f90r1",
+    "f90r2",
+    "f90v1",
+    "f90v2",
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v"
+   ]
+  }
+ ],
+ "bathing": {
+  "pages": 15,
+  "sheets": 5,
+  "kinds on each sheet": {
+   "M1": [
+    "pool"
+   ],
+   "M2": [
+    "chain"
+   ],
+   "M3": [
+    "mixed",
+    "single"
+   ],
+   "M4": [
+    "pool"
+   ],
+   "M5": [
+    "chain"
+   ]
+  },
+  "same-kind pairs on different sheets": 18,
+  "sheet shuffles": 6,
+  "kept": false,
+  "why dropped": "kind of picture goes largely by sheet (relay lead 27) and the sheet shuffles are too few"
+ },
+ "recipe pages": {
+  "sheets": [
+   "O2",
+   "S2"
+  ],
+  "kept": false,
+  "why dropped": "only 2 sheets"
+ },
+ "wheels": {
+  "sheets": [
+   "H1",
+   "I1",
+   "J1",
+   "K1",
+   "L1",
+   "N1"
+  ],
+  "kept": false,
+  "why dropped": "one scribe on about five sheets of different make-up; too few sheet shuffles, and kind of drawing (wheel or zodiac ring) goes with the sheet"
+ }
+}

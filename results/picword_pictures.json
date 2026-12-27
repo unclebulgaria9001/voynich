@@ -1,0 +1,168 @@
+{
+ "what": "family F picture table, frozen before any word likeness was worked out (PICWORD-PLAN.md)",
+ "made by": "src/picword_pairs.py --features",
+ "source": "data/plants/candidates_merged.json (published identifications and AI-model guesses from the drawings, see data/plants/README.md and PLANTS-AI.md); rows marked negative left out; genus = first word of the Latin name",
+ "likeness": "Jaccard of the two pages' genus sets",
+ "rows used": 1159,
+ "groups": {
+  "herbal/A/1": {
+   "pages": 71,
+   "sheets": 22,
+   "cross-sheet pairs": 2390,
+   "sheet shuffles": 19313344512000,
+   "kept": true
+  },
+  "herbal/B/2": {
+   "pages": 14,
+   "sheets": 5,
+   "cross-sheet pairs": 76,
+   "sheet shuffles": 12,
+   "kept": false
+  },
+  "herbal/B/3": {
+   "pages": 4,
+   "sheets": 1,
+   "cross-sheet pairs": 0,
+   "sheet shuffles": 1,
+   "kept": false
+  },
+  "herbal/B/5": {
+   "pages": 4,
+   "sheets": 2,
+   "cross-sheet pairs": 4,
+   "sheet shuffles": 2,
+   "kept": false
+  },
+  "herbal/none/3": {
+   "pages": 2,
+   "sheets": 1,
+   "cross-sheet pairs": 0,
+   "sheet shuffles": 1,
+   "kept": false
+  }
+ },
+ "kept groups": [
+  {
+   "group": "herbal/A/1",
+   "pages": [
+    "f1v",
+    "f2r",
+    "f2v",
+    "f3r",
+    "f3v",
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v",
+    "f7r",
+    "f7v",
+    "f9r",
+    "f9v",
+    "f10r",
+    "f10v",
+    "f11r",
+    "f11v",
+    "f13r",
+    "f13v",
+    "f14r",
+    "f14v",
+    "f15r",
+    "f15v",
+    "f16r",
+    "f16v",
+    "f17r",
+    "f17v",
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v",
+    "f22r",
+    "f22v",
+    "f23r",
+    "f23v",
+    "f24r",
+    "f24v",
+    "f25r",
+    "f25v",
+    "f27r",
+    "f27v",
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v",
+    "f30r",
+    "f30v",
+    "f35r",
+    "f35v",
+    "f37r",
+    "f37v",
+    "f38r",
+    "f38v",
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v",
+    "f54r",
+    "f54v",
+    "f56r",
+    "f56v",
+    "f87r",
+    "f87v",
+    "f90r1",
+    "f90r2",
+    "f90v1",
+    "f90v2",
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v"
+   ]
+  }
+ ],
+ "bathing": {
+  "pages": 15,
+  "sheets": 5,
+  "kinds on each sheet": {
+   "M1": [
+    "pool"
+   ],
+   "M2": [
+    "chain"
+   ],
+   "M3": [
+    "mixed",
+    "single"
+   ],
+   "M4": [
+    "pool"
+   ],
+   "M5": [
+    "chain"
+   ]
+  },
+  "same-kind pairs on different sheets": 18,
+  "sheet shuffles": 6,
+  "kept": false,
+  "why dropped": "kind of picture goes largely by sheet (relay lead 27) and the sheet shuffles are too few"
+ },
+ "recipe pages": {
+  "sheets": [
+   "O2",
+   "S2"
+  ],
+  "kept": false,
+  "why dropped": "only 2 sheets"
+ },
+ "wheels": {
+  "sheets": [
+   "H1",
+   "I1",
+   "J1",
+   "K1",
+   "L1",
+   "N1"
+  ],
+  "kept": false,
+  "why dropped": "one scribe on about five sheets of different make-up; too few sheet shuffles, and kind of drawing (wheel or zodiac ring) goes with the sheet"
+ }
+}

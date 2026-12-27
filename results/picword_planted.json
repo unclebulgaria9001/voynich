@@ -1,0 +1,69 @@
+{
+ "what": "families E and F, planted proof summary",
+ "lead rule": "p <= 0.0125",
+ "cells": {
+  "F/medium": {
+   "cases": 100,
+   "lead rate": 0.04,
+   "p <= 0.05": 0.17
+  },
+  "F/near_only": {
+   "cases": 100,
+   "lead rate": 0.0,
+   "p <= 0.05": 0.04
+  },
+  "F/null": {
+   "cases": 100,
+   "lead rate": 0.01,
+   "p <= 0.05": 0.03
+  },
+  "F/sheet_only": {
+   "cases": 100,
+   "lead rate": 0.0,
+   "p <= 0.05": 0.03
+  },
+  "F/strong": {
+   "cases": 100,
+   "lead rate": 0.5,
+   "p <= 0.05": 0.69
+  },
+  "F/weak": {
+   "cases": 100,
+   "lead rate": 0.02,
+   "p <= 0.05": 0.06
+  },
+  "E/common_all": {
+   "cases": 200,
+   "lead rate": 0.99,
+   "p <= 0.05": 1.0
+  },
+  "E/null": {
+   "cases": 200,
+   "lead rate": 0.005,
+   "p <= 0.05": 0.02
+  },
+  "E/stem_all": {
+   "cases": 200,
+   "lead rate": 0.995,
+   "p <= 0.05": 1.0
+  },
+  "E/word_2of3": {
+   "cases": 200,
+   "lead rate": 0.965,
+   "p <= 0.05": 1.0
+  },
+  "E/word_all": {
+   "cases": 200,
+   "lead rate": 1.0,
+   "p <= 0.05": 1.0
+  }
+ },
+ "reference settings": {
+  "F": "medium",
+  "E": "word_all"
+ },
+ "power at the reference setting": {
+  "F": 0.04,
+  "E": 1.0
+ }
+}

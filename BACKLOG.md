@@ -8,7 +8,7 @@ Every one of these needs something counted from the pictures. Those counts must 
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
-Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving run, the blind plant counts, round 18 and the sheet re-checks.
+Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving run, the blind plant counts, round 18, the sheet re-checks and round 17's picture-and-word plan.
 
 ## First in line
 
@@ -47,6 +47,8 @@ Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving 
 | backlog | Zodiac rings: figures against ring text | The number of figures in a ring against the words in that ring. Labels against figures is already fixed by layout, one label each ([CYCLES.md](CYCLES.md)) | Round 13 (ten models) |
 | backlog | Plant pages: drawn parts against amount of text | Number of drawn parts (roots, leaves, flowers) against words on the page | Round 13 (four models) |
 | backlog | Plant pages: drawn features guessed from the words | Whether a page shows flowers, or a root shape, predicted from its words alone and scored against a blind count | Round 13 (three models); close to an open round 11 idea |
+| closed: cannot tell, not run ([PICWORD-PLAN.md](PICWORD-PLAN.md)) | A word for a drawn thing (stars, moons, suns, women in water, jars) | Is there a word on all pages showing the thing and rare on the others? Each thing keeps to a few sheets, one section or one scribe, so its word could not be told apart from theirs. The readable herbal with known plant names could test the method later | A reader's question; [ROUND17.md](ROUND17.md), family E |
+| closed: cannot tell, not run ([PICWORD-PLAN.md](PICWORD-PLAN.md)) | Do plant pages with alike pictures share words? | Pairs of plant pages on different sheets, by one scribe in one style. On fake pages the test found a planted link only 4 times in 100 (the bar was 60). A stronger design, such as one agreed plant for each page, would need a new plan and a corrected plant table | A reader's question; [ROUND17.md](ROUND17.md), family F |
 | backlog | Star pages: margin star type against its paragraph | The kind of star drawn beside a paragraph against that paragraph's words | Round 13 (three models) |
 | backlog | Zodiac figures: clothing or tub against the label's shape | A drawn feature of each figure against the form of its label | Round 13 (two models) |
 | backlog | Bathing tubes against how often a word repeats | Count of tubes against repeats in the nearby text | Round 13 (two models) |

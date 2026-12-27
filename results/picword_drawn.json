@@ -1,0 +1,381 @@
+{
+ "what": "family E eligibility (structure only; no word read)",
+ "rule": "A thing is kept only if (a) at least 4 open pages show it, (b) they lie on at least 3 different sheets, (c) the open pages that share the thing pages' section, writing style (Currier A, B or none) and scribe but do NOT show the thing lie on at least 3 sheets that hold no thing page, and (d) at least 200 different sets of whole sheets, matched in this way, could stand in for the thing pages in the chance test. Otherwise the thing is 'cannot tell': sheet, section or scribe cannot be told apart from the thing.",
+ "things": {
+  "moon_face": {
+   "pages": 6,
+   "not in the open pages": [],
+   "sheets": [
+    "I1",
+    "N1"
+   ],
+   "groups (section/style/scribe)": {
+    "astronomical/none/4": {
+     "thing pages": 5,
+     "thing sheets": [
+      "I1"
+     ],
+     "matched pages without the thing": [
+      "f67v1",
+      "f68v2",
+      "f68v1"
+     ],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "I1"
+     ]
+    },
+    "cosmological/B/2": {
+     "thing pages": 1,
+     "thing sheets": [
+      "N1"
+     ],
+     "matched pages without the thing": [
+      "f85r2",
+      "f86v3"
+     ],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "N1"
+     ]
+    }
+   },
+   "alternative sheet-sets": 0,
+   "checks": {
+    "(a) pages": true,
+    "(b) sheets": false,
+    "(c) matched sheets without": false,
+    "(d) alternative sets": false
+   },
+   "kept": false
+  },
+  "sun_face": {
+   "pages": 4,
+   "not in the open pages": [],
+   "sheets": [
+    "I1",
+    "N1"
+   ],
+   "groups (section/style/scribe)": {
+    "astronomical/none/4": {
+     "thing pages": 3,
+     "thing sheets": [
+      "I1"
+     ],
+     "matched pages without the thing": [
+      "f67r1",
+      "f67r2",
+      "f68r2",
+      "f68r3",
+      "f68v2"
+     ],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "I1"
+     ]
+    },
+    "cosmological/B/2": {
+     "thing pages": 1,
+     "thing sheets": [
+      "N1"
+     ],
+     "matched pages without the thing": [
+      "f86v4",
+      "f86v3"
+     ],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "N1"
+     ]
+    }
+   },
+   "alternative sheet-sets": 0,
+   "checks": {
+    "(a) pages": true,
+    "(b) sheets": false,
+    "(c) matched sheets without": false,
+    "(d) alternative sets": false
+   },
+   "kept": false
+  },
+  "stars_in_a_wheel": {
+   "pages": 14,
+   "not in the open pages": [],
+   "sheets": [
+    "I1",
+    "J1",
+    "K1",
+    "L1"
+   ],
+   "groups (section/style/scribe)": {
+    "astronomical/none/4": {
+     "thing pages": 8,
+     "thing sheets": [
+      "I1"
+     ],
+     "matched pages without the thing": [],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "I1"
+     ]
+    },
+    "cosmological/none/4": {
+     "thing pages": 1,
+     "thing sheets": [
+      "I1"
+     ],
+     "matched pages without the thing": [
+      "f67v2"
+     ],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "I1"
+     ]
+    },
+    "zodiac/none/4": {
+     "thing pages": 5,
+     "thing sheets": [
+      "J1",
+      "K1",
+      "L1"
+     ],
+     "matched pages without the thing": [],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "J1",
+      "K1",
+      "L1"
+     ]
+    }
+   },
+   "alternative sheet-sets": 0,
+   "checks": {
+    "(a) pages": true,
+    "(b) sheets": true,
+    "(c) matched sheets without": false,
+    "(d) alternative sets": false
+   },
+   "kept": false
+  },
+  "women_in_water": {
+   "pages": 18,
+   "not in the open pages": [],
+   "sheets": [
+    "J1",
+    "K1",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5"
+   ],
+   "groups (section/style/scribe)": {
+    "balneological/B/2": {
+     "thing pages": 15,
+     "thing sheets": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+     ],
+     "matched pages without the thing": [],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5"
+     ]
+    },
+    "zodiac/none/4": {
+     "thing pages": 3,
+     "thing sheets": [
+      "J1",
+      "K1"
+     ],
+     "matched pages without the thing": [
+      "f73r",
+      "f73v"
+     ],
+     "matched sheets holding no thing page": [
+      "L1"
+     ],
+     "all sheets in this group": [
+      "J1",
+      "K1",
+      "L1"
+     ]
+    }
+   },
+   "alternative sheet-sets": 2,
+   "checks": {
+    "(a) pages": true,
+    "(b) sheets": true,
+    "(c) matched sheets without": false,
+    "(d) alternative sets": false
+   },
+   "kept": false
+  },
+  "jars": {
+   "pages": 10,
+   "not in the open pages": [],
+   "sheets": [
+    "O2",
+    "S2"
+   ],
+   "groups (section/style/scribe)": {
+    "pharmaceutical/A/1": {
+     "thing pages": 10,
+     "thing sheets": [
+      "O2",
+      "S2"
+     ],
+     "matched pages without the thing": [],
+     "matched sheets holding no thing page": [],
+     "all sheets in this group": [
+      "O2",
+      "S2"
+     ]
+    }
+   },
+   "alternative sheet-sets": 0,
+   "checks": {
+    "(a) pages": true,
+    "(b) sheets": false,
+    "(c) matched sheets without": false,
+    "(d) alternative sets": false
+   },
+   "kept": false
+  }
+ },
+ "stars, fair form by writing style and scribe": {
+  "groups": {
+   "style A / scribe 1": {
+    "star pages": 0,
+    "star sheets": [],
+    "star sections": [],
+    "pages with no star": 82,
+    "no-star sheets holding no star page": 24,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style A / scribe 3": {
+    "star pages": 2,
+    "star sheets": [
+     "H2"
+    ],
+    "star sections": [
+     "stars"
+    ],
+    "pages with no star": 0,
+    "no-star sheets holding no star page": 0,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style B / scribe ": {
+    "star pages": 1,
+    "star sheets": [
+     "T2"
+    ],
+    "star sections": [
+     "stars"
+    ],
+    "pages with no star": 0,
+    "no-star sheets holding no star page": 0,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style B / scribe 2": {
+    "star pages": 0,
+    "star sheets": [],
+    "star sections": [],
+    "pages with no star": 33,
+    "no-star sheets holding no star page": 11,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style B / scribe 3": {
+    "star pages": 17,
+    "star sheets": [
+     "T1",
+     "T2",
+     "T4",
+     "T5",
+     "T6"
+    ],
+    "star sections": [
+     "stars"
+    ],
+    "pages with no star": 6,
+    "no-star sheets holding no star page": 1,
+    "alternative sheet-sets": 5,
+    "group counts": false
+   },
+   "style B / scribe 4": {
+    "star pages": 1,
+    "star sheets": [
+     "N1"
+    ],
+    "star sections": [
+     "cosmological"
+    ],
+    "pages with no star": 0,
+    "no-star sheets holding no star page": 0,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style B / scribe 5": {
+    "star pages": 0,
+    "star sheets": [],
+    "star sections": [],
+    "pages with no star": 5,
+    "no-star sheets holding no star page": 2,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style none / scribe 1": {
+    "star pages": 0,
+    "star sheets": [],
+    "star sections": [],
+    "pages with no star": 1,
+    "no-star sheets holding no star page": 1,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style none / scribe 3": {
+    "star pages": 0,
+    "star sheets": [],
+    "star sections": [],
+    "pages with no star": 2,
+    "no-star sheets holding no star page": 1,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   },
+   "style none / scribe 4": {
+    "star pages": 14,
+    "star sheets": [
+     "I1",
+     "J1",
+     "K1",
+     "L1"
+    ],
+    "star sections": [
+     "astronomical",
+     "cosmological",
+     "zodiac"
+    ],
+    "pages with no star": 1,
+    "no-star sheets holding no star page": 0,
+    "alternative sheet-sets": 0,
+    "group counts": false
+   }
+  },
+  "groups that count": [],
+  "alternative arrangements in all": 0,
+  "kept": false
+ },
+ "kept": [],
+ "verdict for family E": "cannot tell"
+}

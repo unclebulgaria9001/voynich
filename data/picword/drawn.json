@@ -1,0 +1,50 @@
+{
+ "what": "Round 17, family E ('a drawn thing has a word'): which open pages show each drawn thing. Written on 27 December 2026 from the picture notes only, before any word on any of these pages was looked at for this family. Pages with no photograph seen by the relay reader (70r1, 70r2, 71v) are put under 'unknown' and left out of both sides.",
+ "sources": {
+  "relay3": "results/relay/NOTES.md, pass 3, sections 1a and 1b (firm counts of every wheel), round diagrams folios 57 verso to 73.",
+  "relay4": "results/relay/NOTES.md, pass 4, section 1a, bathing pages folios 75 to 84.",
+  "relay5": "results/relay/NOTES.md, pass 5, section 1a, the big fold-out and the recipe pages.",
+  "pages": "PAGES.md (the project's page descriptions, with outside catalogue summaries: voynich.nu quire pages by Rene Zandbergen, https://www.voynich.nu/q09/index.html ; Stolfi's page catalogue, https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt )."
+ },
+ "rule": {
+  "min_pages": 4,
+  "min_sheets": 3,
+  "min_matched_sheets_without": 3,
+  "min_alternative_sets": 200,
+  "text": "A thing is kept only if (a) at least 4 open pages show it, (b) they lie on at least 3 different sheets, (c) the open pages that share the thing pages' section, writing style (Currier A, B or none) and scribe but do NOT show the thing lie on at least 3 sheets that hold no thing page, and (d) at least 200 different sets of whole sheets, matched in this way, could stand in for the thing pages in the chance test. Otherwise the thing is 'cannot tell': sheet, section or scribe cannot be told apart from the thing."
+ },
+ "rule_stars": {
+  "min_group_star_pages": 2,
+  "min_group_free_sheets": 2,
+  "min_group_alternative_sets": 20,
+  "min_groups": 2,
+  "min_alternative_sets": 200,
+  "text": "Stars, the main case. Star pages and pages with no star differ in section, writing style and scribe, so the fair form compares inside groups of the same writing style (Currier A, B or none) and scribe, whatever the section. A group counts if it has at least 2 star pages, its non-star pages (known to have no star) lie on at least 2 sheets that hold no star page, and at least 20 sets of whole sheets of the group could stand in for its star sheets. The fair form needs at least 2 such groups (so the word must hold across different scribes or styles), and at least 200 stand-in arrangements in all. A group that fails is 'cannot tell'; if fewer than 2 groups pass, stars as a whole are 'cannot tell'."
+ },
+ "things": {
+  "stars": {"source": ["relay3", "relay5", "pages"], "main": true,
+   "pages": ["f103r", "f103v", "f104r", "f104v", "f106r", "f106v", "f107r", "f107v", "f108r", "f108v", "f111r", "f111v", "f112r", "f112v", "f113r", "f113v", "f115r", "f115v", "f58r", "f58v", "f67r1", "f67r2", "f67v1", "f68r1", "f68r2", "f68r3", "f68v1", "f68v2", "f68v3", "f70v2", "f70v1", "f71r", "f73r", "f73v", "fRos"],
+   "unknown": ["f70r1", "f70r2", "f71v", "f85r2", "f86v4", "f86v3", "f116r"],
+   "note": "the 18 starred text pages (pass 6: a column of stars down every page's margin), leaf 58 (stars at paragraph starts, pass 3), every wheel with stars drawn in it (pass 3), the zodiac pages whose figures hold stars, and the nine-circle page (stars in several circles, pass 5). Every other open page is taken as having no star drawn (plants, bathing, recipes, 57v, 65, 66, 67v2 and the text-only fold-out panels); pages whose picture was not seen or is unclear are 'unknown' and left out."},
+  "moon_face": {"source": ["relay3", "relay5", "pages"],
+   "pages": ["f67r1", "f67r2", "f68r1", "f68r2", "f68r3", "f86v4"],
+   "unknown": ["f70r1", "f70r2", "f71v"],
+   "note": "67r1 face in a crescent; 67r2 twelve moon faces; 68r1 face in a crescent at the bottom; 68r2 described by voynich.nu as a moon among stars; 68r3 a face at the centre, a moon face in Stolfi's catalogue; 86v4 a crescent moon with a face."},
+  "sun_face": {"source": ["relay3", "relay5", "pages"],
+   "pages": ["f67v1", "f68r1", "f68v1", "f85r2"],
+   "unknown": ["f70r1", "f70r2", "f71v"],
+   "note": "67v1 face with wavy rays (sun face, voynich.nu); 68r1 sun at the top (voynich.nu); 68v1 a sun face in a large circle (voynich.nu); 85r2 a blue swirl with a sun face."},
+  "stars_in_a_wheel": {"source": ["relay3"],
+   "pages": ["f67r1", "f67r2", "f67v1", "f68r1", "f68r2", "f68r3", "f68v1", "f68v2", "f68v3", "f70v2", "f70v1", "f71r", "f73r", "f73v"],
+   "unknown": ["f70r1", "f70r2", "f71v"],
+   "note": "every wheel of pass 3 with stars drawn in it; on the zodiac pages each figure holds a star."},
+  "women_in_water": {"source": ["relay3", "relay4"],
+   "pages": ["f75r", "f75v", "f76v", "f77r", "f77v", "f78r", "f78v", "f79r", "f79v", "f81r", "f81v", "f82r", "f82v", "f84r", "f84v", "f70v2", "f70v1", "f71r"],
+   "unknown": ["f71v"],
+   "note": "every open bathing page with a drawing (76r is text only), plus the zodiac pages whose figures stand in tubs."},
+  "jars": {"source": ["relay5"],
+   "pages": ["f88r", "f88v", "f89r1", "f89r2", "f89v2", "f89v1", "f100r", "f100v", "f101r", "f101v"],
+   "unknown": [],
+   "note": "the recipe pages with drawn jars (leaves 99 and 102 are held back and not used)."}
+ }
+}
