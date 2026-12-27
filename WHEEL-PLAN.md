@@ -1,5 +1,8 @@
 # Cribs on the wheels: the plan (round 17, families A to D)
 
+**Update, 27 December 2026: the search has now been run once. The result is in [WHEEL-RESULT.md](WHEEL-RESULT.md). The
+rest of this page is the plan as it stood before the run.**
+
 ## The answer first
 
 This plan searches two open wheels for a simple code that would turn a known list of names into their labels. **It has not been run on the real labels.** It has only been proved on fake wheels.

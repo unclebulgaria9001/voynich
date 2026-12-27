@@ -1,0 +1,30 @@
+{
+ "what": "recount of the round 17 wheel run, separate code",
+ "decoy sets": 1000,
+ "order shuffles": 1000,
+ "seed": 4417,
+ "decoy pool lines": 590,
+ "A": {
+  "code score": 1.006,
+  "pattern score": 0.41828189247302056,
+  "p code": 0.998001998001998,
+  "p pattern": 0.2217782217782218,
+  "family p": 0.3866133866133866,
+  "order check p": 0.3066933066933067,
+  "name rows": {
+   "12": 576
+  }
+ },
+ "C": {
+  "code score": 2.006,
+  "pattern score": 0.2889391048793181,
+  "p code": 0.998001998001998,
+  "p pattern": 0.8291708291708292,
+  "family p": 0.9410589410589411,
+  "order check p": 0.5624375624375625,
+  "name rows": {
+   "29": 5278,
+   "24": 4368
+  }
+ }
+}

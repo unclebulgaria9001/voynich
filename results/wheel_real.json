@@ -1,0 +1,140 @@
+{
+ "what": "round 17 wheel search, the one real run (plan: WHEEL-PLAN.md)",
+ "seed": 20261727,
+ "families searched": [
+  "A",
+  "C"
+ ],
+ "results": {
+  "A": {
+   "types": [
+    "T1",
+    "T2"
+   ],
+   "best score per type": {
+    "T1": 1.006,
+    "T2": 0.4183
+   },
+   "best hypothesis per type (candidate to test, not a reading)": {
+    "T1": [
+     "A_rim",
+     "joined",
+     "I1",
+     "months_italian",
+     "2",
+     "1",
+     "0"
+    ],
+    "T2": [
+     "A_moon",
+     "first",
+     "I1",
+     "months_occitan",
+     "8",
+     "-1",
+     "0"
+    ]
+   },
+   "chance value per type (against decoys)": {
+    "T1": 0.9985007496251874,
+    "T2": 0.23288355822088955
+   },
+   "min-p": 0.23288355822088955,
+   "family p": 0.248375812093953,
+   "check p (order shuffle)": 0.25674325674325676,
+   "decoy sets": 2000,
+   "order shuffles": 1000,
+   "decoy score summary": {
+    "T1": {
+     "mean": 1.8762,
+     "max": 3.009
+    },
+    "T2": {
+     "mean": 0.392,
+     "max": 0.5587
+    }
+   },
+   "hypotheses searched": {
+    "T1": 4608,
+    "T2": 4608,
+    "total": 9216
+   },
+   "seconds": 43.1
+  },
+  "C": {
+   "types": [
+    "T1",
+    "T2"
+   ],
+   "best score per type": {
+    "T1": 2.006,
+    "T2": 0.2889
+   },
+   "best hypothesis per type (candidate to test, not a reading)": {
+    "T1": [
+     "C_29",
+     "joined",
+     "I1",
+     "week_arabic",
+     "0",
+     "-1",
+     "2"
+    ],
+    "T2": [
+     "C_24",
+     "joined",
+     "I1",
+     "week_german",
+     "16",
+     "-1",
+     "2"
+    ]
+   },
+   "chance value per type (against decoys)": {
+    "T1": 1.0,
+    "T2": 0.8290854572713643
+   },
+   "min-p": 0.8290854572713643,
+   "family p": 0.9375312343828086,
+   "check p (order shuffle)": 0.5724275724275725,
+   "decoy sets": 2000,
+   "order shuffles": 1000,
+   "decoy score summary": {
+    "T1": {
+     "mean": 2.0236,
+     "max": 3.01
+    },
+    "T2": {
+     "mean": 0.3184,
+     "max": 0.4633
+    }
+   },
+   "hypotheses searched": {
+    "T1": 28028,
+    "T2": 28028,
+    "total": 56056
+   },
+   "seconds": 164.4
+  }
+ },
+ "power at the reference setting": {
+  "A": 1.0,
+  "C": 1.0
+ },
+ "Holm over the counted families (others of round 17 at p = 1 in this file)": {
+  "A": false,
+  "C": false,
+  "E": false,
+  "F": false
+ },
+ "verdicts": {
+  "A": "nothing",
+  "B": "cannot tell",
+  "C": "nothing",
+  "D": "cannot tell"
+ },
+ "not run": {
+  "B": "zodiac pages: already searched by ZODIAC-PLAN.md (names, months, planets; result nothing, 48 tests) and CYCLES.md tests C and F (same place, running count; nothing); ring order of labels not known",
+  "D": "single-sign strings and columns: no fixed prediction for the ordered-alphabet reading; strings hold rare-sign codes; too few items on 75v and 76r"
+ }
+}

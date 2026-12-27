@@ -1,0 +1,60 @@
+{
+ "part": "A",
+ "results": {
+  "A": {
+   "types": [
+    "T1",
+    "T2"
+   ],
+   "best score per type": {
+    "T1": 1.006,
+    "T2": 0.4183
+   },
+   "best hypothesis per type (candidate to test, not a reading)": {
+    "T1": [
+     "A_rim",
+     "joined",
+     "I1",
+     "months_italian",
+     "2",
+     "1",
+     "0"
+    ],
+    "T2": [
+     "A_moon",
+     "first",
+     "I1",
+     "months_occitan",
+     "8",
+     "-1",
+     "0"
+    ]
+   },
+   "chance value per type (against decoys)": {
+    "T1": 0.9985007496251874,
+    "T2": 0.23288355822088955
+   },
+   "min-p": 0.23288355822088955,
+   "family p": 0.248375812093953,
+   "check p (order shuffle)": 0.25674325674325676,
+   "decoy sets": 2000,
+   "order shuffles": 1000,
+   "decoy score summary": {
+    "T1": {
+     "mean": 1.8762,
+     "max": 3.009
+    },
+    "T2": {
+     "mean": 0.392,
+     "max": 0.5587
+    }
+   },
+   "hypotheses searched": {
+    "T1": 4608,
+    "T2": 4608,
+    "total": 9216
+   },
+   "seconds": 43.1
+  }
+ }
+}

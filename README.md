@@ -67,7 +67,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,483 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,485 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -191,8 +191,9 @@ Open:
 - Whether pages with alike pictures share words: cannot tell. On fake plant pages the planned test found a planted
   link only 4 times in 100, so it was not run on the real ones ([PICWORD-PLAN.md](PICWORD-PLAN.md)).
 - Whether the wheels are calendars. The counts (12, 29, 30) fit one; an earlier test found no month, sign or planet
-  names on the zodiac pages ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)). The twelve moon words on folio 67 recto have not
-  been tested.
+  names on the zodiac pages ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)). The twelve moon and twelve rim labels on folio 67 recto do
+  not fit month or sign names, and the star labels on folio 68 recto do not fit numbers or weekdays, under a simple
+  code ([WHEEL-RESULT.md](WHEEL-RESULT.md)).
 - Whether the 17-sign string on folio 57 verso and the columns of single signs are an alphabet, numbers or a key. Not
   tested: round 17 fixed the alphabet and numbers idea at "cannot tell", because it makes no fixed prediction
   ([ROUND17.md](ROUND17.md)).
@@ -218,11 +219,9 @@ Open:
 1. The one-time run on the held-back leaves, after the 24-hour wait for comments
    ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)). After it, the held-back pages are described and added to
    [PAGES.md](PAGES.md).
-2. Finish the proof of round 17's wheel plan, on fake wheels only: a search of two places where the pictures suggest
-   what the text says (the twelve moon words, and the wheels with 29 and 24 stars). It is not run until the proof is
-   done and the plan is published. Round 17's two picture-and-word questions are closed as "cannot tell"
-   ([ROUND17.md](ROUND17.md)). Beside it, round 18 collected ideas for a key and for a setting that changes through the book
-   ([ROUND18.md](ROUND18.md)); the new ones are in the backlog.
+2. A test for the mild form of the "salt" idea: a few spellings chosen sheet by sheet. It is proved on made-up books
+   first ([ROUND18.md](ROUND18.md), shortlist). After it, perhaps, a look at the decorated letters as a key or setting
+   ([BACKLOG.md](BACKLOG.md)).
 3. Proposed, not approved: a second held-back plan that would check 7 newer leads on the same 21 leaves, straight
    after the first run. It runs only if the project's owner says yes; otherwise the first plan runs alone and this one
    lapses ([HELDBACK2-PLAN.md](HELDBACK2-PLAN.md)).
@@ -387,7 +386,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,483), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,485), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (347 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
@@ -408,8 +407,9 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND14.md](ROUND14.md) | Panel round 14: thirteen models tell the story the pictures show, and where they could not make it fit (leads only) |
 | [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
 | [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |
-| [ROUND17.md](ROUND17.md) | Round 17, part finished, nothing run on the real pages: a reader asked whether anyone has seen a key and whether anything can be brute-forced. The two picture-and-word questions are "cannot tell" ([PICWORD-PLAN.md](PICWORD-PLAN.md)). The two wheel searches (the twelve moon words, the star wheels) passed their proof on fake wheels and are not run yet. Says what is searched, what is not, and why |
-| [WHEEL-PLAN.md](WHEEL-PLAN.md) | The frozen plan for round 17's wheel searches: 65,272 combinations of names, starts and codes, two counted tests, proved on fake wheels. Not run |
+| [ROUND17.md](ROUND17.md) | Round 17, finished: a reader asked whether anyone has seen a key and whether anything can be brute-forced. The two picture-and-word questions are "cannot tell" ([PICWORD-PLAN.md](PICWORD-PLAN.md)). The two wheel searches (the twelve moon words, the star wheels) found nothing ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Says what is searched, what is not, and why |
+| [WHEEL-PLAN.md](WHEEL-PLAN.md) | The frozen plan for round 17's wheel searches: 65,272 combinations of names, starts and codes, two counted tests, proved on fake wheels |
+| [WHEEL-RESULT.md](WHEEL-RESULT.md) | The result: nothing. The labels do not fit months, signs, numbers or weekdays under a simple code |
 | [ROUND18.md](ROUND18.md) | Round 18: eleven Claude models suggested ways to find a key, and ways the book could use a "salt" (a setting that changes from one part to the next). Their ideas grouped, checked against what is already tested, and a shortlist. Ideas only, nothing tested, one model family |
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
 | [SALT-PLAN.md](SALT-PLAN.md) | The plan for round 19: 432 combinations, one counted test, proved on made-up books |

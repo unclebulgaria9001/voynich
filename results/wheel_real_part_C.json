@@ -1,0 +1,60 @@
+{
+ "part": "C",
+ "results": {
+  "C": {
+   "types": [
+    "T1",
+    "T2"
+   ],
+   "best score per type": {
+    "T1": 2.006,
+    "T2": 0.2889
+   },
+   "best hypothesis per type (candidate to test, not a reading)": {
+    "T1": [
+     "C_29",
+     "joined",
+     "I1",
+     "week_arabic",
+     "0",
+     "-1",
+     "2"
+    ],
+    "T2": [
+     "C_24",
+     "joined",
+     "I1",
+     "week_german",
+     "16",
+     "-1",
+     "2"
+    ]
+   },
+   "chance value per type (against decoys)": {
+    "T1": 1.0,
+    "T2": 0.8290854572713643
+   },
+   "min-p": 0.8290854572713643,
+   "family p": 0.9375312343828086,
+   "check p (order shuffle)": 0.5724275724275725,
+   "decoy sets": 2000,
+   "order shuffles": 1000,
+   "decoy score summary": {
+    "T1": {
+     "mean": 2.0236,
+     "max": 3.01
+    },
+    "T2": {
+     "mean": 0.3184,
+     "max": 0.4633
+    }
+   },
+   "hypotheses searched": {
+    "T1": 28028,
+    "T2": 28028,
+    "total": 56056
+   },
+   "seconds": 164.4
+  }
+ }
+}

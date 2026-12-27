@@ -40,6 +40,8 @@ Update, 27 December 2026 (UTC): the sheet re-checks add 5 counted tests on the b
 
 Update, 27 December 2026 (UTC): the salt loop adds 1 counted test on the book (does undoing a disc or table row, set by one of six page features, make pages agree better? the best of 432 combinations against the best that shuffled salts reach; p 0.011 against a mark of 0.01, change in agreement -4.93 against a floor of -1; nothing) ([SALT-RESULT.md](SALT-RESULT.md)). The made-up books, the recount and the 12 seed checks are not counted. So the floor rises to at least about 5,483 (5,254 stated + 1 = 5,255 stated, plus the 228 estimated).
 
+Update, 27 December 2026 (UTC): the wheel search adds 2 counted tests on the book (do the labels of folio 67 recto's right wheel fit month or sign names, and those of folio 68 recto's star wheels fit numbers or weekdays, under a simple code? 65,272 combinations against 2,000 fake wheels each; p 0.25 and 0.94; nothing) ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Round 17's other two planned tests were fixed at "cannot tell" and never run, so they are not counted. The fake wheels and the recount are not counted. So the floor rises to at least about 5,485 (5,255 stated + 2 = 5,257 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.
