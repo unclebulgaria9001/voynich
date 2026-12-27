@@ -1,3 +1,5 @@
+Run on 27 December 2026 (UTC): result in [PICREC-RESULT.md](PICREC-RESULT.md)
+
 # Picture counts and the recipe text: plan, proof on fake data, and fixed pass marks
 
 Plan written 27 December 2026.

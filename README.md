@@ -46,12 +46,14 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   besides names ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
 - The row-label test found nothing: labels in the same row of a recipe page do not share beginnings, endings or
   spelling more than chance; none of 9 tests met its pass mark ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)).
+- The picture-count test found nothing: on the recipe pages, a row with more drawings does not get a longer passage,
+  as far as a strong link goes (1 test; p 0.49 and 0.14 on the two picture counts) ([PICREC-RESULT.md](PICREC-RESULT.md)).
 - On a real solved cipher (the Copiale cipher, an 18th-century German manuscript) the workflow said only "cannot tell".
   A solving step written for that test read 91% of characters, which by the workflow's own mark is only "partly read"
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,472 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,473 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -103,6 +105,9 @@ Looked for and not found:
 - On the same pages, labels in one row sharing a beginning, an ending or their spelling, more than labels in other rows:
   nothing. This rules out only a shared two-sign part carried by about half of a row's labels or more; weak ones and
   rows grouped differently from typing order stay open ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)).
+- On the same pages, a longer passage beside a row with more drawings, using two separate picture counts: nothing.
+  This rules out only a strong link, on 17 rows of 6 pages; medium and weak links stay open
+  ([PICREC-RESULT.md](PICREC-RESULT.md)).
 - Pages leaning on their own favourite words more than prose does: no, about the same (1.26 against 1.04 to 1.56),
   first half only ([FAVOURITES.md](FAVOURITES.md)).
 - A near copy sitting directly under the word it copies: not found, first half only ([UNDER2.md](UNDER2.md)).
@@ -249,6 +254,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ZODIAC-RESULT.md](ZODIAC-RESULT.md) | The zodiac-name test result: nothing in 48 runs |
 | [RECIPE-RESULT.md](RECIPE-RESULT.md) | The recipe-label test result: three claims nothing; one lead, labels are rare words |
 | [ROWLAB-RESULT.md](ROWLAB-RESULT.md) | The row-label test result: nothing in 9 tests; labels in one row are not more alike than chance |
+| [PICREC-RESULT.md](PICREC-RESULT.md) | The picture-count test result: nothing in 1 test; passages do not grow with the number of drawings, as far as a strong link goes |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
 | [graph/overview.png](graph/overview.png) | A still picture of the map |
 | [results/where-it-lands.png](results/where-it-lands.png) | Chart: the manuscript against real books, codes and nonsense on ten measures ([RESULTS.md](RESULTS.md)) |
@@ -283,8 +289,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 
 | Document | What it is |
 |---|---|
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,472), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (343 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,473), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (344 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -317,6 +323,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Run once: nothing ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |
 | [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Run once: three nothing, one lead ([RECIPE-RESULT.md](RECIPE-RESULT.md)) |
 | [ROWLAB-PLAN.md](ROWLAB-PLAN.md) | The frozen plan for a row-label test: do the labels in one row of a recipe page look more alike than labels in other rows? 9 tests. Run once: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) |
+| [PICREC-PLAN.md](PICREC-PLAN.md) | The frozen plan for a picture-count test: does a recipe row with more drawings get a longer passage? 1 test. Run once: nothing ([PICREC-RESULT.md](PICREC-RESULT.md)) |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

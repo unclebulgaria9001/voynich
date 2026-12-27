@@ -30,6 +30,8 @@ Update, 27 December 2026 (UTC): the recipe-label test adds 7 counted tests on th
 
 Update, 27 December 2026 (UTC): the row-label test adds 9 counted tests on the book (3 questions, row, page and neighbour, on the plant-part labels of the ten open recipe pages; Holm at 0.05 over the 9; none passes, smallest 0.059 against 0.0056; verdicts row nothing, page nothing, neighbour nothing) ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)). Its fake-page proof is a method check and is not counted, and neither is the plain count of jar words (`src/recipe_jar_describe.py`), which has no chance test. So the floor rises to at least about 5,472 (5,235 stated + 9 = 5,244 stated, plus the 228 estimated).
 
+Update, 27 December 2026 (UTC): the picture-count test adds 1 counted test on the book (on 17 rows of 6 open recipe pages, does a row with more drawings get a longer passage? p 0.49 and 0.14 on the two picture counts, both had to pass at 0.05; verdict nothing; the two label questions were fixed at cannot tell and not worked out) ([PICREC-RESULT.md](PICREC-RESULT.md)). Its fake-page proof and the join of picture counts to the typed text are not counted. So the floor rises to at least about 5,473 (5,244 stated + 1 = 5,245 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.

@@ -1,0 +1,162 @@
+{
+ "what": "picture-count recipe tests, one real run (plan: PICREC-PLAN.md)",
+ "open recipe pages": [
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v2",
+  "f89v1",
+  "f100r",
+  "f100v",
+  "f101r",
+  "f101v"
+ ],
+ "Q1 units": [
+  {
+   "page": "f88r",
+   "group": 1,
+   "drawings (one)": 5,
+   "drawings (two)": 6,
+   "passage words": 47
+  },
+  {
+   "page": "f88r",
+   "group": 2,
+   "drawings (one)": 5,
+   "drawings (two)": 4,
+   "passage words": 39
+  },
+  {
+   "page": "f88r",
+   "group": 3,
+   "drawings (one)": 2,
+   "drawings (two)": 2,
+   "passage words": 48
+  },
+  {
+   "page": "f88v",
+   "group": 1,
+   "drawings (one)": 4,
+   "drawings (two)": 3,
+   "passage words": 39
+  },
+  {
+   "page": "f88v",
+   "group": 2,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "passage words": 46
+  },
+  {
+   "page": "f88v",
+   "group": 3,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "passage words": 46
+  },
+  {
+   "page": "f89r1",
+   "group": 1,
+   "drawings (one)": 4,
+   "drawings (two)": 4,
+   "passage words": 47
+  },
+  {
+   "page": "f89r1",
+   "group": 2,
+   "drawings (one)": 3,
+   "drawings (two)": 2,
+   "passage words": 35
+  },
+  {
+   "page": "f89r1",
+   "group": 3,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "passage words": 44
+  },
+  {
+   "page": "f89r2",
+   "group": 1,
+   "drawings (one)": 4,
+   "drawings (two)": 4,
+   "passage words": 44
+  },
+  {
+   "page": "f89r2",
+   "group": 2,
+   "drawings (one)": 2,
+   "drawings (two)": 2,
+   "passage words": 62
+  },
+  {
+   "page": "f89r2",
+   "group": 3,
+   "drawings (one)": 7,
+   "drawings (two)": 6,
+   "passage words": 106
+  },
+  {
+   "page": "f89v2",
+   "group": 1,
+   "drawings (one)": 5,
+   "drawings (two)": 5,
+   "passage words": 60
+  },
+  {
+   "page": "f89v2",
+   "group": 2,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "passage words": 49
+  },
+  {
+   "page": "f89v2",
+   "group": 3,
+   "drawings (one)": 5,
+   "drawings (two)": 5,
+   "passage words": 56
+  },
+  {
+   "page": "f100r",
+   "group": 1,
+   "drawings (one)": 11,
+   "drawings (two)": 11,
+   "passage words": 35
+  },
+  {
+   "page": "f100r",
+   "group": 2,
+   "drawings (one)": 5,
+   "drawings (two)": 5,
+   "passage words": 56
+  }
+ ],
+ "Q1": {
+  "one": {
+   "statistic": 0.1903,
+   "p": 0.48662551440329216,
+   "pages that vary in drawings": 6
+  },
+  "two": {
+   "statistic": 5.2237,
+   "p": 0.1381172839506173,
+   "pages that vary in drawings": 5
+  },
+  "p (larger of the two, both must pass)": 0.48662551440329216,
+  "position guard": {
+   "statistic": -6.2059,
+   "p": 0.8819444444444444
+  }
+ },
+ "arrangements": 15552,
+ "Q1 power at strong": 0.7595,
+ "test count": 1,
+ "alpha": 0.05,
+ "verdicts": {
+  "Q1": "nothing",
+  "Q2": "cannot tell",
+  "Q3": "cannot tell"
+ }
+}
