@@ -54,3 +54,13 @@ src/heldback2_fake.py -text
 src/heldback2_option3.py -text
 results/heldback2_proof.json -text
 results/heldback2_gate_final.json -text
+src/resheet_core.py -text
+src/resheet_fakes.py -text
+src/resheet_plan.py -text
+src/resheet_real.py -text
+src/resheet_summary.py -text
+results/resheet_plan.json -text
+results/resheet_proof_guess.json -text
+results/resheet_proof_labels.json -text
+results/resheet_proof_rates.json -text
+results/resheet_proof_summary.json -text

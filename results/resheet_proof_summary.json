@@ -1,0 +1,72 @@
+{
+ "kept": [
+  "1 B one e / two e",
+  "2 one e / two e",
+  "1 B ch / sh",
+  "1 A k / t",
+  "4b labels"
+ ],
+ "dropped in this order": [
+  {
+   "item": "1 B k / t",
+   "power": 0.003,
+   "mark": 0.00455
+  },
+  {
+   "item": "3b guess",
+   "power": 0.085,
+   "mark": 0.005
+  },
+  {
+   "item": "2 ch / sh",
+   "power": 0.132,
+   "mark": 0.00556
+  },
+  {
+   "item": "1 B -ain / -aiin",
+   "power": 0.232,
+   "mark": 0.00625
+  },
+  {
+   "item": "3a k / t",
+   "power": 0.288,
+   "mark": 0.00714
+  },
+  {
+   "item": "4a labels",
+   "power": 0.516,
+   "mark": 0.00833
+  }
+ ],
+ "strictest mark": 0.01,
+ "power at the strictest mark": {
+  "1 B one e / two e": 0.842,
+  "2 one e / two e": 0.66,
+  "1 B ch / sh": 0.73,
+  "1 A k / t": 0.725,
+  "4b labels": 0.879
+ },
+ "power at the strictest mark, stronger sheet effect (0.5)": {
+  "1 B one e / two e": 0.74,
+  "2 one e / two e": 0.565,
+  "1 B ch / sh": 0.6,
+  "1 A k / t": 0.647,
+  "4b labels": 0.936
+ },
+ "Holm, all effects real (items drawn apart)": {
+  "1 B one e / two e": 0.937,
+  "2 one e / two e": 0.843,
+  "1 B ch / sh": 0.886,
+  "1 A k / t": 0.888,
+  "4b labels": 0.947,
+  "any": 1.0
+ },
+ "Holm, none real (sheet effect 0.5 only)": {
+  "1 B one e / two e": 0.014,
+  "2 one e / two e": 0.001,
+  "1 B ch / sh": 0.007,
+  "1 A k / t": 0.006,
+  "4b labels": 0.006,
+  "any": 0.034
+ }
+}

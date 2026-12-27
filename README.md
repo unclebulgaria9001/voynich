@@ -181,7 +181,7 @@ Open:
 - Which earlier results that sheet finding touches: a reading audit found most results safe, because they work inside
   a line or a page. Five tests should be re-run with whole sheets kept together (the section and scribe shares of the
   page settings, the scribe-or-place side findings, the labels' own-page lift, and the section changes inside one
-  scribe's pages). None has been re-run yet ([SHEET-AUDIT.md](SHEET-AUDIT.md)).
+  scribe's pages). None has been re-run yet ([SHEET-AUDIT.md](SHEET-AUDIT.md)); the plan is [RESHEET-PLAN.md](RESHEET-PLAN.md).
 - Whether any word goes with a drawn thing. Three planned tests on the recipe pages found nothing, and readers of the
   text alone barely notice a change of subject. A page of stars or moons may still share a word; that test is being
   planned and has not been run.
@@ -380,6 +380,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | Document | What it is |
 |---|---|
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together; none re-run yet |
+| [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell" |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,477), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (346 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
