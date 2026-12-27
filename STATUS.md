@@ -1,6 +1,6 @@
 # Where we are and what is next
 
-*Updated 26 December 2026. The one-page progress note. The full list of everything tried is in
+*Updated 27 December 2026 (UTC). The one-page progress note. The full list of everything tried is in
 [SUMMARY.md](SUMMARY.md).*
 
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
@@ -29,6 +29,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 26 December 2026: the zodiac-name test, run once by the plan published first in [ZODIAC-PLAN.md](ZODIAC-PLAN.md), found nothing: none of 48 runs passed the Holm mark (closest 0.040 against a mark of 0.00104, from the vowel-less family, which by the plan can only say "cannot tell"). This rules out only sign, month or planet names on nearly every open zodiac page under one shared plain letter-for-sign code, in the eight languages tried; names on half the pages, other codes, other spellings and the six held-back zodiac panels stay open ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
 
 26 December 2026: a recipe-label test is planned and frozen, but not yet run. It asks whether the one-word labels on the ten open recipe pages turn up in the paragraph beside their own row, are rare like names, look alike on the jars, or turn up in the first lines of the plant pages. Its only possible verdicts are "lead", "cannot tell" or "nothing", it counts as 7 tests, the six held-back recipe pages are not used, and nothing has been run on the real pages yet ([RECIPE-PLAN.md](RECIPE-PLAN.md)).
+
+27 December 2026 (UTC): the recipe-label test, run once by the plan published first in [RECIPE-PLAN.md](RECIPE-PLAN.md), gave "nothing" for three claims and a "lead" for one. Labels do not turn up in the paragraph paired with their row, or on their own page, more than chance; jar words are not more alike than plant labels; and labels do not turn up in the plant pages' first lines. The lead: label words are rarer in running text than paragraph words of the same length (96 of 143 never occur in it, against about 44 in 100 by chance). That was close to what was already known, and it fits names but also word lists, numbers, abbreviations or one-off words, so it is not a finding. 7 tests; the six held-back recipe pages were not used ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
 
 26 December 2026: panel round 13 asked all 13 AI models how to test the tie between the pictures and the text without reading any word. Nothing was tested. Most useful planned tests: labels in their own jar's passage, and passage length against number of drawings (5 of 13 each); counts on the bathing pages and zodiac rings were the commonest new ideas; middle estimate of a real link 15% (range 5% to 25%). The recipe-page counts behind the round come from a video and are unchecked ([ROUND13.md](ROUND13.md)).
 

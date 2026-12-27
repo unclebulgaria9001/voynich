@@ -1,5 +1,7 @@
 # The recipe-label test: plan, proof on fake pages, and fixed pass marks
 
+Run on 27 December 2026 (UTC): result in [RECIPE-RESULT.md](RECIPE-RESULT.md).
+
 Plan written 26 December 2026.
 
 **This is a plan. Nothing has been run on the real recipe pages yet.** No test number has been worked out on any

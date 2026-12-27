@@ -8,7 +8,7 @@ Every one of these needs something counted from the pictures. Those counts must 
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
-Last updated: 26 December 2026.
+Last updated: 27 December 2026 (UTC).
 
 ## First in line
 
@@ -26,6 +26,8 @@ Last updated: 26 December 2026.
 | backlog | Same drawing, same word | Drawings that an outside counter marks as repeats: do they carry the same label? | Community note; round 13 (four models warned it could fool us) |
 | backlog | Passages paired with jars from blind counts | Repeat the label-in-own-passage test with pairing taken from the pictures, not from typing order | [RECIPE-PLAN.md](RECIPE-PLAN.md) lists this as a weakness |
 | backlog | Do passages equal jars more than luck gives? | The count of matching panels against a worked-out chance rate | Community note; five models warned this may only be page layout |
+| backlog | Are labels rare words on every label set, with a generated-label control? | The share of label words never or hardly ever seen in running text, on the zodiac labels and the other label sets, with a pass mark fixed first, against generated label-like words standing alone | [RECIPE-RESULT.md](RECIPE-RESULT.md): claim B gave a lead on the recipe pages, but it cannot tell names from any other separate kind of word |
+| backlog | Do recipe labels turn up in the plant pages' first lines less often than chance? | The reverse direction of claim D, planned in advance, with a check of whether label rarity alone explains it | [RECIPE-RESULT.md](RECIPE-RESULT.md): seen (17 of 143 against about 26 in 100) but not a planned direction, so an observation only |
 
 ## Elsewhere in the book
 

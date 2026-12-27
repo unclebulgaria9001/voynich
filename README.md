@@ -32,12 +32,16 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   "no message" in these pages is not yet backed by a test that can tell a code-book message from meaningless text.
 - The plant-name test found nothing: none of 78 runs met its pass mark ([CRIB-RESULT.md](CRIB-RESULT.md)).
 - The zodiac-name test found nothing: none of 48 runs met its pass mark ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
+- The recipe-label test gave three "nothing" and one "lead". Labels do not turn up in the paragraph beside their row,
+  jar words are not alike, and labels do not turn up in the plant pages' first lines. Labels are rarer words than
+  running text (96 of 143 never occur in it), which was close to what was already known and could mean many things
+  besides names ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
 - On a real solved cipher (the Copiale cipher, an 18th-century German manuscript) the workflow said only "cannot tell".
   A solving step written for that test read 91% of characters, which by the workflow's own mark is only "partly read"
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,456 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,463 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -83,6 +87,9 @@ Looked for and not found:
 - Sign, month or planet names on the six open zodiac pages under one shared letter-for-sign code: nothing. This rules
   out only such names on nearly every open zodiac page in a plain code, in the eight languages tried
   ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
+- On the ten open recipe pages, labels in the paragraph beside their own row, jar words alike across pages, or recipe
+  labels in the plant pages' first lines: nothing. This rules out only a strong or medium exact-word link; labels
+  with changed endings, weak links and a wrong row pairing stay open ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
 - Pages leaning on their own favourite words more than prose does: no, about the same (1.26 against 1.04 to 1.56),
   first half only ([FAVOURITES.md](FAVOURITES.md)).
 - A near copy sitting directly under the word it copies: not found, first half only ([UNDER2.md](UNDER2.md)).
@@ -227,6 +234,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [PLANTS-AI.md](PLANTS-AI.md) | Plant names suggested by three AI models: candidates for a later test only |
 | [CRIB-RESULT.md](CRIB-RESULT.md) | The plant-name test result: nothing |
 | [ZODIAC-RESULT.md](ZODIAC-RESULT.md) | The zodiac-name test result: nothing in 48 runs |
+| [RECIPE-RESULT.md](RECIPE-RESULT.md) | The recipe-label test result: three claims nothing; one lead, labels are rare words |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
 | [graph/overview.png](graph/overview.png) | A still picture of the map |
 | [results/where-it-lands.png](results/where-it-lands.png) | Chart: the manuscript against real books, codes and nonsense on ten measures ([RESULTS.md](RESULTS.md)) |
@@ -261,8 +269,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 
 | Document | What it is |
 |---|---|
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,456), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (341 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,463), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (342 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -291,7 +299,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 |---|---|
 | [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 claims on 21 leaves, 4 kept sealed. Not run yet |
 | [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Run once: nothing ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |
-| [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Not run yet |
+| [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Run once: three nothing, one lead ([RECIPE-RESULT.md](RECIPE-RESULT.md)) |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

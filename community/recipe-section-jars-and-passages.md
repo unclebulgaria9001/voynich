@@ -41,3 +41,5 @@ ourselves. They are still useful.
 **What we are doing with it.** A plan for a recipe-section test is being written, with pass marks fixed first and a
 proof on fake pages, as for our other tests. It will pair passages with jars, and count passage length against the
 number of drawings as its own test. Nothing has been run on the real pages. The plan is now published, [RECIPE-PLAN.md](../RECIPE-PLAN.md): it pairs labels with paragraphs by typing order, and passage length and pairing by jar wait for a later plan, after blind picture counts.
+
+Result (27 December 2026, UTC): three claims gave "nothing" and one a "lead" (labels are rarer words than running text); see [RECIPE-RESULT.md](../RECIPE-RESULT.md).
