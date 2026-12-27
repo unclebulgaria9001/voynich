@@ -1,0 +1,626 @@
+{
+ "cells": {
+  "A_medium": {
+   "cases": 200,
+   "rate": 0.3,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.99,
+    "B": 0.015,
+    "C": 0.04,
+    "D": 0.005
+   },
+   "any claim lead": 0.99,
+   "test p<=0.05": {
+    "A_row": 1.0,
+    "A_page": 1.0,
+    "B_unseen": 0.04,
+    "B_atmost1": 0.045,
+    "C_same": 0.03,
+    "C_startend": 0.155,
+    "D_herbal": 0.03
+   },
+   "test passes Holm": {
+    "A_row": 0.99,
+    "A_page": 1.0,
+    "B_unseen": 0.015,
+    "B_atmost1": 0.0,
+    "C_same": 0.005,
+    "C_startend": 0.035,
+    "D_herbal": 0.005
+   }
+  },
+  "A_strong": {
+   "cases": 200,
+   "rate": 0.6,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 1.0,
+    "B": 0.005,
+    "C": 0.07,
+    "D": 0.025
+   },
+   "any claim lead": 1.0,
+   "test p<=0.05": {
+    "A_row": 1.0,
+    "A_page": 1.0,
+    "B_unseen": 0.015,
+    "B_atmost1": 0.015,
+    "C_same": 0.04,
+    "C_startend": 0.19,
+    "D_herbal": 0.075
+   },
+   "test passes Holm": {
+    "A_row": 1.0,
+    "A_page": 1.0,
+    "B_unseen": 0.0,
+    "B_atmost1": 0.005,
+    "C_same": 0.01,
+    "C_startend": 0.07,
+    "D_herbal": 0.025
+   }
+  },
+  "A_weak": {
+   "cases": 200,
+   "rate": 0.15,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.57,
+    "B": 0.015,
+    "C": 0.05,
+    "D": 0.005
+   },
+   "any claim lead": 0.6,
+   "test p<=0.05": {
+    "A_row": 0.84,
+    "A_page": 0.9,
+    "B_unseen": 0.02,
+    "B_atmost1": 0.03,
+    "C_same": 0.045,
+    "C_startend": 0.19,
+    "D_herbal": 0.015
+   },
+   "test passes Holm": {
+    "A_row": 0.57,
+    "A_page": 0.69,
+    "B_unseen": 0.01,
+    "B_atmost1": 0.01,
+    "C_same": 0.005,
+    "C_startend": 0.045,
+    "D_herbal": 0.005
+   }
+  },
+  "Aend_strong": {
+   "cases": 200,
+   "rate": 0.6,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 0.0,
+    "C": 0.015,
+    "D": 0.09
+   },
+   "any claim lead": 0.11,
+   "test p<=0.05": {
+    "A_row": 0.025,
+    "A_page": 0.045,
+    "B_unseen": 0.0,
+    "B_atmost1": 0.005,
+    "C_same": 0.02,
+    "C_startend": 0.12,
+    "D_herbal": 0.295
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.01,
+    "B_unseen": 0.0,
+    "B_atmost1": 0.0,
+    "C_same": 0.0,
+    "C_startend": 0.015,
+    "D_herbal": 0.09
+   }
+  },
+  "Awrong_medium": {
+   "cases": 200,
+   "rate": 0.3,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.79,
+    "B": 0.015,
+    "C": 0.07,
+    "D": 0.01
+   },
+   "any claim lead": 0.805,
+   "test p<=0.05": {
+    "A_row": 0.97,
+    "A_page": 1.0,
+    "B_unseen": 0.03,
+    "B_atmost1": 0.045,
+    "C_same": 0.065,
+    "C_startend": 0.185,
+    "D_herbal": 0.05
+   },
+   "test passes Holm": {
+    "A_row": 0.79,
+    "A_page": 1.0,
+    "B_unseen": 0.01,
+    "B_atmost1": 0.005,
+    "C_same": 0.015,
+    "C_startend": 0.055,
+    "D_herbal": 0.01
+   }
+  },
+  "Awrong_strong": {
+   "cases": 200,
+   "rate": 0.6,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 1.0,
+    "B": 0.0,
+    "C": 0.035,
+    "D": 0.0
+   },
+   "any claim lead": 1.0,
+   "test p<=0.05": {
+    "A_row": 1.0,
+    "A_page": 1.0,
+    "B_unseen": 0.02,
+    "B_atmost1": 0.025,
+    "C_same": 0.035,
+    "C_startend": 0.13,
+    "D_herbal": 0.025
+   },
+   "test passes Holm": {
+    "A_row": 1.0,
+    "A_page": 1.0,
+    "B_unseen": 0.0,
+    "B_atmost1": 0.0,
+    "C_same": 0.01,
+    "C_startend": 0.025,
+    "D_herbal": 0.0
+   }
+  },
+  "Awrong_weak": {
+   "cases": 200,
+   "rate": 0.15,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.265,
+    "B": 0.005,
+    "C": 0.06,
+    "D": 0.005
+   },
+   "any claim lead": 0.32,
+   "test p<=0.05": {
+    "A_row": 0.5,
+    "A_page": 0.785,
+    "B_unseen": 0.035,
+    "B_atmost1": 0.01,
+    "C_same": 0.06,
+    "C_startend": 0.18,
+    "D_herbal": 0.06
+   },
+   "test passes Holm": {
+    "A_row": 0.265,
+    "A_page": 0.525,
+    "B_unseen": 0.005,
+    "B_atmost1": 0.005,
+    "C_same": 0.005,
+    "C_startend": 0.055,
+    "D_herbal": 0.005
+   }
+  },
+  "B_medium": {
+   "cases": 200,
+   "rate": 0.3,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 0.885,
+    "C": 0.045,
+    "D": 0.0
+   },
+   "any claim lead": 0.885,
+   "test p<=0.05": {
+    "A_row": 0.015,
+    "A_page": 0.035,
+    "B_unseen": 0.96,
+    "B_atmost1": 0.9,
+    "C_same": 0.065,
+    "C_startend": 0.2,
+    "D_herbal": 0.0
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.005,
+    "B_unseen": 0.875,
+    "B_atmost1": 0.745,
+    "C_same": 0.0,
+    "C_startend": 0.045,
+    "D_herbal": 0.0
+   }
+  },
+  "B_strong": {
+   "cases": 200,
+   "rate": 0.6,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 1.0,
+    "C": 0.06,
+    "D": 0.0
+   },
+   "any claim lead": 1.0,
+   "test p<=0.05": {
+    "A_row": 0.02,
+    "A_page": 0.025,
+    "B_unseen": 1.0,
+    "B_atmost1": 1.0,
+    "C_same": 0.05,
+    "C_startend": 0.17,
+    "D_herbal": 0.0
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.0,
+    "B_unseen": 1.0,
+    "B_atmost1": 1.0,
+    "C_same": 0.01,
+    "C_startend": 0.05,
+    "D_herbal": 0.0
+   }
+  },
+  "B_weak": {
+   "cases": 200,
+   "rate": 0.15,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 0.275,
+    "C": 0.05,
+    "D": 0.0
+   },
+   "any claim lead": 0.315,
+   "test p<=0.05": {
+    "A_row": 0.02,
+    "A_page": 0.035,
+    "B_unseen": 0.55,
+    "B_atmost1": 0.425,
+    "C_same": 0.07,
+    "C_startend": 0.195,
+    "D_herbal": 0.0
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.005,
+    "B_unseen": 0.24,
+    "B_atmost1": 0.17,
+    "C_same": 0.01,
+    "C_startend": 0.04,
+    "D_herbal": 0.0
+   }
+  },
+  "C_medium": {
+   "cases": 200,
+   "rate": 0.5,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.0,
+    "B": 0.125,
+    "C": 0.725,
+    "D": 0.0
+   },
+   "any claim lead": 0.74,
+   "test p<=0.05": {
+    "A_row": 0.02,
+    "A_page": 0.045,
+    "B_unseen": 0.305,
+    "B_atmost1": 0.175,
+    "C_same": 0.81,
+    "C_startend": 0.72,
+    "D_herbal": 0.005
+   },
+   "test passes Holm": {
+    "A_row": 0.0,
+    "A_page": 0.01,
+    "B_unseen": 0.095,
+    "B_atmost1": 0.06,
+    "C_same": 0.655,
+    "C_startend": 0.485,
+    "D_herbal": 0.0
+   }
+  },
+  "C_strong": {
+   "cases": 200,
+   "rate": 0.8,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.0,
+    "B": 0.205,
+    "C": 0.995,
+    "D": 0.0
+   },
+   "any claim lead": 0.995,
+   "test p<=0.05": {
+    "A_row": 0.005,
+    "A_page": 0.06,
+    "B_unseen": 0.39,
+    "B_atmost1": 0.335,
+    "C_same": 1.0,
+    "C_startend": 1.0,
+    "D_herbal": 0.0
+   },
+   "test passes Holm": {
+    "A_row": 0.0,
+    "A_page": 0.015,
+    "B_unseen": 0.16,
+    "B_atmost1": 0.15,
+    "C_same": 0.985,
+    "C_startend": 0.995,
+    "D_herbal": 0.0
+   }
+  },
+  "C_weak": {
+   "cases": 200,
+   "rate": 0.3,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.0,
+    "B": 0.02,
+    "C": 0.17,
+    "D": 0.0
+   },
+   "any claim lead": 0.185,
+   "test p<=0.05": {
+    "A_row": 0.02,
+    "A_page": 0.035,
+    "B_unseen": 0.115,
+    "B_atmost1": 0.09,
+    "C_same": 0.275,
+    "C_startend": 0.215,
+    "D_herbal": 0.005
+   },
+   "test passes Holm": {
+    "A_row": 0.0,
+    "A_page": 0.005,
+    "B_unseen": 0.02,
+    "B_atmost1": 0.01,
+    "C_same": 0.125,
+    "C_startend": 0.09,
+    "D_herbal": 0.0
+   }
+  },
+  "D_medium": {
+   "cases": 200,
+   "rate": 0.25,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.0,
+    "B": 0.01,
+    "C": 0.05,
+    "D": 0.27
+   },
+   "any claim lead": 0.295,
+   "test p<=0.05": {
+    "A_row": 0.005,
+    "A_page": 0.045,
+    "B_unseen": 0.05,
+    "B_atmost1": 0.055,
+    "C_same": 0.055,
+    "C_startend": 0.155,
+    "D_herbal": 0.635
+   },
+   "test passes Holm": {
+    "A_row": 0.0,
+    "A_page": 0.0,
+    "B_unseen": 0.0,
+    "B_atmost1": 0.01,
+    "C_same": 0.015,
+    "C_startend": 0.045,
+    "D_herbal": 0.27
+   }
+  },
+  "D_strong": {
+   "cases": 200,
+   "rate": 0.5,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 0.015,
+    "C": 0.055,
+    "D": 0.955
+   },
+   "any claim lead": 0.96,
+   "test p<=0.05": {
+    "A_row": 0.015,
+    "A_page": 0.045,
+    "B_unseen": 0.03,
+    "B_atmost1": 0.055,
+    "C_same": 0.035,
+    "C_startend": 0.2,
+    "D_herbal": 0.985
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.015,
+    "B_unseen": 0.015,
+    "B_atmost1": 0.01,
+    "C_same": 0.005,
+    "C_startend": 0.05,
+    "D_herbal": 0.955
+   }
+  },
+  "D_weak": {
+   "cases": 200,
+   "rate": 0.1,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 0.015,
+    "C": 0.06,
+    "D": 0.045
+   },
+   "any claim lead": 0.115,
+   "test p<=0.05": {
+    "A_row": 0.015,
+    "A_page": 0.035,
+    "B_unseen": 0.04,
+    "B_atmost1": 0.045,
+    "C_same": 0.025,
+    "C_startend": 0.15,
+    "D_herbal": 0.175
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.005,
+    "B_unseen": 0.01,
+    "B_atmost1": 0.01,
+    "C_same": 0.005,
+    "C_startend": 0.055,
+    "D_herbal": 0.045
+   }
+  },
+  "null_none": {
+   "cases": 500,
+   "rate": 0.0,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.0,
+    "B": 0.012,
+    "C": 0.044,
+    "D": 0.008
+   },
+   "any claim lead": 0.064,
+   "test p<=0.05": {
+    "A_row": 0.03,
+    "A_page": 0.044,
+    "B_unseen": 0.052,
+    "B_atmost1": 0.046,
+    "C_same": 0.05,
+    "C_startend": 0.168,
+    "D_herbal": 0.058
+   },
+   "test passes Holm": {
+    "A_row": 0.0,
+    "A_page": 0.006,
+    "B_unseen": 0.01,
+    "B_atmost1": 0.004,
+    "C_same": 0.008,
+    "C_startend": 0.04,
+    "D_herbal": 0.008
+   }
+  },
+  "reuse_none": {
+   "cases": 200,
+   "rate": 0.0,
+   "shuffles": 1000,
+   "match": {
+    "A": "exact",
+    "D": "exact"
+   },
+   "claim lead": {
+    "A": 0.005,
+    "B": 0.01,
+    "C": 0.04,
+    "D": 0.0
+   },
+   "any claim lead": 0.05,
+   "test p<=0.05": {
+    "A_row": 0.045,
+    "A_page": 0.98,
+    "B_unseen": 0.045,
+    "B_atmost1": 0.035,
+    "C_same": 0.04,
+    "C_startend": 0.175,
+    "D_herbal": 0.035
+   },
+   "test passes Holm": {
+    "A_row": 0.005,
+    "A_page": 0.915,
+    "B_unseen": 0.005,
+    "B_atmost1": 0.005,
+    "C_same": 0.01,
+    "C_startend": 0.04,
+    "D_herbal": 0.0
+   }
+  }
+ },
+ "power at the strong effect (claim's own plant)": {
+  "A": 1.0,
+  "B": 1.0,
+  "C": 0.995,
+  "D": 0.955
+ },
+ "power gate": 0.6,
+ "claims below the gate (cannot tell by rule)": [],
+ "false alarm (any claim called a lead, nothing planted)": 0.064,
+ "null cases": 500
+}

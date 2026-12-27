@@ -1,0 +1,248 @@
+null_none 250 cases 48.4 s
+  claim A lead: 0/250
+  claim B lead: 4/250
+  claim C lead: 4/250
+  claim D lead: 3/250
+  A_row       p<=0.05: 6/250  Holm: 0/250
+  A_page      p<=0.05: 10/250  Holm: 1/250
+  B_unseen    p<=0.05: 12/250  Holm: 3/250
+  B_atmost1   p<=0.05: 12/250  Holm: 1/250
+  C_same      p<=0.05: 9/250  Holm: 1/250
+  C_startend  p<=0.05: 12/250  Holm: 3/250
+  D_herbal    p<=0.05: 18/250  Holm: 3/250
+null_none 250 cases 46.4 s
+  claim A lead: 0/250
+  claim B lead: 2/250
+  claim C lead: 5/250
+  claim D lead: 1/250
+  A_row       p<=0.05: 9/250  Holm: 0/250
+  A_page      p<=0.05: 12/250  Holm: 2/250
+  B_unseen    p<=0.05: 14/250  Holm: 2/250
+  B_atmost1   p<=0.05: 11/250  Holm: 1/250
+  C_same      p<=0.05: 8/250  Holm: 2/250
+  C_startend  p<=0.05: 9/250  Holm: 3/250
+  D_herbal    p<=0.05: 12/250  Holm: 1/250
+reuse_none 200 cases 38.7 s
+  claim A lead: 1/200
+  claim B lead: 2/200
+  claim C lead: 2/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 9/200  Holm: 1/200
+  A_page      p<=0.05: 196/200  Holm: 183/200
+  B_unseen    p<=0.05: 9/200  Holm: 1/200
+  B_atmost1   p<=0.05: 7/200  Holm: 1/200
+  C_same      p<=0.05: 4/200  Holm: 1/200
+  C_startend  p<=0.05: 9/200  Holm: 2/200
+  D_herbal    p<=0.05: 6/200  Holm: 0/200
+A_strong 200 cases 40.5 s
+  claim A lead: 200/200
+  claim B lead: 1/200
+  claim C lead: 4/200
+  claim D lead: 6/200
+  A_row       p<=0.05: 200/200  Holm: 200/200
+  A_page      p<=0.05: 200/200  Holm: 200/200
+  B_unseen    p<=0.05: 3/200  Holm: 0/200
+  B_atmost1   p<=0.05: 3/200  Holm: 1/200
+  C_same      p<=0.05: 7/200  Holm: 0/200
+  C_startend  p<=0.05: 13/200  Holm: 4/200
+  D_herbal    p<=0.05: 17/200  Holm: 6/200
+A_medium 200 cases 40.0 s
+  claim A lead: 198/200
+  claim B lead: 3/200
+  claim C lead: 1/200
+  claim D lead: 1/200
+  A_row       p<=0.05: 200/200  Holm: 198/200
+  A_page      p<=0.05: 200/200  Holm: 200/200
+  B_unseen    p<=0.05: 8/200  Holm: 3/200
+  B_atmost1   p<=0.05: 9/200  Holm: 0/200
+  C_same      p<=0.05: 8/200  Holm: 0/200
+  C_startend  p<=0.05: 9/200  Holm: 1/200
+  D_herbal    p<=0.05: 8/200  Holm: 1/200
+A_weak 200 cases 39.8 s
+  claim A lead: 114/200
+  claim B lead: 3/200
+  claim C lead: 1/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 168/200  Holm: 114/200
+  A_page      p<=0.05: 180/200  Holm: 138/200
+  B_unseen    p<=0.05: 4/200  Holm: 2/200
+  B_atmost1   p<=0.05: 6/200  Holm: 2/200
+  C_same      p<=0.05: 7/200  Holm: 1/200
+  C_startend  p<=0.05: 10/200  Holm: 0/200
+  D_herbal    p<=0.05: 2/200  Holm: 0/200
+Awrong_strong 200 cases 39.8 s
+  claim A lead: 200/200
+  claim B lead: 0/200
+  claim C lead: 3/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 200/200  Holm: 200/200
+  A_page      p<=0.05: 200/200  Holm: 200/200
+  B_unseen    p<=0.05: 4/200  Holm: 0/200
+  B_atmost1   p<=0.05: 5/200  Holm: 0/200
+  C_same      p<=0.05: 5/200  Holm: 2/200
+  C_startend  p<=0.05: 5/200  Holm: 1/200
+  D_herbal    p<=0.05: 6/200  Holm: 0/200
+Awrong_medium 200 cases 40.1 s
+  claim A lead: 158/200
+  claim B lead: 3/200
+  claim C lead: 3/200
+  claim D lead: 1/200
+  A_row       p<=0.05: 194/200  Holm: 158/200
+  A_page      p<=0.05: 200/200  Holm: 200/200
+  B_unseen    p<=0.05: 6/200  Holm: 2/200
+  B_atmost1   p<=0.05: 9/200  Holm: 1/200
+  C_same      p<=0.05: 10/200  Holm: 2/200
+  C_startend  p<=0.05: 11/200  Holm: 1/200
+  D_herbal    p<=0.05: 7/200  Holm: 1/200
+Awrong_weak 200 cases 39.3 s
+  claim A lead: 53/200
+  claim B lead: 1/200
+  claim C lead: 3/200
+  claim D lead: 1/200
+  A_row       p<=0.05: 100/200  Holm: 53/200
+  A_page      p<=0.05: 157/200  Holm: 105/200
+  B_unseen    p<=0.05: 7/200  Holm: 1/200
+  B_atmost1   p<=0.05: 2/200  Holm: 1/200
+  C_same      p<=0.05: 8/200  Holm: 2/200
+  C_startend  p<=0.05: 12/200  Holm: 2/200
+  D_herbal    p<=0.05: 11/200  Holm: 1/200
+B_strong 200 cases 40.6 s
+  claim A lead: 1/200
+  claim B lead: 200/200
+  claim C lead: 2/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 4/200  Holm: 1/200
+  A_page      p<=0.05: 5/200  Holm: 0/200
+  B_unseen    p<=0.05: 200/200  Holm: 200/200
+  B_atmost1   p<=0.05: 200/200  Holm: 200/200
+  C_same      p<=0.05: 7/200  Holm: 0/200
+  C_startend  p<=0.05: 7/200  Holm: 2/200
+  D_herbal    p<=0.05: 0/200  Holm: 0/200
+B_medium 200 cases 37.9 s
+  claim A lead: 1/200
+  claim B lead: 177/200
+  claim C lead: 2/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 3/200  Holm: 1/200
+  A_page      p<=0.05: 7/200  Holm: 1/200
+  B_unseen    p<=0.05: 192/200  Holm: 175/200
+  B_atmost1   p<=0.05: 180/200  Holm: 149/200
+  C_same      p<=0.05: 6/200  Holm: 1/200
+  C_startend  p<=0.05: 7/200  Holm: 2/200
+  D_herbal    p<=0.05: 0/200  Holm: 0/200
+B_weak 200 cases 37.2 s
+  claim A lead: 1/200
+  claim B lead: 54/200
+  claim C lead: 0/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 4/200  Holm: 1/200
+  A_page      p<=0.05: 7/200  Holm: 1/200
+  B_unseen    p<=0.05: 110/200  Holm: 47/200
+  B_atmost1   p<=0.05: 85/200  Holm: 34/200
+  C_same      p<=0.05: 10/200  Holm: 0/200
+  C_startend  p<=0.05: 10/200  Holm: 0/200
+  D_herbal    p<=0.05: 0/200  Holm: 0/200
+C_strong 200 cases 36.6 s
+  claim A lead: 0/200
+  claim B lead: 41/200
+  claim C lead: 199/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 1/200  Holm: 0/200
+  A_page      p<=0.05: 12/200  Holm: 3/200
+  B_unseen    p<=0.05: 78/200  Holm: 32/200
+  B_atmost1   p<=0.05: 67/200  Holm: 30/200
+  C_same      p<=0.05: 198/200  Holm: 192/200
+  C_startend  p<=0.05: 200/200  Holm: 198/200
+  D_herbal    p<=0.05: 0/200  Holm: 0/200
+C_medium 200 cases 38.7 s
+  claim A lead: 0/200
+  claim B lead: 25/200
+  claim C lead: 132/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 4/200  Holm: 0/200
+  A_page      p<=0.05: 9/200  Holm: 2/200
+  B_unseen    p<=0.05: 61/200  Holm: 19/200
+  B_atmost1   p<=0.05: 35/200  Holm: 12/200
+  C_same      p<=0.05: 145/200  Holm: 108/200
+  C_startend  p<=0.05: 142/200  Holm: 104/200
+  D_herbal    p<=0.05: 1/200  Holm: 0/200
+C_weak 200 cases 37.8 s
+  claim A lead: 0/200
+  claim B lead: 4/200
+  claim C lead: 32/200
+  claim D lead: 0/200
+  A_row       p<=0.05: 4/200  Holm: 0/200
+  A_page      p<=0.05: 7/200  Holm: 1/200
+  B_unseen    p<=0.05: 23/200  Holm: 4/200
+  B_atmost1   p<=0.05: 18/200  Holm: 2/200
+  C_same      p<=0.05: 49/200  Holm: 25/200
+  C_startend  p<=0.05: 35/200  Holm: 14/200
+  D_herbal    p<=0.05: 2/200  Holm: 0/200
+D_strong 200 cases 37.0 s
+  claim A lead: 1/200
+  claim B lead: 3/200
+  claim C lead: 4/200
+  claim D lead: 192/200
+  A_row       p<=0.05: 3/200  Holm: 1/200
+  A_page      p<=0.05: 9/200  Holm: 3/200
+  B_unseen    p<=0.05: 6/200  Holm: 3/200
+  B_atmost1   p<=0.05: 11/200  Holm: 2/200
+  C_same      p<=0.05: 4/200  Holm: 0/200
+  C_startend  p<=0.05: 12/200  Holm: 4/200
+  D_herbal    p<=0.05: 198/200  Holm: 192/200
+D_medium 200 cases 36.8 s
+  claim A lead: 0/200
+  claim B lead: 2/200
+  claim C lead: 3/200
+  claim D lead: 64/200
+  A_row       p<=0.05: 1/200  Holm: 0/200
+  A_page      p<=0.05: 9/200  Holm: 0/200
+  B_unseen    p<=0.05: 10/200  Holm: 0/200
+  B_atmost1   p<=0.05: 11/200  Holm: 2/200
+  C_same      p<=0.05: 8/200  Holm: 1/200
+  C_startend  p<=0.05: 10/200  Holm: 2/200
+  D_herbal    p<=0.05: 125/200  Holm: 64/200
+D_weak 200 cases 37.0 s
+  claim A lead: 1/200
+  claim B lead: 3/200
+  claim C lead: 1/200
+  claim D lead: 6/200
+  A_row       p<=0.05: 3/200  Holm: 1/200
+  A_page      p<=0.05: 7/200  Holm: 1/200
+  B_unseen    p<=0.05: 8/200  Holm: 2/200
+  B_atmost1   p<=0.05: 9/200  Holm: 2/200
+  C_same      p<=0.05: 4/200  Holm: 0/200
+  C_startend  p<=0.05: 10/200  Holm: 1/200
+  D_herbal    p<=0.05: 36/200  Holm: 6/200
+Aend_strong 200 cases 37.4 s
+  claim A lead: 1/200
+  claim B lead: 0/200
+  claim C lead: 0/200
+  claim D lead: 18/200
+  A_row       p<=0.05: 5/200  Holm: 1/200
+  A_page      p<=0.05: 9/200  Holm: 2/200
+  B_unseen    p<=0.05: 0/200  Holm: 0/200
+  B_atmost1   p<=0.05: 1/200  Holm: 0/200
+  C_same      p<=0.05: 3/200  Holm: 0/200
+  C_startend  p<=0.05: 5/200  Holm: 0/200
+  D_herbal    p<=0.05: 60/200  Holm: 18/200
+cell                n  lead A  lead B  lead C  lead D  any
+A_medium          200    0.99    0.01    0.01    0.01  0.990
+A_strong          200    1.00    0.01    0.02    0.03  1.000
+A_weak            200    0.57    0.01    0.01    0.00  0.580
+Aend_strong       200    0.01    0.00    0.00    0.09  0.095
+Awrong_medium     200    0.79    0.01    0.01    0.01  0.790
+Awrong_strong     200    1.00    0.00    0.01    0.00  1.000
+Awrong_weak       200    0.27    0.01    0.01    0.01  0.280
+B_medium          200    0.01    0.89    0.01    0.00  0.885
+B_strong          200    0.01    1.00    0.01    0.00  1.000
+B_weak            200    0.01    0.27    0.00    0.00  0.270
+C_medium          200    0.00    0.12    0.66    0.00  0.680
+C_strong          200    0.00    0.20    0.99    0.00  0.995
+C_weak            200    0.00    0.02    0.16    0.00  0.175
+D_medium          200    0.00    0.01    0.01    0.32  0.335
+D_strong          200    0.01    0.01    0.02    0.96  0.960
+D_weak            200    0.01    0.01    0.01    0.03  0.055
+null_none         500    0.00    0.01    0.02    0.01  0.038
+reuse_none        200    0.01    0.01    0.01    0.00  0.025
+power at strong: {'A': 1.0, 'B': 1.0, 'C': 0.995, 'D': 0.96} false alarm: 0.038

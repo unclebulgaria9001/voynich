@@ -1,0 +1,85 @@
+{
+ "written": "2026-12-26",
+ "status": "plan only; the real run has NOT been done; results/recipe_go.txt was NOT created",
+ "open recipe pages": [
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v2",
+  "f89v1",
+  "f100r",
+  "f100v",
+  "f101r",
+  "f101v"
+ ],
+ "held-back recipe pages (never loaded)": [
+  "f99r",
+  "f99v",
+  "f102r1",
+  "f102r2",
+  "f102v2",
+  "f102v1"
+ ],
+ "shape": {
+  "pages": 10,
+  "pages with labels": 9,
+  "label words": 143,
+  "jar label words": 19,
+  "groups (label runs)": 22,
+  "groups with a paragraph": 21,
+  "A_row: pages with 2+ paired groups": 7,
+  "A_row: paired groups on those pages": 19,
+  "A_row: label words": 105,
+  "paragraph words on labelled pages": 1280,
+  "jar pages": 6,
+  "running-text words (claim B)": 6720,
+  "herbal first-line words (claim D)": 797
+ },
+ "tests": [
+  "A_row",
+  "A_page",
+  "B_unseen",
+  "B_atmost1",
+  "C_same",
+  "C_startend",
+  "D_herbal"
+ ],
+ "claim of each test": {
+  "A_row": "A",
+  "A_page": "A",
+  "B_unseen": "B",
+  "B_atmost1": "B",
+  "C_same": "C",
+  "C_startend": "C",
+  "D_herbal": "D"
+ },
+ "test count": 7,
+ "correction": "Holm across all 7 tests, family-wise 0.05, one-sided shuffle p = (1 + null >= observed) / (1 + shuffles)",
+ "shuffles (real run)": 10000,
+ "seed (real run)": 20261228,
+ "match rule": {
+  "A": "exact",
+  "D": "exact"
+ },
+ "pairing rule": "R2 (see recipe_core.py docstring)",
+ "power gate": 0.6,
+ "power at strong (planted)": {
+  "A": 1.0,
+  "B": 1.0,
+  "C": 0.995,
+  "D": 0.96
+ },
+ "false alarm (planted, nothing planted)": 0.038,
+ "reading rules": {
+  "A": "lead if A_row passes Holm; if only A_page passes: cannot tell (same-page reuse can do that alone)",
+  "B, C, D": "lead if any of the claim's tests passes Holm",
+  "all": "a claim whose planted power at the strong effect is under 0.6 is 'cannot tell' whatever it shows; otherwise no pass = 'nothing'"
+ },
+ "command": "python -I src/recipe_real.py",
+ "sha256": {
+  "src/recipe_real.py": "b01f89d19d3539518816434482e70399ad20dcef5247e97c93dccfa268c181b8",
+  "src/recipe_core.py": "15a6a17339850b182c6875622dc060933a7a9dc149186bc24f017983ff709cc0",
+  "src/loader.py": "a9f70aab54527d3f1601826ffde2f0e4e8f6f1cd1b357642f4e53f8261dfe9ea"
+ }
+}

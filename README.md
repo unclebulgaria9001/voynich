@@ -282,6 +282,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 |---|---|
 | [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 claims on 21 leaves, 4 kept sealed. Not run yet |
 | [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Run once: nothing ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |
+| [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Not run yet |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

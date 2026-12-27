@@ -25,6 +25,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 26 December 2026: the zodiac-name test, run once by the plan published first in [ZODIAC-PLAN.md](ZODIAC-PLAN.md), found nothing: none of 48 runs passed the Holm mark (closest 0.040 against a mark of 0.00104, from the vowel-less family, which by the plan can only say "cannot tell"). This rules out only sign, month or planet names on nearly every open zodiac page under one shared plain letter-for-sign code, in the eight languages tried; names on half the pages, other codes, other spellings and the six held-back zodiac panels stay open ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
 
+26 December 2026: a recipe-label test is planned and frozen, but not yet run. It asks whether the one-word labels on the ten open recipe pages turn up in the paragraph beside their own row, are rare like names, look alike on the jars, or turn up in the first lines of the plant pages. Its only possible verdicts are "lead", "cannot tell" or "nothing", it counts as 7 tests, the six held-back recipe pages are not used, and nothing has been run on the real pages yet ([RECIPE-PLAN.md](RECIPE-PLAN.md)).
+
 ## How to read the verdict
 
 - **Ruled out** means a made-up text of that kind misses the manuscript on measures it was not fitted to, on pages kept
