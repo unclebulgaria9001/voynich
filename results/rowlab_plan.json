@@ -1,0 +1,297 @@
+{
+ "what": "row-label test, frozen plan (ROWLAB-PLAN.md). Structure only: no statistic on any real label.",
+ "open recipe pages": [
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v2",
+  "f89v1",
+  "f100r",
+  "f100v",
+  "f101r",
+  "f101v"
+ ],
+ "held-back recipe pages (never loaded)": [
+  "f99r",
+  "f99v",
+  "f102r1",
+  "f102r2",
+  "f102v2",
+  "f102v1"
+ ],
+ "shape": {
+  "pages with plant labels": 9,
+  "plant label words": 124,
+  "row sizes by page": {
+   "f88r": [
+    5,
+    5,
+    3
+   ],
+   "f88v": [
+    5,
+    3,
+    3
+   ],
+   "f89r1": [
+    4,
+    5,
+    3
+   ],
+   "f89r2": [
+    4,
+    4,
+    5,
+    4
+   ],
+   "f89v2": [
+    5,
+    4,
+    4
+   ],
+   "f89v1": [
+    3,
+    4
+   ],
+   "f100r": [
+    13,
+    6
+   ],
+   "f100v": [
+    14
+   ],
+   "f101v": [
+    18
+   ]
+  },
+  "label lengths by page and row (signs)": {
+   "f88r": [
+    [
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    [
+     4,
+     4,
+     4,
+     6,
+     5
+    ],
+    [
+     4,
+     2,
+     6
+    ]
+   ],
+   "f88v": [
+    [
+     5,
+     4,
+     4,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     6
+    ],
+    [
+     7,
+     7,
+     8
+    ]
+   ],
+   "f89r1": [
+    [
+     4,
+     5,
+     6,
+     11
+    ],
+    [
+     3,
+     3,
+     7,
+     6,
+     3
+    ],
+    [
+     6,
+     8,
+     7
+    ]
+   ],
+   "f89r2": [
+    [
+     4,
+     7,
+     11,
+     6
+    ],
+    [
+     4,
+     3,
+     2,
+     9
+    ],
+    [
+     5,
+     4,
+     5,
+     7,
+     7
+    ],
+    [
+     6,
+     6,
+     6,
+     8
+    ]
+   ],
+   "f89v2": [
+    [
+     4,
+     7,
+     6,
+     4,
+     5
+    ],
+    [
+     5,
+     4,
+     7,
+     8
+    ],
+    [
+     6,
+     4,
+     5,
+     6
+    ]
+   ],
+   "f89v1": [
+    [
+     7,
+     5,
+     7
+    ],
+    [
+     7,
+     4,
+     6,
+     9
+    ]
+   ],
+   "f100r": [
+    [
+     9,
+     7,
+     5,
+     6,
+     3,
+     3,
+     7,
+     5,
+     7,
+     5,
+     5,
+     5,
+     5
+    ],
+    [
+     6,
+     5,
+     4,
+     6,
+     5,
+     5
+    ]
+   ],
+   "f100v": [
+    [
+     5,
+     4,
+     5,
+     5,
+     8,
+     7,
+     5,
+     4,
+     5,
+     6,
+     5,
+     6,
+     3,
+     5
+    ]
+   ],
+   "f101v": [
+    [
+     7,
+     6,
+     4,
+     4,
+     5,
+     4,
+     6,
+     5,
+     6,
+     4,
+     4,
+     6,
+     6,
+     6,
+     5,
+     6,
+     4,
+     6
+    ]
+   ]
+  },
+  "row and page families: pages with 2+ rows": 7,
+  "row family: rows with 2+ labels": 20,
+  "row family: same-row pairs": 210,
+  "page family: same-page different-row pairs": 395,
+  "neighbour family: rows with 3+ labels": 22,
+  "neighbour family: neighbour pairs": 102,
+  "neighbour family: other same-row pairs": 352
+ },
+ "tests": [
+  "R_first",
+  "R_last",
+  "R_spell",
+  "P_first",
+  "P_last",
+  "P_spell",
+  "N_first",
+  "N_last",
+  "N_spell"
+ ],
+ "test count": 9,
+ "alpha (Holm over all tests)": 0.05,
+ "power gate": 0.6,
+ "real shuffles": 10000,
+ "real seed": 20261231,
+ "power at the strong effect (from the proof)": {
+  "R": 1.0,
+  "P": 1.0,
+  "N": 1.0
+ },
+ "false alarm (from the proof)": 0.038,
+ "sha256": {
+  "src/rowlab_real.py": "6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4",
+  "src/rowlab_core.py": "46a7e7eb031df84362f65a9fc0bc368a3389934c4a01d45b34492e5d3d6dee55",
+  "src/loader.py": "a9f70aab54527d3f1601826ffde2f0e4e8f6f1cd1b357642f4e53f8261dfe9ea",
+  "results/rowlab_planted.json": "eb4320006838259c8ab46a3215c51417d94ed04e1ed57f35c77d40c59afadad2"
+ },
+ "sha256 for the record (not checked by the run)": {
+  "src/rowlab_plant.py": "e0f34c0d7c873e4bcb895928a2bf344cb68da76128db11089b49e6456179d1b3",
+  "src/rowlab_plan.py": "1880cfb96f611988d4a91016383835c5137b55afee977c92bb1a3d3033ea5451",
+  "src/rowlab_planted_summary.py": "8a34293e3396e55cdd02602c3a86b6136372b27cdcb4096ff7ce44d13dd8721b"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "open recipe pages": [
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v2",
+  "f89v1",
+  "f100r",
+  "f100v",
+  "f101r",
+  "f101v"
+ ],
+ "jar label words": 19,
+ "pages with a jar label": 6,
+ "distinct jar label words": 19,
+ "jar words used on more than one jar": 0,
+ "jar word lengths in signs (min, middle, max)": [
+  4,
+  6,
+  9
+ ],
+ "plant-part label words": 124,
+ "distinct plant-part label words": 121,
+ "plant-part words used more than once": 2,
+ "jar words that are also a plant-part label (any open recipe page)": 1,
+ "jar words that are also a plant-part label on the same page": 0,
+ "jar words found in a recipe-page paragraph (any open recipe page)": 0,
+ "jar words found in a paragraph on the same page": 0,
+ "jar words found in other Currier A running text": 2,
+ "jar words found in any other open running text": 3,
+ "jar words found nowhere else in the open pages": 16,
+ "note": "Counts only. Exact-match of whole words; a word with a changed ending is not counted as a match."
+}

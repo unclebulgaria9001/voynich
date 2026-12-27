@@ -1,0 +1,607 @@
+{
+ "what": "row-label test, planted proof on fake recipe pages (ROWLAB-PLAN.md)",
+ "power at the strong effect (question's own plant)": {
+  "R": 1.0,
+  "P": 1.0,
+  "N": 1.0
+ },
+ "false alarm (null, any question lead)": 0.038,
+ "cells": {
+  "begin_medium": {
+   "rate": 0.5,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_begin_medium_0.json"
+   ],
+   "lead share": {
+    "row": 0.864,
+    "page": 0.05,
+    "neighbour": 0.014
+   },
+   "any question lead share": 0.88,
+   "p<=0.05 share": {
+    "R_first": 0.966,
+    "R_last": 0.064,
+    "R_spell": 0.722,
+    "P_first": 0.08,
+    "P_last": 0.05,
+    "P_spell": 0.112,
+    "N_first": 0.03,
+    "N_last": 0.048,
+    "N_spell": 0.018
+   },
+   "Holm pass share": {
+    "R_first": 0.862,
+    "R_last": 0.01,
+    "R_spell": 0.362,
+    "P_first": 0.03,
+    "P_last": 0.006,
+    "P_spell": 0.022,
+    "N_first": 0.004,
+    "N_last": 0.006,
+    "N_spell": 0.004
+   }
+  },
+  "begin_strong": {
+   "rate": 0.8,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_begin_strong_0.json"
+   ],
+   "lead share": {
+    "row": 1.0,
+    "page": 0.122,
+    "neighbour": 0.018
+   },
+   "any question lead share": 1.0,
+   "p<=0.05 share": {
+    "R_first": 1.0,
+    "R_last": 0.074,
+    "R_spell": 1.0,
+    "P_first": 0.152,
+    "P_last": 0.07,
+    "P_spell": 0.12,
+    "N_first": 0.01,
+    "N_last": 0.058,
+    "N_spell": 0.046
+   },
+   "Holm pass share": {
+    "R_first": 1.0,
+    "R_last": 0.014,
+    "R_spell": 0.996,
+    "P_first": 0.082,
+    "P_last": 0.01,
+    "P_spell": 0.064,
+    "N_first": 0.004,
+    "N_last": 0.008,
+    "N_spell": 0.008
+   }
+  },
+  "begin_weak": {
+   "rate": 0.3,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_begin_weak_0.json"
+   ],
+   "lead share": {
+    "row": 0.266,
+    "page": 0.02,
+    "neighbour": 0.012
+   },
+   "any question lead share": 0.298,
+   "p<=0.05 share": {
+    "R_first": 0.578,
+    "R_last": 0.05,
+    "R_spell": 0.23,
+    "P_first": 0.066,
+    "P_last": 0.044,
+    "P_spell": 0.078,
+    "N_first": 0.03,
+    "N_last": 0.054,
+    "N_spell": 0.028
+   },
+   "Holm pass share": {
+    "R_first": 0.256,
+    "R_last": 0.002,
+    "R_spell": 0.052,
+    "P_first": 0.01,
+    "P_last": 0.004,
+    "P_spell": 0.014,
+    "N_first": 0.002,
+    "N_last": 0.008,
+    "N_spell": 0.002
+   }
+  },
+  "copy_medium": {
+   "rate": 0.3,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_copy_medium_0.json"
+   ],
+   "lead share": {
+    "row": 0.906,
+    "page": 0.08,
+    "neighbour": 0.956
+   },
+   "any question lead share": 0.994,
+   "p<=0.05 share": {
+    "R_first": 0.742,
+    "R_last": 0.78,
+    "R_spell": 0.982,
+    "P_first": 0.08,
+    "P_last": 0.066,
+    "P_spell": 0.092,
+    "N_first": 0.76,
+    "N_last": 0.812,
+    "N_spell": 0.986
+   },
+   "Holm pass share": {
+    "R_first": 0.484,
+    "R_last": 0.518,
+    "R_spell": 0.9,
+    "P_first": 0.026,
+    "P_last": 0.028,
+    "P_spell": 0.036,
+    "N_first": 0.576,
+    "N_last": 0.63,
+    "N_spell": 0.94
+   }
+  },
+  "copy_strong": {
+   "rate": 0.6,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_copy_strong_0.json"
+   ],
+   "lead share": {
+    "row": 1.0,
+    "page": 0.156,
+    "neighbour": 1.0
+   },
+   "any question lead share": 1.0,
+   "p<=0.05 share": {
+    "R_first": 1.0,
+    "R_last": 0.996,
+    "R_spell": 1.0,
+    "P_first": 0.104,
+    "P_last": 0.086,
+    "P_spell": 0.136,
+    "N_first": 0.988,
+    "N_last": 0.996,
+    "N_spell": 1.0
+   },
+   "Holm pass share": {
+    "R_first": 0.986,
+    "R_last": 0.99,
+    "R_spell": 1.0,
+    "P_first": 0.074,
+    "P_last": 0.04,
+    "P_spell": 0.086,
+    "N_first": 0.958,
+    "N_last": 0.982,
+    "N_spell": 1.0
+   }
+  },
+  "copy_weak": {
+   "rate": 0.15,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_copy_weak_0.json"
+   ],
+   "lead share": {
+    "row": 0.42,
+    "page": 0.036,
+    "neighbour": 0.46
+   },
+   "any question lead share": 0.648,
+   "p<=0.05 share": {
+    "R_first": 0.348,
+    "R_last": 0.376,
+    "R_spell": 0.69,
+    "P_first": 0.062,
+    "P_last": 0.06,
+    "P_spell": 0.08,
+    "N_first": 0.37,
+    "N_last": 0.478,
+    "N_spell": 0.678
+   },
+   "Holm pass share": {
+    "R_first": 0.11,
+    "R_last": 0.142,
+    "R_spell": 0.378,
+    "P_first": 0.016,
+    "P_last": 0.012,
+    "P_spell": 0.012,
+    "N_first": 0.126,
+    "N_last": 0.192,
+    "N_spell": 0.354
+   }
+  },
+  "end_medium": {
+   "rate": 0.5,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_end_medium_0.json"
+   ],
+   "lead share": {
+    "row": 0.928,
+    "page": 0.046,
+    "neighbour": 0.016
+   },
+   "any question lead share": 0.934,
+   "p<=0.05 share": {
+    "R_first": 0.046,
+    "R_last": 0.986,
+    "R_spell": 0.824,
+    "P_first": 0.064,
+    "P_last": 0.082,
+    "P_spell": 0.082,
+    "N_first": 0.05,
+    "N_last": 0.038,
+    "N_spell": 0.044
+   },
+   "Holm pass share": {
+    "R_first": 0.01,
+    "R_last": 0.922,
+    "R_spell": 0.52,
+    "P_first": 0.002,
+    "P_last": 0.032,
+    "P_spell": 0.014,
+    "N_first": 0.01,
+    "N_last": 0.004,
+    "N_spell": 0.002
+   }
+  },
+  "end_strong": {
+   "rate": 0.8,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_end_strong_0.json"
+   ],
+   "lead share": {
+    "row": 1.0,
+    "page": 0.072,
+    "neighbour": 0.008
+   },
+   "any question lead share": 1.0,
+   "p<=0.05 share": {
+    "R_first": 0.066,
+    "R_last": 1.0,
+    "R_spell": 1.0,
+    "P_first": 0.054,
+    "P_last": 0.098,
+    "P_spell": 0.068,
+    "N_first": 0.046,
+    "N_last": 0.01,
+    "N_spell": 0.036
+   },
+   "Holm pass share": {
+    "R_first": 0.016,
+    "R_last": 1.0,
+    "R_spell": 1.0,
+    "P_first": 0.01,
+    "P_last": 0.056,
+    "P_spell": 0.026,
+    "N_first": 0.004,
+    "N_last": 0.002,
+    "N_spell": 0.002
+   }
+  },
+  "end_weak": {
+   "rate": 0.3,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_end_weak_0.json"
+   ],
+   "lead share": {
+    "row": 0.256,
+    "page": 0.022,
+    "neighbour": 0.006
+   },
+   "any question lead share": 0.276,
+   "p<=0.05 share": {
+    "R_first": 0.07,
+    "R_last": 0.59,
+    "R_spell": 0.268,
+    "P_first": 0.046,
+    "P_last": 0.052,
+    "P_spell": 0.04,
+    "N_first": 0.054,
+    "N_last": 0.038,
+    "N_spell": 0.042
+   },
+   "Holm pass share": {
+    "R_first": 0.008,
+    "R_last": 0.234,
+    "R_spell": 0.062,
+    "P_first": 0.01,
+    "P_last": 0.008,
+    "P_spell": 0.004,
+    "N_first": 0.002,
+    "N_last": 0.0,
+    "N_spell": 0.004
+   }
+  },
+  "null_none": {
+   "rate": 0.0,
+   "cases": 2000,
+   "files": [
+    "rowlab_planted_null_none_0.json",
+    "rowlab_planted_null_none_1000.json"
+   ],
+   "lead share": {
+    "row": 0.0125,
+    "page": 0.013,
+    "neighbour": 0.0125
+   },
+   "any question lead share": 0.038,
+   "p<=0.05 share": {
+    "R_first": 0.061,
+    "R_last": 0.049,
+    "R_spell": 0.0495,
+    "P_first": 0.052,
+    "P_last": 0.049,
+    "P_spell": 0.043,
+    "N_first": 0.0405,
+    "N_last": 0.04,
+    "N_spell": 0.0375
+   },
+   "Holm pass share": {
+    "R_first": 0.0045,
+    "R_last": 0.005,
+    "R_spell": 0.0045,
+    "P_first": 0.005,
+    "P_last": 0.004,
+    "P_spell": 0.006,
+    "N_first": 0.0045,
+    "N_last": 0.005,
+    "N_spell": 0.003
+   }
+  },
+  "page_medium": {
+   "rate": 0.5,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_page_medium_0.json"
+   ],
+   "lead share": {
+    "row": 0.022,
+    "page": 0.96,
+    "neighbour": 0.012
+   },
+   "any question lead share": 0.966,
+   "p<=0.05 share": {
+    "R_first": 0.062,
+    "R_last": 0.034,
+    "R_spell": 0.048,
+    "P_first": 0.824,
+    "P_last": 0.9,
+    "P_spell": 0.918,
+    "N_first": 0.048,
+    "N_last": 0.04,
+    "N_spell": 0.02
+   },
+   "Holm pass share": {
+    "R_first": 0.01,
+    "R_last": 0.004,
+    "R_spell": 0.012,
+    "P_first": 0.658,
+    "P_last": 0.76,
+    "P_spell": 0.788,
+    "N_first": 0.006,
+    "N_last": 0.006,
+    "N_spell": 0.0
+   }
+  },
+  "page_strong": {
+   "rate": 0.8,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_page_strong_0.json"
+   ],
+   "lead share": {
+    "row": 0.014,
+    "page": 1.0,
+    "neighbour": 0.012
+   },
+   "any question lead share": 1.0,
+   "p<=0.05 share": {
+    "R_first": 0.028,
+    "R_last": 0.032,
+    "R_spell": 0.036,
+    "P_first": 0.964,
+    "P_last": 0.978,
+    "P_spell": 1.0,
+    "N_first": 0.026,
+    "N_last": 0.024,
+    "N_spell": 0.024
+   },
+   "Holm pass share": {
+    "R_first": 0.006,
+    "R_last": 0.006,
+    "R_spell": 0.002,
+    "P_first": 0.94,
+    "P_last": 0.968,
+    "P_spell": 1.0,
+    "N_first": 0.004,
+    "N_last": 0.002,
+    "N_spell": 0.01
+   }
+  },
+  "page_weak": {
+   "rate": 0.3,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_page_weak_0.json"
+   ],
+   "lead share": {
+    "row": 0.01,
+    "page": 0.376,
+    "neighbour": 0.012
+   },
+   "any question lead share": 0.384,
+   "p<=0.05 share": {
+    "R_first": 0.046,
+    "R_last": 0.05,
+    "R_spell": 0.034,
+    "P_first": 0.442,
+    "P_last": 0.474,
+    "P_spell": 0.422,
+    "N_first": 0.05,
+    "N_last": 0.04,
+    "N_spell": 0.038
+   },
+   "Holm pass share": {
+    "R_first": 0.002,
+    "R_last": 0.006,
+    "R_spell": 0.004,
+    "P_first": 0.176,
+    "P_last": 0.22,
+    "P_spell": 0.144,
+    "N_first": 0.006,
+    "N_last": 0.0,
+    "N_spell": 0.006
+   }
+  },
+  "reuse_none": {
+   "rate": 0.0,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_reuse_none_0.json"
+   ],
+   "lead share": {
+    "row": 0.016,
+    "page": 0.034,
+    "neighbour": 0.016
+   },
+   "any question lead share": 0.064,
+   "p<=0.05 share": {
+    "R_first": 0.068,
+    "R_last": 0.056,
+    "R_spell": 0.052,
+    "P_first": 0.078,
+    "P_last": 0.09,
+    "P_spell": 0.114,
+    "N_first": 0.058,
+    "N_last": 0.066,
+    "N_spell": 0.034
+   },
+   "Holm pass share": {
+    "R_first": 0.006,
+    "R_last": 0.008,
+    "R_spell": 0.006,
+    "P_first": 0.01,
+    "P_last": 0.01,
+    "P_spell": 0.02,
+    "N_first": 0.004,
+    "N_last": 0.01,
+    "N_spell": 0.002
+   }
+  },
+  "shift_medium": {
+   "rate": 0.5,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_shift_medium_0.json"
+   ],
+   "lead share": {
+    "row": 0.326,
+    "page": 0.16,
+    "neighbour": 0.03
+   },
+   "any question lead share": 0.462,
+   "p<=0.05 share": {
+    "R_first": 0.636,
+    "R_last": 0.044,
+    "R_spell": 0.242,
+    "P_first": 0.364,
+    "P_last": 0.044,
+    "P_spell": 0.202,
+    "N_first": 0.092,
+    "N_last": 0.042,
+    "N_spell": 0.052
+   },
+   "Holm pass share": {
+    "R_first": 0.312,
+    "R_last": 0.01,
+    "R_spell": 0.052,
+    "P_first": 0.14,
+    "P_last": 0.004,
+    "P_spell": 0.046,
+    "N_first": 0.014,
+    "N_last": 0.008,
+    "N_spell": 0.01
+   }
+  },
+  "shift_strong": {
+   "rate": 0.8,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_shift_strong_0.json"
+   ],
+   "lead share": {
+    "row": 0.96,
+    "page": 0.53,
+    "neighbour": 0.128
+   },
+   "any question lead share": 0.982,
+   "p<=0.05 share": {
+    "R_first": 0.996,
+    "R_last": 0.074,
+    "R_spell": 0.814,
+    "P_first": 0.66,
+    "P_last": 0.044,
+    "P_spell": 0.406,
+    "N_first": 0.306,
+    "N_last": 0.032,
+    "N_spell": 0.142
+   },
+   "Holm pass share": {
+    "R_first": 0.956,
+    "R_last": 0.014,
+    "R_spell": 0.496,
+    "P_first": 0.478,
+    "P_last": 0.016,
+    "P_spell": 0.254,
+    "N_first": 0.08,
+    "N_last": 0.01,
+    "N_spell": 0.052
+   }
+  },
+  "shift_weak": {
+   "rate": 0.3,
+   "cases": 500,
+   "files": [
+    "rowlab_planted_shift_weak_0.json"
+   ],
+   "lead share": {
+    "row": 0.058,
+    "page": 0.044,
+    "neighbour": 0.016
+   },
+   "any question lead share": 0.114,
+   "p<=0.05 share": {
+    "R_first": 0.246,
+    "R_last": 0.06,
+    "R_spell": 0.116,
+    "P_first": 0.15,
+    "P_last": 0.042,
+    "P_spell": 0.104,
+    "N_first": 0.06,
+    "N_last": 0.042,
+    "N_spell": 0.038
+   },
+   "Holm pass share": {
+    "R_first": 0.042,
+    "R_last": 0.006,
+    "R_spell": 0.02,
+    "P_first": 0.028,
+    "P_last": 0.002,
+    "P_spell": 0.02,
+    "N_first": 0.01,
+    "N_last": 0.006,
+    "N_spell": 0.0
+   }
+  }
+ }
+}
