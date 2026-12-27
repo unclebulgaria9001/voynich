@@ -1,0 +1,498 @@
+{
+ "i": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.8278,
+    "null_mean": 0.028,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.8285,
+    "null_mean": 0.4327,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.4995,
+    "null_mean": 0.0185,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.5085,
+    "null_mean": 0.0027,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.5092,
+    "null_mean": 0.2067,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.282,
+    "null_mean": 0.0016,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.6415,
+    "null_mean": 0.1349,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.6421,
+    "null_mean": 0.389,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.4214,
+    "null_mean": 0.0898,
+    "p": 0.001,
+    "found": true
+   }
+  }
+ },
+ "ii": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.8278,
+    "null_mean": 0.0281,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.8285,
+    "null_mean": 0.4334,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.4995,
+    "null_mean": 0.0186,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.5085,
+    "null_mean": 0.0028,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.5092,
+    "null_mean": 0.2069,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.282,
+    "null_mean": 0.0015,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.6415,
+    "null_mean": 0.135,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.6421,
+    "null_mean": 0.3892,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.4214,
+    "null_mean": 0.0897,
+    "p": 0.001,
+    "found": true
+   }
+  }
+ },
+ "iii": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.3714,
+    "null_mean": 0.017,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.3719,
+    "null_mean": 0.183,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.1553,
+    "null_mean": 0.0109,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.1654,
+    "null_mean": 0.0058,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.1658,
+    "null_mean": 0.0692,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0747,
+    "null_mean": 0.0038,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.327,
+    "null_mean": 0.0759,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.3272,
+    "null_mean": 0.1948,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.154,
+    "null_mean": 0.0471,
+    "p": 0.001,
+    "found": true
+   }
+  }
+ },
+ "iv": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.0065,
+    "null_mean": 0.0002,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0065,
+    "null_mean": 0.0031,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0014,
+    "null_mean": 0.0001,
+    "p": 0.004,
+    "found": true
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.0025,
+    "null_mean": 0.0,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0025,
+    "null_mean": 0.001,
+    "p": 0.004,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.0154,
+    "null_mean": 0.0028,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0154,
+    "null_mean": 0.0086,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0059,
+    "null_mean": 0.0014,
+    "p": 0.001,
+    "found": true
+   }
+  }
+ },
+ "v4": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.0694,
+    "null_mean": 0.0046,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0695,
+    "null_mean": 0.0387,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0452,
+    "null_mean": 0.0034,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.0514,
+    "null_mean": 0.0066,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0515,
+    "null_mean": 0.0258,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0341,
+    "null_mean": 0.0052,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.145,
+    "null_mean": 0.05,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.1451,
+    "null_mean": 0.0991,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0964,
+    "null_mean": 0.0342,
+    "p": 0.001,
+    "found": true
+   }
+  }
+ },
+ "v3": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.0316,
+    "null_mean": 0.0193,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0317,
+    "null_mean": 0.0244,
+    "p": 0.002,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0221,
+    "null_mean": 0.0156,
+    "p": 0.001,
+    "found": true
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.0169,
+    "null_mean": 0.0083,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0169,
+    "null_mean": 0.0118,
+    "p": 0.002,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0088,
+    "null_mean": 0.0061,
+    "p": 0.05,
+    "found": false
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.0635,
+    "null_mean": 0.0362,
+    "p": 0.001,
+    "found": true
+   },
+   "A_row": {
+    "observed": 0.0636,
+    "null_mean": 0.0484,
+    "p": 0.001,
+    "found": true
+   },
+   "A_page": {
+    "observed": 0.0412,
+    "null_mean": 0.0263,
+    "p": 0.001,
+    "found": true
+   }
+  }
+ },
+ "vi": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   },
+   "A_row": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   },
+   "A_page": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   },
+   "A_row": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   },
+   "A_page": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   },
+   "A_row": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   },
+   "A_page": {
+    "observed": 0.0,
+    "null_mean": 0.0,
+    "p": 1.0,
+    "found": false
+   }
+  }
+ },
+ "vii": {
+  "L1": {
+   "A_chap": {
+    "observed": 0.0302,
+    "null_mean": 0.0278,
+    "p": 0.292,
+    "found": false
+   },
+   "A_row": {
+    "observed": 0.0303,
+    "null_mean": 0.0321,
+    "p": 0.753,
+    "found": false
+   },
+   "A_page": {
+    "observed": 0.018,
+    "null_mean": 0.0197,
+    "p": 0.727,
+    "found": false
+   }
+  },
+  "L2": {
+   "A_chap": {
+    "observed": 0.0014,
+    "null_mean": 0.0027,
+    "p": 0.89,
+    "found": false
+   },
+   "A_row": {
+    "observed": 0.0014,
+    "null_mean": 0.003,
+    "p": 0.904,
+    "found": false
+   },
+   "A_page": {
+    "observed": 0.0023,
+    "null_mean": 0.0017,
+    "p": 0.313,
+    "found": false
+   }
+  },
+  "L3": {
+   "A_chap": {
+    "observed": 0.1394,
+    "null_mean": 0.1346,
+    "p": 0.216,
+    "found": false
+   },
+   "A_row": {
+    "observed": 0.1396,
+    "null_mean": 0.1387,
+    "p": 0.445,
+    "found": false
+   },
+   "A_page": {
+    "observed": 0.1052,
+    "null_mean": 0.0972,
+    "p": 0.016,
+    "found": false
+   }
+  }
+ }
+}

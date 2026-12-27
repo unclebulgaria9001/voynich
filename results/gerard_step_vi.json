@@ -1,0 +1,518 @@
+{
+ "step": "vi",
+ "step_name": "labels replaced by catalogue numbers",
+ "seed": 20261227,
+ "shuffles": 2000,
+ "rules": {
+  "L1": {
+   "labels": 2781,
+   "recipe": {
+    "A_chap": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2781
+    },
+    "A_row": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2775
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2170
+    },
+    "B_unseen": {
+     "observed": 1.0,
+     "null_mean": 0.6268,
+     "null_95": 0.6399,
+     "p": 0.0004997501249375312,
+     "label_words": 1308,
+     "control_words": 5000
+    },
+    "B_atmost1": {
+     "observed": 1.0,
+     "null_mean": 0.6288,
+     "null_95": 0.6422,
+     "p": 0.0004997501249375312,
+     "label_words": 1308,
+     "control_words": 5000
+    }
+   },
+   "recipe_passes_holm_m7": {
+    "B_atmost1": true,
+    "B_unseen": true,
+    "A_chap": false,
+    "A_page": false,
+    "A_row": false
+   },
+   "labels never in any running text": [
+    2781,
+    2781,
+    1.0
+   ],
+   "rowlab_shape": {
+    "pages with plant labels": 53,
+    "plant label words": 500,
+    "row and page families: pages with 2+ rows": 53,
+    "row family: rows with 2+ labels": 105,
+    "row family: same-row pairs": 1394,
+    "page family: same-page different-row pairs": 1642,
+    "neighbour family: rows with 3+ labels": 68,
+    "neighbour family: neighbour pairs": 304,
+    "neighbour family: other same-row pairs": 1053
+   },
+   "rowlab": {
+    "R_first": {
+     "observed": 1.0,
+     "null_mean": 1.0,
+     "null_95": 1.0,
+     "p": 1.0
+    },
+    "R_last": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "R_spell": {
+     "observed": 0.7052,
+     "null_mean": 0.6671,
+     "null_95": 0.6753,
+     "p": 0.0004997501249375312
+    },
+    "P_first": {
+     "observed": 1.0,
+     "null_mean": 0.0486,
+     "null_95": 0.0645,
+     "p": 0.0004997501249375312
+    },
+    "P_last": {
+     "observed": 0.0,
+     "null_mean": 0.0095,
+     "null_95": 0.0173,
+     "p": 1.0
+    },
+    "P_spell": {
+     "observed": 0.6667,
+     "null_mean": 0.1709,
+     "null_95": 0.1841,
+     "p": 0.0004997501249375312
+    },
+    "N_first": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "N_last": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "N_spell": {
+     "observed": 0.0452,
+     "null_mean": -0.0002,
+     "null_95": 0.0118,
+     "p": 0.0004997501249375312
+    }
+   },
+   "rowlab_verdicts": {
+    "row": "lead",
+    "page": "lead",
+    "neighbour": "lead"
+   },
+   "rowlab_passes_holm": {
+    "N_spell": true,
+    "P_first": true,
+    "P_spell": true,
+    "R_spell": true,
+    "N_first": false,
+    "N_last": false,
+    "P_last": false,
+    "R_first": false,
+    "R_last": false
+   }
+  },
+  "L2": {
+   "labels": 2781,
+   "recipe": {
+    "A_chap": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2781
+    },
+    "A_row": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2775
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2170
+    },
+    "B_unseen": {
+     "observed": 1.0,
+     "null_mean": 0.6276,
+     "null_95": 0.6407,
+     "p": 0.0004997501249375312,
+     "label_words": 1308,
+     "control_words": 5000
+    },
+    "B_atmost1": {
+     "observed": 1.0,
+     "null_mean": 0.6296,
+     "null_95": 0.643,
+     "p": 0.0004997501249375312,
+     "label_words": 1308,
+     "control_words": 5000
+    }
+   },
+   "recipe_passes_holm_m7": {
+    "B_atmost1": true,
+    "B_unseen": true,
+    "A_chap": false,
+    "A_page": false,
+    "A_row": false
+   },
+   "labels never in any running text": [
+    2781,
+    2781,
+    1.0
+   ],
+   "rowlab_shape": {
+    "pages with plant labels": 53,
+    "plant label words": 500,
+    "row and page families: pages with 2+ rows": 53,
+    "row family: rows with 2+ labels": 105,
+    "row family: same-row pairs": 1394,
+    "page family: same-page different-row pairs": 1642,
+    "neighbour family: rows with 3+ labels": 68,
+    "neighbour family: neighbour pairs": 304,
+    "neighbour family: other same-row pairs": 1053
+   },
+   "rowlab": {
+    "R_first": {
+     "observed": 1.0,
+     "null_mean": 1.0,
+     "null_95": 1.0,
+     "p": 1.0
+    },
+    "R_last": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "R_spell": {
+     "observed": 0.7052,
+     "null_mean": 0.6671,
+     "null_95": 0.6753,
+     "p": 0.0004997501249375312
+    },
+    "P_first": {
+     "observed": 1.0,
+     "null_mean": 0.0486,
+     "null_95": 0.0645,
+     "p": 0.0004997501249375312
+    },
+    "P_last": {
+     "observed": 0.0,
+     "null_mean": 0.0095,
+     "null_95": 0.0173,
+     "p": 1.0
+    },
+    "P_spell": {
+     "observed": 0.6667,
+     "null_mean": 0.1709,
+     "null_95": 0.1841,
+     "p": 0.0004997501249375312
+    },
+    "N_first": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "N_last": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "N_spell": {
+     "observed": 0.0452,
+     "null_mean": -0.0002,
+     "null_95": 0.0118,
+     "p": 0.0004997501249375312
+    }
+   },
+   "rowlab_verdicts": {
+    "row": "lead",
+    "page": "lead",
+    "neighbour": "lead"
+   },
+   "rowlab_passes_holm": {
+    "N_spell": true,
+    "P_first": true,
+    "P_spell": true,
+    "R_spell": true,
+    "N_first": false,
+    "N_last": false,
+    "P_last": false,
+    "R_first": false,
+    "R_last": false
+   }
+  },
+  "L3": {
+   "labels": 2781,
+   "recipe": {
+    "A_chap": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2781
+    },
+    "A_row": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2775
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0,
+     "label_words": 2170
+    },
+    "B_unseen": {
+     "observed": 1.0,
+     "null_mean": 0.6197,
+     "null_95": 0.633,
+     "p": 0.0004997501249375312,
+     "label_words": 1308,
+     "control_words": 5000
+    },
+    "B_atmost1": {
+     "observed": 1.0,
+     "null_mean": 0.6225,
+     "null_95": 0.6361,
+     "p": 0.0004997501249375312,
+     "label_words": 1308,
+     "control_words": 5000
+    }
+   },
+   "recipe_passes_holm_m7": {
+    "B_atmost1": true,
+    "B_unseen": true,
+    "A_chap": false,
+    "A_page": false,
+    "A_row": false
+   },
+   "labels never in any running text": [
+    2781,
+    2781,
+    1.0
+   ],
+   "rowlab_shape": {
+    "pages with plant labels": 9,
+    "plant label words": 115,
+    "row and page families: pages with 2+ rows": 9,
+    "row family: rows with 2+ labels": 22,
+    "row family: same-row pairs": 591,
+    "page family: same-page different-row pairs": 408,
+    "neighbour family: rows with 3+ labels": 13,
+    "neighbour family: neighbour pairs": 79,
+    "neighbour family: other same-row pairs": 503
+   },
+   "rowlab": {
+    "R_first": {
+     "observed": 1.0,
+     "null_mean": 1.0,
+     "null_95": 1.0,
+     "p": 1.0
+    },
+    "R_last": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "R_spell": {
+     "observed": 0.6987,
+     "null_mean": 0.6692,
+     "null_95": 0.688,
+     "p": 0.0029985007496251873
+    },
+    "P_first": {
+     "observed": 1.0,
+     "null_mean": 0.1666,
+     "null_95": 0.226,
+     "p": 0.0004997501249375312
+    },
+    "P_last": {
+     "observed": 0.0,
+     "null_mean": 0.013,
+     "null_95": 0.0326,
+     "p": 1.0
+    },
+    "P_spell": {
+     "observed": 0.6564,
+     "null_mean": 0.2215,
+     "null_95": 0.2583,
+     "p": 0.0004997501249375312
+    },
+    "N_first": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "N_last": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "null_95": 0.0,
+     "p": 1.0
+    },
+    "N_spell": {
+     "observed": 0.0588,
+     "null_mean": 0.0007,
+     "null_95": 0.0357,
+     "p": 0.0004997501249375312
+    }
+   },
+   "rowlab_verdicts": {
+    "row": "lead",
+    "page": "lead",
+    "neighbour": "lead"
+   },
+   "rowlab_passes_holm": {
+    "N_spell": true,
+    "P_first": true,
+    "P_spell": true,
+    "R_spell": true,
+    "N_first": false,
+    "N_last": false,
+    "P_last": false,
+    "R_first": false,
+    "R_last": false
+   }
+  }
+ },
+ "d": {
+  "Q1_words": {
+   "statistic": 423.7418,
+   "null_mean": -0.276,
+   "p": 9.999000099990002e-05
+  },
+  "position guard": {
+   "statistic": 85.3322,
+   "null_mean": 0.2019,
+   "p": 0.008899110088991101
+  },
+  "rows (chapters)": 843,
+  "blocks": 281,
+  "found": true
+ },
+ "e": {
+  "statistic (mean best gap)": 0.9258,
+  "null_mean": 0.7894,
+  "null_95": 0.8074,
+  "p": 0.005,
+  "kinds": 62,
+  "kinds with a word in all their chapters and under 10% of others": 47,
+  "best word is the head word itself (plain step only meaningful)": 29,
+  "found": true,
+  "per_kind_sample": {
+   "absinthium": {
+    "chapters": 4,
+    "best_gap": 0.999
+   },
+   "aconitum": {
+    "chapters": 3,
+    "best_gap": 0.995
+   },
+   "allium": {
+    "chapters": 3,
+    "best_gap": 0.987
+   },
+   "amomum": {
+    "chapters": 3,
+    "best_gap": 0.95
+   },
+   "anemone": {
+    "chapters": 3,
+    "best_gap": 1.0
+   },
+   "arbor": {
+    "chapters": 4,
+    "best_gap": 0.738
+   },
+   "arundo": {
+    "chapters": 3,
+    "best_gap": 0.998
+   },
+   "asphodelus": {
+    "chapters": 3,
+    "best_gap": 0.998
+   },
+   "atriplex": {
+    "chapters": 4,
+    "best_gap": 0.742
+   },
+   "author": {
+    "chapters": 3,
+    "best_gap": 0.961
+   },
+   "bulbus": {
+    "chapters": 3,
+    "best_gap": 0.968
+   },
+   "calamus": {
+    "chapters": 3,
+    "best_gap": 0.973
+   },
+   "carduus": {
+    "chapters": 7,
+    "best_gap": 0.97
+   },
+   "caryophyllus": {
+    "chapters": 3,
+    "best_gap": 0.998
+   },
+   "chrysanthemum": {
+    "chapters": 3,
+    "best_gap": 0.96
+   }
+  }
+ },
+ "f": {
+  "statistic (rank correlation)": 0.0334,
+  "null_mean": 0.0043,
+  "null_95": 0.0167,
+  "p": 0.005,
+  "pairs": 352380,
+  "pairs sharing a head word": 1397,
+  "word overlap, pairs sharing a head word": 0.1766,
+  "word overlap, pairs sharing none": 0.1626,
+  "found": true
+ },
+ "seconds": 25
+}

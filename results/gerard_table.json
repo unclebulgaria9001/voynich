@@ -1,0 +1,1602 @@
+{
+ "steps": [
+  "i",
+  "ii",
+  "iii",
+  "iv",
+  "v4",
+  "v3",
+  "vi",
+  "vii"
+ ],
+ "unitnull": {
+  "i": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.8278,
+     "null_mean": 0.028,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.8285,
+     "null_mean": 0.4327,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.4995,
+     "null_mean": 0.0185,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.5085,
+     "null_mean": 0.0027,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.5092,
+     "null_mean": 0.2067,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.282,
+     "null_mean": 0.0016,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.6415,
+     "null_mean": 0.1349,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.6421,
+     "null_mean": 0.389,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.4214,
+     "null_mean": 0.0898,
+     "p": 0.001,
+     "found": true
+    }
+   }
+  },
+  "ii": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.8278,
+     "null_mean": 0.0281,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.8285,
+     "null_mean": 0.4334,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.4995,
+     "null_mean": 0.0186,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.5085,
+     "null_mean": 0.0028,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.5092,
+     "null_mean": 0.2069,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.282,
+     "null_mean": 0.0015,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.6415,
+     "null_mean": 0.135,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.6421,
+     "null_mean": 0.3892,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.4214,
+     "null_mean": 0.0897,
+     "p": 0.001,
+     "found": true
+    }
+   }
+  },
+  "iii": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.3714,
+     "null_mean": 0.017,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.3719,
+     "null_mean": 0.183,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.1553,
+     "null_mean": 0.0109,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.1654,
+     "null_mean": 0.0058,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.1658,
+     "null_mean": 0.0692,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0747,
+     "null_mean": 0.0038,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.327,
+     "null_mean": 0.0759,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.3272,
+     "null_mean": 0.1948,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.154,
+     "null_mean": 0.0471,
+     "p": 0.001,
+     "found": true
+    }
+   }
+  },
+  "iv": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.0065,
+     "null_mean": 0.0002,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0065,
+     "null_mean": 0.0031,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0014,
+     "null_mean": 0.0001,
+     "p": 0.004,
+     "found": true
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.0025,
+     "null_mean": 0.0,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0025,
+     "null_mean": 0.001,
+     "p": 0.004,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.0154,
+     "null_mean": 0.0028,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0154,
+     "null_mean": 0.0086,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0059,
+     "null_mean": 0.0014,
+     "p": 0.001,
+     "found": true
+    }
+   }
+  },
+  "v4": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.0694,
+     "null_mean": 0.0046,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0695,
+     "null_mean": 0.0387,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0452,
+     "null_mean": 0.0034,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.0514,
+     "null_mean": 0.0066,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0515,
+     "null_mean": 0.0258,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0341,
+     "null_mean": 0.0052,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.145,
+     "null_mean": 0.05,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.1451,
+     "null_mean": 0.0991,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0964,
+     "null_mean": 0.0342,
+     "p": 0.001,
+     "found": true
+    }
+   }
+  },
+  "v3": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.0316,
+     "null_mean": 0.0193,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0317,
+     "null_mean": 0.0244,
+     "p": 0.002,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0221,
+     "null_mean": 0.0156,
+     "p": 0.001,
+     "found": true
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.0169,
+     "null_mean": 0.0083,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0169,
+     "null_mean": 0.0118,
+     "p": 0.002,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0088,
+     "null_mean": 0.0061,
+     "p": 0.05,
+     "found": false
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.0635,
+     "null_mean": 0.0362,
+     "p": 0.001,
+     "found": true
+    },
+    "A_row": {
+     "observed": 0.0636,
+     "null_mean": 0.0484,
+     "p": 0.001,
+     "found": true
+    },
+    "A_page": {
+     "observed": 0.0412,
+     "null_mean": 0.0263,
+     "p": 0.001,
+     "found": true
+    }
+   }
+  },
+  "vi": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    },
+    "A_row": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    },
+    "A_row": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    },
+    "A_row": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    },
+    "A_page": {
+     "observed": 0.0,
+     "null_mean": 0.0,
+     "p": 1.0,
+     "found": false
+    }
+   }
+  },
+  "vii": {
+   "L1": {
+    "A_chap": {
+     "observed": 0.0302,
+     "null_mean": 0.0278,
+     "p": 0.292,
+     "found": false
+    },
+    "A_row": {
+     "observed": 0.0303,
+     "null_mean": 0.0321,
+     "p": 0.753,
+     "found": false
+    },
+    "A_page": {
+     "observed": 0.018,
+     "null_mean": 0.0197,
+     "p": 0.727,
+     "found": false
+    }
+   },
+   "L2": {
+    "A_chap": {
+     "observed": 0.0014,
+     "null_mean": 0.0027,
+     "p": 0.89,
+     "found": false
+    },
+    "A_row": {
+     "observed": 0.0014,
+     "null_mean": 0.003,
+     "p": 0.904,
+     "found": false
+    },
+    "A_page": {
+     "observed": 0.0023,
+     "null_mean": 0.0017,
+     "p": 0.313,
+     "found": false
+    }
+   },
+   "L3": {
+    "A_chap": {
+     "observed": 0.1394,
+     "null_mean": 0.1346,
+     "p": 0.216,
+     "found": false
+    },
+    "A_row": {
+     "observed": 0.1396,
+     "null_mean": 0.1387,
+     "p": 0.445,
+     "found": false
+    },
+    "A_page": {
+     "observed": 0.1052,
+     "null_mean": 0.0972,
+     "p": 0.016,
+     "found": false
+    }
+   }
+  }
+ },
+ "step_names": {
+  "i": "plain, spelling as printed",
+  "ii": "one-to-one word code",
+  "iii": "endings varied at random",
+  "iv": "homophones (3 signs a letter, chosen at random)",
+  "v4": "labels cut to 4 letters, text full",
+  "v3": "labels cut to 3 letters, text full",
+  "vi": "labels replaced by catalogue numbers",
+  "vii": "text shuffled among chapters (true nothing)"
+ },
+ "table": {
+  "L1": {
+   "a. labels in own chapter's text (A_chap)": {
+    "i": {
+     "found": true,
+     "numbers": "0.828 vs 0.036, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.828 vs 0.036, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.371 vs 0.022, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.006 vs 0.000, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.069 vs 0.006, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.032 vs 0.020, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.030 vs 0.028, p 0.1579"
+    }
+   },
+   "a. same, row form: chapters inside a block (A_row)": {
+    "i": {
+     "found": true,
+     "numbers": "0.829 vs 0.507, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.829 vs 0.506, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.372 vs 0.235, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.006 vs 0.004, p 0.0085"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.070 vs 0.042, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.032 vs 0.025, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.030 vs 0.029, p 0.2499"
+    }
+   },
+   "a. same, page form: printed pages (A_page)": {
+    "i": {
+     "found": true,
+     "numbers": "0.499 vs 0.018, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.499 vs 0.018, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.155 vs 0.010, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.001 vs 0.000, p 0.0050"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.045 vs 0.003, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.022 vs 0.015, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.018 vs 0.020, p 0.8201"
+    }
+   },
+   "b. labels rarer than running text (B)": {
+    "i": {
+     "found": true,
+     "numbers": "0.310 vs 0.188, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.310 vs 0.182, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.557 vs 0.341, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.973 vs 0.834, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.834 vs 0.495, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.755 vs 0.431, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "1.000 vs 0.627, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.209 vs 0.139, p 0.0005"
+    }
+   },
+   "c. labels in one chapter alike (ROWLAB row)": {
+    "i": {
+     "found": true,
+     "numbers": "0.720 vs 0.364, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.626 vs 0.318, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.720 vs 0.364, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.253 vs 0.157, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.707 vs 0.339, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.712 vs 0.352, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.705 vs 0.667, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.720 vs 0.364, p 0.0005"
+    }
+   },
+   "c. labels on one block alike (ROWLAB page)": {
+    "i": {
+     "found": true,
+     "numbers": "0.203 vs 0.027, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.162 vs 0.017, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.203 vs 0.022, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.025 vs 0.003, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.203 vs 0.022, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.203 vs 0.021, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "1.000 vs 0.049, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.203 vs 0.027, p 0.0005"
+    }
+   },
+   "c. next-door labels alike (ROWLAB neighbour)": {
+    "i": {
+     "found": false,
+     "numbers": "0.052 vs -0.000, p 0.0705"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.086 vs 0.000, p 0.0055"
+    },
+    "iii": {
+     "found": false,
+     "numbers": "0.045 vs 0.000, p 0.0515"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "-0.015 vs -0.001, p 0.6997"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.071 vs -0.000, p 0.0165"
+    },
+    "v3": {
+     "found": false,
+     "numbers": "0.072 vs -0.000, p 0.0180"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.052 vs -0.000, p 0.0705"
+    }
+   },
+   "d. more woodcuts, more text (PICREC)": {
+    "i": {
+     "found": true,
+     "numbers": "423.742 vs -0.131, p 0.0001"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "423.742 vs -0.241, p 0.0001"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "423.742 vs 0.223, p 0.0001"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "423.742 vs -0.013, p 0.0001"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "423.742 vs 0.220, p 0.0001"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "423.742 vs -0.026, p 0.0001"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "423.742 vs -0.276, p 0.0001"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "43.814 vs 0.495, p 0.1016"
+    }
+   },
+   "e. a drawn thing has a word": {
+    "i": {
+     "found": true,
+     "numbers": "0.926 vs 0.789, p 0.0050"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.926 vs 0.789, p 0.0050"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.878 vs 0.776, p 0.0050"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "0.719 vs 0.682, p 0.0150"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.926 vs 0.789, p 0.0050"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.926 vs 0.789, p 0.0050"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.926 vs 0.789, p 0.0050"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.725 vs 0.710, p 0.1100"
+    }
+   },
+   "f. alike pictures share words": {
+    "i": {
+     "found": true,
+     "numbers": "0.033 vs 0.004, p 0.0050"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.033 vs 0.004, p 0.0050"
+    },
+    "iii": {
+     "found": false,
+     "numbers": "0.018 vs 0.003, p 0.0250"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "-0.008 vs 0.001, p 0.8450"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.033 vs 0.004, p 0.0050"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.033 vs 0.004, p 0.0050"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.033 vs 0.004, p 0.0050"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.001 vs -0.000, p 0.4150"
+    }
+   }
+  },
+  "L2": {
+   "a. labels in own chapter's text (A_chap)": {
+    "i": {
+     "found": true,
+     "numbers": "0.508 vs 0.004, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.508 vs 0.004, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.165 vs 0.007, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.003 vs 0.000, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.051 vs 0.008, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.017 vs 0.009, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.001 vs 0.003, p 0.9555"
+    }
+   },
+   "a. same, row form: chapters inside a block (A_row)": {
+    "i": {
+     "found": true,
+     "numbers": "0.509 vs 0.245, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.509 vs 0.245, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.166 vs 0.083, p 0.0005"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "0.003 vs 0.002, p 0.0870"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.051 vs 0.029, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.017 vs 0.013, p 0.0015"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.001 vs 0.002, p 0.9500"
+    }
+   },
+   "a. same, page form: printed pages (A_page)": {
+    "i": {
+     "found": true,
+     "numbers": "0.282 vs 0.002, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.282 vs 0.001, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.075 vs 0.003, p 0.0005"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.034 vs 0.005, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.009 vs 0.006, p 0.0105"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.002 vs 0.002, p 0.3063"
+    }
+   },
+   "b. labels rarer than running text (B)": {
+    "i": {
+     "found": true,
+     "numbers": "0.619 vs 0.334, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.619 vs 0.334, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.758 vs 0.462, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.998 vs 0.880, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.867 vs 0.538, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.721 vs 0.419, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "1.000 vs 0.628, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.477 vs 0.263, p 0.0005"
+    }
+   },
+   "c. labels in one chapter alike (ROWLAB row)": {
+    "i": {
+     "found": true,
+     "numbers": "0.293 vs 0.100, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.245 vs 0.073, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.293 vs 0.100, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.128 vs 0.079, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.292 vs 0.089, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.292 vs 0.096, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.705 vs 0.667, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.293 vs 0.100, p 0.0005"
+    }
+   },
+   "c. labels on one block alike (ROWLAB page)": {
+    "i": {
+     "found": true,
+     "numbers": "0.030 vs 0.011, p 0.0025"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.013 vs 0.003, p 0.0055"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.030 vs 0.011, p 0.0010"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "0.002 vs 0.001, p 0.2329"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.030 vs 0.011, p 0.0020"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.030 vs 0.011, p 0.0010"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "1.000 vs 0.049, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.030 vs 0.011, p 0.0025"
+    }
+   },
+   "c. next-door labels alike (ROWLAB neighbour)": {
+    "i": {
+     "found": true,
+     "numbers": "0.103 vs -0.000, p 0.0050"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.083 vs 0.000, p 0.0110"
+    },
+    "iii": {
+     "found": false,
+     "numbers": "0.023 vs -0.001, p 0.2164"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "0.029 vs 0.000, p 0.0290"
+    },
+    "v4": {
+     "found": false,
+     "numbers": "0.065 vs 0.000, p 0.0525"
+    },
+    "v3": {
+     "found": false,
+     "numbers": "0.070 vs -0.000, p 0.0425"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.103 vs -0.000, p 0.0050"
+    }
+   }
+  },
+  "L3": {
+   "a. labels in own chapter's text (A_chap)": {
+    "i": {
+     "found": true,
+     "numbers": "0.641 vs 0.169, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.641 vs 0.169, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.327 vs 0.099, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.015 vs 0.004, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.145 vs 0.059, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.064 vs 0.041, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.139 vs 0.136, p 0.0330"
+    }
+   },
+   "a. same, row form: chapters inside a block (A_row)": {
+    "i": {
+     "found": true,
+     "numbers": "0.642 vs 0.454, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.642 vs 0.454, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.327 vs 0.240, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.015 vs 0.011, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.145 vs 0.113, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.064 vs 0.055, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.140 vs 0.140, p 0.5732"
+    }
+   },
+   "a. same, page form: printed pages (A_page)": {
+    "i": {
+     "found": true,
+     "numbers": "0.421 vs 0.084, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.421 vs 0.084, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.154 vs 0.044, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.006 vs 0.001, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.096 vs 0.031, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.041 vs 0.025, p 0.0005"
+    },
+    "vi": {
+     "found": false,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.105 vs 0.098, p 0.0005"
+    }
+   },
+   "b. labels rarer than running text (B)": {
+    "i": {
+     "found": true,
+     "numbers": "0.165 vs 0.140, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.165 vs 0.140, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.284 vs 0.245, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.803 vs 0.750, p 0.0005"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.685 vs 0.621, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.696 vs 0.620, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "1.000 vs 0.620, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.141 vs 0.122, p 0.0005"
+    }
+   },
+   "c. labels in one chapter alike (ROWLAB row)": {
+    "i": {
+     "found": true,
+     "numbers": "0.096 vs 0.045, p 0.0005"
+    },
+    "ii": {
+     "found": false,
+     "numbers": "0.114 vs 0.096, p 0.0135"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.096 vs 0.045, p 0.0005"
+    },
+    "iv": {
+     "found": true,
+     "numbers": "0.071 vs 0.059, p 0.0025"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.096 vs 0.045, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.096 vs 0.045, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.699 vs 0.669, p 0.0030"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.096 vs 0.045, p 0.0005"
+    }
+   },
+   "c. labels on one block alike (ROWLAB page)": {
+    "i": {
+     "found": true,
+     "numbers": "0.026 vs 0.014, p 0.0005"
+    },
+    "ii": {
+     "found": true,
+     "numbers": "0.019 vs 0.006, p 0.0005"
+    },
+    "iii": {
+     "found": true,
+     "numbers": "0.026 vs 0.014, p 0.0005"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "0.002 vs 0.001, p 0.3143"
+    },
+    "v4": {
+     "found": true,
+     "numbers": "0.026 vs 0.014, p 0.0005"
+    },
+    "v3": {
+     "found": true,
+     "numbers": "0.026 vs 0.014, p 0.0005"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "1.000 vs 0.167, p 0.0005"
+    },
+    "vii": {
+     "found": true,
+     "numbers": "0.026 vs 0.014, p 0.0005"
+    }
+   },
+   "c. next-door labels alike (ROWLAB neighbour)": {
+    "i": {
+     "found": false,
+     "numbers": "0.008 vs -0.000, p 0.3608"
+    },
+    "ii": {
+     "found": false,
+     "numbers": "-0.050 vs -0.000, p 1.0000"
+    },
+    "iii": {
+     "found": false,
+     "numbers": "0.010 vs 0.001, p 0.3253"
+    },
+    "iv": {
+     "found": false,
+     "numbers": "-0.009 vs -0.000, p 0.9665"
+    },
+    "v4": {
+     "found": false,
+     "numbers": "-0.035 vs -0.001, p 0.9600"
+    },
+    "v3": {
+     "found": false,
+     "numbers": "-0.057 vs -0.001, p 0.9900"
+    },
+    "vi": {
+     "found": true,
+     "numbers": "0.000 vs 0.000, p 1.0000"
+    },
+    "vii": {
+     "found": false,
+     "numbers": "0.008 vs -0.000, p 0.3608"
+    }
+   }
+  }
+ },
+ "size": {
+  "i": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 1.0,
+     "B": 1.0,
+     "PICREC": 0.6,
+     "ROWLAB page": 0.49,
+     "ROWLAB row": 0.99
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9237,
+    "B: range over draws": [
+     0.601,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.8176,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 1.0,
+     "B": 1.0,
+     "ROWLAB page": 0.28,
+     "ROWLAB row": 0.85
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9843,
+    "B: range over draws": [
+     0.937,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.5117
+   }
+  },
+  "ii": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 1.0,
+     "B": 1.0,
+     "PICREC": 0.6,
+     "ROWLAB page": 0.37,
+     "ROWLAB row": 0.97
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9237,
+    "B: range over draws": [
+     0.601,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.8176,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 1.0,
+     "B": 1.0,
+     "ROWLAB page": 0.07,
+     "ROWLAB row": 0.82
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9843,
+    "B: range over draws": [
+     0.937,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.5117
+   }
+  },
+  "iii": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 0.76,
+     "B": 1.0,
+     "PICREC": 0.6,
+     "ROWLAB page": 0.54,
+     "ROWLAB row": 0.99
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9438,
+    "B: range over draws": [
+     0.776,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.3427,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 0.76,
+     "B": 1.0,
+     "ROWLAB page": 0.18,
+     "ROWLAB row": 0.8
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9784,
+    "B: range over draws": [
+     0.916,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.1627
+   }
+  },
+  "iv": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 0.0,
+     "B": 0.48,
+     "PICREC": 0.6,
+     "ROWLAB page": 0.23,
+     "ROWLAB row": 0.81
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9989,
+    "B: range over draws": [
+     0.986,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0071,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 0.0,
+     "B": 0.21,
+     "ROWLAB page": 0.07,
+     "ROWLAB row": 0.51
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 1.0,
+    "B: range over draws": [
+     1.0,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0025
+   }
+  },
+  "v4": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 0.28,
+     "B": 1.0,
+     "PICREC": 0.6,
+     "ROWLAB page": 0.56,
+     "ROWLAB row": 1.0
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9812,
+    "B: range over draws": [
+     0.909,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0601,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 0.14,
+     "B": 1.0,
+     "ROWLAB page": 0.13,
+     "ROWLAB row": 0.82
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9846,
+    "B: range over draws": [
+     0.951,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0469
+   }
+  },
+  "v3": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 0.07,
+     "B": 1.0,
+     "PICREC": 0.6,
+     "ROWLAB page": 0.53,
+     "ROWLAB row": 1.0
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9654,
+    "B: range over draws": [
+     0.874,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0344,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 0.0,
+     "B": 1.0,
+     "ROWLAB page": 0.13,
+     "ROWLAB row": 0.8
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9647,
+    "B: range over draws": [
+     0.923,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0163
+   }
+  },
+  "vi": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 0.0,
+     "B": 1.0,
+     "PICREC": 0.6,
+     "ROWLAB page": 1.0,
+     "ROWLAB row": 0.75
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 1.0,
+    "B: range over draws": [
+     1.0,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0,
+    "PICREC: median p": 0.0233
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 0.0,
+     "B": 1.0,
+     "ROWLAB page": 1.0,
+     "ROWLAB row": 0.75
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 1.0,
+    "B: range over draws": [
+     1.0,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0
+   }
+  },
+  "vii": {
+   "L1": {
+    "share of draws found": {
+     "A_row": 0.02,
+     "B": 1.0,
+     "PICREC": 0.06,
+     "ROWLAB page": 0.49,
+     "ROWLAB row": 0.99
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9001,
+    "B: range over draws": [
+     0.636,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0295,
+    "PICREC: median p": 0.5025
+   },
+   "L2": {
+    "share of draws found": {
+     "A_row": 0.0,
+     "B": 1.0,
+     "ROWLAB page": 0.27,
+     "ROWLAB row": 0.86
+    },
+    "B: share of labels never in the 6,720-word running text (mean over draws)": 0.9772,
+    "B: range over draws": [
+     0.923,
+     1.0
+    ],
+    "A_row: mean share of labels found in own chapter": 0.0019
+   }
+  }
+ }
+}

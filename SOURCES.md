@@ -333,3 +333,12 @@ Seven photographs of the open recipe pages (folios 88 recto; 88 verso and 89 rec
 - Source: Beinecke MS 408, Beinecke Rare Book and Manuscript Library, Yale University, https://collections.library.yale.edu/catalog/2002046
 - The library's notice on these images says their use may be subject to copyright law or other terms, and that the person using an image is responsible. The manuscript itself dates from the 1400s. If the library asks, these copies will be taken down and the links kept.
 - No photograph of a held-back leaf is included.
+
+## A readable herbal for proving the picture-and-text tests (27 December 2026 UTC)
+
+| File | What it is | From | Terms |
+|---|---|---|---|
+| `data/herbal/gerard1633_parsed.json` | A compact copy, made by `src/gerard_parse.py`, of John Gerard's The Herball or Generall Historie of Plantes, 1633 edition (enlarged by Thomas Johnson): chapters, woodcut captions and running text | Typed text from the Text Creation Partnership (Early English Books Online TCP, Phase I), text A01622: https://github.com/textcreationpartnership/A01622 | Creative Commons 0 1.0 Universal (CC0, "no rights reserved"). The TCP asks for credit, given here with thanks. |
+
+The downloaded XML file itself is not included in this public copy; it can be fetched from the link above. It was read
+as data only, with entity declarations refused. Used in [GERARD-PROOF.md](GERARD-PROOF.md).

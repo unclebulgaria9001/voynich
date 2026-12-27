@@ -1,0 +1,27 @@
+{
+ "A_chap via recipe_core": {
+  "observed": 0.8278,
+  "null_mean": 0.0362,
+  "null_95": 0.041,
+  "p": 0.001996007984031936,
+  "label_words": 2781
+ },
+ "A_chap via word-type table": {
+  "observed": 0.8278,
+  "null_mean": 0.0362,
+  "null_95": 0.041,
+  "p": 0.001996007984031936,
+  "label_words": 2781
+ },
+ "A same": true,
+ "Q1 picrec_core": {
+  "statistic": 4.7928,
+  "exact p": 0.14814814814814814
+ },
+ "Q1 gerard_core": {
+  "statistic": 4.7928,
+  "null_mean": -0.0134,
+  "p": 0.14664266786660668
+ },
+ "Q1 same statistic": true
+}
