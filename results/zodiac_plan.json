@@ -1,0 +1,2076 @@
+{
+ "frozen": "26 December 2026, before any crib search on a real page",
+ "open zodiac pages": {
+  "f70v2": {
+   "sign": "pisces",
+   "label lines": 30,
+   "label words": 35,
+   "ring words": 96
+  },
+  "f70v1": {
+   "sign": "aries",
+   "label lines": 15,
+   "label words": 25,
+   "ring words": 61
+  },
+  "f71r": {
+   "sign": "aries",
+   "label lines": 15,
+   "label words": 17,
+   "ring words": 73
+  },
+  "f71v": {
+   "sign": "taurus",
+   "label lines": 15,
+   "label words": 22,
+   "ring words": 78
+  },
+  "f73r": {
+   "sign": "scorpio",
+   "label lines": 30,
+   "label words": 30,
+   "ring words": 66
+  },
+  "f73v": {
+   "sign": "sagittarius",
+   "label lines": 30,
+   "label words": 31,
+   "ring words": 68
+  }
+ },
+ "held-back zodiac pages (never loaded)": [
+  "f72r1",
+  "f72r2",
+  "f72r3",
+  "f72v3",
+  "f72v2",
+  "f72v1"
+ ],
+ "signs on open pages": [
+  "pisces",
+  "aries",
+  "taurus",
+  "scorpio",
+  "sagittarius"
+ ],
+ "totals": {
+  "label words": 160,
+  "label lines": 135,
+  "ring words": 442
+ },
+ "languages": [
+  "latin",
+  "italian",
+  "german",
+  "occitan_catalan",
+  "french",
+  "spanish",
+  "hebrew",
+  "arabic"
+ ],
+ "families": {
+  "a": "one sign for one letter, the same on every page",
+  "b": "the same, vowels (a e i o u y) not written",
+  "c": "the same as a, one class of letters may share a sign"
+ },
+ "merge classes for family c": [
+  "iy",
+  "ei",
+  "ou",
+  "ckq",
+  "sz",
+  "bp",
+  "dt",
+  "mn"
+ ],
+ "units": {
+  "labels": "label words, plus each label line of 2 or more words joined",
+  "all": "labels as above plus every ring (circle) word"
+ },
+ "name rules": {
+  "shortest name, families a and c": 4,
+  "shortest consonant skeleton, family b": 3,
+  "normalising": "lower case, accents off, letters only, j -> i, v -> u (family b: j and v are consonants, then written i and u)"
+ },
+ "score": "1000 + letters fixed for each sign matched (5 possible; the two Aries pages count as one sign), +100 if the second Aries page matches too; one table for all pages; each name used once (except that the two Aries pages may share one)",
+ "main null": "4000 shuffles moving words between the six pages, only between places holding a word of the same length class (2 or less, 3, 4, 5, 6, 7, 8 or more), labels with labels, ring with ring; p = (1 + shuffles scoring at least the real score) / (1 + shuffles)",
+ "check null": "1000 shuffles giving each open sign a wrong sign (never itself or the sign sharing its ruling planet), distinct signs, from all 12",
+ "planet twins": {
+  "aries": "scorpio",
+  "scorpio": "aries",
+  "taurus": "libra",
+  "libra": "taurus",
+  "gemini": "virgo",
+  "virgo": "gemini",
+  "sagittarius": "pisces",
+  "pisces": "sagittarius",
+  "capricorn": "aquarius",
+  "aquarius": "capricorn"
+ },
+ "counted runs": 48,
+ "test count on the real book": 48,
+ "pass marks": {
+  "Holm family error rate on the main null's p": 0.05,
+  "first Holm step": 0.001042,
+  "check null p at most": 0.05,
+  "signs matched at least": 3,
+  "planted power with names on all pages at least": 0.6,
+  "planted false alarms per run at most": 0.00208
+ },
+ "verdicts": {
+  "lead": "a run passes Holm, its check null p <= 0.05, its table fits >= 3 signs, and the planted proof for its family and unit has power >= 0.6 with acceptable false alarms",
+  "cannot tell": "no lead, and either some run passes Holm but fails another rule, or no run comes from a family and unit the planted proof says can see a name",
+  "nothing": "otherwise"
+ },
+ "seed": 20261227,
+ "names per sign (counts) on the open pages' signs": {
+  "latin": {
+   "pisces": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "aries": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "taurus": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "scorpio": {
+    "a": 4,
+    "b": 4,
+    "c (most over the 8 merge classes)": 4
+   },
+   "sagittarius": {
+    "a": 4,
+    "b": 4,
+    "c (most over the 8 merge classes)": 4
+   }
+  },
+  "italian": {
+   "pisces": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "aries": {
+    "a": 4,
+    "b": 3,
+    "c (most over the 8 merge classes)": 4
+   },
+   "taurus": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "scorpio": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "sagittarius": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   }
+  },
+  "german": {
+   "pisces": {
+    "a": 5,
+    "b": 5,
+    "c (most over the 8 merge classes)": 5
+   },
+   "aries": {
+    "a": 4,
+    "b": 4,
+    "c (most over the 8 merge classes)": 4
+   },
+   "taurus": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "scorpio": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "sagittarius": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   }
+  },
+  "occitan_catalan": {
+   "pisces": {
+    "a": 5,
+    "b": 5,
+    "c (most over the 8 merge classes)": 5
+   },
+   "aries": {
+    "a": 4,
+    "b": 3,
+    "c (most over the 8 merge classes)": 4
+   },
+   "taurus": {
+    "a": 4,
+    "b": 1,
+    "c (most over the 8 merge classes)": 4
+   },
+   "scorpio": {
+    "a": 4,
+    "b": 3,
+    "c (most over the 8 merge classes)": 4
+   },
+   "sagittarius": {
+    "a": 4,
+    "b": 4,
+    "c (most over the 8 merge classes)": 4
+   }
+  },
+  "french": {
+   "pisces": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "aries": {
+    "a": 4,
+    "b": 4,
+    "c (most over the 8 merge classes)": 4
+   },
+   "taurus": {
+    "a": 2,
+    "b": 1,
+    "c (most over the 8 merge classes)": 2
+   },
+   "scorpio": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "sagittarius": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   }
+  },
+  "spanish": {
+   "pisces": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "aries": {
+    "a": 4,
+    "b": 3,
+    "c (most over the 8 merge classes)": 4
+   },
+   "taurus": {
+    "a": 4,
+    "b": 1,
+    "c (most over the 8 merge classes)": 4
+   },
+   "scorpio": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "sagittarius": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   }
+  },
+  "hebrew": {
+   "pisces": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "aries": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "taurus": {
+    "a": 3,
+    "b": 2,
+    "c (most over the 8 merge classes)": 3
+   },
+   "scorpio": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   },
+   "sagittarius": {
+    "a": 3,
+    "b": 3,
+    "c (most over the 8 merge classes)": 3
+   }
+  },
+  "arabic": {
+   "pisces": {
+    "a": 4,
+    "b": 4,
+    "c (most over the 8 merge classes)": 4
+   },
+   "aries": {
+    "a": 5,
+    "b": 5,
+    "c (most over the 8 merge classes)": 5
+   },
+   "taurus": {
+    "a": 5,
+    "b": 4,
+    "c (most over the 8 merge classes)": 5
+   },
+   "scorpio": {
+    "a": 5,
+    "b": 5,
+    "c (most over the 8 merge classes)": 5
+   },
+   "sagittarius": {
+    "a": 5,
+    "b": 5,
+    "c (most over the 8 merge classes)": 5
+   }
+  }
+ },
+ "crib lists after normalising": {
+  "latin": {
+   "aries": {
+    "all": [
+     "aries",
+     "aprilis",
+     "mars"
+    ],
+    "a": [
+     "aries",
+     "aprilis",
+     "mars"
+    ],
+    "b": [
+     "prls",
+     "mrs"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "taurus",
+     "maius",
+     "uenus"
+    ],
+    "a": [
+     "taurus",
+     "maius",
+     "uenus"
+    ],
+    "b": [
+     "trs",
+     "uns"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "gemini",
+     "iunius",
+     "mercurius"
+    ],
+    "a": [
+     "gemini",
+     "iunius",
+     "mercurius"
+    ],
+    "b": [
+     "gmn",
+     "mrcrs"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "cancer",
+     "iulius",
+     "luna"
+    ],
+    "a": [
+     "cancer",
+     "iulius",
+     "luna"
+    ],
+    "b": [
+     "cncr"
+    ]
+   },
+   "leo": {
+    "all": [
+     "leo",
+     "augustus",
+     "sol"
+    ],
+    "a": [
+     "augustus"
+    ],
+    "b": [
+     "gsts"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "uirgo",
+     "september",
+     "mercurius"
+    ],
+    "a": [
+     "uirgo",
+     "september",
+     "mercurius"
+    ],
+    "b": [
+     "urg",
+     "sptmbr",
+     "mrcrs"
+    ]
+   },
+   "libra": {
+    "all": [
+     "libra",
+     "october",
+     "uenus"
+    ],
+    "a": [
+     "libra",
+     "october",
+     "uenus"
+    ],
+    "b": [
+     "lbr",
+     "ctbr",
+     "uns"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "scorpio",
+     "scorpius",
+     "nouember",
+     "mars"
+    ],
+    "a": [
+     "scorpio",
+     "scorpius",
+     "nouember",
+     "mars"
+    ],
+    "b": [
+     "scrp",
+     "scrps",
+     "nmbr",
+     "mrs"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "sagittarius",
+     "arcitenens",
+     "december",
+     "iupiter"
+    ],
+    "a": [
+     "sagittarius",
+     "arcitenens",
+     "december",
+     "iupiter"
+    ],
+    "b": [
+     "sgttrs",
+     "rctnns",
+     "dcmbr",
+     "ptr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "capricornus",
+     "ianuarius",
+     "saturnus"
+    ],
+    "a": [
+     "capricornus",
+     "ianuarius",
+     "saturnus"
+    ],
+    "b": [
+     "cprcrns",
+     "nrs",
+     "strns"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "aquarius",
+     "februarius",
+     "saturnus"
+    ],
+    "a": [
+     "aquarius",
+     "februarius",
+     "saturnus"
+    ],
+    "b": [
+     "qrs",
+     "fbrrs",
+     "strns"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "pisces",
+     "martius",
+     "iupiter"
+    ],
+    "a": [
+     "pisces",
+     "martius",
+     "iupiter"
+    ],
+    "b": [
+     "pscs",
+     "mrts",
+     "ptr"
+    ]
+   }
+  },
+  "italian": {
+   "aries": {
+    "all": [
+     "ariete",
+     "montone",
+     "aprile",
+     "marte"
+    ],
+    "a": [
+     "ariete",
+     "montone",
+     "aprile",
+     "marte"
+    ],
+    "b": [
+     "mntn",
+     "prl",
+     "mrt"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "toro",
+     "maggio",
+     "uenere"
+    ],
+    "a": [
+     "toro",
+     "maggio",
+     "uenere"
+    ],
+    "b": [
+     "mgg",
+     "unr"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "gemelli",
+     "giugno",
+     "mercurio"
+    ],
+    "a": [
+     "gemelli",
+     "giugno",
+     "mercurio"
+    ],
+    "b": [
+     "gmll",
+     "ggn",
+     "mrcr"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "cancro",
+     "luglio",
+     "luna"
+    ],
+    "a": [
+     "cancro",
+     "luglio",
+     "luna"
+    ],
+    "b": [
+     "cncr",
+     "lgl"
+    ]
+   },
+   "leo": {
+    "all": [
+     "leone",
+     "agosto",
+     "sole"
+    ],
+    "a": [
+     "leone",
+     "agosto",
+     "sole"
+    ],
+    "b": [
+     "gst"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "uergine",
+     "settembre",
+     "mercurio"
+    ],
+    "a": [
+     "uergine",
+     "settembre",
+     "mercurio"
+    ],
+    "b": [
+     "urgn",
+     "sttmbr",
+     "mrcr"
+    ]
+   },
+   "libra": {
+    "all": [
+     "libra",
+     "bilancia",
+     "ottobre",
+     "uenere"
+    ],
+    "a": [
+     "libra",
+     "bilancia",
+     "ottobre",
+     "uenere"
+    ],
+    "b": [
+     "lbr",
+     "blnc",
+     "ttbr",
+     "unr"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "scorpione",
+     "nouembre",
+     "marte"
+    ],
+    "a": [
+     "scorpione",
+     "nouembre",
+     "marte"
+    ],
+    "b": [
+     "scrpn",
+     "numbr",
+     "mrt"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "sagittario",
+     "dicembre",
+     "gioue"
+    ],
+    "a": [
+     "sagittario",
+     "dicembre",
+     "gioue"
+    ],
+    "b": [
+     "sgttr",
+     "dcmbr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "capricorno",
+     "gennaio",
+     "saturno"
+    ],
+    "a": [
+     "capricorno",
+     "gennaio",
+     "saturno"
+    ],
+    "b": [
+     "cprcrn",
+     "gnn",
+     "strn"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "aquario",
+     "febbraio",
+     "saturno"
+    ],
+    "a": [
+     "aquario",
+     "febbraio",
+     "saturno"
+    ],
+    "b": [
+     "fbbr",
+     "strn"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "pesci",
+     "marzo",
+     "gioue"
+    ],
+    "a": [
+     "pesci",
+     "marzo",
+     "gioue"
+    ],
+    "b": [
+     "psc",
+     "mrz"
+    ]
+   }
+  },
+  "german": {
+   "aries": {
+    "all": [
+     "widder",
+     "april",
+     "ostermonat",
+     "mars"
+    ],
+    "a": [
+     "widder",
+     "april",
+     "ostermonat",
+     "mars"
+    ],
+    "b": [
+     "wddr",
+     "prl",
+     "strmnt",
+     "mrs"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "stier",
+     "meie",
+     "mai",
+     "uenus"
+    ],
+    "a": [
+     "stier",
+     "meie",
+     "uenus"
+    ],
+    "b": [
+     "str",
+     "uns"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "zwilling",
+     "brachmonat",
+     "mercurius"
+    ],
+    "a": [
+     "zwilling",
+     "brachmonat",
+     "mercurius"
+    ],
+    "b": [
+     "zwllng",
+     "brchmnt",
+     "mrcrs"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "krebs",
+     "hewmonat",
+     "mane"
+    ],
+    "a": [
+     "krebs",
+     "hewmonat",
+     "mane"
+    ],
+    "b": [
+     "krbs",
+     "hwmnt"
+    ]
+   },
+   "leo": {
+    "all": [
+     "lewe",
+     "lowe",
+     "augstmonat",
+     "sunne"
+    ],
+    "a": [
+     "lewe",
+     "lowe",
+     "augstmonat",
+     "sunne"
+    ],
+    "b": [
+     "gstmnt",
+     "snn"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "iungfrau",
+     "herbstmonat",
+     "mercurius"
+    ],
+    "a": [
+     "iungfrau",
+     "herbstmonat",
+     "mercurius"
+    ],
+    "b": [
+     "ngfr",
+     "hrbstmnt",
+     "mrcrs"
+    ]
+   },
+   "libra": {
+    "all": [
+     "wage",
+     "weinmonat",
+     "uenus"
+    ],
+    "a": [
+     "wage",
+     "weinmonat",
+     "uenus"
+    ],
+    "b": [
+     "wnmnt",
+     "uns"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "scorpion",
+     "wintermonat",
+     "mars"
+    ],
+    "a": [
+     "scorpion",
+     "wintermonat",
+     "mars"
+    ],
+    "b": [
+     "scrpn",
+     "wntrmnt",
+     "mrs"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "schutze",
+     "christmonat",
+     "iupiter"
+    ],
+    "a": [
+     "schutze",
+     "christmonat",
+     "iupiter"
+    ],
+    "b": [
+     "schtz",
+     "chrstmnt",
+     "ptr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "steinbock",
+     "ienner",
+     "saturnus"
+    ],
+    "a": [
+     "steinbock",
+     "ienner",
+     "saturnus"
+    ],
+    "b": [
+     "stnbck",
+     "innr",
+     "strns"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "wassermann",
+     "hornung",
+     "saturnus"
+    ],
+    "a": [
+     "wassermann",
+     "hornung",
+     "saturnus"
+    ],
+    "b": [
+     "wssrmnn",
+     "hrnng",
+     "strns"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "fische",
+     "uisch",
+     "merz",
+     "lenzmonat",
+     "iupiter"
+    ],
+    "a": [
+     "fische",
+     "uisch",
+     "merz",
+     "lenzmonat",
+     "iupiter"
+    ],
+    "b": [
+     "fsch",
+     "usch",
+     "mrz",
+     "lnzmnt",
+     "ptr"
+    ]
+   }
+  },
+  "occitan_catalan": {
+   "aries": {
+    "all": [
+     "aries",
+     "moton",
+     "abril",
+     "mart"
+    ],
+    "a": [
+     "aries",
+     "moton",
+     "abril",
+     "mart"
+    ],
+    "b": [
+     "mtn",
+     "brl",
+     "mrt"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "taur",
+     "taure",
+     "mai",
+     "maig",
+     "uenus"
+    ],
+    "a": [
+     "taur",
+     "taure",
+     "maig",
+     "uenus"
+    ],
+    "b": [
+     "uns"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "bessons",
+     "gemeus",
+     "iunh",
+     "iuny",
+     "mercuri"
+    ],
+    "a": [
+     "bessons",
+     "gemeus",
+     "iunh",
+     "iuny",
+     "mercuri"
+    ],
+    "b": [
+     "bssns",
+     "gms",
+     "inh",
+     "mrcr"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "cranc",
+     "iulh",
+     "iuliol",
+     "luna"
+    ],
+    "a": [
+     "cranc",
+     "iulh",
+     "iuliol",
+     "luna"
+    ],
+    "b": [
+     "crnc",
+     "ilh",
+     "ill"
+    ]
+   },
+   "leo": {
+    "all": [
+     "leo",
+     "leon",
+     "agost",
+     "solelh"
+    ],
+    "a": [
+     "leon",
+     "agost",
+     "solelh"
+    ],
+    "b": [
+     "gst",
+     "sllh"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "uerge",
+     "setembre",
+     "mercuri"
+    ],
+    "a": [
+     "uerge",
+     "setembre",
+     "mercuri"
+    ],
+    "b": [
+     "urg",
+     "stmbr",
+     "mrcr"
+    ]
+   },
+   "libra": {
+    "all": [
+     "balansa",
+     "libra",
+     "octobre",
+     "octubre",
+     "uenus"
+    ],
+    "a": [
+     "balansa",
+     "libra",
+     "octobre",
+     "octubre",
+     "uenus"
+    ],
+    "b": [
+     "blns",
+     "lbr",
+     "ctbr",
+     "uns"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "escorpio",
+     "escorpi",
+     "nouembre",
+     "mart"
+    ],
+    "a": [
+     "escorpio",
+     "escorpi",
+     "nouembre",
+     "mart"
+    ],
+    "b": [
+     "scrp",
+     "numbr",
+     "mrt"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "sagitari",
+     "decembre",
+     "desembre",
+     "iupiter"
+    ],
+    "a": [
+     "sagitari",
+     "decembre",
+     "desembre",
+     "iupiter"
+    ],
+    "b": [
+     "sgtr",
+     "dcmbr",
+     "dsmbr",
+     "iptr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "capricorn",
+     "genier",
+     "gener",
+     "saturn"
+    ],
+    "a": [
+     "capricorn",
+     "genier",
+     "gener",
+     "saturn"
+    ],
+    "b": [
+     "cprcrn",
+     "gnr",
+     "strn"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "aquari",
+     "febrier",
+     "febrer",
+     "saturn"
+    ],
+    "a": [
+     "aquari",
+     "febrier",
+     "febrer",
+     "saturn"
+    ],
+    "b": [
+     "fbrr",
+     "strn"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "peisses",
+     "peixos",
+     "mars",
+     "marc",
+     "iupiter"
+    ],
+    "a": [
+     "peisses",
+     "peixos",
+     "mars",
+     "marc",
+     "iupiter"
+    ],
+    "b": [
+     "psss",
+     "pxs",
+     "mrs",
+     "mrc",
+     "iptr"
+    ]
+   }
+  },
+  "french": {
+   "aries": {
+    "all": [
+     "mouton",
+     "belier",
+     "auril",
+     "mars"
+    ],
+    "a": [
+     "mouton",
+     "belier",
+     "auril",
+     "mars"
+    ],
+    "b": [
+     "mtn",
+     "blr",
+     "url",
+     "mrs"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "taureau",
+     "tor",
+     "may",
+     "mai",
+     "uenus"
+    ],
+    "a": [
+     "taureau",
+     "uenus"
+    ],
+    "b": [
+     "uns"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "gemeaux",
+     "iuin",
+     "mercure"
+    ],
+    "a": [
+     "gemeaux",
+     "iuin",
+     "mercure"
+    ],
+    "b": [
+     "gmx",
+     "mrcr"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "cancer",
+     "escreuisse",
+     "iuillet",
+     "lune"
+    ],
+    "a": [
+     "cancer",
+     "escreuisse",
+     "iuillet",
+     "lune"
+    ],
+    "b": [
+     "cncr",
+     "scruss",
+     "illt"
+    ]
+   },
+   "leo": {
+    "all": [
+     "lion",
+     "aoust",
+     "soleil"
+    ],
+    "a": [
+     "lion",
+     "aoust",
+     "soleil"
+    ],
+    "b": [
+     "sll"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "uierge",
+     "septembre",
+     "mercure"
+    ],
+    "a": [
+     "uierge",
+     "septembre",
+     "mercure"
+    ],
+    "b": [
+     "urg",
+     "sptmbr",
+     "mrcr"
+    ]
+   },
+   "libra": {
+    "all": [
+     "balance",
+     "octobre",
+     "uenus"
+    ],
+    "a": [
+     "balance",
+     "octobre",
+     "uenus"
+    ],
+    "b": [
+     "blnc",
+     "ctbr",
+     "uns"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "scorpion",
+     "nouembre",
+     "mars"
+    ],
+    "a": [
+     "scorpion",
+     "nouembre",
+     "mars"
+    ],
+    "b": [
+     "scrpn",
+     "numbr",
+     "mrs"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "sagittaire",
+     "decembre",
+     "iupiter"
+    ],
+    "a": [
+     "sagittaire",
+     "decembre",
+     "iupiter"
+    ],
+    "b": [
+     "sgttr",
+     "dcmbr",
+     "iptr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "capricorne",
+     "ianuier",
+     "saturne"
+    ],
+    "a": [
+     "capricorne",
+     "ianuier",
+     "saturne"
+    ],
+    "b": [
+     "cprcrn",
+     "inur",
+     "strn"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "uerseau",
+     "feurier",
+     "saturne"
+    ],
+    "a": [
+     "uerseau",
+     "feurier",
+     "saturne"
+    ],
+    "b": [
+     "urs",
+     "furr",
+     "strn"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "poissons",
+     "mars",
+     "iupiter"
+    ],
+    "a": [
+     "poissons",
+     "mars",
+     "iupiter"
+    ],
+    "b": [
+     "pssns",
+     "mrs",
+     "iptr"
+    ]
+   }
+  },
+  "spanish": {
+   "aries": {
+    "all": [
+     "aries",
+     "carnero",
+     "abril",
+     "marte"
+    ],
+    "a": [
+     "aries",
+     "carnero",
+     "abril",
+     "marte"
+    ],
+    "b": [
+     "crnr",
+     "brl",
+     "mrt"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "tauro",
+     "toro",
+     "mayo",
+     "uenus"
+    ],
+    "a": [
+     "tauro",
+     "toro",
+     "mayo",
+     "uenus"
+    ],
+    "b": [
+     "uns"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "geminis",
+     "iunio",
+     "mercurio"
+    ],
+    "a": [
+     "geminis",
+     "iunio",
+     "mercurio"
+    ],
+    "b": [
+     "gmns",
+     "mrcr"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "cancer",
+     "cangreio",
+     "iulio",
+     "luna"
+    ],
+    "a": [
+     "cancer",
+     "cangreio",
+     "iulio",
+     "luna"
+    ],
+    "b": [
+     "cncr",
+     "cngri"
+    ]
+   },
+   "leo": {
+    "all": [
+     "leon",
+     "agosto",
+     "sol"
+    ],
+    "a": [
+     "leon",
+     "agosto"
+    ],
+    "b": [
+     "gst"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "uirgo",
+     "setiembre",
+     "mercurio"
+    ],
+    "a": [
+     "uirgo",
+     "setiembre",
+     "mercurio"
+    ],
+    "b": [
+     "urg",
+     "stmbr",
+     "mrcr"
+    ]
+   },
+   "libra": {
+    "all": [
+     "libra",
+     "octubre",
+     "uenus"
+    ],
+    "a": [
+     "libra",
+     "octubre",
+     "uenus"
+    ],
+    "b": [
+     "lbr",
+     "ctbr",
+     "uns"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "escorpion",
+     "nouiembre",
+     "marte"
+    ],
+    "a": [
+     "escorpion",
+     "nouiembre",
+     "marte"
+    ],
+    "b": [
+     "scrpn",
+     "numbr",
+     "mrt"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "sagitario",
+     "diciembre",
+     "iupiter"
+    ],
+    "a": [
+     "sagitario",
+     "diciembre",
+     "iupiter"
+    ],
+    "b": [
+     "sgtr",
+     "dcmbr",
+     "iptr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "capricornio",
+     "enero",
+     "saturno"
+    ],
+    "a": [
+     "capricornio",
+     "enero",
+     "saturno"
+    ],
+    "b": [
+     "cprcrn",
+     "strn"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "acuario",
+     "febrero",
+     "saturno"
+    ],
+    "a": [
+     "acuario",
+     "febrero",
+     "saturno"
+    ],
+    "b": [
+     "fbrr",
+     "strn"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "piscis",
+     "marzo",
+     "iupiter"
+    ],
+    "a": [
+     "piscis",
+     "marzo",
+     "iupiter"
+    ],
+    "b": [
+     "pscs",
+     "mrz",
+     "iptr"
+    ]
+   }
+  },
+  "hebrew": {
+   "aries": {
+    "all": [
+     "taleh",
+     "nisan",
+     "maadim"
+    ],
+    "a": [
+     "taleh",
+     "nisan",
+     "maadim"
+    ],
+    "b": [
+     "tlh",
+     "nsn",
+     "mdm"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "shor",
+     "iyar",
+     "nogah"
+    ],
+    "a": [
+     "shor",
+     "iyar",
+     "nogah"
+    ],
+    "b": [
+     "shr",
+     "ngh"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "teomim",
+     "siuan",
+     "kokhau"
+    ],
+    "a": [
+     "teomim",
+     "siuan",
+     "kokhau"
+    ],
+    "b": [
+     "tmm",
+     "sun",
+     "kkhu"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "sartan",
+     "tammuz",
+     "leuanah"
+    ],
+    "a": [
+     "sartan",
+     "tammuz",
+     "leuanah"
+    ],
+    "b": [
+     "srtn",
+     "tmmz",
+     "lunh"
+    ]
+   },
+   "leo": {
+    "all": [
+     "aryeh",
+     "au",
+     "shemesh"
+    ],
+    "a": [
+     "aryeh",
+     "shemesh"
+    ],
+    "b": [
+     "shmsh"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "betulah",
+     "elul",
+     "kokhau"
+    ],
+    "a": [
+     "betulah",
+     "elul",
+     "kokhau"
+    ],
+    "b": [
+     "btlh",
+     "kkhu"
+    ]
+   },
+   "libra": {
+    "all": [
+     "moznayim",
+     "tishri",
+     "nogah"
+    ],
+    "a": [
+     "moznayim",
+     "tishri",
+     "nogah"
+    ],
+    "b": [
+     "mznm",
+     "tshr",
+     "ngh"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "akrau",
+     "heshuan",
+     "maadim"
+    ],
+    "a": [
+     "akrau",
+     "heshuan",
+     "maadim"
+    ],
+    "b": [
+     "kru",
+     "hshun",
+     "mdm"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "keshet",
+     "kisleu",
+     "tzedek"
+    ],
+    "a": [
+     "keshet",
+     "kisleu",
+     "tzedek"
+    ],
+    "b": [
+     "ksht",
+     "kslu",
+     "tzdk"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "gedi",
+     "teuet",
+     "shabbetai"
+    ],
+    "a": [
+     "gedi",
+     "teuet",
+     "shabbetai"
+    ],
+    "b": [
+     "tut",
+     "shbbt"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "deli",
+     "sheuat",
+     "shabbetai"
+    ],
+    "a": [
+     "deli",
+     "sheuat",
+     "shabbetai"
+    ],
+    "b": [
+     "shut",
+     "shbbt"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "dagim",
+     "adar",
+     "tzedek"
+    ],
+    "a": [
+     "dagim",
+     "adar",
+     "tzedek"
+    ],
+    "b": [
+     "dgm",
+     "tzdk"
+    ]
+   }
+  },
+  "arabic": {
+   "aries": {
+    "all": [
+     "hamal",
+     "alhamal",
+     "nisan",
+     "mirrikh",
+     "almirrikh"
+    ],
+    "a": [
+     "hamal",
+     "alhamal",
+     "nisan",
+     "mirrikh",
+     "almirrikh"
+    ],
+    "b": [
+     "hml",
+     "lhml",
+     "nsn",
+     "mrrkh",
+     "lmrrkh"
+    ]
+   },
+   "taurus": {
+    "all": [
+     "thawr",
+     "althawr",
+     "ayyar",
+     "zuhara",
+     "alzuhara"
+    ],
+    "a": [
+     "thawr",
+     "althawr",
+     "ayyar",
+     "zuhara",
+     "alzuhara"
+    ],
+    "b": [
+     "thwr",
+     "lthwr",
+     "zhr",
+     "lzhr"
+    ]
+   },
+   "gemini": {
+    "all": [
+     "iawza",
+     "aliawza",
+     "haziran",
+     "utarid"
+    ],
+    "a": [
+     "iawza",
+     "aliawza",
+     "haziran",
+     "utarid"
+    ],
+    "b": [
+     "iwz",
+     "liwz",
+     "hzrn",
+     "trd"
+    ]
+   },
+   "cancer": {
+    "all": [
+     "saratan",
+     "alsaratan",
+     "tammuz",
+     "qamar",
+     "alqamar"
+    ],
+    "a": [
+     "saratan",
+     "alsaratan",
+     "tammuz",
+     "qamar",
+     "alqamar"
+    ],
+    "b": [
+     "srtn",
+     "lsrtn",
+     "tmmz",
+     "qmr",
+     "lqmr"
+    ]
+   },
+   "leo": {
+    "all": [
+     "asad",
+     "alasad",
+     "ab",
+     "shams",
+     "alshams"
+    ],
+    "a": [
+     "asad",
+     "alasad",
+     "shams",
+     "alshams"
+    ],
+    "b": [
+     "lsd",
+     "shms",
+     "lshms"
+    ]
+   },
+   "virgo": {
+    "all": [
+     "sunbula",
+     "alsunbula",
+     "aylul",
+     "utarid"
+    ],
+    "a": [
+     "sunbula",
+     "alsunbula",
+     "aylul",
+     "utarid"
+    ],
+    "b": [
+     "snbl",
+     "lsnbl",
+     "trd"
+    ]
+   },
+   "libra": {
+    "all": [
+     "mizan",
+     "almizan",
+     "tishrin",
+     "zuhara",
+     "alzuhara"
+    ],
+    "a": [
+     "mizan",
+     "almizan",
+     "tishrin",
+     "zuhara",
+     "alzuhara"
+    ],
+    "b": [
+     "mzn",
+     "lmzn",
+     "tshrn",
+     "zhr",
+     "lzhr"
+    ]
+   },
+   "scorpio": {
+    "all": [
+     "aqrab",
+     "alaqrab",
+     "tishrin",
+     "mirrikh",
+     "almirrikh"
+    ],
+    "a": [
+     "aqrab",
+     "alaqrab",
+     "tishrin",
+     "mirrikh",
+     "almirrikh"
+    ],
+    "b": [
+     "qrb",
+     "lqrb",
+     "tshrn",
+     "mrrkh",
+     "lmrrkh"
+    ]
+   },
+   "sagittarius": {
+    "all": [
+     "qaws",
+     "alqaws",
+     "kanun",
+     "mushtari",
+     "almushtari"
+    ],
+    "a": [
+     "qaws",
+     "alqaws",
+     "kanun",
+     "mushtari",
+     "almushtari"
+    ],
+    "b": [
+     "qws",
+     "lqws",
+     "knn",
+     "mshtr",
+     "lmshtr"
+    ]
+   },
+   "capricorn": {
+    "all": [
+     "iady",
+     "aliady",
+     "kanun",
+     "zuhal"
+    ],
+    "a": [
+     "iady",
+     "aliady",
+     "kanun",
+     "zuhal"
+    ],
+    "b": [
+     "lid",
+     "knn",
+     "zhl"
+    ]
+   },
+   "aquarius": {
+    "all": [
+     "dalw",
+     "aldalw",
+     "shubat",
+     "zuhal"
+    ],
+    "a": [
+     "dalw",
+     "aldalw",
+     "shubat",
+     "zuhal"
+    ],
+    "b": [
+     "dlw",
+     "ldlw",
+     "shbt",
+     "zhl"
+    ]
+   },
+   "pisces": {
+    "all": [
+     "hut",
+     "alhut",
+     "adhar",
+     "mushtari",
+     "almushtari"
+    ],
+    "a": [
+     "alhut",
+     "adhar",
+     "mushtari",
+     "almushtari"
+    ],
+    "b": [
+     "lht",
+     "dhr",
+     "mshtr",
+     "lmshtr"
+    ]
+   }
+  }
+ },
+ "real run command": "python -I src/zodiac_real.py",
+ "real run needs": "results/zodiac_go.txt (not created by the plan), results/zodiac_planted.json",
+ "sha256 of the code the real run uses": {
+  "src/zodiac_real.py": "ce35b903dd9a2662478bd76dbd2b283dfa36040df7260c77bde22d356e595b18",
+  "src/zodiac_core.py": "6145787b469e4b973d3a04f50b0726632c80818b1c74b76b7ea4ca3d6044dfa9",
+  "src/zodiac_cribs.py": "4e90b0c6e5fa1bfee5f1ecf5b51c04d6d0c72a333fe632d8ae9b34dc1be36d56",
+  "src/loader.py": "a9f70aab54527d3f1601826ffde2f0e4e8f6f1cd1b357642f4e53f8261dfe9ea"
+ }
+}

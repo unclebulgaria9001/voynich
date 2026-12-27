@@ -269,6 +269,7 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
 | Document | What it is |
 |---|---|
 | [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 claims on 21 leaves, 4 kept sealed. Not run yet |
+| [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Not run yet |
 | [CRIB-PLAN.md](CRIB-PLAN.md) | The plant-name test, published before it was run |
 | [MUSIC-PLAN.md](MUSIC-PLAN.md) | The music test, frozen before it was run |
 | [PLAN.md](PLAN.md) | The first steps, with predictions and pass marks written before each result |

@@ -284,3 +284,14 @@ Used in [MUSIC-PLAN.md](MUSIC-PLAN.md) and [MUSIC.md](MUSIC.md).
 |---|---|
 | GregoBase Corpus v0.4 (Gregorian chant in gabc) | https://github.com/bacor/gregobasecorpus/releases/download/v0.4/gregobasecorpus-v0.4.zip (32,532,498 bytes, SHA-256 `d417a98471ba7dfdf988c27ced8a6cf3ef95110d82b6f05b11296e935e9b5bf4`), from https://github.com/bacor/gregobasecorpus , a research copy of GregoBase, https://gregobase.selapa.net/ . Licence CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . Not in this repository; fetch steps in [data/music/README.md](data/music/README.md) |
 | The idea tested: two r/voynich posts by a forum poster | https://www.reddit.com/r/voynich/s/unFqhD7YGw and https://www.reddit.com/r/voynich/s/JJN9M7HguU . Their licence is not stated (forum posts, no text copied). They could not be read (access refused), so the poster's keys were not used |
+
+## Zodiac-name test plan (26 December 2026)
+
+Used in [ZODIAC-PLAN.md](ZODIAC-PLAN.md). Nothing new was downloaded for this plan.
+
+| What | Source |
+|---|---|
+| Which signs the open zodiac pages show, and the later hand's month names beside them | René Zandbergen's description of quire 11, https://www.voynich.nu/q11/index.html , taken from memory of the page, not re-read for this plan |
+| The traditional ruling planet of each sign | Ptolemy, Tetrabiblos, book 1, the traditional scheme as commonly given (general knowledge, no copy read) |
+| Sign, month and planet names in eight languages | Written from general knowledge, no list downloaded; see the caveats in ZODIAC-PLAN.md |
+| Fake text for the planted proof | Latin and Italian from the Project Gutenberg books in the first table on this page; German from the Copiale text listed above under "Word lists used by the fixed workflow" (not in this repository) |

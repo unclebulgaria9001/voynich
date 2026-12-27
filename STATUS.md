@@ -24,6 +24,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: which kinds of text repeat the word just before as the book does? Nothing: none of 64 tried (plain prose, verbose ciphers, code books, abbreviation, numbers, chant, gibberish and more) gives both the book's rate of about 1 in 100 and its 1.45 times a shuffle. Kinds made from real-language prose sit at 0.03 to 0.8 times a shuffle; kinds that reach the rate do it by using a few short units very often. A planted habit of doubling words landed inside in Latin only, and still missed the near-repeat rate. First half only ([NEIGHREP.md](NEIGHREP.md)).
 
+26 December 2026: a zodiac-name test is planned and frozen, but not yet run. It asks whether one shared letter-for-sign code makes the names of the signs (or their months or ruling planets, in eight languages) fit the six open zodiac pages better than chance. Its only possible verdicts are "lead", "cannot tell" or "nothing", it counts as 48 tests, and nothing has been searched on the real pages yet ([ZODIAC-PLAN.md](ZODIAC-PLAN.md)).
+
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a

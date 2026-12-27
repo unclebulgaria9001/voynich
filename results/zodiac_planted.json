@@ -1,0 +1,261 @@
+{
+ "what": "Planted known-answer proof on FAKE pages shaped like the six open zodiac pages. Latin plain text enciphered under each family; names put in labels; copying errors added. A case is a 'lead' if the full rule is met: at least 3 of 5 signs matched, no word shuffle of 1000 reaches the planted score (p <= 1/1001, under the first Holm step 0.05/48), and at most 9 of 200 wrong-sign shuffles reach it.",
+ "levels": "pages (of 6) carrying their sign's name: 6 = all, 3 = half, 2 = a third, 1 = a sixth",
+ "power table (share of planted cases called a lead)": {
+  "a/labels": {
+   "6": 0.76,
+   "3": 0.02,
+   "2": 0.0,
+   "1": 0.0
+  },
+  "a/all": {
+   "6": 0.85,
+   "3": 0.01,
+   "2": 0.0,
+   "1": 0.0
+  },
+  "b/labels": {
+   "6": 0.03,
+   "3": 0.0,
+   "2": 0.0,
+   "1": 0.0
+  },
+  "b/all": {
+   "6": 0.02,
+   "3": 0.0,
+   "2": 0.0,
+   "1": 0.01
+  },
+  "c/labels": {
+   "6": 0.88,
+   "3": 0.02,
+   "2": 0.0,
+   "1": 0.0
+  },
+  "c/all": {
+   "6": 0.88,
+   "3": 0.01,
+   "2": 0.0,
+   "1": 0.0
+  }
+ },
+ "power with names on all pages, by family and unit": {
+  "a/labels": 0.76,
+  "a/all": 0.85,
+  "b/labels": 0.03,
+  "b/all": 0.02,
+  "c/labels": 0.88,
+  "c/all": 0.88
+ },
+ "no-name pages (false alarms)": {
+  "null_a_labels": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.003,
+     "share p <= 0.01": 0.0
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.003,
+     "share p <= 0.01": 0.003
+    }
+   }
+  },
+  "null_a_all": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.03,
+     "share p <= 0.01": 0.0
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.047,
+     "share p <= 0.01": 0.01
+    }
+   }
+  },
+  "null_b_labels": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.017,
+     "share p <= 0.01": 0.003
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.157,
+     "share p <= 0.01": 0.02
+    }
+   }
+  },
+  "null_b_all": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.02,
+     "share p <= 0.01": 0.003
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.063,
+     "share p <= 0.01": 0.0
+    }
+   }
+  },
+  "null_c_labels": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.013,
+     "share p <= 0.01": 0.0
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.007,
+     "share p <= 0.01": 0.007
+    }
+   }
+  },
+  "null_c_all": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.03,
+     "share p <= 0.01": 0.003
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.037,
+     "share p <= 0.01": 0.0
+    }
+   }
+  },
+  "voynichnull_a_labels": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.04,
+     "share p <= 0.01": 0.01
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.037,
+     "share p <= 0.01": 0.02
+    }
+   }
+  },
+  "voynichnull_a_all": {
+   "cases": 300,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.01,
+     "share p <= 0.01": 0.003
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.03,
+     "share p <= 0.01": 0.013
+    }
+   }
+  },
+  "langnull_italian_a_labels": {
+   "cases": 200,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.025,
+     "share p <= 0.01": 0.0
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.1,
+     "share p <= 0.01": 0.05
+    }
+   }
+  },
+  "langnull_german_a_labels": {
+   "cases": 200,
+   "called a lead (false alarms)": 0,
+   "calibration": {
+    "calibration p, words moved (200)": {
+     "share p <= 0.05": 0.03,
+     "share p <= 0.01": 0.005
+    },
+    "calibration p, wrong signs (200)": {
+     "share p <= 0.05": 0.18,
+     "share p <= 0.01": 0.03
+    }
+   }
+  }
+ },
+ "false-alarm share per run, all no-name cases": 0.0,
+ "false-alarm limit per run": 0.00208,
+ "false alarms acceptable": true,
+ "other planted cases (share called a lead)": {
+  "ring_a_labels_6": 0.0,
+  "ring_a_all_6": 0.76,
+  "voynich_a_labels_6": 0.8,
+  "voynich_a_all_6": 0.83,
+  "voynich_a_labels_3": 0.0,
+  "voynich_a_all_3": 0.01,
+  "lang_italian_a_labels_6": 0.7,
+  "lang_italian_c_labels_6": 0.85,
+  "lang_german_a_labels_6": 0.89,
+  "lang_german_c_labels_6": 0.86
+ },
+ "families worth running (power with names on all pages >= 0.6 in either unit)": [
+  "a",
+  "c"
+ ],
+ "why planted cases fail (names on all pages)": {
+  "a/labels": {
+   "fewer than 3 signs matched": 3,
+   "a word shuffle reached the score": 21,
+   "wrong-sign check failed": 0,
+   "lead": 76,
+   "cases": 100,
+   "average signs matched": 4.4
+  },
+  "a/all": {
+   "fewer than 3 signs matched": 1,
+   "a word shuffle reached the score": 14,
+   "wrong-sign check failed": 0,
+   "lead": 85,
+   "cases": 100,
+   "average signs matched": 4.54
+  },
+  "b/labels": {
+   "fewer than 3 signs matched": 1,
+   "a word shuffle reached the score": 96,
+   "wrong-sign check failed": 0,
+   "lead": 3,
+   "cases": 100,
+   "average signs matched": 3.69
+  },
+  "b/all": {
+   "fewer than 3 signs matched": 0,
+   "a word shuffle reached the score": 98,
+   "wrong-sign check failed": 0,
+   "lead": 2,
+   "cases": 100,
+   "average signs matched": 4.17
+  },
+  "c/labels": {
+   "fewer than 3 signs matched": 0,
+   "a word shuffle reached the score": 12,
+   "wrong-sign check failed": 0,
+   "lead": 88,
+   "cases": 100,
+   "average signs matched": 4.52
+  },
+  "c/all": {
+   "fewer than 3 signs matched": 1,
+   "a word shuffle reached the score": 11,
+   "wrong-sign check failed": 0,
+   "lead": 88,
+   "cases": 100,
+   "average signs matched": 4.6
+  }
+ }
+}

@@ -1,0 +1,1954 @@
+{
+ "part": "main_c_labels_1",
+ "settings": {
+  "part": "main_c_labels_1",
+  "family": "c",
+  "unit": "labels",
+  "level": 1,
+  "reps": 100,
+  "place": "label",
+  "decoy": "cipher",
+  "lang": "latin",
+  "calib": false
+ },
+ "seed": 111139671,
+ "noise": {
+  "sign change": 0.013,
+  "sign added or lost": 0.0388
+ },
+ "cases": 100,
+ "leads": 0,
+ "share called a lead": 0.0,
+ "seconds": 1.6,
+ "every case": [
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 890,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 899,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 1071,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 837,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 1166,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 1062,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.03
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 1119,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1034,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 1063,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71r",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 841,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 861,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1095,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 956,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 948,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1140,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.03
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 854,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 924,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 1051,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 802,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 847,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1063,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 931,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 1068,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 994,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 841,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.03
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 874,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 979,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 978,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 996,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 848,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 901,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 938,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f71r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 1082,
+   "score": 2010,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 9,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 897,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 946,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 977,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 902,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 967,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 867,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v1"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 849,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 890,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 935,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 1049,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 953,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 1078,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 1090,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 1011,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 919,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 942,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 789,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 987,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 885,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 899,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f71r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.03
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 923,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v1"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 974,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 889,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 849,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1025,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 1081,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 813,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 869,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 1030,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 1105,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 684,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 1252,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.03
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 1045,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 840,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1006,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1124,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 963,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 858,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 914,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 910,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71r",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 1010,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 856,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 718,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 890,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 1109,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 1023,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 834,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 954,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 834,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1044,
+   "score": 1008,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 946,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 969,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 919,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 950,
+   "score": 1008,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 941,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 922,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "iy",
+   "pairs in graph": 1072,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.03
+  },
+  {
+   "named pages": [
+    "f70v2"
+   ],
+   "merge class": "ckq",
+   "pairs in graph": 1116,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "bp",
+   "pairs in graph": 881,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73r"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 924,
+   "score": 2008,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71v",
+    "f73r"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 976,
+   "score": 1008,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71v"
+   ],
+   "merge class": "ei",
+   "pairs in graph": 846,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.0
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "dt",
+   "pairs in graph": 984,
+   "score": 2012,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.02
+  },
+  {
+   "named pages": [
+    "f71r"
+   ],
+   "merge class": "sz",
+   "pairs in graph": 894,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 870,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f70v1"
+   ],
+   "merge class": "mn",
+   "pairs in graph": 1018,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  },
+  {
+   "named pages": [
+    "f73v"
+   ],
+   "merge class": "ou",
+   "pairs in graph": 785,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.01
+  }
+ ]
+}

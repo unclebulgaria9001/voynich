@@ -1,0 +1,5788 @@
+{
+ "part": "null_a_labels",
+ "settings": {
+  "part": "null_a_labels",
+  "family": "a",
+  "unit": "labels",
+  "level": 0,
+  "reps": 300,
+  "place": "label",
+  "decoy": "cipher",
+  "lang": "latin",
+  "calib": true
+ },
+ "seed": 95024506,
+ "noise": {
+  "sign change": 0.013,
+  "sign added or lost": 0.0388
+ },
+ "cases": 300,
+ "leads": 0,
+ "share called a lead": 0.0,
+ "seconds": 23.7,
+ "every case": [
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.681592039800995,
+   "calibration p, wrong signs (200)": 0.4577114427860697,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6865671641791045,
+   "calibration p, wrong signs (200)": 0.582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 134,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6616915422885572,
+   "calibration p, wrong signs (200)": 0.527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 145,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9651741293532339,
+   "calibration p, wrong signs (200)": 0.6965174129353234,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 151,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.3333333333333333,
+   "calibration p, wrong signs (200)": 0.3582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7910447761194029,
+   "calibration p, wrong signs (200)": 0.582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 119,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6865671641791045,
+   "calibration p, wrong signs (200)": 0.472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.5671641791044776,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 143,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8407960199004975,
+   "calibration p, wrong signs (200)": 0.5970149253731343,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8606965174129353,
+   "calibration p, wrong signs (200)": 0.4925373134328358,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 122,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8706467661691543,
+   "calibration p, wrong signs (200)": 0.31343283582089554,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.22885572139303484,
+   "calibration p, wrong signs (200)": 0.527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.15422885572139303,
+   "calibration p, wrong signs (200)": 0.3880597014925373,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.900497512437811,
+   "calibration p, wrong signs (200)": 0.5074626865671642,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.1691542288557214,
+   "calibration p, wrong signs (200)": 0.46766169154228854,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.945273631840796,
+   "calibration p, wrong signs (200)": 0.7263681592039801,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.4975124378109453,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 115,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9751243781094527,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9751243781094527,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.5572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9950248756218906,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9651741293532339,
+   "calibration p, wrong signs (200)": 0.5422885572139303,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7313432835820896,
+   "calibration p, wrong signs (200)": 0.5323383084577115,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 115,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.4228855721393035,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.12935323383084577,
+   "calibration p, wrong signs (200)": 0.373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 140,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8308457711442786,
+   "calibration p, wrong signs (200)": 0.5174129353233831,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 119,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.43283582089552236,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.6666666666666666,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.835820895522388,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 135,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.16417910447761194,
+   "calibration p, wrong signs (200)": 0.208955223880597,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 151,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9402985074626866,
+   "calibration p, wrong signs (200)": 0.7860696517412935,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8159203980099502,
+   "calibration p, wrong signs (200)": 0.5373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.10945273631840796,
+   "calibration p, wrong signs (200)": 0.5373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9203980099502488,
+   "calibration p, wrong signs (200)": 0.4975124378109453,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 140,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8905472636815921,
+   "calibration p, wrong signs (200)": 0.6119402985074627,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 143,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.07960199004975124,
+   "calibration p, wrong signs (200)": 0.3880597014925373,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.13432835820895522,
+   "calibration p, wrong signs (200)": 0.36318407960199006,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8109452736318408,
+   "calibration p, wrong signs (200)": 0.5174129353233831,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9850746268656716,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8706467661691543,
+   "calibration p, wrong signs (200)": 0.572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8756218905472637,
+   "calibration p, wrong signs (200)": 0.5920398009950248,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.22388059701492538,
+   "calibration p, wrong signs (200)": 0.5373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.900497512437811,
+   "calibration p, wrong signs (200)": 0.6318407960199005,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 145,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7412935323383084,
+   "calibration p, wrong signs (200)": 0.472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9402985074626866,
+   "calibration p, wrong signs (200)": 0.5223880597014925,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v1"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9800995024875622,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9751243781094527,
+   "calibration p, wrong signs (200)": 0.4626865671641791,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7711442786069652,
+   "calibration p, wrong signs (200)": 0.4925373134328358,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v1"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9751243781094527,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.835820895522388,
+   "calibration p, wrong signs (200)": 0.6218905472636815,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.04
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.5373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7164179104477612,
+   "calibration p, wrong signs (200)": 0.5572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8407960199004975,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9402985074626866,
+   "calibration p, wrong signs (200)": 0.5124378109452736,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 116,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9800995024875622,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8606965174129353,
+   "calibration p, wrong signs (200)": 0.5422885572139303,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 109,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8009950248756219,
+   "calibration p, wrong signs (200)": 0.3582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 142,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7412935323383084,
+   "calibration p, wrong signs (200)": 0.5472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.5124378109452736,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 134,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9402985074626866,
+   "calibration p, wrong signs (200)": 0.7213930348258707,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7562189054726368,
+   "calibration p, wrong signs (200)": 0.6417910447761194,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9601990049751243,
+   "calibration p, wrong signs (200)": 0.6616915422885572,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6766169154228856,
+   "calibration p, wrong signs (200)": 0.6268656716417911,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 115,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9701492537313433,
+   "calibration p, wrong signs (200)": 0.6368159203980099,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 99,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.845771144278607,
+   "calibration p, wrong signs (200)": 0.5870646766169154,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 115,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.4228855721393035,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 123,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7562189054726368,
+   "calibration p, wrong signs (200)": 0.48756218905472637,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.900497512437811,
+   "calibration p, wrong signs (200)": 0.5522388059701493,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.5920398009950248,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 154,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8756218905472637,
+   "calibration p, wrong signs (200)": 0.6119402985074627,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.681592039800995,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.4626865671641791,
+   "calibration p, wrong signs (200)": 0.3582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9502487562189055,
+   "calibration p, wrong signs (200)": 0.38308457711442784,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9552238805970149,
+   "calibration p, wrong signs (200)": 0.6119402985074627,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.5920398009950248,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 142,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9552238805970149,
+   "calibration p, wrong signs (200)": 0.5472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.14
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.835820895522388,
+   "calibration p, wrong signs (200)": 0.7164179104477612,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 114,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v1"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9850746268656716,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 150,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7910447761194029,
+   "calibration p, wrong signs (200)": 0.5373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.3781094527363184,
+   "calibration p, wrong signs (200)": 0.2736318407960199,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 111,
+   "score": 2012,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f71r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.029850746268656716,
+   "calibration p, wrong signs (200)": 0.004975124378109453,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 146,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.11442786069651742,
+   "calibration p, wrong signs (200)": 0.4079601990049751,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7910447761194029,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9054726368159204,
+   "calibration p, wrong signs (200)": 0.48756218905472637,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 2010,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f73r",
+    "f73v"
+   ],
+   "letters fixed": 9,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.14925373134328357,
+   "calibration p, wrong signs (200)": 0.13432835820895522,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.48756218905472637,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9651741293532339,
+   "calibration p, wrong signs (200)": 0.4129353233830846,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 122,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6169154228855721,
+   "calibration p, wrong signs (200)": 0.5572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 137,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.20398009950248755,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 149,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.845771144278607,
+   "calibration p, wrong signs (200)": 0.5771144278606966,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.4228855721393035,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.06965174129353234,
+   "calibration p, wrong signs (200)": 0.43781094527363185,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 109,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 142,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71v"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.08955223880597014,
+   "calibration p, wrong signs (200)": 0.20398009950248755,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 123,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8905472636815921,
+   "calibration p, wrong signs (200)": 0.48756218905472637,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.44776119402985076,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 113,
+   "score": 2008,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71v"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.2835820895522388,
+   "calibration p, wrong signs (200)": 0.36318407960199006,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 145,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9601990049751243,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6069651741293532,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 114,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8756218905472637,
+   "calibration p, wrong signs (200)": 0.472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.15
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.5124378109452736,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.5323383084577115,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.06467661691542288,
+   "calibration p, wrong signs (200)": 0.15422885572139303,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8308457711442786,
+   "calibration p, wrong signs (200)": 0.4079601990049751,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 123,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9203980099502488,
+   "calibration p, wrong signs (200)": 0.6069651741293532,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.11940298507462686,
+   "calibration p, wrong signs (200)": 0.2935323383084577,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 148,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.945273631840796,
+   "calibration p, wrong signs (200)": 0.8258706467661692,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9751243781094527,
+   "calibration p, wrong signs (200)": 0.6069651741293532,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 104,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.3582089552238806,
+   "calibration p, wrong signs (200)": 0.24875621890547264,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 114,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8109452736318408,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 1.0,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6666666666666666,
+   "calibration p, wrong signs (200)": 0.46766169154228854,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8507462686567164,
+   "calibration p, wrong signs (200)": 0.5323383084577115,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 148,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8208955223880597,
+   "calibration p, wrong signs (200)": 0.40298507462686567,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 142,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8656716417910447,
+   "calibration p, wrong signs (200)": 0.46766169154228854,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8407960199004975,
+   "calibration p, wrong signs (200)": 0.5572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9601990049751243,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.14
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8507462686567164,
+   "calibration p, wrong signs (200)": 0.6318407960199005,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 157,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8009950248756219,
+   "calibration p, wrong signs (200)": 0.6716417910447762,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 118,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.5870646766169154,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8407960199004975,
+   "calibration p, wrong signs (200)": 0.5074626865671642,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 118,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9552238805970149,
+   "calibration p, wrong signs (200)": 0.4626865671641791,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 119,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9402985074626866,
+   "calibration p, wrong signs (200)": 0.6218905472636815,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 116,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.4577114427860697,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7910447761194029,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 154,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8059701492537313,
+   "calibration p, wrong signs (200)": 0.6865671641791045,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.5771144278606966,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.1890547263681592,
+   "calibration p, wrong signs (200)": 0.22885572139303484,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.4079601990049751,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9850746268656716,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 152,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8656716417910447,
+   "calibration p, wrong signs (200)": 0.6567164179104478,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6567164179104478,
+   "calibration p, wrong signs (200)": 0.6368159203980099,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8109452736318408,
+   "calibration p, wrong signs (200)": 0.40298507462686567,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 147,
+   "score": 2010,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.1044776119402985,
+   "calibration p, wrong signs (200)": 0.19402985074626866,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.4228855721393035,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.945273631840796,
+   "calibration p, wrong signs (200)": 0.7313432835820896,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.44776119402985076,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.7711442786069652,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 119,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.4427860696517413,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.5323383084577115,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7114427860696517,
+   "calibration p, wrong signs (200)": 0.6517412935323383,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7412935323383084,
+   "calibration p, wrong signs (200)": 0.5074626865671642,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.11442786069651742,
+   "calibration p, wrong signs (200)": 0.43781094527363185,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.736318407960199,
+   "calibration p, wrong signs (200)": 0.7164179104477612,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 113,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8009950248756219,
+   "calibration p, wrong signs (200)": 0.5074626865671642,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.5174129353233831,
+   "calibration p, wrong signs (200)": 0.47761194029850745,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9502487562189055,
+   "calibration p, wrong signs (200)": 0.5472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 123,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9701492537313433,
+   "calibration p, wrong signs (200)": 0.5472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9850746268656716,
+   "calibration p, wrong signs (200)": 0.6766169154228856,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.18407960199004975,
+   "calibration p, wrong signs (200)": 0.25870646766169153,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9751243781094527,
+   "calibration p, wrong signs (200)": 0.7661691542288557,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 111,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8557213930348259,
+   "calibration p, wrong signs (200)": 0.4129353233830846,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 145,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.945273631840796,
+   "calibration p, wrong signs (200)": 0.5671641791044776,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 100,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.6119402985074627,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 134,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.4129353233830846,
+   "calibration p, wrong signs (200)": 0.263681592039801,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 161,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.12437810945273632,
+   "calibration p, wrong signs (200)": 0.39303482587064675,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.32338308457711445,
+   "calibration p, wrong signs (200)": 0.5422885572139303,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9751243781094527,
+   "calibration p, wrong signs (200)": 0.527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7263681592039801,
+   "calibration p, wrong signs (200)": 0.5870646766169154,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8308457711442786,
+   "calibration p, wrong signs (200)": 0.5522388059701493,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6716417910447762,
+   "calibration p, wrong signs (200)": 0.472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 108,
+   "score": 2008,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71v",
+    "f73r"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.14925373134328357,
+   "calibration p, wrong signs (200)": 0.31840796019900497,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8059701492537313,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9950248756218906,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 140,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9601990049751243,
+   "calibration p, wrong signs (200)": 0.6517412935323383,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 2008,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71v",
+    "f73r"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.05970149253731343,
+   "calibration p, wrong signs (200)": 0.3582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 143,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.6417910447761194,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.09950248756218906,
+   "calibration p, wrong signs (200)": 0.3582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7512437810945274,
+   "calibration p, wrong signs (200)": 0.6517412935323383,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.845771144278607,
+   "calibration p, wrong signs (200)": 0.4626865671641791,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.15422885572139303,
+   "calibration p, wrong signs (200)": 0.3482587064676617,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6318407960199005,
+   "calibration p, wrong signs (200)": 0.6019900497512438,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9203980099502488,
+   "calibration p, wrong signs (200)": 0.7213930348258707,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.6965174129353234,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9850746268656716,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.7014925373134329,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 118,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8109452736318408,
+   "calibration p, wrong signs (200)": 0.6616915422885572,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 146,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7611940298507462,
+   "calibration p, wrong signs (200)": 0.40298507462686567,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 135,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9552238805970149,
+   "calibration p, wrong signs (200)": 0.5124378109452736,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.845771144278607,
+   "calibration p, wrong signs (200)": 0.6616915422885572,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.900497512437811,
+   "calibration p, wrong signs (200)": 0.6965174129353234,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8308457711442786,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 145,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.6069651741293532,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 145,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9402985074626866,
+   "calibration p, wrong signs (200)": 0.7064676616915423,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8656716417910447,
+   "calibration p, wrong signs (200)": 0.5970149253731343,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9701492537313433,
+   "calibration p, wrong signs (200)": 0.5870646766169154,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.3034825870646766,
+   "calibration p, wrong signs (200)": 0.527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 114,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7512437810945274,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 109,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8208955223880597,
+   "calibration p, wrong signs (200)": 0.6368159203980099,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 111,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9900497512437811,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.3781094527363184,
+   "calibration p, wrong signs (200)": 0.3383084577114428,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 137,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8507462686567164,
+   "calibration p, wrong signs (200)": 0.47761194029850745,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 152,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.6616915422885572,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 122,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9601990049751243,
+   "calibration p, wrong signs (200)": 0.5970149253731343,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 134,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8706467661691543,
+   "calibration p, wrong signs (200)": 0.5771144278606966,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.6616915422885572,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8955223880597015,
+   "calibration p, wrong signs (200)": 0.47761194029850745,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8955223880597015,
+   "calibration p, wrong signs (200)": 0.3582089552238806,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.5572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 118,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.4975124378109453,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.44776119402985076,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.13930348258706468,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8756218905472637,
+   "calibration p, wrong signs (200)": 0.6069651741293532,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 140,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9800995024875622,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.19900497512437812,
+   "calibration p, wrong signs (200)": 0.34328358208955223,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 142,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.6368159203980099,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 124,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8656716417910447,
+   "calibration p, wrong signs (200)": 0.42786069651741293,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9800995024875622,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8208955223880597,
+   "calibration p, wrong signs (200)": 0.6119402985074627,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.736318407960199,
+   "calibration p, wrong signs (200)": 0.4129353233830846,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 119,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.681592039800995,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 111,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.32338308457711445,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.4527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6965174129353234,
+   "calibration p, wrong signs (200)": 0.5373134328358209,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 107,
+   "score": 2008,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71v",
+    "f73r"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.11940298507462686,
+   "calibration p, wrong signs (200)": 0.3482587064676617,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.22885572139303484,
+   "calibration p, wrong signs (200)": 0.5522388059701493,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9253731343283582,
+   "calibration p, wrong signs (200)": 0.6666666666666666,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 113,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.29850746268656714,
+   "calibration p, wrong signs (200)": 0.5074626865671642,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8606965174129353,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8407960199004975,
+   "calibration p, wrong signs (200)": 0.527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 1.0,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9900497512437811,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 109,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8059701492537313,
+   "calibration p, wrong signs (200)": 0.6019900497512438,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 103,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7114427860696517,
+   "calibration p, wrong signs (200)": 0.5472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8706467661691543,
+   "calibration p, wrong signs (200)": 0.6268656716417911,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7064676616915423,
+   "calibration p, wrong signs (200)": 0.3781094527363184,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 121,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9054726368159204,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 154,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71v",
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.12935323383084577,
+   "calibration p, wrong signs (200)": 0.3034825870646766,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 111,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.6417910447761194,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9900497512437811,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 2010,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f73v"
+   ],
+   "letters fixed": 9,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.11442786069651742,
+   "calibration p, wrong signs (200)": 0.0845771144278607,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8955223880597015,
+   "calibration p, wrong signs (200)": 0.44776119402985076,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9950248756218906,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 101,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9950248756218906,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 122,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.6318407960199005,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 119,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.19900497512437812,
+   "calibration p, wrong signs (200)": 0.5174129353233831,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 143,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.6517412935323383,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 143,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.3034825870646766,
+   "calibration p, wrong signs (200)": 0.42786069651741293,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 117,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9104477611940298,
+   "calibration p, wrong signs (200)": 0.6218905472636815,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.48756218905472637,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 134,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9203980099502488,
+   "calibration p, wrong signs (200)": 0.5223880597014925,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 146,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.835820895522388,
+   "calibration p, wrong signs (200)": 0.5124378109452736,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 114,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8109452736318408,
+   "calibration p, wrong signs (200)": 0.47761194029850745,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 116,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.7263681592039801,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 118,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6517412935323383,
+   "calibration p, wrong signs (200)": 0.48258706467661694,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 102,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9552238805970149,
+   "calibration p, wrong signs (200)": 0.572139303482587,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.43283582089552236,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9353233830845771,
+   "calibration p, wrong signs (200)": 0.4527363184079602,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 139,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7860696517412935,
+   "calibration p, wrong signs (200)": 0.44776119402985076,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6965174129353234,
+   "calibration p, wrong signs (200)": 0.5522388059701493,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.24378109452736318,
+   "calibration p, wrong signs (200)": 0.2736318407960199,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.15
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7910447761194029,
+   "calibration p, wrong signs (200)": 0.5920398009950248,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 137,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.6218905472636815,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.39800995024875624,
+   "calibration p, wrong signs (200)": 0.42786069651741293,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 140,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9203980099502488,
+   "calibration p, wrong signs (200)": 0.7213930348258707,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 127,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.1044776119402985,
+   "calibration p, wrong signs (200)": 0.2835820895522388,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 134,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9552238805970149,
+   "calibration p, wrong signs (200)": 0.8258706467661692,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 142,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f73r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9601990049751243,
+   "calibration p, wrong signs (200)": 0.6915422885572139,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 122,
+   "score": 1104,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 4,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.24378109452736318,
+   "calibration p, wrong signs (200)": 0.2885572139303483,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 132,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f71r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.05472636815920398,
+   "calibration p, wrong signs (200)": 0.21890547263681592,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 133,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7611940298507462,
+   "calibration p, wrong signs (200)": 0.6318407960199005,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6965174129353234,
+   "calibration p, wrong signs (200)": 0.5223880597014925,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 147,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6915422885572139,
+   "calibration p, wrong signs (200)": 0.6368159203980099,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9850746268656716,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9800995024875622,
+   "calibration p, wrong signs (200)": 0.5024875621890548,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1105,
+   "signs matched": 1,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v1",
+    "f71r"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.1890547263681592,
+   "calibration p, wrong signs (200)": 0.5671641791044776,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.11
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 112,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8706467661691543,
+   "calibration p, wrong signs (200)": 0.5074626865671642,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 137,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9950248756218906,
+   "calibration p, wrong signs (200)": 0.8955223880597015,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f71r",
+    "f71v"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.17412935323383086,
+   "calibration p, wrong signs (200)": 0.19900497512437812,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 137,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7213930348258707,
+   "calibration p, wrong signs (200)": 0.3482587064676617,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.1
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9850746268656716,
+   "calibration p, wrong signs (200)": 0.7860696517412935,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.13
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 144,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9751243781094527,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 136,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.05472636815920398,
+   "calibration p, wrong signs (200)": 0.23383084577114427,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8507462686567164,
+   "calibration p, wrong signs (200)": 0.39303482587064675,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 129,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8955223880597015,
+   "calibration p, wrong signs (200)": 0.5870646766169154,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.6965174129353234,
+   "calibration p, wrong signs (200)": 0.48756218905472637,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 128,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f70v1"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.2537313432835821,
+   "calibration p, wrong signs (200)": 0.2935323383084577,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 120,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8955223880597015,
+   "calibration p, wrong signs (200)": 0.5522388059701493,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 138,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.8855721393034826,
+   "calibration p, wrong signs (200)": 0.6069651741293532,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 131,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9303482587064676,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.12
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 110,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 0.9701492537313433,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.05
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 116,
+   "score": 1005,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71v"
+   ],
+   "letters fixed": 5,
+   "shape ok": false,
+   "calibration p, words moved (200)": 1.0,
+   "calibration p, wrong signs (200)": 1.0,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 125,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9502487562189055,
+   "calibration p, wrong signs (200)": 0.5522388059701493,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.09
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 114,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.7960199004975125,
+   "calibration p, wrong signs (200)": 0.6169154228855721,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 130,
+   "score": 2009,
+   "signs matched": 2,
+   "pages matched": 2,
+   "matched pages": [
+    "f70v2",
+    "f73r"
+   ],
+   "letters fixed": 8,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.0945273631840796,
+   "calibration p, wrong signs (200)": 0.3283582089552239,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.06
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 141,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9054726368159204,
+   "calibration p, wrong signs (200)": 0.5472636815920398,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.07
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 126,
+   "score": 1006,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f71r"
+   ],
+   "letters fixed": 6,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9502487562189055,
+   "calibration p, wrong signs (200)": 0.8656716417910447,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.14
+  },
+  {
+   "named pages": [],
+   "merge class": null,
+   "pairs in graph": 143,
+   "score": 1007,
+   "signs matched": 1,
+   "pages matched": 1,
+   "matched pages": [
+    "f70v2"
+   ],
+   "letters fixed": 7,
+   "shape ok": false,
+   "calibration p, words moved (200)": 0.9154228855721394,
+   "calibration p, wrong signs (200)": 0.5621890547263682,
+   "main test passed (words moved)": null,
+   "check passed (wrong signs)": null,
+   "lead": false,
+   "seconds": 0.08
+  }
+ ],
+ "calibration": {
+  "calibration p, words moved (200)": {
+   "share p <= 0.05": 0.003,
+   "share p <= 0.01": 0.0
+  },
+  "calibration p, wrong signs (200)": {
+   "share p <= 0.05": 0.003,
+   "share p <= 0.01": 0.003
+  }
+ }
+}
