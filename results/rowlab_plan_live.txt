@@ -1,0 +1,7 @@
+2026-12-27T04:27:23Z public copy1 commit 5b5a6958a1a3f3c3eacaeca669714b1bf35f039c plan http 200 run-script sha256 6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4 match yes
+2026-12-27T04:27:24Z public copy2 commit 5b5a6958a1a3f3c3eacaeca669714b1bf35f039c plan http 200 run-script sha256 6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4 match yes
+2026-12-27T04:37:25Z public copy1 commit 5b5a6958a1a3f3c3eacaeca669714b1bf35f039c plan http 200 run-script sha256 6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4 match yes
+2026-12-27T04:37:25Z public copy2 commit 5b5a6958a1a3f3c3eacaeca669714b1bf35f039c plan http 200 run-script sha256 6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4 match yes
+2026-12-27T04:41:29Z public copy1 commit 5b5a6958a1a3f3c3eacaeca669714b1bf35f039c run-script sha256 6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4 match yes
+2026-12-27T04:41:29Z public copy2 commit 5b5a6958a1a3f3c3eacaeca669714b1bf35f039c run-script sha256 6a1313ea0e8782b6b8bde5d82f62ebf708f23c28900871d70bd7dd1a0892dfd4 match yes
+2026-12-27T04:41:29Z note: the two checks at 04:41:29Z were made after the run, by mistake, when the background job was reported stopped for low memory and it was not yet known that it had already finished. The test ran once, at 04:37:26Z (results/rowlab_go.txt), ten minutes after the first live check. Nothing was run a second time: the run script refuses when a result exists.

@@ -1,5 +1,7 @@
 # The row-label test: plan, proof on fake pages, and fixed pass marks
 
+Run on 27 December 2026 (UTC): result in [ROWLAB-RESULT.md](ROWLAB-RESULT.md).
+
 Plan written 26 December 2026.
 
 **This is a plan. Nothing has been run on the real recipe pages.** No test number has been worked out on any real

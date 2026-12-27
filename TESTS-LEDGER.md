@@ -28,6 +28,8 @@ Update, 26 December 2026: the zodiac-name test adds 48 counted tests on the book
 
 Update, 27 December 2026 (UTC): the recipe-label test adds 7 counted tests on the book (4 claims on the ten open recipe pages; Holm at 0.05 over the 7; the two claim B tests pass, the other five do not; verdicts A nothing, B lead, C nothing, D nothing) ([RECIPE-RESULT.md](RECIPE-RESULT.md)). Its fake-page proof and the recount of claim B's two shares are not counted. So the floor rises to at least about 5,463 (5,228 stated + 7 = 5,235 stated, plus the 228 estimated).
 
+Update, 27 December 2026 (UTC): the row-label test adds 9 counted tests on the book (3 questions, row, page and neighbour, on the plant-part labels of the ten open recipe pages; Holm at 0.05 over the 9; none passes, smallest 0.059 against 0.0056; verdicts row nothing, page nothing, neighbour nothing) ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)). Its fake-page proof is a method check and is not counted, and neither is the plain count of jar words (`src/recipe_jar_describe.py`), which has no chance test. So the floor rises to at least about 5,472 (5,235 stated + 9 = 5,244 stated, plus the 228 estimated).
+
 If every one of those tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
 Most of our strong results sit far beyond those bars, so they do not depend on luck. The borderline ones do, and a few write-ups say so themselves.

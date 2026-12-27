@@ -8,7 +8,7 @@ Every one of these needs something counted from the pictures. Those counts must 
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
-Last updated: 27 December 2026 (UTC).
+Last updated: 27 December 2026 (UTC), after the row-label test.
 
 ## First in line
 
@@ -21,7 +21,7 @@ Last updated: 27 December 2026 (UTC).
 
 | Status | Test | What is compared | From |
 |---|---|---|---|
-| planned, run pending | Do labels in the same row resemble each other? | Shared first two signs, last two signs and spelling closeness, inside a row against other rows on the same page. 9 tests, pass marks fixed | [ROWLAB-PLAN.md](ROWLAB-PLAN.md), from a reader's question |
+| done: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) | Do labels in the same row resemble each other? | Shared first two signs, last two signs and spelling closeness, inside a row against other rows on the same page. 9 tests, pass marks fixed | [ROWLAB-PLAN.md](ROWLAB-PLAN.md), from a reader's question |
 | noted (a count, no chance test) | Are the jar words all different, and do they match anything? | On the ten open recipe pages: 19 jar words, all different; 1 is also a plant-part label (on another page); none is in any recipe paragraph; 16 appear nowhere else in the open pages. Program: `src/recipe_jar_describe.py`, numbers: `results/recipe_jar_describe.json` | A reader's question |
 | backlog | Passage length against number of drawings | Words in a jar's passage against the number of drawings in its row, for every jar | Community note; round 13 (five models picked it as most useful, four as most likely to fool us, because page space may set the length) |
 | backlog | The order label words appear in a passage | Left to right, right to left, or no order, against shuffled orders. Only worth running if labels turn up in their own passage at all | Community note; round 13 |

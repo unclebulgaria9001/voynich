@@ -1,0 +1,336 @@
+{
+ "what": "row-label test, one real run on the open recipe pages (plan: ROWLAB-PLAN.md)",
+ "open recipe pages": [
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v2",
+  "f89v1",
+  "f100r",
+  "f100v",
+  "f101r",
+  "f101v"
+ ],
+ "shape": {
+  "pages with plant labels": 9,
+  "plant label words": 124,
+  "row sizes by page": {
+   "f88r": [
+    5,
+    5,
+    3
+   ],
+   "f88v": [
+    5,
+    3,
+    3
+   ],
+   "f89r1": [
+    4,
+    5,
+    3
+   ],
+   "f89r2": [
+    4,
+    4,
+    5,
+    4
+   ],
+   "f89v2": [
+    5,
+    4,
+    4
+   ],
+   "f89v1": [
+    3,
+    4
+   ],
+   "f100r": [
+    13,
+    6
+   ],
+   "f100v": [
+    14
+   ],
+   "f101v": [
+    18
+   ]
+  },
+  "label lengths by page and row (signs)": {
+   "f88r": [
+    [
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    [
+     4,
+     4,
+     4,
+     6,
+     5
+    ],
+    [
+     4,
+     2,
+     6
+    ]
+   ],
+   "f88v": [
+    [
+     5,
+     4,
+     4,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     6
+    ],
+    [
+     7,
+     7,
+     8
+    ]
+   ],
+   "f89r1": [
+    [
+     4,
+     5,
+     6,
+     11
+    ],
+    [
+     3,
+     3,
+     7,
+     6,
+     3
+    ],
+    [
+     6,
+     8,
+     7
+    ]
+   ],
+   "f89r2": [
+    [
+     4,
+     7,
+     11,
+     6
+    ],
+    [
+     4,
+     3,
+     2,
+     9
+    ],
+    [
+     5,
+     4,
+     5,
+     7,
+     7
+    ],
+    [
+     6,
+     6,
+     6,
+     8
+    ]
+   ],
+   "f89v2": [
+    [
+     4,
+     7,
+     6,
+     4,
+     5
+    ],
+    [
+     5,
+     4,
+     7,
+     8
+    ],
+    [
+     6,
+     4,
+     5,
+     6
+    ]
+   ],
+   "f89v1": [
+    [
+     7,
+     5,
+     7
+    ],
+    [
+     7,
+     4,
+     6,
+     9
+    ]
+   ],
+   "f100r": [
+    [
+     9,
+     7,
+     5,
+     6,
+     3,
+     3,
+     7,
+     5,
+     7,
+     5,
+     5,
+     5,
+     5
+    ],
+    [
+     6,
+     5,
+     4,
+     6,
+     5,
+     5
+    ]
+   ],
+   "f100v": [
+    [
+     5,
+     4,
+     5,
+     5,
+     8,
+     7,
+     5,
+     4,
+     5,
+     6,
+     5,
+     6,
+     3,
+     5
+    ]
+   ],
+   "f101v": [
+    [
+     7,
+     6,
+     4,
+     4,
+     5,
+     4,
+     6,
+     5,
+     6,
+     4,
+     4,
+     6,
+     6,
+     6,
+     5,
+     6,
+     4,
+     6
+    ]
+   ]
+  },
+  "row and page families: pages with 2+ rows": 7,
+  "row family: rows with 2+ labels": 20,
+  "row family: same-row pairs": 210,
+  "page family: same-page different-row pairs": 395,
+  "neighbour family: rows with 3+ labels": 22,
+  "neighbour family: neighbour pairs": 102,
+  "neighbour family: other same-row pairs": 352
+ },
+ "shuffles": 10000,
+ "seed": 20261231,
+ "tests": {
+  "R_first": {
+   "observed": 0.0874,
+   "null_mean": 0.0948,
+   "null_95": 0.1358,
+   "p": 0.595940405959404
+  },
+  "R_last": {
+   "observed": 0.0376,
+   "null_mean": 0.052,
+   "null_95": 0.084,
+   "p": 0.7832216778322167
+  },
+  "R_spell": {
+   "observed": 0.2068,
+   "null_mean": 0.2143,
+   "null_95": 0.235,
+   "p": 0.7219278072192781
+  },
+  "P_first": {
+   "observed": 0.0972,
+   "null_mean": 0.0692,
+   "null_95": 0.099,
+   "p": 0.059494050594940506
+  },
+  "P_last": {
+   "observed": 0.0468,
+   "null_mean": 0.0592,
+   "null_95": 0.0855,
+   "p": 0.7912208779122087
+  },
+  "P_spell": {
+   "observed": 0.2083,
+   "null_mean": 0.2114,
+   "null_95": 0.2289,
+   "p": 0.6096390360963904
+  },
+  "N_first": {
+   "observed": 0.0131,
+   "null_mean": 0.0005,
+   "null_95": 0.0877,
+   "p": 0.43945605439456054
+  },
+  "N_last": {
+   "observed": 0.0311,
+   "null_mean": -0.0001,
+   "null_95": 0.0452,
+   "p": 0.14138586141385862
+  },
+  "N_spell": {
+   "observed": 0.0108,
+   "null_mean": -0.0001,
+   "null_95": 0.0482,
+   "p": 0.36276372362763726
+  }
+ },
+ "passes_holm": {
+  "P_first": false,
+  "N_last": false,
+  "N_spell": false,
+  "N_first": false,
+  "R_first": false,
+  "P_spell": false,
+  "R_spell": false,
+  "R_last": false,
+  "P_last": false
+ },
+ "power at strong": {
+  "R": 1.0,
+  "P": 1.0,
+  "N": 1.0
+ },
+ "verdicts": {
+  "row": "nothing",
+  "page": "nothing",
+  "neighbour": "nothing"
+ },
+ "test count": 9
+}
