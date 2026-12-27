@@ -11,6 +11,14 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
+## See the pages yourself
+
+- **Every page, in full detail:** [Yale's Beinecke Library scans](https://collections.library.yale.edu/catalog/2002046). The library owns the book and lets anyone view and zoom every page.
+- **The whole book as one strip you can scroll and zoom:** [the Voynich Manuscript Voyager](https://www.jasondavies.com/voynich/), by Jason Davies, built on the same scans. Easier on a phone.
+- **The library's own introduction to the book:** [Beinecke highlights: the Voynich manuscript](https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript).
+
+Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso (the back). The folio number is written small at the top right of each leaf. The recipe pages with jars are folios 88, 89 and 99 to 102.
+
 ## Where things stand, 26 December 2026
 
 - A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept

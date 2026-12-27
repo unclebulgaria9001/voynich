@@ -314,3 +314,5 @@ picture-and-text test first; none has been used yet. Links are general reference
 | Gart der Gesundheit (printed 1485) | https://en.wikipedia.org/wiki/Gart_der_Gesundheit |
 | Circa instans | https://en.wikipedia.org/wiki/Circa_Instans |
 | The Carrara Herbal (Padua, about 1400) | Named by two models; no reference page checked |
+
+- The Voynich Manuscript Voyager, by Jason Davies: https://www.jasondavies.com/voynich/ . A page viewer built on the Beinecke Library scans. Linked from the front page for readers; nothing from it is used in our tests.
