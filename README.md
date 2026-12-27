@@ -269,6 +269,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND10.md](ROUND10.md) | Panel round 10: which findings could be the typist's and not the book's |
 | [ROUND11.md](ROUND11.md) | Panel round 11: what sets a page's spelling |
 | [ROUND12.md](ROUND12.md) | Panel round 12: how to test a dictionary match and plant names honestly |
+| [ROUND13.md](ROUND13.md) | Panel round 13: tests that tie the pictures to the text, without reading any word (nothing tested yet) |
 | `src/`, `tests/` | The code and its tests |
 | `check/`, `check2/` | A second AI agent's own code and output, repeating the main numbers |
 | `data/` | The manuscript text, the comparison books and the made-up texts |

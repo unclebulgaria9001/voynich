@@ -28,6 +28,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 26 December 2026: the zodiac-name test, run once by the plan published first in [ZODIAC-PLAN.md](ZODIAC-PLAN.md), found nothing: none of 48 runs passed the Holm mark (closest 0.040 against a mark of 0.00104, from the vowel-less family, which by the plan can only say "cannot tell"). This rules out only sign, month or planet names on nearly every open zodiac page under one shared plain letter-for-sign code, in the eight languages tried; names on half the pages, other codes, other spellings and the six held-back zodiac panels stay open ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)).
 
+26 December 2026: panel round 13 asked all 13 AI models how to test the tie between the pictures and the text without reading any word. Nothing was tested. Most useful planned tests: labels in their own jar's passage, and passage length against number of drawings (5 of 13 each); counts on the bathing pages and zodiac rings were the commonest new ideas; middle estimate of a real link 15% (range 5% to 25%). The recipe-page counts behind the round come from a video and are unchecked ([ROUND13.md](ROUND13.md)).
+
 ## The picture so far
 
 1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
