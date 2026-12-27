@@ -432,6 +432,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [WHEEL-RESULT.md](WHEEL-RESULT.md) | The result: nothing. The labels do not fit months, signs, numbers or weekdays under a simple code |
 | [ROUND18.md](ROUND18.md) | Round 18: eleven Claude models suggested ways to find a key, and ways the book could use a "salt" (a setting that changes from one part to the next). Their ideas grouped, checked against what is already tested, and a shortlist. Ideas only, nothing tested, one model family |
 | [FLAIR-PLAN.md](FLAIR-PLAN.md) | A plan, not run: could decorated first letters, or the single signs on folios 57 verso and 66 recto, act as a setting? At most five tests |
+| [SHAPE-PLAN.md](SHAPE-PLAN.md) | Does the sheet likeness survive in word shapes, which a sign-swap key cannot change? A key would lose it, a habit would keep it. Proved on made-up books, not yet run |
 | [MILD-PLAN.md](MILD-PLAN.md) | The mild form of the salt idea (a few spellings set per sheet). Proved on made-up books: cannot tell, because 35 sheets is too few. Not run |
 | [FLAIR-PROOF.md](FLAIR-PROOF.md) | The proof on made-up books. The letter test cannot tell, because the drawn shape is nearly the letter over again; it will not be run. Four small sign tests may run, and have not |
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |

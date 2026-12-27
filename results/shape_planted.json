@@ -1,0 +1,478 @@
+{
+ "what": "word-shape sheet test, planted proof on made-up books (confirm stage)",
+ "shape value": "shape+ranked",
+ "measures": [
+  "len",
+  "shape",
+  "rep",
+  "rstart",
+  "rend",
+  "rsigns"
+ ],
+ "marks": {
+  "P_HIGH": 0.03,
+  "P_LOW": 0.35
+ },
+ "shuffles per book": 1000,
+ "rule": "wrong conclusion at most 5% and right conclusion at least 60% in every kind counted in the rule",
+ "passes the rule": true,
+ "cells": [
+  {
+   "kind": "null",
+   "x": 0,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "No sheet effect",
+   "group": "nothing shared",
+   "books": 1900,
+   "sign value, median": 0.001,
+   "sign chance-spreads, median": 0.01,
+   "shape chance-spreads, median": 0.03,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -3.17,
+    0.05,
+    2.3
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -1.61,
+    0.03,
+    1.66
+   ],
+   "rates": {
+    "more than a swap": 0.027,
+    "no shape effect": 0.636,
+    "cannot tell": 0.337
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.636,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.027,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "null",
+   "x": 0,
+   "y": 0,
+   "sigma": 0.7,
+   "name": "No sheet effect, quieter leaves",
+   "group": "nothing shared",
+   "books": 800,
+   "sign value, median": -0.003,
+   "sign chance-spreads, median": -0.03,
+   "shape chance-spreads, median": 0.02,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -3.39,
+    0.02,
+    2.24
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -1.71,
+    0.02,
+    1.72
+   ],
+   "rates": {
+    "more than a swap": 0.043,
+    "no shape effect": 0.645,
+    "cannot tell": 0.312
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.645,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.043,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "swap2",
+   "x": 0.25,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "Small swap: a quarter of the sheets trade two common signs",
+   "group": "swap",
+   "books": 500,
+   "sign value, median": 0.39,
+   "sign chance-spreads, median": 2.98,
+   "shape chance-spreads, median": -0.02,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.83,
+    -0.01,
+    0.58
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -1.65,
+    -0.02,
+    1.66
+   ],
+   "rates": {
+    "more than a swap": 0.03,
+    "no shape effect": 0.626,
+    "cannot tell": 0.344
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.626,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.03,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "swap2",
+   "x": 0.25,
+   "y": 0,
+   "sigma": 0.7,
+   "name": "The same, quieter leaves",
+   "group": "swap",
+   "books": 200,
+   "sign value, median": 0.428,
+   "sign chance-spreads, median": 3.4,
+   "shape chance-spreads, median": 0.07,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.74,
+    0.02,
+    0.48
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -1.71,
+    0.07,
+    1.76
+   ],
+   "rates": {
+    "more than a swap": 0.03,
+    "no shape effect": 0.61,
+    "cannot tell": 0.36
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.61,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.03,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "swaplook",
+   "x": 1,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "Small swap of look-alike signs on every sheet",
+   "group": "swap",
+   "books": 500,
+   "sign value, median": 0.564,
+   "sign chance-spreads, median": 3.78,
+   "shape chance-spreads, median": -0.08,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.63,
+    -0.02,
+    0.42
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -1.73,
+    -0.08,
+    1.72
+   ],
+   "rates": {
+    "more than a swap": 0.034,
+    "no shape effect": 0.658,
+    "cannot tell": 0.308
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.658,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.034,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "swapfull",
+   "x": 0,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "Full swap: every sheet its own mixed alphabet",
+   "group": "swap",
+   "books": 400,
+   "sign value, median": 2.308,
+   "sign chance-spreads, median": 7.7,
+   "shape chance-spreads, median": -0.0,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.21,
+    -0.0,
+    0.22
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -1.64,
+    -0.0,
+    1.74
+   ],
+   "rates": {
+    "more than a swap": 0.037,
+    "no shape effect": 0.657,
+    "cannot tell": 0.305
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.657,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.037,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "habitsign",
+   "x": 0.5,
+   "y": 0,
+   "sigma": 0.7,
+   "name": "Habit in signs only, at the reference size",
+   "group": "habit",
+   "books": 400,
+   "sign value, median": 0.436,
+   "sign chance-spreads, median": 3.78,
+   "shape chance-spreads, median": 2.54,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    0.3,
+    0.67,
+    0.96
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    0.92,
+    2.54,
+    3.84
+   ],
+   "rates": {
+    "more than a swap": 0.75,
+    "no shape effect": 0.022,
+    "cannot tell": 0.228
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.75,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.022,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "habit",
+   "x": 0.45,
+   "y": 0,
+   "sigma": 0.735,
+   "name": "General habit (signs and words), at the reference size",
+   "group": "habit",
+   "books": 400,
+   "sign value, median": 0.466,
+   "sign chance-spreads, median": 3.87,
+   "shape chance-spreads, median": 2.57,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    0.27,
+    0.65,
+    0.97
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    0.87,
+    2.57,
+    3.89
+   ],
+   "rates": {
+    "more than a swap": 0.738,
+    "no shape effect": 0.018,
+    "cannot tell": 0.245
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.738,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.018,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "both",
+   "x": 0.25,
+   "y": 0.45,
+   "sigma": 0.735,
+   "name": "Both: reference habit and a small swap on a quarter of the sheets",
+   "group": "both",
+   "books": 200,
+   "sign value, median": 0.743,
+   "sign chance-spreads, median": 5.16,
+   "shape chance-spreads, median": 2.63,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    0.22,
+    0.52,
+    0.77
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    1.13,
+    2.63,
+    3.93
+   ],
+   "rates": {
+    "more than a swap": 0.795,
+    "no shape effect": 0.01,
+    "cannot tell": 0.195
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.795,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.01,
+   "counted in the rule": true,
+   "meets the rule": true
+  },
+  {
+   "kind": "both",
+   "x": 0.12,
+   "y": 0.25,
+   "sigma": 0.8,
+   "name": "Both at about half size each",
+   "group": "outside the rule",
+   "books": 200,
+   "sign value, median": 0.45,
+   "sign chance-spreads, median": 3.39,
+   "shape chance-spreads, median": 1.44,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.07,
+    0.44,
+    0.86
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -0.15,
+    1.44,
+    2.98
+   ],
+   "rates": {
+    "more than a swap": 0.33,
+    "no shape effect": 0.135,
+    "cannot tell": 0.535
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.33,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.135,
+   "counted in the rule": false
+  },
+  {
+   "kind": "habit",
+   "x": 0.3,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "General habit at the sheet test's own 'medium'",
+   "group": "outside the rule",
+   "books": 200,
+   "sign value, median": 0.376,
+   "sign chance-spreads, median": 3.03,
+   "shape chance-spreads, median": 1.84,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    0.02,
+    0.62,
+    1.0
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    0.06,
+    1.84,
+    3.27
+   ],
+   "rates": {
+    "more than a swap": 0.47,
+    "no shape effect": 0.075,
+    "cannot tell": 0.455
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.47,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.075,
+   "counted in the rule": false
+  },
+  {
+   "kind": "habitsign",
+   "x": 0.3,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "Habit in signs only at the sheet test's 'medium'",
+   "group": "outside the rule",
+   "books": 200,
+   "sign value, median": 0.305,
+   "sign chance-spreads, median": 2.57,
+   "shape chance-spreads, median": 1.36,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.14,
+    0.55,
+    1.0
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -0.28,
+    1.36,
+    3.02
+   ],
+   "rates": {
+    "more than a swap": 0.3,
+    "no shape effect": 0.205,
+    "cannot tell": 0.495
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.3,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.205,
+   "counted in the rule": false
+  },
+  {
+   "kind": "four",
+   "x": 1.5,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "Habit in the four known spelling choices only",
+   "group": "outside the rule",
+   "books": 200,
+   "sign value, median": 0.647,
+   "sign chance-spreads, median": 4.24,
+   "shape chance-spreads, median": 1.97,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    0.06,
+    0.48,
+    0.78
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    0.23,
+    1.97,
+    3.4
+   ],
+   "rates": {
+    "more than a swap": 0.525,
+    "no shape effect": 0.07,
+    "cannot tell": 0.405
+   },
+   "right conclusion": "more than a swap",
+   "right rate": 0.525,
+   "wrong conclusion": "no shape effect",
+   "wrong rate": 0.07,
+   "counted in the rule": false
+  },
+  {
+   "kind": "look",
+   "x": 1,
+   "y": 0,
+   "sigma": 0.9,
+   "name": "Preference between look-alike signs only (swap-like by nature)",
+   "group": "outside the rule",
+   "books": 200,
+   "sign value, median": 0.434,
+   "sign chance-spreads, median": 3.14,
+   "shape chance-spreads, median": 0.44,
+   "ratio shape/sign chance-spreads, 5th 50th 95th": [
+    -0.35,
+    0.13,
+    0.56
+   ],
+   "shape chance-spreads, 5th 50th 95th": [
+    -0.93,
+    0.44,
+    1.78
+   ],
+   "rates": {
+    "more than a swap": 0.045,
+    "no shape effect": 0.47,
+    "cannot tell": 0.485
+   },
+   "right conclusion": "no shape effect",
+   "right rate": 0.47,
+   "wrong conclusion": "more than a swap",
+   "wrong rate": 0.045,
+   "counted in the rule": false
+  }
+ ]
+}

@@ -151,3 +151,12 @@ src/mild_marks.py -text
 src/mild_summary.py -text
 results/mild_marks.json -text
 results/mild_planted.json -text
+src/shape_core.py -text
+src/shape_plant.py -text
+src/shape_size.py -text
+src/shape_planted_summary.py -text
+src/shape_plan.py -text
+src/shape_real.py -text
+results/shape_planted.json -text
+results/shape_plan.json -text
+results/shape_size.json -text
