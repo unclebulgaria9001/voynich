@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 900" width="1040" height="900" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How the panel of 13 AI models is used in this project</title>
+<desc id="d">We write one question with the evidence so far. Thirteen AI models from eight labs each answer alone. In the critique rounds they judge the pooled ideas without knowing whose is whose. We count where they agree and disagree, pick tests, fix a plan and pass marks, prove the test on fake pages, run it once, and publish the result. The panel suggests; the numbers decide.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#111827"/></marker></defs>
+<rect width="1040" height="900" fill="#fff"/>
+<text x="40" y="44" font-size="25" font-weight="700" fill="#111827">How the panel of 13 AI models is used</text>
+<text x="40" y="72" font-size="15" fill="#4b5563">The panel suggests and criticises. It never decides a result: the numbers do.</text>
+<text x="40" y="112" font-size="17" font-weight="700" fill="#111827">A. Ask</text>
+<rect x="40" y="126" width="300" height="112" rx="10" fill="#fae8ff" stroke="#c026d3" stroke-width="2"/>
+<text x="190.0" y="154" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">1. We write one brief</text>
+<text x="190.0" y="175" font-size="14" text-anchor="middle" fill="#111827">One question, the evidence so far,</text>
+<text x="190.0" y="196" font-size="14" text-anchor="middle" fill="#111827">and what would change our mind</text>
+<rect x="370" y="126" width="300" height="112" rx="10" fill="#e0f7fb" stroke="#0891b2" stroke-width="2"/>
+<text x="520.0" y="154" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">2. Thirteen models answer</text>
+<text x="520.0" y="175" font-size="14" text-anchor="middle" fill="#111827">Each one alone. None sees</text>
+<text x="520.0" y="196" font-size="14" text-anchor="middle" fill="#111827">another model's answer</text>
+<rect x="700" y="126" width="300" height="112" rx="10" fill="#e0f7fb" stroke="#0891b2" stroke-width="2"/>
+<text x="850.0" y="154" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">3. They criticise the pool</text>
+<text x="850.0" y="175" font-size="14" text-anchor="middle" fill="#111827">In the critique rounds, without</text>
+<text x="850.0" y="196" font-size="14" text-anchor="middle" fill="#111827">being told whose idea is whose</text>
+<line x1="342" y1="182" x2="366" y2="182" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="672" y1="182" x2="696" y2="182" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="40" y="258" width="960" height="66" rx="10" fill="#fff" stroke="#0891b2" stroke-width="2"/>
+<text x="520" y="284" font-size="14" font-weight="700" text-anchor="middle" fill="#111827">The panel: 13 models from eight labs</text>
+<text x="520" y="308" font-size="13" text-anchor="middle" fill="#4b5563">Opus 4.8, Opus 5.5, Sonnet 5.5, Fable 5, Fable 5.2, GPT-5, DeepSeek V3.1, DeepSeek R1, Llama 3.3 70B, Grok 4.7, Mistral Large, Qwen3 235B, Gemini 3.1 Pro</text>
+<text x="40" y="372" font-size="17" font-weight="700" fill="#111827">B. Count</text>
+<rect x="40" y="386" width="460" height="112" rx="10" fill="#fae8ff" stroke="#c026d3" stroke-width="2"/>
+<text x="270.0" y="414" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">4. We count the answers</text>
+<text x="270.0" y="435" font-size="14" text-anchor="middle" fill="#111827">How many models agree, who disagrees and why.</text>
+<text x="270.0" y="456" font-size="14" text-anchor="middle" fill="#111827">Every answer is published in full, with model names</text>
+<rect x="540" y="386" width="460" height="112" rx="10" fill="#fae8ff" stroke="#c026d3" stroke-width="2"/>
+<text x="770.0" y="414" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">5. We pick what to test</text>
+<text x="770.0" y="435" font-size="14" text-anchor="middle" fill="#111827">Ideas many models chose, plus lone objections</text>
+<text x="770.0" y="456" font-size="14" text-anchor="middle" fill="#111827">that would sink a finding if true</text>
+<line x1="502" y1="442" x2="536" y2="442" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M850 326 L850 352 L270 352 L270 382" fill="none" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<text x="40" y="546" font-size="17" font-weight="700" fill="#111827">C. Test</text>
+<rect x="40" y="560" width="300" height="124" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="190.0" y="588" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">6. Plan first</text>
+<text x="190.0" y="609" font-size="14" text-anchor="middle" fill="#111827">The measure, the comparison</text>
+<text x="190.0" y="630" font-size="14" text-anchor="middle" fill="#111827">and the pass mark are fixed</text>
+<text x="190.0" y="651" font-size="14" text-anchor="middle" fill="#111827">before anything is run</text>
+<rect x="370" y="560" width="300" height="124" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="520.0" y="588" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">7. Prove it on fakes</text>
+<text x="520.0" y="609" font-size="14" text-anchor="middle" fill="#111827">Hide a known answer in fake</text>
+<text x="520.0" y="630" font-size="14" text-anchor="middle" fill="#111827">pages. The test must find it,</text>
+<text x="520.0" y="651" font-size="14" text-anchor="middle" fill="#111827">and stay quiet when none is there</text>
+<rect x="700" y="560" width="300" height="124" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="850.0" y="588" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">8. Run once</text>
+<text x="850.0" y="609" font-size="14" text-anchor="middle" fill="#111827">On the real pages, with the</text>
+<text x="850.0" y="630" font-size="14" text-anchor="middle" fill="#111827">frozen code. Every test is</text>
+<text x="850.0" y="651" font-size="14" text-anchor="middle" fill="#111827">counted in the ledger</text>
+<line x1="342" y1="622" x2="366" y2="622" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="672" y1="622" x2="696" y2="622" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M770 500 L770 528 L190 528 L190 556" fill="none" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<text x="40" y="732" font-size="17" font-weight="700" fill="#111827">D. Report</text>
+<rect x="380" y="746" width="620" height="96" rx="10" fill="#e0f7fb" stroke="#0891b2" stroke-width="2"/>
+<text x="690.0" y="774" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">9. Publish the result, whatever it is</text>
+<text x="690.0" y="795" font-size="14" text-anchor="middle" fill="#111827">Only three verdicts: "lead", "nothing" or "cannot tell".</text>
+<text x="690.0" y="816" font-size="14" text-anchor="middle" fill="#111827">Failures are listed with everything else that was tried</text>
+<rect x="40" y="746" width="300" height="96" rx="10" fill="#fff" stroke="#4b5563" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="190.0" y="774" font-size="16" font-weight="700" text-anchor="middle" fill="#111827">10. Next round</text>
+<text x="190.0" y="795" font-size="14" text-anchor="middle" fill="#111827">The result goes into</text>
+<text x="190.0" y="816" font-size="14" text-anchor="middle" fill="#111827">the next brief</text>
+<line x1="850" y1="686" x2="850" y2="742" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="376" y1="794" x2="344" y2="794" stroke="#111827" stroke-width="2" marker-end="url(#ah)"/>
+<text x="40" y="876" font-size="14" fill="#4b5563">Magenta: our steps. Cyan: the panel and the published result. Yellow: the test rules. Dashed: the loop back to step 1.</text>
+</svg>

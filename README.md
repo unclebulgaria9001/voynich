@@ -125,6 +125,12 @@ The skills are **not yet proven**. Use them to explore, not to reach a verdict y
   ([BENCH-SCORE.md](BENCH-SCORE.md), [BENCH2-SCORE.md](BENCH2-SCORE.md)). The fix between them scored 41 of 48 on
   the first set, but that is a training score ([SKILLS-FIX.md](SKILLS-FIX.md)).
 
+## How the panel of 13 works
+
+![How the panel of 13 AI models is used: one brief, thirteen separate answers, blind critiques, a count, then a planned test proven on fakes and run once](docs/panel-of-13.svg)
+
+In words: we write one question with the evidence so far. Thirteen AI models from eight labs each answer alone, and in the critique rounds they judge the pooled ideas without being told whose is whose. We count where they agree and disagree and pick what to test. Each test gets a plan and pass mark first, is proven on fake pages, and is run once. The result is published whatever it is. The panel suggests; the numbers decide. Every round is listed under [Method and ledgers](#method-and-ledgers).
+
 ## Documents
 
 ### Start here

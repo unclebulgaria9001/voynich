@@ -4,6 +4,10 @@ This is the complete, unedited output of the brainstorm described in [CROSS-MODE
 
 ## The panel
 
+![How the panel of 13 AI models is used: one brief, thirteen separate answers, blind critiques, a count, then a planned test proven on fakes and run once](docs/panel-of-13.svg)
+
+In words: we write one question with the evidence so far. Thirteen AI models from eight labs each answer alone, and in the critique rounds they judge the pooled ideas without being told whose is whose. We count where they agree and disagree and pick what to test. Each test gets a plan and pass mark first, is proven on fake pages, and is run once. The result is published whatever it is. The panel suggests; the numbers decide.
+
 The brainstorm runs across thirteen AI models, from eight labs:
 
 * Opus 4.8
