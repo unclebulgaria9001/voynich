@@ -108,7 +108,7 @@ Open:
 3. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
    is run ([PLANTS-AI.md](PLANTS-AI.md)).
 
-The longer list is in [STATUS.md](STATUS.md).
+The longer list is in [STATUS.md](STATUS.md). Tests waiting their turn, each marked "backlog", are in [BACKLOG.md](BACKLOG.md).
 
 ## Use this on another text
 

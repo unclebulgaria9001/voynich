@@ -1,0 +1,56 @@
+# Backlog: tests waiting their turn
+
+These are ideas we have not tested. Each is marked "backlog" until it has a plan with a pass mark, a proof on fake
+pages, and one run. Being here does not mean we expect it to work. The panel's middle guess that any picture-and-text
+test finds a real link is 15% (range 5% to 25%, [ROUND13.md](ROUND13.md)).
+
+Every one of these needs something counted from the pictures. Those counts must be gathered first by counters who
+have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
+down beforehand ([ROUND13.md](ROUND13.md), question 3).
+
+Last updated: 26 December 2026.
+
+## First in line
+
+| Status | What would be done | Why it is first | From |
+|---|---|---|---|
+| backlog | **Blind recount of jars, rows, drawings and passages** on the open recipe pages | Six of 13 models said this would change their mind most, and every test below needs these counts | Round 13 |
+| backlog | **Prove the test on a readable book first:** a European herbal of the 1400s (a Tractatus de herbis copy), with the Badianus Manuscript as a one-page check, and the same book with its pictures shuffled as a control that must give "nothing" | Our tests are proven only on fake pages we made ourselves | Round 13; [community note](community/recipe-section-jars-and-passages.md) |
+
+## Recipe section (jars and plant parts)
+
+| Status | Test | What is compared | From |
+|---|---|---|---|
+| backlog | Passage length against number of drawings | Words in a jar's passage against the number of drawings in its row, for every jar | Community note; round 13 (five models picked it as most useful, four as most likely to fool us, because page space may set the length) |
+| backlog | The order label words appear in a passage | Left to right, right to left, or no order, against shuffled orders. Only worth running if labels turn up in their own passage at all | Community note; round 13 |
+| backlog | Same drawing, same word | Drawings that an outside counter marks as repeats: do they carry the same label? | Community note; round 13 (four models warned it could fool us) |
+| backlog | Passages paired with jars from blind counts | Repeat the label-in-own-passage test with pairing taken from the pictures, not from typing order | [RECIPE-PLAN.md](RECIPE-PLAN.md) lists this as a weakness |
+| backlog | Do passages equal jars more than luck gives? | The count of matching panels against a worked-out chance rate | Community note; five models warned this may only be page layout |
+
+## Elsewhere in the book
+
+| Status | Test | What is compared | From |
+|---|---|---|---|
+| backlog | Bathing pages: people, pools or tubes against nearby text | The number counted in a picture against the amount of text beside it | Round 13 (eight models); never tried |
+| backlog | Zodiac rings: figures against ring text | The number of figures in a ring against the words in that ring. Labels against figures is already fixed by layout, one label each ([CYCLES.md](CYCLES.md)) | Round 13 (ten models) |
+| backlog | Plant pages: drawn parts against amount of text | Number of drawn parts (roots, leaves, flowers) against words on the page | Round 13 (four models) |
+| backlog | Plant pages: drawn features guessed from the words | Whether a page shows flowers, or a root shape, predicted from its words alone and scored against a blind count | Round 13 (three models); close to an open round 11 idea |
+| backlog | Star pages: margin star type against its paragraph | The kind of star drawn beside a paragraph against that paragraph's words | Round 13 (three models) |
+| backlog | Zodiac figures: clothing or tub against the label's shape | A drawn feature of each figure against the form of its label | Round 13 (two models) |
+| backlog | Bathing tubes against how often a word repeats | Count of tubes against repeats in the nearby text | Round 13 (two models) |
+| backlog | Ideas from one model each | Fold-out rosettes; star diagrams; root shape against where the label falls | Round 13 |
+
+## Waiting on a decision, not on work
+
+| Status | Test | What it waits for |
+|---|---|---|
+| backlog | A key that changes with the page | Does the writing shift with something visible on the page, or at set points? Needs a plan |
+| backlog | Rare one-off signs near pictures | Do the book's odd one-off signs cluster near drawings? Needs a plan |
+
+## Rules for moving something out of the backlog
+
+1. Write the plan and the pass mark first, and publish them.
+2. Prove the test on fake pages, and where possible on a readable book.
+3. Run once. The verdict is "lead", "nothing" or "cannot tell".
+4. Add it to [TRIED.csv](TRIED.csv) and the count in [TESTS-LEDGER.md](TESTS-LEDGER.md), whatever it gave.
+5. Held-back leaves are never used. Recipe leaves f99 and f102 are among them.
