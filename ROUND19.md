@@ -60,6 +60,6 @@ Nothing ([SALT-RESULT.md](SALT-RESULT.md)). All 432 combinations made the pages 
 highest-scoring one by 4.93. A lead needed -1 or better. The other rule was close: p 0.011 against a mark of 0.010.
 
 This makes the bold form of the idea unlikely. The mild form, a few spellings chosen sheet by sheet, is still
-untested.
+untested. A test aimed at it is now being built on made-up books. It is not run on the real pages unless it passes there.
 
 AI wrote this, and no person has checked it.

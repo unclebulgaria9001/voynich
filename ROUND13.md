@@ -1,5 +1,11 @@
 # Round 13: tests that tie the pictures to the text, without reading any word
 
+**Update, 27 December 2026.** Three tests of this kind have since been run on the recipe pages. Labels against the text
+beside them gave three "nothing" and one lead ([RECIPE-RESULT.md](RECIPE-RESULT.md)). Labels in one row sharing word
+parts ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) and more drawings against longer text
+([PICREC-RESULT.md](PICREC-RESULT.md)) both found nothing. The label tests were then checked on a book that can be read
+([GERARD-PROOF.md](GERARD-PROOF.md)).
+
 The question: can we count something in a picture, keep it hidden, and predict it from the text alone (or the
 reverse)? A test like that needs no meaning for any word. It only asks whether the text knows about the pictures.
 

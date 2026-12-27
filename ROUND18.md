@@ -1,5 +1,11 @@
 # Round 18: ideas for a key, and for a "salt"
 
+**Update, 27 December 2026.** The round 19 loop these ideas fed into has been run once and found nothing
+([SALT-RESULT.md](SALT-RESULT.md)). Round 17's wheel searches found nothing too ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Where the
+tables below say "planned" for round 17 or round 19, read "run, nothing", except for the switch, the swap and the
+settings that round 19 dropped as too weak to test ([SALT-PLAN.md](SALT-PLAN.md)). A test for the mild form, a few
+spellings chosen sheet by sheet, is being built on made-up books.
+
 **Ideas only. Nothing was tested in this round.** This is a tally of what eleven AI models suggested, checked against
 what the project has already done. No idea here is a finding, and no word is given a meaning.
 

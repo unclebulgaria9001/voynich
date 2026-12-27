@@ -38,6 +38,10 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
 - A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
   back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
   comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
+- The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
+  ([SALT-RESULT.md](SALT-RESULT.md)). The labels on two sky wheels fit no list of months, zodiac signs, numbers or
+  weekdays under a simple code, in 65,272 tries ([WHEEL-RESULT.md](WHEEL-RESULT.md)). Milder keys, and codes where a
+  letter becomes several signs, are not ruled out.
 - Our reading workflow failed two blind tests on texts whose answers were sealed. The first: 18 of 48 points on 24
   texts (10 right, 4 partly right; the pass mark was 20 right). The second, after fixes: 14 of 39 right, 21 of 78
   points (the pass mark was 33 right) ([BENCH-SCORE.md](BENCH-SCORE.md), [BENCH2-SCORE.md](BENCH2-SCORE.md)).
@@ -219,12 +223,12 @@ Open:
 1. The one-time run on the held-back leaves, after the 24-hour wait for comments
    ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)). After it, the held-back pages are described and added to
    [PAGES.md](PAGES.md).
-2. A test for the mild form of the "salt" idea: a few spellings chosen sheet by sheet. It is proved on made-up books
-   first ([ROUND18.md](ROUND18.md), shortlist). After it, perhaps, a look at the decorated letters as a key or setting
+2. A test for the mild form of the "salt" idea: a few spellings chosen sheet by sheet. It is being built and proved on
+   made-up books first ([ROUND18.md](ROUND18.md), shortlist). After it, perhaps, a look at the decorated letters as a key or setting
    ([BACKLOG.md](BACKLOG.md)).
-3. Proposed, not approved: a second held-back plan that would check 7 newer leads on the same 21 leaves, straight
-   after the first run. It runs only if the project's owner says yes; otherwise the first plan runs alone and this one
-   lapses ([HELDBACK2-PLAN.md](HELDBACK2-PLAN.md)).
+3. A second held-back plan that checks 7 newer leads on the same 21 leaves, straight after the first run. The project's
+   owner has chosen this. One step is left before either plan runs: the owner's written agreement that the second
+   opening does not void the first run ([HELDBACK2-PLAN.md](HELDBACK2-PLAN.md)).
 4. The picture-and-text tests were proven on a book that can be read ([GERARD-PROOF.md](GERARD-PROOF.md)). Label
    tests now need the safer whole-text shuffle it found.
 5. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
@@ -403,7 +407,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND10.md](ROUND10.md) | Panel round 10: which findings could be the typist's and not the book's |
 | [ROUND11.md](ROUND11.md) | Panel round 11: what sets a page's spelling |
 | [ROUND12.md](ROUND12.md) | Panel round 12: how to test a dictionary match and plant names honestly |
-| [ROUND13.md](ROUND13.md) | Panel round 13: tests that tie the pictures to the text, without reading any word (nothing tested yet) |
+| [ROUND13.md](ROUND13.md) | Panel round 13: tests that tie the pictures to the text, without reading any word (three such tests have since been run; see the note at its top) |
 | [ROUND14.md](ROUND14.md) | Panel round 14: thirteen models tell the story the pictures show, and where they could not make it fit (leads only) |
 | [ROUND15.md](ROUND15.md) | Round 15, complete: six AI readers looked at all 161 open-page photographs with the text beside them; of 49 leads, 11 (some merged) held up and 6 were contradicted; a page's word mix goes with where and when it was made more than with what is drawn (leads only) |
 | [ROUND16.md](ROUND16.md) | Round 16, the gut read: twelve Claude versions were asked what they think the text says, once from the text alone ([ROUND16-BLIND.md](ROUND16-BLIND.md)) and once with all the page photographs ([ROUND16-SIGHTED.md](ROUND16-SIGHTED.md)). Blind, their breaks fell on changes of writing style, not of subject; with pictures they agreed on what each part is for, which mostly shows how much a reading comes from the pictures; no word went with a kind of drawn thing. Intuition only, one model family |

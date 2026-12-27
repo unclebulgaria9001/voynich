@@ -1,5 +1,9 @@
 # Round 14: the story the pictures tell, asked of thirteen models
 
+**Update, 27 December 2026.** One idea here was followed up in round 16: do the writing's own changes fall where the
+pictures change? Models given the text alone mostly broke it where the writing style changes, not where the subject does
+([ROUND16.md](ROUND16.md)).
+
 The question: if the book is read in order, what story do its pictures tell, page by page, and where does it turn?
 
 This round is a search for leads on where to look next. **Nothing was tested in this round**, and a story that many models share is not evidence that the story is true.

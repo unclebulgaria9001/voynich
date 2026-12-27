@@ -1,5 +1,9 @@
 # Round 12: can a dictionary match or plant names find anything, and how would we know?
 
+**Update, 27 December 2026.** The two name tests designed here have since been run, and both found nothing: plant names
+([CRIB-RESULT.md](CRIB-RESULT.md)) and zodiac names ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)). Names on two sky wheels,
+tried in round 17, also found nothing ([WHEEL-RESULT.md](WHEEL-RESULT.md)).
+
 The owner's idea: assign a meaning to every word, the same word always the same meaning, in every way possible;
 throw out the assignments that make no sense; let the panel vote on the rest. And use the many plant pictures, each
 with several candidate names, as cribs (places where we may know what a word should say).
