@@ -8,14 +8,14 @@ Every one of these needs something counted from the pictures. Those counts must 
 have not seen our text results: at least two, working alone, with the writing covered and the counting rules written
 down beforehand ([ROUND13.md](ROUND13.md), question 3).
 
-Last updated: 27 December 2026 (UTC), after the sheet test.
+Last updated: 27 December 2026 (UTC), after the sheet audit, the Gerard proving run and the blind plant counts.
 
 ## First in line
 
 | Status | What would be done | Why it is first | From |
 |---|---|---|---|
 | backlog | **Blind recount of jars, rows, drawings and passages** on the open recipe pages | Six of 13 models said this would change their mind most, and every test below needs these counts | Round 13 |
-| backlog | **Prove the test on a readable book first:** a European herbal of the 1400s (a Tractatus de herbis copy), with the Badianus Manuscript as a one-page check, and the same book with its pictures shuffled as a control that must give "nothing" | Our tests are proven only on fake pages we made ourselves | Round 13; [community note](community/recipe-section-jars-and-passages.md) |
+| done in part ([GERARD-PROOF.md](GERARD-PROOF.md)): proven on Gerard's herbal of 1633 instead, with its captions disguised step by step; the 1400s herbal is not done | **Prove the test on a readable book first:** a European herbal of the 1400s (a Tractatus de herbis copy), with the Badianus Manuscript as a one-page check, and the same book with its pictures shuffled as a control that must give "nothing" | Our tests are proven only on fake pages we made ourselves | Round 13; [community note](community/recipe-section-jars-and-passages.md) |
 
 ## Recipe section (jars and plant parts)
 
@@ -24,7 +24,7 @@ Last updated: 27 December 2026 (UTC), after the sheet test.
 | done: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) | Do labels in the same row resemble each other? | Shared first two signs, last two signs and spelling closeness, inside a row against other rows on the same page. 9 tests, pass marks fixed | [ROWLAB-PLAN.md](ROWLAB-PLAN.md), from a reader's question |
 | noted (a count, no chance test) | Are the jar words all different, and do they match anything? | On the ten open recipe pages: 19 jar words, all different; 1 is also a plant-part label (on another page); none is in any recipe paragraph; 16 appear nowhere else in the open pages. Program: `src/recipe_jar_describe.py`, numbers: `results/recipe_jar_describe.json` | A reader's question |
 | done: nothing (strong link only) ([PICREC-RESULT.md](PICREC-RESULT.md)) | Passage length against number of drawings | Words in the passage beside a row against the number of drawings in that row, using two separate picture counts. 17 rows on 6 pages; only a strong link can show. One test. Two related questions (which drawings get a label; label against kind of drawing) are fixed at "cannot tell": too few usable cases | [PICREC-PLAN.md](PICREC-PLAN.md) |
-| backlog | A third count of labels against drawings on the recipe pages | One relay reader counted one label for each drawn piece on 88v, 89r1, 89v1 and 100v (39 and 39); the two separate counters behind [PICREC-RESULT.md](PICREC-RESULT.md) found the two equal in only 6 of 22 rows. A third counter, working alone with written rules (including whether a root and its leaf are one piece or two), counts pieces and labels row by row to settle which is right | Round 15 relay ([ROUND15.md](ROUND15.md)) |
+| done: counted ([BLINDCOUNT.md](BLINDCOUNT.md)); 2 of 31 rows pair one for one | A third count of labels against drawings on the recipe pages | One relay reader counted one label for each drawn piece on 88v, 89r1, 89v1 and 100v (39 and 39); the two separate counters behind [PICREC-RESULT.md](PICREC-RESULT.md) found the two equal in only 6 of 22 rows. A third counter, working alone with written rules (including whether a root and its leaf are one piece or two), counts pieces and labels row by row to settle which is right | Round 15 relay ([ROUND15.md](ROUND15.md)) |
 | backlog | The order label words appear in a passage | Left to right, right to left, or no order, against shuffled orders. Only worth running if labels turn up in their own passage at all | Community note; round 13 |
 | backlog | Same drawing, same word | Drawings that an outside counter marks as repeats: do they carry the same label? | Community note; round 13 (four models warned it could fool us) |
 | backlog | Passages paired with jars from blind counts | Repeat the label-in-own-passage test with pairing taken from the pictures, not from typing order | [RECIPE-PLAN.md](RECIPE-PLAN.md) lists this as a weakness |
@@ -66,6 +66,18 @@ Last updated: 27 December 2026 (UTC), after the sheet test.
 | backlog | Earlier page-shuffle results with the sheet as the unit | Re-run the page-shuffle tests in HANDS.md, HANDS2.md, FAVOURITES.md and the page question of ROWLAB-RESULT.md with whole sheets shuffled or held fixed, and say which results change | [SHEET-RESULT.md](SHEET-RESULT.md): pages on one sheet are not independent |
 | backlog | What the scribes paper says about sheets | Read the published five-scribes paper again for exactly what it says about scribe changes and sheets (reading only, no test) | [SHEET-RESULT.md](SHEET-RESULT.md) |
 | backlog | Made-up text from a reader's generator, as a hard test of our tools | A reader says a process with no language in it makes text that counts cannot tell apart from the manuscript's, and that all five scribes share it ([issue 1](https://github.com/unclebulgaria9001/voynich/issues/1), with their own repository linked there). Two uses, each needing a plan first: (1) put their generated text through our reading tool and our published tests, to see whether any of them can tell it from the real pages; a test that cannot is not telling us much about the real pages either; (2) check their "all scribes share one process" claim against the sheet and scribe leads from round 15. Their files are someone else's work: read and credited, not copied here | A reader, 26 December 2026 |
+
+## From the sheet audit and the Gerard proving run (27 December 2026)
+
+| Status | Test | What is compared | From |
+|---|---|---|---|
+| backlog | Section shares of the page settings, with sheets kept together | The share of page-to-page variation in each of the four settings that lies between sections (Currier A and B apart), with section labels moved among whole sheets, not single pages; a second, stricter shuffle moves runs of neighbouring sheets | [SHEET-AUDIT.md](SHEET-AUDIT.md), re-run 1 |
+| backlog | Scribe shares of the page settings, with sheets kept together | The share of page variation between scribes in Currier B, with scribe labels moved among whole sheets, and again with scribes dealt among whole gatherings | [SHEET-AUDIT.md](SHEET-AUDIT.md), re-run 2 |
+| backlog | Scribe or place: the side findings and the habit-guessing test, with sheets kept together | "Section beyond scribe" and "scribe beyond section" with labels moved among whole sheets; guessing a page's section with its whole sheet left out, not just the page; the planted test redone with sheet-level noise | [SHEET-AUDIT.md](SHEET-AUDIT.md), re-run 3 |
+| backlog | The labels' own-page lift, with sheets kept together | Each page's labels moved as one block; own page against pages on other sheets, own page against its own sheet's other pages, and sheet-mates against other sheets | [SHEET-AUDIT.md](SHEET-AUDIT.md), re-run 4 |
+| backlog | Section changes inside one scribe's pages, with sheets kept together | Each side-minus-side difference given a range that allows for sheet-to-sheet as well as page-to-page variation, and a whole-sheet shuffle; recount which of the 6 changes still pass | [SHEET-AUDIT.md](SHEET-AUDIT.md), re-run 5 |
+| rule from now on | Label tests use the whole-text shuffle | Any label test hands each unit another unit's whole text, keeping each unit's labels together, rather than dealing label words one at a time. The one-at-a-time shuffle looked too tidy when a label word repeats inside a unit, and let a true "nothing" pass | [GERARD-PROOF.md](GERARD-PROOF.md), "A flaw found in the label test's chance test" |
+| rule from now on | Leaf and root counts are not usable as a setting | In tests that need something counted from the plant pictures, use flowers, petals, stems, plants or text blocks. Leaves, root parts, root tips and branch points disagreed between two blind counters on about half the pages | [BLINDCOUNT.md](BLINDCOUNT.md) |
 
 ## Waiting on a decision, not on work
 

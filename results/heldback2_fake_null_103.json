@@ -1,0 +1,796 @@
+{
+ "what": "HELDBACK2 run script on a FAKE set drawn from open leaves (test only)",
+ "mode": "null",
+ "seed": 103,
+ "fake set": {
+  "seed": 103,
+  "mode": "null",
+  "fresh leaves": [
+   "f2",
+   "f4",
+   "f11",
+   "f15",
+   "f24",
+   "f27",
+   "f28",
+   "f29",
+   "f30",
+   "f41",
+   "f43",
+   "f68",
+   "f71",
+   "f76",
+   "f77",
+   "f89",
+   "f94",
+   "f100",
+   "f106",
+   "f112",
+   "f113"
+  ],
+  "singles": [
+   [
+    "f24",
+    "f17"
+   ],
+   [
+    "f4",
+    "f5"
+   ],
+   [
+    "f2",
+    "f7"
+   ],
+   [
+    "f11",
+    "f14"
+   ],
+   [
+    "f15",
+    "f10"
+   ],
+   [
+    "f77",
+    "f82"
+   ],
+   [
+    "f112",
+    "f107"
+   ]
+  ],
+  "both": [
+   [
+    "f28",
+    "f29"
+   ],
+   [
+    "f27",
+    "f30"
+   ],
+   [
+    "f106",
+    "f113"
+   ]
+  ],
+  "page dropped": "f112v",
+  "fresh pages": 47
+ },
+ "script sha256": "4ad84c9132c043c47b89a6a5f95a9d3fd064b3080ec85f464e2afc8fefeba263",
+ "pages": [
+  {
+   "page": "f2r",
+   "leaf": "f2",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 101,
+   "label words": 4,
+   "ring words": 0
+  },
+  {
+   "page": "f2v",
+   "leaf": "f2",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 61,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f4r",
+   "leaf": "f4",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 64,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f4v",
+   "leaf": "f4",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 84,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f11r",
+   "leaf": "f11",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 59,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f11v",
+   "leaf": "f11",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 49,
+   "label words": 1,
+   "ring words": 0
+  },
+  {
+   "page": "f15r",
+   "leaf": "f15",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 94,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f15v",
+   "leaf": "f15",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 72,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f24r",
+   "leaf": "f24",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 110,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f24v",
+   "leaf": "f24",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 85,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f27r",
+   "leaf": "f27",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 94,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f27v",
+   "leaf": "f27",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 61,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f28r",
+   "leaf": "f28",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 68,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f28v",
+   "leaf": "f28",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 68,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f29r",
+   "leaf": "f29",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 65,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f29v",
+   "leaf": "f29",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 94,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f30r",
+   "leaf": "f30",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 99,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f30v",
+   "leaf": "f30",
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 63,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f41r",
+   "leaf": "f41",
+   "section": "herbal",
+   "language": "B",
+   "hand": "5",
+   "paragraph words": 97,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f41v",
+   "leaf": "f41",
+   "section": "herbal",
+   "language": "B",
+   "hand": "5",
+   "paragraph words": 65,
+   "label words": 1,
+   "ring words": 0
+  },
+  {
+   "page": "f43r",
+   "leaf": "f43",
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph words": 153,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f43v",
+   "leaf": "f43",
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph words": 151,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f68r1",
+   "leaf": "f68",
+   "section": "astronomical",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 31,
+   "label words": 29,
+   "ring words": 5
+  },
+  {
+   "page": "f68r2",
+   "leaf": "f68",
+   "section": "astronomical",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 37,
+   "label words": 25,
+   "ring words": 20
+  },
+  {
+   "page": "f68r3",
+   "leaf": "f68",
+   "section": "astronomical",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 0,
+   "label words": 16,
+   "ring words": 90
+  },
+  {
+   "page": "f68v3",
+   "leaf": "f68",
+   "section": "cosmological",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 55,
+   "label words": 2,
+   "ring words": 112
+  },
+  {
+   "page": "f68v2",
+   "leaf": "f68",
+   "section": "astronomical",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 44,
+   "label words": 0,
+   "ring words": 59
+  },
+  {
+   "page": "f68v1",
+   "leaf": "f68",
+   "section": "astronomical",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 0,
+   "label words": 0,
+   "ring words": 97
+  },
+  {
+   "page": "f71r",
+   "leaf": "f71",
+   "section": "zodiac",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 0,
+   "label words": 17,
+   "ring words": 73
+  },
+  {
+   "page": "f71v",
+   "leaf": "f71",
+   "section": "zodiac",
+   "language": "",
+   "hand": "4",
+   "paragraph words": 0,
+   "label words": 22,
+   "ring words": 78
+  },
+  {
+   "page": "f76r",
+   "leaf": "f76",
+   "section": "text only",
+   "language": "B",
+   "hand": "2",
+   "paragraph words": 561,
+   "label words": 9,
+   "ring words": 0
+  },
+  {
+   "page": "f76v",
+   "leaf": "f76",
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph words": 400,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f77r",
+   "leaf": "f77",
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph words": 321,
+   "label words": 11,
+   "ring words": 0
+  },
+  {
+   "page": "f77v",
+   "leaf": "f77",
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph words": 321,
+   "label words": 11,
+   "ring words": 0
+  },
+  {
+   "page": "f89r1",
+   "leaf": "f89",
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 126,
+   "label words": 15,
+   "ring words": 0
+  },
+  {
+   "page": "f89r2",
+   "leaf": "f89",
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 212,
+   "label words": 22,
+   "ring words": 0
+  },
+  {
+   "page": "f89v2",
+   "leaf": "f89",
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 165,
+   "label words": 16,
+   "ring words": 0
+  },
+  {
+   "page": "f89v1",
+   "leaf": "f89",
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 145,
+   "label words": 9,
+   "ring words": 0
+  },
+  {
+   "page": "f94r",
+   "leaf": "f94",
+   "section": "herbal",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 79,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f94v",
+   "leaf": "f94",
+   "section": "herbal",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 97,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f100r",
+   "leaf": "f100",
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 91,
+   "label words": 19,
+   "ring words": 0
+  },
+  {
+   "page": "f100v",
+   "leaf": "f100",
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph words": 79,
+   "label words": 14,
+   "ring words": 0
+  },
+  {
+   "page": "f106r",
+   "leaf": "f106",
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 432,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f106v",
+   "leaf": "f106",
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 444,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f112r",
+   "leaf": "f112",
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 401,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f103r",
+   "leaf": "f103",
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 532,
+   "label words": 0,
+   "ring words": 0
+  },
+  {
+   "page": "f103v",
+   "leaf": "f103",
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph words": 454,
+   "label words": 0,
+   "ring words": 0
+  }
+ ],
+ "tests kept": [
+  "H1a",
+  "T2",
+  "T3",
+  "T4",
+  "T5",
+  "T7",
+  "T8"
+ ],
+ "results": {
+  "H1a": {
+   "sheets": [
+    {
+     "fresh": "f11",
+     "partner": "f9",
+     "open leaves in block": [
+      "f9",
+      "f13",
+      "f16"
+     ],
+     "n words per sample": 108,
+     "value": -1.3103134939178,
+     "partner rank": 3,
+     "k": 3
+    },
+    {
+     "fresh": "f15",
+     "partner": "f9",
+     "open leaves in block": [
+      "f9",
+      "f13",
+      "f16"
+     ],
+     "n words per sample": 146,
+     "value": 1.8915092308732069,
+     "partner rank": 1,
+     "k": 3
+    },
+    {
+     "fresh": "f24",
+     "partner": "f20",
+     "open leaves in block": [
+      "f20",
+      "f21",
+      "f22",
+      "f23"
+     ],
+     "n words per sample": 162,
+     "value": -0.9838637239238268,
+     "partner rank": 4,
+     "k": 4
+    },
+    {
+     "fresh": "f77",
+     "partner": "f75",
+     "open leaves in block": [
+      "f75",
+      "f78",
+      "f79",
+      "f81",
+      "f84"
+     ],
+     "n words per sample": 400,
+     "value": 0.15670428128805816,
+     "partner rank": 3,
+     "k": 5
+    },
+    {
+     "fresh": "f112",
+     "partner": "f104",
+     "open leaves in block": [
+      "f104",
+      "f108",
+      "f111",
+      "f113"
+     ],
+     "n words per sample": 400,
+     "value": -0.12087326191477468,
+     "partner rank": 2,
+     "k": 4
+    }
+   ],
+   "statistic": -0.0733673935190273,
+   "effect": -0.0733673935190273,
+   "null mean": 0.0015898364860478954,
+   "null sd": 0.4321876589168007,
+   "p": 0.5505449455054494,
+   "floor met": true,
+   "size": 5
+  },
+  "H1b": {
+   "sheets": [
+    [
+     "f27",
+     "f28",
+     "4/herbal/A/1"
+    ],
+    [
+     "f29",
+     "f30",
+     "4/herbal/A/1"
+    ],
+    [
+     "f103",
+     "f106",
+     "20/stars/B/3"
+    ]
+   ],
+   "statistic": 0.08086404901763389,
+   "effect": 0.08086404901763389,
+   "null mean": 0.004505085756099943,
+   "null sd": 0.39051937908428014,
+   "p": 0.4367816091954023,
+   "floor met": true,
+   "size": 3
+  },
+  "T2": {
+   "statistic": 0.2149122807017544,
+   "chance mean": 0.17169736842105263,
+   "effect": 0.04321491228070176,
+   "p": 0.027497250274972504,
+   "floor met": true,
+   "size": 228,
+   "label words found": 228,
+   "strata": {
+    "leaf": 189,
+    "group": 39
+   }
+  },
+  "T3": {
+   "statistic": 0.17543859649122806,
+   "chance mean": 0.16734035087719298,
+   "effect": -0.0080982456140351,
+   "p": 0.698030196980302,
+   "floor met": true,
+   "size": 228,
+   "label words found": 228,
+   "strata": {
+    "leaf": 189,
+    "group": 39
+   }
+  },
+  "T4": {
+   "statistic": 1.8500694904095427,
+   "chance mean": 1.8268563110896505,
+   "effect": -0.02321317931989223,
+   "p": 0.6077392260773923,
+   "floor met": true,
+   "size": 228,
+   "label words found": 228,
+   "strata": {
+    "leaf": 189,
+    "group": 39
+   }
+  },
+  "T5": {
+   "statistic": 0.13457556935817805,
+   "paragraph share": 0.1853416873087571,
+   "chance mean": 0.15324529009703136,
+   "effect": -0.018669720738853313,
+   "p": 0.937006299370063,
+   "floor met": true,
+   "size": 483,
+   "ring lines": 52,
+   "paragraph lines": 780,
+   "strata": [
+    "all/",
+    "leaf/f68"
+   ]
+  },
+  "T7": {
+   "statistic": 0.09900990099009901,
+   "chance mean": 0.03475346534653465,
+   "effect": 0.06425643564356436,
+   "p": 0.00019998000199980003,
+   "floor met": true,
+   "size": 101,
+   "pol openers": 10
+  },
+  "T8": {
+   "statistic": -0.11725355523917827,
+   "effect": -0.11725355523917827,
+   "p": 0.8263157894736842,
+   "floor met": true,
+   "size": 815,
+   "sheets": 20,
+   "choices": 190,
+   "rank of late pair": 157,
+   "late sheet leans": {
+    "q04s1": -0.19863236112055188,
+    "q02s4": -0.460767802425988
+   },
+   "sheets with fresh pages": [
+    "null-f28-f27",
+    "null-f29-f30",
+    "q01s2",
+    "q01s4",
+    "q02s2",
+    "q02s3",
+    "q03s1"
+   ]
+  }
+ },
+ "holm and verdicts": {
+  "H1a": {
+   "p": 0.5505449455054494,
+   "p Holm": 1.0,
+   "verdict": "not confirmed"
+  },
+  "T2": {
+   "p": 0.027497250274972504,
+   "p Holm": 0.16498350164983502,
+   "verdict": "not confirmed"
+  },
+  "T3": {
+   "p": 0.698030196980302,
+   "p Holm": 1.0,
+   "verdict": "not confirmed"
+  },
+  "T4": {
+   "p": 0.6077392260773923,
+   "p Holm": 1.0,
+   "verdict": "not confirmed"
+  },
+  "T5": {
+   "p": 0.937006299370063,
+   "p Holm": 1.0,
+   "verdict": "not confirmed"
+  },
+  "T7": {
+   "p": 0.00019998000199980003,
+   "p Holm": 0.0013998600139986002,
+   "verdict": "confirmed"
+  },
+  "T8": {
+   "p": 0.8263157894736842,
+   "p Holm": 1.0,
+   "verdict": "not confirmed"
+  },
+  "H1b": {
+   "p": 0.4367816091954023,
+   "p Holm": null,
+   "verdict": "cannot tell (under the power bar, fixed in advance; number is exploratory)"
+  }
+ }
+}

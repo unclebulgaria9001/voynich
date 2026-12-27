@@ -48,3 +48,9 @@ src/sheet_planted_summary.py -text
 results/sheet_plan.json -text
 results/sheet_planted.json -text
 results/sheet_structure.json -text
+src/heldback2_real.py -text
+src/heldback2_core.py -text
+src/heldback2_fake.py -text
+src/heldback2_option3.py -text
+results/heldback2_proof.json -text
+results/heldback2_gate_final.json -text

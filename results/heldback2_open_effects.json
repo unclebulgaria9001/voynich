@@ -1,0 +1,99 @@
+{
+ "what": "HELDBACK2 statistics on all open pages (the open size)",
+ "effects": {
+  "T2": {
+   "statistic": 0.5561643835616439,
+   "chance mean": 0.2738198630136986,
+   "effect": 0.28234452054794523,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "size": 730,
+   "label words found": 730,
+   "strata": {
+    "leaf": 632,
+    "group": 98
+   }
+  },
+  "T3": {
+   "statistic": 0.015068493150684932,
+   "chance mean": 0.1468164383561644,
+   "effect": 0.13174794520547944,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "size": 730,
+   "label words found": 730,
+   "strata": {
+    "leaf": 632,
+    "group": 98
+   }
+  },
+  "T4": {
+   "statistic": 1.437560766597901,
+   "chance mean": 2.511592564435545,
+   "effect": 1.0740317978376437,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "size": 730,
+   "label words found": 730,
+   "strata": {
+    "leaf": 632,
+    "group": 98
+   }
+  },
+  "T5": {
+   "statistic": 0.3737584945112389,
+   "paragraph share": 0.20578461088996822,
+   "chance mean": 0.29197637375421753,
+   "effect": 0.08178212075702135,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "size": 1913,
+   "ring lines": 152,
+   "paragraph lines": 3192,
+   "strata": [
+    "all/",
+    "leaf/f67",
+    "leaf/f68",
+    "leaf/f70",
+    "leaf/f85-86"
+   ]
+  },
+  "T7": {
+   "statistic": 0.14987080103359174,
+   "chance mean": 0.03341085271317829,
+   "effect": 0.11645994832041344,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "size": 387,
+   "pol openers": 58
+  },
+  "T8": {
+   "statistic": 0.28580261002975194,
+   "effect": 0.28580261002975194,
+   "p": 0.012987012987012988,
+   "floor met": true,
+   "size": 1490,
+   "sheets": 22,
+   "choices": 231,
+   "rank of late pair": 3,
+   "late sheet leans": {
+    "q17s1": 0.00046794008429557423,
+    "q15s1": 0.12112856686354764
+   },
+   "sheets with fresh pages": []
+  },
+  "H1a": {
+   "effect": 0.5988337702835445,
+   "sheets x 2 sides": 36
+  },
+  "H1b": {
+   "statistic": 0.6058694209796792,
+   "effect": 0.6058694209796792,
+   "null mean": 0.00111325849362293,
+   "null sd": 0.15938204981538415,
+   "p": 0.001996007984031936,
+   "floor met": true,
+   "size": 19
+  }
+ }
+}

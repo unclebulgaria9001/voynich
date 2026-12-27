@@ -1,0 +1,25 @@
+{
+ "what": "H1a with the real make-up (7 sheets) and with the 2 usable reserve sheets added (9); H1b with the herbal A block cut to 4 leaves",
+ "fake sets": 100,
+ "7 sheets": {
+  "sheets (median)": 7.0,
+  "share p <= 0.05": 0.77,
+  "share p <= 0.025": 0.58,
+  "share p <= 0.0167": 0.5,
+  "share p <= 0.00714": 0.29
+ },
+ "9 sheets": {
+  "sheets (median)": 9.0,
+  "share p <= 0.05": 0.87,
+  "share p <= 0.025": 0.72,
+  "share p <= 0.0167": 0.56,
+  "share p <= 0.00714": 0.32
+ },
+ "H1b, block of exactly 4": {
+  "sheets (median)": 3.0,
+  "share p <= 0.05": 0.31,
+  "share p <= 0.025": 0.21,
+  "share p <= 0.0167": 0.16,
+  "share p <= 0.00714": 0.11
+ }
+}

@@ -115,6 +115,10 @@ counts by one reader each, not yet repeated by blind counters, so each is an obs
 - The strangest leaves, picked out both by the readers and by all nine models reading blind: folios 57 verso and
   66 recto (two halves of one sheet, with a string of 17 signs written four times and a column of single signs), and
   leaf 58.
+- Blind counts of the plant pages: two counters (Claude Opus sessions, photographs only, fixed rules) counted 15 things
+  on 93 page records. Plants, flowers, petals, stems and text blocks are steady enough to use; leaves, root parts,
+  root tips and branch points are not, because about half the pages disagree. Both counters are one model family, so
+  this is an upper limit on reliability ([BLINDCOUNT.md](BLINDCOUNT.md)).
 
 Looked for and not found:
 
@@ -140,6 +144,12 @@ Looked for and not found:
 - On the same pages, a longer passage beside a row with more drawings, using two separate picture counts: nothing.
   This rules out only a strong link, on 17 rows of 6 pages; medium and weak links stay open
   ([PICREC-RESULT.md](PICREC-RESULT.md)).
+- What those three recipe "nothing" results rule out, tried on a book that can be read (Gerard's herbal of 1633, with
+  its captions disguised step by step): the label "nothing" rules out plain names, names in a word-for-word code and
+  names with changing endings written beside their drawings. It does not rule out several signs for one letter,
+  shortened names or catalogue numbers. The "rows alike" test also fires on shuffled text, so it says nothing about a
+  link between label and text. The picture-count test found Gerard's strong link only 60 times in 100 at the
+  manuscript's size ([GERARD-PROOF.md](GERARD-PROOF.md)).
 - Pages leaning on their own favourite words more than prose does: no, about the same (1.26 against 1.04 to 1.56),
   first half only ([FAVOURITES.md](FAVOURITES.md)).
 - A near copy sitting directly under the word it copies: not found, first half only ([UNDER2.md](UNDER2.md)).
@@ -168,6 +178,10 @@ Open:
   from one planned run, mainly in Currier A. A check made after the run points to the sheet itself, not the depth in
   the gathering, but only for the Currier A plant pages. What sets the habit for a sheet (one sitting, one batch of
   source, or a rule that changed) is not known ([SHEET-RESULT.md](SHEET-RESULT.md)).
+- Which earlier results that sheet finding touches: a reading audit found most results safe, because they work inside
+  a line or a page. Five tests should be re-run with whole sheets kept together (the section and scribe shares of the
+  page settings, the scribe-or-place side findings, the labels' own-page lift, and the section changes inside one
+  scribe's pages). None has been re-run yet ([SHEET-AUDIT.md](SHEET-AUDIT.md)).
 - Whether any word goes with a drawn thing. Three planned tests on the recipe pages found nothing, and readers of the
   text alone barely notice a change of subject. A page of stars or moons may still share a word; that test is being
   planned and has not been run.
@@ -177,7 +191,8 @@ Open:
 - Whether the 17-sign string on folio 57 verso and the columns of single signs are an alphabet, numbers or a key. Not
   tested.
 - Whether labels match drawings one for one on the recipe pages: one reader counted 39 labels for 39 drawn pieces on
-  four pages, while two blind counters matched far fewer. A third count with fixed rules is needed.
+  four pages. A third blind count with fixed rules found 138 drawings and 124 short writings in 31 rows, but only 2
+  rows that pair one for one, closer to the two earlier blind counters ([BLINDCOUNT.md](BLINDCOUNT.md)).
 - Whether a text-maker with no language in it can match the book. A reader says theirs does
   ([issue 1](https://github.com/unclebulgaria9001/voynich/issues/1)). On reading it, it has no pages, labels or
   line ends, so it cannot make the sheet, label or line-end effects above; a planned test of its text waits until
@@ -196,12 +211,16 @@ Open:
 2. Round 17, being planned and not yet run: a search of the few places where the pictures suggest what the text says
    (the twelve moon words, the wheels with counted labels, the 17-sign string), and two picture-and-word tests: does
    every page with stars drawn on it share a word, and do pages with similar pictures on different sheets share words?
-3. Proving the picture-and-text tests on a book that can be read (an early printed herbal with captions), so a
-   "nothing" on the manuscript means something.
-4. Re-reading earlier tests that shuffled single pages, now that the sheet looks like the real unit.
-5. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
+3. Proposed, not approved: a second held-back plan that would check 7 newer leads on the same 21 leaves, straight
+   after the first run. It runs only if the project's owner says yes; otherwise the first plan runs alone and this one
+   lapses ([HELDBACK2-PLAN.md](HELDBACK2-PLAN.md)).
+4. The picture-and-text tests were proven on a book that can be read ([GERARD-PROOF.md](GERARD-PROOF.md)). Label
+   tests now need the safer whole-text shuffle it found.
+5. Re-running the five tests the sheet audit picked out, with whole sheets kept together, each with its own plan first
+   ([SHEET-AUDIT.md](SHEET-AUDIT.md)).
+6. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
    workflow is judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
-6. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
+7. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
    is run ([PLANTS-AI.md](PLANTS-AI.md)).
 
 The longer list is in [STATUS.md](STATUS.md). Tests waiting their turn, each marked "backlog", are in [BACKLOG.md](BACKLOG.md).
@@ -317,6 +336,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RECIPE-RESULT.md](RECIPE-RESULT.md) | The recipe-label test result: three claims nothing; one lead, labels are rare words |
 | [ROWLAB-RESULT.md](ROWLAB-RESULT.md) | The row-label test result: nothing in 9 tests; labels in one row are not more alike than chance |
 | [PICREC-RESULT.md](PICREC-RESULT.md) | The picture-count test result: nothing in 1 test; passages do not grow with the number of drawings, as far as a strong link goes |
+| [GERARD-PROOF.md](GERARD-PROOF.md) | The picture-and-text tests tried on a readable herbal (Gerard, 1633) with its captions disguised step by step: which kinds of label our "nothing" results rule out, and which they do not |
+| [BLINDCOUNT.md](BLINDCOUNT.md) | Blind counts of the plant pages by two counters, how often they agree, and a third count of the recipe pages: 2 of 31 rows pair label and drawing one for one |
 | [TWICE-RESULT.md](TWICE-RESULT.md) | The plants-come-twice test result: a lead in 1 test; the late plant pages lean towards the recipe pages in word beginnings and endings, on two sheets; same sitting not ruled out |
 | [SHEET-RESULT.md](SHEET-RESULT.md) | The sheet test result: a lead in 2 of 3 tests; the two leaves of one folded sheet are more alike in their spelling habits than leaves on different sheets, with gathering, section, style and scribe held fixed |
 | [counts/](counts/README.md) | A trial: can the petals and leaves be counted? |
@@ -353,6 +374,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 
 | Document | What it is |
 |---|---|
+| [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together; none re-run yet |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,477), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (346 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
@@ -388,6 +410,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | Document | What it is |
 |---|---|
 | [HELDBACK-PLAN.md](HELDBACK-PLAN.md) | The frozen plan for opening the held-back leaves once: 7 claims on 21 leaves, 4 kept sealed. Not run yet |
+| [HELDBACK2-PLAN.md](HELDBACK2-PLAN.md) | Proposed, not approved: a second plan for the same 21 held-back leaves, 7 newer leads, run straight after the first plan only if the owner says yes. Published before any held-back leaf is opened |
 | [ZODIAC-PLAN.md](ZODIAC-PLAN.md) | The frozen plan for a zodiac-name test: do the signs' names fit the six open zodiac pages under one shared code? 48 tests. Run once: nothing ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)) |
 | [RECIPE-PLAN.md](RECIPE-PLAN.md) | The frozen plan for a recipe-label test: do the labels beside the jars and plant drawings turn up in their own row's text, or look like names? 7 tests. Run once: three nothing, one lead ([RECIPE-RESULT.md](RECIPE-RESULT.md)) |
 | [ROWLAB-PLAN.md](ROWLAB-PLAN.md) | The frozen plan for a row-label test: do the labels in one row of a recipe page look more alike than labels in other rows? 9 tests. Run once: nothing ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)) |
