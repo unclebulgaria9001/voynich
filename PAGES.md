@@ -1,275 +1,2546 @@
-# The pages: links to the library's own images
+# The pages: what is drawn on each one, with links to the library's images
 
-Every image here is served by Yale University Library (Beinecke Rare Book and Manuscript Library, MS 408). Nothing is copied into this repository: each link opens the picture on the library's own server. A picture can take 5 to 20 seconds to appear, because the library makes it when asked. That is also why the pictures are not shown inside this page: GitHub gives up waiting after a few seconds. Whole book in the library's viewer: [collections.library.yale.edu/catalog/2002046](https://collections.library.yale.edu/catalog/2002046).
+Every picture is served by Yale University Library (Beinecke Rare Book and Manuscript Library, MS 408). Nothing is copied into this repository: each link opens the picture on the library's own server, and can take 5 to 20 seconds to appear. Whole book in the library's viewer: [collections.library.yale.edu/catalog/2002046](https://collections.library.yale.edu/catalog/2002046).
 
-Page names: "99r" is folio (leaf) 99, recto (the front); "v" is verso (the back). Some leaves fold out, so one photograph can show two pages, and one page can be spread over two photographs.
+## How to read this page
 
-A note for anyone repeating our tests: leaves 99 and 102 are among the pages we hold back. Looking at the pictures is fine; our tests do not use the text of those leaves.
+- **Page names:** "99r" is folio (leaf) 99, recto (the front); "v" is verso (the back). Some leaves fold out, so one photograph can show two pages, or one page can be spread over two photographs.
+- **The descriptions were written by AI models (Claude Sonnet) looking at the photographs only.** They were told to describe shapes and not to name plants, and not to read the writing. They did not see our typed copy of the text or any of our results.
+- **Trust the layout and colours more than the counts.** Each count says how sure the describer was (high, medium, low). Where two counters checked the same recipe pages separately, they agreed on rows every time and on the number of drawings two times in three.
+- **"It may show" lines are cautious guesses,** not findings.
+- **Held-back pages are not described yet.** Our tests set aside 25 leaves that are not looked at until one planned run. Their links are here so you can look; their descriptions will be added after that run.
 
-## The recipe pages, with the jars
+## The pages, in book order
+
+### [Front cover]
+
+**Kind:** cover or blank
+
+The outside of the book's front cover. It is a plain, pale yellow-brown skin (vellum) cover with a wrinkled, blotchy surface. There are grey-green stains and light creases across it. Along the left edge are stitched binding folds and small tears. A tiny cluster of dark specks sits near the top. The edges of the pages show as a thin stack on the right. The whole book sits on a black background. There is no drawing and no writing that can be seen on the cover.
+
+**The writing:** No writing is visible on the cover.
+
+**Counts:** drawings: 0 (high)
+
+**Not sure about:** Very faint marks in the stains could not be told apart from wear.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006074/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006074/full/full/0/default.jpg)
+
+### [Inside front cover]
+
+**Kind:** cover or blank
+
+The inside of the front cover, with later paper added to it. A grey-white sheet covers the middle. A small printed white label is stuck on the centre. The label has a crest at the top: a shield with an open book, and a curled ribbon under it. Below the crest are several lines of printed words in a large type. A cloudy see-through paper strip is folded over on the right. Brownish stains and worn edges show around the border. There are a few pencil notes at the top left. No drawing from the manuscript itself appears here.
+
+**The writing:** A printed label with about six short lines of type in the middle, plus about three lines of pencil writing above it and a pencil number at the top. No labels beside drawings.
+
+**Counts:** crests: 1 (high); printed labels: 1 (high)
+
+**Not sure about:** The writing was deliberately not read.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006075/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006075/full/full/0/default.jpg)
+
+### 1r
+
+**Kind:** text only
+
+A page that is mostly writing. Pale green leaf-shaped washes of paint sit under and between the lines of text, about ten blotchy leaf shapes spread across the middle. They look faint and may be paint showing through from the other side of the page. At the left edge of the text are two small red-brown ornate letters, drawn larger than the rest. A small red mark sits at the top right edge. A thin ruled line shape appears near the lower left. The page is yellow-brown with several small holes and worn spots along the bottom. A pale folded sheet lies on the left.
+
+**The writing:** Four blocks of writing, about 5, 4, 10 and 7 lines, running across the whole page width, with the faint green shapes behind the middle block. No labels beside drawings.
+
+**Counts:** green leaf washes: 10 (low); large red letters: 2 (medium); text blocks: 4 (medium)
+
+**Not sure about:** The green shapes are very faint and may be show-through from the next page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006076/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg)
+
+### 1v
+
+**Kind:** plant page
+
+One plant fills the page. A thick central stem rises from the bottom and splits into two curved side branches. Each branch carries leaves that are painted either green or light tan, about 24 in all. The leaves are long ovals with notched tips. At the very top is a single white flower with a rounded petal edge and a dark brown rounded centre. The root at the bottom is a wide mass of brown scale-like marks, drawn in pen, like a heap of feathers. The stem has small thorn-like spikes on the side branches.
+
+**The writing:** Two small blocks of writing on each side of the stem, about 4 and 6 lines on the left and about 3 and 5 lines on the right. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); leaves: 24 (low); roots: 1 (high)
+
+**Not sure about:** The leaf count is a rough guess; leaves overlap.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006077/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg)
+
+### 2r
+
+**Kind:** plant page
+
+One tall plant with three thistle-like flower heads at the top. Each flower head is a tuft of thin pale spikes with brown shading, sitting on a small green bulb marked with red dashes. Three thin stems, partly red, rise from the middle of the plant. About seven large green leaves, each shaped like an open hand with long pointed fingers, branch off the stem. At the bottom is a dark red-brown root with four curled, hook-like arms. A large pale blue-green round wash sits behind the plant's middle. A number is written in the top right.
+
+**The writing:** Two blocks of writing: about 7 lines in two columns at the top left, and about 6 lines in two columns lower left of the stem. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 3 (high); leaves: 7 (medium); roots: 1 (high)
+
+**Not sure about:** The pale round wash may be show-through or a deliberate background.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006078/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg)
+
+### 2v
+
+**Kind:** plant page
+
+A very large, round, flat green leaf fills the middle of the page. It has a deep notch at the bottom where a long green stem joins. The stem runs down to a root row at the bottom made of many small round brown lumps, some with tiny dot faces. At the top right, a long white trumpet-shaped flower grows from a small green cup on a thin stem that runs behind the leaf. The flower has a scalloped edge. Faint blue-green leaf shapes show through on the left.
+
+**The writing:** Two blocks of writing, about 4 lines at the top left beside the flower stem and about 4 lines at the left middle beside the leaf notch. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); big leaves: 1 (high)
+
+**Not sure about:** The root lumps are small and the dots on them may or may not be faces.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006079/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg)
+
+### 3r
+
+**Kind:** plant page
+
+A plant on the right with a tall, narrow top made of stacked, wavy, curling leaf bands. The bands are striped green and red with a pale dotted edge, like a feather or a flame. The top ends in pointed curled tips. Below, a thin green stem curves down in an S shape to a root made of many long thin orange-brown strands that fan out and sweep to the right. Two bigger round green leaves sit just under the striped part. A pale blue-green ghost of another plant shows on the left. A number is at the top right.
+
+**The writing:** Three blocks of writing on the left, about 9, 4 and 6 lines, with a few short lines to the right of the stem. No labels beside drawings.
+
+**Counts:** plants: 1 (high); roots: 1 (high); striped leaf bands: 14 (low)
+
+**Not sure about:** The ghost shape on the left is probably show-through from the page behind.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006080/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006080/full/full/0/default.jpg)
+
+### 3v
+
+**Kind:** plant page
+
+A plant grows along the right side. A straight green stem carries six large green leaves with spiky, curled arms, three each side. At the top are two dark blue rounded flowers, one big and one small. Each has a pale yellow patterned seed-like piece beside it. The root is a long, thick, orange-brown tube divided into sections, bending down and then sweeping left along the bottom, ending in a small hook. Pale green shapes of leaves show faintly through on the left.
+
+**The writing:** Two blocks of writing at the upper left, about 7 and 8 lines. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 2 (high); leaves: 6 (high); roots: 1 (high)
+
+**Not sure about:** The yellow patterned pieces could be part of the flowers or something separate.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006081/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006081/full/full/0/default.jpg)
+
+### 4r
+
+**Kind:** plant page
+
+A bushy plant with many thin branches, each covered in small paired leaves, painted half green and half red-orange. A middle stem rises to a cluster of five small bud-like flowers at the top. Six side branches end in single small nodding buds with a tiny cap. At the bottom the stem splits into several thin, pale stems that join a root of many fine hair-like threads spreading in all directions. On the left are pale blue-green shapes of crescents, a small star and a larger stem, which look like show-through. A number is at the top right.
+
+**The writing:** Two blocks of writing on the upper left, about 4 lines and about 9 lines. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers or buds: 11 (low); main branches: 7 (medium)
+
+**Not sure about:** Leaves are too many to count.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006082/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006082/full/full/0/default.jpg)
+
+### 4v
+
+**Kind:** plant page
+
+A plant on the right with a thick, bumpy, lumpy brown root at the bottom with thin root strands at the base. A pale thin stem winds up in an S shape. Along it are bright green leaves shaped like curved crescents, about 25. Two green star-like spiky tufts sit on the stem. Another small spiky green tuft is at the very top, and just under it is a dark blue bell-shaped flower. Faint blue-green show-through shapes of a leafy plant sit on the left.
+
+**The writing:** Two blocks of writing at the upper left, about 6 lines and about 8 lines, running up to the flower. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); spiky tufts: 3 (medium); crescent leaves: 25 (low)
+
+**Not sure about:** The leaf count is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006083/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006083/full/full/0/default.jpg)
+
+### 5r
+
+**Kind:** plant page
+
+A plant whose leaves form a round, bowl-like cluster in the middle of the page. About eight broad green leaves fold around a thin pale stem, some darker and some lighter green, like the segments of a pumpkin. One leaf curls into a hooked, scroll-like shape at the bottom of the cluster. At the top of the stem is a small flower with white pointed petals and a blue rim. Below the leaves the stem is pale with blue lines and ends in a root of pale, dotted, lumpy knobs joined by thin strands, drawn only in outline. Faint blue-green leaf shapes show through on the left.
+
+**The writing:** One block of writing at the top, about 7 lines in two paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); big leaves: 8 (medium); root knobs: 5 (medium)
+
+**Not sure about:** The leaf count is a guess because the leaves overlap.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006084/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006084/full/full/0/default.jpg)
+
+### 5v
+
+**Kind:** plant page
+
+A bushy plant with a pale tan, branching stem. Its leaves are green and spiky-edged, with three to five points, about 25 in all. A few leaves are paler or olive-coloured. At the top there are five small flowers, each with five red pointed petals above a small dark blue-green cup. The plant sits on a lumpy tan root shaped like two joined potatoes, with a few thin hairy strands. On the left there is a large grey-green round smudge behind the plant, like a stain or show-through.
+
+**The writing:** One block of writing at the top, about 6 lines across the page. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 5 (high); leaves: 25 (low); roots: 1 (high)
+
+**Not sure about:** The big grey smudge may be show-through from the other side.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006085/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006085/full/full/0/default.jpg)
+
+### 6r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006086/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg)
+
+### 6v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006087/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006087/full/full/0/default.jpg)
+
+### 7r
+
+**Kind:** plant page
+
+A large star-shaped plant. About eight long, pointed green leaves spread out from a single centre like the spokes of a wheel. Each green leaf has a long, narrow, whitish-pink leaf lying inside it, with fine red lines and small tick marks along the edges. A single thick pale green stem runs straight down from the centre. At the bottom it meets a short brown collar that splits into two long root arms. They curve out to the left and right, nearly reaching the page edges. Pale ghost shapes show faintly at the lower left.
+
+**The writing:** Two blocks of writing: about 5 lines in two columns at the top, and about 5 lines in two columns lower down on both sides of the stem. No labels beside drawings.
+
+**Counts:** plants: 1 (high); leaf-arms: 8 (medium); roots: 2 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006088/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006088/full/full/0/default.jpg)
+
+### 7v
+
+**Kind:** plant page
+
+A low plant with a ring of leaves near the bottom and a thin tall stem rising from it. The leaves are oval, green and covered in tiny hairs on the edge. Most have a small dark blue dot in the middle. Two long leaves higher up the stem are bright red-orange with blue dots. At the top of the stem is a small cluster of four little pale yellow buds on thin stalks, with dark tips. A short pale stem leads down to a few thin orange-brown root strands at the bottom. A big, pale blue-green star of leaves shows faintly behind the writing.
+
+**The writing:** One block of writing at the top, about 9 lines in two paragraphs, which runs close to the buds. No labels beside drawings.
+
+**Counts:** plants: 1 (high); leaves: 15 (low); red leaves: 2 (high); buds: 4 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006089/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006089/full/full/0/default.jpg)
+
+### 8r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006090/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006090/full/full/0/default.jpg)
+
+### 8v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006091/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg)
+
+### 9r
+
+**Kind:** plant page
+
+A plant with about twelve rounded, frilly teal-green leaves, each with wavy edges and a few curled arms. They hang from thin red branches. A tall red stem on the right rises into a spike with seven or eight curved clusters of small red and white dots, like berries or seeds. At the base the red stems come out of a pale tan, cup-like collar. A thick, pale brown root runs from the collar to the left in a long taper, covered in tiny hair marks. Faint pale-blue shapes show through on the left.
+
+**The writing:** One block of writing at the upper left, about 12 lines in two paragraphs, plus short lines to the right of the red spike. No labels beside drawings.
+
+**Counts:** plants: 1 (high); leaves: 12 (medium); seed clusters: 8 (low); roots: 1 (high)
+
+**Not sure about:** The seed clusters are small and tangled.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006092/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006092/full/full/0/default.jpg)
+
+### 9v
+
+**Kind:** plant page
+
+A tall, upright plant on the right of the page with a thin pale stem. It has long, narrow green leaves with sharp finger-like points, about 14 in all, plus three big, broad green leaves at the bottom. Five flowers sit on thin stalks. Each has five or six rounded petals painted in blue, and two have yellow parts. The root is a tuft of many thin yellow-brown strands. There are faint pale green shapes on the left of the page, likely show-through.
+
+**The writing:** One block of writing at the upper left, about 13 lines, and short lines squeezed in around the top flowers. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 5 (high); leaves: 17 (low); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006093/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg)
+
+### 10r
+
+**Kind:** plant page
+
+A plant made of two stacked tiers of broad green leaves, some with olive-brown tops, on a pale central stem. A very tall thin stalk curls up from the middle and bends over at the top into a pale yellow patterned bud. Below that hangs a spiky dark blue flower with fine lines like rays all around it. At the foot of the plant the root goes out to both sides in a pale tan band and ends in two oval red-orange pods, one at each end. Pale blue-grey ghost shapes lie behind on the left.
+
+**The writing:** Two blocks of writing at the top, about 5 lines across the page and about 6 lines in two columns running down to the flower. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (low); red pods: 2 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006094/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg)
+
+### 10v
+
+**Kind:** plant page
+
+A plant with two main branches, each carrying about four or five large, curved green leaves that twist and trail downward in long tails. At the top of each branch a thin, pale stalk bends over and carries a small dark blue bell-shaped flower with pale blue tips. A knobbly pale-yellow bundle sits at each stalk bend. The root is a thick, pale brown lump at the bottom right, trailing out into several long, pointed root arms. Large pale blue-green ghost shapes of leaves show in the middle and left.
+
+**The writing:** One block of writing at the top, about 7 lines across the page. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 2 (high); large leaves: 9 (low); roots: 1 (high)
+
+**Not sure about:** A strip of see-through paper runs down the left edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006095/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg)
+
+### 11r
+
+**Kind:** plant page
+
+A plant with a big round bushy head made of overlapping scalloped leaf scales. The scales are painted in green and pale green, and small dark blue flowers with three or four pointed petals sit among them, about 35 in all. Under the head are three pale yellow stems, and between them two small round green leaf clumps curl up. The stems rise out of three thick, tan, fuzzy roots that cross each other in an X and spread out. The root arms have spiky edges and reach nearly to the page edges. A grey-blue ghost of a similar head shows on the left.
+
+**The writing:** One block of writing at the top left, about 9 lines in two paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); blue flowers: 35 (low); stems: 3 (high); roots: 4 (medium)
+
+**Not sure about:** The flower count is rough; they are small and spread over the head.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006096/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006096/full/full/0/default.jpg)
+
+### 11v
+
+**Kind:** plant page
+
+A large, tall, rounded head made of overlapping scale-like leaves, painted in alternating green and brown-orange. It looks like a pine cone. At the top is a tuft of blue and green fan-shaped leaves with white scalloped edges. A thin stem runs down from the head. It is made of red-lined strands and ends in a spread of thin red-lined roots with cut-off thick stumps, like short logs, between them. There is a small, dark green hole or spot at the left of the head. Pale ghost shapes show on the left.
+
+**The writing:** One block of writing split into two columns on either side of the stem, about 6 lines each. No labels beside drawings.
+
+**Counts:** plants: 1 (high); scale leaves: 150 (low); stumps: 6 (low)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006097/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006097/full/full/0/default.jpg)
+
+### 13r
+
+**Kind:** plant page
+
+A plant with five or six large green leaves with toothed edges, some patched with olive-brown. Two thick olive-brown leaf-shapes lie in the middle. The leaves fan out from a pale central stem. At the top of the stem is an upright cluster of grey-green buds, each tipped with a white dotted knob, with a touch of dark blue. Below, three thin stalks drop into a bundle of cut-off white round stumps with red lines. These sit on top of a big, rounded, red-brown root with a hole-like twist and long curling root tips. A number is at the top right.
+
+**The writing:** One block of writing at the top, about 9 lines in two paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); big leaves: 6 (medium); bud cluster: 1 (high); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006098/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006098/full/full/0/default.jpg)
+
+### 13v
+
+**Kind:** plant page
+
+Two tall, cone-shaped plant heads rise side by side. Each is built from overlapping scale-like leaves painted in green, olive and tan. The left one is shorter and has three dark blue, narrow flowers on top, each with thin curled white petals. The right one is taller and sits on a long thin pale stem, with a small ring of green petals at its top. Both stems curve down and join at one root, a lumpy tan bulb with many thin tan root strands. A small red smudge is at the top. A see-through paper strip runs down the left edge.
+
+**The writing:** Two blocks of writing: about 5 lines at the top left, and about 5 lines in two columns around the stems lower left. No labels beside drawings.
+
+**Counts:** plants: 2 (medium); scale heads: 2 (high); blue flowers: 3 (high); roots: 1 (high)
+
+**Not sure about:** It is not clear if this is one plant with two stems or two plants sharing a root.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006099/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg)
+
+### 14r
+
+**Kind:** plant page
+
+A tall plant with a thick red central stem. About fourteen long, pointed green leaves grow in two tiers, with thin red leaf-stalks joining the main stem. At the top is a small red flower with thin petals, sitting on a dark green rounded bud. At the base, the stem sits on two pale tan tubes. These tubes stand on a thick ring or loop of tan stripes, like a coiled rope, with small hairs near the bottom. A large pale blue-green ghost of a fan-shaped plant shows on the left. A cut-out notch is missing from the page at the upper right.
+
+**The writing:** Two blocks of writing at the left: about 7 lines at the top and about 7 lines lower down, plus a few short lines on the right of the root tubes. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (medium); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006100/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006100/full/full/0/default.jpg)
+
+### 14v
+
+**Kind:** plant page
+
+A plant of two large spiky green fans, each shaped like a feather or fir branch with jagged edges. Three thin pale stems rise from the root and hold up the fans. Between the fans a thin stem carries small round patterned heads on curled stalks. There are seven of them, each a round, beaded, grey shape with a tiny face-like mark and touches of blue. The root is a dark red-brown crossed bar with six thick arms ending in pale cut ends. The page has a round hole at the left edge.
+
+**The writing:** One block of writing at the top, about 10 lines across the page. No labels beside drawings.
+
+**Counts:** plants: 1 (high); fans: 2 (high); round beaded heads: 8 (medium); root arms: 6 (medium)
+
+**Not sure about:** The face-like marks on the round heads are tiny and may just be pattern.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006101/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006101/full/full/0/default.jpg)
+
+### 15r
+
+**Kind:** plant page
+
+A tall plant with two long pale blue-grey buds on curved stalks. At the top is a big starburst flower with a yellow-brown oval middle and many thin pointed petals. The two buds are tipped with blue lines, and a small hole sits in the stem between them. Below, about ten feathery green leaves hang from the stem. Some leaves trail down on strings of small round pale yellow beads, like a necklace. The stem ends in a red cup, over thin red roots that spread out to both sides. A pale green round wash sits at the left.
+
+**The writing:** One block of writing at the left, about 15 lines, with some lines on the right of the bud stalks. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 3 (medium); leaves: 10 (low); bead strings: 6 (medium)
+
+**Not sure about:** A strip of see-through paper crosses the right side.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006102/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006102/full/full/0/default.jpg)
+
+### 15v
+
+**Kind:** plant page
+
+A small plant with four big round green leaves, each with a tail-like point, around a thin pale stem. One leaf has a small hole. The stem rises past the leaves into a tall, narrow, pale bud with long lines. Out of the bud's top grows a curved comb-like shape bearing about thirty small pale yellow clubs, like beads on short stalks. This is at the top right. The roots are a few thin orange-brown strands, one curling out to the right with a rough end. Pale green ghost shapes of leaves show in the lower left.
+
+**The writing:** One block of writing at the upper left, about 12 lines. No labels beside drawings.
+
+**Counts:** plants: 1 (high); big leaves: 4 (high); yellow clubs: 30 (low); roots: 4 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006103/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg)
+
+### 16r
+
+**Kind:** plant page
+
+A tall plant with about eight green leaves, each shaped like a spiky star or hand with seven to nine long toothed fingers. At the top, a stem splits into a spray of five curved spikes, packed with small red and white berries or seeds. Small pale green leaves sit around them. The root is a big, thick, brown bar at the bottom that splits into four thick, rounded arms covered in tiny hairs. A faint blue-grey ghost of another plant lies behind the writing. A number is at the top right.
+
+**The writing:** One block of writing at the upper left, about 13 lines in three paragraphs, with the last lines narrowing near the berry spikes. No labels beside drawings.
+
+**Counts:** plants: 1 (high); star leaves: 8 (medium); berry spikes: 5 (medium); root arms: 4 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006104/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg)
+
+### 16v
+
+**Kind:** plant page
+
+No leaves are drawn. Five large flowers sit on thin pale stems that rise from a tan, curved root at the bottom. The top flower is blue and green with five or six long, feathery, jagged petals and a yellow dotted middle. Four lower flowers are dark red, each with a ring of about twelve pointed petals around a white frilly centre. A big grey-green star-shaped ghost image shows on the left. The root is a big, tan, hand-like lump with curling tips, tilted to one side. A number is at the lower right.
+
+**The writing:** One block of writing at the upper left, about 14 lines in two paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 5 (high); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006105/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006105/full/full/0/default.jpg)
+
+### 17r
+
+**Kind:** plant page
+
+A straight plant with a thin green stem and twelve long, narrow green leaves in pairs along it, like a fern. At the top, three dark blue and black flowers on thin stalks have pale, comb-like petals. The root at the bottom is a thick tangle of fine, pale hair-like strands with two small red leaf-shaped marks on it. Faint pale blue-green ghost leaves are on the left. A number is at the top right.
+
+**The writing:** One block of writing at the upper left, about 17 lines in four short paragraphs, with a few words on the right between the flowers. A single line of small, neat, later-looking writing sits at the very top edge.
+
+**Counts:** plants: 1 (high); flowers: 3 (high); leaves: 12 (high); roots: 1 (high)
+
+**Not sure about:** The line at the top edge is in a different hand and was not read.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006106/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006106/full/full/0/default.jpg)
+
+### 17v
+
+**Kind:** plant page
+
+A plant that climbs up the right side and then loops over the top of the page. Ten pointed green leaves, in pairs, grow on a stem that bends to the left. Each leaf has a small curled notch near its base. Along the top and the left, the green stem carries about twenty clusters of small red and white berries. The end of the stem coils down the left side in a long curl. The root is a long, orange-brown, hairy, bumpy bulb that bends in an S and runs to the lower left.
+
+**The writing:** One large block of writing, about 23 lines, running down the middle and left, inside the curve of the stem. No labels beside drawings.
+
+**Counts:** plants: 1 (high); leaves: 10 (high); berry clusters: 20 (low); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006107/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006107/full/full/0/default.jpg)
+
+### 18r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006108/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006108/full/full/0/default.jpg)
+
+### 18v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006109/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006109/full/full/0/default.jpg)
+
+### 19r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006110/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006110/full/full/0/default.jpg)
+
+### 19v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006111/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006111/full/full/0/default.jpg)
+
+### 20r
+
+**Kind:** plant page
+
+A low bush that fans out from the bottom centre in about seven long, thin branches. Each branch is lined with many small, oval leaves, painted green, with some painted red-orange or pink-edged. The two tallest branches end in a thin spike of small dark blue buds. Another branch on the left also ends in blue buds. The root at the bottom is a small brush of thin tan hair-like strands, cut off by the page edge. Faint blue-green streaks lie on the left side. A number is at the top right.
+
+**The writing:** One block of writing in the upper half, about 14 lines in three paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); branches: 7 (medium); blue bud spikes: 3 (medium); red leaves: 25 (low)
+
+**Not sure about:** The root is partly cut off at the bottom edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006112/full/full/0/default.jpg)
+
+### 20v
+
+**Kind:** plant page
+
+A plant with a thick pale green stem that forks into branches. Three bands of long, narrow green leaves cross the stem like belts, two on the left and right sides. Each band has three or four striped leaves. About eleven flower heads sit on thin stalks, each a pale spiky cup of fine lines holding a dark blue or black patch. At the bottom, the root is a pale tan, rough cone with long lines. Faint pale blue-green dotted ghost shapes sit near the bottom left. Writing is only at the top.
+
+**The writing:** One block of writing at the top, about 11 lines in two paragraphs, close to the flowers. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flower heads: 11 (medium); leaf bands: 4 (low); roots: 1 (medium)
+
+**Not sure about:** The root is cut off at the page edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006113/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006113/full/full/0/default.jpg)
+
+### 21r
+
+**Kind:** plant page
+
+A round bush that spreads out like a starburst from a dense green centre. About twenty thin branches reach out in all directions. Each branch is covered in tiny green heart-shaped leaves, and many carry small, tan, bead-like seed clusters. A few thin root lines trail from the bottom centre. A long thin stem runs down to the lower edge. Pale blue-green ghost shapes of crescents and leaves show on the left, with a few dark blue marks. A number is at the top right.
+
+**The writing:** One block of writing at the top, about 15 lines in three paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); branches: 20 (low); roots: 1 (medium)
+
+**Not sure about:** The branches overlap, so the count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006114/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006114/full/full/0/default.jpg)
+
+### 21v
+
+**Kind:** plant page
+
+A tall plant with a long pale stem. On each side, three branches carry rows of curved, crescent-shaped green leaves like fish bones, six branches in all. The stem splits at the top into a spray of eight small flowers. Each is dark blue, with pointed petals and bits of red at the tips, and sits on a curved stalk. The top flower is at the upper right near the writing. The root is a small brown knotted lump with a loop at the bottom. Faint green dotted ghost shapes sit behind the leaves.
+
+**The writing:** One block of writing at the top left, about 9 lines. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 8 (medium); leaf branches: 6 (high); roots: 1 (high)
+
+**Not sure about:** The root is cut off at the bottom edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006115/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006115/full/full/0/default.jpg)
+
+### 22r
+
+**Kind:** plant page
+
+A plant with a tall thin pale stem. At the top are three dark blue rounded buds. Below them, a fan of about twenty-four thin stalks carry long red-and-white bead chains, like small berries on strings. Under that are about eleven rounded green leaves, each curved like a half moon with a pale grey inner edge. At the bottom the pale stems loop and cross, then end in a spread of red-brown roots with thin curling arms. Pale blue-green ghost shapes show on the left. A number is at the top right.
+
+**The writing:** Two blocks of writing on the left, about 6 lines at the top and about 7 lines lower down beside the stem, with a few short lines on the right of the stem. No labels beside drawings.
+
+**Counts:** plants: 1 (high); blue buds: 3 (high); berry chains: 24 (low); leaves: 11 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006116/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006116/full/full/0/default.jpg)
+
+### 22v
+
+**Kind:** plant page
+
+A plant with a tall pale stem and a large closed, tulip-like bud at the top with a tan and dark blue patterned tip. Eight big green leaves branch off the stem in layers, each with a solid green blob at one end and a fan of stripes with scalloped white edges, like a folded fan. At the bottom, the stem opens into a ring of pale ribbed tubes. These stand on a long, red-brown thorny root that curves around the bottom. Several pale thin side roots end in small round white knobs. Pale ghost shapes lie on the left.
+
+**The writing:** One block of writing at the upper left, about 19 lines in two paragraphs, partly around the bud. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers or buds: 1 (high); big leaves: 8 (medium); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006117/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg)
+
+### 23r
+
+**Kind:** plant page
+
+Two matching plants grow side by side from one long, horizontal root. The root looks like two thick tan logs lying end to end, with cut ends showing rings. Thin hair-like roots hang from it. Each plant stands in a curved pale cup and branches into about twelve hand-shaped green leaves with five to seven long fingers. Each plant ends in a few thin stalks with small round blue flowers. The left has three and the right has three or four, each with a pale centre and about five petals. Pale ghost shapes are faint on the left. A number is at the top right.
+
+**The writing:** One block of writing at the top, about 11 lines, with flowers just below it and a few words squeezed beside them. No labels beside drawings.
+
+**Counts:** plants: 2 (high); blue flowers: 6 (high); hand-shaped leaves: 24 (low); roots: 1 (high)
+
+**Not sure about:** It is not clear if this is one plant or two.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006118/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg)
+
+### 23v
+
+**Kind:** plant page
+
+A plant with a tall, pale central trunk topped by a rounded crown of toothed leaves, painted teal, olive and yellow-green, with fuzzy edges. A blue flower with six long thin petals and a round striped centre sits above the crown. Two smaller clumps of leaves stand lower on either side, each with a small blue flower. The roots are red-brown, thick at the base, and branch out in about twenty long, curving arms to both sides. Large pale ghost hand-shapes show on the left.
+
+**The writing:** One block of writing at the top, about 12 lines, with the top flower set into the middle of the text. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 3 (high); leaf clumps: 3 (high); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006119/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg)
+
+### 24r
+
+**Kind:** plant page
+
+Two tall stems stand side by side, twisting around each other at the bottom. Each stem carries about fifteen green leaves with rounded heart-like tops and curled tails. At the top of each stem is a big, curled leaf shaped like a hood. A big white flower tucks into each hood. The flowers are round with about sixteen rounded petals, each with a dot, and a small tan centre that looks like a tiny face. The root is a spread of long, wavy, pale lines that sweep out to the left and right. Pale green ghost shapes lie on the left. A number is at the top right.
+
+**The writing:** One block of writing at the upper left, about 19 lines, close to the leaves. No labels beside drawings.
+
+**Counts:** plants: 2 (medium); flowers: 2 (high); leaves: 30 (low); roots: 1 (medium)
+
+**Not sure about:** The tan centre of each flower may or may not be meant as a face.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006120/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006120/full/full/0/default.jpg)
+
+### 24v
+
+**Kind:** plant page
+
+A plant whose stem carries about ten round, green leaves, each with a long curved tail like a tadpole or a comma. They are arranged up the middle in rows. At the top, five flowers spread on stalks. Each has a white rounded cup and dark blue, jagged petals. The root is a bundle of seven thick, orange-brown strands with knobby tips that fan out at the bottom. A hint of a red root shape shows at the very bottom edge. A number is at the lower right. Pale ghost shapes show on the left.
+
+**The writing:** One block of writing at the upper left, about 17 lines in two paragraphs. No labels beside drawings.
+
+**Counts:** plants: 1 (high); flowers: 5 (high); round leaves: 10 (medium); root strands: 7 (medium)
+
+**Not sure about:** The red mark at the bottom edge belongs to the next page's drawing or the book, not this one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006121/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006121/full/full/0/default.jpg)
+
+### 25r
+
+**Kind:** plant page
+
+A simple plant with a long thin stem. About twelve plain, solid green leaves with finely toothed edges grow in pairs. A bigger cluster of five leaves forms the top. Small red-brown buds or tiny flowers sit at the places where leaves join the stem, about four pairs. The root at the bottom is a short red-brown stem with five thin, straight, side roots, like a comb. A big pale blue-green ghost shape, like a star of leaves, shows on the left. A number is at the top right.
+
+**The writing:** One block of writing at the top, about 6 lines across the page. No labels beside drawings.
+
+**Counts:** plants: 1 (high); leaves: 12 (medium); red buds: 8 (low); roots: 1 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006122/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg)
+
+### 25v
+
+**Kind:** plant page
+
+One large plant fills the lower two thirds of the page, drawn in green paint with brown ink outlines. About a dozen long, pointed leaves spread out from one centre like a star or a burst. The leaves are painted in two shades of green, darker in the middle and paler at the tips. A thin stem runs down to a bunch of orange-brown, hair-like roots at the bottom. At the bottom right there is a small pen-and-ink animal, thin and upright, with long ears, standing next to a green stroke. No flowers can be seen. A grey tape strip runs down the left edge.
+
+**The writing:** One block of about seven lines across the top of the page, above the plant. No labels beside the drawing.
+
+**Counts:** plants: 1 (high); leaves: 13 (low); flowers: 0 (medium); small animals: 1 (medium)
+
+**Not sure about:** The leaf count is a rough guess because the leaves overlap in the middle. The small animal is faint.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006123/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006123/full/full/0/default.jpg)
+
+### 26r
+
+**Kind:** plant page
+
+One tall plant with a pale, thick stem that splits into two branches near the top. Each branch ends in a cluster of small dark blue oval buds on thin stalks. Below the split, about sixteen rounded, green-blue leaves with small bumpy edges grow on short stalks from both sides of the stem. At the bottom a brown knot of root gathers the stems, and five or six thin brown root strands trail down to the page edge. A page number is written at the top right corner. Faint blue-grey stains sit behind the plant, and a green leaf from the facing page shows at the left edge.
+
+**The writing:** Two blocks of text at the top, about five lines and four lines. The lines run around the two branches and the stem. No labels beside the drawing.
+
+**Counts:** plants: 1 (high); leaves: 16 (medium); flower clusters: 2 (high); roots: 6 (low)
+
+**Not sure about:** Some leaves overlap, so the leaf count may be off by two or three.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006124/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006124/full/full/0/default.jpg)
+
+### 26v
+
+**Kind:** plant page
+
+One wide plant. A bundle of thick brown roots at the bottom, with several long curling strands that spread across the whole page width, one looping at the right. Several stems rise from the roots. Four big branches hold rows of round green leaf blobs along one side, like combs, two on the left and two on the right. In the top middle is a cluster of about fifteen round, white and spotted flower heads, each with a patch of dark blue paint on top. The paint is dark green on the leaves. Two grey-brown smudges sit at the top, near the writing. A grey tape strip runs down the left edge.
+
+**The writing:** One block of about nine lines across the top, over the plant. No labels beside the drawing.
+
+**Counts:** plants: 1 (high); leaf branches: 4 (high); flower heads: 15 (low); main roots: 6 (low)
+
+**Not sure about:** The number of round flower heads is rough. They crowd each other.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006125/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg)
+
+### 27r
+
+**Kind:** plant page
+
+A tall thin plant with two parts. In the middle, a long straight stem carries three big, pointed blue-green leaves that fold up like a closed tulip. Above them the stem continues with a few small narrow leaves and two dark blue flowers with white frilly edges. At the bottom, the stem ends in a brown root with curved strands. A second, smaller plant stands at the bottom right with three round, bumpy green leaves on a thin stalk and a pale tangled root. Faint pale green ghost shapes show on the left, which look like paint from another page. A page number is at the top right.
+
+**The writing:** Two blocks of text. One is split around the stem at the top, about six lines on the left and five short lines on the right. The other is below the big leaves, about seven lines. No labels.
+
+**Counts:** plants: 2 (high); big leaves: 3 (high); flowers: 2 (high); small round leaves: 3 (high)
+
+**Not sure about:** The small plant at the lower right may be a second plant or a branch of the first.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006126/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg)
+
+### 27v
+
+**Kind:** plant page
+
+One plant with a pale stem that splits into three flowering branches and two leafy side branches. There are five round flower heads, each with a red centre and many thin lines spreading out like a star. Two small blue buds are also at the top. About twenty-five long, green leaves with small toothed edges grow in pairs along the branches. At the bottom is a pale, lumpy root with brown patches and a small circle in the middle. The top flowers sit close to the writing. There are blue-green stains behind the plant and a grey tape strip along the left edge.
+
+**The writing:** One block of about eight lines across the top. Some lines stop short to leave space for the flowers. No labels.
+
+**Counts:** plants: 1 (high); flower heads: 5 (high); blue buds: 2 (medium); leaves: 25 (low)
+
+**Not sure about:** The leaf count is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006127/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg)
+
+### 28r
+
+**Kind:** plant page
+
+A tall, straight stem, pale pink, runs from a red-brown root at the bottom to the top of the page. The root is a knob with four curling red-brown arms. In the middle is a wide flower-like shape of about nine green-blue petals or leaves with curly tips, spread round the stem. On the stem there are three ribbed, cream-coloured cones like corn cobs, one in the middle of the leaves, one above and one at the top, topped with a small orange and red tip. A small green bud sits on one leaf. There are two small holes in the page at the lower left, and faint green ghost shapes. A page number is at the top right.
+
+**The writing:** Two blocks of text at the top, about seven lines on the left and eight shorter lines on the right of the stem. No labels.
+
+**Counts:** plants: 1 (high); leaves: 9 (medium); ribbed cones: 3 (high); root arms: 4 (medium)
+
+**Not sure about:** The faint green shapes on the left are paint showing through from the other side. I did not count them.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006128/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006128/full/full/0/default.jpg)
+
+### 28v
+
+**Kind:** plant page
+
+A plant on the right side with a thick green stem. At the bottom, a few pale yellow-brown roots spread out. Near the base, two green leaves grow upwards in a pair. Higher up, about thirteen narrow green leaves are set in a loose ring around the top of the stem, leaving an empty middle with a tiny scribble in the centre. Thin pale outlines of curved leaves sit next to the green ones. Near the top of the stem is a small ribbed cone shape. A hole and some damage are near the lower right of the plant. Large blue-green stains and a faint purple curved shape lie at the left and bottom. A grey tape strip is at the left edge.
+
+**The writing:** One block of about eight lines at the top. The lowest line touches the top leaves. No labels.
+
+**Counts:** plants: 1 (high); ring leaves: 13 (low); base leaves: 2 (high)
+
+**Not sure about:** The left side shows ghost marks from other pages. Leaf count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006129/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006129/full/full/0/default.jpg)
+
+### 29r
+
+**Kind:** plant page
+
+A plant with eight large, curved leaves that fan out in two rows, four on each side of a central stem. The leaves are painted in green, and some are splashed with blue or grey-brown, which looks unusual. The stem rises above the leaves to a spiky, hairy brown-and-white cone with six red round tips around the middle and one red tip at the top. Below the leaves the stem is a pair of pale lines that spread into many thin lines at the bottom of the page, like roots or fibres. Grey ghost shapes show on the left. Two page numbers are at the top right.
+
+**The writing:** Two blocks of text at the top, about four lines and five lines. The lines are split around the cone. No labels.
+
+**Counts:** plants: 1 (high); big leaves: 8 (medium); red tips: 7 (medium)
+
+**Not sure about:** The lower part is faint lines, so I am not sure if they are roots.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006130/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006130/full/full/0/default.jpg)
+
+### 29v
+
+**Kind:** plant page
+
+A plant on the right side of the page. At the bottom is a small brown, twisted root with several short strands. A long pale stem rises from it to a pair of large olive-green leaves that curve outwards like horns, with a feathery, hairy look. Above these leaves, five thin stems fan upwards. Each stem holds a green flower bud with spiky tips, and at the very top a bigger bud with blue and green petals and white frills. Six green buds in all, plus the blue top. A grey tape strip runs down the left, and there are blue stains behind the stems.
+
+**The writing:** Two blocks of text on the left, about four and eleven lines. The lines stop where the stems cross them. No labels.
+
+**Counts:** plants: 1 (high); big leaves: 2 (high); green buds: 6 (high); blue flowers: 1 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006131/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg)
+
+### 30r
+
+**Kind:** plant page
+
+One plant on the right side. A long, pale, curving stem rises from a few thin roots at the bottom. Two clusters of long, pointed green leaves grow on it, three or four in the lower group on the right, and five in the upper group on the left and right. The stem bends over at the top into a hanging string of about ten small dark blue buds with black edges. A page number is at the top right. Ghost shapes of another plant show at the left edge. The page is stained and worn at the right edge.
+
+**The writing:** Two blocks of text. One is at the top, about seven lines. The other is in the middle on the left, about six lines, partly split around the stem. No labels.
+
+**Counts:** plants: 1 (high); leaves: 13 (low); blue buds: 10 (medium)
+
+**Not sure about:** The leaves overlap and I could not count them exactly.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006132/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006132/full/full/0/default.jpg)
+
+### 30v
+
+**Kind:** plant page
+
+One small plant on the right half of the page. A thin pale stem rises from a wavy brown ground line at the bottom. Six large, toothed, brown-gold leaves are set in pairs along the stem. At the top, the stem forks into two curved branches, and a third and fourth curved branch spread sideways. About thirty small round yellow-cream buds with dark dots hang on short stalks along these curved branches. No flowers or fruit in other colours. Large pale green and blue stains spread across the left half, and a worn crinkled edge runs down the left. The brown leaves are an unusual colour for this part of the book.
+
+**The writing:** One block of about thirteen lines, top left, with lines getting shorter lower down to leave room for the buds. Very faint ghost writing is also visible low on the left. No labels.
+
+**Counts:** plants: 1 (high); leaves: 6 (high); round buds: 30 (low)
+
+**Not sure about:** The bud count is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006133/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006133/full/full/0/default.jpg)
+
+### 31r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006134/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006134/full/full/0/default.jpg)
+
+### 31v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006135/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006135/full/full/0/default.jpg)
+
+### 32r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006136/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006136/full/full/0/default.jpg)
+
+### 32v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006137/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006137/full/full/0/default.jpg)
+
+### 33r
+
+**Kind:** plant page
+
+One plant with a pale central root bundle and long orange-brown roots. Two long horizontal roots end in small sketched faces at the bottom corners, one at the left and one at the right, drawn in thin pen only. Around fourteen large, pointed green leaves with small notches fan out around the stem. At the top, three tall stalks carry big round green flowers, each with a ring of green petals and a patch of tiny cells in the centre. The stalks swell into grey-green ribbed pods. A page number is at the top right. A dark smudge sits at the upper left.
+
+**The writing:** One block of about six long lines across the top. No labels.
+
+**Counts:** plants: 1 (high); leaves: 14 (low); large round flowers: 3 (high); small faces in the roots: 2 (medium)
+
+**Not sure about:** The faces are faint pen sketches. I am not sure they are meant as faces.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006138/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006138/full/full/0/default.jpg)
+
+### 33v
+
+**Kind:** plant page
+
+A plant with two huge oval flower heads at the top, drawn tilted, each with a yellow scaly oval in the middle and a ring of blue heart-shaped petals around it. They hang on two long thin green stems. A third small flower of the same kind is half hidden behind the stems at the right. Below, six big spiky green star-like leaves are stacked in two columns around the stems, some in olive green. The roots at the bottom spread wide, thin and brown, and each far end and the middle carries a round brown knob with short sticks poking out. A grey tape strip is on the left.
+
+**The writing:** Writing in three loose columns, about ten lines each, wrapped round the stems and under the left flower. No labels.
+
+**Counts:** plants: 1 (high); big flower heads: 2 (high); small flower heads: 1 (medium); star leaves: 6 (high); round root knobs: 3 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006139/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006139/full/full/0/default.jpg)
+
+### 34r
+
+**Kind:** plant page
+
+A tall plant with a central stem and many long orange-pink roots spread across the lower page. The stem has about eight big fan-shaped green leaves with feathery tips, in two upper rows and three lower pairs. Above them, four stalks end in green spiky flower heads that have small blue ovals in the middle; one head droops down on the left. A little pale blob sits at the base of the stem. A page number is at the top right. Parts of the next page's drawings show on the left edge.
+
+**The writing:** Writing in the top, in about nine lines split around the flower heads. Two small blocks of about five lines each sit either side of the stem, low down above the roots. No labels.
+
+**Counts:** plants: 1 (high); big leaves: 8 (medium); flower heads: 4 (high); roots: 15 (low)
+
+**Not sure about:** Root count is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006140/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006140/full/full/0/default.jpg)
+
+### 34v
+
+**Kind:** plant page
+
+One plant. At the bottom, a pale orange-brown root spreads wide, with thick strands forking and curling in both directions, like roots or animal legs. Many stems rise from the top of the root with a small tuft. Four branches hold rows of round cup-like fruits, each cup is ringed by thin lines. The rounds are painted green, brown or red-brown, and about thirty in all. Three small, pointed, scaly buds sit at the very top. A grey tape strip runs down the left edge.
+
+**The writing:** Two blocks of text at the top, about five lines each. No labels beside the drawing.
+
+**Counts:** plants: 1 (high); round cups or fruits: 30 (low); scaly buds: 3 (high)
+
+**Not sure about:** Round fruit count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006141/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg)
+
+### 35r
+
+**Kind:** plant page
+
+One large bold plant on the right. A long pink-red stem rises from two flat, veined, pink root-leaves at the bottom. At the top it carries a big, broad bowl shape painted in thick brown-olive, with a green fringe of spikes along the top edge. A small flower sits on a thin stalk above it with six curly blue petals and a red centre. Large pale blue-green stains on the left show another plant from the facing page, with round leafy blobs. The brush strokes are loose and wide. A page number is at the top right.
+
+**The writing:** Two blocks of text on the left, about seven lines at the top and about seven lines lower down, both over the stain. No labels.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); big bowl shapes: 1 (high)
+
+**Not sure about:** I am not sure what the bowl shape stands for. It could be a big leaf, a flower or a seed head.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006142/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006142/full/full/0/default.jpg)
+
+### 35v
+
+**Kind:** plant page
+
+A plant on the right of the page. At the bottom, a lumpy red-brown root with several short, twisting arms runs along the lower edge. Two pale green stems twist around each other as they rise, and a thick central stem stands upright. At the top is a big, soft green crown of leaves with wavy edges. Two darker, lobed leaves stick out at the right. Along the stems hang about fifteen small groups of three to five round blue-green berries, and a few have red-brown ones. A grey tape strip is at the left edge.
+
+**The writing:** One long block of about twenty-two short lines on the left, running down beside the plant. No labels.
+
+**Counts:** plants: 1 (high); berry clusters: 15 (low); lobed leaves: 2 (high)
+
+**Not sure about:** The cluster count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006143/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg)
+
+### 36r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006144/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006144/full/full/0/default.jpg)
+
+### 36v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006145/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006145/full/full/0/default.jpg)
+
+### 37r
+
+**Kind:** plant page
+
+A tall plant on the right. At the bottom a brown bulb with many thin brown roots curling to the right. About twenty long, curved green leaves grow in pairs up a straight stem. At the top the stem forks into several branches. Each branch ends in a rounded bunch of small cells with red marks, like a raspberry, six bunches in all. A page number is at the top right. Another page number shows beyond the right edge. Big pale blue-green stains fill the left, with traces of ghost drawings.
+
+**The writing:** Text on the left, in two blocks of about three and eleven lines, with a short two-block label-like group of three lines to the right of the lowest flower bunch. The lines stop short at the plant.
+
+**Counts:** plants: 1 (high); leaves: 20 (low); berry-like bunches: 6 (high)
+
+**Not sure about:** Leaf count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006146/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006146/full/full/0/default.jpg)
+
+### 37v
+
+**Kind:** plant page
+
+A tall plant on the right side. At the base is a thick brown root with six or so curling arms. A pale stem is covered with about twelve wide green leaves in two columns, each leaf has a wavy edge and a thin curl on it; the leaves get smaller towards the top. At the top, three stalks carry three dark blue oval buds, two of which have tiny red and white petals on the tips. A grey tape strip is on the left. The writing is on the left side.
+
+**The writing:** One long block of about 28 lines on the left side, with a gap after the seventh and eighth lines, running down beside the plant. No labels.
+
+**Counts:** plants: 1 (high); leaves: 12 (medium); blue buds: 3 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006147/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006147/full/full/0/default.jpg)
+
+### 38r
+
+**Kind:** plant page
+
+One very large, tall, feather-shaped green leaf fills the upper left of the page. The edges are cut into sharp teeth. It has five pale comma-shaped marks, like small white blobs with a tail, on its upper half. A pair of pale stems runs down from the leaf with an orange stripe on them. Below, two small pale seed-head shapes with yellow tops hang on thin stalks, and thin orange and grey roots spread across the bottom. A page number is at the top right. The right side of the page is empty.
+
+**The writing:** Two small blocks of text of about seven lines each, side by side below the leaf and either side of the stem. No labels.
+
+**Counts:** plants: 1 (high); big leaves: 1 (high); white comma marks: 5 (high); small seed heads: 2 (high)
+
+**Not sure about:** The big leaf may be two leaves joined at the bottom.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006148/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg)
+
+### 38v
+
+**Kind:** plant page
+
+One tall plant on the right. At the bottom a wavy olive-brown root curls like a rim along the lower edge. A pale stem with thin red stripes rises to a large, dense, pointed head made of overlapping diamond and arrow shaped leaves, like the scales of a pine cone. The scales are painted in green, olive-brown and pale grey-green, and a few thin red lines show between them. A blue flower with many thin petals sticks out at the very top. A small worn hole is in the middle of the head. A grey tape strip runs down the left.
+
+**The writing:** One block of about eight lines on the left of the stem, and a short column of about eight lines to the right of it, both low on the page. No labels.
+
+**Counts:** plants: 1 (high); blue flowers: 1 (high); scale-like leaves: 60 (low)
+
+**Not sure about:** The scale count is a very rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006149/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006149/full/full/0/default.jpg)
+
+### 39r
+
+**Kind:** plant page
+
+A row of about ten separate green plants stand side by side along a flat, oval ground line, like plants set in a tray. Each has a pale stalk and two to four long, pointed, dark-spotted green leaves. Under the ground line, many thin orange-brown roots hang down like fringe, in two shades. One plant at the right is taller than the rest and carries a dark blue, bell-shaped flower topped by a small yellow-and-white flower with petals. A page number is at the top right. A second page number is just visible.
+
+**The writing:** One block of about fourteen lines across the top, running in three groups. The last line is short and centred. No labels.
+
+**Counts:** plants: 10 (medium); flowers: 1 (high); roots: 35 (low)
+
+**Not sure about:** The leaves overlap, so the count of separate plants may be off by one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006150/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg)
+
+### 39v
+
+**Kind:** plant page
+
+One plant. A thick bundle of orange-brown roots spreads down and outwards at the bottom. A pale stem goes up to a spread of ten large, wide, green leaves, five on each side. Each leaf has a curved lower edge with oval pale notches cut into it. Two thin, curved stalk groups at the top reach up to two round bunches of small flowers, about nine in each, in blue and white with petals like daisies. A fringe of tiny hairs surrounds the base of the stem. A grey tape strip runs down the left edge of the page.
+
+**The writing:** One block of about six lines across the top, and two small blocks of about eight lines each on both sides of the stem, above the roots. No labels.
+
+**Counts:** plants: 1 (high); big leaves: 10 (medium); flower bunches: 2 (high); small flowers: 18 (low)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006151/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg)
+
+### 40r
+
+**Kind:** plant page
+
+One plant. At the top is a single round flower with about a dozen blue petals edged in cream, around a white middle. It sits on a long thin bulb shape that is blue-grey with fine lines, and a green band round its middle. Below, the stem splits into a loop and several stems, which hold seven fan-shaped green leaves with finger-like tips. Long thin orange-brown roots fan out across the lower third of the page, some of them very long. A page number is at the top right. Faint blue dots are above the flower.
+
+**The writing:** Two blocks of text on either side of the bulb shape, about nine lines on the left and about nine lines on the right. No labels.
+
+**Counts:** plants: 1 (high); flowers: 1 (high); fan leaves: 7 (medium)
+
+**Not sure about:** The fan leaves overlap and may be six or eight.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006152/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg)
+
+### 40v
+
+**Kind:** plant page
+
+Two plants. The right plant has a tall stem and a wide, round flower head at the top, with a ring of blue and green oval petals around a pale centre, and a red-brown cone below it covered in pale flame-like marks. Two big, round green leaves hang from the stem. At the bottom there are six or seven round brown bulbs on thin roots. The left plant is smaller, with three green leaves on thin stalks and three bulbs below. A small page marker is at the bottom right. A grey tape strip is on the left.
+
+**The writing:** One block of about sixteen lines on the upper left, and a short column of about six lines to the right of the red cone. No labels.
+
+**Counts:** plants: 2 (high); big flower heads: 1 (high); bulbs: 10 (medium); big leaves: 5 (medium)
+
+**Not sure about:** The bulb count is approximate.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006153/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006153/full/full/0/default.jpg)
+
+### 41r
+
+**Kind:** plant page
+
+One tall plant with a straight pale stem. About fourteen fan-shaped leaves in pairs run up the stem, each with a pale green rounded body, green streaks, and a frill of small loops along the top edge. At the top is a pointed, spiky cone with fine lines, partly hidden by the writing. At the bottom, two olive-brown roots curl away, with thin hairs like fine whiskers. A page number is at the top right. A small round green dab is near the top right. The page is stained and spotted.
+
+**The writing:** Two small blocks at the top, about four lines each, beside the cone. Two small blocks at the bottom, about five lines each, either side of the roots. No labels.
+
+**Counts:** plants: 1 (high); fan leaves: 14 (medium)
+
+**Not sure about:** The top cone is partly covered by text.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006154/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg)
+
+### 41v
+
+**Kind:** plant page
+
+One plant. At the bottom are two big, dark red-brown, bulb-like roots shaped like two long beets, joined near the top by crossing thin stems. From them rise seven large, bright green leaves with deeply cut, wavy edges, spread out like hands. At the top, a fan of many very thin stalks leads to a dense dome of about a hundred tiny blue buds. A small bit of green from another plant shows at the left edge.
+
+**The writing:** A single word-like line at the left, then two blocks of about six lines each, beside the roots, left and right. No labels.
+
+**Counts:** plants: 1 (high); big roots: 2 (high); cut leaves: 7 (high); blue buds: 100 (low)
+
+**Not sure about:** The number of blue buds is a very rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006155/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg)
+
+### 42r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006156/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006156/full/full/0/default.jpg)
+
+### 42v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006157/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006157/full/full/0/default.jpg)
+
+### 43r
+
+**Kind:** plant page
+
+A row of about nine plants growing from one long shared ground strip, drawn as a thick band. The roots under it are a heavy mass of long orange-brown strands in two shades, filling the lower half of the page. Each plant has a blue stalk. The leaves of all the plants meet and overlap into a continuous green band like fish scales, which dips in the middle. Seven or eight round flowers, with yellow centres and white cup-like bases, rise on thin stalks above the leaves. A page number is at the top right. A red decorative mark is at the right edge.
+
+**The writing:** Three blocks of about five, three and five lines across the top. No labels.
+
+**Counts:** plants: 9 (medium); flowers: 8 (medium); roots: 60 (low)
+
+**Not sure about:** I am not sure how many separate plants there are, because the leaves run together.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006158/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006158/full/full/0/default.jpg)
+
+### 43v
+
+**Kind:** plant page
+
+Two plants. The big one on the right has a mass of thin pale roots spreading out, and about eight stems that rise to seven curled, wave-shaped green leaves. Each stem branch ends in small blue-green spiky buds, about twelve in all, with little round tips. The smaller plant on the left stands on a thick, coiled olive-brown root that looks like a snake or worm with small hairs, and carries five long narrow green leaves and a pale bud. A grey tape strip runs down the left. A bit of green from another page shows at the left edge.
+
+**The writing:** One block of about ten lines across the top, in three groups. No labels.
+
+**Counts:** plants: 2 (high); curled leaves: 7 (medium); blue-green buds: 12 (low); narrow leaves: 5 (medium)
+
+**Not sure about:** The coiled root looks like an animal, but I could only say it is a coiled root shape.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006159/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg)
+
+### 44r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006160/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006160/full/full/0/default.jpg)
+
+### 44v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006161/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006161/full/full/0/default.jpg)
+
+### 45r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006162/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006162/full/full/0/default.jpg)
+
+### 45v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006163/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006163/full/full/0/default.jpg)
+
+### 46r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006164/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006164/full/full/0/default.jpg)
+
+### 46v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006165/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006165/full/full/0/default.jpg)
+
+### 47r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006166/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006166/full/full/0/default.jpg)
+
+### 47v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006167/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006167/full/full/0/default.jpg)
+
+### 48r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006168/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006168/full/full/0/default.jpg)
+
+### 48v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006169/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006169/full/full/0/default.jpg)
+
+### 49r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006170/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006170/full/full/0/default.jpg)
+
+### 49v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006171/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006171/full/full/0/default.jpg)
+
+### 50r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006172/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006172/full/full/0/default.jpg)
+
+### 50v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006173/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006173/full/full/0/default.jpg)
+
+### 51r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006174/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006174/full/full/0/default.jpg)
+
+### 51v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006175/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006175/full/full/0/default.jpg)
+
+### 52r
+
+**Kind:** plant page
+
+One main plant at centre right, with a thick red-brown root drawn like a loop with a face-like pattern, three small pale knobs inside it, and a long horizontal bar below it with round tips. A stem rises with about fourteen big green leaves with torn, ragged tips, and ends in a small blue flower with green spiky parts, just under the writing. A smaller plant with six leaves grows from the left end of the bar. Ghost blue-green shapes of a plant from the next page show through on the left. A page number is at the top right.
+
+**The writing:** One block of about eight lines at the top, with the flower reaching into it. No labels.
+
+**Counts:** plants: 2 (high); leaves on main plant: 14 (low); blue flowers: 1 (high)
+
+**Not sure about:** I am not sure the root shape is meant as a face. It only has dots in a face-like pattern.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006176/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg)
+
+### 52v
+
+**Kind:** plant page
+
+One tall plant on the right side. A pale green stem rises from a pale orange, twisted root with a few thin rootlets at the bottom. Nine round leaf-like shapes in green hang along the stem, five on one side and four on the other, plus one at the very top. Each one looks like a ring curled into a circle, with a gap and small spiky points sticking out around the edge. They are drawn like prickly, curled-up pods. No flowers can be seen. A pale blue-green stain of another plant shows behind the writing and below. A grey tape strip is at the bottom left.
+
+**The writing:** Two blocks of text on the upper left, of about six lines and about seven lines. The lines stop where the plant starts. No labels.
+
+**Counts:** plants: 1 (high); curled prickly shapes: 9 (medium); flowers: 0 (medium)
+
+**Not sure about:** I could not tell if the curled shapes are leaves or fruit. I only describe the shape.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006177/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006177/full/full/0/default.jpg)
+
+### 53r
+
+**Kind:** plant page
+
+A tall plant with a thin, branching stem and two kinds of parts. At the top, about twelve flat, round, white, petal-edged flowers with a small face-like dotted centre and red marks near the base hang on curving thin branches. The biggest flower is at the upper left and is drawn wider, with a long oval centre. Below, eight long, narrow, spiky-edged leaves in brown, red-brown, yellow-brown and green are set in pairs on the stem. At the very bottom, a strange olive-brown root shaped like square blocks and a curl. A page number is at the top right. Pale ghost shapes at the left.
+
+**The writing:** One block of about nine lines at the lower left, with a short second part to the right of the stem, about five lines. No labels.
+
+**Counts:** plants: 1 (high); flowers: 12 (medium); spiky leaves: 10 (medium)
+
+**Not sure about:** The blocky root at the bottom is unusual and I am not sure what it shows.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006178/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg)
+
+### 53v
+
+**Kind:** plant page
+
+A tall plant on the right half of the page. A thin pale stem rises from a short brown stalk with a few thin brown roots. It carries four pairs of long, narrow, green leaves with small teeth, set in a cross pattern so they look like crossed blades. At the top, one long thin stalk ends in three round flowers, white with red petal edges and a dotted middle, set round a small blue leaf-shaped bud. A grey tape strip is on the left. Parts of the next page's writing are visible at the right edge.
+
+**The writing:** One block of about thirteen lines in the upper left, which stops where the flowers and leaves begin. No labels.
+
+**Counts:** plants: 1 (high); leaves: 8 (medium); flowers: 3 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006179/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006179/full/full/0/default.jpg)
+
+### 54r
+
+**Kind:** plant page
+
+A tall plant with a pale central stem that splits in two at the top. Each branch ends in a long, pinecone-like green bud covered in small scales, topped with a small white flower with red tips. About twenty-five green leaves with fine hairy edges are set along thin side branches on both sides. At the bottom, a green-banded part of the stem with frills sits above a spread of thin roots, and six long, narrow, hairy leaf-like roots fan out at the base. A page number is at the top right. Some green from the next page shows at the right and left edges.
+
+**The writing:** One block of about five lines at the top left, and one of about seven lines low on the left, with a short column of about six lines on the right of the stem. No labels.
+
+**Counts:** plants: 1 (high); leaves: 25 (low); scaly buds with flowers: 2 (high); root fans: 6 (low)
+
+**Not sure about:** Leaf count is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006180/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006180/full/full/0/default.jpg)
+
+### 54v
+
+**Kind:** plant page
+
+A plant on the right. At the bottom, a chain of five dark red-brown lumps, like a string of knobs, bends away at the lower edge. From the first lump a thin red stem rises, with twelve green, pointed leaves in pairs, each with a small curl at its base. At the top, the stem bends over in a big arch to the right and then hangs down in a long string of about thirty dark blue buds. Each bud has a white, dotted top. A grey tape strip is on the left.
+
+**The writing:** One block of about eighteen lines on the left. The top lines run long and the lower lines get shorter, and stop at the leaves. No labels.
+
+**Counts:** plants: 1 (high); leaves: 12 (medium); blue buds: 30 (low); root lumps: 5 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006181/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006181/full/full/0/default.jpg)
+
+### 55r
+
+**Kind:** plant page
+
+One plant with three main stems that rise from a round, pale brown, bowl-like root. Thin roots hang from the bowl, and there are tiny hairs at its rim. Each stem has seven or eight green leaves, shaped like open hands with finger-like lobes. At the top of each stem is a dark red, long bulb shape that narrows into a thin neck and ends in a round flower with five blue and white petals. Faint orange outlines of a flower show behind the left red bulb. A page number is at the top right. Part of another plant is at the left edge.
+
+**The writing:** One block of about eleven lines across the top. No labels.
+
+**Counts:** plants: 1 (high); main stems: 3 (high); leaves: 22 (low); red bulbs: 3 (high); flowers: 3 (high)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006182/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006182/full/full/0/default.jpg)
+
+### 55v
+
+**Kind:** plant page
+
+One plant. The root at the bottom is orange-brown and sprawls wide, with several thick curved arms, the left one long and the right one ending in a knob with a dot. A short thick stem leads up to one huge, tulip-shaped group of green leaves, folded together with veins. Out of it rises a taller orange stem ending in a spread of thin branches. On top is a dome of small blue-green and white box-like buds in rows, about forty in total. A grey tape strip runs down the left. Faint pencil sketches of leaves are on the left.
+
+**The writing:** Two blocks. One of about five lines at the top left, beside the dome, and one of about six lines on both sides of the stem lower down. No labels.
+
+**Counts:** plants: 1 (high); big leaf bundle: 1 (high); small buds: 40 (low); root arms: 6 (low)
+
+**Not sure about:** The big green shape could be several leaves pressed together. It is painted as one block.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006183/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg)
+
+### 56r
+
+**Kind:** plant page
+
+A plant with a long, straight, pale yellow stem. At the bottom the stem looks braided. It forks into two branches, each ending in a spiky green burst of thin pointed leaves around a dark blue blob. Higher up, a big spiral curl made of the same yellow line carries about twenty dark blue, narrow, pointed petals, like a sun with rays around a swirl. Near the top, two dark blue flower shapes with pale, ragged middles sit on short stalks, one round and one torn-looking. A page number is at the top right. The page is stained blue-green on the left.
+
+**The writing:** One long block of about twenty lines on the left, wrapping around the flowers. The first line has a ruled box mark above it. No labels.
+
+**Counts:** plants: 1 (high); spiky bursts: 2 (high); blue flowers: 2 (medium); ray petals around spiral: 20 (low)
+
+**Not sure about:** The spiral shape is unusual and may not be a flower.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006184/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg)
+
+### 56v
+
+**Kind:** plant page
+
+A plant at the right. At the bottom, a short, brown, curling root with several curled arms. A thin pale stem rises to a spread of three large, feathery green leaves with jagged tips, at two levels, the lower pair joined into a wide fan. In the top right corner, a pale, hairy, arch-shaped outline curls over a small blue and yellow spiky flower. A little page number is at the bottom right. A red dab is at the left of the lower text. A grey tape strip runs down the left edge. Faint blue ghost leaves are on the left.
+
+**The writing:** Two blocks of text on the left, of about five lines at the top and about nine lines lower down. No labels.
+
+**Counts:** plants: 1 (high); big leaves: 3 (medium); flowers: 1 (high)
+
+**Not sure about:** The three big leaves merge into each other.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006185/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg)
+
+### 57r
+
+**Kind:** plant page
+
+A plant whose stem branches into three levels. About twelve green leaves with deeply cut, wavy edges, like the shape of a hand with pointed fingers, are set along the branches. At the top, a dark blue bell-shaped flower sticks up into the writing. Four more pale blue flowers hang on thin stalks, one in the middle right, one at the far right, one low on the left and one low on the right. At the bottom the roots are pale orange and fibrous, like a mass of hairs, spreading sideways. A page number is at the top right. The facing page shows at the left edge.
+
+**The writing:** One block of about eight lines across the top, and the flower pushes into it. No labels.
+
+**Counts:** plants: 1 (high); leaves: 13 (medium); blue flowers: 5 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006186/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg)
+
+### 57v
+
+**Kind:** round diagram
+
+A round diagram near the middle of the page, made of several circles drawn one inside another. Between the circles are narrow bands, each full of writing that follows the curve. In the centre is a small cloud-shaped medallion with a dot in the middle. Around it are four small pen-drawn human-like figures, placed at the top, left, right and bottom, each shown with a head with hair, a body and arms stretched toward the middle. Short words sit near each figure and the central shape. The drawing is only in brown ink, with no colour. Pale green ghost shapes show through from the other side.
+
+**The writing:** About four or five curved bands of writing around the circle, with several symbols and many words, plus short labels near the figures and the centre.
+
+**Counts:** round diagrams: 1 (high); figures: 4 (high); text rings: 4 (low); central shapes: 1 (high)
+
+**A cautious guess:** It may show a diagram of four figures around a central sign.
+
+**Not sure about:** I could not tell how many text rings there are, as the faint circle lines are close together. The figures are small and light.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006187/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006187/full/full/0/default.jpg)
+
+### 58r
+
+**Kind:** text only
+
+A page of brown handwriting with only three tiny drawings. Each drawing is a small star, drawn in the left margin at the start of a paragraph. The top star has seven points. The two lower stars have about eight points and a small dot in the middle. There are no plants, wheels or figures. The page is plain pale parchment with the page number 58 in the top right corner. The lower third of the page is empty. A dark binding edge shows on the left and right sides.
+
+**The writing:** Three paragraphs of one column: about 11 lines, then about 8 lines, then about 17 lines. A short curly mark sits above the start of the second and third paragraphs. No labels beside the stars.
+
+**Counts:** stars: 3 (high); text blocks: 3 (high); lines of text: 36 (medium)
+
+**Not sure about:** The star point counts are approximate.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006188/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006188/full/full/0/default.jpg)
+
+### 58v
+
+**Kind:** text only
+
+A page of brown handwriting with one small drawing: a seven-pointed star at the top left, above the first line, with a thin curved line trailing down from it. There are no other pictures. A strip of clear tape runs down the left side of the photograph. At the far right edge a sliver of the next page shows, with some green leaf painting. The lower quarter of the page is blank parchment. The page is pale cream with slight staining.
+
+**The writing:** One column in four paragraphs: about 17 lines, then about 6, 5 and 5 lines. Small curly marks sit at the start of the paragraphs. No labels beside the star.
+
+**Counts:** stars: 1 (high); text blocks: 4 (high); lines of text: 33 (medium)
+
+**Not sure about:** The green painting at the right edge belongs to the neighbouring page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006189/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006189/full/full/0/default.jpg)
+
+### 65r
+
+**Kind:** plant page
+
+One large plant fills the page. At the bottom is a thick, round, red-brown root with a collar, from which six or seven thinner, knobbly brown root branches spread out like a fan, each ending in a swollen bulb. From the root rise thin pale stalks carrying about fifteen big green leaves. Each leaf is wide with many rounded, toothed fingers. A tall central stem splits near the top into branches carrying about twenty small pale flowers shaped like stars with a ring in the middle. Patches of soft blue-green wash show behind the upper plant.
+
+**The writing:** Only one short label of about three words, to the left of the lower leaves. No other writing on the page except the page number 65 at top right.
+
+**Counts:** plants: 1 (high); leaves: 15 (medium); flowers: 20 (low); root bulbs: 9 (low)
+
+**Not sure about:** The flower count is rough because they are small and pale and some are creased.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006190/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg)
+
+### 65v
+
+**Kind:** plant page
+
+One tall plant with a green stem that splits into many thin branches. It has almost no leaves. Instead, the branch tips carry about thirty-five round green flower heads, each with a ring of small loops like a frilly edge. Most heads are dark green blobs. At the very top centre is one tufted blue flower. Near the middle the plant has a few curled green shoots and a loop. At the bottom is a tan root made of a thick base and many thin, hairy root strands that spread left and right. Pale blue-green washes show faintly in the background.
+
+**The writing:** Two small blocks of text, about five lines each, sit on either side of the stem at mid-height. A column of short lines runs down the right edge, and a few small marks and a tiny jar sketch sit at the bottom right.
+
+**Counts:** plants: 1 (high); flower heads: 35 (low); blue flowers: 1 (high); roots main: 6 (low)
+
+**Not sure about:** Flower head count is approximate. The right-edge writing may belong to the facing page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006191/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006191/full/full/0/default.jpg)
+
+### 66r
+
+**Kind:** text only
+
+Mostly a page of writing. A column of single words and single signs runs down the left margin beside the main block. Faint blue-green wash shows through the middle of the page. This is probably the painting from the other side of the leaf bleeding through. At the bottom left corner there is a small pen drawing of a lying naked figure with bent legs, drawn beside two small circles and a tiny barrel or jar shape. The bottom edge of the leaf is cut in a curve. A green edge of a neighbouring drawing shows at the far left. The page number 66 is at top right.
+
+**The writing:** One main block of about 28 lines in four or five paragraphs. A margin column of about 14 single words and about 24 small signs sits to the left. Three short words sit near the small figure at the bottom.
+
+**Counts:** text blocks: 1 (high); lines of text: 28 (medium); small figures: 1 (high); small circles: 2 (high); small jars: 1 (medium)
+
+**Not sure about:** The faint blue wash in the middle is hard to read and may be bleed-through.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006192/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg)
+
+### 66v
+
+**Kind:** plant page
+
+A small plant under a block of writing. A thick green stem rises from a red-brown root made of about five pointed prongs, with a few fine tan root strands below, partly on a cut edge of the page. The stem has three leaf groups. The top one is a large heart-shaped bunch of curved, striped green bands, like a stack of ribs. Two smaller curved fans of green bands sit to the left and right on long thin stalks. Two small flowers with blue and yellow tips, one on each side, sit on short stalks. Faint pencil sketches are visible to the lower left.
+
+**The writing:** One block of about 12 lines in four short paragraphs across the top. No labels beside the plant. A small mark sits at the lower right.
+
+**Counts:** plants: 1 (high); leaf groups: 3 (high); flowers: 2 (high); root prongs: 5 (medium)
+
+**Not sure about:** The faint pencil marks at the lower left were hard to make out.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006193/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg)
+
+### 67r
+
+**Kind:** round diagram
+
+A two-page spread of two round diagrams. The left page has a pale face inside a gold crescent at the centre. Around it is a bright star shape of about sixteen long points, alternately blue and red. Around that is a ring of pale petal shapes covered in tiny stars. Next is a ring of about sixteen wedges, many holding a gold star or one word. Two outer rings of curved writing frame it all. The right page has a large wheel with an outer band of tick marks and red writing, an inner ring of about ten wedges holding writing, and a middle circle with about fourteen small moon faces, some red crescents and some pale. A nine-pointed star pattern sits at the centre.
+
+**The writing:** Left page: four lines of text above the wheel and two rings of curved text around it. Right page: red and brown curved text around the wheel and in the wedges, plus three lines of text below, the middle one red.
+
+**Counts:** wheels: 2 (high); rays left wheel: 16 (low); wedges left wheel: 16 (low); gold stars left wheel: 20 (low); moon faces right wheel: 14 (low); wedges right wheel: 10 (low)
+
+**A cautious guess:** It may show a pair of calendar or sky wheels.
+
+**Not sure about:** The photograph shows a spread, not one page. The right page may be a different leaf from 67r. Counts are rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006194/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg)
+
+### 67v
+
+**Kind:** round diagram
+
+A two-page spread. The right page has a round diagram. At the centre is a face with a blue band on its head and wavy, flame-like rays all around it. Spokes of writing run out from it. Between the spokes are about forty gold stars, with a few green ones. A rim of boxed blocks of writing closes the circle, about twenty boxes. The left page has a plainer diagram of thin lines. A small square with green corners and swirls of cream and blue sits at the middle. Four arms run out from it, ending in small blobs. Four more arms run diagonally. Small groups of faces joined by lines sit near the edges. A coloured half-disc in blue, red and green sits at the lower left with faces on short sticks.
+
+**The writing:** Right page: a word along each spoke and a ring of boxed writing. Left page: short lines of writing along each arm, plus a three-line block at top.
+
+**Counts:** diagrams: 2 (high); stars right wheel: 40 (low); boxes in rim: 20 (low); arms left diagram: 8 (medium); face groups left: 4 (low)
+
+**A cautious guess:** It may show a sky diagram with a sun face.
+
+**Not sure about:** This is a spread. The left diagram is faint and partly hidden by the page edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006195/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg)
+
+### 68r
+
+**Kind:** fold-out with several panels
+
+A fold-out of three panels. The left panel has about thirty gold stars with a word beside each. A face with a leafy wreath sits at the top and a face in a blue crescent sits at the bottom, each in a small circle. The middle panel is similar, with about sixty stars in loose rows, a face in a gold crescent at the top and a face ringed with blue twists at the bottom. The right panel is a big round wheel. Its centre is a face in a gold ring. Wedges of stars, about seven of them and sixty stars in all, spread out. One wedge holds a tiny green plant-like drawing. The wheel is rimmed with a ring of text.
+
+**The writing:** Left panel: three lines of text at the top. Middle panel: four lines at the top. Right panel: a ring of curved text around the wheel and a line of text in each wedge. Every star in the first two panels has a word beside it.
+
+**Counts:** panels: 3 (high); stars left panel: 30 (low); stars middle panel: 60 (low); faces: 5 (medium); wedges right wheel: 7 (low)
+
+**A cautious guess:** It may show a star map.
+
+**Not sure about:** All star counts are approximate.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006196/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg)
+
+### 68v
+
+**Kind:** fold-out with several panels
+
+A fold-out of three panels. The left panel has a swirl. A wavy-edged ring dotted with blue and a few gold stars lies at the middle. Seven or so curved arms like petals or a windmill spin around it, each holding text. A plain circle with text sits in the middle. The middle panel is a round diagram with a seven-petalled blue flower at the centre. About twelve spokes carry about fifty gold stars with a few green ones. The right panel is another round diagram. A face with wavy rays is at its middle, surrounded by about sixteen alternating blue and pale points. A ring of pale petal shapes covered in tiny stars follows. About twenty wedges with gold stars and words sit outside that.
+
+**The writing:** Four lines of text above the left panel, five lines above the middle panel. Each round diagram has a ring of curved text around its rim and a word beside most spokes.
+
+**Counts:** panels: 3 (high); curved arms left: 7 (low); blue petals middle: 7 (medium); stars middle: 50 (low); blue points right: 16 (low); wedges right: 20 (low)
+
+**A cautious guess:** It may show diagrams of the sky or a calendar.
+
+**Not sure about:** Counts are rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006197/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg)
+
+### 69r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006198/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006198/full/full/0/default.jpg)
+
+### 69v and 70r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006199/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg)
+
+### 70v (part)
+
+**Kind:** round diagram
+
+A round diagram made of rings, shown in the right-hand part of a wide fold-out. In the middle circle are two fish drawn head to tail, one with a blue line under it, with a word between them and two gold stars. Around that is a ring with a wide band of small tick marks. Small women stand or lean in this ring, some in barrel-like tubs with green patches. A second, larger ring holds more women, each half-hidden in a patterned barrel and most holding a gold star. Their clothes and caps are pale, with touches of blue and green. The outer rim is a ring of curved text. A coloured painted diagram edge shows at the far left.
+
+**The writing:** Curved text runs around the outside rim and around the inner ring. Short words sit beside most of the women. No separate block of text.
+
+**Counts:** rings: 3 (medium); women outer ring: 15 (low); women inner ring: 14 (low); gold stars: 30 (low); fish: 2 (high)
+
+**A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
+
+**Not sure about:** Figure and star counts are rough. Some figures are upside down because they sit around the wheel.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006200/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg)
+
+### 70v (part)
+
+**Kind:** round diagram
+
+A round diagram with a small circle in the middle. In it stands a four-legged animal with curved horns and a short tail. It is painted olive green and has a green leafy bush by its mouth. A pale blue wave line runs under its feet and a word is written below it. Around this are two rings. In each ring, small women stand in pots or tubs, shown half-length, spaced evenly around the circle. Their tops are patterned or coloured in red, green and blue. Each holds up or points to a gold star. The women in the lower half are drawn upside down. A ring of curved writing runs around the outer rim.
+
+**The writing:** Curved text around the outside and between the two rings. Short words beside most of the women. Page number at the bottom right.
+
+**Counts:** rings: 3 (medium); women inner ring: 10 (low); women outer ring: 10 (low); gold stars: 20 (low); animals: 1 (high)
+
+**A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
+
+**Not sure about:** Counts of women and stars are rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006201/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg)
+
+### 71r
+
+**Kind:** round diagram
+
+A round diagram with three bands. In the central circle stands a pale animal with horns and a long tail, looking back over its shoulder. It holds a green leaf in its mouth and stands on a green wavy strip. A word is written below it. The middle ring and the outer ring each hold about ten small women shown half-length, rising out of pots or tubs. They are coloured with red, blue and green. Most of them hold up or point at a gold eight-pointed star. Those in the lower half are drawn upside down. Curved lines of writing run along the ring edges. A faint brown stain marks the right side.
+
+**The writing:** Curved text around the outer rim and between the rings, and short words next to the women and stars. No other blocks of text. Page number 71 at top right.
+
+**Counts:** rings: 3 (medium); women inner ring: 10 (medium); women outer ring: 10 (medium); gold stars: 19 (low); animals: 1 (high)
+
+**A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
+
+**Not sure about:** Counts are rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006202/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg)
+
+### 71v and 72r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006203/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg)
+
+### 72v (part)
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006204/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg)
+
+### 72v (part)
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006205/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg)
+
+### 73r
+
+**Kind:** round diagram
+
+A round diagram drawn mostly in thin brown lines. At the centre is a small blue-green animal with a curled tail and a pointed mouth, above a word and below a large gold star. Around it are three rings packed with thin naked women lying, standing and leaning, with long hair. Many hold or reach for gold stars. Above the outer ring a row of four taller women stands at the top of the page, each beside a star. Curved writing runs along each ring. Gold eight-pointed stars are scattered between the women. Only the animal has real colour; the rest is pen line and pale gold.
+
+**The writing:** Rings of curved text mark the edges of the bands. Short words sit beside most of the women. No block of text.
+
+**Counts:** rings: 3 (medium); women total: 30 (low); women in top row: 4 (high); gold stars: 28 (low); animals: 1 (high)
+
+**A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
+
+**Not sure about:** The women overlap, so the total is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006206/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg)
+
+### 73v
+
+**Kind:** round diagram
+
+A round diagram drawn mostly in thin brown lines. At the centre is a small man in a blue tunic and a round hat, holding a crossbow-like object. A word is written below his feet. Around him are three rings full of thin naked women lying, standing and leaning, with long hair, reaching toward gold eight-pointed stars. A row of about five taller women stands at the top outside the rings. Curved text runs along each ring. A black ink blot and a small curved mark sit at the upper left. Small green paint smudges sit to the lower left.
+
+**The writing:** Rings of curved text mark the bands and short words sit beside most women. No block of text. A little scribble sits at the lower right.
+
+**Counts:** rings: 3 (medium); women total: 30 (low); women in top row: 5 (medium); gold stars: 25 (low); men: 1 (high)
+
+**A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
+
+**Not sure about:** The figures overlap, so the total is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006207/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg)
+
+### 75r
+
+**Kind:** people-and-pools page
+
+A page packed with writing around a green drawing. At the top is a canopy-shaped frame with a beaded blue rim and thin rays. Below it a tall, narrow green strip runs down the page, with five or six small women stacked one above the other. It widens into a large cloudy green pool. In the pool a woman lies back and another sits on the edge. A woman bathes in a small tub at the pool's lower edge. A thin blue pipe line winds from this to a second, smaller green pool at the lower right. In it are about six women, some holding hands, with one drawn only in outline at the right edge.
+
+**The writing:** Text fills the left column (about 28 short lines), a right column (about 25 lines) and a wide block across the bottom (about 20 lines). A small boxed bit of text sits inside the canopy.
+
+**Counts:** pools: 2 (high); women total: 15 (low); women in tall strip: 5 (medium); women in lower pool: 6 (low); tubs: 1 (medium)
+
+**Not sure about:** The count of women in the tall strip is uncertain.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006208/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg)
+
+### 75v
+
+**Kind:** people-and-pools page
+
+A page with a large drawing across its middle. A long tube with a wavy pattern comes down from the top right edge, ending in a blue dot. It leads into a wide blue pond with a wavy edge and lines like rays. Ten tall jar-shapes hang below this, each with a small word inside and a thin tube running down. Under each jar sits a woman, in a long green trough, side by side. Their hair is braided and their cheeks pink. At the lower left a thin pipe leads to a pale blue-green pool crowded with about twenty women. The pipe continues to a thin blue curl at the bottom.
+
+**The writing:** Two text blocks at the top, about 10 lines each. Another block, about 11 lines, sits under the green trough. Two smaller blocks flank the lower pool, about 7 and 9 lines. Words sit inside the jars.
+
+**Counts:** pools: 2 (high); women in trough: 10 (high); jars: 10 (high); women in lower pool: 20 (low)
+
+**Not sure about:** The lower pool women overlap, so the count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006209/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg)
+
+### 76r
+
+**Kind:** text only
+
+A page filled entirely with brown handwriting. There is no picture at all. A looped decorative mark sits at the start of the first line and again at the start of two later paragraphs. A few single signs stand in the left margin beside the first block. The page number 76 is at the top right. The lower fifth of the page is empty. Parchment is pale cream with an orange stain on the right edge.
+
+**The writing:** One column of about 42 lines in three paragraphs: about 27 lines, then 5 lines, then 10 lines. About eight single signs in the left margin. No labels.
+
+**Counts:** text blocks: 3 (high); lines of text: 42 (medium); margin signs: 8 (low)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006210/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg)
+
+### 76v
+
+**Kind:** people-and-pools page
+
+Writing fills most of the page. Five small drawings sit around it. At the top right a naked person stands in a tub, holding up something that sprays dots. Down the left margin, a woman stands holding a small plant beside a tower of stacked scale-like layers with a blue stream. Below her a second woman stands in a pipe-like tube holding a red and purple bag. A third woman stands on a big coiled tube covered in scales. At the bottom left the tube turns into a scaly funnel with dotted drops falling from it. Ink is brown with a little blue and red.
+
+**The writing:** Four main blocks of text: about 7, 5, 10 and 12 lines, with looped marks at the start of paragraphs. A short block is squeezed beside the top-right figure.
+
+**Counts:** figures: 5 (medium); tubs: 2 (medium); text blocks: 4 (high); lines of text: 34 (medium)
+
+**Not sure about:** The lower left coiled shape is hard to read. It may contain a fifth or sixth small figure.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006211/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg)
+
+### 77r
+
+**Kind:** people-and-pools page
+
+A page of writing with several linked drawings of water. An olive-green pipe arches across the top, with six round spouts under it dripping blue water. A woman stands in a tub at each end of the pipe, pouring water from it. A small red object sits under one spout. At middle left, a woman sits in a bowl holding a curled pipe with spouts that spray blue water. At the lower left, a fourth woman stands in a tall tub, holding a blue bowl. A scaly blue fountain and dotted drops lie below her. Colours are olive, blue, brown and a little red.
+
+**The writing:** Three blocks of text: about 17 lines under the pipe, about 13 lines beside the middle drawing and about 12 lines beside the lower drawing. Short words are written next to the spouts and figures.
+
+**Counts:** women: 4 (high); spouts on top pipe: 6 (medium); text blocks: 3 (high); lines of text: 42 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006212/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg)
+
+### 77v
+
+**Kind:** people-and-pools page
+
+A page of writing with seven small women drawn in linked water scenes. Across the top a wide pipe loops between three women. Each woman stands in or beside a basin. The middle basin is dark blue with a scalloped rim, and the right one has blue wavy water. At mid-left a woman sits in a shallow bowl, with a pipe sending out a small spray. At mid-right a woman stands beside a tall coiled tube that drops a stream. At the bottom left a woman stands in a goblet-shaped basin with a blue cloth. At the bottom right a woman sits in a green tub under a scaly blue waterfall. Faint figures show through at the left edge.
+
+**The writing:** Three blocks of text in the middle: about 9, 12 and 16 lines. Short labels sit next to the top pipe and several figures.
+
+**Counts:** women: 7 (high); basins or tubs: 6 (medium); text blocks: 3 (medium); lines of text: 37 (medium)
+
+**Not sure about:** The faint figures at the left edge are from another leaf showing through or a neighbouring page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006213/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006213/full/full/0/default.jpg)
+
+### 78r
+
+**Kind:** people-and-pools page
+
+A page with water pipes and two green pools. At the top left and top right are two umbrella-shaped canopies with blue scale-like nets. Eight white barrel-shaped pipe sections with red ends, joined by twisted blue and white cords, run from them. The two lines meet and drop down to a large oval green pool. The pool holds about eight women, some leaning and talking and some lying down. A thin blue stream winds down from it to a second green pool. In that pool are about eight more women, three at the top and about five at the bottom. A small round mark sits below the lower pool.
+
+**The writing:** One text block of about 37 lines runs down the left side and narrows around the pools. A few short labels sit beside the pipes and pools.
+
+**Counts:** pools: 2 (high); women upper pool: 8 (medium); women lower pool: 8 (medium); pipe sections: 8 (medium); canopies: 2 (high)
+
+**Not sure about:** The women in the upper pool overlap, so the count is approximate.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006214/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006214/full/full/0/default.jpg)
+
+### 78v
+
+**Kind:** people-and-pools page
+
+A page with writing above and below one wide drawing. In the middle is a long green trough, bent like a boot, with nine women sitting side by side in it. Their hair is braided and their cheeks pink. Under the trough is a pale building-like base with a row of about seven blue arched windows on its left and a plain wall on its right. A thin wavy blue pipe comes down from the top left and ends at the first woman. A faint blue-green stain shows through the lower part of the page. Other drawings show at both edges, from neighbouring pages.
+
+**The writing:** One block of about 15 lines above the drawing, with a short looped mark at the top left. A second block of about 12 lines below.
+
+**Counts:** women: 9 (high); troughs: 1 (high); blue arches: 7 (low); text blocks: 2 (high); lines of text: 27 (medium)
+
+**Not sure about:** The number of blue arches is rough because the right ones are hidden in shadow.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006215/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006215/full/full/0/default.jpg)
+
+### 79r
+
+**Kind:** people-and-pools page
+
+A page of writing with a chain of small drawings down the left margin. At the top a woman reaches toward a blue spray from a curled tube. Beneath her another woman stands holding a pipe, above a dark blue basin. Next two women stand in basins with a stream between them. Below them, two more women stand in a blue-washed tub, one with long blue-grey hair. A funnel then drops a stream into a green pool at the bottom, where a small figure holds a long pipe. A wide pale blue-green stain spreads across the bottom of the page.
+
+**The writing:** One column of about 41 lines in seven short paragraphs, to the right of the drawings. Looped marks start some paragraphs. No labels near the drawings.
+
+**Counts:** women: 7 (medium); basins: 4 (medium); green pools: 1 (high); text blocks: 7 (medium); lines of text: 41 (medium)
+
+**Not sure about:** Some small figures are hard to tell apart from the tubes.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006216/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg)
+
+### 79v
+
+**Kind:** people-and-pools page
+
+A page of writing with a long chain of water drawings down the left. At the top is a blue, scalloped canopy over a woman standing in a tub. A stream runs down from her to a woman lying back on a pipe and holding a ring. A tall pipe carries water down to a smaller woman standing in a bowl with a blue splash, and on to a goblet-shaped basin. At the bottom a woman stands in a long green pool. A spotted, fish-like tail lies beside her. Four or five small animals are drawn in and around the green pool, one outlined in red.
+
+**The writing:** One column of about 42 lines in seven paragraphs, with looped marks starting some paragraphs. Nothing is written beside the drawings.
+
+**Counts:** women: 4 (medium); small animals: 5 (low); green pools: 1 (high); text blocks: 7 (medium); lines of text: 42 (medium)
+
+**Not sure about:** The animals are small and pale and hard to make out. Faint figures show through along the left edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006217/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006217/full/full/0/default.jpg)
+
+### 80r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006218/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg)
+
+### 80v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006219/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006219/full/full/0/default.jpg)
+
+### 81r
+
+**Kind:** people-and-pools page
+
+A page with two green pools joined by a long wavy blue pipe. At the top is a wide oval green pool holding seven women in a row, holding hands, with blue water at their waists. At the bottom is a second green pool holding six women, in a tub-like container with thin vertical lines on its sides. The blue pipe leaves the top pool at its left end, runs down the left of the page and enters the lower pool, with a second, fainter line beside it. Between the pools sits a column of writing. A blue streak and a crease show on the right.
+
+**The writing:** One column of about 33 lines between the two pools in two paragraphs of about 14 and 19 lines. The column gets narrower toward the top.
+
+**Counts:** pools: 2 (high); women top pool: 7 (high); women bottom pool: 6 (high); lines of text: 33 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006220/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006220/full/full/0/default.jpg)
+
+### 81v
+
+**Kind:** people-and-pools page
+
+A page with writing above and one large pool below. The pool is a rounded rectangle filled with green. It holds sixteen women in two rows of eight, all sitting side by side with blue water at their waists. Their hair is braided, with pink cheeks. A thin outline of a tub or basin surrounds the pool. A long, thin green line like a stem runs from the upper left down to the pool's top left corner. A thin pipe hangs from the lower right corner. A small crowned face is sketched at the top left corner of the leaf. Green and blue paint from the facing page shows at the right edge.
+
+**The writing:** Two blocks of text above the pool: about 7 lines and about 15 lines. A two-word label sits to the left of the pool.
+
+**Counts:** pools: 1 (high); women: 16 (high); rows of women: 2 (high); text blocks: 2 (high); lines of text: 22 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006221/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006221/full/full/0/default.jpg)
+
+### 82r
+
+**Kind:** people-and-pools page
+
+A page with writing in the middle and water drawings above and below. At the top, a woman in a patterned tub at the left and a woman in a blue basin at the right are joined by thin curved pipes meeting at a small pillar. In the middle left a woman in a blue cap holds a ring on a pipe with a spray and a round knob. Below her, a woman stands in a goblet basin with a heart-shaped foot. At the right a woman lies on green cloth in a funnel-shaped bed, near a blue star and a small circle. At the bottom is a wide green pool with a scalloped edge and about eleven women. Two wavy spouts rise from it.
+
+**The writing:** A short block of about 8 lines at the top, between the drawings. A large block of about 25 lines in the middle. Short labels sit beside the bottom pool and the figures.
+
+**Counts:** women: 16 (low); women in bottom pool: 11 (low); pools: 1 (high); basins or tubs: 5 (medium); text blocks: 2 (medium); lines of text: 33 (medium)
+
+**Not sure about:** Women in the bottom pool overlap, so the count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006222/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg)
+
+### 82v
+
+**Kind:** people-and-pools page
+
+A page of writing with small water scenes around it. At the top left a woman in a red cap stands in a basin, drinking from or pouring a curved blue pipe. At the top centre a woman sits in a blue pond with a green top and a multi-coloured rainbow-like pipe arching beside her. At the top right a woman stands in a goblet-shaped basin. On the left, a woman stands under an arch-shaped green pipe. At the right a woman stands in a basin that has a clawed foot. At the bottom is a green pool with two women, a woman in a tub, two arched pipes in blue and green and a green forked pipe.
+
+**The writing:** One main column of about 34 lines in two blocks. Short labels sit beside each drawing.
+
+**Counts:** women: 8 (medium); basins or tubs: 6 (medium); green pools: 1 (high); arched pipes: 4 (low); lines of text: 34 (medium)
+
+**Not sure about:** Some details at the right edge are from the neighbouring page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006223/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg)
+
+### 83r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006224/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006224/full/full/0/default.jpg)
+
+### 83v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006225/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg)
+
+### 84r
+
+**Kind:** people-and-pools page
+
+A page with three pools of women, linked by a long wavy blue pipe on the left. Across the top is a wavy band like a roof, patterned with scales and fringed with blue tassels. Below it, a long green trough holds about fourteen women side by side. A small round blue pot sits at the left end. The middle pool is a green oval with about ten women. One holds a blue ball, and a small red bucket sits at the right. At the bottom left, a pale outlined pool washed with blue holds about eleven women. The blue pipe runs down the left side and ends beside this pool.
+
+**The writing:** Three blocks of text between the pools: about 10, 10 and 12 lines. The last block sits to the right of the lowest pool. Short labels sit at the left margin and above the top pool.
+
+**Counts:** pools: 3 (high); women top trough: 14 (medium); women middle pool: 10 (low); women bottom pool: 11 (low); text blocks: 3 (medium); lines of text: 32 (medium)
+
+**Not sure about:** Women in the middle and bottom pools overlap, so those counts are rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006226/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg)
+
+### 84v
+
+**Kind:** people-and-pools page
+
+A page with a block of writing on the left and two round pools on the right, both washed in blue. Each pool is a rounded oval holding about eight pale women who sit, lean and lie among dark blue patches of water. The top pool sits under a small scale-patterned canopy at the page's top right corner, with water streaming down from it. A thin wavy blue pipe leaves the top pool, passes the lower pool, and continues down to the bottom of the page. A blue-green stain shows faintly through the middle of the page.
+
+**The writing:** One block of about 33 lines at the left. A two-line label sits above the top pool. Two short stacks of about five words each sit at the right edge beside the pools.
+
+**Counts:** pools: 2 (high); women top pool: 8 (low); women bottom pool: 8 (low); lines of text: 33 (medium)
+
+**Not sure about:** The women in both pools overlap and the blue wash hides some of them.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006227/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006227/full/full/0/default.jpg)
+
+### 85r (part) (part of 85-86 foldout)
+
+**Kind:** text only
+
+A page of brown handwriting and nothing else. There is no picture. The page number 85 is at the top right. A little blue and green paint from a neighbouring page shows at the extreme left edge. The lower third of the page is empty. The parchment is pale cream with a darker orange edge on the right. A faint mark sits near the right margin about a third of the way down.
+
+**The writing:** One column of about 33 lines in eight short paragraphs. Each paragraph begins with a small curly mark. There are no labels or pictures.
+
+**Counts:** text blocks: 8 (medium); lines of text: 33 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006228/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006228/full/full/0/default.jpg)
+
+### 85r (part) 86v (part) (part of 85-86 foldout)
+
+**Kind:** fold-out with several panels
+
+A fold-out seen opened out, with three panels from left to right. The left panel has a large oval ring of curved writing. Inside it is a round blue swirling disc with a sun face with rays in the middle. Around the disc sit four small people, one on each side. Four pale bands cross out to four big shell-like curved shapes at the corners of the panel. The middle panel is a dense round pattern of black scales and rings with blue patches. A pale circle holds a small gold crescent with a face at its centre. Rings of curved writing surround it. The right panel is a full page of writing.
+
+**The writing:** Left panel: curved text around the ring, plus short blocks of text inside it. Middle panel: curved text rings and a block of about 6 lines below. Right panel: about 40 lines of text in five paragraphs.
+
+**Counts:** panels: 3 (high); round diagrams: 2 (high); small people left: 4 (medium); corner shell shapes: 4 (medium); lines of text right panel: 40 (low)
+
+**Not sure about:** The scale pattern in the middle panel is very dense, so no counts of rings were made.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006229/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg)
+
+### 86v (part) (part of 85-86 foldout)
+
+**Kind:** fold-out with several panels
+
+Two panels shown side by side. The left panel is a page of writing with the page number 86 at the top. The right panel has pen drawings of large, odd, scale-covered shapes. At the top left is a bowl or shell covered in scales with a fringe of dots hanging below. At the top right is a large horn or funnel covered in scales, with a spray of dots. Two tall scaled, tube-like shapes sit at the lower right and a part-bowl at the bottom. Faint pencil sketches and lines fill the middle. A few touches of blue show on the shapes. The number 129 is at the bottom.
+
+**The writing:** Left panel: about 33 lines in five paragraphs. Right panel: five separate blocks of text packed around the drawings, one vertical on each side, one of about 6 lines at the top, one of about 7 lines in the middle and one upside down at the bottom.
+
+**Counts:** panels: 2 (high); large scaled shapes: 5 (low); text blocks right panel: 5 (medium); lines of text left panel: 33 (medium)
+
+**Not sure about:** The lower left shape is partly cut off, and the pencil lines are very faint.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006230/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg)
+
+### 85v and 86r (foldout)
+
+**Kind:** fold-out with several panels
+
+A very large sheet opened out, with nine round or oval diagrams in a three-by-three layout, joined by thick pipe-like shapes. The colours are blue, teal, gold and brown on pale parchment. The middle top diagram is a blue and gold star of about sixteen rays inside a ring of petals. The bottom middle one is an eight-ray blue and gold star under a tent shape. The centre diagram is a big oval of dotted rings with four bottle shapes inside. The top right circle is crowded with tiny stars. The right middle is a dense dotted oval. The corner diagrams hold rings of scales, fan shapes and clusters. Scale-covered tubes link them.
+
+**The writing:** Short curved text runs around each diagram and small words sit along the pipes. A short block of about seven lines sits at the far upper left.
+
+**Counts:** diagrams: 9 (medium); rays top middle star: 16 (medium); rays bottom middle star: 8 (medium); bottles in centre diagram: 4 (low)
+
+**Not sure about:** The sheet is creased and the drawings are tiny and dense. The panel layout could not be counted exactly.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006231/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg)
+
+### 87r
+
+**Kind:** plant page
+
+One plant runs up the right side of the page. At the bottom is a thick brown root that twists into a knot, with five or six long curling brown branches. A white collar sits above it. The stem carries two tiers of smooth, rounded oval green leaves, about eight in the lower tier and ten or more in the upper. At the top, the stem splits and ends in three small flower heads: tufts with blue and yellow petals, one of them hanging down on its own stalk. A pale blue-green wash and some faint orange pencil lines show behind the writing.
+
+**The writing:** Two blocks of text on the left, about 9 lines and about 6 lines, with a curled mark at the start of each. No labels beside the plant.
+
+**Counts:** plants: 1 (high); leaves: 20 (low); flowers: 3 (high); root branches: 6 (medium); text blocks: 2 (high)
+
+**Not sure about:** The leaves overlap so the leaf count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006232/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006232/full/full/0/default.jpg)
+
+### 87v
+
+**Kind:** plant page
+
+Two plants share the page. The right plant has about five tall, feathery, toothed teal-green fronds rising from a thick brown root with many thin root strands. Two long pale stalks rise from it to two clusters of small red-banded, cup-like flowers, about thirty-five in all. The left plant has a rosette of about ten smooth oval green leaves on a pale stem that bends down into a plump, twisting brown root. A round white flower head sits on a long thin green stalk above it. A blue-green wash lies behind the upper left of the page, and clear tape runs down the left edge.
+
+**The writing:** A block of about 8 lines at the top left beside the flowers, two small blocks of about 6 lines each around the roots, and one vertical line of writing along the left margin.
+
+**Counts:** plants: 2 (high); red flowers: 35 (low); fronds right plant: 5 (medium); leaves left plant: 10 (low); round flower heads: 1 (high)
+
+**Not sure about:** The red flowers are packed tightly, so the count is rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1043429/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1043429/full/full/0/default.jpg)
 
 ### 88r
+
+**Kind:** plant-parts-and-jars page
+
+A page of separate small drawings of roots, leaves and leafy twigs, with three tall jars down the left side. Each jar is built from stacked red, green and cream bands with frilled edges, on a footed base. At the top is a row of five roots with short stems, plus one big green leaf. The middle row has about five more roots and a long branch with about eight green leaves. The bottom row has a root cluster with a crown, four toothed green leaves, curled green leaves, a big pale root spreading to the right and long green leaves along the bottom edge. Colours are brown, tan, green and red.
+
+**The writing:** Three blocks of text of about 5, 5 and 6 lines between the rows. A short label sits beside most of the root and leaf drawings.
+
+**Counts:** jars: 3 (high); root drawings: 13 (low); leaf drawings: 16 (low); text blocks: 3 (high)
+
+**A cautious guess:** It may show a page of parts of plants and their storage jars.
+
+**Not sure about:** The count of separate drawings is rough.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1037112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg)
 
 ### 88v and 89r
 
+**Kind:** fold-out with several panels
+
+A fold-out with three panels from left to right. Each panel has a column of tall jars down its left side, built from red, green and cream bands with frills, and about four jars to a panel. Beside each jar are small drawings of roots and leaves, about a dozen on each panel, in tan, orange-brown and green. The panels contain leaves with toothed and star-shaped edges, long root bundles and a long creeping root that loops across the middle panel. The right panel is torn at its lower right corner. Blue-green washes show through the page in patches.
+
+**The writing:** Left and middle panels each have two or three blocks of text of about 5 to 8 lines, between rows of drawings. The right panel has four blocks. A short label sits beside most drawings. A vertical line of text runs down the far left edge.
+
+**Counts:** panels: 3 (high); jars: 10 (low); root and leaf drawings: 36 (low); text blocks: 9 (low)
+
+**A cautious guess:** It may show a page of parts of plants and their storage jars.
+
+**Not sure about:** Jar and drawing counts are rough, as the drawings overlap the text.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006233/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg)
 
 ### 89v (part)
+
+**Kind:** plant-parts-and-jars page
+
+A page of separate small drawings of roots and leaves with three tall jars at the left. The first jar is green with a gold lid, the second is blue and cream with a pointed top, and the third is blue and cream with a round belly. The drawings include several tan root bundles with many thin strands, a red-brown ribbon-like root tied in a loop, a tangle of pale red root strands, a red-brown root shaped like a small animal with a green leaf clump above it, and several round green leaf clumps with lobed edges. Patches of blue-green wash show along the top.
+
+**The writing:** Two main blocks of text of about 5 lines and 8 lines in the middle, with a short third block beside the jars. Short labels sit under or beside some drawings. The page number 89 is at the top right.
+
+**Counts:** jars: 3 (high); root drawings: 9 (low); green leaf clumps: 8 (low); text blocks: 3 (medium)
+
+**A cautious guess:** It may show a page of parts of plants and their storage jars.
+
+**Not sure about:** The photograph is cut off on the left. Drawings overlap the blue-green stains.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006234/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg)
 
 ### 89v (part) and 90r
 
+**Kind:** fold-out with several panels
+
+A fold-out with three panels, left to right. The left panel has two jars at the top left, one green goblet and one blue and green tall jar. It also has about seven small drawings: roots in tan and red-brown with pairs of green leaves, and a long green leaf at the top. The middle panel has one plant with a thick stem. Its knobbly base has many thin tan roots spreading wide. Three spiky green leaves sit above it. Two long curved stalks rise to two big dark blue round fruits, each with a pale, cut-open cap. The right panel has a tall plant with about thirty-eight round green discs on thin branches and five green trumpet-shaped cups on a curved branch. Its pale round bulb root has twisting stems and a long creeping root with bumps.
+
+**The writing:** Left panel: two blocks of about 8 and 9 lines, plus a vertical line of text along the left edge. Middle panel: about 12 lines at the top left. Right panel: two small blocks of about 6 and 5 lines beside the bulb.
+
+**Counts:** panels: 3 (high); jars: 2 (medium); blue round fruits: 2 (high); green discs right plant: 38 (low); trumpet cups: 5 (medium); spiky leaves middle: 3 (high)
+
+**Not sure about:** The disc count is rough. The left panel may hold a third jar hidden behind the text.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006235/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg)
 
+### 90r
+
+**Kind:** plant page
+
+One tall plant fills the right two thirds of the page. It has a thick brown root at the bottom that splits into about ten long, curling rootlets. A single pale green stem rises from it. Many branches carry narrow, smooth, blue-green leaves in pairs, like feathers. At the top, three flower heads sit on separate stalks. Each head is a pale, spiky fan shape with a dark green cup beneath it. There are faint blue-green blotches of paint showing through from the other side of the page, on the left. A small number is written in the top right corner.
+
+**The writing:** Two short paragraphs of about four lines each, split into a left and right part by the stem, in the lower left, level with the root. A star-like mark starts each paragraph. No labels beside the drawing.
+
+**Counts:** plants: 1; flower heads: 3 (high); paragraphs: 2 (high); text lines: 8 (medium)
+
+**Not sure about:** The left edge shows parts of the neighbouring page; I ignored those.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006236/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg)
+
+### 90v (part)
+
+**Kind:** plant page
+
+A plant with three blue flowers at the top and a long, odd brown root at the bottom. The flowers are star-shaped, each with four or five dark blue petals around a blue centre, and small pale boxy shapes at the tips. They sit on thin stems that join into one pale stalk. Below are two rows of stiff, toothed, triangle-shaped green leaves along side branches. The root is mustard brown and looks like an animal leg with claws, with several parts curling across the bottom of the page. The paper edges on the left are rough and curled.
+
+**The writing:** Two blocks of text: about six lines at the top left beside the flowers, and about five lines in the lower left above the root. A mark starts the top block. No labels.
+
+**Counts:** plants: 1; flowers: 3 (high); leaves: 40 (low); text blocks: 2
+
+**Not sure about:** Leaf count is rough. A faint paint ghost from the other side shows on the left.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006237/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006237/full/full/0/default.jpg)
+
+### 93r
+
+**Kind:** plant page
+
+A tall, upright plant on the right. A pale stem with fine red lines runs up the middle. On each side are about seven big, curved, blue-green leaves stacked like layers, each leaf wider and rounder than in most plants. At the top is a large, olive-brown, cone-shaped head covered in rings of tiny dots, with a hairy fringe at its base. At the bottom, many thin red rootlets spread out. A large brown water stain runs down the left side through the text. The page number is at top right.
+
+**The writing:** One long column of about 28 lines on the left, wrapping around the plant, with a short block of lines at the top that runs above the cone. No labels beside the drawing.
+
+**Counts:** plants: 1; leaves: 14 (medium); text lines: 28 (medium); paragraphs: 1 (medium)
+
+**Not sure about:** Number of text lines is approximate because of the stain.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006238/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006238/full/full/0/default.jpg)
+
+### 93v
+
+**Kind:** plant page
+
+A plant with a thin pale stem standing in the middle of a cup-shaped orange-brown base. Six green, many-armed leaf clusters sit up the stem, shaped like spiky starbursts or sea creatures with curling arms. At the top, three bunches of round red berries sit on branched stalks. Below the cup, four large orange-brown, teardrop shapes with fine lines spread out on the ground, like a heap of large tubers. A faint, large pale blue-green ghost of leaves shows on the left from the other side of the page.
+
+**The writing:** One block of about nine lines across the top, broken in the middle where the plant's top and the berries rise through it. No labels.
+
+**Counts:** plants: 1; leaf clusters: 6 (high); berry bunches: 3 (high); root shapes: 4 (high); text lines: 9 (medium)
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006239/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg)
+
+### 94r
+
+**Kind:** plant page
+
+A plant with five leafy upright branches fanning out from a brown, knotted root. Each branch has a central stalk with pairs of lobed leaves in two shades of green, light and dark, that look like little butterflies or fans with scalloped edges. The middle branch is tallest and ends in a cluster of six round dark-blue berries on short spokes, each with a yellow tip. The root splits into several long, bristly brown roots that reach the bottom. A page number is at top right.
+
+**The writing:** One paragraph of about eight lines above the plant, across the full width of the page. No labels.
+
+**Counts:** plants: 1; branches: 5 (high); berries: 6 (high); text lines: 8 (high)
+
+**Not sure about:** The bottom edge shows another page's roots peeking through.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006240/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg)
+
+### 94v and 95r
+
+**Kind:** fold-out with several panels
+
+A wide photograph of the book opened out into three panels. Left: a tuft of long, narrow blue-green leaves fanning from a point, with a flower head on a thin stalk rising from the middle, and below it four long root shapes: two orange-brown, two dark brown, like fat teardrops. Middle: three arching stems, each lined with small round leaves, with dark blue hanging buds ending in tiny red flowers, and a reddish root below. Right: a thick clump of tall pointed green leaves with dark green seed pods on stalks, growing from a green mound on red roots.
+
+**The writing:** Each panel has a text block at the top: left about 13 lines in two columns around the flower, middle about 11 lines in two paragraphs, right about 9 lines in two paragraphs. No labels.
+
+**Counts:** panels: 3; plants: 3; text blocks: 3; root shapes left: 4 (high)
+
+**Not sure about:** The panel edges are not exact page edges, so the page names are taken from the file name.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006241/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg)
+
+### 95v (part)
+
+**Kind:** plant page
+
+A plant with a thin branching stem. At the top are many round, empty, outline-only seed or fruit shapes in brown line, each with a small pale cap, spread along four branches like berries. Under them are two sets of thick, dark green, hairy-edged leaves, about six on the left and six on the right. At the bottom a strong dark-brown root splits into two big arcs with many short, fine side roots. A pale blue-green wash is faintly seen behind the leaves. Part of another page with blue buds and red flowers shows on the left edge.
+
+**The writing:** One block of about six lines across the top, with a few lines broken around the tops of the fruit. No labels.
+
+**Counts:** plants: 1; leaf groups: 12 (medium); round fruit: 60 (low); text lines: 6 (medium)
+
+**Not sure about:** The count of round shapes is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006242/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg)
+
+### 95v
+
+**Kind:** plant page
+
+A bushy plant with a thick, wavy red-brown root along the bottom with about six tapering ends. Up from it grow several stems carrying lobed, curly green leaves in light and dark green. Two stems arch over like a croquet hoop and drip with many round dark blue flowers, each with a white centre and a scalloped ring. About 40 flowers hang along the arches and in sprays on each side. Whole picture is symmetrical-looking and tidy.
+
+**The writing:** A block of about 14 lines at the top in four small paragraphs with a mark at the start of the first. No labels.
+
+**Counts:** plants: 1; blue flowers: 40 (low); arched stems: 2 (high); paragraphs: 4 (medium); text lines: 14 (medium)
+
+**Not sure about:** Flower count is a rough estimate.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006243/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg)
+
+### 96r
+
+**Kind:** plant page
+
+A plant with a tall central stem and eight green, many-armed leaf clusters, like spiky starbursts or octopus-like shapes, arranged on side branches. At the top right is a large, strange head: a rounded shape with green stripes on the left and a dark blue-grey, hairy cap on the right, with rings of cream dots and a fringe along its lower edge. At the bottom, a thick pale-brown root forks, and its branches look like long ribbed leaves or fins. A round knot, like a bulb, sits on the stem. Page number at top right.
+
+**The writing:** One block of about 13 lines in the upper left, running alongside the stem. No labels.
+
+**Counts:** plants: 1; leaf clusters: 8 (high); text lines: 13 (medium)
+
+**Not sure about:** Hard to say what the top head is made of.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006244/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006244/full/full/0/default.jpg)
+
+### 96v
+
+**Kind:** plant page
+
+A plant with three tall, thin green stems, the left and right ones curving over at the top like hanging branches. Each is lined with big, light-green, arrow-shaped or heart-shaped leaves with pointed lower lobes. From the lower part of the side stems hang six bunches of tiny round red-and-cream berries, three on each side, like grapes. At the bottom is a single pale-brown, plump root with thin hairs. A faint blue-green ghost of another plant shows on the left, through the paper.
+
+**The writing:** One column of about 15 lines in the upper left, stepping in around the leaves. A mark starts the first line. No labels.
+
+**Counts:** plants: 1; stems: 3 (high); berry bunches: 8 (medium); leaves: 40 (low); text lines: 15 (medium)
+
+**Not sure about:** Bunch and leaf counts are rough.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006245/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006245/full/full/0/default.jpg)
+
 ### 99r
+
+Not described yet (held back).
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006246/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg)
 
 ### 99v
 
+Not described yet (held back).
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006247/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg)
 
 ### 100r
+
+**Kind:** plant-parts-and-jars page
+
+Three rows of small separate drawings, each of one plant piece, with a red jar at the left end of two of the rows. Top row: a red jar, then five small green plants, some with thin brown roots, one with a spiral root ringed by arrow-shaped leaves, one with blue-tipped leaves. Middle row: six pieces, such as a leaf with a stalk, a ring of small oval leaves, a spiky dark-green leaf with a red root, a fan of leaves, and one big folded leaf. Lower row: a stack of red jars, then four plants with leaf and root, one a green bush on a thin stalk, one a large toothed leaf. Lower third of the page is empty. Page number at top right.
+
+**The writing:** Short words written beside most of the drawings as labels. Two paragraphs between and below the rows: one of about four lines and one of about six lines. A mark starts each paragraph.
+
+**Counts:** jars: 2 (medium); rows: 3; drawings: 15 (medium); paragraphs: 2; labels: 14 (low)
+
+**A cautious guess:** It may show separate plant pieces with jars for keeping medicines.
+
+**Not sure about:** Whether the two red jar stacks count as two or three jars.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006248/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg)
 
 ### 100v and 101r
 
+**Kind:** fold-out with several panels
+
+Three panels left to right. Left panel (100v): a red-and-blue jar at the top left, then three rows of plant drawings. Top two rows hold about four small leafy plants each, some with orange roots. Third row has four bigger leaf shapes, dark and light green. Middle panel (101r): a tall blue-topped jar at top left and a tall blue-and-white banded jar, with two rows of plants, including blue star shapes and a blue feathery plant. Right panel (flap): more small plants in two rows, with blue and green feather shapes. Small plants hold a lower row at the bottom of the middle and right panels, with a small white jar.
+
+**The writing:** Left panel has about 11 lines at the bottom. Middle and right panels share two paragraphs of about four and five lines running across them, with a mark at the start. Labels sit beside the plants in the left panel.
+
+**Counts:** panels: 3; jars: 4 (low); drawings: 40 (low); paragraphs: 3 (medium)
+
+**A cautious guess:** It may show plant pieces and jars like the pages around it.
+
+**Not sure about:** The drawing count is rough because the panels overlap.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006249/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg)
 
 ### 101v (part)
+
+**Kind:** plant-parts-and-jars page
+
+A column of banded jars runs down the left edge: three stacks, each made of two or three bands of red, dark blue or green with pale tops. To their right are three rows of small plant drawings. Top row: four plants, one with a flower head, one with starry leaves and a ring-shaped branch, and a tall one with heart-shaped leaves. Middle row: four, including a round curled leaf, a leaf with a big ring-shaped cut, and one with spiky, round star-shaped heads. Bottom row: four, a fern-like plant, a plant with two dark cups on stems, and a branchy plant with a small human face at its root. The right edge is stained and worn.
+
+**The writing:** One paragraph of about nine lines across the bottom, with a mark at the start. Short labels sit above and beside the top-row drawings.
+
+**Counts:** jars: 3 (medium); rows: 3; drawings: 13 (medium); paragraphs: 1; text lines: 9 (medium)
+
+**Not sure about:** The face at the root is small; it may be a drawn face or a bump.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006250/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg)
 
 ### 101v (part) and 102r
 
+Not described yet (held back).
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006251/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg)
 
 ### 102v (part)
+
+Not described yet (held back).
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006252/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg)
 
 ### 102v (part)
 
+Not described yet (held back).
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006253/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg)
 
-## Every page
+### 103r
 
-| Page | Full-size image |
-|---|---|
-| [Front cover] | [image](https://collections.library.yale.edu/iiif/2/1006074/full/full/0/default.jpg) |
-| [Inside front cover] | [image](https://collections.library.yale.edu/iiif/2/1006075/full/full/0/default.jpg) |
-| 1r | [image](https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg) |
-| 1v | [image](https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg) |
-| 2r | [image](https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg) |
-| 2v | [image](https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg) |
-| 3r | [image](https://collections.library.yale.edu/iiif/2/1006080/full/full/0/default.jpg) |
-| 3v | [image](https://collections.library.yale.edu/iiif/2/1006081/full/full/0/default.jpg) |
-| 4r | [image](https://collections.library.yale.edu/iiif/2/1006082/full/full/0/default.jpg) |
-| 4v | [image](https://collections.library.yale.edu/iiif/2/1006083/full/full/0/default.jpg) |
-| 5r | [image](https://collections.library.yale.edu/iiif/2/1006084/full/full/0/default.jpg) |
-| 5v | [image](https://collections.library.yale.edu/iiif/2/1006085/full/full/0/default.jpg) |
-| 6r | [image](https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg) |
-| 6v | [image](https://collections.library.yale.edu/iiif/2/1006087/full/full/0/default.jpg) |
-| 7r | [image](https://collections.library.yale.edu/iiif/2/1006088/full/full/0/default.jpg) |
-| 7v | [image](https://collections.library.yale.edu/iiif/2/1006089/full/full/0/default.jpg) |
-| 8r | [image](https://collections.library.yale.edu/iiif/2/1006090/full/full/0/default.jpg) |
-| 8v | [image](https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg) |
-| 9r | [image](https://collections.library.yale.edu/iiif/2/1006092/full/full/0/default.jpg) |
-| 9v | [image](https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg) |
-| 10r | [image](https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg) |
-| 10v | [image](https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg) |
-| 11r | [image](https://collections.library.yale.edu/iiif/2/1006096/full/full/0/default.jpg) |
-| 11v | [image](https://collections.library.yale.edu/iiif/2/1006097/full/full/0/default.jpg) |
-| 13r | [image](https://collections.library.yale.edu/iiif/2/1006098/full/full/0/default.jpg) |
-| 13v | [image](https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg) |
-| 14r | [image](https://collections.library.yale.edu/iiif/2/1006100/full/full/0/default.jpg) |
-| 14v | [image](https://collections.library.yale.edu/iiif/2/1006101/full/full/0/default.jpg) |
-| 15r | [image](https://collections.library.yale.edu/iiif/2/1006102/full/full/0/default.jpg) |
-| 15v | [image](https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg) |
-| 16r | [image](https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg) |
-| 16v | [image](https://collections.library.yale.edu/iiif/2/1006105/full/full/0/default.jpg) |
-| 17r | [image](https://collections.library.yale.edu/iiif/2/1006106/full/full/0/default.jpg) |
-| 17v | [image](https://collections.library.yale.edu/iiif/2/1006107/full/full/0/default.jpg) |
-| 18r | [image](https://collections.library.yale.edu/iiif/2/1006108/full/full/0/default.jpg) |
-| 18v | [image](https://collections.library.yale.edu/iiif/2/1006109/full/full/0/default.jpg) |
-| 19r | [image](https://collections.library.yale.edu/iiif/2/1006110/full/full/0/default.jpg) |
-| 19v | [image](https://collections.library.yale.edu/iiif/2/1006111/full/full/0/default.jpg) |
-| 20r | [image](https://collections.library.yale.edu/iiif/2/1006112/full/full/0/default.jpg) |
-| 20v | [image](https://collections.library.yale.edu/iiif/2/1006113/full/full/0/default.jpg) |
-| 21r | [image](https://collections.library.yale.edu/iiif/2/1006114/full/full/0/default.jpg) |
-| 21v | [image](https://collections.library.yale.edu/iiif/2/1006115/full/full/0/default.jpg) |
-| 22r | [image](https://collections.library.yale.edu/iiif/2/1006116/full/full/0/default.jpg) |
-| 22v | [image](https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg) |
-| 23r | [image](https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg) |
-| 23v | [image](https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg) |
-| 24r | [image](https://collections.library.yale.edu/iiif/2/1006120/full/full/0/default.jpg) |
-| 24v | [image](https://collections.library.yale.edu/iiif/2/1006121/full/full/0/default.jpg) |
-| 25r | [image](https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg) |
-| 25v | [image](https://collections.library.yale.edu/iiif/2/1006123/full/full/0/default.jpg) |
-| 26r | [image](https://collections.library.yale.edu/iiif/2/1006124/full/full/0/default.jpg) |
-| 26v | [image](https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg) |
-| 27r | [image](https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg) |
-| 27v | [image](https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg) |
-| 28r | [image](https://collections.library.yale.edu/iiif/2/1006128/full/full/0/default.jpg) |
-| 28v | [image](https://collections.library.yale.edu/iiif/2/1006129/full/full/0/default.jpg) |
-| 29r | [image](https://collections.library.yale.edu/iiif/2/1006130/full/full/0/default.jpg) |
-| 29v | [image](https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg) |
-| 30r | [image](https://collections.library.yale.edu/iiif/2/1006132/full/full/0/default.jpg) |
-| 30v | [image](https://collections.library.yale.edu/iiif/2/1006133/full/full/0/default.jpg) |
-| 31r | [image](https://collections.library.yale.edu/iiif/2/1006134/full/full/0/default.jpg) |
-| 31v | [image](https://collections.library.yale.edu/iiif/2/1006135/full/full/0/default.jpg) |
-| 32r | [image](https://collections.library.yale.edu/iiif/2/1006136/full/full/0/default.jpg) |
-| 32v | [image](https://collections.library.yale.edu/iiif/2/1006137/full/full/0/default.jpg) |
-| 33r | [image](https://collections.library.yale.edu/iiif/2/1006138/full/full/0/default.jpg) |
-| 33v | [image](https://collections.library.yale.edu/iiif/2/1006139/full/full/0/default.jpg) |
-| 34r | [image](https://collections.library.yale.edu/iiif/2/1006140/full/full/0/default.jpg) |
-| 34v | [image](https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg) |
-| 35r | [image](https://collections.library.yale.edu/iiif/2/1006142/full/full/0/default.jpg) |
-| 35v | [image](https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg) |
-| 36r | [image](https://collections.library.yale.edu/iiif/2/1006144/full/full/0/default.jpg) |
-| 36v | [image](https://collections.library.yale.edu/iiif/2/1006145/full/full/0/default.jpg) |
-| 37r | [image](https://collections.library.yale.edu/iiif/2/1006146/full/full/0/default.jpg) |
-| 37v | [image](https://collections.library.yale.edu/iiif/2/1006147/full/full/0/default.jpg) |
-| 38r | [image](https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg) |
-| 38v | [image](https://collections.library.yale.edu/iiif/2/1006149/full/full/0/default.jpg) |
-| 39r | [image](https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg) |
-| 39v | [image](https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg) |
-| 40r | [image](https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg) |
-| 40v | [image](https://collections.library.yale.edu/iiif/2/1006153/full/full/0/default.jpg) |
-| 41r | [image](https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg) |
-| 41v | [image](https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg) |
-| 42r | [image](https://collections.library.yale.edu/iiif/2/1006156/full/full/0/default.jpg) |
-| 42v | [image](https://collections.library.yale.edu/iiif/2/1006157/full/full/0/default.jpg) |
-| 43r | [image](https://collections.library.yale.edu/iiif/2/1006158/full/full/0/default.jpg) |
-| 43v | [image](https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg) |
-| 44r | [image](https://collections.library.yale.edu/iiif/2/1006160/full/full/0/default.jpg) |
-| 44v | [image](https://collections.library.yale.edu/iiif/2/1006161/full/full/0/default.jpg) |
-| 45r | [image](https://collections.library.yale.edu/iiif/2/1006162/full/full/0/default.jpg) |
-| 45v | [image](https://collections.library.yale.edu/iiif/2/1006163/full/full/0/default.jpg) |
-| 46r | [image](https://collections.library.yale.edu/iiif/2/1006164/full/full/0/default.jpg) |
-| 46v | [image](https://collections.library.yale.edu/iiif/2/1006165/full/full/0/default.jpg) |
-| 47r | [image](https://collections.library.yale.edu/iiif/2/1006166/full/full/0/default.jpg) |
-| 47v | [image](https://collections.library.yale.edu/iiif/2/1006167/full/full/0/default.jpg) |
-| 48r | [image](https://collections.library.yale.edu/iiif/2/1006168/full/full/0/default.jpg) |
-| 48v | [image](https://collections.library.yale.edu/iiif/2/1006169/full/full/0/default.jpg) |
-| 49r | [image](https://collections.library.yale.edu/iiif/2/1006170/full/full/0/default.jpg) |
-| 49v | [image](https://collections.library.yale.edu/iiif/2/1006171/full/full/0/default.jpg) |
-| 50r | [image](https://collections.library.yale.edu/iiif/2/1006172/full/full/0/default.jpg) |
-| 50v | [image](https://collections.library.yale.edu/iiif/2/1006173/full/full/0/default.jpg) |
-| 51r | [image](https://collections.library.yale.edu/iiif/2/1006174/full/full/0/default.jpg) |
-| 51v | [image](https://collections.library.yale.edu/iiif/2/1006175/full/full/0/default.jpg) |
-| 52r | [image](https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg) |
-| 52v | [image](https://collections.library.yale.edu/iiif/2/1006177/full/full/0/default.jpg) |
-| 53r | [image](https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg) |
-| 53v | [image](https://collections.library.yale.edu/iiif/2/1006179/full/full/0/default.jpg) |
-| 54r | [image](https://collections.library.yale.edu/iiif/2/1006180/full/full/0/default.jpg) |
-| 54v | [image](https://collections.library.yale.edu/iiif/2/1006181/full/full/0/default.jpg) |
-| 55r | [image](https://collections.library.yale.edu/iiif/2/1006182/full/full/0/default.jpg) |
-| 55v | [image](https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg) |
-| 56r | [image](https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg) |
-| 56v | [image](https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg) |
-| 57r | [image](https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg) |
-| 57v | [image](https://collections.library.yale.edu/iiif/2/1006187/full/full/0/default.jpg) |
-| 58r | [image](https://collections.library.yale.edu/iiif/2/1006188/full/full/0/default.jpg) |
-| 58v | [image](https://collections.library.yale.edu/iiif/2/1006189/full/full/0/default.jpg) |
-| 65r | [image](https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg) |
-| 65v | [image](https://collections.library.yale.edu/iiif/2/1006191/full/full/0/default.jpg) |
-| 66r | [image](https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg) |
-| 66v | [image](https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg) |
-| 67r | [image](https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg) |
-| 67v | [image](https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg) |
-| 68r | [image](https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg) |
-| 68v | [image](https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg) |
-| 69r | [image](https://collections.library.yale.edu/iiif/2/1006198/full/full/0/default.jpg) |
-| 69v and 70r | [image](https://collections.library.yale.edu/iiif/2/1006199/full/full/0/default.jpg) |
-| 70v (part) | [image](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg) |
-| 70v (part) | [image](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg) |
-| 71r | [image](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg) |
-| 71v and 72r | [image](https://collections.library.yale.edu/iiif/2/1006203/full/full/0/default.jpg) |
-| 72v (part) | [image](https://collections.library.yale.edu/iiif/2/1006204/full/full/0/default.jpg) |
-| 72v (part) | [image](https://collections.library.yale.edu/iiif/2/1006205/full/full/0/default.jpg) |
-| 73r | [image](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg) |
-| 73v | [image](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg) |
-| 75r | [image](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg) |
-| 75v | [image](https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg) |
-| 76r | [image](https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg) |
-| 76v | [image](https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg) |
-| 77r | [image](https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg) |
-| 77v | [image](https://collections.library.yale.edu/iiif/2/1006213/full/full/0/default.jpg) |
-| 78r | [image](https://collections.library.yale.edu/iiif/2/1006214/full/full/0/default.jpg) |
-| 78v | [image](https://collections.library.yale.edu/iiif/2/1006215/full/full/0/default.jpg) |
-| 79r | [image](https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg) |
-| 79v | [image](https://collections.library.yale.edu/iiif/2/1006217/full/full/0/default.jpg) |
-| 80r | [image](https://collections.library.yale.edu/iiif/2/1006218/full/full/0/default.jpg) |
-| 80v | [image](https://collections.library.yale.edu/iiif/2/1006219/full/full/0/default.jpg) |
-| 81r | [image](https://collections.library.yale.edu/iiif/2/1006220/full/full/0/default.jpg) |
-| 81v | [image](https://collections.library.yale.edu/iiif/2/1006221/full/full/0/default.jpg) |
-| 82r | [image](https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg) |
-| 82v | [image](https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg) |
-| 83r | [image](https://collections.library.yale.edu/iiif/2/1006224/full/full/0/default.jpg) |
-| 83v | [image](https://collections.library.yale.edu/iiif/2/1006225/full/full/0/default.jpg) |
-| 84r | [image](https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg) |
-| 84v | [image](https://collections.library.yale.edu/iiif/2/1006227/full/full/0/default.jpg) |
-| 85r (part) (part of 85-86 foldout) | [image](https://collections.library.yale.edu/iiif/2/1006228/full/full/0/default.jpg) |
-| 85r (part) 86v (part) (part of 85-86 foldout) | [image](https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg) |
-| 86v (part) (part of 85-86 foldout) | [image](https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg) |
-| 85v and 86r (foldout) | [image](https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg) |
-| 87r | [image](https://collections.library.yale.edu/iiif/2/1006232/full/full/0/default.jpg) |
-| 87v | [image](https://collections.library.yale.edu/iiif/2/1043429/full/full/0/default.jpg) |
-| 88r | [image](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg) |
-| 88v and 89r | [image](https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg) |
-| 89v (part) | [image](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg) |
-| 89v (part) and 90r | [image](https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg) |
-| 90r | [image](https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg) |
-| 90v (part) | [image](https://collections.library.yale.edu/iiif/2/1006237/full/full/0/default.jpg) |
-| 93r | [image](https://collections.library.yale.edu/iiif/2/1006238/full/full/0/default.jpg) |
-| 93v | [image](https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg) |
-| 94r | [image](https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg) |
-| 94v and 95r | [image](https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg) |
-| 95v (part) | [image](https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg) |
-| 95v | [image](https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg) |
-| 96r | [image](https://collections.library.yale.edu/iiif/2/1006244/full/full/0/default.jpg) |
-| 96v | [image](https://collections.library.yale.edu/iiif/2/1006245/full/full/0/default.jpg) |
-| 99r | [image](https://collections.library.yale.edu/iiif/2/1006246/full/full/0/default.jpg) |
-| 99v | [image](https://collections.library.yale.edu/iiif/2/1006247/full/full/0/default.jpg) |
-| 100r | [image](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg) |
-| 100v and 101r | [image](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg) |
-| 101v (part) | [image](https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg) |
-| 101v (part) and 102r | [image](https://collections.library.yale.edu/iiif/2/1006251/full/full/0/default.jpg) |
-| 102v (part) | [image](https://collections.library.yale.edu/iiif/2/1006252/full/full/0/default.jpg) |
-| 102v (part) | [image](https://collections.library.yale.edu/iiif/2/1006253/full/full/0/default.jpg) |
-| 103r | [image](https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg) |
-| 103v | [image](https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg) |
-| 104r | [image](https://collections.library.yale.edu/iiif/2/1006256/full/full/0/default.jpg) |
-| 104v | [image](https://collections.library.yale.edu/iiif/2/1006257/full/full/0/default.jpg) |
-| 105r | [image](https://collections.library.yale.edu/iiif/2/1006258/full/full/0/default.jpg) |
-| 105v | [image](https://collections.library.yale.edu/iiif/2/1006259/full/full/0/default.jpg) |
-| 106r | [image](https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg) |
-| 106v | [image](https://collections.library.yale.edu/iiif/2/1006261/full/full/0/default.jpg) |
-| 107r | [image](https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg) |
-| 107v | [image](https://collections.library.yale.edu/iiif/2/1006263/full/full/0/default.jpg) |
-| 108r | [image](https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg) |
-| 108v | [image](https://collections.library.yale.edu/iiif/2/1006265/full/full/0/default.jpg) |
-| 111r | [image](https://collections.library.yale.edu/iiif/2/1006266/full/full/0/default.jpg) |
-| 111v | [image](https://collections.library.yale.edu/iiif/2/1006267/full/full/0/default.jpg) |
-| 112r | [image](https://collections.library.yale.edu/iiif/2/1006268/full/full/0/default.jpg) |
-| 112v | [image](https://collections.library.yale.edu/iiif/2/1006269/full/full/0/default.jpg) |
-| 113r | [image](https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg) |
-| 113v | [image](https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg) |
-| 114r | [image](https://collections.library.yale.edu/iiif/2/1006272/full/full/0/default.jpg) |
-| 114v | [image](https://collections.library.yale.edu/iiif/2/1006273/full/full/0/default.jpg) |
-| 115r | [image](https://collections.library.yale.edu/iiif/2/1006274/full/full/0/default.jpg) |
-| 115v | [image](https://collections.library.yale.edu/iiif/2/1006275/full/full/0/default.jpg) |
-| 116r | [image](https://collections.library.yale.edu/iiif/2/1006276/full/full/0/default.jpg) |
-| 116v | [image](https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg) |
-| [Back flyleaf recto] | [image](https://collections.library.yale.edu/iiif/2/1037113/full/full/0/default.jpg) |
-| [Back flyleaf verso-inside back cover] | [image](https://collections.library.yale.edu/iiif/2/1006278/full/full/0/default.jpg) |
-| [Head] | [image](https://collections.library.yale.edu/iiif/2/11868207/full/full/0/default.jpg) |
-| [Tail] | [image](https://collections.library.yale.edu/iiif/2/11868208/full/full/0/default.jpg) |
-| [Fore-edge] | [image](https://collections.library.yale.edu/iiif/2/11868209/full/full/0/default.jpg) |
-| [Spine] | [image](https://collections.library.yale.edu/iiif/2/11868210/full/full/0/default.jpg) |
-| [Back cover] | [image](https://collections.library.yale.edu/iiif/2/1006279/full/full/0/default.jpg) |
+**Kind:** text only
+
+A full page of writing with no drawing. Down the left margin is a column of small eight-pointed stars, one at the start of each paragraph. The stars alternate between red-centred and pale cream. A large brown water stain sits at the top right, over several lines. A faint green mark touches the top left of the writing. The page number is at the top right and a small number is at the bottom left.
+
+**The writing:** About 19 paragraphs of two to four lines each, about 50 lines in total, filling the page from edge to edge. A star in the left margin beside each paragraph.
+
+**Counts:** paragraphs: 19 (medium); margin stars: 19 (medium); text lines: 50 (low); red stars: 7 (low)
+
+**Not sure about:** Star count could be off by one or two near the stain.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006254/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg)
+
+### 103v
+
+**Kind:** text only
+
+A full page of writing with no drawing. In the left margin is a column of small eight-pointed stars, one beside the start of each paragraph. About half have a red dot at their centre and half are plain pale. A brown water stain sits in the upper left and a faint green wash at the top. On the right edge you can see the stars of the next page showing, with red centres. The text runs close to the left edge.
+
+**The writing:** About 14 paragraphs of two to six lines each, about 45 lines in total, filling most of the page, with a star in the margin beside each paragraph.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 45 (low)
+
+**Not sure about:** Stars on the right edge belong to the next page, not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006255/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg)
+
+### 104r
+
+**Kind:** text only
+
+A page of writing with no drawing. A column of small eight-pointed stars runs down the left margin, each with a thin curling tail. Some stars are filled with red, some are pale cream, and they roughly alternate. The page number is at the top right. There is a small brown spot on the right of the second paragraph. The lower fifth of the page is blank.
+
+**The writing:** About 13 paragraphs of two to five lines each, around 40 lines in total, filling the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 13 (medium); margin stars: 13 (medium); text lines: 40 (low)
+
+**Not sure about:** Star count could be off by one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006256/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006256/full/full/0/default.jpg)
+
+### 104v
+
+**Kind:** text only
+
+A page of writing with no drawing. Down the left margin are small eight-pointed stars with curling tails, red-centred or pale, one beside each paragraph. A faint brown stain sits near the second and third stars. On the far right edge, part of the next page shows more stars. The bottom fifth of the page is blank.
+
+**The writing:** About 14 paragraphs of two to five lines each, around 45 lines in total, filling the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 45 (low)
+
+**Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006257/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006257/full/full/0/default.jpg)
+
+### 105r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006258/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006258/full/full/0/default.jpg)
+
+### 105v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006259/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006259/full/full/0/default.jpg)
+
+### 106r
+
+**Kind:** text only
+
+A page of writing with no drawing. A column of eight-pointed stars runs down the left margin, red-centred or pale, one by each paragraph, with one smaller star. Paragraphs are short, mostly two or three lines, with a few of four or five lines. The page number is at the top right. The bottom fifth of the page is empty.
+
+**The writing:** About 16 paragraphs of two to five lines each, around 48 lines in total, filling the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 16 (medium); margin stars: 16 (medium); text lines: 48 (low)
+
+**Not sure about:** One small star near the third paragraph is tiny; counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006260/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg)
+
+### 106v
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars sit in the left margin, alternating red-centred and pale cream, each beside the start of a paragraph. The page edge on the left is thick and worn. Part of the next page with more stars shows at the right edge. The bottom fifth of the page is blank.
+
+**The writing:** About 14 paragraphs of two to five lines each, around 44 lines in total, filling the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 44 (low)
+
+**Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006261/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006261/full/full/0/default.jpg)
+
+### 107r
+
+**Kind:** text only
+
+A page of writing with no drawing. A column of eight-pointed stars runs down the left margin, red-centred or pale, one for each paragraph. The page number is at the top right. There is a small round smudge or hole near the right side of the middle. The writing of the next page shows faintly at the left edge. The bottom fifth is blank.
+
+**The writing:** About 15 paragraphs of two to five lines each, around 45 lines in total, filling the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 15 (medium); margin stars: 15 (medium); text lines: 45 (low)
+
+**Not sure about:** A round spot on the right, in the middle, is a hole or mark, not a drawing.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006262/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg)
+
+### 107v
+
+**Kind:** text only
+
+A page of writing with no drawing. Small eight-pointed stars with curling tails run down the left margin, red-centred or pale, one beside each paragraph. A small round pale mark sits in the left of the middle text. The left page edge is thick and worn, and part of the next page with stars shows at the right edge. The bottom sixth is blank.
+
+**The writing:** About 14 paragraphs of two to eight lines each, around 50 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 50 (low)
+
+**Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006263/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006263/full/full/0/default.jpg)
+
+### 108r
+
+**Kind:** text only
+
+A page of writing with no drawing. A column of eight-pointed stars runs down the left margin, alternating red-filled and pale cream, one for each paragraph. The page number is at the top right. Faint writing from the neighbouring page shows on the left edge. The lower fifth of the page is blank.
+
+**The writing:** About 15 paragraphs of two to eight lines each, around 50 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 15 (medium); margin stars: 15 (medium); text lines: 50 (low)
+
+**Not sure about:** Count may be off by one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006264/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg)
+
+### 108v
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars sit in the left margin, red-centred or pale, each beside the start of a paragraph. The last paragraph is long, with about twelve lines, and ends with a short line pushed to the right. Part of the next page with more stars shows on the right edge. The bottom fifth of the page is blank.
+
+**The writing:** About 14 paragraphs of two to eight lines each, around 55 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 55 (low)
+
+**Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006265/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006265/full/full/0/default.jpg)
+
+### 111r
+
+**Kind:** text only
+
+A page of writing with no drawing. A column of stars runs down the left margin, red-filled or pale, one per paragraph. The second paragraph is very long, about 16 lines, and runs down much of the page. The page number is at the top right. The lower fifth of the page is blank.
+
+**The writing:** About 14 paragraphs of two to eight lines each, around 52 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 52 (low)
+
+**Not sure about:** Count may be off by one; some paragraphs are very long.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006266/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006266/full/full/0/default.jpg)
+
+### 111v
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars run down the left margin, alternating red-filled and pale, one beside each paragraph. Most paragraphs are three to six lines. Part of the next page with more stars shows at the right edge. The text ends about three quarters down; the lower part of the page is blank.
+
+**The writing:** About 15 paragraphs of two to eight lines each, around 52 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 15 (medium); margin stars: 15 (medium); text lines: 52 (low)
+
+**Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006267/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006267/full/full/0/default.jpg)
+
+### 112r
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars run down the left margin, alternating red-filled and pale. The lines are shorter than on most pages, leaving a wide empty band on the right where the paper is darker and wavy. The page number is at the top right, with another small number beside it. The bottom quarter is blank.
+
+**The writing:** About 10 paragraphs, around 45 lines in total, in a narrower block that leaves the right third of the page empty. A star in the left margin at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 10 (medium); margin stars: 10 (medium); text lines: 45 (low)
+
+**Not sure about:** Count may be off by one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006268/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006268/full/full/0/default.jpg)
+
+### 112v
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars are spread down the left margin, red-filled or pale, set a little further from the text than on other pages. Several paragraphs are long, up to about ten lines. The paper at the left is yellowed and uneven, with a rough edge. Part of the next page with more writing shows on the right edge.
+
+**The writing:** About 9 paragraphs of two to eight lines each, around 48 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 9 (medium); margin stars: 9 (medium); text lines: 48 (low)
+
+**Not sure about:** Stars on the right edge and the writing at the right edge belong to the facing page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006269/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006269/full/full/0/default.jpg)
+
+### 113r
+
+**Kind:** text only
+
+A page of writing with no drawing. A column of small eight-pointed stars runs down the left margin, red-filled or pale, one beside each paragraph. The page number is at the top right. There are a few small dark dots in the paper. The text ends about nine tenths down the page.
+
+**The writing:** About 16 paragraphs of two to eight lines each, around 50 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 16 (medium); margin stars: 16 (medium); text lines: 50 (low)
+
+**Not sure about:** Count may be off by one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006270/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg)
+
+### 113v
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars sit down the left margin, red-filled or pale, each at the start of a paragraph. Paragraphs are short to medium, two to five lines. The left page edge is thick and worn. The writing of the next page shows on the right edge. The bottom fifth is blank.
+
+**The writing:** About 13 paragraphs of two to eight lines each, around 46 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 13 (medium); margin stars: 13 (medium); text lines: 46 (low)
+
+**Not sure about:** Stars and writing on the right edge belong to the facing page.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006271/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg)
+
+### 114r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006272/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006272/full/full/0/default.jpg)
+
+### 114v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006273/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006273/full/full/0/default.jpg)
+
+### 115r
+
+**Kind:** text only
+
+A page of writing with no drawing, written in the same style as the pages before. A column of eight-pointed stars runs down the left margin, red-filled or pale, one beside each paragraph. The page number is at the top right. There are small dark ink spots near the left edge and at the right edge. The bottom quarter is blank.
+
+**The writing:** About 14 paragraphs of two to eight lines each, around 48 lines in total, filling most of the page. A star in the left margin sits at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 48 (low)
+
+**Not sure about:** Count may be off by one.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006274/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006274/full/full/0/default.jpg)
+
+### 115v
+
+**Kind:** text only
+
+A page of writing with no drawing. Eight-pointed stars run down the left margin, red-filled or pale, one beside each paragraph, with small ink dots near them. A few small round holes or worm marks sit in the paper at the right. The left edge of the page is thick and worn, with a pale patch of repair. Part of the next page with stars shows on the right edge. The text ends about three quarters of the way down.
+
+**The writing:** About 11 paragraphs of two to five lines each, around 40 lines in total. A star in the left margin at the start of each paragraph. No drawings or labels.
+
+**Counts:** paragraphs: 11 (medium); margin stars: 11 (medium); text lines: 40 (low)
+
+**Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006275/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006275/full/full/0/default.jpg)
+
+### 116r
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006276/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006276/full/full/0/default.jpg)
+
+### 116v
+
+Not described yet (held back).
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006277/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg)
+
+### [Back flyleaf recto]
+
+**Kind:** cover or blank
+
+A blank, off-white page of thick paper, seen whole. A long crease runs across it from the top middle down to the lower right, with a second crease joining it near the right. The top edge is torn and curled in two places. The paper is a little stained with faint brown speckles and a small brown mark in the lower middle. A strip of yellowish cover leather shows around the edges, and the dark table shows beyond. A little writing can be seen at the very left edge, on the neighbouring page.
+
+**The writing:** Nothing is written on the page itself.
+
+**Counts:** drawings: 0; text blocks: 0
+
+**Not sure about:** The strip of writing at the left edge is only partly in the picture.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1037113/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1037113/full/full/0/default.jpg)
+
+### [Back flyleaf verso-inside back cover]
+
+**Kind:** cover or blank
+
+A wide photograph of the open back of the book. On the left is a blank, creased off-white page, with long diagonal folds and a torn lower left corner, resting on the stack of pages. A narrow strip of thin, clear paper is folded down the middle. On the right is the inside of the back cover, covered by a pale grey-blue sheet with torn, uneven edges, with a darker mottled brown paper around it. A small black dot sits near the top of the grey sheet. Near the bottom right there is a number in pencil.
+
+**The writing:** About eight short lines of handwriting in pencil, in ordinary letters, in the lower right of the grey sheet, with initials and a date line below and a number near the bottom corner. Not read.
+
+**Counts:** pages shown: 2; pencil lines: 8 (low)
+
+**Not sure about:** I did not read the pencil note, as asked.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006278/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006278/full/full/0/default.jpg)
+
+### [Head]
+
+**Kind:** other
+
+A close photograph of the top edge of the closed book, laid on its side on black cloth. It shows the edges of many stacked leaves of thick, brown skin, wavy and uneven, with gaps and small curls. A cover of pale tan leather wraps around the left end and runs along the top and bottom of the picture, with rough, frayed edges. A few loose threads stick out at the left and right ends. No drawings or writing.
+
+**The writing:** Nothing is written.
+
+**Counts:** drawings: 0
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/11868207/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/11868207/full/full/0/default.jpg)
+
+### [Tail]
+
+**Kind:** other
+
+A close photograph of the bottom edge of the closed book, laid on black cloth. It shows many stacked edges of brown skin leaves, wavy, uneven, with some folded or curled sheets sticking out a little, especially at the right and in the middle. The pale tan cover wraps round the left end and runs along the top and bottom. A few fine hairs or threads stick out at the right. No drawings or writing.
+
+**The writing:** Nothing is written.
+
+**Counts:** drawings: 0
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/11868208/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/11868208/full/full/0/default.jpg)
+
+### [Fore-edge]
+
+**Kind:** other
+
+A tall, narrow photograph of the side of the closed book opposite the spine. It shows upright stripes, each the edge of a leaf or a fold of skin, in tan, grey and pale cream. The left half is more crowded and wavy; the middle has wide, smooth rolled stripes; the right is mixed. A pale cover leather runs down both long sides. One faint red mark shows near the middle left. No drawings or writing.
+
+**The writing:** Nothing is written.
+
+**Counts:** drawings: 0
+
+**Not sure about:** The faint red mark may be paint from a page edge.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/11868209/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/11868209/full/full/0/default.jpg)
+
+### [Spine]
+
+**Kind:** other
+
+A tall, narrow photograph of the spine of the book, covered in pale, yellowish skin, with a fine dotted grain. The skin is creased and cracked, with long wrinkles and a few raised cross bands where the sewing runs underneath. A tuft of pale hairs sticks out near the lower right. Small knots of thread poke out at the top and bottom corners. The colour goes from pale grey at the top to golden in the middle. No title or drawing is visible.
+
+**The writing:** Nothing is written.
+
+**Counts:** cross bands: 3 (low); drawings: 0
+
+**Not sure about:** The number of raised bands is a rough guess.
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/11868210/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/11868210/full/full/0/default.jpg)
+
+### [Back cover]
+
+**Kind:** cover or blank
+
+The whole back cover of the book: a flat sheet of pale, yellow-tan skin, with a dotted grain and a blotchy pattern of grey-brown spots. Long pale creases and ridges ripple across it, mostly in the upper right half. A small dark dot sits near the top left. The edges are slightly worn, with a few threads at the right edge. The dark table shows round the outside. There is no drawing and no title.
+
+**The writing:** Nothing is written on it.
+
+**Counts:** drawings: 0
+
+[Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006279/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006279/full/full/0/default.jpg)
+
