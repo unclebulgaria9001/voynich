@@ -316,3 +316,12 @@ picture-and-text test first; none has been used yet. Links are general reference
 | The Carrara Herbal (Padua, about 1400) | Named by two models; no reference page checked |
 
 - The Voynich Manuscript Voyager, by Jason Davies: https://www.jasondavies.com/voynich/ . A page viewer built on the Beinecke Library scans. Linked from the front page for readers; nothing from it is used in our tests.
+
+## Outside descriptions of the pages (27 December 2026 UTC)
+
+Used for the "What others say" lines in [PAGES.md](PAGES.md). Each line there is a short summary in our own words with a link to the exact page it was read on. Nothing was copied.
+
+- voynich.nu, by René Zandbergen: the quire pages (one page of notes for each gathering of leaves) and the description of the manuscript, https://www.voynich.nu/ and https://voynich.nu/extra/sp_descr.html
+- Jorge Stolfi's descriptive catalogue of the pages, with the contributors it credits: https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt
+- Wikipedia, "Voynich manuscript": https://en.wikipedia.org/wiki/Voynich_manuscript
+- One post on Cipher Mysteries and one thread on the Voynich Ninja forum, linked beside the two pages they are used for (57v and 66r).

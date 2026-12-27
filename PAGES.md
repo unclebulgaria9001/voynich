@@ -9,6 +9,7 @@ Every picture is served by Yale University Library (Beinecke Rare Book and Manus
 - **Trust the layout and colours more than the counts.** Each count says how sure the describer was (high, medium, low). Where two counters checked the same recipe pages separately, they agreed on rows every time and on the number of drawings two times in three.
 - **"It may show" lines are cautious guesses,** not findings.
 - **Possible plant matches are guesses too.** They merge names put forward in published work with names three AI models suggested from the drawings. After each name is how many published sources and how many of the three models gave it. Up to four are shown, most-named first. The drawings are stylised, nobody has confirmed any of them, and no name was used to write the descriptions. Full list, sources and method: [PLANTS-AI.md](PLANTS-AI.md) and [PLANTS-SOURCES.md](PLANTS-SOURCES.md).
+- **"What others say" lines are other people's descriptions,** found online and shortened into our own words, each with a link to where it was read. Almost all come from two sources: the reference site voynich.nu (René Zandbergen) and Jorge Stolfi's descriptive catalogue of the pages. They are claims, not facts, and they sometimes disagree with each other and with our own descriptions. They were gathered by an AI model through an automatic page reader, so a summary may have lost or bent a detail: follow the link before relying on one. No one's proposed translation of the text is included.
 - **Held-back pages are not described yet.** Our tests set aside 25 leaves that are not looked at until one planned run. Their links are here so you can look; their descriptions will be added after that run.
 
 ## The pages, in book order
@@ -25,6 +26,10 @@ The outside of the book's front cover. It is a plain, pale yellow-brown skin (ve
 
 **Not sure about:** Very faint marks in the stains could not be told apart from wear.
 
+**What others say (their claims, summarised in our words):**
+
+- Says the current cover is blank parchment, goat skin, not original, probably replacing an earlier cover; no title, date or author marks. Source: [voynich.nu](https://voynich.nu/extra/sp_descr.html), René Zandbergen.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006074/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006074/full/full/0/default.jpg)
 
 ### [Inside front cover]
@@ -39,6 +44,10 @@ The inside of the front cover, with later paper added to it. A grey-white sheet 
 
 **Not sure about:** The writing was deliberately not read.
 
+**What others say (their claims, summarised in our words):**
+
+- Says paper pastedowns were once glued inside the covers and later removed, probably by the dealer who bought the book; later owners left pencilled notes inside the covers. Source: [voynich.nu](https://voynich.nu/extra/sp_descr.html), René Zandbergen.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006075/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006075/full/full/0/default.jpg)
 
 ### 1r
@@ -52,6 +61,12 @@ A page that is mostly writing. Pale green leaf-shaped washes of paint sit under 
 **Counts:** green leaf washes: 10 (low); large red letters: 2 (medium); text blocks: 4 (medium)
 
 **Not sure about:** The green shapes are very faint and may be show-through from the next page.
+
+**What others say (their claims, summarised in our words):**
+
+- Text only, no drawing. Three red doodles painted over ink outlines. Margins badly stained by chemicals and old leather, with insect holes, faded alphabet columns and owners' marks. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f1r), René Zandbergen.
+- Text-only page: four justified paragraphs with short titles, three large red symbols, a faint three-column table in the margin and faded writing at the bottom. Heavily stained and worm-eaten; a possible signature near the bottom. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Says Latin letters run down the right margin beside the unknown script, a faded owner's signature sits in the bottom margin, and one researcher noted retouching on the page. Source: [Wikipedia, Voynich manuscript](https://en.wikipedia.org/wiki/Voynich_manuscript), Wikipedia editors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006076/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg)
 
@@ -69,6 +84,11 @@ One plant fills the page. A thick central stem rises from the bottom and splits 
 
 **Possible plant matches (guesses, not identifications):** *Atropa belladonna* (deadly nightshade) — 8 published, 2 AI; *Hypericum* (St John's wort) — 2 published; *Ipomoea arborescens* (morning glory) — 2 published; *Solanum* (nightshade) — 2 published
 
+**What others say (their claims, summarised in our words):**
+
+- A single centred plant with a knobbly tuber root, thick stem, lance-shaped leaves and one flower. Text wraps around it. A faint Latin letter lies under a green leaf. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f1v), René Zandbergen.
+- Plant with a pancake-like three-lobed root, branches, leaves and one flower, two paragraphs below. Root partly restored by a later hand. Belladonna or henbane suggested via a numbered plant list by Petersen. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006077/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg)
 
 ### 2r
@@ -84,6 +104,11 @@ One tall plant with three thistle-like flower heads at the top. Each flower head
 **Not sure about:** The pale round wash may be show-through or a deliberate background.
 
 **Possible plant matches (guesses, not identifications):** *Centaurea* (knapweed) — 2 published, 3 AI; *Centaurea cyanus* (cornflower) — 2 published; *Carthamus tinctorius* (safflower) — 2 AI; *Arctium* (burdock) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- A page-filling plant with small roots, leafy stem and flowers with dotted bulbs. Text flanks the stem. Identity uncertain; a barely readable word sits under a leaf. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f2r), René Zandbergen.
+- Plant with a stick-figure-like root, branching stems, lance leaves and three shaving-brush-like flowers, two paragraphs and two labels. Restoration and stains. Cornflower tentatively suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006078/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006078/full/full/0/default.jpg)
 
@@ -101,6 +126,11 @@ A very large, round, flat green leaf fills the middle of the page. It has a deep
 
 **Possible plant matches (guesses, not identifications):** *Nymphoides* (floating heart) — 3 published; *Nymphaea alba* (white water lily) — 3 AI; *Colocasia esculenta* (taro) — 2 published; *Nymphaea* (water lily) — 2 published
 
+**What others say (their claims, summarised in our words):**
+
+- A pale water-type flower with veined leaves and a water-plant root. Short dark extra writing above the second paragraph. Water lily is suggested but disputed. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f2v), René Zandbergen.
+- Water plant with a long straight rhizome, one big leaf and a lily-like flower with stamen; root drawn twice, the second crudely. Possibly a water lily. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006079/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006079/full/full/0/default.jpg)
 
 ### 3r
@@ -116,6 +146,11 @@ A plant on the right with a tall, narrow top made of stacked, wavy, curling leaf
 **Not sure about:** The ghost shape on the left is probably show-through from the page behind.
 
 **Possible plant matches (guesses, not identifications):** *Polypodium vulgare* (common polypody) — 1 published, 2 AI; *Aconitum napellus* (monkshood) — 1 published; *Amaranthus tricolor* (Joseph's Coat) — 1 published; *Celosia argentea* (Feathery amaranth) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Tall plant with closely stacked leaves painted alternately red, white and green, all at the top of the stem. The drawing cuts into the lower paragraphs. Dittany is suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f3r), René Zandbergen.
+- Plant with a ring of wavy roots, bent stem and many paired lance leaves; roots painted brown, text heavily restored. Dittany suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006080/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006080/full/full/0/default.jpg)
 
@@ -133,6 +168,11 @@ A plant grows along the right side. A straight green stem carries six large gree
 
 **Possible plant matches (guesses, not identifications):** *Aconitum* (monkshood) — 1 published, 1 AI; *Helleborus* (hellebore) — 1 published, 1 AI; *Helleborus foetidus* (stinking hellebore) — 1 published; *Helleborus niger* (black hellebore) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with telescope-like roots, frog-like leaves and pods. All the text sits to the left of the drawing. No identification offered. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f3v), René Zandbergen.
+- One plant with a segmented telescoping root, paired leaves and two bloated flowers; blue paint and restored text. Unidentified; compared to f90r. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006081/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006081/full/full/0/default.jpg)
 
 ### 4r
@@ -148,6 +188,11 @@ A bushy plant with many thin branches, each covered in small paired leaves, pain
 **Not sure about:** Leaves are too many to count.
 
 **Possible plant matches (guesses, not identifications):** *Hypericum* (St John's wort) — 4 published; *Linum usitatissimum* (flax) — 3 published, 1 AI; *Saxifraga cespitosa* (alpine saxifrage) — 2 published; *Erica* (heath) — 2 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with many tiny leaves and small flowers. Three stacked Latin letters on the stem and perhaps a capital F in a white flower. St John's wort or centaury suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f4r), René Zandbergen.
+- Star-shaped root, wiry branches and clustered flowers, partly green and red. Faint Roman letters on stem and flower. Centaury or St John's wort suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006082/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006082/full/full/0/default.jpg)
 
@@ -165,6 +210,11 @@ A plant on the right with a thick, bumpy, lumpy brown root at the bottom with th
 
 **Possible plant matches (guesses, not identifications):** *Campanula rapunculus* (rampion) — 1 published, 2 AI; *Gentiana* (gentian) — 3 AI; *Ipomoea* (morning glory) — 2 published; *Nigella damascena* (love-in-a-mist) — 2 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with tiny leaves, two flower types and a bulging stem above plain roots. Resembles a fragment on f101r. Morning-glory-type plants suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f4v), René Zandbergen.
+- Plant with two tuber roots, five branches, two leaf types and one bell-like flower under heavy dark paint. Bindweed or morning glory suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006083/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006083/full/full/0/default.jpg)
 
 ### 5r
@@ -181,6 +231,11 @@ A plant whose leaves form a round, bowl-like cluster in the middle of the page. 
 
 **Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 5 published, 2 AI; *Arnica montana* (arnica) — 2 published; *Medeola virginiana* (Indian cucumber root) — 2 published; *Colocasia esculenta* (Taro) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant painted mostly green, with all the text above the drawing. Herb paris is suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f5r), René Zandbergen.
+- Umbrella-like ring of curled lance leaves on a short stem with one flower, five horizontal lightly painted roots. Herb paris suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006084/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006084/full/full/0/default.jpg)
 
 ### 5v
@@ -196,6 +251,11 @@ A bushy plant with a pale tan, branching stem. Its leaves are green and spiky-ed
 **Not sure about:** The big grey smudge may be show-through from the other side.
 
 **Possible plant matches (guesses, not identifications):** *Geranium* (cranesbill) — 2 published, 2 AI; *Malva sylvestris* (mallow) — 3 published; *Agrimonia eupatoria* (agrimony) — 1 published; *Bryonia* (bryony) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- A stem making an apparently impossible loop, with one paragraph of text above. Geranium or pellitory (Parietaria) suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f5v), René Zandbergen.
+- Branching plant with tuber roots, a looped stem, toothed lobed leaves and four flowers, heavily overpainted. Nettle suggested, while pellitory was rejected. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006085/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006085/full/full/0/default.jpg)
 
@@ -223,6 +283,11 @@ A large star-shaped plant. About eight long, pointed green leaves spread out fro
 
 **Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 2 AI; *Lysimachia europaea* (chickweed wintergreen) — 1 published; *Nymphaea alba* (white water lily) — 1 published; *Paeonia* (peony) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Page-filling flower with eight-fold symmetry on a short stem, with forked roots and a flat-topped root. Tiny writing under brown paint in the left root. Peony or water lily suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f7r), René Zandbergen.
+- Single flower on a bare stem with mousetail roots, filling the page. Identified with high confidence as white water lily by a numbered plant list. Darker writing at bottom right. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006088/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006088/full/full/0/default.jpg)
 
 ### 7v
@@ -236,6 +301,11 @@ A low plant with a ring of leaves near the bottom and a thin tall stem rising fr
 **Counts:** plants: 1 (high); leaves: 15 (low); red leaves: 2 (high); buds: 4 (high)
 
 **Possible plant matches (guesses, not identifications):** *Pulmonaria officinalis* (lungwort) — 1 published, 3 AI; *Polygonum* (knotweed) — 2 published; *Draba* (whitlow-grass (with Silene, Arabis)) — 1 published; *Erigeron acris* (blue fleabane) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Herb with blue dots on the leaves, possibly berries as on juniper. The drawing intrudes into the second paragraph. Knotweed (Polygonum) suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f7v), René Zandbergen.
+- Plant rising from the bottom with paragraphs above, one partly covered by flowers. Knotweed, cinquefoil or Oculus Christi suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006089/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006089/full/full/0/default.jpg)
 
@@ -265,6 +335,11 @@ A plant with about twelve rounded, frilly teal-green leaves, each with wavy edge
 
 **Possible plant matches (guesses, not identifications):** *Rheum* (rhubarb) — 1 published, 3 AI; *Ricinus communis* (castor oil plant) — 2 published, 1 AI; *Brassica napus* (Russian kale) — 1 published; *Chelidonium majus* (greater celandine) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with odd leaves, a flat earth-like base and hairy roots; no flowers, only seed-like shapes. Text split by the drawing. Delphinium and greater celandine suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f9r), René Zandbergen.
+- Plant spanning the page with unusual leaves; text and outlines look heavily restored. Greater celandine suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006092/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006092/full/full/0/default.jpg)
 
 ### 9v
@@ -279,6 +354,11 @@ A tall, upright plant on the right of the page with a thin pale stem. It has lon
 
 **Possible plant matches (guesses, not identifications):** *Viola tricolor* (pansy) — 5 published, 3 AI; *Viola arvensis* (violet / pansy) — 1 published, 2 AI; *Viola* (violet / pansy) — 2 published; *Viola bicolor* (violet / pansy) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with plain roots, two leaf kinds and distinctive upside-down flowers. Latin letters in or near the flowers may be colour notes. Pansy or viola suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f9v), René Zandbergen.
+- Plant with a root bundle, lobed and smooth leaves and five upside-down flowers; text heavily restored. Wild pansy suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006093/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006093/full/full/0/default.jpg)
 
 ### 10r
@@ -292,6 +372,11 @@ A plant made of two stacked tiers of broad green leaves, some with olive-brown t
 **Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (low); red pods: 2 (high)
 
 **Possible plant matches (guesses, not identifications):** *Centaurea cyanus* (cornflower) — 1 published, 3 AI; *Cichorium intybus* (chicory) — 2 AI; *Cichorium pumilum* (chicory) — 1 published; *Scabiosa* (scabious) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- A common-looking flower that seems to be dying, with the text in two paragraphs. Scabious suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f10r), René Zandbergen.
+- Plant over the bottom 80 percent of the page, two paragraphs above; partly restored. Scabious suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006094/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006094/full/full/0/default.jpg)
 
@@ -309,6 +394,11 @@ A plant with two main branches, each carrying about four or five large, curved g
 
 **Possible plant matches (guesses, not identifications):** *Helleborus* (hellebore) — 2 published; *Linnaea borealis* (Twinflower) — 2 published; *Campanula* (bellflower) — 2 AI; *Polygonatum* (Solomon's seal) — 2 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Flower with two rows of unusual leaves hanging down as if withering. Resembles a fragment on f89v. Hellebore among the suggestions. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f10v), René Zandbergen.
+- Plant from the bottom edge up two thirds, with show-through from f10r. Hellebore suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006095/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006095/full/full/0/default.jpg)
 
 ### 11r
@@ -325,6 +415,11 @@ A plant with a big round bushy head made of overlapping scalloped leaf scales. T
 
 **Possible plant matches (guesses, not identifications):** *Rosmarinus officinalis* (Rosemary) — 1 published, 1 AI; *Petroselinum crispum* (parsley) — 1 published; *Salix herbacea* (willow) — 1 published; *Salix reticulata* (willow) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Dense bunch of leaves with tiny dark blue flowers poking out; parts join unnaturally. A catchfly (Silene) type suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f11r), René Zandbergen.
+- Three plants with merged leaves and barbed carrot-like roots, in watercolour. A catchfly-type (Silene acaulis) suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006096/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006096/full/full/0/default.jpg)
 
 ### 11v
@@ -339,6 +434,11 @@ A large, tall, rounded head made of overlapping scale-like leaves, painted in al
 
 **Possible plant matches (guesses, not identifications):** *Curcuma longa* (Turmeric) — 2 published; *Cynara cardunculus* (cardoon / artichoke) — 2 AI; *Leonurus* (motherwort) — 1 published; *Rhododendron ferrugineum* (rhododendron) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Another dense leaf bunch with a single flower on top. Two 8-like marks in the left margin may be from a later owner. Leonotus or motherwort-type suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f11v), René Zandbergen.
+- Tall plant at right with a twin stem, one paragraph and a margin label. Leonotus or motherwort suggested; one commenter proposed pineapple. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006097/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006097/full/full/0/default.jpg)
 
 ### 13r
@@ -352,6 +452,11 @@ A plant with five or six large green leaves with toothed edges, some patched wit
 **Counts:** plants: 1 (high); big leaves: 6 (medium); bud cluster: 1 (high); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Petasites hybridus* (butterbur) — 1 published, 3 AI; *Musa* (banana) — 2 published; *Petasites* (butterbur) — 1 published; *Petasites frigidus* (butterbur) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Large plant with brown root, big rounded indented leaves and composite flower buds. A banana comparison exists but is not accepted. Coltsfoot suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f13r), René Zandbergen.
+- Plant over much of the upper page with two text blocks; blue, brown and green paint. Coltsfoot suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006098/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006098/full/full/0/default.jpg)
 
@@ -369,6 +474,11 @@ Two tall, cone-shaped plant heads rise side by side. Each is built from overlapp
 
 **Possible plant matches (guesses, not identifications):** *Lonicera periclymenum* (honeysuckle) — 2 published; *Euphorbia apios* (spurge) — 1 published; *Euphorbia cyparissias* (spurge) — 1 published; *Euphorbia helioscopia* (spurge) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with root, leaves and flowers all near the top of the stem; resembles a fragment on f100v. A stonecrop-type plant suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f13v), René Zandbergen.
+- Succulent-looking plant with a crease across the middle of the page. A stonecrop-type suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006099/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006099/full/full/0/default.jpg)
 
 ### 14r
@@ -382,6 +492,11 @@ A tall plant with a thick red central stem. About fourteen long, pointed green l
 **Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (medium); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Sagittaria sagittifolia* (arrowhead (German Pfeilkraut)) — 1 published; *Scorzonera* (Black Salsify or Viper’s grass) — 1 published; *Bistorta officinalis* (Bistort) — 1 AI; *Centaurea nigra* (Black Knapweed) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Arrow-shaped leaves pointing up with one flower. A large flaw runs along the right edge. Arrowhead (Sagittaria) suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f14r), René Zandbergen.
+- Full-height plant with two text blocks. Arrowhead suggested. Notes on restorations. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006100/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006100/full/full/0/default.jpg)
 
@@ -399,6 +514,11 @@ A plant of two large spiky green fans, each shaped like a feather or fir branch 
 
 **Possible plant matches (guesses, not identifications):** *Osmunda regalis* (royal fern (Osmunda)) — 1 published, 1 AI; *Dryopteris filix-mas* (male fern) — 2 AI; *Botrychium lunaria* (moonwort) — 1 published; *Stachys* (Wood Betony) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Two large leaves and three stems each with three dotted eye-like flowers. A large flaw along the left edge. Moonwort-type (Botrychium) suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f14v), René Zandbergen.
+- Fern-like root plant across the lower page with one text block above. Fern root suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006101/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006101/full/full/0/default.jpg)
 
 ### 15r
@@ -415,6 +535,11 @@ A tall plant with two long pale blue-grey buds on curved stalks. At the top is a
 
 **Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 AI; *Carduus* (thistle) — 1 published; *Carlina vulgaris* (Carline Thistle) — 1 published; *Crataegus* (hawthorn) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Very large plant with leaf tips still folded, two big buds and one flower. A hole in the middle of the parchment. Some thistle suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f15r), René Zandbergen.
+- Tall full-page plant with a large text block at top. Thistle suggested, uncertain. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006102/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006102/full/full/0/default.jpg)
 
 ### 15v
@@ -428,6 +553,11 @@ A small plant with four big round green leaves, each with a tail-like point, aro
 **Counts:** plants: 1 (high); big leaves: 4 (high); yellow clubs: 30 (low); roots: 4 (medium)
 
 **Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 3 published, 2 AI; *Spigelia anthelmia* (pinkroot) — 2 published; *Arum maculatum* (lords-and-ladies) — 2 AI; *Juniperus* (juniper) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant as tall as the page with four big leaves and a pod with two tendrils at the top. A hole mid-page. Lily and herb paris suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f15v), René Zandbergen.
+- Full-height plant with one text block. Herb paris suggested, leaves possibly like aconite. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006103/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg)
 
@@ -443,6 +573,11 @@ A tall plant with about eight green leaves, each shaped like a spiky star or han
 
 **Possible plant matches (guesses, not identifications):** *Cannabis sativa* (hemp) — 4 published, 3 AI; *Lupinus* (lupin) — 2 AI; *Vitex agnus-castus* (chaste tree) — 2 AI; *Aconitum* (monkshood) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with star-shaped leaves, seeds in place of flowers and tiny leaves sticking out of the flowers. Aconite and hemp suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f16r), René Zandbergen.
+- Full-page plant with clustered flowers and three text blocks. Cannabis, hemp or dock suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006104/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg)
 
 ### 16v
@@ -456,6 +591,11 @@ No leaves are drawn. Five large flowers sit on thin pale stems that rise from a 
 **Counts:** plants: 1 (high); flowers: 5 (high); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Eryngium* (eryngo) — 2 published, 2 AI; *Achillea millefolium* (red yarrow) — 1 published; *Centaurea nigra* (knapweed) — 1 published; *Chrysanthemum* (chrysanthemum) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Unusual plant whose flower and leaves look bright inside, edged in blue (flower) and red (leaves). A gathering mark at lower right. Sea holly suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f16v), René Zandbergen.
+- Plant in the right half with red-edged leaves and a blue-green flower, colours possibly swapped. Quire mark at lower corner. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006105/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006105/full/full/0/default.jpg)
 
@@ -473,6 +613,11 @@ A straight plant with a thin green stem and twelve long, narrow green leaves in 
 
 **Possible plant matches (guesses, not identifications):** *Catananche caerulea* (Cupid's dart) — 2 published; *Scabiosa* (scabious) — 2 AI; *Artemisia dracunculus* (Wild Tarragon/Estragon) — 1 published; *Cephalaria syriaca* — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Thin-leaved plant with three dark blue flowers and two noticeable eye-like shapes in the roots. Tiny near-illegible writing in the top margin. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f17r), René Zandbergen.
+- Plant with eye-like shapes in the roots and extra faint text above the top margin. The two reddish-brown eyes may be later additions. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006106/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006106/full/full/0/default.jpg)
 
 ### 17v
@@ -486,6 +631,11 @@ A plant that climbs up the right side and then loops over the top of the page. T
 **Counts:** plants: 1 (high); leaves: 10 (high); berry clusters: 20 (low); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Dioscorea communis* (black bryony) — 4 published, 2 AI; *Fallopia convolvulus* (black bindweed / wild buckwheat) — 3 published; *Dioscorea* (yam) — 2 published; *Smilax aspera* (smilax) — 2 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with berries and a root with hairy bulbs. Black bryony or smilax suggested; resembles plants on f96v and f99r. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f17v), René Zandbergen.
+- Plant with dark-blue flowers and red berries around the text. Black bryony or smilax-type suggested by comparison with a Dioscorides folio. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006107/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006107/full/full/0/default.jpg)
 
@@ -527,6 +677,11 @@ A low bush that fans out from the bottom centre in about seven long, thin branch
 
 **Possible plant matches (guesses, not identifications):** *Galega officinalis* (goat's rue) — 2 AI; *Arctostaphylos* (bearberry) — 1 published; *Astragalus hypoglottis* (Milk vetch) — 1 published; *Lavandula angustifolia* (lavender) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with many small leaves and a few small flowers. A mark where the branches start may be a colour note. Cranberry or moss suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f20r), René Zandbergen.
+- Small plant at lower right with three short text blocks above. Moss or cranberry suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006112/full/full/0/default.jpg)
 
 ### 20v
@@ -542,6 +697,11 @@ A plant with a thick pale green stem that forks into branches. Three bands of lo
 **Not sure about:** The root is cut off at the page edge.
 
 **Possible plant matches (guesses, not identifications):** *Tragopogon porrifolius* (salsify) — 2 published; *Cynara cardunculus* (artichoke / cardoon) — 1 published, 1 AI; *Cichorium intybus* (chicory) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with three stems, narrow leaves and several flowers. Salsify or chicory suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f20v), René Zandbergen.
+- Plant across much of the page, two text blocks at top. No further description. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006113/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006113/full/full/0/default.jpg)
 
@@ -559,6 +719,11 @@ A round bush that spreads out like a starburst from a dense green centre. About 
 
 **Possible plant matches (guesses, not identifications):** *Polygonum aviculare* (knotweed) — 2 published, 2 AI; *Herniaria* (rupturewort) — 2 published; *Thymus serpyllum* (wild thyme) — 2 AI; *Anagallis arvensis* (Pimpernel) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Fairly realistic plant with many tiny leaves and even tinier flowers or berries, possibly knotgrass. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f21r), René Zandbergen.
+- Plant filling the lower half, three text blocks above. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006114/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006114/full/full/0/default.jpg)
 
 ### 21v
@@ -575,6 +740,11 @@ A tall plant with a long pale stem. On each side, three branches carry rows of c
 
 **Possible plant matches (guesses, not identifications):** *Polemonium caeruleum* (Jacob's ladder) — 2 AI; *Crassula* (crassula) — 1 published; *Dictamnus albus* (Burning bush, False Dittany, White Dittany or Gas-plant) — 1 published; *Phedimus spurius* (Stonecrop) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with unusually stacked leaves alternating green and white, plus blue and red flowers. Stonecrop or sage types suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f21v), René Zandbergen.
+- Plant with green, white, red and blue details and a text block at top. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006115/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006115/full/full/0/default.jpg)
 
 ### 22r
@@ -589,6 +759,11 @@ A plant with a tall thin pale stem. At the top are three dark blue rounded buds.
 
 **Possible plant matches (guesses, not identifications):** *Hylotelephium maximum* (Sedum) — 1 published; *Verbena officinalis* (vervain) — 1 published; *Alchemilla vulgaris* (Lady's mantle) — 1 AI; *Botrychium lunaria* (Moonwort) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with an unusual stem that reconnects and several kinds of flower. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f22r), René Zandbergen.
+- Plant across much of the page with four short text blocks; some tall letters drawn taller than normal. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006116/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006116/full/full/0/default.jpg)
 
 ### 22v
@@ -602,6 +777,11 @@ A plant with a tall pale stem and a large closed, tulip-like bud at the top with
 **Counts:** plants: 1 (high); flowers or buds: 1 (high); big leaves: 8 (medium); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Paeonia officinalis* (peony) — 1 published; *Pulsatilla alpina* (pasque flower) — 1 published; *Sedum* (stonecrop) — 1 published; *Tulipa* (tulip) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Very large plant with thorny brown roots, many leaves and flowers, looking like several plants in a row. Stonecrop suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f22v), René Zandbergen.
+- Full-page plant with a title and text blocks; several glyphs restored in darker ink. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006117/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006117/full/full/0/default.jpg)
 
@@ -619,6 +799,11 @@ Two matching plants grow side by side from one long, horizontal root. The root l
 
 **Possible plant matches (guesses, not identifications):** *Geranium pratense* (meadow cranesbill) — 3 AI; *Veronica* (speedwell) — 2 published; *Aconitum napellus* (monkshood) — 2 AI; *Borago officinalis* (borage) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- One root system carries two plants joined by a common branch, with small blue flowers. Same plant seen as a fragment on f102r. Speedwell suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f23r), René Zandbergen.
+- Plant spanning the page width with three text blocks above; similar to a plant on another page. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006118/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006118/full/full/0/default.jpg)
 
 ### 23v
@@ -632,6 +817,11 @@ A plant with a tall, pale central trunk topped by a rounded crown of toothed lea
 **Counts:** plants: 1 (high); flowers: 3 (high); leaf clumps: 3 (high); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Borago officinalis* (borage) — 2 published, 3 AI; *Passiflora morifolia* — 1 published; *Anchusa officinalis* (alkanet / bugloss) — 1 AI; *Centaurea cyanus* (Cornflower) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Flower with five-fold symmetry, somewhat like a passion flower. No identification proposed. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f23v), René Zandbergen.
+- Plant in blue, green and brown with two text blocks. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006119/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006119/full/full/0/default.jpg)
 
@@ -649,6 +839,11 @@ Two tall stems stand side by side, twisting around each other at the bottom. Eac
 
 **Possible plant matches (guesses, not identifications):** *Leucanthemum vulgare* (ox-eye daisy) — 3 AI; *Cucumis sativus* (Cucumber) — 1 published; *Silene* (campion (old genus Lychnis)) — 1 published; *Silene latifolia* (campion) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Two identical tall flowers side by side, somewhat like a fragment on f89v. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f24r), René Zandbergen.
+- Tall plant on the right with one long text block and a title. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006120/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006120/full/full/0/default.jpg)
 
 ### 24v
@@ -665,6 +860,11 @@ A plant whose stem carries about ten round, green leaves, each with a long curve
 
 **Possible plant matches (guesses, not identifications):** *Ficus religiosa* (Sacred Fig or Bo-Tree) — 1 published; *Silene* (campion (old genus Lychnis)) — 1 published; *Vincetoxicum nigrum* (black swallow-wort) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with comma-shaped leaves and five white-and-blue flowers. A gathering mark lower right. Campion (Lychnis) suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f24v), René Zandbergen.
+- Plant on the right with two text blocks and a quire mark at the lower corner; its identity is hard to read. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006121/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006121/full/full/0/default.jpg)
 
 ### 25r
@@ -678,6 +878,11 @@ A simple plant with a long thin stem. About twelve plain, solid green leaves wit
 **Counts:** plants: 1 (high); leaves: 12 (medium); red buds: 8 (low); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Urtica* (nettle) — 2 published; *Mercurialis annua* (annual mercury) — 1 published, 1 AI; *Commiphora wightii* (Bdellium) — 1 published; *Marrubium vulgare* (white horehound) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Simple plant with small brown beans attached to the stem here and there. Nettle-like plants and several mints suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f25r), René Zandbergen.
+- Plant with serrated leaves and catkins. Nettle suggested. The folio number is nearly the colour of the text. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006122/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006122/full/full/0/default.jpg)
 
@@ -695,6 +900,11 @@ One large plant fills the lower two thirds of the page, drawn in green paint wit
 
 **Possible plant matches (guesses, not identifications):** *Plantago* (plantain) — 5 published; *Isatis tinctoria* (woad) — 2 published, 1 AI; *Leontopodium nivale* (edelweiss) — 2 published; *Dracunculus vulgaris* (dragon arum) — 1 published, 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with apparently no flowers. A small dragon-like creature seems to eat from the bottom leaf. Plantain and edelweiss suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f25v), René Zandbergen.
+- Plant with an animal near the lower corner; greenish paint hides detail. The dragon figure looks restored and may not match the original. Edelweiss-like plant suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006123/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006123/full/full/0/default.jpg)
 
 ### 26r
@@ -710,6 +920,11 @@ One tall plant with a pale, thick stem that splits into two branches near the to
 **Not sure about:** Some leaves overlap, so the leaf count may be off by two or three.
 
 **Possible plant matches (guesses, not identifications):** *Gnaphalium* (cudweed) — 1 published; *Prunella vulgaris* (self-heal) — 1 published; *Veronica austriaca* (speedwell) — 1 published; *Campanula rapunculus* (Rampion bellflower) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with plain roots and blue flowers on two stalks. The text was written around the top of the picture. Cudweed (Gnaphalium) suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f26r), René Zandbergen.
+- Full-page plant with two text blocks. A wormwood-like flower suggested; several glyphs look retouched. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006124/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006124/full/full/0/default.jpg)
 
@@ -727,6 +942,11 @@ One wide plant. A bundle of thick brown roots at the bottom, with several long c
 
 **Possible plant matches (guesses, not identifications):** *Cicer arietinum* (chickpea) — 1 published; *Lens culinaris* (Lentil) — 1 published; *Senecio vulgaris* (groundsel (German Kreuzwurz)) — 1 published; *Verbena officinalis* (vervain) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with many small symmetrical leaves and many small blue flowers. Vervain suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f26v), René Zandbergen.
+- Plant across the lower page with four short text blocks. Vervain suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006125/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006125/full/full/0/default.jpg)
 
 ### 27r
@@ -742,6 +962,11 @@ A tall thin plant with two parts. In the middle, a long straight stem carries th
 **Not sure about:** The small plant at the lower right may be a second plant or a branch of the first.
 
 **Possible plant matches (guesses, not identifications):** *Asarum europaeum* (asarabacca) — 1 published, 1 AI; *Gentiana lutea* (great yellow gentian) — 2 AI; *Veratrum album* (white hellebore) — 2 AI; *Colchicum autumnale* (autumn crocus) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Two plants: a larger with long leaves and two small flowers, and a much smaller one that is a root with three leaves, like asarum in other herbals. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f27r), René Zandbergen.
+- Two plants, one large and a small one at right, text above. The small one suggested as asarabacca. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006126/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg)
 
@@ -759,6 +984,11 @@ One plant with a pale stem that splits into three flowering branches and two lea
 
 **Possible plant matches (guesses, not identifications):** *Agrimonia* (agrimony) — 1 published; *Clematis vitalba* (Traveler's Joy) — 1 published; *Dianthus superbus* (pink) — 1 published; *Tagetes patula* (French marigold) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Root with nail- or tooth-like features, small oblong leaves and five white flowers with red centres. No identification offered. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f27v), René Zandbergen.
+- Plant with blue, red and brown details and one text block. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006127/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg)
 
 ### 28r
@@ -774,6 +1004,11 @@ A tall, straight stem, pale pink, runs from a red-brown root at the bottom to th
 **Not sure about:** The faint green shapes on the left are paint showing through from the other side. I did not count them.
 
 **Possible plant matches (guesses, not identifications):** *Arisaema triphyllum* (Jack-in-the-pulpit) — 1 published; *Arisarum vulgare* (friar's cowl (Arisarum)) — 1 published; *Aristolochia* (birthwort) — 1 published; *Arum* (arum) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Simple root with a crown of green leaves and a long stem with a structure on top. Three holes in the page, the biggest partly stitched. Sorrel and arum suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f28r), René Zandbergen.
+- Plant spanning the page with one text block. Arum suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006128/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006128/full/full/0/default.jpg)
 
@@ -791,6 +1026,11 @@ A plant on the right side with a thick green stem. At the bottom, a few pale yel
 
 **Possible plant matches (guesses, not identifications):** *Arnica montana* (arnica) — 1 published; *Dahlia imperialis* (tree dahlia) — 1 published; *Jasminum angustifolium* (Jasmine) — 1 published; *Rhododendron* (rhododendron) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- A large white flower in front of a similar green one. Three holes, the biggest partly stitched. Tiny symbols in the white flower are not Voynich script. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f28v), René Zandbergen.
+- Plant on the right with text blocks and a title above. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006129/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006129/full/full/0/default.jpg)
 
 ### 29r
@@ -807,6 +1047,11 @@ A plant with eight large, curved leaves that fan out in two rows, four on each s
 
 **Possible plant matches (guesses, not identifications):** *Arctium* (burdock) — 2 published; *Arctium lappa* (greater burdock) — 1 published; *Lactuca sativa* (lettuce) — 1 published; *Ptilostemon casabonae* (Fishbone thistle) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with alternating blue and green leaves. An r-like mark atop the roots looks like a colour note. Burdock and cleavers suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f29r), René Zandbergen.
+- Plant spanning the page with two text blocks. A contributor notes the page looks as if it was once soaked. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006130/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006130/full/full/0/default.jpg)
 
 ### 29v
@@ -820,6 +1065,11 @@ A plant on the right side of the page. At the bottom is a small brown, twisted r
 **Counts:** plants: 1 (high); big leaves: 2 (high); green buds: 6 (high); blue flowers: 1 (medium)
 
 **Possible plant matches (guesses, not identifications):** *Nigella sativa* (black cumin) — 3 published; *Campanula* (bellflower) — 2 AI; *Centaurea* (Knapweed / Cornflower) — 1 AI; *Cichorium intybus* (Chicory) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with six green bulbs and one blue flower, with needle-like features on the root. No identification offered. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f29v), René Zandbergen.
+- Full-page plant with three text blocks. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006131/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006131/full/full/0/default.jpg)
 
@@ -837,6 +1087,11 @@ One plant on the right side. A long, pale, curving stem rises from a few thin ro
 
 **Possible plant matches (guesses, not identifications):** *Polygonatum* (Solomon's seal) — 3 AI; *Menyanthes trifoliata* (bogbean) — 2 published; *Convallaria majalis* (lily of the valley) — 2 AI; *Lathraea squamaria* (toothwort (German Schuppenwurz)) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with long green leaves and small blue flowers, the green paint applied very sloppily. Resembles a fragment on f89r. Bogbean suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f30r), René Zandbergen.
+- Plant with two text blocks, text and figure heavily restored. Bogbean or toothwort suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006132/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006132/full/full/0/default.jpg)
 
 ### 30v
@@ -852,6 +1107,11 @@ One small plant on the right half of the page. A thin pale stem rises from a wav
 **Not sure about:** The bud count is a rough guess.
 
 **Possible plant matches (guesses, not identifications):** *Mercurialis perennis* (dog's mercury) — 2 published, 1 AI; *Cuscuta europaea* (dodder) — 2 published; *Circaea lutetiana* (enchanter's nightshade) — 1 published, 1 AI; *Actaea* (baneberry) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with a conspicuous root, brown leaves and tendrils; resembles a fragment on f101r. Gromwell and borage suggested. Source: [voynich.nu](https://www.voynich.nu/q04/index.html#f30v), René Zandbergen.
+- Plant with one text block at left. Borage suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006133/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006133/full/full/0/default.jpg)
 
@@ -893,6 +1153,11 @@ One plant with a pale central root bundle and long orange-brown roots. Two long 
 
 **Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 published, 3 AI; *Mandragora officinarum* (mandrake) — 2 published; *Silene vulgaris* (campion) — 1 published, 1 AI; *Hyoscyamus niger* (henbane) — 2 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with green flowers and faces drawn in its roots. Seven lines of text in one paragraph. Alchemical herbals have similar root heads. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f33r), René Zandbergen.
+- Root figure with several leaves and one text block. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006138/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006138/full/full/0/default.jpg)
 
 ### 33v
@@ -906,6 +1171,11 @@ A plant with two huge oval flower heads at the top, drawn tilted, each with a ye
 **Counts:** plants: 1 (high); big flower heads: 2 (high); small flower heads: 1 (medium); star leaves: 6 (high); round root knobs: 3 (high)
 
 **Possible plant matches (guesses, not identifications):** *Scabiosa* (scabious) — 3 published; *Knautia* (field scabious) — 1 published; *Psacalium peltigerum* — 1 published; *Tanacetum parthenium* (feverfew) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with two big flowers on top and a third drooping behind a leaf. Star-shaped leaves and roots like sea mines. Text wraps the drawing in two paragraphs. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f33v), René Zandbergen.
+- Three flowers on a plant spanning the page, text in two short paragraphs, outlines restored. Scabious suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006139/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006139/full/full/0/default.jpg)
 
@@ -923,6 +1193,11 @@ A tall plant with a central stem and many long orange-pink roots spread across t
 
 **Possible plant matches (guesses, not identifications):** *Scabiosa* (scabious) — 2 published, 1 AI; *Astrantia major* (great masterwort) — 2 published; *Centaurea* (knapweed) — 2 AI; *Cynara cardunculus* (cardoon) — 2 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with large roots, finger-tipped leaves and three flowers. A hole in the parchment is worked into the drawing; one scholar thinks it was deliberate. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f34r), René Zandbergen.
+- Large plant with a massive root bulb, many root branches, leaf bundles and three flowers with marble-filled corollas; heavily restored, a stain at top. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006140/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006140/full/full/0/default.jpg)
 
 ### 34v
@@ -938,6 +1213,11 @@ One plant. At the bottom, a pale orange-brown root spreads wide, with thick stra
 **Not sure about:** Round fruit count is rough.
 
 **Possible plant matches (guesses, not identifications):** *Lunaria annua* (honesty) — 2 published; *Quercus* (oak (acorns)) — 2 AI; *Arctium lappa* (burdock) — 1 published; *Eryngium* (eryngo) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant whose big roots look like two animals facing each other, with green and brown leaves and no painted flowers. The parchment hole is built into the drawing. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f34v), René Zandbergen.
+- Plant across the middle of the page with two short paragraphs. A hogweed-type (umbellifer) suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006141/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006141/full/full/0/default.jpg)
 
@@ -955,6 +1235,11 @@ One large bold plant on the right. A long pink-red stem rises from two flat, vei
 
 **Possible plant matches (guesses, not identifications):** *Asteraceae* (Radicchio) — 1 published; *Caryota urens* (Fishtail Palm) — 1 published; *Cichorium intybus* (chicory) — 1 published; *Leonurus* (motherwort) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with curled leaves, green inside and brown outside, and one blue-and-red bud. Text above and below. Tiltman thought it a composite. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f35r), René Zandbergen.
+- Plant with a tall root-like base and two paragraphs above and below. An orchid root suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006142/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006142/full/full/0/default.jpg)
 
 ### 35v
@@ -970,6 +1255,11 @@ A plant on the right of the page. At the bottom, a lumpy red-brown root with sev
 **Not sure about:** The cluster count is rough.
 
 **Possible plant matches (guesses, not identifications):** *Vitis vinifera* (grapevine) — 1 published, 3 AI; *Quercus* (oak ('uva quercina', grapes of oak)) — 3 published; *Hedera helix* (ivy) — 1 published, 2 AI; *Cuscuta* (dodder) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Tree-like plant with a straight trunk, oak-like leaves and branches of currant-like berries twining round it. Short text lines at left. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f35v), René Zandbergen.
+- Plant filling the page with one long paragraph. Oak, grape vine or a gall-bearing plant suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006143/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006143/full/full/0/default.jpg)
 
@@ -999,6 +1289,11 @@ A tall plant on the right. At the bottom a brown bulb with many thin brown roots
 
 **Possible plant matches (guesses, not identifications):** *Sambucus ebulus* (dwarf elder) — 1 published, 2 AI; *Eupatorium cannabinum* (hemp-agrimony) — 1 published, 1 AI; *Blitum capitatum* (Strawberry Blite) — 1 published; *Mentha longifolia* (mint) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with hanging oblong leaves and small berries in place of flowers. Text in three short paragraphs. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f37r), René Zandbergen.
+- Plant mostly on the right with three paragraphs; the page appears torn and stitched. Valerian suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006146/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006146/full/full/0/default.jpg)
 
 ### 37v
@@ -1012,6 +1307,11 @@ A tall plant on the right side. At the base is a thick brown root with six or so
 **Counts:** plants: 1 (high); leaves: 12 (medium); blue buds: 3 (high)
 
 **Possible plant matches (guesses, not identifications):** *Emilia fosbergii* (Tassel flower) — 1 published; *Kalanchoe fedtschenkoi* (kalanchoe) — 1 published; *Brassica oleracea* (Wild cabbage) — 1 AI; *Campanula medium* (Canterbury bells) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with symmetrical leaves alternating white and green and a large human-shaped root. The roots suggest mandrake but the leaves and flowers do not. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f37v), René Zandbergen.
+- Plant across the whole page with three paragraphs; a text correction noted. Similar to a plant on f102r. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006147/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006147/full/full/0/default.jpg)
 
@@ -1029,6 +1329,11 @@ One very large, tall, feather-shaped green leaf fills the upper left of the page
 
 **Possible plant matches (guesses, not identifications):** *Asarum europaeum* (asarabacca) — 1 published; *Aster* (aster) — 1 published; *Commiphora* (myrrh / balm) — 1 published; *Etlingera elatior* (Torch Ginger) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with tiny buds low down and one huge dark green leaf reaching the top, overlaid with big white comma-like marks. A tear near the centre. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f38r), René Zandbergen.
+- Plant spanning the page, mostly left, one paragraph below. The right parchment edge is slanted. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006148/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg)
 
 ### 38v
@@ -1044,6 +1349,11 @@ One tall plant on the right. At the bottom a wavy olive-brown root curls like a 
 **Not sure about:** The scale count is a very rough guess.
 
 **Possible plant matches (guesses, not identifications):** *Cichorium intybus* (chicory) — 1 published; *Cynara* (artichoke / cardoon) — 1 published; *Euphorbia myrsinites* (Myrtle Spurge or Donkey tail) — 1 published; *Lactuca* (lettuce) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Bush of stacked three-colour leaves with one blue flower near the top. One paragraph near the bottom, split by the stem. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f38v), René Zandbergen.
+- Plant mostly on the right with one paragraph at the bottom; left edge slanted. Chicory or lettuce suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006149/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006149/full/full/0/default.jpg)
 
@@ -1061,6 +1371,11 @@ A row of about ten separate green plants stand side by side along a flat, oval g
 
 **Possible plant matches (guesses, not identifications):** *Pulmonaria officinalis* (lungwort) — 3 AI; *Colchicum autumnale* (autumn crocus) — 1 published; *Crocus* (crocus) — 1 published; *Erythronium dens-canis* (Dogtooth violet) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Raised earth plateau with roots below and mostly leaves and some flowers above. Three paragraphs, the last ending with a centred line. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f39r), René Zandbergen.
+- Plant with a bulbous root, flat pancake-like tuber and one flower in the lower half, three paragraphs above. Crocus suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006150/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg)
 
 ### 39v
@@ -1074,6 +1389,11 @@ One plant. A thick bundle of orange-brown roots spreads down and outwards at the
 **Counts:** plants: 1 (high); big leaves: 10 (medium); flower bunches: 2 (high); small flowers: 18 (low)
 
 **Possible plant matches (guesses, not identifications):** *Cichorium intybus* (chicory) — 3 AI; *Primula* (primrose) — 1 published; *Anchusa* (alkanet) — 1 AI; *Anemone blanda* (Balkan anemone) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with a large root, unusual leaves and two composite flowers. A faint possible capital B on a lower-right leaf. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f39v), René Zandbergen.
+- Plant spanning the page with paragraphs split into two columns around it. A primrose-family plant suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006151/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006151/full/full/0/default.jpg)
 
@@ -1091,6 +1411,11 @@ One plant. At the top is a single round flower with about a dozen blue petals ed
 
 **Possible plant matches (guesses, not identifications):** *Erodium malacoides* (Stork’s bill) — 1 published; *Primula* (primrose) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI; *Cichorium intybus* (Chicory) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with one large tapered bud and one blue flower, the stem forming a loop. Two paragraphs just below the top of the page. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f40r), René Zandbergen.
+- Two-stemmed plant spanning the page with two paragraphs above. A primrose-family plant suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006152/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006152/full/full/0/default.jpg)
 
 ### 40v
@@ -1106,6 +1431,11 @@ Two plants. The right plant has a tall stem and a wide, round flower head at the
 **Not sure about:** The bulb count is approximate.
 
 **Possible plant matches (guesses, not identifications):** *Carduus* (thistle) — 1 published; *Celosia argentea* (cockscomb) — 1 published; *Crocus vernus* (crocus) — 1 published; *Epiphyllum oxypetalum* (queen of the night) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Two nearly identical plants, one with an enormous flower on the right. A gathering mark at lower right. Two long paragraphs. Source: [voynich.nu](https://www.voynich.nu/q05/index.html#f40v), René Zandbergen.
+- Plant mostly on the right with a smaller plant at lower left; quire mark lower right. Thistle or Jerusalem artichoke suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006153/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006153/full/full/0/default.jpg)
 
@@ -1123,6 +1453,11 @@ One tall plant with a straight pale stem. About fourteen fan-shaped leaves in pa
 
 **Possible plant matches (guesses, not identifications):** *Carduus* (thistle) — 2 published; *Anethum graveolens* (Dill) — 1 published; *Cnicus benedictus* (blessed thistle) — 1 published; *Ferula assa-foetida* (asafoetida) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with many lightly painted green leaves and a barely visible flower near the top. Several stains. A thistle is among the suggestions. Source: [voynich.nu](https://www.voynich.nu/q06/index.html#f41r), René Zandbergen.
+- Plant spanning the page with two paragraphs above and below. Outlines and text look redone with a different pen. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006154/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006154/full/full/0/default.jpg)
 
 ### 41v
@@ -1138,6 +1473,11 @@ One plant. At the bottom are two big, dark red-brown, bulb-like roots shaped lik
 **Not sure about:** The number of blue buds is a very rough guess.
 
 **Possible plant matches (guesses, not identifications):** *Daucus carota* (wild carrot) — 2 published, 3 AI; *Coriandrum sativum* (coriander) — 3 published; *Achillea millefolium* (yarrow) — 1 published; *Adiantum capillus-veneris* (maidenhair fern) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant with bright brown roots, frilly fingered leaves and seeds at the top. One word stands apart above the text. Carrot, fern and tansy suggested. Source: [voynich.nu](https://www.voynich.nu/q06/index.html#f41v), René Zandbergen.
+- Plant over most of the page with a title and one paragraph below; outlines appear redone. Fern, tansy or carrot suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006155/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006155/full/full/0/default.jpg)
 
@@ -1167,6 +1507,11 @@ A row of about nine plants growing from one long shared ground strip, drawn as a
 
 **Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 AI; *Antennaria dioica* (cat's-foot) — 1 published; *Bellis perennis* (daisy) — 1 published; *Cupressus* (cypress (or ebony)) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- A long row of plants with a dense mass of roots, small alternating white and green leaves and small flowers. Thin scratches among the roots. Source: [voynich.nu](https://www.voynich.nu/q06/index.html#f43r), René Zandbergen.
+- Plant filling the bottom half with three paragraphs above; the pen seems thinner. Everlasting suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006158/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006158/full/full/0/default.jpg)
 
 ### 43v
@@ -1182,6 +1527,11 @@ Two plants. The big one on the right has a mass of thin pale roots spreading out
 **Not sure about:** The coiled root looks like an animal, but I could only say it is a coiled root shape.
 
 **Possible plant matches (guesses, not identifications):** *Bistorta officinalis* (bistort) — 2 published, 1 AI; *Polygonum* (knotweed) — 2 published; *Bupleurum* (hare's-ear) — 1 published; *Dipsacus fullonum* (wild teasel) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Two different plants side by side: one single-stemmed with a snake-like root, one bushy-rooted with crescent leaves. The right one may be honesty (Lunaria). Source: [voynich.nu](https://www.voynich.nu/q06/index.html#f43v), René Zandbergen.
+- Two plants with three paragraphs above; the leaf is described as supple with an eye on the root. Knotweed or honesty suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006159/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006159/full/full/0/default.jpg)
 
@@ -1295,6 +1645,11 @@ One main plant at centre right, with a thick red-brown root drawn like a loop wi
 
 **Possible plant matches (guesses, not identifications):** *Anemone coronaria* (Poppy Anemone) — 1 published; *Aristolochia* (birthwort) — 1 published; *Centaurea* (Cornflower or Knapweed) — 1 AI; *Eryngium* (Sea holly or Eryngo) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Root forming a cross with rejoining branches; a small plant with leaves on one side and a big one with finger-tipped leaves and one flower. Birthwort suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f52r), René Zandbergen.
+- Plant with separate roots joined into a ring, possibly an onion-like bulb. Identification unreadable; parchment thicker. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006176/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006176/full/full/0/default.jpg)
 
 ### 52v
@@ -1310,6 +1665,11 @@ One tall plant on the right side. A pale green stem rises from a pale orange, tw
 **Not sure about:** I could not tell if the curled shapes are leaves or fruit. I only describe the shape.
 
 **Possible plant matches (guesses, not identifications):** *Acanthus mollis* (bear's breeches) — 1 published; *Heliotropium europaeum* (Turnsole) — 1 published; *Polypodiopsida* (fern) — 1 published; *Medicago polymorpha* (toothed bur clover) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Twisted root with a long green stem of curling leaves with nail-like marks; no flowers or fruit. Acanthus suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f52v), René Zandbergen.
+- Green and tan plant across the page with two paragraphs above. No identification. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006177/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006177/full/full/0/default.jpg)
 
@@ -1327,6 +1687,11 @@ A tall plant with a thin, branching stem and two kinds of parts. At the top, abo
 
 **Possible plant matches (guesses, not identifications):** *Inula helenium* (elecampane) — 2 published; *Achillea ptarmica* (yarrow) — 1 published; *Anchusa variegata* (bugloss) — 1 published; *Carlina* (carline thistle) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Giant plant with blocky roots and two-colour hairy leaves; many small whitish-red flowers around one very large one. Elecampane suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f53r), René Zandbergen.
+- Large flower and plant with a paragraph in the lower third. Elecampane suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006178/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg)
 
 ### 53v
@@ -1340,6 +1705,11 @@ A tall plant on the right half of the page. A thin pale stem rises from a short 
 **Counts:** plants: 1 (high); leaves: 8 (medium); flowers: 3 (high)
 
 **Possible plant matches (guesses, not identifications):** *Epilobium alpestre* (Willowherb) — 1 published; *Hieracium* (hawkweed) — 1 published; *Pilosella aurantiaca* (Hawkweed) — 1 published; *Aster* (Aster) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Tall narrow plant with thin crossing leaves and three red-and-blue flowers on top, on a flat-topped root. Hawkweed suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f53v), René Zandbergen.
+- Plant in the right half painted red, blue and green with a paragraph above. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006179/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006179/full/full/0/default.jpg)
 
@@ -1357,6 +1727,11 @@ A tall plant with a pale central stem that splits in two at the top. Each branch
 
 **Possible plant matches (guesses, not identifications):** *Carduus* (thistle) — 2 published; *Carthamus tinctorius* (safflower) — 1 published; *Cirsium oleraceum* (Cabbage thistle) — 1 published; *Eupatorium* (boneset) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Page-filling plant with feather-like roots, thin branches with small leaves and two scaly plumed buds. A thistle suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f54r), René Zandbergen.
+- Plant spanning the page with two paragraphs. Thistle or boneset leaves suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006180/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006180/full/full/0/default.jpg)
 
 ### 54v
@@ -1371,6 +1746,11 @@ A plant on the right. At the bottom, a chain of five dark red-brown lumps, like 
 
 **Possible plant matches (guesses, not identifications):** *Solanum dulcamara* (bittersweet) — 2 published; *Polygonatum* (Solomon's seal) — 2 AI; *Atriplex* (orache) — 1 published; *Dioscorea polystachya* (cinnamon vine) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with a few round bulbs as root, an upright stem with twelve thin leaves and a drooping stem with about twenty small dark blue buds. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f54v), René Zandbergen.
+- Plant mostly on the right with one paragraph above. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006181/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006181/full/full/0/default.jpg)
 
 ### 55r
@@ -1384,6 +1764,11 @@ One plant with three main stems that rise from a round, pale brown, bowl-like ro
 **Counts:** plants: 1 (high); main stems: 3 (high); leaves: 22 (low); red bulbs: 3 (high); flowers: 3 (high)
 
 **Possible plant matches (guesses, not identifications):** *Aquilegia atrata* (columbine) — 1 published; *Fumaria officinalis* (fumitory) — 1 published; *Centaurea scabiosa* (Greater Knapweed) — 1 AI; *Cynara cardunculus* (Cardoon or Artichoke) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Brown roots carry three green-leaved stems, each ending in an identical flower-like bud of small blue and white blooms. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f55r), René Zandbergen.
+- Plant at the top with two paragraphs beside it. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006182/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006182/full/full/0/default.jpg)
 
@@ -1401,6 +1786,11 @@ One plant. The root at the bottom is orange-brown and sprawls wide, with several
 
 **Possible plant matches (guesses, not identifications):** *Allium ursinum* (Wild Leek) — 1 published; *Brassica oleracea* (cauliflower or broccoli) — 1 published; *Colocasia esculenta* (elephant's ear) — 1 published; *Veltheimia bracteata* (forest lily) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Huge plant with a tree-like root and very large green leaves; one stem carries many small dots as flower. Elephant's ear suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f55v), René Zandbergen.
+- Full-page plant with two flanking paragraphs. Elephant's ear suggested. Leaf ghosts from f56r appear by the left edge. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006183/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006183/full/full/0/default.jpg)
 
 ### 56r
@@ -1416,6 +1806,11 @@ A plant with a long, straight, pale yellow stem. At the bottom the stem looks br
 **Not sure about:** The spiral shape is unusual and may not be a flower.
 
 **Possible plant matches (guesses, not identifications):** *Borago officinalis* (borage) — 3 published; *Drosera* (sundew) — 2 published; *Convolvulus* (bindweed) — 1 published; *Dianthus* (pink) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Plant rising from a palm-like base with two blue leaves, green needles, two blue flowers and a spiral tendril. Borage or relative suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f56r), René Zandbergen.
+- Plant from the top with paragraphs. Borage or a dianthus-like flower suggested. Leaf ghosts from f55v in the top margin. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006184/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg)
 
@@ -1433,6 +1828,11 @@ A plant at the right. At the bottom, a short, brown, curling root with several c
 
 **Possible plant matches (guesses, not identifications):** *Aristolochia* (birthwort) — 1 published; *Cycas revoluta* (Sago Palm) — 1 published; *Carduus nutans* (Musk Thistle) — 1 AI; *Centaurea scabiosa* (Greater Knapweed) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Large plant with small unusual roots, huge green leaves and an unhealthy-looking drooping bud. Gathering mark lower right. Birthwort suggested. Source: [voynich.nu](https://www.voynich.nu/q07/index.html#f56v), René Zandbergen.
+- Plant at top with a paragraph in the lower half and a quire mark in the south-east corner. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006185/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg)
 
 ### 57r
@@ -1446,6 +1846,11 @@ A plant whose stem branches into three levels. About twelve green leaves with de
 **Counts:** plants: 1 (high); leaves: 13 (medium); blue flowers: 5 (medium)
 
 **Possible plant matches (guesses, not identifications):** *Geranium* (cranesbill) — 1 published, 1 AI; *Geranium pratense* (meadow cranesbill) — 2 AI; *Sherardia arvensis* (Blue Field Madder) — 1 published; *Aconitum* (monkshood) — 1 AI
+
+**What others say (their claims, summarised in our words):**
+
+- Large plant with bulbous root and three stems, the middle one dominant, with frilly finger-like leaves and several blue blooms. Geranium tentatively suggested. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f57r), René Zandbergen.
+- Two flowers with leaves across the top, the leftmost apparently never painted. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006186/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006186/full/full/0/default.jpg)
 
@@ -1463,6 +1868,13 @@ A round diagram near the middle of the page, made of several circles drawn one i
 
 **Not sure about:** I could not tell how many text rings there are, as the faint circle lines are close together. The figures are small and light.
 
+**What others say (their claims, summarised in our words):**
+
+- Circular diagram with four rings of writing, a small flower in the centre and four small figures around it, one holding a ring or ball. An odd symbol at lower right. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f57v), René Zandbergen.
+- Circular cosmological diagram with concentric rings, a cartoon cloud, four naked figures and text rings. Restored in several rounds; hair is yellow; no plant. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Reports one researcher found darker ink written over fainter earlier writing on this page, suggesting later retouching. Source: [Wikipedia, Voynich manuscript](https://en.wikipedia.org/wiki/Voynich_manuscript), Wikipedia editors.
+- Concerns the ring of single characters; the author argues each set of 17 may have hidden an 18th mark, like a sundial scale, and says a barred mark was probably added by a later owner. Source: [Cipher Mysteries (blog post)](https://ciphermysteries.com/2017/08/31/voynich-f57v), Nick Pelling.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006187/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006187/full/full/0/default.jpg)
 
 ### 58r
@@ -1477,6 +1889,11 @@ A page of brown handwriting with only three tiny drawings. Each drawing is a sma
 
 **Not sure about:** The star point counts are approximate.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only page with three small star drawings in the margin, one beside each paragraph, with six, seven and eight points. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f58r), René Zandbergen.
+- Text-only page with three paragraphs and three star figures in the margin; indented first lines and a parchment crease. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006188/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006188/full/full/0/default.jpg)
 
 ### 58v
@@ -1490,6 +1907,11 @@ A page of brown handwriting with one small drawing: a seven-pointed star at the 
 **Counts:** stars: 1 (high); text blocks: 4 (high); lines of text: 33 (medium)
 
 **Not sure about:** The green painting at the right edge belongs to the neighbouring page.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only page with one six-pointed star near the top above the first paragraph. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f58v), René Zandbergen.
+- Text-only page with four paragraphs, a centred title and a six-pointed star at top left. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006189/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006189/full/full/0/default.jpg)
 
@@ -1507,6 +1929,11 @@ One large plant fills the page. At the bottom is a thick, round, red-brown root 
 
 **Possible plant matches (guesses, not identifications):** *Filipendula vulgaris* (dropwort) — 1 published, 2 AI; *Alchemilla vulgaris* (lady's mantle) — 1 published; *Astrantia* (masterwort) — 1 published; *Comarum palustre* (marsh cinquefoil) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant fills the page with bulbous roots and frilly leaves like f57r, with many small unpainted star-like flowers. Geranium, rue and dropwort suggested. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f65r), René Zandbergen.
+- Plant covering the whole page with a three-word label near the stem base. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006190/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006190/full/full/0/default.jpg)
 
 ### 65v
@@ -1523,6 +1950,11 @@ One tall plant with a green stem that splits into many thin branches. It has alm
 
 **Possible plant matches (guesses, not identifications):** *Matricaria chamomilla* (chamomile) — 2 published; *Scandix pecten-veneris* (Venus' comb) — 2 published; *Centaurea cyanus* (cornflower) — 1 published, 1 AI; *Anthemis* (chamomile) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Large plant with small flowers and one bigger trumpet-like bloom; two short centred paragraphs low on the page. Chamomile suggested. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f65v), René Zandbergen.
+- Dense plant with many roots, branches and flowers; two short paragraphs cut by the stem. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006191/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006191/full/full/0/default.jpg)
 
 ### 66r
@@ -1536,6 +1968,13 @@ Mostly a page of writing. A column of single words and single signs runs down th
 **Counts:** text blocks: 1 (high); lines of text: 28 (medium); small figures: 1 (high); small circles: 2 (high); small jars: 1 (medium)
 
 **Not sure about:** The faint blue wash in the middle is hard to read and may be bleed-through.
+
+**What others say (their claims, summarised in our words):**
+
+- Mostly text. A small drawing in the lower left shows a dying or very sick person beside unidentified objects. German-looking marginal writing, possibly overwritten. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f66r), René Zandbergen.
+- Three-column layout of word list, single characters and running text. Bottom left shows a reclining figure and a vessel. A large dent along the bottom edge. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Mentions a drawing of a nude man in the bottom left corner with a few words close by. Source: [Wikipedia, Voynich manuscript](https://en.wikipedia.org/wiki/Voynich_manuscript), Wikipedia editors.
+- Says the figure lies on its back clutching its stomach among small unclear objects and a cylinder-shaped container; links it to a patient and a remedy. Source: [Voynich Ninja forum, thread 1970](https://www.voynich.ninja/thread-1970.html), MarcoP (forum poster).
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006192/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg)
 
@@ -1553,6 +1992,11 @@ A small plant under a block of writing. A thick green stem rises from a red-brow
 
 **Possible plant matches (guesses, not identifications):** *Aristolochia* (birthwort) — 1 published; *Primula* (primrose) — 1 published; *Satureja montana* (Winter Savory) — 1 published; *Aconitum napellus* (Monkshood) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with unusual small roots, two flowers low down and stacked curling leaves alternating green and white. Scribbles lower left resemble another folio. Gathering mark lower right. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f66v), René Zandbergen.
+- Plant filling the lower two thirds with tuber roots, two flowers and a dark stem; three paragraphs above. A primula suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006193/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006193/full/full/0/default.jpg)
 
 ### 67r
@@ -1568,6 +2012,11 @@ A two-page spread of two round diagrams. The left page has a pale face inside a 
 **A cautious guess:** It may show a pair of calendar or sky wheels.
 
 **Not sure about:** The photograph shows a spread, not one page. The right page may be a different leaf from 67r. Counts are rough.
+
+**What others say (their claims, summarised in our words):**
+
+- Fold-out. One side: large circle with a moon face and twelve-pointed star. Other side: twelve segments around a cloudy central star. Red ink and ruling appear only here. Source: [voynich.nu](https://www.voynich.nu/q09/index.html#f67r), René Zandbergen.
+- Two panels: a central face inside rings of text with a twelve-point red star and star sectors; and seven concentric circles with moon sectors, an eight-ray central star and rosettes. Stain, wormhole, flaked red ink. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006194/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg)
 
@@ -1585,6 +2034,11 @@ A two-page spread. The right page has a round diagram. At the centre is a face w
 
 **Not sure about:** This is a spread. The left diagram is faint and partly hidden by the page edge.
 
+**What others say (their claims, summarised in our words):**
+
+- Fold-out. One panel: sun face with wavy rays in a circle of 17 star-filled segments, mostly yellow and three blue. Other: a diagram with a green square, radiating lines and face-bearing corner circles. Source: [voynich.nu](https://www.voynich.nu/q09/index.html#f67v), René Zandbergen.
+- Two panels: a sun-like face with eighteen wavy yellow rays, labelled ring and 39 stars (pen blot); and a diagram with four corner faces, a green pillow-shaped square with a seven-arm star and a spiral. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006195/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg)
 
 ### 68r
@@ -1601,6 +2055,11 @@ A fold-out of three panels. The left panel has about thirty gold stars with a wo
 
 **Not sure about:** All star counts are approximate.
 
+**What others say (their claims, summarised in our words):**
+
+- Wider three-part fold-out. A panel with sun at top and moon at bottom among 29 stars; one with a moon among stars; one with seven stars linked to a moon, perhaps the Pleiades or planets. Source: [voynich.nu](https://www.voynich.nu/q09/index.html#f68r), René Zandbergen.
+- Three panels: two faces (woman and man) at top and bottom in a ring of 29 labelled stars; a ring of unlabelled stars around about 25 labelled ones; and a moon face with eight sectors and a seven-star cluster. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006196/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006196/full/full/0/default.jpg)
 
 ### 68v
@@ -1616,6 +2075,11 @@ A fold-out of three panels. The left panel has a swirl. A wavy-edged ring dotted
 **A cautious guess:** It may show diagrams of the sky or a calendar.
 
 **Not sure about:** Counts are rough.
+
+**What others say (their claims, summarised in our words):**
+
+- Three-part fold-out. One panel is a T-O style world map in a wavy cloud boundary with yellow stars; another a blue flower-like star; a third a sun face in a large circle. Source: [voynich.nu](https://www.voynich.nu/q09/index.html#f68v), René Zandbergen.
+- Three panels: a circle with a T-shaped split medallion, pool-like outline and eight spiral arms with stars; an eight-petal dark blue flower around a small yellow star; a sixteen-bladed windmill-like shape with a face. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006197/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006197/full/full/0/default.jpg)
 
@@ -1645,6 +2109,11 @@ A round diagram made of rings, shown in the right-hand part of a wide fold-out. 
 
 **Not sure about:** Figure and star counts are rough. Some figures are upside down because they sit around the wheel.
 
+**What others say (their claims, summarised in our words):**
+
+- Zodiac fold-out parts: Pisces with two fish and linked stars plus two rings of 29 nymphs in tubs; and Aries (dark) as a green sheep or goat eating from a bush with 15 nymphs. March and April added later in a different hand. Source: [voynich.nu](https://www.voynich.nu/q10/index.html#f70v), René Zandbergen.
+- Pisces: two fish under a star with two bands of nymphs by barrels and stars, brown restorations. Aries (dark): horned animal eating a green bush with 15 nymphs in barrels, central word restored in brown. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006200/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006200/full/full/0/default.jpg)
 
 ### 70v (part)
@@ -1661,6 +2130,11 @@ A round diagram with a small circle in the middle. In it stands a four-legged an
 
 **Not sure about:** Counts of women and stars are rough.
 
+**What others say (their claims, summarised in our words):**
+
+- Zodiac fold-out parts: Pisces with two fish and linked stars plus two rings of 29 nymphs in tubs; and Aries (dark) as a green sheep or goat eating from a bush with 15 nymphs. March and April added later in a different hand. Source: [voynich.nu](https://www.voynich.nu/q10/index.html#f70v), René Zandbergen.
+- Pisces: two fish under a star with two bands of nymphs by barrels and stars, brown restorations. Aries (dark): horned animal eating a green bush with 15 nymphs in barrels, central word restored in brown. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006201/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006201/full/full/0/default.jpg)
 
 ### 71r
@@ -1676,6 +2150,11 @@ A round diagram with three bands. In the central circle stands a pale animal wit
 **A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
 
 **Not sure about:** Counts are rough.
+
+**What others say (their claims, summarised in our words):**
+
+- Aries (light): a thin, unpainted sheep or goat eating from a green bush, with 15 nymphs holding stars in tubs in two rings. April written in the centre in a different French-style hand. Source: [voynich.nu](https://www.voynich.nu/q11/index.html#f71r), René Zandbergen.
+- Aries (light): an unpainted goat-like animal on scraped green ground, three text rings and 15 mostly dressed nymphs with stars. The word below was restored in brown ink. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006202/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006202/full/full/0/default.jpg)
 
@@ -1711,6 +2190,11 @@ A round diagram drawn mostly in thin brown lines. At the centre is a small blue-
 
 **Not sure about:** The women overlap, so the total is a rough guess.
 
+**What others say (their claims, summarised in our words):**
+
+- Scorpius as a four-legged curly-tailed animal more like a lizard, a central star joined to its mouth, thirty small nymphs holding stars. November in a French-like later hand. Source: [voynich.nu](https://www.voynich.nu/q12/index.html#f73r), René Zandbergen.
+- Scorpio with a squat animal at the centre, three text rings and nymph bands; some labels and figure details restored in darker ink; parchment in fair condition. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006206/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006206/full/full/0/default.jpg)
 
 ### 73v
@@ -1727,6 +2211,11 @@ A round diagram drawn mostly in thin brown lines. At the centre is a small man i
 
 **Not sure about:** The figures overlap, so the total is a rough guess.
 
+**What others say (their claims, summarised in our words):**
+
+- Sagittarius as a man with a crossbow in a circle, thirty small nymphs with stars, two before a possible barrel or trunk. December in a French-like later hand. Source: [voynich.nu](https://www.voynich.nu/q12/index.html#f73v), René Zandbergen.
+- Sagittarius with a central archer holding a crossbow, nymph bands and text rings; ink blots hide some stars; faint drawings in the margin. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006207/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006207/full/full/0/default.jpg)
 
 ### 75r
@@ -1740,6 +2229,11 @@ A page packed with writing around a green drawing. At the top is a canopy-shaped
 **Counts:** pools: 2 (high); women total: 15 (low); women in tall strip: 5 (medium); women in lower pool: 6 (low); tubs: 1 (medium)
 
 **Not sure about:** The count of women in the tall strip is uncertain.
+
+**What others say (their claims, summarised in our words):**
+
+- Two pools of green water, each filled with small female figures standing in them. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f75r), René Zandbergen.
+- Water scene with two lakes, nymphs on a water slide and labels on a small island; some characters restored. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006208/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg)
 
@@ -1755,6 +2249,11 @@ A page with a large drawing across its middle. A long tube with a wavy pattern c
 
 **Not sure about:** The lower pool women overlap, so the count is rough.
 
+**What others say (their claims, summarised in our words):**
+
+- A tube ends at a blue canopy over a green pool of standing figures; a larger blue pool crowded with figures lies at the bottom. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f75v), René Zandbergen.
+- Two ponds fed by a stream, ten nymphs in an upper tub and nineteen in a lower pond. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006209/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg)
 
 ### 76r
@@ -1766,6 +2265,11 @@ A page filled entirely with brown handwriting. There is no picture at all. A loo
 **The writing:** One column of about 42 lines in three paragraphs: about 27 lines, then 5 lines, then 10 lines. About eight single signs in the left margin. No labels.
 
 **Counts:** text blocks: 3 (high); lines of text: 42 (medium); margin signs: 8 (low)
+
+**What others say (their claims, summarised in our words):**
+
+- Text only. A key-like sequence of characters runs down the left margin, and an ornate first character may mark the start of the section. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f76r), René Zandbergen.
+- Text-only page of paragraphs with a column of single-letter labels down the left margin. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006210/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg)
 
@@ -1781,6 +2285,11 @@ Writing fills most of the page. Five small drawings sit around it. At the top ri
 
 **Not sure about:** The lower left coiled shape is hard to read. It may contain a fifth or sixth small figure.
 
+**What others say (their claims, summarised in our words):**
+
+- Four female figures stand in the left margin among tube structures, some holding objects, another at upper right. Spraying liquid crosses the binding onto f83r. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f76v), René Zandbergen.
+- Text-only page with no figure described. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006211/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006211/full/full/0/default.jpg)
 
 ### 77r
@@ -1792,6 +2301,11 @@ A page of writing with several linked drawings of water. An olive-green pipe arc
 **The writing:** Three blocks of text: about 17 lines under the pipe, about 13 lines beside the middle drawing and about 12 lines beside the lower drawing. Short words are written next to the spouts and figures.
 
 **Counts:** women: 4 (high); spouts on top pipe: 6 (medium); text blocks: 3 (high); lines of text: 42 (medium)
+
+**What others say (their claims, summarised in our words):**
+
+- A tube with openings runs across the top, more tubes and figures at left. Four openings spray substances, which some read as air, water, fire and earth. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f77r), René Zandbergen.
+- Tube with five branches across the top and labels near nymphs in the corners; thinner parchment. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006212/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006212/full/full/0/default.jpg)
 
@@ -1807,6 +2321,11 @@ A page of writing with seven small women drawn in linked water scenes. Across th
 
 **Not sure about:** The faint figures at the left edge are from another leaf showing through or a neighbouring page.
 
+**What others say (their claims, summarised in our words):**
+
+- Nymphs across the top and side margins in shapes resembling human organs. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f77v), René Zandbergen.
+- Ladies in tubes with blue liquid at top; restoration suspected on nymph outlines and text. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006213/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006213/full/full/0/default.jpg)
 
 ### 78r
@@ -1820,6 +2339,11 @@ A page with water pipes and two green pools. At the top left and top right are t
 **Counts:** pools: 2 (high); women upper pool: 8 (medium); women lower pool: 8 (medium); pipe sections: 8 (medium); canopies: 2 (high)
 
 **Not sure about:** The women in the upper pool overlap, so the count is approximate.
+
+**What others say (their claims, summarised in our words):**
+
+- Two tube structures descend from the top into two green pools filled with small female figures. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f78r), René Zandbergen.
+- Two parasol-like shapes in the top corners, streams through pipes into a pool of seven nymphs and a second pool. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006214/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006214/full/full/0/default.jpg)
 
@@ -1835,6 +2359,11 @@ A page with writing above and below one wide drawing. In the middle is a long gr
 
 **Not sure about:** The number of blue arches is rough because the right ones are hidden in shadow.
 
+**What others say (their claims, summarised in our words):**
+
+- Blue water flows from a tube into a green bathtub-like pool with side openings; two tubes leave at the right edge and continue on f81r. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f78v), René Zandbergen.
+- Nine nymphs in an odd-shaped bathtub with a block of text. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006215/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006215/full/full/0/default.jpg)
 
 ### 79r
@@ -1849,6 +2378,11 @@ A page of writing with a chain of small drawings down the left margin. At the to
 
 **Not sure about:** Some small figures are hard to tell apart from the tubes.
 
+**What others say (their claims, summarised in our words):**
+
+- A vertical column of tubes with female figures runs down the left margin into a green pool; one figure holds a floating device. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f79r), René Zandbergen.
+- Seven nymphs in pipe systems and a green pool, a few labels. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006216/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006216/full/full/0/default.jpg)
 
 ### 79v
@@ -1862,6 +2396,11 @@ A page of writing with a long chain of water drawings down the left. At the top 
 **Counts:** women: 4 (medium); small animals: 5 (low); green pools: 1 (high); text blocks: 7 (medium); lines of text: 42 (medium)
 
 **Not sure about:** The animals are small and pale and hard to make out. Faint figures show through along the left edge.
+
+**What others say (their claims, summarised in our words):**
+
+- Tube column with figures leading to a green pool where a woman stands in a fish's mouth, with four animals nearby. Mermaid and Melusine comparisons proposed. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f79v), René Zandbergen.
+- A mermaid or nymph with a fish, a lady holding a parasol and a lady holding a ring. A salamander tail was repainted. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006217/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006217/full/full/0/default.jpg)
 
@@ -1887,6 +2426,11 @@ A page with two green pools joined by a long wavy blue pipe. At the top is a wid
 
 **Counts:** pools: 2 (high); women top pool: 7 (high); women bottom pool: 6 (high); lines of text: 33 (medium)
 
+**What others say (their claims, summarised in our words):**
+
+- Two green bathtub-like pools of figures linked by tubes in the left margin. The ragged right margin is unexplained. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f81r), René Zandbergen.
+- Two large tubs with nymphs linked by water channels along the west margin, a text block between; irregular edge with a dent. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006220/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006220/full/full/0/default.jpg)
 
 ### 81v
@@ -1898,6 +2442,11 @@ A page with writing above and one large pool below. The pool is a rounded rectan
 **The writing:** Two blocks of text above the pool: about 7 lines and about 15 lines. A two-word label sits to the left of the pool.
 
 **Counts:** pools: 1 (high); women: 16 (high); rows of women: 2 (high); text blocks: 2 (high); lines of text: 22 (medium)
+
+**What others say (their claims, summarised in our words):**
+
+- A very large green bathtub-like pool fills the bottom, with two rows of figures; green water enters upper left and leaves lower right. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f81v), René Zandbergen.
+- Wide tub holding sixteen nymphs; a stain near the right edge left residue and creases. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006221/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006221/full/full/0/default.jpg)
 
@@ -1913,6 +2462,11 @@ A page with writing in the middle and water drawings above and below. At the top
 
 **Not sure about:** Women in the bottom pool overlap, so the count is rough.
 
+**What others say (their claims, summarised in our words):**
+
+- Nymphs at the top margins joined by tubes, wavy green pool with figures at bottom. A bottom tear was stitched (thread removed) and a small hole sits in the right margin. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f82r), René Zandbergen.
+- Nymphs in a mud-bath-like scene with waterfalls, a cross-shaped tube and two text blocks; one nymph holds an odd object. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006222/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006222/full/full/0/default.jpg)
 
 ### 82v
@@ -1926,6 +2480,11 @@ A page of writing with small water scenes around it. At the top left a woman in 
 **Counts:** women: 8 (medium); basins or tubs: 6 (medium); green pools: 1 (high); arched pipes: 4 (low); lines of text: 34 (medium)
 
 **Not sure about:** Some details at the right edge are from the neighbouring page.
+
+**What others say (their claims, summarised in our words):**
+
+- Small nymph pools and tubes along the top and left, large green pool below with three nymphs and rainbow-shaped tubes. Stitched bottom tear and small hole at left. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f82v), René Zandbergen.
+- Rainbow-like arcs above and below nymphs in pools, labels in the margins; coloured red, blue, green and yellow. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006223/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006223/full/full/0/default.jpg)
 
@@ -1953,6 +2512,11 @@ A page with three pools of women, linked by a long wavy blue pipe on the left. A
 
 **Not sure about:** Women in the middle and bottom pools overlap, so those counts are rough.
 
+**What others say (their claims, summarised in our words):**
+
+- Green pool-roof across the top with nymphs mostly in pairs; a blue tube leads to a central pool and a red bucket sits by a crowded round pool at the bottom. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f84r), René Zandbergen.
+- Three ponds with nymphs under a scalloped roof and curtain, green over the water; the bottom pond unpainted. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006226/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006226/full/full/0/default.jpg)
 
 ### 84v
@@ -1967,6 +2531,11 @@ A page with a block of writing on the left and two round pools on the right, bot
 
 **Not sure about:** The women in both pools overlap and the blue wash hides some of them.
 
+**What others say (their claims, summarised in our words):**
+
+- Two blue-water pools on the right half joined by tubes and populated by female figures. Source: [voynich.nu](https://www.voynich.nu/q13/index.html#f84v), René Zandbergen.
+- Two blue pools with nymphs, plus text blocks and labels. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006227/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006227/full/full/0/default.jpg)
 
 ### 85r (part) (part of 85-86 foldout)
@@ -1978,6 +2547,11 @@ A page of brown handwriting and nothing else. There is no picture. The page numb
 **The writing:** One column of about 33 lines in eight short paragraphs. Each paragraph begins with a small curly mark. There are no labels or pictures.
 
 **Counts:** text blocks: 8 (medium); lines of text: 33 (medium)
+
+**What others say (their claims, summarised in our words):**
+
+- Left third of the outer sheet of the fold-out bifolio. One panel is text only (35 wavy lines, eight paragraphs). Another is a circle with a central sun, four corner plumes and four blue-clad seated figures, one with a flask. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f85r), René Zandbergen.
+- One panel is the back of a fold-out section, text only and messy. Another is a circle with a central sun, whirlpool-patterned disc, a text band and four human figures in sectors, with creases; one figure holds a dark lily-like flower. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006228/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006228/full/full/0/default.jpg)
 
@@ -1993,6 +2567,13 @@ A fold-out seen opened out, with three panels from left to right. The left panel
 
 **Not sure about:** The scale pattern in the middle panel is very dense, so no counts of rings were made.
 
+**What others say (their claims, summarised in our words):**
+
+- Page 85r: Left third of the outer sheet of the fold-out bifolio. One panel is text only (35 wavy lines, eight paragraphs). Another is a circle with a central sun, four corner plumes and four blue-clad seated figures, one with a flask. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f85r), René Zandbergen.
+- Page 85r: One panel is the back of a fold-out section, text only and messy. Another is a circle with a central sun, whirlpool-patterned disc, a text band and four human figures in sectors, with creases; one figure holds a dark lily-like flower. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Page 86v: Four panels: a cosmological page with corner sprouts, birds and an unfinished T-O map; a moon with a face in a ring of pods and bubbles with four heads; and two text-only panels of 39 and 45 lines. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f86v), René Zandbergen.
+- Page 86v: Panels: a circle in three sectors with four sprout-like corner structures, trees, birds, and a man and woman (one commenter suggests Adam and Eve); a moon with a shadowed crescent in rings with four female figures; and two text-only panels. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006229/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006229/full/full/0/default.jpg)
 
 ### 86v (part) (part of 85-86 foldout)
@@ -2007,6 +2588,11 @@ Two panels shown side by side. The left panel is a page of writing with the page
 
 **Not sure about:** The lower left shape is partly cut off, and the pencil lines are very faint.
 
+**What others say (their claims, summarised in our words):**
+
+- Four panels: a cosmological page with corner sprouts, birds and an unfinished T-O map; a moon with a face in a ring of pods and bubbles with four heads; and two text-only panels of 39 and 45 lines. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f86v), René Zandbergen.
+- Panels: a circle in three sectors with four sprout-like corner structures, trees, birds, and a man and woman (one commenter suggests Adam and Eve); a moon with a shadowed crescent in rings with four female figures; and two text-only panels. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006230/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006230/full/full/0/default.jpg)
 
 ### 85v and 86r (foldout)
@@ -2020,6 +2606,12 @@ A very large sheet opened out, with nine round or oval diagrams in a three-by-th
 **Counts:** diagrams: 9 (medium); rays top middle star: 16 (medium); rays bottom middle star: 8 (medium); bottles in centre diagram: 4 (low)
 
 **Not sure about:** The sheet is creased and the drawings are tiny and dense. The panel layout could not be counted exactly.
+
+**What others say (their claims, summarised in our words):**
+
+- Page 85v: Part of a double fold-out spanning f85v and f86r, opened from a horizontal crease, showing one large drawing across six panels. The crease was badly damaged and patched in the 2009 restoration. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f85v), René Zandbergen.
+- Page 85v: Large fold-out map of nine rosettes joined by roads, tubes, towers, fountains and windmills with scalloped hatching. Heavy restoration in several inks, worn paint and fold damage. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Page 86r: Part of the same double fold-out with f85v: one big drawing of nine circles in a 3x3 grid joined by paths and tubes, with castles. Many scholars see a map of some kind. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f86r), René Zandbergen.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006231/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg)
 
@@ -2037,6 +2629,11 @@ One plant runs up the right side of the page. At the bottom is a thick brown roo
 
 **Possible plant matches (guesses, not identifications):** *Satureja hortensis* (Summer savory) — 1 published; *Centaurea* (Knapweed or Cornflower) — 1 AI; *Cichorium intybus* (chicory) — 1 AI; *Mandragora officinarum* (Mandrake) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Herbal page with a plant on the right side: brown roots, two clusters of upright leaves and three flowers partly painted blue. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f87r), René Zandbergen.
+- Described as mostly blank apart from faint brown scribbles, parchment of normal thickness. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006232/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006232/full/full/0/default.jpg)
 
 ### 87v
@@ -2052,6 +2649,11 @@ Two plants share the page. The right plant has about five tall, feathery, toothe
 **Not sure about:** The red flowers are packed tightly, so the count is rough.
 
 **Possible plant matches (guesses, not identifications):** *Achillea millefolium* (yarrow (German Schafgarbe)) — 1 published, 3 AI; *Tanacetum vulgare* (tansy) — 1 published, 1 AI; *Bellis perennis* (daisy) — 2 AI; *Dianthus* (pink) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Two plants share the page: a smaller one at left with one white flower, a larger one at right with green leaves and two bud clusters partly painted red. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f87v), René Zandbergen.
+- Almost empty entry with no drawing described. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1043429/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1043429/full/full/0/default.jpg)
 
@@ -2069,6 +2671,11 @@ A page of separate small drawings of roots, leaves and leafy twigs, with three t
 
 **Not sure about:** The count of separate drawings is rough.
 
+**What others say (their claims, summarised in our words):**
+
+- Pharmaceutical page with three ornate containers and twelve small plant fragments in four rows. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f88r), René Zandbergen.
+- Three rows of labelled root and plant drawings with containers in the margin; thicker parchment. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1037112/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1037112/full/full/0/default.jpg)
 
 ### 88v and 89r
@@ -2084,6 +2691,13 @@ A fold-out with three panels from left to right. Each panel has a column of tall
 **A cautious guess:** It may show a page of parts of plants and their storage jars.
 
 **Not sure about:** Jar and drawing counts are rough, as the drawings overlap the text.
+
+**What others say (their claims, summarised in our words):**
+
+- Page 88v: Pharmaceutical page with three containers and ten small plant fragments in three rows; one fragment resembles a plant on f94v. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f88v), René Zandbergen.
+- Page 88v: Three rows of plants each with a container and labels, roots and dark leaves; thicker parchment. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Page 89r: Two pharmaceutical halves: one with ten small plant fragments (one maybe a thistle), a wider one with a vertical fold, a stitched tear and sixteen fragments. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f89r), René Zandbergen.
+- Page 89r: Panel 1: three rows of plants with containers; one root looks like a duck face; innermost fold-out panel. Panel 2: four rows with a long root down the margin; vertical crease and a sewn slit. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006233/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006233/full/full/0/default.jpg)
 
@@ -2101,6 +2715,11 @@ A page of separate small drawings of roots and leaves with three tall jars at th
 
 **Not sure about:** The photograph is cut off on the left. Drawings overlap the blue-green stains.
 
+**What others say (their claims, summarised in our words):**
+
+- Two halves: one with two containers and six small plant fragments, a wider one with a fold, a stitched tear, three containers and twelve fragments, some like plants elsewhere. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f89v), René Zandbergen.
+- Panel 2: three plant rows with containers and two text blocks; crease and stitched slit, show-through from f89r. Panel 1: two plant rows with two paragraphs between; a formerly stitched hole. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006234/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006234/full/full/0/default.jpg)
 
 ### 89v (part) and 90r
@@ -2114,6 +2733,13 @@ A fold-out with three panels, left to right. The left panel has two jars at the 
 **Counts:** panels: 3 (high); jars: 2 (medium); blue round fruits: 2 (high); green discs right plant: 38 (low); trumpet cups: 5 (medium); spiky leaves middle: 3 (high)
 
 **Not sure about:** The disc count is rough. The left panel may hold a third jar hidden behind the text.
+
+**What others say (their claims, summarised in our words):**
+
+- Page 89v: Two halves: one with two containers and six small plant fragments, a wider one with a fold, a stitched tear, three containers and twelve fragments, some like plants elsewhere. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f89v), René Zandbergen.
+- Page 89v: Panel 2: three plant rows with containers and two text blocks; crease and stitched slit, show-through from f89r. Panel 1: two plant rows with two paragraphs between; a formerly stitched hole. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Page 90r: Two big plants: one with roughly painted roots and two very large blue bulbs (poppy suggested), one with many small leaves and six flower bulbs on one stalk. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f90r), René Zandbergen.
+- Page 90r: Panel 1: a single large plant with one paragraph, in good condition. Panel 2: a tuber plant with nodular roots; outer edges look cut with scissors. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006235/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006235/full/full/0/default.jpg)
 
@@ -2131,6 +2757,11 @@ One tall plant fills the right two thirds of the page. It has a thick brown root
 
 **Possible plant matches (guesses, not identifications):** *Erigeron bonariensis* (fleabane) — 2 published; *Cephalaria uralensis* — 1 published; *Scabiosa arvensis* (scabious) — 1 published; *Scabiosa canescens* (scabious) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Two big plants: one with roughly painted roots and two very large blue bulbs (poppy suggested), one with many small leaves and six flower bulbs on one stalk. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f90r), René Zandbergen.
+- Panel 1: a single large plant with one paragraph, in good condition. Panel 2: a tuber plant with nodular roots; outer edges look cut with scissors. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006236/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006236/full/full/0/default.jpg)
 
 ### 90v (part)
@@ -2144,6 +2775,11 @@ A plant with three blue flowers at the top and a long, odd brown root at the bot
 **Counts:** plants: 1; flowers: 3 (high); leaves: 40 (low); text blocks: 2
 
 **Not sure about:** Leaf count is rough. A faint paint ghost from the other side shows on the left.
+
+**What others say (their claims, summarised in our words):**
+
+- Two big plants: one with claw-like roots, triangular leaves and blue cross-shaped flowers; one fairly realistic with brown roots, tiny leaves and three open flowers. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f90v), René Zandbergen.
+- Large plant pages: one nicknamed lion root with a gathering mark 15; the other suggested as a fern. Similar to plants on f100r. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006237/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006237/full/full/0/default.jpg)
 
@@ -2161,6 +2797,11 @@ A tall, upright plant on the right. A pale stem with fine red lines runs up the 
 
 **Possible plant matches (guesses, not identifications):** *Helianthus annuus* (sunflower) — 5 published, 1 AI; *Asteraceae* (gerbera-type daisy) — 1 published; *Celosia argentea* (cockscomb) — 1 published; *Cynara cardunculus* (artichoke / cardoon) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Single plant with simple red-tinted roots, upright stem and crescent leaves, plus a light brown pod with radiating dots. A scholar proposed sunflower, not generally accepted. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f93r), René Zandbergen.
+- Sunflower identified by a scholar (O'Neill). A stain looks like spilled pigment applied after the green leaves. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006238/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006238/full/full/0/default.jpg)
 
 ### 93v
@@ -2174,6 +2815,11 @@ A plant with a thin pale stem standing in the middle of a cup-shaped orange-brow
 **Counts:** plants: 1; leaf clusters: 6 (high); berry bunches: 3 (high); root shapes: 4 (high); text lines: 9 (medium)
 
 **Possible plant matches (guesses, not identifications):** *Lupinus* (lupine) — 2 published; *Bryonia dioica* (white bryony) — 1 published, 1 AI; *Aconitum* (monkshood) — 1 published; *Arum* (arum) — 1 published
+
+**What others say (their claims, summarised in our words):**
+
+- Large plant on the right with bulbous brown root, one upright stem and six big fingered leaves; no flowers but three clusters of red berries. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f93v), René Zandbergen.
+- Herbal page, no detailed description; an erasure near the first word. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006239/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg)
 
@@ -2191,6 +2837,11 @@ A plant with five leafy upright branches fanning out from a brown, knotted root.
 
 **Possible plant matches (guesses, not identifications):** *Botrychium lunaria* (moonwort) — 4 published, 1 AI; *Adiantum capillus-veneris* (maidenhair fern) — 2 AI; *Hedera helix* (ivy) — 1 published; *Lunaria annua* (honesty) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Plant with thorny brown roots and four stems of small two-tone leaves topped by six small dark blue buds with faded yellow. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f94r), René Zandbergen.
+- Title set right-justified against the plant. Moonwort suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006240/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006240/full/full/0/default.jpg)
 
 ### 94v and 95r
@@ -2205,6 +2856,13 @@ A wide photograph of the book opened out into three panels. Left: a tuft of long
 
 **Not sure about:** The panel edges are not exact page edges, so the page names are taken from the file name.
 
+**What others say (their claims, summarised in our words):**
+
+- Page 94v: Plant with brown tubers each with a small hole and many pointed green leaves; one stem ends in a green bulb and small blue-green flower. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f94v), René Zandbergen.
+- Page 94v: Herbal page, no detailed description or identification. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Page 95r: Two parts: brown roots with three stalks of alternately green or unpainted leaves ending in blue buds and tiny red-white flowers; and a green base with hanging brown roots and paired green leaves. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f95r), René Zandbergen.
+- Page 95r: Panel 1: innermost recto panel of a fold-out. Panel 2: broad tuber with a ring of about fifteen dark S-shaped roots and V-shaped leaves, nearly identical to f39r but less carefully drawn. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006241/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006241/full/full/0/default.jpg)
 
 ### 95v (part)
@@ -2218,6 +2876,11 @@ A plant with a thin branching stem. At the top are many round, empty, outline-on
 **Counts:** plants: 1; leaf groups: 12 (medium); round fruit: 60 (low); text lines: 6 (medium)
 
 **Not sure about:** The count of round shapes is a rough guess.
+
+**What others say (their claims, summarised in our words):**
+
+- Two parts: bulbous brown roots with long curving stalks of many blue flowers (wormwood tentatively); and branching roots with hairy-edged leaves and unpainted buds (baneberry tentatively). Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f95v), René Zandbergen.
+- Panel 2: baneberry suggested. Panel 1: wormwood suggested. Thinner parchment. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006242/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006242/full/full/0/default.jpg)
 
@@ -2235,6 +2898,11 @@ A bushy plant with a thick, wavy red-brown root along the bottom with about six 
 
 **Possible plant matches (guesses, not identifications):** *Fumaria officinalis* (fumitory) — 2 published; *Alcea rosea* (Hollyhock) — 1 published
 
+**What others say (their claims, summarised in our words):**
+
+- Two parts: bulbous brown roots with long curving stalks of many blue flowers (wormwood tentatively); and branching roots with hairy-edged leaves and unpainted buds (baneberry tentatively). Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f95v), René Zandbergen.
+- Panel 2: baneberry suggested. Panel 1: wormwood suggested. Thinner parchment. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006243/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006243/full/full/0/default.jpg)
 
 ### 96r
@@ -2251,6 +2919,11 @@ A plant with a tall central stem and eight green, many-armed leaf clusters, like
 
 **Possible plant matches (guesses, not identifications):** *Angelica archangelica* (Garden Angelica) — 1 published; *Dipsacus* (teasel) — 1 published; *Aconitum* (Monkshood) — 1 AI; *Cannabis sativa* (Hemp) — 1 AI
 
+**What others say (their claims, summarised in our words):**
+
+- Very large plant with light brown roots, one stem, eight big star-shaped leaves and a large roughly painted bulb on top. Teasel or marigold tentatively. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f96r), René Zandbergen.
+- Dark tuberous root plant with one upright stem, star-shaped leaves and a cashew-shaped flower head. Teasel or marigold suggested. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006244/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006244/full/full/0/default.jpg)
 
 ### 96v
@@ -2266,6 +2939,11 @@ A plant with three tall, thin green stems, the left and right ones curving over 
 **Not sure about:** Bunch and leaf counts are rough.
 
 **Possible plant matches (guesses, not identifications):** *Dioscorea communis* (black bryony) — 3 published, 2 AI; *Rumex acetosa* (common sorrel) — 3 AI; *Blitum bonus-henricus* (good King Henry) — 2 published; *Smilax aspera* (smilax) — 2 published
+
+**What others say (their claims, summarised in our words):**
+
+- Very tall plant with hairy light brown bulbous root, a stem splitting at the top, many triangular leaves and clusters of small currants. Goosefoot tentatively. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f96v), René Zandbergen.
+- Herbal page; smilax or goosefoot suggested; similar to a plant on f99r. Gathering mark 17. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006245/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006245/full/full/0/default.jpg)
 
@@ -2295,6 +2973,11 @@ Three rows of small separate drawings, each of one plant piece, with a red jar a
 
 **Not sure about:** Whether the two red jar stacks count as two or three jars.
 
+**What others say (their claims, summarised in our words):**
+
+- Two simple containers hold 16 pieces, mostly leaves attached to roots, in three rows. One fragment resembles a plant on f96v. Source: [voynich.nu](https://www.voynich.nu/q19/index.html#f100r), René Zandbergen.
+- Three plant rows with labels and text blocks plus a container; one arrow-leaved plant was compared to a pepper by another author. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006248/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006248/full/full/0/default.jpg)
 
 ### 100v and 101r
@@ -2311,6 +2994,13 @@ Three panels left to right. Left panel (100v): a red-and-blue jar at the top lef
 
 **Not sure about:** The drawing count is rough because the panels overlap.
 
+**What others say (their claims, summarised in our words):**
+
+- Page 100v: One simple container holds 13 pieces in three rows: leaves with roots and some flowers. Two fragments resemble plants on f13v and f90v. Source: [voynich.nu](https://www.voynich.nu/q19/index.html#f100v), René Zandbergen.
+- Page 100v: Herb rows with labels and a container under blue and red paint; one plant identified as moonwort by O'Neill. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+- Page 101r: Fold-out, once split into two panels, with about 29 leaf-and-root pieces and occasional flowers; one container among the plants and some containers unfinished. Source: [voynich.nu](https://www.voynich.nu/q19/index.html#f101r), René Zandbergen.
+- Page 101r: Panel 1: three rows of 29 unlabelled plants, containers, some blue plants. Panel 2: three rows, labels on top two, containers in left margin. Maidenhair fern suggested for one plant. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006249/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006249/full/full/0/default.jpg)
 
 ### 101v (part)
@@ -2324,6 +3014,11 @@ A column of banded jars runs down the left edge: three stacks, each made of two 
 **Counts:** jars: 3 (medium); rows: 3; drawings: 13 (medium); paragraphs: 1; text lines: 9 (medium)
 
 **Not sure about:** The face at the root is small; it may be a drawn face or a bump.
+
+**What others say (their claims, summarised in our words):**
+
+- Fold-out with about 28 leaf-and-root pieces in three rows, three unfinished containers. A damaged fold hides part of the lower area. Source: [voynich.nu](https://www.voynich.nu/q19/index.html#f101v), René Zandbergen.
+- Panel 1: three plant rows and three paragraphs with containers crammed into the left margin; fair copies of some drawings on f102r and f1v. Panel 2: peppers (Capsicum) suggested by O'Neill; fold damage interrupts lines. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006250/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006250/full/full/0/default.jpg)
 
@@ -2357,6 +3052,11 @@ A full page of writing with no drawing. Down the left margin is a column of smal
 
 **Not sure about:** Star count could be off by one or two near the stain.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 19 margin stars, some painted red, some with faded yellow centres, some unpainted; the last has a small tail. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f103r), René Zandbergen.
+- Text-only star page; a large brown stain over lines 1-9 hides or alters glyphs, a greenish stain on top edge. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006254/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg)
 
 ### 103v
@@ -2370,6 +3070,11 @@ A full page of writing with no drawing. In the left margin is a column of small 
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 45 (low)
 
 **Not sure about:** Stars on the right edge belong to the next page, not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 14 margin stars, red and faded-yellow centres alternating, none with tails. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f103v), René Zandbergen.
+- Text-only star page; brown and greenish stains bled through from f103r. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006255/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006255/full/full/0/default.jpg)
 
@@ -2385,6 +3090,11 @@ A page of writing with no drawing. A column of small eight-pointed stars runs do
 
 **Not sure about:** Star count could be off by one.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 13 tailed stars in the left margin, red or faded-yellow centres. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f104r), René Zandbergen.
+- Text-only star page with clumsy red-filled stars; stains bled through from f103. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006256/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006256/full/full/0/default.jpg)
 
 ### 104v
@@ -2398,6 +3108,11 @@ A page of writing with no drawing. Down the left margin are small eight-pointed 
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 45 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 13 tailed stars in the left margin, red and faded-yellow centres alternating. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f104v), René Zandbergen.
+- Text-only star page; a small brownish stain may be an attempt to erase a letter. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006257/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006257/full/full/0/default.jpg)
 
@@ -2425,6 +3140,11 @@ A page of writing with no drawing. A column of eight-pointed stars runs down the
 
 **Not sure about:** One small star near the third paragraph is tiny; counted.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 15 large tailed stars and one small star attached above the third. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f106r), René Zandbergen.
+- Text-only star page with a tiny baby star beside a normal one. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006260/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006260/full/full/0/default.jpg)
 
 ### 106v
@@ -2438,6 +3158,11 @@ A page of writing with no drawing. Eight-pointed stars sit in the left margin, a
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 44 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 14 margin stars, red and faded-yellow centres alternating. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f106v), René Zandbergen.
+- Text-only star page; the red splot on one star looks brushed on and overflows its outline. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006261/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006261/full/full/0/default.jpg)
 
@@ -2453,6 +3178,11 @@ A page of writing with no drawing. A column of eight-pointed stars runs down the
 
 **Not sure about:** A round spot on the right, in the middle, is a hole or mark, not a drawing.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 15 tailed stars. Three dots by the 11th star are of unclear origin. A small round hole near the right margin. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f107r), René Zandbergen.
+- Text-only star page; a round hole and crack near lines 32-33 with text running into the crack. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006262/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006262/full/full/0/default.jpg)
 
 ### 107v
@@ -2466,6 +3196,11 @@ A page of writing with no drawing. Small eight-pointed stars with curling tails 
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 50 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 15 stars, some with short or faint tails. Three short vertical lines by the first star; small round hole near the left margin. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f107v), René Zandbergen.
+- Text-only star page; a hole and crack near line 1 damaged glyphs; some glyphs near lines 43-45 look restored. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006263/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006263/full/full/0/default.jpg)
 
@@ -2481,6 +3216,11 @@ A page of writing with no drawing. A column of eight-pointed stars runs down the
 
 **Not sure about:** Count may be off by one.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 16 tailed stars, some painted red, some faded yellow, some left white. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f108r), René Zandbergen.
+- Text-only star page; star colours break the usual pattern, some unpainted; a light brown stain near one star. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006264/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006264/full/full/0/default.jpg)
 
 ### 108v
@@ -2494,6 +3234,11 @@ A page of writing with no drawing. Eight-pointed stars sit in the left margin, r
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 55 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 16 stars; the first nine alternate colours. Several later stars sit beside long paragraphs. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f108v), René Zandbergen.
+- Text-only star page with stars of varying sizes; some glyphs at line starts look restored. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006265/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006265/full/full/0/default.jpg)
 
@@ -2509,6 +3254,11 @@ A page of writing with no drawing. A column of stars runs down the left margin, 
 
 **Not sure about:** Count may be off by one; some paragraphs are very long.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 17 tailed stars. One paragraph fills over half the page, so stars do not line up with paragraphs. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f111r), René Zandbergen.
+- Text-only star page; three roundish brownish stains over lines 11-14; one star core may be painted over. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006266/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006266/full/full/0/default.jpg)
 
 ### 111v
@@ -2522,6 +3272,11 @@ A page of writing with no drawing. Eight-pointed stars run down the left margin,
 **Counts:** paragraphs: 15 (medium); margin stars: 15 (medium); text lines: 52 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 19 stars of varied tail lengths; the first paragraph fills nearly half the page. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f111v), René Zandbergen.
+- Text-only star page with many stars; a brownish triangular stain along the top edge; some rays retraced in dark ink. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006267/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006267/full/full/0/default.jpg)
 
@@ -2537,6 +3292,11 @@ A page of writing with no drawing. Eight-pointed stars run down the left margin,
 
 **Not sure about:** Count may be off by one.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 12 small-tailed stars. The upper right edge is concave, leaving an unwritten patch, apparently from poor parchment. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f112r), René Zandbergen.
+- Text-only page; the right side is blank with apparently erased text, writing near the right rail effaced, likely from bad parchment. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006268/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006268/full/full/0/default.jpg)
 
 ### 112v
@@ -2550,6 +3310,11 @@ A page of writing with no drawing. Eight-pointed stars are spread down the left 
 **Counts:** paragraphs: 9 (medium); margin stars: 9 (medium); text lines: 48 (low)
 
 **Not sure about:** Stars on the right edge and the writing at the right edge belong to the facing page.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 13 tailed stars. The left edge is concave and the opening paragraphs are indented to avoid it. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f112v), René Zandbergen.
+- Text-only star page; slanted, indented left rail avoids damaged parchment; some star outlines faded. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006269/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006269/full/full/0/default.jpg)
 
@@ -2565,6 +3330,11 @@ A page of writing with no drawing. A column of small eight-pointed stars runs do
 
 **Not sure about:** Count may be off by one.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 16 tailed stars; two tiny round holes in the left margin and an oval insect hole near the right edge. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f113r), René Zandbergen.
+- Text-only star page; stars near the binding are distorted by parchment curvature. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006270/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006270/full/full/0/default.jpg)
 
 ### 113v
@@ -2578,6 +3348,11 @@ A page of writing with no drawing. Eight-pointed stars sit down the left margin,
 **Counts:** paragraphs: 13 (medium); margin stars: 13 (medium); text lines: 46 (low)
 
 **Not sure about:** Stars and writing on the right edge belong to the facing page.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 15 tailed stars; two tiny round holes in the right margin and an oval insect hole near the left edge. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f113v), René Zandbergen.
+- Text-only star page; some stars show extra short strokes inside rays. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006271/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006271/full/full/0/default.jpg)
 
@@ -2605,6 +3380,11 @@ A page of writing with no drawing, written in the same style as the pages before
 
 **Not sure about:** Count may be off by one.
 
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 13 stars, all but the second tailed; many insect holes; the ink colour visibly changes after the fifth paragraph. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f115r), René Zandbergen.
+- Text-only star page; some stars retraced in dark ink, wormholes in the margin, a stain near the lower corner. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006274/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006274/full/full/0/default.jpg)
 
 ### 115v
@@ -2618,6 +3398,11 @@ A page of writing with no drawing. Eight-pointed stars run down the left margin,
 **Counts:** paragraphs: 11 (medium); margin stars: 11 (medium); text lines: 40 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**What others say (their claims, summarised in our words):**
+
+- Text-only recipe page with 13 tailed stars; odd-numbered ones red-centred, even ones unpainted; many insect holes. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f115v), René Zandbergen.
+- Text-only star page; yellow paint faded, a pasted parchment patch covers part of one star, wormholes damage glyphs near the right rail. Source: [Stolfi's page catalogue](https://ic.unicamp.br/~stolfi/voynich/work/Notes/073/desc25e1.txt), Jorge Stolfi, with credited contributors.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006275/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006275/full/full/0/default.jpg)
 
@@ -2658,6 +3443,10 @@ A wide photograph of the open back of the book. On the left is a blank, creased 
 **Counts:** pages shown: 2; pencil lines: 8 (low)
 
 **Not sure about:** I did not read the pencil note, as asked.
+
+**What others say (their claims, summarised in our words):**
+
+- Says paper pastedowns were once glued inside the covers and later removed; insect holes and discolouring show on the first and last folios. Source: [voynich.nu](https://voynich.nu/extra/sp_descr.html), René Zandbergen.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006278/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006278/full/full/0/default.jpg)
 
@@ -2711,6 +3500,10 @@ A tall, narrow photograph of the spine of the book, covered in pale, yellowish s
 
 **Not sure about:** The number of raised bands is a rough guess.
 
+**What others say (their claims, summarised in our words):**
+
+- Does not describe the spine as such; covers the sewing, saying the original binding probably had wooden boards under tanned leather and that the sewing mixes old stitching with later repairs. Source: [voynich.nu](https://voynich.nu/extra/sp_descr.html), René Zandbergen.
+
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/11868210/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/11868210/full/full/0/default.jpg)
 
 ### [Back cover]
@@ -2722,6 +3515,10 @@ The whole back cover of the book: a flat sheet of pale, yellow-tan skin, with a 
 **The writing:** Nothing is written on it.
 
 **Counts:** drawings: 0
+
+**What others say (their claims, summarised in our words):**
+
+- Says the current cover is blank parchment, goat skin, not original, probably replacing an earlier cover; no title, date or author marks. Source: [voynich.nu](https://voynich.nu/extra/sp_descr.html), René Zandbergen.
 
 [Open the picture (medium size)](https://collections.library.yale.edu/iiif/2/1006279/full/!900,900/0/default.jpg) · [Open the picture (full size)](https://collections.library.yale.edu/iiif/2/1006279/full/full/0/default.jpg)
 
