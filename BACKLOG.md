@@ -35,6 +35,12 @@ Last updated: 27 December 2026 (UTC), after the row-label test.
 
 | Status | Test | What is compared | From |
 |---|---|---|---|
+| backlog | The plants come twice | Does the second run of plant pages (folio 87 on) read differently from the first run, and is it closer to the recipe pages? | Story round: 7 of 12 models put a chapter break there. [FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md) |
+| backlog | Folio 66 recto as a hinge | Does the text before and after the page with the lying figure differ sharply? | Story round: 7 of 12 could not fit this page; outside sources disagree on it too |
+| backlog | Folios 58 recto and verso: sky text or list? | Line-by-line repetition on these pages against the starred pages at the back | Story round: split 6 to 4 |
+| backlog | Do the writing's changes fall at the pictures' turning points? | Folios 57 verso, 75 recto, 87 recto and 103 recto, against other places in the book | Story round: the four breaks most models chose |
+| backlog | Count the sky wheels against a fixed list of calendar numbers | Discs, wedges, rays and tick marks on folio 67 recto and the other open wheels, counted by two separate counters, against 7, 12, 19, 28, 29, 30 and 365 | A reader's question |
+| backlog | Does the bathing text follow the chain of vessels, and share words with the recipe text? | Paragraphs beside each stage of a chain; shared words between the two sections against other pairs of sections | A reader's question |
 | backlog | Bathing pages: people, pools or tubes against nearby text | The number counted in a picture against the amount of text beside it | Round 13 (eight models); never tried |
 | backlog | Zodiac rings: figures against ring text | The number of figures in a ring against the words in that ring. Labels against figures is already fixed by layout, one label each ([CYCLES.md](CYCLES.md)) | Round 13 (ten models) |
 | backlog | Plant pages: drawn parts against amount of text | Number of drawn parts (roots, leaves, flowers) against words on the page | Round 13 (four models) |

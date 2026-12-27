@@ -11,6 +11,10 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
+## Everything from the latest session, on one page
+
+[FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md): the tests run, the plain counts, two separate counts of the recipe-page pictures, the description of every page, thirteen models' stories of what the pictures show, and the leads that came out of it.
+
 ## See the pages yourself
 
 - **What is drawn on every page, in plain words, with a direct link to each picture:** [PAGES.md](PAGES.md). 161 photographs are described; the held-back pages have links only for now.

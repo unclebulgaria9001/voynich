@@ -1,0 +1,2630 @@
+{
+ "counter": "one",
+ "rules_version": 1,
+ "photographs": [
+  {
+   "file": "160_88r.jpg",
+   "panels": [
+    {
+     "side": "whole photograph (one page)",
+     "folio_guess": "88r",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall stacked jar: red bands with white squares, green waist, pale spreading foot",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "stacked jar: red spiral-banded top with finial, green waist, red and white base, pale foot",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "jar with green finial, stacked red bands, green stem, beige ribbed foot",
+       "confidence": "high"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left (above-left)",
+         "shape": "pale root bundle streaked brown, stems rising into faint green feathery leaves",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "root-only",
+         "colours": [
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above (word between drawings 1 and 2)",
+         "shape": "dark brown carrot-shaped forked root with bare forked stems",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-left",
+         "shape": "root with a tied band or collar, spreading rootlets, stems into faint green leaves",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "root-only",
+         "colours": [
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "brown spindle-shaped tuber with rootlets and two stems",
+         "confidence": "high"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left, on top of its crown, and right (three words)",
+         "shape": "pale loose tangle of roots with a long curved stem to one large green spear-shaped leaf",
+         "confidence": "medium",
+         "note": "the leaf at the far right looks joined by its stem; if not, it is a sixth drawing"
+        }
+       ],
+       "other_reasonable_count": 6
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 5,
+       "confidence": "low",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "root-only",
+         "colours": [
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "large tangle of long brown twisting roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green"
+         ],
+         "word_beside": "unsure",
+         "word_where": "below-left",
+         "shape": "small sprig of green oak-like lobed leaves",
+         "confidence": "low",
+         "note": "may be joined to a stem of drawing 1"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-left and above-right",
+         "shape": "dark brown root whose stem arches over to a hanging green spotted long pod with a ringed stalk-end at the bottom",
+         "confidence": "low",
+         "note": "root and pod judged joined by the arching stem; could be two drawings"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "below",
+         "shape": "flat-topped stump with brownish roots and two short stems, one curving into a green heart-shaped leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right (at tip of leafy branch)",
+         "shape": "big joined group: hand-like cluster of green leaves on a stem, a pale spotted cone, a dark brown root, and a long branch with paired green pointed leaves at right",
+         "confidence": "low"
+        }
+       ],
+       "other_reasonable_count": 7,
+       "note": "joins are hard to judge; counting every coloured part separately gives 7"
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 2,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "left (two words to its left; one may belong to jar 3)",
+         "shape": "pale stump with many fine hairs, three green pointed leaves, red-orange spreading roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right (above)",
+         "shape": "four round green spiky heads on stems, joined to a large pale root of wavy scalloped strands sweeping right and down beside the text",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 3
+      },
+      {
+       "index": 4,
+       "beside_jar": "none (bottom margin, below jar 3)",
+       "n_drawings": 1,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "long plant lying along the bottom edge: three long green blades at left, pale trumpet-shaped middle, red-streaked tapering tail at right",
+         "confidence": "medium"
+        }
+       ],
+       "note": "could be judged not a row at all, being alone in the margin"
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 6,
+       "beside_jar": 1,
+       "near_row": "under row 1",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 2,
+       "n_lines": 5,
+       "beside_jar": 2,
+       "near_row": "under row 2",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 3,
+       "n_lines": 6,
+       "beside_jar": 3,
+       "near_row": "under row 3; root of row 3 drawing 2 runs down its right side",
+       "separated_from_next": true,
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panels": [
+    {
+     "side": "left page of the photograph",
+     "folio_guess": "88v",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall jar: beige lid with green finial, red bands, beige ribbed foot",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "stacked jar: beige and red bands with finial, beige ribbed foot",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall jar: red body, beige bands, green ring, green spiky foot",
+       "confidence": "high",
+       "note": "a word is written just below its foot, not on it"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "low",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "pale brown root with two stems, one ending in a green double-lobed leaf clump",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "brown root curving left, stem up to a feathery green leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left, and two words below its star leaf",
+         "shape": "pinkish bulb with a brush-like bristle tuft, small green eight-point star leaf on a stem, red root looping round in a ring",
+         "confidence": "low",
+         "note": "star judged joined to the bristle tuft by a stem"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-left",
+         "shape": "long orange-red snaking root lying flat, rising at right into stems ending in a green many-pointed star leaf",
+         "confidence": "low",
+         "note": "its left end touches the end of drawing 3's looping root"
+        }
+       ],
+       "other_reasonable_count": "5 (star separate) or 3 (drawings 3 and 4 joined)"
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 3,
+       "confidence": "low",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "pale stump with a puffy cloud-like crown and long spreading roots; a stem arches to a green irregular hand-shaped leaf",
+         "confidence": "low",
+         "note": "green leaf judged joined"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left and right",
+         "shape": "red bulb with a brush-like bristle tuft and a green many-pointed star on top, pale red strands hanging below",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-right",
+         "shape": "pale bulb mass with small circular loops and long roots trailing right; big green tapered leaf on the left, smaller green pointed leaf on a stem at right",
+         "confidence": "low",
+         "note": "big left leaf judged joined at its top"
+        }
+       ],
+       "other_reasonable_count": 5
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 3,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right-above (another word under jar 3 at left may also belong)",
+         "shape": "pale pear-shaped bulb with a dark green oval leaf on each side and a long ribbon root curving down",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right-above",
+         "shape": "chain of pinkish bead-like swellings (beaded root) with two stems and clusters of green finger-like leaves",
+         "confidence": "high"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right-above",
+         "shape": "stump with stems and long spreading streaky roots; tall narrow green leaf rising at upper right",
+         "confidence": "low",
+         "note": "the tall green leaf may be separate (then 4 drawings)"
+        }
+       ],
+       "other_reasonable_count": 4
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 5,
+       "beside_jar": 1,
+       "near_row": "under row 1",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 2,
+       "n_lines": 6,
+       "beside_jar": 2,
+       "near_row": "under row 2",
+       "separated_from_next": true,
+       "confidence": "medium",
+       "note": "separated from block 3 only by a small gap, no drawing"
+      },
+      {
+       "index": 3,
+       "n_lines": 6,
+       "beside_jar": 3,
+       "near_row": "above row 3",
+       "separated_from_next": true,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "side": "middle page of the photograph",
+     "folio_guess": "89r (first part)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "jar with red and beige stripes, beige cup and ribbed foot",
+       "confidence": "high",
+       "note": "a word beside it on the right, not on it"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "red egg-shaped body on beige stand with ribbed foot",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall stacked jar: finial, red-spotted oval body in a green frame, green bands, beige neck, red-filled cup and beige base",
+       "confidence": "medium",
+       "note": "could be counted as two jars (oval top, cup bottom); a word beside its lower part"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left and right",
+         "shape": "big orange carrot root bending in an S, stems up to a green hand-shaped leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "central stem with a fan of green blade-like leaves, small forked pale root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "hairy bristly root crown with orange forked roots, stems up to a round green toothed leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "long olive-brown root lying flat like a snake with a head-like end; thin stem rising to a green pinnate leaf at top right",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 3,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left and right",
+         "shape": "pale striped round bulb with stems, a green leaf patch on top, a long flat base trailing right",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "root-only",
+         "colours": [
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "pale fan of roots with short bare stems",
+         "confidence": "medium",
+         "note": "may touch the tail of drawing 1"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "long looped ribbon-like ochre root with a knob at right, roots running down the right margin, a long stem up to a green feathery leaf at the top right edge",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 2
+      },
+      {
+       "index": 3,
+       "beside_jar": "3 (lower part)",
+       "n_drawings": 3,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right (below its leaf)",
+         "shape": "pale root streaked orange-brown, tall stem with a green deeply toothed leaf to the right",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "root-only",
+         "colours": [
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "unsure",
+         "word_where": "left (word between drawings 1 and 2)",
+         "shape": "bundle of long orange root strands forming a bulb, with five small faces drawn between the strands",
+         "confidence": "high"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "below its paddle leaf, and another word at right",
+         "shape": "cluster of round green berries with small spiky leaves and a green paddle-shaped leaf, joined to a large pale branching root",
+         "confidence": "low",
+         "note": "paddle leaf may be separate (then 4)"
+        }
+       ],
+       "other_reasonable_count": 4
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 6,
+       "beside_jar": "1 (lower part)",
+       "near_row": "under row 1",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 2,
+       "n_lines": 4,
+       "beside_jar": 2,
+       "near_row": "under row 2",
+       "separated_from_next": true,
+       "confidence": "high",
+       "note": "gap before block 3, no drawing"
+      },
+      {
+       "index": 3,
+       "n_lines": 5,
+       "beside_jar": 3,
+       "near_row": "above row 3",
+       "separated_from_next": true,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "side": "right panel of the photograph (fold-out)",
+     "folio_guess": "89r (second part, fold-out)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "jar with green knob lid, green fan pattern, red and green stripes, green stem and foot",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "jar with green cap, red and beige vertical stripes, green stand with a hole",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall stacked jar: finial, two round parts with red dots and bands, green rings, green clawed foot",
+       "confidence": "medium",
+       "note": "could be counted as two jars"
+      },
+      {
+       "position": 4,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "egg-shaped jar with green and red vertical stripes, finial, beige round foot",
+       "confidence": "high",
+       "note": "two words beside it on the right, not on it"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "red",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left and right",
+         "shape": "brown forked root with stems to green oak-like lobed leaves at upper left",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "fringed crown with orange rootlets, a stem up to two round toothed green leaves",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "large pale round bulb with long tails, stems rising into a big green cloud of foliage",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "claw-like brown root at the end of a long thick root that runs right and down the right margin; branching stem with two green bell-shaped leaves with curled tips",
+         "confidence": "medium",
+         "note": "the long root may reach row 3 drawing 7"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 2,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above (a short two-word line above it; also a word near jar 2)",
+         "shape": "dark green flame-shaped leaf mass on a stem, hairy brown root joining a long net of crossing pale roots to the right",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "two paired green lobed leaves on a stem joined to a fuzzy grey-blue root with long fine trailing strands",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 3
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 7,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "pale root with two crossed legs (twisted), fan of green curved leaves on top",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left-above",
+         "shape": "orange-red L-shaped bent root, stem with curved green leaves",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "pale bulb with fine roots, stem curving to one green blob leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "below",
+         "shape": "small round green spiky star or burr leaf",
+         "confidence": "low",
+         "note": "may be joined to drawing 5 by a curling stem"
+        },
+        {
+         "index": 5,
+         "kind": "root-only",
+         "colours": [
+          "red",
+          "uncoloured"
+         ],
+         "word_beside": "unsure",
+         "word_where": "right (word between drawings 5 and 6)",
+         "shape": "orange spider-like root with curling stems",
+         "confidence": "medium"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left (and a word to its right)",
+         "shape": "pale slug-shaped root with a stem bending to a green toothed oblong leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 7,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "left",
+         "shape": "green fuzzy round head on a branching pale stem leading to a dark red bulb with long orange strands, like a squid",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 6
+      },
+      {
+       "index": 4,
+       "beside_jar": 4,
+       "n_drawings": 3,
+       "confidence": "low",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "left (two stacked words; could belong to jar 4)",
+         "shape": "green round leaf split into two halves sitting on a fat orange curved root bent like a pipe with a cut end",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "below and right",
+         "shape": "green toothed oblong leaf whose long stem runs right to a small brown root with faint green leaves; faint uncoloured roots below",
+         "confidence": "low",
+         "note": "leaf and small root may be separate drawings"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "below-left (and a word further left)",
+         "shape": "large green round burr leaf on a stem joined to a big pale root with many long strands",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 4
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 3,
+       "beside_jar": 1,
+       "near_row": "under row 1",
+       "separated_from_next": true,
+       "confidence": "medium",
+       "note": "a short two-word line below it sits right above row 2 drawing 1; counted as a label, otherwise 4 lines"
+      },
+      {
+       "index": 2,
+       "n_lines": 4,
+       "beside_jar": "2 (lower part)",
+       "near_row": "under row 2",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 3,
+       "n_lines": 7,
+       "beside_jar": 3,
+       "near_row": "under row 3 drawings 1 to 6",
+       "separated_from_next": true,
+       "confidence": "medium",
+       "note": "separated from block 4 by a vertical gap"
+      },
+      {
+       "index": 4,
+       "n_lines": 6,
+       "beside_jar": "none",
+       "near_row": "under row 3 drawing 7, beside its strands",
+       "separated_from_next": true,
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "162_89v_part.jpg",
+   "panels": [
+    {
+     "side": "whole visible page (one wide panel with a fold crease down the middle; a thin strip of another page at far left not counted)",
+     "folio_guess": "89v (part)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "green domed lid with finial, blue band, beige band, green spreading foot with claws",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall stacked jar: spire finial, beige and blue bands, round blue lower body, blue stem, flat dish foot",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "round blue body with beige top and finial, green ring, pale outlined neck or base with zigzag edge fading out",
+       "confidence": "medium",
+       "note": "a word beside it on the right; its pale lower part may be a separate faint drawing"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "low",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "left-below and below",
+         "shape": "grey-green shell-shaped leaf with stems, orange-ochre tendril roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "unsure",
+         "word_where": "below-right (word near the fold)",
+         "shape": "pale stems rising into a faint green wash of leaves, ochre streaks at the base",
+         "confidence": "low"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "below",
+         "shape": "small two-headed red-brown root with stems into a green leaf wash",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "below",
+         "shape": "pale fine root fan with stems into a green leaf wash",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left-below",
+         "shape": "ochre bulb with green oak-like frilly leaves on both sides, long tendrils ending in a second root cluster lower down beside the text",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": "4 to 6",
+       "note": "the green washes overlap, so the split between drawings 2, 3 and 4 is a judgement"
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 3,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "left and below",
+         "shape": "green pear-shaped leaf with a curled tail on a stem, orange-red ribbon root looped like a pretzel",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "root-only",
+         "colours": [
+          "red",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "wide flat mat of pale orange roots, a long pale stem rising right and ending in a pointed bud",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "below-left",
+         "shape": "red animal-shaped bulb with tendril roots, two green frilly round leaf masses on curved stems, two straight stems",
+         "confidence": "medium",
+         "note": "left leaf mass judged joined; else 4"
+        }
+       ],
+       "other_reasonable_count": 4
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 5,
+       "confidence": "low",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "blue"
+         ],
+         "word_beside": "yes",
+         "word_where": "below",
+         "shape": "faint spiky round head and a forked pale twig over a faint large pale root outline",
+         "confidence": "low",
+         "note": "head and twig may be two drawings"
+        },
+        {
+         "index": 2,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "below-left",
+         "shape": "large green leaf with finger-like rounded edges",
+         "confidence": "low",
+         "note": "may be joined to drawing 3"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "unsure",
+         "word_where": "right (faint word)",
+         "shape": "red root under a burst of pale stems, one stem to a green round frilly leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "left and right (faint)",
+         "shape": "three small round green leaves on curved stems over a pale root",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "ochre two-lobed root mass with long tendrils and stems; two green hand-shaped leaves on stems at right; faint leaf tuft at left",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": "4 to 7"
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 4,
+       "beside_jar": "1 (lower part)",
+       "near_row": "between row 1 and row 2, across both halves",
+       "separated_from_next": true,
+       "confidence": "medium",
+       "note": "could be two side-by-side blocks split near the fold"
+      },
+      {
+       "index": 2,
+       "n_lines": 8,
+       "beside_jar": "2 and 3",
+       "near_row": "left column under row 2 drawing 1",
+       "separated_from_next": true,
+       "confidence": "high",
+       "note": "clear vertical gap from blocks 3 and 4"
+      },
+      {
+       "index": 3,
+       "n_lines": 4,
+       "beside_jar": "none",
+       "near_row": "right column under row 2 drawings 2 and 3",
+       "separated_from_next": true,
+       "confidence": "low",
+       "note": "only a slightly bigger line gap before block 4; could be one 8-line block with it"
+      },
+      {
+       "index": 4,
+       "n_lines": 4,
+       "beside_jar": "none",
+       "near_row": "right column, above row 3",
+       "separated_from_next": true,
+       "confidence": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "163_89v_part_and_90r.jpg",
+   "panels": [
+    {
+     "side": "left page of the photograph only (the other two pages are not recipe pages and were not described)",
+     "folio_guess": "89v (another part)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "beige ribbed domed lid with small knob, green body with white band, green foot",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall stacked jar: beige finial, green top, blue band, beige neck with green ring, blue cylinder with green spiky foot",
+       "confidence": "medium",
+       "note": "could be counted as two; a word written below its foot, not on it"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 3,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "left-above and right",
+         "shape": "ochre carrot-like root with tendrils, a stem branch to a green oak-like leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "red",
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "red-brown streaked root with wide pale spreading roots, stems up to a large wavy green leaf at the top",
+         "confidence": "medium",
+         "note": "big leaf judged joined"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "blocky brown fist-like root with rootlets, stems to two green claw-shaped leaf clusters",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 4
+      },
+      {
+       "index": 2,
+       "beside_jar": "2 (lower part)",
+       "n_drawings": 3,
+       "confidence": "high",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right (also a word under jar 2 to the left)",
+         "shape": "pale uncoloured root with two green oval toothed leaves on stems",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "ochre twisted body-like root with bent arms, a stem to a green feathery leaf",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "brown",
+          "green"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "ochre root with many long parallel tendrils, stems curving to two round green bristly leaves",
+         "confidence": "medium"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 8,
+       "beside_jar": "1 (lower) and 2 (top)",
+       "near_row": "under row 1",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 2,
+       "n_lines": 9,
+       "beside_jar": 2,
+       "near_row": "above row 2",
+       "separated_from_next": true,
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "176_100r.jpg",
+   "panels": [
+    {
+     "side": "whole photograph (one page; edge of facing page at left not counted)",
+     "folio_guess": "100r",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "red cylinder with beige top and one thin band",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "red cylinder in two sections with beige lid and bands",
+       "confidence": "high"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "high",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "lobed paw-like green leaves on a stem with brown roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "brown stem coiled in a spiral with arrow-head green leaves pointing outward, root at bottom",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above (word inside a drawn box or patch)",
+         "shape": "tall stem with pairs of long toothed green leaves, small root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "small vine-like lobed green leaf on a pale root",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above (two words)",
+         "shape": "upright stem with three green club-shaped leaves tipped with blue, brown root",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": "none (below jar 1)",
+       "n_drawings": 6,
+       "confidence": "high",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "three toothed green leaves with dots on a short stem, brown root tip",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "below-right",
+         "shape": "arched pale stem with a comb of small green leaves along it, pale root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "single green toothed oval leaf on a short orange-brown root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "dark green flame or hand-shaped leaf with a dark brown curved root",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "small plant with curled leaves and several orange roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "unsure",
+         "word_where": "above-left (may belong to row 1 drawing 5)",
+         "shape": "two large drooping green leaves forming a tent, pale roots",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 2,
+       "n_drawings": 5,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "a few narrow wavy green leaves on a stem, pale bulb root",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above and left-below",
+         "shape": "dense dark green broccoli-like head on a stem with a long pale root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "single large green oval leaf whose long stem arches over and down to a small forked root",
+         "confidence": "medium",
+         "note": "leaf and forked root judged joined; else 6"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "rounded cabbage-like clump of green leaves on two stems, small root",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red",
+          "brown"
+         ],
+         "word_beside": "unsure",
+         "word_where": "above-left (a raised word)",
+         "shape": "large nettle-like toothed green leaves with red-brown spreading roots",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": 6
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 4,
+       "beside_jar": "between jar 1 and jar 2",
+       "near_row": "under row 2",
+       "separated_from_next": true,
+       "confidence": "high"
+      },
+      {
+       "index": 2,
+       "n_lines": 6,
+       "beside_jar": 2,
+       "near_row": "under row 3",
+       "separated_from_next": false,
+       "confidence": "high",
+       "note": "nothing below it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "177_100v_and_101r.jpg",
+   "panels": [
+    {
+     "side": "left page of the photograph",
+     "folio_guess": "100v",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "beige top, blue band, red band, white lower body with a small ring or handle",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "object",
+       "description": "pale horn-shaped holder with a strap, with a white beaded piece, below jar 1; a plant stands in a cup on it",
+       "confidence": "low",
+       "note": "may be part of row 1 drawing 1 rather than a jar"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "other",
+         "colours": [
+          "green",
+          "uncoloured",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "right-below",
+         "shape": "toothed oval green leaves on branching stems, set in a small cup that sits on the pale horn-shaped holder",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "pale olive crescent leaves in pairs on a stem, small flower on top, red-orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "dense cluster of round dark green leaves, spiky ochre root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "tall stem arching over to the right with narrow green leaves hanging along the arch, small root",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right-below",
+         "shape": "pale green rounded cauliflower-like heads stacked on a long thin stem with a zigzag lower part, small root",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": "none (below jar 1)",
+       "n_drawings": 4,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "two olive curled leaf clumps on a stem, long pale root with dark tip",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "bushy plant of many narrow leaves on branching stems, pale roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "bushy plant of notched leaves on many stems, orange carrot root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "broad dark green broccoli-like mass on a stem, root",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": "none",
+       "n_drawings": 4,
+       "confidence": "high",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "big wavy-edged green leaf with two blue lobed side leaves, red root",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "fan of many green leaves in two shades, orange roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right",
+         "shape": "pinnate sprig of narrow leaves on a single stem, pale root tuft",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right (two words)",
+         "shape": "dense feathery cypress-like spray on one stem, pale claw-shaped horizontal root",
+         "confidence": "medium"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 9,
+       "beside_jar": "none",
+       "near_row": "under row 3",
+       "separated_from_next": false,
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "side": "right part of the photograph (fold-out, treated as one panel; writing runs across the fold)",
+     "folio_guess": "101r (fold-out)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "outlined uncoloured cylinder with dark blue-black top band (top left)",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "tall cylinder with blue top and bottom bands and white middle (left, beside text block 1); row 2 drawing 1 ends at its top",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "short pale uncoloured cylinder with a patterned band, standing inside the bottom row of plants",
+       "confidence": "medium",
+       "note": "position 3 is low on the page, among the plants, not in a column"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 10,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "olive-brown curled leaves on a stem, orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "sprig of scalloped green leaves alternating on a stem, knobbly bead-cluster root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "blue",
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "arched comb-like frond of blue and green curved leaflets, orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "leafy sprig of many pale-green pointed leaves, orange root with a long horizontal extension to the left",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "blue",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "blue many-pointed star flowers on stems with a blue trumpet at the top, orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "brown"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "uncoloured outline plant with wavy leaves and a tuft at top, ochre roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 7,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "layered green and olive wavy leaf bands, small flower on top, orange long root with a long curving tail",
+         "confidence": "medium"
+        },
+        {
+         "index": 8,
+         "kind": "whole-plant",
+         "colours": [
+          "blue",
+          "uncoloured",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "outline rosette leaves with a blue bud cluster on a central stem, long orange roots sweeping left",
+         "confidence": "medium"
+        },
+        {
+         "index": 9,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "flower with pale petals and dark blue spots on a stem, big green wavy leaf across it, small root",
+         "confidence": "medium"
+        },
+        {
+         "index": 10,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "blue",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "outline plant with round buds, a blue wavy leaf that continues up the right edge, orange root",
+         "confidence": "medium",
+         "note": "the blue band at the top right edge judged part of this"
+        }
+       ],
+       "other_reasonable_count": 11
+      },
+      {
+       "index": 2,
+       "beside_jar": "1 (below) and 2 (its drawing 1 sits on jar 2)",
+       "n_drawings": 10,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "tall narrow green blades, iris-like, ending at the top of jar 2",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "uncoloured feathery palm-like plant on a horizontal orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "large green pointed leaf cluster (agave-like) on a stem, orange bow-shaped root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "olive forked antler-like leaf, blue daisy flower on a looping stem, orange root",
+         "confidence": "medium",
+         "note": "flower judged joined by the loop"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "uncoloured toothed outline leaves, tall stem to a white bulb with a fan-shaped crown, orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": [
+          "blue",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "large blue toothed pinnate fronds, orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 7,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "single big green toothed leaf on a long curved orange club-shaped stalk",
+         "confidence": "medium"
+        },
+        {
+         "index": 8,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "olive heart-shaped leaves on a wavy stem from a small flat orange base",
+         "confidence": "medium"
+        },
+        {
+         "index": 9,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "two broad lobed green leaves on a stem with a fibrous root",
+         "confidence": "medium"
+        },
+        {
+         "index": 10,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "uncoloured outline plant with crown-like flower heads on branching stems, orange horizontal root",
+         "confidence": "medium"
+        }
+       ],
+       "other_reasonable_count": "9 to 11"
+      },
+      {
+       "index": 3,
+       "beside_jar": "3 (stands inside the row, between drawings 2 and 3)",
+       "n_drawings": 9,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "brown"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "bush of many pale-green leaves with blue buds at the top, ochre root",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "dark green rectangular cushion-shaped leaf mass on a long thin stem, orange root tip",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "green lobed leaves on a stem, a long arching stem to a pale-blue bell flower, small orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "tree-like plant with large green leaves ending in outlined round scroll ends, long stem, small root",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "pale-green narrow leaves fanned on a stem, ochre roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 6,
+         "kind": "stem-or-branch",
+         "colours": [
+          "blue",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "thin cane-shaped arching stem with small blue and pale triangular leaves, no root",
+         "confidence": "medium"
+        },
+        {
+         "index": 7,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "single large spade-shaped green toothed leaf on an ochre root",
+         "confidence": "medium"
+        },
+        {
+         "index": 8,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "branching stem with clover-like three-lobed green leaves, ochre root",
+         "confidence": "medium"
+        },
+        {
+         "index": 9,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "tall olive leaves, blue flower buds on top, orange carrot root",
+         "confidence": "medium"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 6,
+       "beside_jar": 2,
+       "near_row": "under row 2",
+       "separated_from_next": true,
+       "confidence": "high",
+       "note": "gap with a long pen flourish before block 2"
+      },
+      {
+       "index": 2,
+       "n_lines": 4,
+       "beside_jar": "none",
+       "near_row": "above row 3",
+       "separated_from_next": true,
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "178_101v_part.jpg",
+   "panels": [
+    {
+     "side": "top page of the photograph (a narrow strip of a different page underneath, at far left, with another jar, was not counted)",
+     "folio_guess": "101v (part)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "beige top, dark blue band, tall red body",
+       "confidence": "high"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "stacked bands: beige top, green, dark blue and red, ribbed foot",
+       "confidence": "high"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like": "jar",
+       "description": "dark blue-black top band, tall red body",
+       "confidence": "high"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "high",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-right",
+         "shape": "branching plant with lobed toothed green leaves, horizontal segmented caterpillar-like ochre root",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-right",
+         "shape": "drooping toothed green leaves on a stem, small round dotted flower at the top, orange carrot root",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "above-right and below-right",
+         "shape": "six pointed green leaves on curled stalks radiating in a star, two orange teardrop roots",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "yes",
+         "word_where": "right (at page edge)",
+         "shape": "climbing stem with ivy-like lobed green leaves, pale roots",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 4,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "single green leaf rolled into a spiral, thin orange stalk",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "brown"
+         ],
+         "word_beside": "yes",
+         "word_where": "above",
+         "shape": "lobed green leaves on a stem, small ochre root shaped like a four-legged animal",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "unsure",
+         "word_where": "above (word may belong to row 1 drawing 3)",
+         "shape": "large round green toothed lily-pad-like leaf on a stem, long orange comb-like horizontal root",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "uncoloured",
+          "brown"
+         ],
+         "word_beside": "unsure",
+         "word_where": "right (marks cut off at the edge)",
+         "shape": "uncoloured branching plant with many-pointed star flowers, ochre knobbed horizontal root",
+         "confidence": "medium"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 5,
+       "confidence": "medium",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "feathery cypress-like spray on a stem, orange root",
+         "confidence": "medium"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "central stem with paired narrow olive leaflets like a frond, small orange root; faint over-painted shapes above",
+         "confidence": "medium"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "blue",
+          "uncoloured",
+          "red"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "two green cup-like heads with a blue band and beige crown on stems, green fan leaf, white bulb root with red tip",
+         "confidence": "medium"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": [
+          "green",
+          "uncoloured"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "pale branching stem with olive lobed leaves; at its base a small human face, with roots running left",
+         "confidence": "medium"
+        },
+        {
+         "index": 5,
+         "kind": "leaf-or-leaves-only",
+         "colours": [
+          "green"
+         ],
+         "word_beside": "no",
+         "word_where": "",
+         "shape": "tuft of narrow green leaves at the right edge",
+         "confidence": "low",
+         "note": "may be cut off by the page edge"
+        }
+       ],
+       "other_reasonable_count": 4
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "n_lines": 10,
+       "beside_jar": "3 (below it)",
+       "near_row": "under row 3",
+       "separated_from_next": false,
+       "confidence": "medium",
+       "note": "last line is short, at the right; 9 if that is not counted"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "repeats": [
+  {
+   "a": {
+    "file": "161_88v_and_89r.jpg",
+    "panel": "left",
+    "row": 1,
+    "index": 3
+   },
+   "b": {
+    "file": "161_88v_and_89r.jpg",
+    "panel": "left",
+    "row": 2,
+    "index": 2
+   },
+   "confidence": "low",
+   "why": "both a bulb with a brush-like bristle tuft topped by a green star leaf; star shapes and root shapes differ"
+  },
+  {
+   "a": {
+    "file": "177_100v_and_101r.jpg",
+    "panel": "left (100v)",
+    "row": 3,
+    "index": 4
+   },
+   "b": {
+    "file": "178_101v_part.jpg",
+    "panel": "top page",
+    "row": 3,
+    "index": 1
+   },
+   "confidence": "low",
+   "why": "both a dense feathery cypress-like spray on one stem; roots differ (claw-shaped vs orange)"
+  },
+  {
+   "a": {
+    "file": "162_89v_part.jpg",
+    "panel": "whole",
+    "row": 3,
+    "index": 5
+   },
+   "b": {
+    "file": "163_89v_part_and_90r.jpg",
+    "panel": "left",
+    "row": 1,
+    "index": 3
+   },
+   "confidence": "low",
+   "why": "brown root with two green claw or hand-shaped leaf clusters on stems; root shapes differ"
+  },
+  {
+   "a": {
+    "file": "176_100r.jpg",
+    "panel": "whole",
+    "row": 3,
+    "index": 2
+   },
+   "b": {
+    "file": "177_100v_and_101r.jpg",
+    "panel": "left (100v)",
+    "row": 2,
+    "index": 4
+   },
+   "confidence": "low",
+   "why": "dense dark green broccoli-like head on a stem with root"
+  },
+  {
+   "a": {
+    "file": "161_88v_and_89r.jpg",
+    "panel": "right",
+    "row": 3,
+    "index": 7
+   },
+   "b": {
+    "file": "161_88v_and_89r.jpg",
+    "panel": "right",
+    "row": 4,
+    "index": 3
+   },
+   "confidence": "low",
+   "why": "round fuzzy green leaf on a stem joined to a root of many long strands; root colour differs (red vs pale)"
+  }
+ ],
+ "repeats_note": "No pair reached medium or high confidence. All listed pairs are low: similar layout, not clearly the same drawing."
+}

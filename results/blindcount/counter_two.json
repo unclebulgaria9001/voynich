@@ -1,0 +1,1815 @@
+{
+ "counter": "two",
+ "rules_version": 1,
+ "photographs": [
+  {
+   "file": "160_88r.jpg",
+   "panels": [
+    {
+     "side": "single page",
+     "folio_guess": "88r",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red and green tiered goblet"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red and green tiered goblet"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red and green tiered goblet"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 6,
+       "confidence": "high",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "pale tan, light brown, faint green",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "pale fibrous root, feathery pale-green top"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "brown, tan, faint green",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "fat dark brown tapering root, thin stem, green wash above"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "tan, orange-brown, green wash",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "stem with banded brown collar over fine pale roots"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "brown, tan, green wash",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "big brown spindle root ringed by fine hairs"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "uncoloured/pale tan, green wash",
+         "word_beside": "yes",
+         "word_position": "left (plus one word above)",
+         "shape": "many long pale roots twisting into a loop"
+        },
+        {
+         "index": 6,
+         "kind": "leaf-or-leaves-only",
+         "colours": "green",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "single long leaf on a hooked stem"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 4,
+       "confidence": "low",
+       "alt_count": "about 8 (A, B, C, D, E, F, leaf cluster, speckled root + leaf branch each separate)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "orange-brown, green",
+         "word_beside": "yes",
+         "word_position": "above-left",
+         "shape": "twisted orange roots crossing, green lobed sprig joined at top (A+B joined by a thin stem)"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "brown, green, tan",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "brown fat root, arched stem to a green spiky club on a bottle-like stalk (C+D joined)"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "orange, tan, green",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "white stump with two curved stems over orange roots, heart leaf attached (E+F)"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan, brown",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "speckled pale root with brown tip, stem climbing to fan of green blades and a branch of five leaves"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 2,
+       "confidence": "medium",
+       "alt_count": "3 (root plant, leaf spray, big root)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "red-orange, green",
+         "word_beside": "yes",
+         "word_position": "left (two words)",
+         "shape": "root tuft with red fibres under two big toothed green leaves"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, pale tan",
+         "word_beside": "yes",
+         "word_position": "right-above",
+         "shape": "three scalloped round leaves on stems joined to a huge pale root with wavy tendrils"
+        }
+       ]
+      },
+      {
+       "index": 4,
+       "beside_jar": "none (below jar 3)",
+       "n_drawings": 1,
+       "confidence": "low",
+       "alt_count": "2 or 3 pieces; cut off by page edge",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "pale pink, green",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "large pale flaring trumpet root with pink streaks and long green pods; cut off at bottom edge"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 5,
+       "beside_jar": 1,
+       "beside_row_or_under": "under row 1",
+       "separated_from_next": "gap and then row 2",
+       "confidence": "medium"
+      },
+      {
+       "index": 2,
+       "lines": 5,
+       "beside_jar": 2,
+       "beside_row_or_under": "under row 2",
+       "separated_from_next": "row of drawings",
+       "confidence": "medium"
+      },
+      {
+       "index": 3,
+       "lines": 6,
+       "beside_jar": 3,
+       "beside_row_or_under": "under row 3",
+       "separated_from_next": "none below",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "161_88v_and_89r.jpg",
+   "panels": [
+    {
+     "side": "left page",
+     "folio_guess": "88v",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red tiered jar, word below its foot on jar 3 only"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red tiered jar"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red tiered jar; a word sits below its base"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 3,
+       "confidence": "low",
+       "alt_count": "5 or 6 (the two star leaves and the coiled root plant counted apart)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "pale twisted roots, lobed blob of green leaf on forked stem"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "below-left",
+         "shape": "pale root with hooked tails, feathery green leaf"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "red-orange, white, green",
+         "word_beside": "yes",
+         "word_position": "left and right",
+         "shape": "coiled red root with spiked crown, long orange tail to right edge, two green star leaves joined by stems"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 3,
+       "confidence": "low",
+       "alt_count": "5",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "scalloped white cup crown over pale hairy roots, green irregular leaf"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "red, pink, green",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "red crown with pink hanging roots, small green star above"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "big green club leaf above pale tangled roots, second green leaf at right edge"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 3,
+       "confidence": "low",
+       "alt_count": "5 or 6",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "above-right",
+         "shape": "pale bulb-flask root with leaves at both sides"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "pink, green",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "beaded pink root with fans of green blades"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "tan, orange, green",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "big flaring root with fine roots; long green leaf up the margin"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 5,
+       "beside_jar": 1,
+       "beside_row_or_under": "under row 1",
+       "separated_from_next": "gap, then row 2",
+       "confidence": "medium"
+      },
+      {
+       "index": 2,
+       "lines": 6,
+       "beside_jar": "2 and 3",
+       "beside_row_or_under": "under row 2",
+       "separated_from_next": "only a thin gap to next block",
+       "confidence": "medium"
+      },
+      {
+       "index": 3,
+       "lines": 6,
+       "beside_jar": 3,
+       "beside_row_or_under": "beside jar 3, above row 3",
+       "separated_from_next": "row of drawings",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "side": "middle page (left half of the 89r spread)",
+     "folio_guess": "89r (left part)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "white tower with two red bands"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red egg on stem"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "oval with red dots in a ring"
+      },
+      {
+       "position": 4,
+       "word_on_jar": "unsure",
+       "looks_like_jar": "yes",
+       "note": "red bowl goblet; a word is beside its stem"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "high",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "orange, green",
+         "word_beside": "yes",
+         "word_position": "left and right",
+         "shape": "fat orange S-curved root, pale stems, green hand-like leaf"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, pale",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "green stalk with feathery leaves over forked pale root"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "tan, orange, green",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "pale hairy crown over orange root, round green star leaf"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "olive-green, tan, green",
+         "word_beside": "yes",
+         "word_position": "above-right",
+         "shape": "long olive hooked root, long stem to a feather leaf at top right"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 2,
+       "confidence": "medium",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "left and right",
+         "shape": "striped bulb root with stems, hairy underside, green leaf"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "long looping pale root with stem, feather leaf at right margin"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 4,
+       "n_drawings": 3,
+       "confidence": "low",
+       "alt_count": "4",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "orange, green",
+         "word_beside": "yes",
+         "word_position": "right-below",
+         "shape": "orange root, thistle-like green leaf"
+        },
+        {
+         "index": 2,
+         "kind": "root-only",
+         "colours": "orange-pink",
+         "word_beside": "unsure",
+         "word_position": "",
+         "shape": "long root with five tiny faces drawn inside it"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below and right",
+         "shape": "green club leaf and cluster of round berries joined to a big pale branching root"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 6,
+       "beside_jar": 1,
+       "beside_row_or_under": "under row 1",
+       "separated_from_next": "gap",
+       "confidence": "medium"
+      },
+      {
+       "index": 2,
+       "lines": 5,
+       "beside_jar": 2,
+       "beside_row_or_under": "under row 2",
+       "separated_from_next": "gap",
+       "confidence": "medium"
+      },
+      {
+       "index": 3,
+       "lines": 5,
+       "beside_jar": "3 and 4",
+       "beside_row_or_under": "above row 3",
+       "separated_from_next": "row of drawings",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "side": "right part (fold-out half of the 89r spread)",
+     "folio_guess": "89r (fold-out part)",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "green and red goblet"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "goblet with red stripes and green foot"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "double bulb vase with red bands"
+      },
+      {
+       "position": 4,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "green and red striped bottle"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "low",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "orange, green",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "orange root, lobed oak-like green leaves"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "orange, green",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "orange root with hairy crown, two spiky green round leaves on stem"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "huge green leafy crown over pale bulb root with long loops"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, brown, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "green leaf plus brown hairy root with long curved stem running down the right margin"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 2,
+       "confidence": "low",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, olive, tan",
+         "word_beside": "unsure",
+         "word_position": "",
+         "shape": "big green blob leaf joined to olive woven root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "two green lobes on stem to pale hairy root with long tail"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 6,
+       "confidence": "medium",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "left, above-right",
+         "shape": "fan of green blades on twisted tan root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, red-brown, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "green striped leaves on stem over red-brown curled root"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "round green leaf on stem over pale hairy bulb"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "orange, green",
+         "word_beside": "yes",
+         "word_position": "below, left",
+         "shape": "orange root with long fingers and green star leaf"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "tan, green",
+         "word_beside": "yes",
+         "word_position": "above-left and right",
+         "shape": "hand-shaped pale root with stem, green caterpillar leaf at right"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": "green, red-brown, orange",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "green spiky bunch joined to red-brown knob root with orange fan roots"
+        }
+       ]
+      },
+      {
+       "index": 4,
+       "beside_jar": 4,
+       "n_drawings": 4,
+       "confidence": "low",
+       "alt_count": "2 to 5",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, orange-brown",
+         "word_beside": "yes",
+         "word_position": "left and right",
+         "shape": "two green round leaves over orange-brown flask root with a long tail"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "serrated oval leaf on a long thin stem going right"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, grey (very faint)",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "faint grey-green leaf over faint hairy roots"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "round toothed leaf joined by stem to a large pale fan of roots"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 4,
+       "beside_jar": "1 to 2",
+       "beside_row_or_under": "under row 1",
+       "separated_from_next": "row of drawings",
+       "confidence": "medium"
+      },
+      {
+       "index": 2,
+       "lines": 5,
+       "beside_jar": "2 and 3",
+       "beside_row_or_under": "left column under row 2",
+       "separated_from_next": "gap then row 3",
+       "confidence": "low"
+      },
+      {
+       "index": 3,
+       "lines": 3,
+       "beside_jar": "2 and 3",
+       "beside_row_or_under": "right column under row 2",
+       "separated_from_next": "row of drawings",
+       "confidence": "low"
+      },
+      {
+       "index": 4,
+       "lines": 7,
+       "beside_jar": "4",
+       "beside_row_or_under": "left column under row 3",
+       "separated_from_next": "row of drawings",
+       "confidence": "low"
+      },
+      {
+       "index": 5,
+       "lines": 6,
+       "beside_jar": "4",
+       "beside_row_or_under": "right column under row 3",
+       "separated_from_next": "row of drawings",
+       "confidence": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "162_89v_part.jpg",
+   "panels": [
+    {
+     "side": "right page of the spread (page number 89 seen at top right)",
+     "folio_guess": "89v",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "green top, blue body, green foot"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "tall blue banded vase"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "blue round bottle"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "low",
+       "alt_count": "6",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, orange-tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "pale green pod over hanging orange roots"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "green flat leaf on a root with long hairs"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "red-orange, green wash",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "small red root with two caps"
+        },
+        {
+         "index": 4,
+         "kind": "root-only",
+         "colours": "uncoloured, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "white fine-rooted tuft"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "lobed green leaves on a brown root with long fingers"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 3,
+       "confidence": "low",
+       "alt_count": "4",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "red-orange, green",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "red ribbon root coiled, green pod leaf above"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "pale orange, white",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "wide pale looping root, no leaf"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "two green frilly leaf masses joined by stems to an orange bulb root with fine roots"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 5,
+       "confidence": "low",
+       "alt_count": "4 to 7 (cluster of overlapping plants)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "unsure",
+         "word_position": "",
+         "shape": "small hairy green leaf over tan root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, red-orange, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "big frilly green leaf over red and pale roots"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "round frilly green leaf with fine roots"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "unsure",
+         "word_position": "",
+         "shape": "green round leaves over wide tan roots with red patch"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "pale roots with green hands"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 4,
+       "beside_jar": 1,
+       "beside_row_or_under": "under row 1",
+       "separated_from_next": "gap then row 2",
+       "confidence": "low"
+      },
+      {
+       "index": 2,
+       "lines": 6,
+       "beside_jar": "2 and 3",
+       "beside_row_or_under": "left column under row 2",
+       "separated_from_next": "row of drawings",
+       "confidence": "medium"
+      },
+      {
+       "index": 3,
+       "lines": 7,
+       "beside_jar": "2 and 3",
+       "beside_row_or_under": "right column under row 2",
+       "separated_from_next": "row of drawings",
+       "confidence": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "176_100r.jpg",
+   "panels": [
+    {
+     "side": "single page",
+     "folio_guess": "100r",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "plain red cylinder"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red banded cylinder"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "high",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, brown",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "tuft of green blobs on short roots"
+        },
+        {
+         "index": 2,
+         "kind": "other",
+         "colours": "orange, green",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "orange spiral with green arrowheads"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "green pinnate frond on small roots"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "maple-like leaf on thin roots"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, blue, red",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "stem with blue-tipped leaves on red root"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": "none",
+       "n_drawings": 6,
+       "confidence": "high",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, red-brown",
+         "word_beside": "yes",
+         "word_position": "above-left",
+         "shape": "three-lobed leaf on stem with red foot"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "pale arch with row of green seeds"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, brown",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "spiky leaf on brown root"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, red-brown",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "green hand-shaped leaf on a red root"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "fan of frilly leaves on orange root"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "two big green leaf blades over pale roots"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 2,
+       "n_drawings": 5,
+       "confidence": "high",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "pointed leaves on a pale bulb root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "green broccoli-like top on twisting pale root"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "big oval leaf on a curled stem with forked root"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "round green leaf mass on forked stem"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, red-brown",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "big saw-edged leaf over red and tan roots"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 4,
+       "beside_jar": "between 1 and 2",
+       "beside_row_or_under": "under row 2",
+       "separated_from_next": "row 3 below",
+       "confidence": "medium"
+      },
+      {
+       "index": 2,
+       "lines": 6,
+       "beside_jar": 2,
+       "beside_row_or_under": "under row 3",
+       "separated_from_next": "none below",
+       "confidence": "high"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "177_100v_and_101r.jpg",
+   "panels": [
+    {
+     "side": "left page of the spread",
+     "folio_guess": "100v",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red and blue cylinder"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 5,
+       "confidence": "medium",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "spiky green leaves on a potlike root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, red-orange",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "C-shaped scroll leaves on a stem over red roots"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, yellow-brown",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "round-lobed leaf mass over yellow-brown root"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, red",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "narrow leaves on a tall frame, frond arching off top right"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "broccoli-like head on thin stem with fan root"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": "none",
+       "n_drawings": 4,
+       "confidence": "medium",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "olive-green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "paired kidney leaves on a pale root with beads at top"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "bushy olive branches on pale roots"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "teal, orange",
+         "word_beside": "yes",
+         "word_position": "below",
+         "shape": "teal lobed shrub on orange root"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "left",
+         "shape": "dark green round tree head on pale roots"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": "none",
+       "n_drawings": 4,
+       "confidence": "high",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, blue, red",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "big wavy green leaf with two blue leaves on red root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, red-brown",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "bush of broad leaves on red-brown roots"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "upright pine-like branch on white root tuft"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "tall feathery branch on a forked tan root"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 9,
+       "beside_jar": "none",
+       "beside_row_or_under": "under row 3",
+       "separated_from_next": "none below",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "side": "right part (fold-out of the spread)",
+     "folio_guess": "101r",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "blue-topped outlined jar"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "blue-banded white cylinder"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "object",
+       "note": "plain short cylinder drawn among the bottom plants"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 10,
+       "confidence": "low",
+       "alt_count": "11 (a partial plant at the right edge)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "olive, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "olive blobby leaves, orange root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "toothed green leaves on a branched stem, berry-like lump root"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "blue, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "blue curved feather frond, thin root"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "bush of narrow green leaves, orange root"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "blue, green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "blue star flowers on stem, dark top"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": "uncoloured, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "pale outlined tall plant with cup flowers, orange root tuft"
+        },
+        {
+         "index": 7,
+         "kind": "whole-plant",
+         "colours": "green, olive, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "striped green and olive leaves, orange root"
+        },
+        {
+         "index": 8,
+         "kind": "whole-plant",
+         "colours": "blue, uncoloured, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "blue flower top over pale outline leaves, root sweeping left"
+        },
+        {
+         "index": 9,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "round flower head, flat green leaf crosses, claw root"
+        },
+        {
+         "index": 10,
+         "kind": "whole-plant",
+         "colours": "blue, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "flower head at edge with blue patch, orange root"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": "none",
+       "n_drawings": 10,
+       "confidence": "low",
+       "alt_count": "9 to 11",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "leaf-or-leaves-only",
+         "colours": "green",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "tall green blades (cut at left)"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "uncoloured, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "pale outline fern, orange root lying sideways"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, pink",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "big spiky leaf bunch, pink root bow"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "olive, blue, green",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "olive pointed leaves with blue flower, thin root"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "uncoloured, green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "white flower on stem, pale jagged leaves, orange root"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": "blue, green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "big blue and green pinnate frond, orange root"
+        },
+        {
+         "index": 7,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "single fiddle leaf and a long orange club"
+        },
+        {
+         "index": 8,
+         "kind": "whole-plant",
+         "colours": "olive",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "olive heart-leaf vine"
+        },
+        {
+         "index": 9,
+         "kind": "whole-plant",
+         "colours": "green",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "round green leaf tree"
+        },
+        {
+         "index": 10,
+         "kind": "whole-plant",
+         "colours": "pale, green",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "pale lobed flower plants (faint)"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": "3 (the odd cylinder, unsure)",
+       "n_drawings": 10,
+       "confidence": "low",
+       "alt_count": "9 (jar-like cylinder not counted)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "scale-leaf bush on orange root tuft"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "big green blob tree on thin stem"
+        },
+        {
+         "index": 3,
+         "kind": "other",
+         "colours": "uncoloured",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "plain short cylinder outline (a jar or an odd object)"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "leaf vine with curled tip and flower-like tuft"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "round-lobed green tree"
+        },
+        {
+         "index": 6,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "pinnate spiky plant on root"
+        },
+        {
+         "index": 7,
+         "kind": "whole-plant",
+         "colours": "blue, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "curved blue-leaf stalk"
+        },
+        {
+         "index": 8,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "conifer-shaped leaf on orange root"
+        },
+        {
+         "index": 9,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "round-leaf branched plant, orange root"
+        },
+        {
+         "index": 10,
+         "kind": "whole-plant",
+         "colours": "olive, blue, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "big olive blades with blue flowers, orange root"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 5,
+       "beside_jar": 2,
+       "beside_row_or_under": "under row 2",
+       "separated_from_next": "gap, then block 2",
+       "confidence": "medium"
+      },
+      {
+       "index": 2,
+       "lines": 4,
+       "beside_jar": 2,
+       "beside_row_or_under": "above row 3",
+       "separated_from_next": "row of drawings",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "178_101v_part.jpg",
+   "panels": [
+    {
+     "side": "single page",
+     "folio_guess": "101v",
+     "jars": [
+      {
+       "position": 1,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "red and blue stacked cylinder"
+      },
+      {
+       "position": 2,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "stack of green, blue and red cylinders"
+      },
+      {
+       "position": 3,
+       "word_on_jar": "no",
+       "looks_like_jar": "yes",
+       "note": "blue and red stacked cylinder"
+      }
+     ],
+     "rows": [
+      {
+       "index": 1,
+       "beside_jar": 1,
+       "n_drawings": 4,
+       "confidence": "medium",
+       "alt_count": null,
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "frilly green leaves on branching stem, ridged root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "yes",
+         "word_position": "above and right",
+         "shape": "fan of toothed leaves with orange root, flower on top"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "six-arm star of green pods around stem, two orange roots"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "yes",
+         "word_position": "right",
+         "shape": "tall stem with ivy leaves, join to starburst branch"
+        }
+       ]
+      },
+      {
+       "index": 2,
+       "beside_jar": 2,
+       "n_drawings": 4,
+       "confidence": "medium",
+       "alt_count": "3 (star branch counted in row 1)",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "leaf-or-leaves-only",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "green spiral-shaped leaf"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, tan",
+         "word_beside": "yes",
+         "word_position": "above-right",
+         "shape": "clusters of lobed leaves on orange roots"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, red",
+         "word_beside": "yes",
+         "word_position": "above",
+         "shape": "round big leaf over red roots"
+        },
+        {
+         "index": 4,
+         "kind": "flower-or-fruit-or-seed",
+         "colours": "uncoloured, tan",
+         "word_beside": "yes",
+         "word_position": "right edge",
+         "shape": "spiky star-shaped flowers on branching stem"
+        }
+       ]
+      },
+      {
+       "index": 3,
+       "beside_jar": 3,
+       "n_drawings": 5,
+       "confidence": "low",
+       "alt_count": "4",
+       "drawings": [
+        {
+         "index": 1,
+         "kind": "whole-plant",
+         "colours": "green, orange",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "spruce-like green plant on small orange root"
+        },
+        {
+         "index": 2,
+         "kind": "whole-plant",
+         "colours": "green, olive, tan",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "fern-like pinnate plant, tan root with red tip"
+        },
+        {
+         "index": 3,
+         "kind": "whole-plant",
+         "colours": "green, blue, red",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "fan leaf with two blue-capped flowers on stems, red root"
+        },
+        {
+         "index": 4,
+         "kind": "whole-plant",
+         "colours": "green, red-brown",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "tree with scalloped leaves, root drawn as a small face"
+        },
+        {
+         "index": 5,
+         "kind": "whole-plant",
+         "colours": "green",
+         "word_beside": "no",
+         "word_position": "",
+         "shape": "faint green bush at page edge"
+        }
+       ]
+      }
+     ],
+     "text_blocks": [
+      {
+       "index": 1,
+       "lines": 10,
+       "beside_jar": 3,
+       "beside_row_or_under": "under row 3",
+       "separated_from_next": "none below",
+       "confidence": "medium"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "repeats": [
+  {
+   "a": "160_88r.jpg 88r row3 index2",
+   "b": "161_88v_and_89r.jpg 89r-right row4 index4",
+   "confidence": "medium",
+   "why": "huge pale root with long wavy tendrils joined by stem to scalloped green leaf"
+  },
+  {
+   "a": "161 89r-left row1 index1",
+   "b": "161 89r-right row4 index1",
+   "confidence": "low",
+   "why": "fat S-curved orange root with a leaf above"
+  },
+  {
+   "a": "161 88v row1 index3",
+   "b": "162 89v row2 index1",
+   "confidence": "low",
+   "why": "coiled red-orange ribbon root"
+  },
+  {
+   "a": "178 101v row3 index1",
+   "b": "177 100v row3 index3",
+   "confidence": "low",
+   "why": "upright narrow-leaved branch"
+  },
+  {
+   "a": "178 101v row3 index2",
+   "b": "177 101r row2 index6",
+   "confidence": "low",
+   "why": "upright pinnate frond on small bulb"
+  }
+ ]
+}
