@@ -76,7 +76,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,485 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,490 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -406,7 +406,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,485), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,490), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (350 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
@@ -431,8 +431,10 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [WHEEL-PLAN.md](WHEEL-PLAN.md) | The frozen plan for round 17's wheel searches: 65,272 combinations of names, starts and codes, two counted tests, proved on fake wheels |
 | [WHEEL-RESULT.md](WHEEL-RESULT.md) | The result: nothing. The labels do not fit months, signs, numbers or weekdays under a simple code |
 | [ROUND18.md](ROUND18.md) | Round 18: eleven Claude models suggested ways to find a key, and ways the book could use a "salt" (a setting that changes from one part to the next). Their ideas grouped, checked against what is already tested, and a shortlist. Ideas only, nothing tested, one model family |
-| [FLAIR-PLAN.md](FLAIR-PLAN.md) | A plan, not run: could decorated first letters, or the single signs on folios 57 verso and 66 recto, act as a setting? At most five tests |
-| [SHAPE-PLAN.md](SHAPE-PLAN.md) | Does the sheet likeness survive in word shapes, which a sign-swap key cannot change? A key would lose it, a habit would keep it. Proved on made-up books, not yet run |
+| [FLAIR-PLAN.md](FLAIR-PLAN.md) | A plan, not run: could decorated first letters, or the single signs on folios 57 verso and 66 recto, act as a setting? At most five tests. Run once: one weak lead (R1, which re-reads lead 21), three nothings, letter test not run ([FLAIR-RESULT.md](FLAIR-RESULT.md)) |
+| [FLAIR-RESULT.md](FLAIR-RESULT.md) | The result: one weak lead and three nothings on the folio 57v ring and 66r column. R1 (the column uses the ring's rare shapes) passes only on a generous null and mostly re-states lead 21; nothing new |
+| [SHAPE-PLAN.md](SHAPE-PLAN.md) | Does the sheet likeness survive in word shapes, which a sign-swap key cannot change? A key would lose it, a habit would keep it. Proved on made-up books. Run once: more than a swap — the sheet likeness survives swap-proof word shapes ([SHAPE-RESULT.md](SHAPE-RESULT.md)) |
+| [SHAPE-RESULT.md](SHAPE-RESULT.md) | The result: more than a swap. The folded-sheet likeness survives in word features no sign-swap can change (p 0.0003, holds across two fresh seeds), so a plain per-sheet swap key is unlikely; a writing habit fits. Does not rule out a swap on top of a habit |
 | [MILD-PLAN.md](MILD-PLAN.md) | The mild form of the salt idea (a few spellings set per sheet). Proved on made-up books: cannot tell, because 35 sheets is too few. Not run |
 | [FLAIR-PROOF.md](FLAIR-PROOF.md) | The proof on made-up books. The letter test cannot tell, because the drawn shape is nearly the letter over again; it will not be run. Four small sign tests may run, and have not |
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |

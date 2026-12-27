@@ -1,0 +1,34 @@
+{
+ "what": "word-shape sheet test, one real run on the open leaves (plan: SHAPE-PLAN.md)",
+ "shuffles": 10000,
+ "seed": 20261230,
+ "test count": 1,
+ "planted proof passes the rule": true,
+ "test": {
+  "observed": 0.3122676833197765,
+  "null_mean": -0.0018521319124109401,
+  "null_sd": 0.09497505787045996,
+  "p": 0.00029997000299970003,
+  "pairs": 19
+ },
+ "marks": {
+  "P_HIGH": 0.03,
+  "P_LOW": 0.35
+ },
+ "verdict": "more than a swap",
+ "descriptive only (not tested)": {
+  "shape value, chance-spreads above chance": 3.3073927226306856,
+  "published sign value, chance-spreads above chance": 3.964563521157047,
+  "ratio of the two": 0.8342388020725753,
+  "sheets leaning to 'more alike'": 15,
+  "sheets": 19,
+  "mean same-sheet minus other-pair difference, per measure (raw units)": {
+   "len": 0.005597398305249897,
+   "shape": 0.014560185877986733,
+   "rep": 0.006281210532091233,
+   "rstart": 3.0579418683159655e-05,
+   "rend": 0.003212853738987007,
+   "rsigns": 0.001986857880135657
+  }
+ }
+}

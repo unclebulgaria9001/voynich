@@ -1,0 +1,44 @@
+{
+ "what": "FLAIR-PLAN.md, the one real run of the sign tests on folio 66 recto",
+ "finished": "2026-12-27T18:51:32+00:00",
+ "program sha256": "d8b2e2377d6ef596f2494e4509b4b9e6821b5c499e74b38875323566c58d4ee6",
+ "shuffles": 9999,
+ "seed": 27122026,
+ "tests": {
+  "R1": {
+   "signs": 32,
+   "rare ring shapes": 5,
+   "chance rate": 0.01,
+   "p": 1.607658911726639e-05,
+   "verdict": "lead"
+  },
+  "R2": {
+   "next-door neighbours": 2,
+   "neighbour pairs": 32,
+   "shuffled mean": 1.4955495549554956,
+   "p": 0.461,
+   "verdict": "nothing"
+  },
+  "R3": {
+   "number": -0.31647481387224585,
+   "same pairs": 23,
+   "different pairs": 328,
+   "p": 0.9712,
+   "share of the number from pairs on different pages": 0.0,
+   "verdict": "nothing"
+  },
+  "R4": {
+   "number": 0.035922587486744414,
+   "same pairs": 23,
+   "different pairs": 328,
+   "p": 0.368,
+   "share of the number from pairs on different pages": 0.0,
+   "verdict": "nothing"
+  }
+ },
+ "leads": [
+  "R1"
+ ],
+ "write it up as": "1 of 4 sign tests passed at p at most 0.01",
+ "family 1 (drawn first letters)": "cannot tell: power under 0.6 with the real marks; not run"
+}
