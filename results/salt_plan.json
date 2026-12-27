@@ -1,0 +1,323 @@
+{
+ "what": "salt loop frozen plan (SALT-PLAN.md). Structure only; no score on any real unit.",
+ "shape": {
+  "leaves": 55,
+  "pages": 110,
+  "paragraphs": 413,
+  "units": {
+   "leaf": 55,
+   "page": 110,
+   "page_noind": 110,
+   "para_noind": 413
+  },
+  "pairs": {
+   "leaf": 598,
+   "page": 2447,
+   "page_noind": 2447,
+   "para_noind": 3166
+  },
+  "sheets per stratum": {
+   "balneological/B/2": 4,
+   "herbal/A/1": 21,
+   "herbal/B/2": 5,
+   "stars/B/3": 5
+  }
+ },
+ "frozen loop": {
+  "types": [
+   "T1 disc",
+   "T2 table row"
+  ],
+  "sources": [
+   "depth",
+   "folio",
+   "lines",
+   "paragraphs",
+   "page_first",
+   "drawn_flowers"
+  ],
+  "combinations": 432,
+  "p mark": 0.01,
+  "power for the verdict": 0.875
+ },
+ "lists": {
+  "orders": [
+   "freq",
+   "f57v",
+   "eva"
+  ],
+  "T1 moduli": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12,
+   "raw"
+  ],
+  "T2 moduli": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12,
+   "raw"
+  ],
+  "T3 moduli": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12
+  ],
+  "T4 moduli": [
+   2,
+   3,
+   4
+  ],
+  "switches": [
+   "-ain/-aiin",
+   "one e/two e",
+   "k/t",
+   "ch/sh",
+   "all four"
+  ],
+  "all sources (with grain)": [
+   [
+    "sheet_no",
+    "leaf"
+   ],
+   [
+    "depth",
+    "leaf"
+   ],
+   [
+    "gathering",
+    "leaf"
+   ],
+   [
+    "folio",
+    "leaf"
+   ],
+   [
+    "lines",
+    "page"
+   ],
+   [
+    "paragraphs",
+    "page"
+   ],
+   [
+    "page_first",
+    "page_noind"
+   ],
+   [
+    "para_first",
+    "para_noind"
+   ],
+   [
+    "stars",
+    "page"
+   ],
+   [
+    "drawn_flowers",
+    "page"
+   ]
+  ]
+ },
+ "loop sizes": {
+  "per type per source": {
+   "T1 disc": 48,
+   "T2 table row": 24,
+   "T3 switch": 35,
+   "T4 swap": 45
+  },
+  "whole loop, 4 types x 10 sources": 1520,
+  "frozen": 432
+ },
+ "orders used (structure only)": {
+  "A": {
+   "freq": [
+    "o",
+    "y",
+    "ch",
+    "e",
+    "i",
+    "a",
+    "d",
+    "l",
+    "k",
+    "r",
+    "n",
+    "t",
+    "sh",
+    "q",
+    "s",
+    "cth",
+    "m",
+    "p",
+    "ckh",
+    "cph"
+   ],
+   "f57v": [
+    "o",
+    "l",
+    "d",
+    "r",
+    "k",
+    "m",
+    "t",
+    "y",
+    "ch",
+    "e",
+    "i",
+    "a",
+    "n",
+    "sh",
+    "q",
+    "s",
+    "cth",
+    "p",
+    "ckh",
+    "cph"
+   ],
+   "eva": [
+    "a",
+    "ch",
+    "ckh",
+    "cph",
+    "cth",
+    "d",
+    "e",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "sh",
+    "t",
+    "y"
+   ]
+  },
+  "B": {
+   "freq": [
+    "e",
+    "o",
+    "y",
+    "a",
+    "d",
+    "i",
+    "k",
+    "l",
+    "ch",
+    "r",
+    "q",
+    "n",
+    "t",
+    "sh",
+    "s",
+    "p",
+    "m",
+    "ckh",
+    "cth",
+    "f"
+   ],
+   "f57v": [
+    "o",
+    "l",
+    "d",
+    "r",
+    "k",
+    "m",
+    "f",
+    "t",
+    "y",
+    "e",
+    "a",
+    "i",
+    "ch",
+    "q",
+    "n",
+    "sh",
+    "s",
+    "p",
+    "ckh",
+    "cth"
+   ],
+   "eva": [
+    "a",
+    "ch",
+    "ckh",
+    "cth",
+    "d",
+    "e",
+    "f",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "sh",
+    "t",
+    "y"
+   ]
+  }
+ },
+ "f57v signs": [
+  "o",
+  "l",
+  "d",
+  "r",
+  "v",
+  "x",
+  "k",
+  "m",
+  "f",
+  "\ue0a9",
+  "v",
+  "t",
+  "r",
+  "\ue0aa",
+  "\ue0ab",
+  "y",
+  "I",
+  "\ue0ac"
+ ],
+ "sha256": {
+  "src/salt_real.py": "047354a844315325d5fe21c099ccc417dce696929264334e3dcce9830b77623c",
+  "src/salt_core.py": "4580a54c49f8ac7bc10f552f7dc4c5acb53563052064b7759b3678d545f2383c",
+  "src/salt_structure.py": "6bac9cacd18b1af87fc5a84d3ae1bb318af263e18f3e8c3634f7106b8de19e6b",
+  "src/sheet_core.py": "205364888eb4e14f1832f4aeb626afb2755020e756b9f14fbb5be7f7d63249ef",
+  "src/sheet_structure.py": "7be977ec7a6f0ffe654b9e49180011b3c38b71b48614dea9afe717e8d211beed",
+  "src/loader.py": "a9f70aab54527d3f1601826ffde2f0e4e8f6f1cd1b357642f4e53f8261dfe9ea",
+  "data/salt/salt_structure.json": "a91cf51ce1d23cd17cfa9226f1c1fffd1f68ff0c5af7760948046188863f4fa4",
+  "data/salt/drawn_counts.json": "b0858b2216e25429a701477d7ee1dd317e0dda350598d685635f36216b1c3478",
+  "data/holdout.json": "315d8c4ec523a766a13b81f798f19c9cbaa346c71fe81301f3911f014ddbf40e",
+  "results/salt_planted.json": "0c0d3e6e460abfa99141431d0578d9a0122be76c3138ad65465ef6dbbb6dcc17"
+ },
+ "for the record": {
+  "src/salt_plant.py": "7146ff591a2a26eb696750dcb197489f6fe51e78e19ee915f35cf195b87ca800",
+  "src/salt_planted_summary.py": "dcd71835ad34edb0328820f2107cc712b4d48895073f6d056259c4929e610299",
+  "src/salt_plan.py": "ddfa667f9316ac726e2f5dda826fe15652c9134b4d1570f60536bf5cc59e3c9f",
+  "src/salt_counts.py": "f7116b9e89bcc2f37d3e011c98c2844f30949b03c73d6d02a14152421839775d",
+  "src/salt_choose.py": "293a649c68f3eebbb1f4462708d82f2129be1541a6b5d849e6d54bb16b568988",
+  "src/sheet_plant.py": "1bf491cc438cfd9ab21543106f59aa038a45235092e2062217337b8ae6b85057",
+  "data/salt/star_counts.tsv": "c5e54d9da2faea5aa07be76c1feb8d1fb44305e9d8f348d325447d95fac960af",
+  "results/salt_choice.json": "e74ff30b505293786351930eef2e43d7d02d428dc9fb1cca295104cc6cb760f5"
+ }
+}

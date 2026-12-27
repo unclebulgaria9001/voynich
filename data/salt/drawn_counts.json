@@ -1,0 +1,304 @@
+{
+ "what": "merged blind plant counts (salt loop source: drawn_flowers)",
+ "rule": "both counters give a number, numbers equal (tolerance 0), neither 'rough'; part-pages and panels dropped; held-back leaves dropped",
+ "pages given": {
+  "counter one": 88,
+  "counter two": 88,
+  "both": 88
+ },
+ "dropped names (not a plain page)": {
+  "counter one": [
+   "90v_part",
+   "94v_and_95r (panel 1, left page)",
+   "94v_and_95r (panel 2, middle)",
+   "94v_and_95r (panel 3, right)",
+   "95v_part"
+  ],
+  "counter two": [
+   "90v_part",
+   "94v_and_95r (panel 1 of 3, left: 94v)",
+   "94v_and_95r (panel 2 of 3, middle)",
+   "94v_and_95r (panel 3 of 3, right)",
+   "95v_part"
+  ]
+ },
+ "pages with an agreed value": {
+  "flowers": 61
+ },
+ "agreed values, every count": {
+  "plants": {
+   "pages": 85,
+   "values": {
+    "0": 1,
+    "1": 79,
+    "2": 5
+   }
+  },
+  "stems": {
+   "pages": 74,
+   "values": {
+    "0": 1,
+    "1": 57,
+    "2": 10,
+    "3": 4,
+    "9": 2
+   }
+  },
+  "flowers": {
+   "pages": 62,
+   "values": {
+    "0": 8,
+    "1": 21,
+    "2": 6,
+    "3": 12,
+    "4": 2,
+    "5": 4,
+    "6": 2,
+    "7": 1,
+    "8": 1,
+    "9": 2,
+    "10": 1,
+    "12": 1,
+    "29": 1
+   }
+  },
+  "petals_typical": {
+   "pages": 46,
+   "values": {
+    "0": 40,
+    "5": 2,
+    "6": 1,
+    "8": 1,
+    "10": 1,
+    "14": 1
+   }
+  },
+  "text_blocks": {
+   "pages": 70,
+   "values": {
+    "1": 16,
+    "2": 24,
+    "3": 12,
+    "4": 13,
+    "5": 2,
+    "6": 3
+   }
+  },
+  "leaves": {
+   "pages": 29,
+   "values": {
+    "0": 1,
+    "1": 1,
+    "2": 3,
+    "4": 2,
+    "5": 1,
+    "6": 6,
+    "7": 1,
+    "8": 3,
+    "9": 2,
+    "10": 3,
+    "12": 3,
+    "14": 1,
+    "15": 1,
+    "29": 1
+   }
+  },
+  "root_parts": {
+   "pages": 27,
+   "values": {
+    "0": 1,
+    "1": 10,
+    "2": 6,
+    "3": 2,
+    "4": 2,
+    "5": 4,
+    "6": 2
+   }
+  }
+ },
+ "values": {
+  "f10r": {
+   "flowers": 1
+  },
+  "f10v": {
+   "flowers": 2
+  },
+  "f11r": {
+   "flowers": 29
+  },
+  "f11v": {
+   "flowers": 1
+  },
+  "f13r": {
+   "flowers": 1
+  },
+  "f13v": {
+   "flowers": 3
+  },
+  "f14r": {
+   "flowers": 1
+  },
+  "f15r": {
+   "flowers": 2
+  },
+  "f15v": {
+   "flowers": 1
+  },
+  "f16v": {
+   "flowers": 5
+  },
+  "f17r": {
+   "flowers": 3
+  },
+  "f1v": {
+   "flowers": 1
+  },
+  "f20v": {
+   "flowers": 10
+  },
+  "f21v": {
+   "flowers": 8
+  },
+  "f22v": {
+   "flowers": 1
+  },
+  "f23r": {
+   "flowers": 6
+  },
+  "f23v": {
+   "flowers": 3
+  },
+  "f24r": {
+   "flowers": 2
+  },
+  "f24v": {
+   "flowers": 5
+  },
+  "f25v": {
+   "flowers": 0
+  },
+  "f27r": {
+   "flowers": 2
+  },
+  "f29v": {
+   "flowers": 7
+  },
+  "f2r": {
+   "flowers": 3
+  },
+  "f2v": {
+   "flowers": 1
+  },
+  "f30r": {
+   "flowers": 9
+  },
+  "f33v": {
+   "flowers": 3
+  },
+  "f34v": {
+   "flowers": 4
+  },
+  "f35r": {
+   "flowers": 1
+  },
+  "f35v": {
+   "flowers": 0
+  },
+  "f37v": {
+   "flowers": 3
+  },
+  "f38r": {
+   "flowers": 3
+  },
+  "f38v": {
+   "flowers": 1
+  },
+  "f39r": {
+   "flowers": 1
+  },
+  "f3r": {
+   "flowers": 0
+  },
+  "f3v": {
+   "flowers": 2
+  },
+  "f40r": {
+   "flowers": 1
+  },
+  "f40v": {
+   "flowers": 1
+  },
+  "f41r": {
+   "flowers": 1
+  },
+  "f41v": {
+   "flowers": 1
+  },
+  "f43r": {
+   "flowers": 9
+  },
+  "f52r": {
+   "flowers": 1
+  },
+  "f52v": {
+   "flowers": 0
+  },
+  "f53r": {
+   "flowers": 12
+  },
+  "f53v": {
+   "flowers": 3
+  },
+  "f54r": {
+   "flowers": 2
+  },
+  "f55r": {
+   "flowers": 3
+  },
+  "f55v": {
+   "flowers": 1
+  },
+  "f56r": {
+   "flowers": 3
+  },
+  "f56v": {
+   "flowers": 1
+  },
+  "f57r": {
+   "flowers": 6
+  },
+  "f5r": {
+   "flowers": 1
+  },
+  "f5v": {
+   "flowers": 5
+  },
+  "f7v": {
+   "flowers": 4
+  },
+  "f87r": {
+   "flowers": 3
+  },
+  "f90r": {
+   "flowers": 3
+  },
+  "f93r": {
+   "flowers": 1
+  },
+  "f93v": {
+   "flowers": 0
+  },
+  "f94r": {
+   "flowers": 0
+  },
+  "f96r": {
+   "flowers": 1
+  },
+  "f96v": {
+   "flowers": 0
+  },
+  "f9v": {
+   "flowers": 5
+  }
+ }
+}

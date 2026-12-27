@@ -1,0 +1,118 @@
+{
+ "types the first rule would keep": [
+  "T2 table row"
+ ],
+ "by source (all types, strong and medium)": {
+  "sheet_no": {
+   "books": 20,
+   "source found": 0.35
+  },
+  "depth": {
+   "books": 20,
+   "source found": 0.5
+  },
+  "gathering": {
+   "books": 20,
+   "source found": 0.35
+  },
+  "folio": {
+   "books": 20,
+   "source found": 0.5
+  },
+  "lines": {
+   "books": 20,
+   "source found": 0.6
+  },
+  "paragraphs": {
+   "books": 20,
+   "source found": 0.7
+  },
+  "page_first": {
+   "books": 20,
+   "source found": 0.7
+  },
+  "para_first": {
+   "books": 20,
+   "source found": 0.1
+  },
+  "stars": {
+   "books": 20,
+   "source found": 0.0
+  },
+  "drawn_flowers": {
+   "books": 20,
+   "source found": 0.55
+  }
+ },
+ "by type (kept sources)": {
+  "T1 disc": {
+   "strong": {
+    "books": 12,
+    "lead": 1.0,
+    "source found": 1.0,
+    "found": 1.0
+   },
+   "medium": {
+    "books": 18,
+    "lead": 0.8333333333333334,
+    "source found": 0.6111111111111112,
+    "found": 0.2777777777777778
+   }
+  },
+  "T2 table row": {
+   "strong": {
+    "books": 12,
+    "lead": 1.0,
+    "source found": 1.0,
+    "found": 1.0
+   },
+   "medium": {
+    "books": 18,
+    "lead": 1.0,
+    "source found": 0.8888888888888888,
+    "found": 0.5
+   }
+  },
+  "T3 switch": {
+   "strong": {
+    "books": 12,
+    "lead": 0.25,
+    "source found": 0.25,
+    "found": 0.25
+   },
+   "medium": {
+    "books": 18,
+    "lead": 0.1111111111111111,
+    "source found": 0.0,
+    "found": 0.0
+   }
+  },
+  "T4 swap": {
+   "strong": {
+    "books": 12,
+    "lead": 0.9166666666666666,
+    "source found": 0.9166666666666666,
+    "found": 0.9166666666666666
+   },
+   "medium": {
+    "books": 18,
+    "lead": 0.3333333333333333,
+    "source found": 0.3333333333333333,
+    "found": 0.3333333333333333
+   }
+  }
+ },
+ "sources kept": [
+  "depth",
+  "folio",
+  "lines",
+  "paragraphs",
+  "page_first",
+  "drawn_flowers"
+ ],
+ "types kept": [
+  "T1 disc",
+  "T2 table row"
+ ],
+ "combinations": 432
+}

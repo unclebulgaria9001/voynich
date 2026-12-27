@@ -1,0 +1,165 @@
+{
+ "what": "salt loop, planted proof on made-up books, confirm stage",
+ "p mark": 0.01,
+ "no salt": {
+  "drift_20": {
+   "books": 40,
+   "share p <= 0.05": 0.075,
+   "p <= p mark, before the fall floor": 0,
+   "highest fall of the named combination": -4.33,
+   "lead": 0.0,
+   "leads that also pass the far check": 0
+  },
+  "drift_5": {
+   "books": 40,
+   "share p <= 0.05": 0.075,
+   "p <= p mark, before the fall floor": 0,
+   "highest fall of the named combination": -3.62,
+   "lead": 0.0,
+   "leads that also pass the far check": 0
+  },
+  "habit_medium": {
+   "books": 40,
+   "share p <= 0.05": 0.075,
+   "p <= p mark, before the fall floor": 0,
+   "highest fall of the named combination": -3.97,
+   "lead": 0.0,
+   "leads that also pass the far check": 0
+  },
+  "habit_strong": {
+   "books": 40,
+   "share p <= 0.05": 0.075,
+   "p <= p mark, before the fall floor": 0,
+   "highest fall of the named combination": -2.42,
+   "lead": 0.0,
+   "leads that also pass the far check": 0
+  },
+  "null": {
+   "books": 60,
+   "share p <= 0.05": 0.183,
+   "p <= p mark, before the fall floor": 2,
+   "highest fall of the named combination": -2.77,
+   "lead": 0.0,
+   "leads that also pass the far check": 0
+  }
+ },
+ "salt": {
+  "salt_T1_medium": {
+   "books": 48,
+   "lead": 0.896,
+   "right source": 0.854,
+   "found": 0.812,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T1_strong": {
+   "books": 24,
+   "lead": 1.0,
+   "right source": 1.0,
+   "found": 1.0,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T1_strong_noisy": {
+   "books": 24,
+   "lead": 0.958,
+   "right source": 0.917,
+   "found": 0.917,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T1_weak": {
+   "books": 24,
+   "lead": 0.292,
+   "right source": 0.042,
+   "found": 0.0,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T2_medium": {
+   "books": 48,
+   "lead": 0.958,
+   "right source": 0.938,
+   "found": 0.938,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T2_strong": {
+   "books": 24,
+   "lead": 1.0,
+   "right source": 1.0,
+   "found": 1.0,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T2_strong_noisy": {
+   "books": 24,
+   "lead": 0.958,
+   "right source": 0.917,
+   "found": 0.875,
+   "leads that pass the far check": 1.0
+  },
+  "salt_T2_weak": {
+   "books": 24,
+   "lead": 0.375,
+   "right source": 0.292,
+   "found": 0.292,
+   "leads that pass the far check": 1.0
+  }
+ },
+ "by source (strong and medium)": {
+  "depth": {
+   "books": 24,
+   "lead": 0.917,
+   "right source": 0.875,
+   "found": 0.792
+  },
+  "folio": {
+   "books": 24,
+   "lead": 0.917,
+   "right source": 0.875,
+   "found": 0.875
+  },
+  "lines": {
+   "books": 24,
+   "lead": 1.0,
+   "right source": 1.0,
+   "found": 1.0
+  },
+  "paragraphs": {
+   "books": 24,
+   "lead": 0.917,
+   "right source": 0.875,
+   "found": 0.875
+  },
+  "page_first": {
+   "books": 24,
+   "lead": 1.0,
+   "right source": 1.0,
+   "found": 1.0
+  },
+  "drawn_flowers": {
+   "books": 24,
+   "lead": 0.958,
+   "right source": 0.958,
+   "found": 0.958
+  }
+ },
+ "medium, pooled": {
+  "books": 96,
+  "lead": 0.927,
+  "right source": 0.896,
+  "found": 0.875
+ },
+ "frozen loop": {
+  "types": [
+   "T1 disc",
+   "T2 table row"
+  ],
+  "sources": [
+   "depth",
+   "folio",
+   "lines",
+   "paragraphs",
+   "page_first",
+   "drawn_flowers"
+  ],
+  "combinations": 432,
+  "p mark": 0.01,
+  "power for the verdict": 0.875
+ }
+}

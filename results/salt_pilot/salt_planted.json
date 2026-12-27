@@ -1,0 +1,802 @@
+{
+ "what": "salt loop planted proof on made-up books (SALT-PLAN.md)",
+ "shuffles per book": 99,
+ "each type alone (sources available now)": {
+  "T1 disc": {
+   "null b bar": 4.444910264015197,
+   "strong": {
+    "books": 25,
+    "lead": 0.92,
+    "planted source in this loop": 17,
+    "found": 0.8823529411764706
+   },
+   "medium": {
+    "books": 25,
+    "lead": 0.92,
+    "planted source in this loop": 20,
+    "found": 0.25
+   },
+   "weak": {
+    "books": 25,
+    "lead": 0.8,
+    "planted source in this loop": 16,
+    "found": 0.375
+   }
+  },
+  "T2 table row": {
+   "null b bar": 4.45145456790924,
+   "strong": {
+    "books": 25,
+    "lead": 0.84,
+    "planted source in this loop": 18,
+    "found": 0.7222222222222222
+   },
+   "medium": {
+    "books": 25,
+    "lead": 0.72,
+    "planted source in this loop": 18,
+    "found": 0.7222222222222222
+   },
+   "weak": {
+    "books": 25,
+    "lead": 0.32,
+    "planted source in this loop": 14,
+    "found": 0.21428571428571427
+   }
+  },
+  "T3 switch": {
+   "null b bar": 5.849345707893371,
+   "strong": {
+    "books": 25,
+    "lead": 0.2,
+    "planted source in this loop": 17,
+    "found": 0.29411764705882354
+   },
+   "medium": {
+    "books": 25,
+    "lead": 0.12,
+    "planted source in this loop": 18,
+    "found": 0.1111111111111111
+   },
+   "weak": {
+    "books": 25,
+    "lead": 0.08,
+    "planted source in this loop": 16,
+    "found": 0.0
+   }
+  },
+  "T4 swap": {
+   "null b bar": 6.494491553306578,
+   "strong": {
+    "books": 25,
+    "lead": 0.56,
+    "planted source in this loop": 19,
+    "found": 0.7368421052631579
+   },
+   "medium": {
+    "books": 25,
+    "lead": 0.24,
+    "planted source in this loop": 18,
+    "found": 0.2777777777777778
+   },
+   "weak": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 18,
+    "found": 0.05555555555555555
+   }
+  }
+ },
+ "types worth running (found >= 0.6 at medium, alone)": [
+  "T2 table row"
+ ],
+ "how often each type is the best cell on no-salt books (9 sources)": {
+  "null": {
+   "T1 disc": 8,
+   "T2 table row": 3,
+   "T3 switch": 19,
+   "T4 swap": 30
+  },
+  "habit_medium": {
+   "T1 disc": 4,
+   "T2 table row": 0,
+   "T3 switch": 4,
+   "T4 swap": 22
+  },
+  "habit_strong": {
+   "T1 disc": 4,
+   "T2 table row": 2,
+   "T3 switch": 15,
+   "T4 swap": 9
+  },
+  "drift_5": {
+   "T1 disc": 3,
+   "T2 table row": 2,
+   "T3 switch": 13,
+   "T4 swap": 12
+  },
+  "drift_20": {
+   "T1 disc": 2,
+   "T2 table row": 1,
+   "T3 switch": 10,
+   "T4 swap": 17
+  }
+ },
+ "how often each source is the best cell on no-salt books (9 sources)": {
+  "null": {
+   "sheet_no": 5,
+   "depth": 4,
+   "gathering": 10,
+   "folio": 12,
+   "lines": 9,
+   "paragraphs": 6,
+   "page_first": 12,
+   "para_first": 2,
+   "stars": 0
+  },
+  "habit_medium": {
+   "sheet_no": 3,
+   "depth": 3,
+   "gathering": 5,
+   "folio": 1,
+   "lines": 6,
+   "paragraphs": 3,
+   "page_first": 9,
+   "para_first": 0,
+   "stars": 0
+  },
+  "habit_strong": {
+   "sheet_no": 2,
+   "depth": 6,
+   "gathering": 8,
+   "folio": 4,
+   "lines": 6,
+   "paragraphs": 1,
+   "page_first": 3,
+   "para_first": 0,
+   "stars": 0
+  },
+  "drift_5": {
+   "sheet_no": 1,
+   "depth": 1,
+   "gathering": 8,
+   "folio": 7,
+   "lines": 5,
+   "paragraphs": 2,
+   "page_first": 6,
+   "para_first": 0,
+   "stars": 0
+  },
+  "drift_20": {
+   "sheet_no": 2,
+   "depth": 1,
+   "gathering": 7,
+   "folio": 6,
+   "lines": 6,
+   "paragraphs": 4,
+   "page_first": 4,
+   "para_first": 0,
+   "stars": 0
+  }
+ },
+ "loops": {
+  "whole loop, all 13 sources (slots filled), 4 types": {
+   "null b bar (largest 95th percentile of max z over the no-salt kinds)": 7.55688920021057,
+   "combinations": 1976,
+   "drift_20": {
+    "books": 30,
+    "lead": 0.03333333333333333,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "drift_5": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_medium": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_strong": {
+    "books": 30,
+    "lead": 0.03333333333333333,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "null": {
+    "books": 60,
+    "lead": 0.05,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc medium": {
+    "books": 25,
+    "lead": 0.8,
+    "planted source in this loop": 25,
+    "found": 0.28
+   },
+   "salt T1 disc strong": {
+    "books": 25,
+    "lead": 0.92,
+    "planted source in this loop": 25,
+    "found": 0.48
+   },
+   "salt T1 disc strong noisy": {
+    "books": 20,
+    "lead": 0.9,
+    "planted source in this loop": 20,
+    "found": 0.25
+   },
+   "salt T1 disc weak": {
+    "books": 25,
+    "lead": 0.16,
+    "planted source in this loop": 25,
+    "found": 0.04
+   },
+   "salt T2 table row medium": {
+    "books": 25,
+    "lead": 0.8,
+    "planted source in this loop": 25,
+    "found": 0.44
+   },
+   "salt T2 table row strong": {
+    "books": 25,
+    "lead": 0.88,
+    "planted source in this loop": 25,
+    "found": 0.44
+   },
+   "salt T2 table row strong noisy": {
+    "books": 20,
+    "lead": 0.95,
+    "planted source in this loop": 20,
+    "found": 0.4
+   },
+   "salt T2 table row weak": {
+    "books": 25,
+    "lead": 0.08,
+    "planted source in this loop": 25,
+    "found": 0.04
+   },
+   "salt T3 switch medium": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 25,
+    "found": 0.04
+   },
+   "salt T3 switch strong": {
+    "books": 25,
+    "lead": 0.36,
+    "planted source in this loop": 25,
+    "found": 0.32
+   },
+   "salt T3 switch strong noisy": {
+    "books": 20,
+    "lead": 0.25,
+    "planted source in this loop": 20,
+    "found": 0.15
+   },
+   "salt T3 switch weak": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 25,
+    "found": 0.04
+   },
+   "salt T4 swap medium": {
+    "books": 25,
+    "lead": 0.32,
+    "planted source in this loop": 25,
+    "found": 0.28
+   },
+   "salt T4 swap strong": {
+    "books": 25,
+    "lead": 0.76,
+    "planted source in this loop": 25,
+    "found": 0.68
+   },
+   "salt T4 swap strong noisy": {
+    "books": 20,
+    "lead": 0.35,
+    "planted source in this loop": 20,
+    "found": 0.3
+   },
+   "salt T4 swap weak": {
+    "books": 25,
+    "lead": 0.0,
+    "planted source in this loop": 25,
+    "found": 0.0
+   },
+   "null: share p <= 0.05 (null a alone)": 0.21666666666666667,
+   "habit_medium: share p <= 0.05 (null a alone)": 0.06666666666666667,
+   "habit_strong: share p <= 0.05 (null a alone)": 0.13333333333333333,
+   "drift_5: share p <= 0.05 (null a alone)": 0.23333333333333334,
+   "drift_20: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "power for the verdict gate (found at medium, pooled over the loop's types)": 0.26
+  },
+  "whole loop, 9 sources available now, 4 types": {
+   "null b bar (largest 95th percentile of max z over the no-salt kinds)": 6.494491553306578,
+   "combinations": 1368,
+   "drift_20": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "drift_5": {
+    "books": 30,
+    "lead": 0.06666666666666667,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_medium": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_strong": {
+    "books": 30,
+    "lead": 0.06666666666666667,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "null": {
+    "books": 60,
+    "lead": 0.05,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc medium": {
+    "books": 25,
+    "lead": 0.8,
+    "planted source in this loop": 20,
+    "found": 0.2
+   },
+   "salt T1 disc strong": {
+    "books": 25,
+    "lead": 0.92,
+    "planted source in this loop": 17,
+    "found": 0.5882352941176471
+   },
+   "salt T1 disc strong noisy": {
+    "books": 20,
+    "lead": 0.9,
+    "planted source in this loop": 10,
+    "found": 0.2
+   },
+   "salt T1 disc weak": {
+    "books": 25,
+    "lead": 0.32,
+    "planted source in this loop": 16,
+    "found": 0.125
+   },
+   "salt T2 table row medium": {
+    "books": 25,
+    "lead": 0.68,
+    "planted source in this loop": 18,
+    "found": 0.4444444444444444
+   },
+   "salt T2 table row strong": {
+    "books": 25,
+    "lead": 0.88,
+    "planted source in this loop": 18,
+    "found": 0.4444444444444444
+   },
+   "salt T2 table row strong noisy": {
+    "books": 20,
+    "lead": 0.95,
+    "planted source in this loop": 9,
+    "found": 0.1111111111111111
+   },
+   "salt T2 table row weak": {
+    "books": 25,
+    "lead": 0.16,
+    "planted source in this loop": 14,
+    "found": 0.0
+   },
+   "salt T3 switch medium": {
+    "books": 25,
+    "lead": 0.08,
+    "planted source in this loop": 18,
+    "found": 0.05555555555555555
+   },
+   "salt T3 switch strong": {
+    "books": 25,
+    "lead": 0.2,
+    "planted source in this loop": 17,
+    "found": 0.29411764705882354
+   },
+   "salt T3 switch strong noisy": {
+    "books": 20,
+    "lead": 0.05,
+    "planted source in this loop": 9,
+    "found": 0.1111111111111111
+   },
+   "salt T3 switch weak": {
+    "books": 25,
+    "lead": 0.08,
+    "planted source in this loop": 16,
+    "found": 0.0
+   },
+   "salt T4 swap medium": {
+    "books": 25,
+    "lead": 0.24,
+    "planted source in this loop": 18,
+    "found": 0.2777777777777778
+   },
+   "salt T4 swap strong": {
+    "books": 25,
+    "lead": 0.6,
+    "planted source in this loop": 19,
+    "found": 0.7368421052631579
+   },
+   "salt T4 swap strong noisy": {
+    "books": 20,
+    "lead": 0.25,
+    "planted source in this loop": 12,
+    "found": 0.4166666666666667
+   },
+   "salt T4 swap weak": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 18,
+    "found": 0.0
+   },
+   "null: share p <= 0.05 (null a alone)": 0.13333333333333333,
+   "habit_medium: share p <= 0.05 (null a alone)": 0.1,
+   "habit_strong: share p <= 0.05 (null a alone)": 0.13333333333333333,
+   "drift_5: share p <= 0.05 (null a alone)": 0.23333333333333334,
+   "drift_20: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "power for the verdict gate (found at medium, pooled over the loop's types)": 0.24324324324324326
+  },
+  "FROZEN: 9 sources available now, kept types only": {
+   "null b bar (largest 95th percentile of max z over the no-salt kinds)": 4.45145456790924,
+   "combinations": 216,
+   "drift_20": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "drift_5": {
+    "books": 30,
+    "lead": 0.06666666666666667,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_medium": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_strong": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "null": {
+    "books": 60,
+    "lead": 0.016666666666666666,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc medium": {
+    "books": 25,
+    "lead": 0.68,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc strong": {
+    "books": 25,
+    "lead": 0.84,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc strong noisy": {
+    "books": 20,
+    "lead": 0.85,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc weak": {
+    "books": 25,
+    "lead": 0.12,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T2 table row medium": {
+    "books": 25,
+    "lead": 0.72,
+    "planted source in this loop": 18,
+    "found": 0.7222222222222222
+   },
+   "salt T2 table row strong": {
+    "books": 25,
+    "lead": 0.84,
+    "planted source in this loop": 18,
+    "found": 0.7222222222222222
+   },
+   "salt T2 table row strong noisy": {
+    "books": 20,
+    "lead": 0.75,
+    "planted source in this loop": 9,
+    "found": 0.6666666666666666
+   },
+   "salt T2 table row weak": {
+    "books": 25,
+    "lead": 0.32,
+    "planted source in this loop": 14,
+    "found": 0.21428571428571427
+   },
+   "salt T3 switch medium": {
+    "books": 25,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T3 switch strong": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T3 switch strong noisy": {
+    "books": 20,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T3 switch weak": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap medium": {
+    "books": 25,
+    "lead": 0.08,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap strong": {
+    "books": 25,
+    "lead": 0.4,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap strong noisy": {
+    "books": 20,
+    "lead": 0.15,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap weak": {
+    "books": 25,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "null: share p <= 0.05 (null a alone)": 0.11666666666666667,
+   "habit_medium: share p <= 0.05 (null a alone)": 0.1,
+   "habit_strong: share p <= 0.05 (null a alone)": 0.2,
+   "drift_5: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "drift_20: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "power for the verdict gate (found at medium, pooled over the loop's types)": 0.7222222222222222
+  },
+  "kept types, 10 sources (flower slot filled)": {
+   "null b bar (largest 95th percentile of max z over the no-salt kinds)": 4.45145456790924,
+   "combinations": 240,
+   "drift_20": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "drift_5": {
+    "books": 30,
+    "lead": 0.06666666666666667,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_medium": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "habit_strong": {
+    "books": 30,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "null": {
+    "books": 60,
+    "lead": 0.016666666666666666,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc medium": {
+    "books": 25,
+    "lead": 0.68,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc strong": {
+    "books": 25,
+    "lead": 0.88,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc strong noisy": {
+    "books": 20,
+    "lead": 0.85,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T1 disc weak": {
+    "books": 25,
+    "lead": 0.2,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T2 table row medium": {
+    "books": 25,
+    "lead": 0.76,
+    "planted source in this loop": 19,
+    "found": 0.7368421052631579
+   },
+   "salt T2 table row strong": {
+    "books": 25,
+    "lead": 0.88,
+    "planted source in this loop": 20,
+    "found": 0.75
+   },
+   "salt T2 table row strong noisy": {
+    "books": 20,
+    "lead": 0.85,
+    "planted source in this loop": 13,
+    "found": 0.7692307692307693
+   },
+   "salt T2 table row weak": {
+    "books": 25,
+    "lead": 0.36,
+    "planted source in this loop": 16,
+    "found": 0.25
+   },
+   "salt T3 switch medium": {
+    "books": 25,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T3 switch strong": {
+    "books": 25,
+    "lead": 0.08,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T3 switch strong noisy": {
+    "books": 20,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T3 switch weak": {
+    "books": 25,
+    "lead": 0.04,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap medium": {
+    "books": 25,
+    "lead": 0.12,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap strong": {
+    "books": 25,
+    "lead": 0.4,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap strong noisy": {
+    "books": 20,
+    "lead": 0.15,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "salt T4 swap weak": {
+    "books": 25,
+    "lead": 0.0,
+    "planted source in this loop": 0,
+    "found": null
+   },
+   "null: share p <= 0.05 (null a alone)": 0.11666666666666667,
+   "habit_medium: share p <= 0.05 (null a alone)": 0.1,
+   "habit_strong: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "drift_5: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "drift_20: share p <= 0.05 (null a alone)": 0.16666666666666666,
+   "power for the verdict gate (found at medium, pooled over the loop's types)": 0.7368421052631579
+  }
+ },
+ "found by planted source (strong and medium pooled, kept types; slots scored in the 13-source loop)": {
+  "depth": {
+   "found": 1.0,
+   "books": 5
+  },
+  "drawn_flowers": {
+   "found": 1.0,
+   "books": 3
+  },
+  "drawn_leaves": {
+   "found": 1.0,
+   "books": 7
+  },
+  "drawn_petals": {
+   "found": 1.0,
+   "books": 2
+  },
+  "drawn_roots": {
+   "found": 1.0,
+   "books": 2
+  },
+  "folio": {
+   "found": 1.0,
+   "books": 4
+  },
+  "gathering": {
+   "found": 1.0,
+   "books": 1
+  },
+  "lines": {
+   "found": 1.0,
+   "books": 4
+  },
+  "page_first": {
+   "found": 1.0,
+   "books": 5
+  },
+  "para_first": {
+   "found": 0.0,
+   "books": 4
+  },
+  "paragraphs": {
+   "found": 1.0,
+   "books": 6
+  },
+  "sheet_no": {
+   "found": 1.0,
+   "books": 1
+  },
+  "stars": {
+   "found": 0.0,
+   "books": 6
+  }
+ },
+ "frozen loop": {
+  "name": "FROZEN: 9 sources available now, kept types only",
+  "types": [
+   "T2 table row"
+  ],
+  "sources": [
+   "sheet_no",
+   "depth",
+   "gathering",
+   "folio",
+   "lines",
+   "paragraphs",
+   "page_first",
+   "para_first",
+   "stars"
+  ],
+  "combinations": 216,
+  "null b bar": 4.45145456790924,
+  "power for the verdict gate": 0.7222222222222222
+ }
+}
