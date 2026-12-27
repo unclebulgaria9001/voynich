@@ -1,6 +1,9 @@
 # HELDBACK2: a second, separate check of the new leads on the held-back leaves
 
-**Status: PROPOSED. Not approved.** This plan will not run unless the project's owner says yes. If the answer is no, or none comes, the first held-back plan runs alone and this plan lapses. Published on 27 December 2026 so that it is public before any held-back leaf is opened.
+**Status: APPROVED on 27 December 2026, before any held-back leaf was opened.** The project's owner chose option 1: the
+second run in the same sitting as the first. The owner was then asked to agree to this sentence, and said yes: "The extra
+log line is fine, and it does not void the first run." Nothing else in this plan has changed since it was first published.
+Where the text below says "not approved" or "draft", it is the plan as it stood before that answer.
 
 Draft plan, 27 December 2026. Not approved yet. Nothing in this plan has been run on any held-back leaf, and the file
 that allows the run, `results/heldback2_go.txt`, has not been made.
