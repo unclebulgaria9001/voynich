@@ -28,8 +28,13 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso (the back). The folio number is written small at the top right of each leaf. The recipe pages with jars are folios 88, 89 and 99 to 102.
 
-## Where things stand, 26 December 2026
+## Where things stand, 27 December 2026
 
+- The clearest thing from the latest session: the text's spelling habits go with the physical sheet a page is on, and
+  with the scribe and writing style, far more than with what is drawn on the page. Three separate looks point the same
+  way: a planned test ([SHEET-RESULT.md](SHEET-RESULT.md)), six readers who looked at every open page
+  ([ROUND15.md](ROUND15.md)), and nine AI models given the text with no pictures, whose breaks fell on changes of
+  writing style, not changes of subject (round 16, write-up to come). All three are leads, not findings.
 - A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
   back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
   comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
@@ -93,6 +98,24 @@ measured on all open pages with no split, and are marked):
 - It does not behave like a homophonic cipher (several signs for each common letter): Copiale shows none of its extra
   order ([COPIALE.md](COPIALE.md)).
 
+Counted from the photographs (round 15: six readers looked at all 161 photographs of the open pages at full size;
+counts by one reader each, not yet repeated by blind counters, so each is an observation):
+
+- Folio 67 recto is twelve throughout: 12 points, 12 rays and 12 petals on the left wheel; 12 moon faces (6 dark,
+  6 pale), 12 wedges and 12 rim words on the right. This agrees with the older catalogues ([ROUND15.md](ROUND15.md)).
+- On nearly every wheel the number of labels equals the number of things drawn: one label for each star, moon or
+  figure (29 stars and 29 labels on one wheel; 30 figures on each side of folio 73).
+- The starred text pages have 268 margin stars against 232 paragraphs. On three pages (folios 108 verso, 111 recto and
+  111 verso) the stars keep a steady pace beside solid text, so a star does not simply mark a paragraph.
+- None of the 27 jars on the open recipe pages has writing on or in it. On the bathing pages, words do sit inside
+  vessels (ten jars on folio 75 verso, each with two words).
+- Labels behave differently from running text: they are rarer words, they start with `o` far more often, and almost
+  never with `q`.
+- Words ending in `m` sit at the ends of lines, mostly in Currier B.
+- The strangest leaves, picked out both by the readers and by all nine models reading blind: folios 57 verso and
+  66 recto (two halves of one sheet, with a string of 17 signs written four times and a column of single signs), and
+  leaf 58.
+
 Looked for and not found:
 
 - Plain numbers, plain recipes, shortened Latin, word symbols, filler signs or another reading order: none fits
@@ -142,8 +165,25 @@ Open:
   planned test on two sheets. Same sitting, the known `t` habit, or something about the pages? Not yet told apart
   ([TWICE-RESULT.md](TWICE-RESULT.md)).
 - The two leaves of one folded sheet are more alike in their spelling habits than leaves on different sheets: a lead
-  from one planned run, mainly in Currier A. Same sheet or same depth in the gathering? Not split by the test
-  ([SHEET-RESULT.md](SHEET-RESULT.md)).
+  from one planned run, mainly in Currier A. A check made after the run points to the sheet itself, not the depth in
+  the gathering, but only for the Currier A plant pages. What sets the habit for a sheet (one sitting, one batch of
+  source, or a rule that changed) is not known ([SHEET-RESULT.md](SHEET-RESULT.md)).
+- Whether any word goes with a drawn thing. Three planned tests on the recipe pages found nothing, and readers of the
+  text alone barely notice a change of subject. A page of stars or moons may still share a word; that test is being
+  planned and has not been run.
+- Whether the wheels are calendars. The counts (12, 29, 30) fit one; an earlier test found no month, sign or planet
+  names on the zodiac pages ([ZODIAC-RESULT.md](ZODIAC-RESULT.md)). The twelve moon words on folio 67 recto have not
+  been tested.
+- Whether the 17-sign string on folio 57 verso and the columns of single signs are an alphabet, numbers or a key. Not
+  tested.
+- Whether labels match drawings one for one on the recipe pages: one reader counted 39 labels for 39 drawn pieces on
+  four pages, while two blind counters matched far fewer. A third count with fixed rules is needed.
+- Whether a text-maker with no language in it can match the book. A reader says theirs does
+  ([issue 1](https://github.com/unclebulgaria9001/voynich/issues/1)). On reading it, it has no pages, labels or
+  line ends, so it cannot make the sheet, label or line-end effects above; a planned test of its text waits until
+  after the held-back run.
+- What the last page says (the lines with crosses, in ordinary letters mixed with the book's script). It is on a
+  held-back leaf and has not been opened.
 - Music notation: cannot tell; the test was blind even to real chant, first half only ([MUSIC.md](MUSIC.md)).
 - A text that copies itself, and where the book's mix of heavy reuse and many once-only words comes from
   ([LINEMAKER.md](LINEMAKER.md)).
@@ -151,10 +191,17 @@ Open:
 ## What's next
 
 1. The one-time run on the held-back leaves, after the 24-hour wait for comments
-   ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
-2. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
+   ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)). After it, the held-back pages are described and added to
+   [PAGES.md](PAGES.md).
+2. Round 17, being planned and not yet run: a search of the few places where the pictures suggest what the text says
+   (the twelve moon words, the wheels with counted labels, the 17-sign string), and two picture-and-word tests: does
+   every page with stars drawn on it share a word, and do pages with similar pictures on different sheets share words?
+3. Proving the picture-and-text tests on a book that can be read (an early printed herbal with captions), so a
+   "nothing" on the manuscript means something.
+4. Re-reading earlier tests that shuffled single pages, now that the sheet looks like the real unit.
+5. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
    workflow is judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
-3. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
+6. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
    is run ([PLANTS-AI.md](PLANTS-AI.md)).
 
 The longer list is in [STATUS.md](STATUS.md). Tests waiting their turn, each marked "backlog", are in [BACKLOG.md](BACKLOG.md).
