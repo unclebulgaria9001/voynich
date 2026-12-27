@@ -8,6 +8,7 @@ Every picture is served by Yale University Library (Beinecke Rare Book and Manus
 - **The descriptions were written by AI models (Claude Sonnet) looking at the photographs only.** They were told to describe shapes and not to name plants, and not to read the writing. They did not see our typed copy of the text or any of our results.
 - **Trust the layout and colours more than the counts.** Each count says how sure the describer was (high, medium, low). Where two counters checked the same recipe pages separately, they agreed on rows every time and on the number of drawings two times in three.
 - **"It may show" lines are cautious guesses,** not findings.
+- **"A closer look" lines are from a second reader** (Claude Fable 5.2), who went through the book section by section looking at every photograph at full size with the typed text beside it (round 15, [ROUND15.md](ROUND15.md)). Where it disagrees with the first description, a "Correction" line says so. These are still one AI reader's view.
 - **Possible plant matches are guesses too.** They merge names put forward in published work with names three AI models suggested from the drawings. After each name is how many published sources and how many of the three models gave it. Up to four are shown, most-named first. The drawings are stylised, nobody has confirmed any of them, and no name was used to write the descriptions. Full list, sources and method: [PLANTS-AI.md](PLANTS-AI.md) and [PLANTS-SOURCES.md](PLANTS-SOURCES.md).
 - **"What others say" lines are other people's descriptions,** found online and shortened into our own words, each with a link to where it was read. Almost all come from two sources: the reference site voynich.nu (René Zandbergen) and Jorge Stolfi's descriptive catalogue of the pages. They are claims, not facts, and they sometimes disagree with each other and with our own descriptions. They were gathered by an AI model through an automatic page reader, so a summary may have lost or bent a detail: follow the link before relying on one. No one's proposed translation of the text is included.
 - **Held-back pages are not described yet.** Our tests set aside 25 leaves that are not looked at until one planned run. Their links are here so you can look; their descriptions will be added after that run.
@@ -25,6 +26,8 @@ The outside of the book's front cover. It is a plain, pale yellow-brown skin (ve
 **Counts:** drawings: 0 (high)
 
 **Not sure about:** Very faint marks in the stains could not be told apart from wear.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** plain pale skin, stains, no writing, no drawing.
 
 **What others say (their claims, summarised in our words):**
 
@@ -44,6 +47,8 @@ The inside of the front cover, with later paper added to it. A grey-white sheet 
 
 **Not sure about:** The writing was deliberately not read.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** a printed library bookplate (crest, library name, a donor line) stuck on later paper; pencil notes above it and on it (a catalogue reference and the shelf mark) and a pencil number at top right. Nothing in the manuscript's own script.
+
 **What others say (their claims, summarised in our words):**
 
 - Says paper pastedowns were once glued inside the covers and later removed, probably by the dealer who bought the book; later owners left pencilled notes inside the covers. Source: [voynich.nu](https://voynich.nu/extra/sp_descr.html), René Zandbergen.
@@ -61,6 +66,10 @@ A page that is mostly writing. Pale green leaf-shaped washes of paint sit under 
 **Counts:** green leaf washes: 10 (low); large red letters: 2 (medium); text blocks: 4 (medium)
 
 **Not sure about:** The green shapes are very faint and may be show-through from the next page.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** writing only. 4 paragraphs (5, 3, 10, 6 lines); each ends with a short word set far to the right. Three red ornate signs: two at the left margin beside the starts of paragraphs 2 and 3, one at the top right. A small pen bracket shape at the left before paragraph 4. Green leaf blots are the plant of 1v showing through.
+
+**Correction to the description above:** the AI description says two red letters; there are three red signs (two left, one top right), as the catalogue says. Blocks are 5, 3, 10, 6 lines, each with a right-set closing word.
 
 **What others say (their claims, summarised in our words):**
 
@@ -84,6 +93,8 @@ One plant fills the page. A thick central stem rises from the bottom and splits 
 
 **Possible plant matches (guesses, not identifications):** *Atropa belladonna* (deadly nightshade) — 8 published, 2 AI; *Hypericum* (St John's wort) — 2 published; *Ipomoea arborescens* (morning glory) — 2 published; *Solanum* (nightshade) — 2 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** one plant, one flower, about 25 leaves painted green or tan in turn. 2 paragraphs (4 and 6 lines), each line split left and right of the stem. The text sits low, between the leaves and the root, not at the top.
+
 **What others say (their claims, summarised in our words):**
 
 - A single centred plant with a knobbly tuber root, thick stem, lance-shaped leaves and one flower. Text wraps around it. A faint Latin letter lies under a green leaf. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f1v), René Zandbergen.
@@ -104,6 +115,10 @@ One tall plant with three thistle-like flower heads at the top. Each flower head
 **Not sure about:** The pale round wash may be show-through or a deliberate background.
 
 **Possible plant matches (guesses, not identifications):** *Centaurea* (knapweed) — 2 published, 3 AI; *Centaurea cyanus* (cornflower) — 2 published; *Carthamus tinctorius* (safflower) — 2 AI; *Arctium* (burdock) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** one plant, 3 flower heads, 7 leaves. 2 paragraphs (7 and 6 lines). The top paragraph is written in the gaps between the three flower heads; the lower one is split by the stem. One small word at the right edge beside a leaf tip (typed as a label).
+
+**Correction to the description above:** "no labels" is wrong. One small word sits at the right edge beside a leaf tip. The typed text has a second label line there; I could not see it clearly.
 
 **What others say (their claims, summarised in our words):**
 
@@ -126,6 +141,8 @@ A very large, round, flat green leaf fills the middle of the page. It has a deep
 
 **Possible plant matches (guesses, not identifications):** *Nymphoides* (floating heart) — 3 published; *Nymphaea alba* (white water lily) — 3 AI; *Colocasia esculenta* (taro) — 2 published; *Nymphaea* (water lily) — 2 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** one big round leaf, one flower, a root row of lumps with dot faces. 2 paragraphs of 4 lines; the first is broken by the flower stalk, the second by the leaf stem. A small darker mark above the start of paragraph 2.
+
 **What others say (their claims, summarised in our words):**
 
 - A pale water-type flower with veined leaves and a water-plant root. Short dark extra writing above the second paragraph. Water lily is suggested but disputed. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f2v), René Zandbergen.
@@ -146,6 +163,10 @@ A plant on the right with a tall, narrow top made of stacked, wavy, curling leaf
 **Not sure about:** The ghost shape on the left is probably show-through from the page behind.
 
 **Possible plant matches (guesses, not identifications):** *Polypodium vulgare* (common polypody) — 1 published, 2 AI; *Aconitum napellus* (monkshood) — 1 published; *Amaranthus tricolor* (Joseph's Coat) — 1 published; *Celosia argentea* (Feathery amaranth) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** plant on the right with striped red and green leaf bands. 4 paragraphs (10, 4, 3, 3 lines) in a column on the left; the last two cross the stem with one or two words on its right.
+
+**Correction to the description above:** "three blocks of 9, 4 and 6 lines" should be four paragraphs of 10, 4, 3, 3.
 
 **What others say (their claims, summarised in our words):**
 
@@ -168,6 +189,10 @@ A plant grows along the right side. A straight green stem carries six large gree
 
 **Possible plant matches (guesses, not identifications):** *Aconitum* (monkshood) — 1 published, 1 AI; *Helleborus* (hellebore) — 1 published, 1 AI; *Helleborus foetidus* (stinking hellebore) — 1 published; *Helleborus niger* (black hellebore) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** plant on the right, 6 leaves (2 left, 4 right), 2 blue flowers, jointed root sweeping left. 2 paragraphs (6 and 8 lines) top left.
+
+**Correction to the description above:** "three leaves each side" should be 2 on the left, 4 on the right.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with telescope-like roots, frog-like leaves and pods. All the text sits to the left of the drawing. No identification offered. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f3v), René Zandbergen.
@@ -188,6 +213,8 @@ A bushy plant with many thin branches, each covered in small paired leaves, pain
 **Not sure about:** Leaves are too many to count.
 
 **Possible plant matches (guesses, not identifications):** *Hypericum* (St John's wort) — 4 published; *Linum usitatissimum* (flax) — 3 published, 1 AI; *Saxifraga cespitosa* (alpine saxifrage) — 2 published; *Erica* (heath) — 2 AI
+
+**A closer look (a second reader, at full size, with the typed text beside it):** bushy plant with small paired leaves, many small buds. 2 paragraphs (4 and 9 lines); the first is broken by buds. Tiny stacked letters on the stem near the root and one inside a bud, not in the manuscript's script as far as I can tell.
 
 **What others say (their claims, summarised in our words):**
 
@@ -210,6 +237,8 @@ A plant on the right with a thick, bumpy, lumpy brown root at the bottom with th
 
 **Possible plant matches (guesses, not identifications):** *Campanula rapunculus* (rampion) — 1 published, 2 AI; *Gentiana* (gentian) — 3 AI; *Ipomoea* (morning glory) — 2 published; *Nigella damascena* (love-in-a-mist) — 2 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** plant on the right, one blue flower, three green star tufts. 2 paragraphs (6 and 8 lines); the first five lines each have one more word on the far side of the flower.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with tiny leaves, two flower types and a bulging stem above plain roots. Resembles a fragment on f101r. Morning-glory-type plants suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f4v), René Zandbergen.
@@ -231,6 +260,8 @@ A plant whose leaves form a round, bowl-like cluster in the middle of the page. 
 
 **Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 5 published, 2 AI; *Arnica montana* (arnica) — 2 published; *Medeola virginiana* (Indian cucumber root) — 2 published; *Colocasia esculenta* (Taro) — 1 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** text first (2 paragraphs, 4 and 3 lines, no gap between), whole plant below it.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant painted mostly green, with all the text above the drawing. Herb paris is suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f5r), René Zandbergen.
@@ -251,6 +282,10 @@ A bushy plant with a pale tan, branching stem. Its leaves are green and spiky-ed
 **Not sure about:** The big grey smudge may be show-through from the other side.
 
 **Possible plant matches (guesses, not identifications):** *Geranium* (cranesbill) — 2 published, 2 AI; *Malva sylvestris* (mallow) — 3 published; *Agrimonia eupatoria* (agrimony) — 1 published; *Bryonia* (bryony) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** text first (1 paragraph, 6 lines), plant below. 5 red flowers. The stem makes a closed loop.
+
+**Correction to the description above:** one catalogue says four flowers; I count five, as the AI description does.
 
 **What others say (their claims, summarised in our words):**
 
@@ -283,6 +318,8 @@ A large star-shaped plant. About eight long, pointed green leaves spread out fro
 
 **Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 2 AI; *Lysimachia europaea* (chickweed wintergreen) — 1 published; *Nymphaea alba* (white water lily) — 1 published; *Paeonia* (peony) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** eight-pointed star of leaves on a bare stem, two root arms. 2 paragraphs of 5 lines, the top one split by a leaf tip, the lower one by the stem.
+
 **What others say (their claims, summarised in our words):**
 
 - Page-filling flower with eight-fold symmetry on a short stem, with forked roots and a flat-topped root. Tiny writing under brown paint in the left root. Peony or water lily suggested. Source: [voynich.nu](https://www.voynich.nu/q01/index.html#f7r), René Zandbergen.
@@ -301,6 +338,8 @@ A low plant with a ring of leaves near the bottom and a thin tall stem rising fr
 **Counts:** plants: 1 (high); leaves: 15 (low); red leaves: 2 (high); buds: 4 (high)
 
 **Possible plant matches (guesses, not identifications):** *Pulmonaria officinalis* (lungwort) — 1 published, 3 AI; *Polygonum* (knotweed) — 2 published; *Draba* (whitlow-grass (with Silene, Arabis)) — 1 published; *Erigeron acris* (blue fleabane) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** low rosette with blue-dotted leaves, two red leaves, four buds. 2 paragraphs (5 and 4 lines) at the top; the buds push into the last two lines.
 
 **What others say (their claims, summarised in our words):**
 
@@ -335,6 +374,10 @@ A plant with about twelve rounded, frilly teal-green leaves, each with wavy edge
 
 **Possible plant matches (guesses, not identifications):** *Rheum* (rhubarb) — 1 published, 3 AI; *Ricinus communis* (castor oil plant) — 2 published, 1 AI; *Brassica napus* (Russian kale) — 1 published; *Chelidonium majus* (greater celandine) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** red-stemmed plant, teal frilly leaves, spike of red-and-white seed clusters. 2 paragraphs (5 and 4 lines) plus one centred closing line; each line carries on to the right of the spike.
+
+**Correction to the description above:** "about 12 lines" should be 9 lines plus a centred closing line.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with odd leaves, a flat earth-like base and hairy roots; no flowers, only seed-like shapes. Text split by the drawing. Delphinium and greater celandine suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f9r), René Zandbergen.
@@ -354,6 +397,8 @@ A tall, upright plant on the right of the page with a thin pale stem. It has lon
 
 **Possible plant matches (guesses, not identifications):** *Viola tricolor* (pansy) — 5 published, 3 AI; *Viola arvensis* (violet / pansy) — 1 published, 2 AI; *Viola* (violet / pansy) — 2 published; *Viola bicolor* (violet / pansy) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** tall plant, 5 blue flowers. 2 paragraphs (4 and 8 lines); the first three lines of paragraph 2 are chopped into small pieces between the flowers.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with plain roots, two leaf kinds and distinctive upside-down flowers. Latin letters in or near the flowers may be colour notes. Pansy or viola suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f9v), René Zandbergen.
@@ -372,6 +417,8 @@ A plant made of two stacked tiers of broad green leaves, some with olive-brown t
 **Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (low); red pods: 2 (high)
 
 **Possible plant matches (guesses, not identifications):** *Centaurea cyanus* (cornflower) — 1 published, 3 AI; *Cichorium intybus* (chicory) — 2 AI; *Cichorium pumilum* (chicory) — 1 published; *Scabiosa* (scabious) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** two tiers of leaves, one hanging blue flower, two red pods on the root. 2 paragraphs (5 and 7 lines); the second is split by the tall stalk.
 
 **What others say (their claims, summarised in our words):**
 
@@ -394,6 +441,10 @@ A plant with two main branches, each carrying about four or five large, curved g
 
 **Possible plant matches (guesses, not identifications):** *Helleborus* (hellebore) — 2 published; *Linnaea borealis* (Twinflower) — 2 published; *Campanula* (bellflower) — 2 AI; *Polygonatum* (Solomon's seal) — 2 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two drooping blue flowers. 2 paragraphs (3 and 4 lines) with no gap, all above the plant.
+
+**Correction to the description above:** "one block of 7 lines" should be two paragraphs (3 and 4) with no gap.
+
 **What others say (their claims, summarised in our words):**
 
 - Flower with two rows of unusual leaves hanging down as if withering. Resembles a fragment on f89v. Hellebore among the suggestions. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f10v), René Zandbergen.
@@ -415,6 +466,8 @@ A plant with a big round bushy head made of overlapping scalloped leaf scales. T
 
 **Possible plant matches (guesses, not identifications):** *Rosmarinus officinalis* (Rosemary) — 1 published, 1 AI; *Petroselinum crispum* (parsley) — 1 published; *Salix herbacea* (willow) — 1 published; *Salix reticulata* (willow) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** round scaly head with small blue flowers, three stems, three crossed roots. 2 paragraphs (4 and 3 lines) above it.
+
 **What others say (their claims, summarised in our words):**
 
 - Dense bunch of leaves with tiny dark blue flowers poking out; parts join unnaturally. A catchfly (Silene) type suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f11r), René Zandbergen.
@@ -434,6 +487,10 @@ A large, tall, rounded head made of overlapping scale-like leaves, painted in al
 
 **Possible plant matches (guesses, not identifications):** *Curcuma longa* (Turmeric) — 2 published; *Cynara cardunculus* (cardoon / artichoke) — 2 AI; *Leonurus* (motherwort) — 1 published; *Rhododendron ferrugineum* (rhododendron) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** big scaly cone head, green and brown scales. 1 paragraph (6 lines) set low, split by the stem. Two small 8-like marks in the left margin (typed as a label).
+
+**Correction to the description above:** "no labels" misses two small marks in the left margin. The text is low on the page, beside the stem, not at the top.
+
 **What others say (their claims, summarised in our words):**
 
 - Another dense leaf bunch with a single flower on top. Two 8-like marks in the left margin may be from a later owner. Leonotus or motherwort-type suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f11v), René Zandbergen.
@@ -452,6 +509,8 @@ A plant with five or six large green leaves with toothed edges, some patched wit
 **Counts:** plants: 1 (high); big leaves: 6 (medium); bud cluster: 1 (high); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Petasites hybridus* (butterbur) — 1 published, 3 AI; *Musa* (banana) — 2 published; *Petasites* (butterbur) — 1 published; *Petasites frigidus* (butterbur) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** large patched leaves, bud cluster, cut white stumps on a red-brown root. 2 paragraphs (4 and 6 lines), no gap; the bud cluster breaks the last lines.
 
 **What others say (their claims, summarised in our words):**
 
@@ -474,6 +533,8 @@ Two tall, cone-shaped plant heads rise side by side. Each is built from overlapp
 
 **Possible plant matches (guesses, not identifications):** *Lonicera periclymenum* (honeysuckle) — 2 published; *Euphorbia apios* (spurge) — 1 published; *Euphorbia cyparissias* (spurge) — 1 published; *Euphorbia helioscopia* (spurge) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two scaly cone heads on one root, three blue flowers on the left one. 2 paragraphs (5 and 5 lines): one top left, one low down in three pieces around the two stems.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with root, leaves and flowers all near the top of the stem; resembles a fragment on f100v. A stonecrop-type plant suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f13v), René Zandbergen.
@@ -492,6 +553,8 @@ A tall plant with a thick red central stem. About fourteen long, pointed green l
 **Counts:** plants: 1 (high); flowers: 1 (high); leaves: 14 (medium); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Sagittaria sagittifolia* (arrowhead (German Pfeilkraut)) — 1 published; *Scorzonera* (Black Salsify or Viper’s grass) — 1 published; *Bistorta officinalis* (Bistort) — 1 AI; *Centaurea nigra* (Black Knapweed) — 1 AI
+
+**A closer look (a second reader, at full size, with the typed text beside it):** red-stemmed plant, one red flower, root like a rope ring. 2 paragraphs (7 and 6 lines), the second with four short pieces right of the root tubes. Hole in the right edge.
 
 **What others say (their claims, summarised in our words):**
 
@@ -514,6 +577,10 @@ A plant of two large spiky green fans, each shaped like a feather or fir branch 
 
 **Possible plant matches (guesses, not identifications):** *Osmunda regalis* (royal fern (Osmunda)) — 1 published, 1 AI; *Dryopteris filix-mas* (male fern) — 2 AI; *Botrychium lunaria* (moonwort) — 1 published; *Stachys* (Wood Betony) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two spiky fans, 9 small round heads with face-like marks (3 stalks of 3), root of six cut arms. 1 paragraph (9 lines) at the top; leaf tips break the last two lines.
+
+**Correction to the description above:** "seven heads" should be nine (three stalks of three), as voynich.nu says.
+
 **What others say (their claims, summarised in our words):**
 
 - Two large leaves and three stems each with three dotted eye-like flowers. A large flaw along the left edge. Moonwort-type (Botrychium) suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f14v), René Zandbergen.
@@ -535,6 +602,8 @@ A tall plant with two long pale blue-grey buds on curved stalks. At the top is a
 
 **Possible plant matches (guesses, not identifications):** *Papaver somniferum* (opium poppy) — 2 AI; *Carduus* (thistle) — 1 published; *Carlina vulgaris* (Carline Thistle) — 1 published; *Crataegus* (hawthorn) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** starburst flower, two long buds, leaves on bead strings, red root. 1 paragraph of 15 short lines, each split by the left bud.
+
 **What others say (their claims, summarised in our words):**
 
 - Very large plant with leaf tips still folded, two big buds and one flower. A hole in the middle of the parchment. Some thistle suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f15r), René Zandbergen.
@@ -553,6 +622,8 @@ A small plant with four big round green leaves, each with a tail-like point, aro
 **Counts:** plants: 1 (high); big leaves: 4 (high); yellow clubs: 30 (low); roots: 4 (medium)
 
 **Possible plant matches (guesses, not identifications):** *Paris quadrifolia* (herb Paris) — 3 published, 2 AI; *Spigelia anthelmia* (pinkroot) — 2 published; *Arum maculatum* (lords-and-ladies) — 2 AI; *Juniperus* (juniper) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** four round leaves, a bud with a comb of small clubs. 1 paragraph (12 lines) in a column on the left.
 
 **What others say (their claims, summarised in our words):**
 
@@ -573,6 +644,8 @@ A tall plant with about eight green leaves, each shaped like a spiky star or han
 
 **Possible plant matches (guesses, not identifications):** *Cannabis sativa* (hemp) — 4 published, 3 AI; *Lupinus* (lupin) — 2 AI; *Vitex agnus-castus* (chaste tree) — 2 AI; *Aconitum* (monkshood) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** star leaves, spray of red-and-white seed spikes, hairy root. 3 paragraphs (3, 5, 4 lines); a centred closing line under paragraph 1.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with star-shaped leaves, seeds in place of flowers and tiny leaves sticking out of the flowers. Aconite and hemp suggested. Source: [voynich.nu](https://www.voynich.nu/q02/index.html#f16r), René Zandbergen.
@@ -591,6 +664,8 @@ No leaves are drawn. Five large flowers sit on thin pale stems that rise from a 
 **Counts:** plants: 1 (high); flowers: 5 (high); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Eryngium* (eryngo) — 2 published, 2 AI; *Achillea millefolium* (red yarrow) — 1 published; *Centaurea nigra* (knapweed) — 1 published; *Chrysanthemum* (chrysanthemum) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** five flowers and no leaves (one blue, four red). 2 paragraphs (6 and 7 lines) top left. A gathering mark at the lower right.
 
 **What others say (their claims, summarised in our words):**
 
@@ -613,6 +688,10 @@ A straight plant with a thin green stem and twelve long, narrow green leaves in 
 
 **Possible plant matches (guesses, not identifications):** *Catananche caerulea* (Cupid's dart) — 2 published; *Scabiosa* (scabious) — 2 AI; *Artemisia dracunculus* (Wild Tarragon/Estragon) — 1 published; *Cephalaria syriaca* — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** fern-like leaves in pairs, 3 dark blue flowers, two red eye shapes in the root. 3 paragraphs (3, 3, 6 lines). One line in a different, later script at the very top.
+
+**Correction to the description above:** "17 lines in four paragraphs" should be 12 lines in three.
+
 **What others say (their claims, summarised in our words):**
 
 - Thin-leaved plant with three dark blue flowers and two noticeable eye-like shapes in the roots. Tiny near-illegible writing in the top margin. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f17r), René Zandbergen.
@@ -631,6 +710,8 @@ A plant that climbs up the right side and then loops over the top of the page. T
 **Counts:** plants: 1 (high); leaves: 10 (high); berry clusters: 20 (low); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Dioscorea communis* (black bryony) — 4 published, 2 AI; *Fallopia convolvulus* (black bindweed / wild buckwheat) — 3 published; *Dioscorea* (yam) — 2 published; *Smilax aspera* (smilax) — 2 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** climbing plant that loops over the top and down the left side, about 16 berry clusters, 10 leaves. 1 paragraph of 23 lines inside the loop.
 
 **What others say (their claims, summarised in our words):**
 
@@ -677,6 +758,8 @@ A low bush that fans out from the bottom centre in about seven long, thin branch
 
 **Possible plant matches (guesses, not identifications):** *Galega officinalis* (goat's rue) — 2 AI; *Arctostaphylos* (bearberry) — 1 published; *Astragalus hypoglottis* (Milk vetch) — 1 published; *Lavandula angustifolia* (lavender) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** text first (3 paragraphs, 4, 4, 5 lines), low bush below.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with many small leaves and a few small flowers. A mark where the branches start may be a colour note. Cranberry or moss suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f20r), René Zandbergen.
@@ -697,6 +780,8 @@ A plant with a thick pale green stem that forks into branches. Three bands of lo
 **Not sure about:** The root is cut off at the page edge.
 
 **Possible plant matches (guesses, not identifications):** *Tragopogon porrifolius* (salsify) — 2 published; *Cynara cardunculus* (artichoke / cardoon) — 1 published, 1 AI; *Cichorium intybus* (chicory) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI
+
+**A closer look (a second reader, at full size, with the typed text beside it):** plant with bands of narrow leaves and about 10 flower heads. 2 paragraphs (4 and 7 lines) at the top.
 
 **What others say (their claims, summarised in our words):**
 
@@ -719,6 +804,8 @@ A round bush that spreads out like a starburst from a dense green centre. About 
 
 **Possible plant matches (guesses, not identifications):** *Polygonum aviculare* (knotweed) — 2 published, 2 AI; *Herniaria* (rupturewort) — 2 published; *Thymus serpyllum* (wild thyme) — 2 AI; *Anagallis arvensis* (Pimpernel) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** text first (3 paragraphs, 3, 4, 5 lines), round bush below.
+
 **What others say (their claims, summarised in our words):**
 
 - Fairly realistic plant with many tiny leaves and even tinier flowers or berries, possibly knotgrass. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f21r), René Zandbergen.
@@ -740,6 +827,8 @@ A tall plant with a long pale stem. On each side, three branches carry rows of c
 
 **Possible plant matches (guesses, not identifications):** *Polemonium caeruleum* (Jacob's ladder) — 2 AI; *Crassula* (crassula) — 1 published; *Dictamnus albus* (Burning bush, False Dittany, White Dittany or Gas-plant) — 1 published; *Phedimus spurius* (Stonecrop) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** six leaf branches, 8 blue and red flowers. 1 paragraph (8 lines) at the top.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with unusually stacked leaves alternating green and white, plus blue and red flowers. Stonecrop or sage types suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f21v), René Zandbergen.
@@ -759,6 +848,8 @@ A plant with a tall thin pale stem. At the top are three dark blue rounded buds.
 
 **Possible plant matches (guesses, not identifications):** *Hylotelephium maximum* (Sedum) — 1 published; *Verbena officinalis* (vervain) — 1 published; *Alchemilla vulgaris* (Lady's mantle) — 1 AI; *Botrychium lunaria* (Moonwort) — 1 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** three blue buds, a fan of red bead chains, about 11 leaves. 4 paragraphs (3, 3, 3, 4 lines): two at the top, two beside the stem.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with an unusual stem that reconnects and several kinds of flower. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f22r), René Zandbergen.
@@ -777,6 +868,10 @@ A plant with a tall pale stem and a large closed, tulip-like bud at the top with
 **Counts:** plants: 1 (high); flowers or buds: 1 (high); big leaves: 8 (medium); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Paeonia officinalis* (peony) — 1 published; *Pulsatilla alpina* (pasque flower) — 1 published; *Sedum* (stonecrop) — 1 published; *Tulipa* (tulip) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** big bud on top, 6 fan leaves (3 each side), thorny root. 2 paragraphs (5 and 10 lines) plus a centred closing line.
+
+**Correction to the description above:** "eight leaves" should be six; "19 lines" should be 16 with the closing line.
 
 **What others say (their claims, summarised in our words):**
 
@@ -799,6 +894,8 @@ Two matching plants grow side by side from one long, horizontal root. The root l
 
 **Possible plant matches (guesses, not identifications):** *Geranium pratense* (meadow cranesbill) — 3 AI; *Veronica* (speedwell) — 2 published; *Aconitum napellus* (monkshood) — 2 AI; *Borago officinalis* (borage) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two matching plants on one log-like root, 3 blue flowers each. 3 paragraphs (3, 2, 6 lines) across the full width; flowers break the last three lines.
+
 **What others say (their claims, summarised in our words):**
 
 - One root system carries two plants joined by a common branch, with small blue flowers. Same plant seen as a fragment on f102r. Speedwell suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f23r), René Zandbergen.
@@ -817,6 +914,8 @@ A plant with a tall, pale central trunk topped by a rounded crown of toothed lea
 **Counts:** plants: 1 (high); flowers: 3 (high); leaf clumps: 3 (high); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Borago officinalis* (borage) — 2 published, 3 AI; *Passiflora morifolia* — 1 published; *Anchusa officinalis* (alkanet / bugloss) — 1 AI; *Centaurea cyanus* (Cornflower) — 1 AI
+
+**A closer look (a second reader, at full size, with the typed text beside it):** three leaf clumps, three blue flowers; the top flower sits inside the text. 2 paragraphs (5 and 7 lines).
 
 **What others say (their claims, summarised in our words):**
 
@@ -839,6 +938,8 @@ Two tall stems stand side by side, twisting around each other at the bottom. Eac
 
 **Possible plant matches (guesses, not identifications):** *Leucanthemum vulgare* (ox-eye daisy) — 3 AI; *Cucumis sativus* (Cucumber) — 1 published; *Silene* (campion (old genus Lychnis)) — 1 published; *Silene latifolia* (campion) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two twined stems, two white flowers with face-like centres. 1 paragraph of 19 short lines in a narrow column, plus a centred closing line.
+
 **What others say (their claims, summarised in our words):**
 
 - Two identical tall flowers side by side, somewhat like a fragment on f89v. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f24r), René Zandbergen.
@@ -860,6 +961,10 @@ A plant whose stem carries about ten round, green leaves, each with a long curve
 
 **Possible plant matches (guesses, not identifications):** *Ficus religiosa* (Sacred Fig or Bo-Tree) — 1 published; *Silene* (campion (old genus Lychnis)) — 1 published; *Vincetoxicum nigrum* (black swallow-wort) — 1 published; *Centaurea cyanus* (Cornflower) — 1 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 9 comma-shaped leaves, 5 blue flowers. 2 paragraphs (5 and 11 lines). A gathering mark at the lower right.
+
+**Correction to the description above:** "about ten leaves": I count nine. Fairly sure, not certain.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with comma-shaped leaves and five white-and-blue flowers. A gathering mark lower right. Campion (Lychnis) suggested. Source: [voynich.nu](https://www.voynich.nu/q03/index.html#f24v), René Zandbergen.
@@ -878,6 +983,8 @@ A simple plant with a long thin stem. About twelve plain, solid green leaves wit
 **Counts:** plants: 1 (high); leaves: 12 (medium); red buds: 8 (low); roots: 1 (high)
 
 **Possible plant matches (guesses, not identifications):** *Urtica* (nettle) — 2 published; *Mercurialis annua* (annual mercury) — 1 published, 1 AI; *Commiphora wightii* (Bdellium) — 1 published; *Marrubium vulgare* (white horehound) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** plain toothed leaves, red-brown buds at three joints. 1 paragraph (6 lines) at the top; its last line has a separate piece set to the right. On all 38 plant pages the writing goes round the drawing and never over it, so the drawing was on the page first.
 
 **What others say (their claims, summarised in our words):**
 
