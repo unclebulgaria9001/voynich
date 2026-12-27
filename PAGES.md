@@ -2109,6 +2109,8 @@ A round diagram near the middle of the page, made of several circles drawn one i
 
 **Not sure about:** I could not tell how many text rings there are, as the faint circle lines are close together. The figures are small and light.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** one wheel, brown ink only. Four bands of writing. At the centre a cloud-like shape with 8 lobes and a ring-and-dot middle, and 4 half-figures around it (one seen from behind). About 8 short words fan out between the figures. A hook-shaped mark sits alone at the lower right of the page.
+
 **What others say (their claims, summarised in our words):**
 
 - Circular diagram with four rings of writing, a small flower in the centre and four small figures around it, one holding a ring or ball. An odd symbol at lower right. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f57v), René Zandbergen.
@@ -2130,6 +2132,10 @@ A page of brown handwriting with only three tiny drawings. Each drawing is a sma
 
 **Not sure about:** The star point counts are approximate.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** writing only, 3 paragraphs (15, 10 and 16 lines). A star in the left margin at the start of each. A thin line runs from the first star to the first sign of paragraph 1. The first three lines of paragraph 1 are set in to the right. Stretched tall signs with long bars sit over the first lines of paragraphs 2 and 3.
+
+**Correction to the description above:** star points are 6, 7 and 8 from top to bottom, as voynich.nu says, not 7, 8, 8. The lower two have a ring at the centre; the top one does not. Paragraphs are 15, 10 and 16 lines.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only page with three small star drawings in the margin, one beside each paragraph, with six, seven and eight points. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f58r), René Zandbergen.
@@ -2148,6 +2154,10 @@ A page of brown handwriting with one small drawing: a seven-pointed star at the 
 **Counts:** stars: 1 (high); text blocks: 4 (high); lines of text: 33 (medium)
 
 **Not sure about:** The green painting at the right edge belongs to the neighbouring page.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** writing only, 4 paragraphs (21 lines plus a centred three-word closing line, then 6, 5 and 6). One star at the top left, with a line trailing down to the first sign.
+
+**Correction to the description above:** the star has 6 points, not 7. Paragraphs are 21 lines plus a centred closing line, then 6, 5 and 6.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2170,6 +2180,8 @@ One large plant fills the page. At the bottom is a thick, round, red-brown root 
 
 **Possible plant matches (guesses, not identifications):** *Filipendula vulgaris* (dropwort) — 1 published, 2 AI; *Alchemilla vulgaris* (lady's mantle) — 1 published; *Astrantia* (masterwort) — 1 published; *Comarum palustre* (marsh cinquefoil) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** one plant fills the page: about 15 toothed leaves, about 20 star-shaped flowers, a red-brown root that branches into a chain of about 10 bulbs. One three-word label left of the stem base. No other text.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant fills the page with bulbous roots and frilly leaves like f57r, with many small unpainted star-like flowers. Geranium, rue and dropwort suggested. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f65r), René Zandbergen.
@@ -2191,6 +2203,10 @@ One tall plant with a green stem that splits into many thin branches. It has alm
 
 **Possible plant matches (guesses, not identifications):** *Matricaria chamomilla* (chamomile) — 2 published; *Scandix pecten-veneris* (Venus' comb) — 2 published; *Centaurea cyanus* (cornflower) — 1 published, 1 AI; *Anthemis* (chamomile) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** one plant, about 35 round green heads and one blue flower at the top. 2 paragraphs of 3 lines, low on the page, each split by the stem. (The column of words at the right edge of the photograph is the next page showing.)
+
+**Correction to the description above:** two paragraphs of 3 lines, not "about five lines each". The "column of short lines down the right edge" and the "tiny jar" belong to 66r, showing beside it.
+
 **What others say (their claims, summarised in our words):**
 
 - Large plant with small flowers and one bigger trumpet-like bloom; two short centred paragraphs low on the page. Chamomile suggested. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f65v), René Zandbergen.
@@ -2209,6 +2225,10 @@ Mostly a page of writing. A column of single words and single signs runs down th
 **Counts:** text blocks: 1 (high); lines of text: 28 (medium); small figures: 1 (high); small circles: 2 (high); small jars: 1 (medium)
 
 **Not sure about:** The faint blue wash in the middle is hard to read and may be bleed-through.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** text page. Far left: a column of 15 single words, about one every two lines. Next to it: a column of 34 single signs, about one per line of text. Then 5 paragraphs (7, 6, 4, 3 and 12 lines). Bottom left: a small figure lying on its back with knees raised, two round things, a small pot, a line of three words in the manuscript's script above the figure, and three short words in ordinary letters beside the round things.
+
+**Correction to the description above:** 5 paragraphs, 32 lines. The margin has 15 words and 34 signs. The three words near the figure's round things are in ordinary letters, and there is a further line of three words in the manuscript's script above the figure.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2233,6 +2253,10 @@ A small plant under a block of writing. A thick green stem rises from a red-brow
 
 **Possible plant matches (guesses, not identifications):** *Aristolochia* (birthwort) — 1 published; *Primula* (primrose) — 1 published; *Satureja montana* (Winter Savory) — 1 published; *Aconitum napellus* (Monkshood) — 1 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** text first (3 paragraphs: 5, 3 and 5 full-width lines), plant below with three fans of striped leaves and two small blue flowers. Gathering mark at the lower right. Faint sketch lines at the lower left.
+
+**Correction to the description above:** 13 lines in 3 paragraphs, not 12 in four.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with unusual small roots, two flowers low down and stacked curling leaves alternating green and white. Scribbles lower left resemble another folio. Gathering mark lower right. Source: [voynich.nu](https://www.voynich.nu/q08/index.html#f66v), René Zandbergen.
@@ -2253,6 +2277,10 @@ A two-page spread of two round diagrams. The left page has a pale face inside a 
 **A cautious guess:** It may show a pair of calendar or sky wheels.
 
 **Not sure about:** The photograph shows a spread, not one page. The right page may be a different leaf from 67r. Counts are rough.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** four lines of text, then a wheel with a face in a crescent, a blue-and-red star, a ring of petals full of tiny stars, a ring of wedges holding a word or stars in turn, and three rings of writing. Right (67r2): outer band of tick marks, 12 red words, 12 wedges of writing, 12 moon faces each with a word, a small star at the centre with 8 words around it, and three lines below (the middle one red).
+
+**Correction to the description above:** left wheel has 12 points (not 16), 24 wedges of which 12 hold a word, and 3 rings of writing (not 2). Right wheel has 12 wedges (not 10), 12 moons (not 14), and a centre star of 8 rays (not 9).
 
 **What others say (their claims, summarised in our words):**
 
@@ -2275,6 +2303,10 @@ A two-page spread. The right page has a round diagram. At the centre is a face w
 
 **Not sure about:** This is a spread. The left diagram is faint and partly hidden by the page edge.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** a face with wavy rays, 17 spokes of writing with stars between them, a rim of boxed words. Left (67v2): a green-cornered square with a swirl, 8 arms with writing, groups of small faces in the four corners (one corner is a painted disc in green, blue and red), a two-line text on each of the four sides.
+
+**Correction to the description above:** the sun wheel has 39 stars and 12 boxed rim words (not 20 boxes), with 17 spokes. The left panel has a two-line text on each of its four sides, not one three-line block.
+
 **What others say (their claims, summarised in our words):**
 
 - Fold-out. One panel: sun face with wavy rays in a circle of 17 star-filled segments, mostly yellow and three blue. Other: a diagram with a green square, radiating lines and face-bearing corner circles. Source: [voynich.nu](https://www.voynich.nu/q09/index.html#f67v), René Zandbergen.
@@ -2296,6 +2328,10 @@ A fold-out of three panels. The left panel has about thirty gold stars with a wo
 
 **Not sure about:** All star counts are approximate.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 29 stars each with a word, a face at the top and a face in a crescent at the bottom. 68r2: about 59 stars, 24 with a word, a face at the top and at the bottom. 68r3: a face at the centre, 8 sectors divided by spokes of writing, crowded with stars and nearly empty in turn; one sector holds a tight cluster of 7 tiny stars on a curved line.
+
+**Correction to the description above:** left panel 29 stars. Right panel 8 sectors, not 7; the "tiny green plant" is a cluster of 7 tiny stars on a curved line.
+
 **What others say (their claims, summarised in our words):**
 
 - Wider three-part fold-out. A panel with sun at top and moon at bottom among 29 stars; one with a moon among stars; one with seven stars linked to a moon, perhaps the Pleiades or planets. Source: [voynich.nu](https://www.voynich.nu/q09/index.html#f68r), René Zandbergen.
@@ -2316,6 +2352,10 @@ A fold-out of three panels. The left panel has a swirl. A wavy-edged ring dotted
 **A cautious guess:** It may show diagrams of the sky or a calendar.
 
 **Not sure about:** Counts are rough.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** four lines of text; a circle split in three at the centre, a wide scalloped band with blue dots and stars, four curved bands of writing sweeping outward. 68v2 (middle): five lines of text; a blue flower, 8 spokes, sectors crowded with stars and holding one star in turn. 68v1 (right): a face, a blue star of points, starry petals, a ring of wedges holding words or stars in turn, two rings of writing.
+
+**Correction to the description above:** left panel has 4 curved bands, not 7 arms (one catalogue says 8). Middle panel has 8 petals and 8 spokes with 39 stars, not 7, 12 and 50. Right panel has 16 wedges, not 20.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2350,6 +2390,8 @@ A round diagram made of rings, shown in the right-hand part of a wide fold-out. 
 
 **Not sure about:** Figure and star counts are rough. Some figures are upside down because they sit around the wheel.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two fish at the centre with two stars; a band of tick marks; an inner ring of 10 figures and an outer ring of 19, nearly all in tubs, each with a star and a word. goat-like animal at a bush; inner ring of 5 figures, outer ring of 10, all in tubs, each with a star and a word. Gathering mark at the lower right.
+
 **What others say (their claims, summarised in our words):**
 
 - Zodiac fold-out parts: Pisces with two fish and linked stars plus two rings of 29 nymphs in tubs; and Aries (dark) as a green sheep or goat eating from a bush with 15 nymphs. March and April added later in a different hand. Source: [voynich.nu](https://www.voynich.nu/q10/index.html#f70v), René Zandbergen.
@@ -2371,6 +2413,8 @@ A round diagram with a small circle in the middle. In it stands a four-legged an
 
 **Not sure about:** Counts of women and stars are rough.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** two fish at the centre with two stars; a band of tick marks; an inner ring of 10 figures and an outer ring of 19, nearly all in tubs, each with a star and a word. goat-like animal at a bush; inner ring of 5 figures, outer ring of 10, all in tubs, each with a star and a word. Gathering mark at the lower right.
+
 **What others say (their claims, summarised in our words):**
 
 - Zodiac fold-out parts: Pisces with two fish and linked stars plus two rings of 29 nymphs in tubs; and Aries (dark) as a green sheep or goat eating from a bush with 15 nymphs. March and April added later in a different hand. Source: [voynich.nu](https://www.voynich.nu/q10/index.html#f70v), René Zandbergen.
@@ -2391,6 +2435,10 @@ A round diagram with three bands. In the central circle stands a pale animal wit
 **A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
 
 **Not sure about:** Counts are rough.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** pale goat-like animal; inner ring of 5 and outer ring of 10 clothed figures in tubs, each with a star and a word. Three rings of writing.
+
+**Correction to the description above:** the rings hold 10 and 5 figures, not about ten each.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2431,6 +2479,8 @@ A round diagram drawn mostly in thin brown lines. At the centre is a small blue-
 
 **Not sure about:** The women overlap, so the total is a rough guess.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** small animal with a curled tail under a large star; 4 figures above the wheel, an outer ring of 16 and an inner ring of 10. No tubs. Drawn in thin brown line.
+
 **What others say (their claims, summarised in our words):**
 
 - Scorpius as a four-legged curly-tailed animal more like a lizard, a central star joined to its mouth, thirty small nymphs holding stars. November in a French-like later hand. Source: [voynich.nu](https://www.voynich.nu/q12/index.html#f73r), René Zandbergen.
@@ -2451,6 +2501,8 @@ A round diagram drawn mostly in thin brown lines. At the centre is a small man i
 **A cautious guess:** It may show one sign of a zodiac-style calendar wheel.
 
 **Not sure about:** The figures overlap, so the total is a rough guess.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** man with a crossbow at the centre; 4 figures above the wheel, outer ring of 16, inner ring of 10. No tubs. An ink blot and a curved mark at the upper left. On every wheel the writing is fitted inside drawn bands, wedges and circles, so the frame was drawn first. Unlike the plant pages, a lot of writing here sits inside the drawing.
 
 **What others say (their claims, summarised in our words):**
 
