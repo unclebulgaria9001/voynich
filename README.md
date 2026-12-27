@@ -15,6 +15,10 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 [FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md): the tests run, the plain counts, two separate counts of the recipe-page pictures, the description of every page, thirteen models' stories of what the pictures show, and the leads that came out of it.
 
+## The word list
+
+[WORDS.md](WORDS.md): every word on the open pages, how often it occurs and which pages it is on, as tables you can search.
+
 ## See the pages yourself
 
 - **What is drawn on every page, in plain words, with a direct link to each picture:** [PAGES.md](PAGES.md). 161 photographs are described; the held-back pages have links only for now.
