@@ -1,0 +1,765 @@
+{
+ "what": "picture-count recipe tests, frozen plan (PICREC-PLAN.md). Structure only: no statistic on any real passage or label.",
+ "open recipe pages": [
+  "f88r",
+  "f88v",
+  "f89r1",
+  "f89r2",
+  "f89v2",
+  "f89v1",
+  "f100r",
+  "f100v",
+  "f101r",
+  "f101v"
+ ],
+ "held-back recipe pages (never loaded)": [
+  "f99r",
+  "f99v",
+  "f102r1",
+  "f102r2",
+  "f102v2",
+  "f102v1"
+ ],
+ "typed shape": {
+  "f88r": {
+   "runs": [
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    5,
+    5,
+    6
+   ]
+  },
+  "f88v": {
+   "runs": [
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    5,
+    6,
+    6
+   ]
+  },
+  "f89r1": {
+   "runs": [
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    5,
+    4,
+    5
+   ]
+  },
+  "f89r2": {
+   "runs": [
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 2
+    }
+   ],
+   "paragraph lines": [
+    3,
+    4,
+    7
+   ]
+  },
+  "f89v2": {
+   "runs": [
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    4,
+    4,
+    4
+   ]
+  },
+  "f89v1": {
+   "runs": [
+    {
+     "plant": 3,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    8,
+    8
+   ]
+  },
+  "f100r": {
+   "runs": [
+    {
+     "plant": 13,
+     "jar": 0
+    },
+    {
+     "plant": 6,
+     "jar": 0
+    }
+   ],
+   "paragraph lines": [
+    4,
+    6
+   ]
+  },
+  "f100v": {
+   "runs": [
+    {
+     "plant": 14,
+     "jar": 0
+    }
+   ],
+   "paragraph lines": [
+    9
+   ]
+  },
+  "f101r": {
+   "runs": [],
+   "paragraph lines": [
+    2,
+    4,
+    4
+   ]
+  },
+  "f101v": {
+   "runs": [
+    {
+     "plant": 18,
+     "jar": 0
+    }
+   ],
+   "paragraph lines": [
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "join": {
+  "f88r": {
+   "groups": [
+    {
+     "rows": [
+      1
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      2
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": [
+       2
+      ],
+      "two": [
+       2
+      ]
+     }
+    },
+    {
+     "rows": [
+      3
+     ],
+     "paras": [
+      2
+     ],
+     "blocks": {
+      "one": [
+       3
+      ],
+      "two": [
+       3
+      ]
+     }
+    }
+   ],
+   "unmatched rows": [
+    4
+   ]
+  },
+  "f88v": {
+   "groups": [
+    {
+     "rows": [
+      1
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      2
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": [
+       2
+      ],
+      "two": [
+       2
+      ]
+     }
+    },
+    {
+     "rows": [
+      3
+     ],
+     "paras": [
+      2
+     ],
+     "blocks": {
+      "one": [
+       3
+      ],
+      "two": [
+       3
+      ]
+     }
+    }
+   ],
+   "unmatched rows": []
+  },
+  "f89r1": {
+   "groups": [
+    {
+     "rows": [
+      1
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      2
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": [
+       2
+      ],
+      "two": [
+       2
+      ]
+     }
+    },
+    {
+     "rows": [
+      3
+     ],
+     "paras": [
+      2
+     ],
+     "blocks": {
+      "one": [
+       3
+      ],
+      "two": [
+       3
+      ]
+     }
+    }
+   ],
+   "unmatched rows": []
+  },
+  "f89r2": {
+   "groups": [
+    {
+     "rows": [
+      1
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      2
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": [
+       2
+      ],
+      "two": [
+       [
+        2,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "rows": [
+      3
+     ],
+     "paras": [
+      2
+     ],
+     "blocks": {
+      "one": [
+       [
+        3,
+        4
+       ]
+      ],
+      "two": [
+       [
+        4,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "rows": [
+      4
+     ],
+     "paras": [],
+     "blocks": {
+      "one": [],
+      "two": []
+     }
+    }
+   ],
+   "unmatched rows": []
+  },
+  "f89v2": {
+   "groups": [
+    {
+     "rows": [
+      1
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      2
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": "joint",
+      "two": "joint"
+     }
+    },
+    {
+     "rows": [
+      3
+     ],
+     "paras": [
+      2
+     ],
+     "blocks": {
+      "one": "joint",
+      "two": "joint"
+     }
+    }
+   ],
+   "joint": {
+    "paras": [
+     1,
+     2
+    ],
+    "blocks": {
+     "one": [
+      [
+       2,
+       3,
+       4
+      ]
+     ],
+     "two": [
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   },
+   "unmatched rows": []
+  },
+  "f89v1": {
+   "groups": [
+    {
+     "rows": [
+      1
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      2
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": [
+       2
+      ]
+     }
+    }
+   ],
+   "unmatched rows": [],
+   "counted by": [
+    "one"
+   ]
+  },
+  "f100r": {
+   "groups": [
+    {
+     "rows": [
+      1,
+      2
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    },
+    {
+     "rows": [
+      3
+     ],
+     "paras": [
+      1
+     ],
+     "blocks": {
+      "one": [
+       2
+      ],
+      "two": [
+       2
+      ]
+     }
+    }
+   ],
+   "unmatched rows": []
+  },
+  "f100v": {
+   "groups": [
+    {
+     "rows": [
+      1,
+      2,
+      3
+     ],
+     "paras": [
+      0
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    }
+   ],
+   "unmatched rows": []
+  },
+  "f101r": {
+   "groups": [],
+   "unmatched rows": [
+    1,
+    2,
+    3
+   ],
+   "text only": {
+    "paras": [
+     [
+      0,
+      1
+     ],
+     [
+      2
+     ]
+    ],
+    "blocks": {
+     "one": [
+      1,
+      2
+     ],
+     "two": [
+      1,
+      2
+     ]
+    }
+   }
+  },
+  "f101v": {
+   "groups": [
+    {
+     "rows": [
+      1,
+      2,
+      3
+     ],
+     "paras": [
+      0,
+      1,
+      2
+     ],
+     "blocks": {
+      "one": [
+       1
+      ],
+      "two": [
+       1
+      ]
+     }
+    }
+   ],
+   "unmatched rows": []
+  }
+ },
+ "Q1 counts": {
+  "units": 17,
+  "pages": 6,
+  "pages that vary in drawings": {
+   "one": 6,
+   "two": 5
+  },
+  "rows of drawings behind the units": 18,
+  "drawings behind the units": {
+   "one": 74,
+   "two": 71
+  },
+  "arrangements in the exact null": 15552
+ },
+ "Q2 counts": {
+  "frozen rule (unsure left out)": {
+   "aligned rows on labelled pages": 20,
+   "drawings with an agreed label status": 66,
+   "of which with no label": 6,
+   "rows with both a labelled and an unlabelled drawing (the only rows a within-row test can use)": 0,
+   "those rows": [],
+   "drawings in those rows": 0,
+   "drawings with an agreed kind other than whole-plant": 1,
+   "unlabelled drawings by row": {
+    "f88r row 4": 1,
+    "f101v row 3": 5
+   }
+  },
+  "unsure counted as no label": {
+   "aligned rows on labelled pages": 20,
+   "drawings with an agreed label status": 67,
+   "of which with no label": 7,
+   "rows with both a labelled and an unlabelled drawing (the only rows a within-row test can use)": 1,
+   "those rows": [
+    "f89r1 row 3"
+   ],
+   "drawings in those rows": 3,
+   "drawings with an agreed kind other than whole-plant": 2,
+   "unlabelled drawings by row": {
+    "f88r row 4": 1,
+    "f89r1 row 3": 1,
+    "f101v row 3": 5
+   }
+  }
+ },
+ "Q3 counts": {
+  "groups on pages both counters described": 20,
+  "groups where labels and labelled drawings match one to one for both counters": 4,
+  "those groups": [
+   {
+    "page": "f88v",
+    "group": 2,
+    "labels": 3,
+    "agreed kinds": {
+     "whole-plant": 3
+    }
+   },
+   {
+    "page": "f88v",
+    "group": 3,
+    "labels": 3,
+    "agreed kinds": {
+     "whole-plant": 3
+    }
+   },
+   {
+    "page": "f89r1",
+    "group": 1,
+    "labels": 4,
+    "agreed kinds": {
+     "whole-plant": 4
+    }
+   },
+   {
+    "page": "f89r2",
+    "group": 1,
+    "labels": 4,
+    "agreed kinds": {
+     "whole-plant": 4
+    }
+   }
+  ],
+  "labels in them": 14,
+  "of which on a drawing whose kind both counters call something other than whole-plant": 0
+ },
+ "tests": [
+  "Q1_words"
+ ],
+ "test count": 1,
+ "alpha (Holm over all counted tests)": 0.05,
+ "power gate": 0.6,
+ "Q1 power at the strong tie (from the proof)": 0.7595,
+ "Q1 false alarm (from the proof)": 0.0268,
+ "Q2 power at strong with the real margins (from the proof)": 0.0,
+ "worth running": {
+  "Q1": true,
+  "Q2": false,
+  "Q3": false
+ },
+ "fixed verdicts before the run": {
+  "Q2": "cannot tell",
+  "Q3": "cannot tell"
+ },
+ "sha256": {
+  "src/picrec_real.py": "2ca7e27e47e8ef7a5983a5a27fc36b34de17b2f17ff86af99f5d981a806ae317",
+  "src/picrec_core.py": "b3e112434e20391446c76937e8e969465965dc08d85be3dae97401e6d685057f",
+  "src/loader.py": "a9f70aab54527d3f1601826ffde2f0e4e8f6f1cd1b357642f4e53f8261dfe9ea",
+  "results/blindcount/counter_one.json": "b9fbd64d0a5680f459e9ef1f393d26046f781e5d15f21636d5dfa4eb53dec740",
+  "results/blindcount/counter_two.json": "909255a72bcfdecc3d3a0f32fbff4b32345dfa8449d55cab0952b8be11650533",
+  "results/picrec_planted.json": "63dd3972dfbd692eaee06c484fd9064854c6134da53252a1c094f1200cb044b6"
+ },
+ "sha256 for the record (not checked by the run)": {
+  "src/picrec_plant.py": "e61d353f0f004654fd97283753a65bd6e91187412de34c5b83d9e5c222b59668",
+  "src/picrec_join.py": "995cc765eeb6d2e71f389c30a92ec25e2c8e9feedaa57e558b9096e3c3b899ff",
+  "src/picrec_plan.py": "ae73a67d120bd79d6e63c81e131fe007e0d741be69a0637c2d7ca5bc4bf0009f",
+  "results/picrec_join.json": "ff834837c709f3a8901eb5d39cfb87fed450fea9fa5b4dd29e14b52050cec85c"
+ }
+}

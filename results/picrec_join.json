@@ -1,0 +1,1714 @@
+{
+ "what": "join of the two picture counts to the typed copy (PICREC-PLAN.md). Structure only: label counts and paragraph line counts; no paragraph word count, no statistic.",
+ "panel to page": {
+  "160_88r.jpg panel 1": "f88r",
+  "161_88v_and_89r.jpg panel 1": "f88v",
+  "161_88v_and_89r.jpg panel 2": "f89r1",
+  "161_88v_and_89r.jpg panel 3": "f89r2",
+  "162_89v_part.jpg panel 1": "f89v2",
+  "163_89v_part_and_90r.jpg panel 1": "f89v1",
+  "176_100r.jpg panel 1": "f100r",
+  "177_100v_and_101r.jpg panel 1": "f100v",
+  "177_100v_and_101r.jpg panel 2": "f101r",
+  "178_101v_part.jpg panel 1": "f101v"
+ },
+ "counter folio guesses": {
+  "one": {
+   "f88r": "88r",
+   "f88v": "88v",
+   "f89r1": "89r (first part)",
+   "f89r2": "89r (second part, fold-out)",
+   "f89v2": "89v (part)",
+   "f89v1": "89v (another part)",
+   "f100r": "100r",
+   "f100v": "100v",
+   "f101r": "101r (fold-out)",
+   "f101v": "101v (part)"
+  },
+  "two": {
+   "f88r": "88r",
+   "f88v": "88v",
+   "f89r1": "89r (left part)",
+   "f89r2": "89r (fold-out part)",
+   "f89v2": "89v",
+   "f100r": "100r",
+   "f100v": "100v",
+   "f101r": "101r",
+   "f101v": "101v"
+  }
+ },
+ "typed shape (label runs; paragraph lines)": {
+  "f88r": {
+   "runs": [
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    5,
+    5,
+    6
+   ]
+  },
+  "f88v": {
+   "runs": [
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    5,
+    6,
+    6
+   ]
+  },
+  "f89r1": {
+   "runs": [
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 3,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    5,
+    4,
+    5
+   ]
+  },
+  "f89r2": {
+   "runs": [
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 2
+    }
+   ],
+   "paragraph lines": [
+    3,
+    4,
+    7
+   ]
+  },
+  "f89v2": {
+   "runs": [
+    {
+     "plant": 5,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    4,
+    4,
+    4
+   ]
+  },
+  "f89v1": {
+   "runs": [
+    {
+     "plant": 3,
+     "jar": 1
+    },
+    {
+     "plant": 4,
+     "jar": 1
+    }
+   ],
+   "paragraph lines": [
+    8,
+    8
+   ]
+  },
+  "f100r": {
+   "runs": [
+    {
+     "plant": 13,
+     "jar": 0
+    },
+    {
+     "plant": 6,
+     "jar": 0
+    }
+   ],
+   "paragraph lines": [
+    4,
+    6
+   ]
+  },
+  "f100v": {
+   "runs": [
+    {
+     "plant": 14,
+     "jar": 0
+    }
+   ],
+   "paragraph lines": [
+    9
+   ]
+  },
+  "f101r": {
+   "runs": [],
+   "paragraph lines": [
+    2,
+    4,
+    4
+   ]
+  },
+  "f101v": {
+   "runs": [
+    {
+     "plant": 18,
+     "jar": 0
+    }
+   ],
+   "paragraph lines": [
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "join table": [
+  {
+   "page": "f88r",
+   "group": 1,
+   "counter rows": [
+    1
+   ],
+   "typed plant labels": 5,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 5,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 5,
+   "drawings with a word beside, yes (one)": 5,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 6,
+   "drawings (two)": 6,
+   "drawings with a word beside, yes (two)": 6,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 5,
+   "used in Q1": true
+  },
+  {
+   "page": "f88r",
+   "group": 2,
+   "counter rows": [
+    2
+   ],
+   "typed plant labels": 5,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 5,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 5,
+   "drawings with a word beside, yes (one)": 4,
+   "drawings with a word beside, unsure (one)": 1,
+   "counter block lines (one)": 5,
+   "drawings (two)": 4,
+   "drawings with a word beside, yes (two)": 4,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 5,
+   "used in Q1": true
+  },
+  {
+   "page": "f88r",
+   "group": 3,
+   "counter rows": [
+    3
+   ],
+   "typed plant labels": 3,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    3
+   ],
+   "typed paragraph lines": 6,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 2,
+   "drawings with a word beside, yes (one)": 2,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 6,
+   "drawings (two)": 2,
+   "drawings with a word beside, yes (two)": 2,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 6,
+   "used in Q1": true
+  },
+  {
+   "page": "f88v",
+   "group": 1,
+   "counter rows": [
+    1
+   ],
+   "typed plant labels": 5,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 5,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 4,
+   "drawings with a word beside, yes (one)": 4,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 5,
+   "drawings (two)": 3,
+   "drawings with a word beside, yes (two)": 3,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 5,
+   "used in Q1": true
+  },
+  {
+   "page": "f88v",
+   "group": 2,
+   "counter rows": [
+    2
+   ],
+   "typed plant labels": 3,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 6,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 6,
+   "drawings (two)": 3,
+   "drawings with a word beside, yes (two)": 3,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 6,
+   "used in Q1": true
+  },
+  {
+   "page": "f88v",
+   "group": 3,
+   "counter rows": [
+    3
+   ],
+   "typed plant labels": 3,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    3
+   ],
+   "typed paragraph lines": 6,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 6,
+   "drawings (two)": 3,
+   "drawings with a word beside, yes (two)": 3,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 6,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r1",
+   "group": 1,
+   "counter rows": [
+    1
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 5,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 4,
+   "drawings with a word beside, yes (one)": 4,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 6,
+   "drawings (two)": 4,
+   "drawings with a word beside, yes (two)": 4,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 6,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r1",
+   "group": 2,
+   "counter rows": [
+    2
+   ],
+   "typed plant labels": 5,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 4,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 4,
+   "drawings (two)": 2,
+   "drawings with a word beside, yes (two)": 2,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 5,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r1",
+   "group": 3,
+   "counter rows": [
+    3
+   ],
+   "typed plant labels": 3,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    3
+   ],
+   "typed paragraph lines": 5,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 2,
+   "drawings with a word beside, unsure (one)": 1,
+   "counter block lines (one)": 5,
+   "drawings (two)": 3,
+   "drawings with a word beside, yes (two)": 2,
+   "drawings with a word beside, unsure (two)": 1,
+   "counter block lines (two)": 5,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r2",
+   "group": 1,
+   "counter rows": [
+    1
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 3,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 4,
+   "drawings with a word beside, yes (one)": 4,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 3,
+   "drawings (two)": 4,
+   "drawings with a word beside, yes (two)": 4,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 4,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r2",
+   "group": 2,
+   "counter rows": [
+    2
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 4,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 2,
+   "drawings with a word beside, yes (one)": 2,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 4,
+   "drawings (two)": 2,
+   "drawings with a word beside, yes (two)": 1,
+   "drawings with a word beside, unsure (two)": 1,
+   "counter block lines (two)": 5,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r2",
+   "group": 3,
+   "counter rows": [
+    3
+   ],
+   "typed plant labels": 5,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    3
+   ],
+   "typed paragraph lines": 7,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 7,
+   "drawings with a word beside, yes (one)": 6,
+   "drawings with a word beside, unsure (one)": 1,
+   "counter block lines (one)": 7,
+   "drawings (two)": 6,
+   "drawings with a word beside, yes (two)": 6,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 7,
+   "used in Q1": true
+  },
+  {
+   "page": "f89r2",
+   "group": 4,
+   "counter rows": [
+    4
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 2,
+   "typed paragraphs": [],
+   "typed paragraph lines": 0,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "drawings (two)": 4,
+   "drawings with a word beside, yes (two)": 4,
+   "drawings with a word beside, unsure (two)": 0,
+   "used in Q1": false
+  },
+  {
+   "page": "f89v2",
+   "group": 1,
+   "counter rows": [
+    1
+   ],
+   "typed plant labels": 5,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 4,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 5,
+   "drawings with a word beside, yes (one)": 4,
+   "drawings with a word beside, unsure (one)": 1,
+   "counter block lines (one)": 4,
+   "drawings (two)": 5,
+   "drawings with a word beside, yes (two)": 5,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 4,
+   "used in Q1": true
+  },
+  {
+   "page": "f89v2",
+   "group": 2,
+   "counter rows": [
+    2
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 4,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "drawings (two)": 3,
+   "drawings with a word beside, yes (two)": 3,
+   "drawings with a word beside, unsure (two)": 0,
+   "used in Q1": true
+  },
+  {
+   "page": "f89v2",
+   "group": 3,
+   "counter rows": [
+    3
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    3
+   ],
+   "typed paragraph lines": 4,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 5,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 1,
+   "drawings (two)": 5,
+   "drawings with a word beside, yes (two)": 3,
+   "drawings with a word beside, unsure (two)": 2,
+   "used in Q1": true
+  },
+  {
+   "page": "f89v1",
+   "group": 1,
+   "counter rows": [
+    1
+   ],
+   "typed plant labels": 3,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 8,
+   "counted by": [
+    "one"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 8,
+   "used in Q1": false
+  },
+  {
+   "page": "f89v1",
+   "group": 2,
+   "counter rows": [
+    2
+   ],
+   "typed plant labels": 4,
+   "typed jar labels": 1,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 8,
+   "counted by": [
+    "one"
+   ],
+   "drawings (one)": 3,
+   "drawings with a word beside, yes (one)": 3,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 9,
+   "used in Q1": false
+  },
+  {
+   "page": "f100r",
+   "group": 1,
+   "counter rows": [
+    1,
+    2
+   ],
+   "typed plant labels": 13,
+   "typed jar labels": 0,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 4,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 11,
+   "drawings with a word beside, yes (one)": 10,
+   "drawings with a word beside, unsure (one)": 1,
+   "counter block lines (one)": 4,
+   "drawings (two)": 11,
+   "drawings with a word beside, yes (two)": 11,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 4,
+   "used in Q1": true
+  },
+  {
+   "page": "f100r",
+   "group": 2,
+   "counter rows": [
+    3
+   ],
+   "typed plant labels": 6,
+   "typed jar labels": 0,
+   "typed paragraphs": [
+    2
+   ],
+   "typed paragraph lines": 6,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 5,
+   "drawings with a word beside, yes (one)": 4,
+   "drawings with a word beside, unsure (one)": 1,
+   "counter block lines (one)": 6,
+   "drawings (two)": 5,
+   "drawings with a word beside, yes (two)": 5,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 6,
+   "used in Q1": true
+  },
+  {
+   "page": "f100v",
+   "group": 1,
+   "counter rows": [
+    1,
+    2,
+    3
+   ],
+   "typed plant labels": 14,
+   "typed jar labels": 0,
+   "typed paragraphs": [
+    1
+   ],
+   "typed paragraph lines": 9,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 13,
+   "drawings with a word beside, yes (one)": 13,
+   "drawings with a word beside, unsure (one)": 0,
+   "counter block lines (one)": 9,
+   "drawings (two)": 13,
+   "drawings with a word beside, yes (two)": 13,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 9,
+   "used in Q1": false
+  },
+  {
+   "page": "f101v",
+   "group": 1,
+   "counter rows": [
+    1,
+    2,
+    3
+   ],
+   "typed plant labels": 18,
+   "typed jar labels": 0,
+   "typed paragraphs": [
+    1,
+    2,
+    3
+   ],
+   "typed paragraph lines": 10,
+   "counted by": [
+    "one",
+    "two"
+   ],
+   "drawings (one)": 13,
+   "drawings with a word beside, yes (one)": 6,
+   "drawings with a word beside, unsure (one)": 2,
+   "counter block lines (one)": 10,
+   "drawings (two)": 13,
+   "drawings with a word beside, yes (two)": 8,
+   "drawings with a word beside, unsure (two)": 0,
+   "counter block lines (two)": 10,
+   "used in Q1": false
+  }
+ ],
+ "line checks": [
+  {
+   "page": "f88r",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 5,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f88r",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f88r",
+   "what": "group 2",
+   "counter": "one",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f88r",
+   "what": "group 2",
+   "counter": "two",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f88r",
+   "what": "group 3",
+   "counter": "one",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f88r",
+   "what": "group 3",
+   "counter": "two",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f88v",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f88v",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f88v",
+   "what": "group 2",
+   "counter": "one",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f88v",
+   "what": "group 2",
+   "counter": "two",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f88v",
+   "what": "group 3",
+   "counter": "one",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f88v",
+   "what": "group 3",
+   "counter": "two",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f89r1",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 5,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f89r1",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 5,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f89r1",
+   "what": "group 2",
+   "counter": "one",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f89r1",
+   "what": "group 2",
+   "counter": "two",
+   "typed lines": 4,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f89r1",
+   "what": "group 3",
+   "counter": "one",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f89r1",
+   "what": "group 3",
+   "counter": "two",
+   "typed lines": 5,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f89r2",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 3,
+   "counter lines": 3,
+   "columns": false
+  },
+  {
+   "page": "f89r2",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 3,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f89r2",
+   "what": "group 2",
+   "counter": "one",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f89r2",
+   "what": "group 2",
+   "counter": "two",
+   "typed lines": 4,
+   "counter lines": 5,
+   "columns": true
+  },
+  {
+   "page": "f89r2",
+   "what": "group 3",
+   "counter": "one",
+   "typed lines": 7,
+   "counter lines": 7,
+   "columns": true
+  },
+  {
+   "page": "f89r2",
+   "what": "group 3",
+   "counter": "two",
+   "typed lines": 7,
+   "counter lines": 7,
+   "columns": true
+  },
+  {
+   "page": "f89v2",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f89v2",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f89v2",
+   "what": "groups 2 and 3 together",
+   "counter": "one",
+   "typed lines": 8,
+   "counter lines": 8,
+   "columns": true
+  },
+  {
+   "page": "f89v2",
+   "what": "groups 2 and 3 together",
+   "counter": "two",
+   "typed lines": 8,
+   "counter lines": 7,
+   "columns": true
+  },
+  {
+   "page": "f89v1",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 8,
+   "counter lines": 8,
+   "columns": false
+  },
+  {
+   "page": "f89v1",
+   "what": "group 2",
+   "counter": "one",
+   "typed lines": 8,
+   "counter lines": 9,
+   "columns": false
+  },
+  {
+   "page": "f100r",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f100r",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f100r",
+   "what": "group 2",
+   "counter": "one",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f100r",
+   "what": "group 2",
+   "counter": "two",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f100v",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 9,
+   "counter lines": 9,
+   "columns": false
+  },
+  {
+   "page": "f100v",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 9,
+   "counter lines": 9,
+   "columns": false
+  },
+  {
+   "page": "f101r",
+   "what": "text block 1 (no labels on the page)",
+   "counter": "one",
+   "typed lines": 6,
+   "counter lines": 6,
+   "columns": false
+  },
+  {
+   "page": "f101r",
+   "what": "text block 1 (no labels on the page)",
+   "counter": "two",
+   "typed lines": 6,
+   "counter lines": 5,
+   "columns": false
+  },
+  {
+   "page": "f101r",
+   "what": "text block 2 (no labels on the page)",
+   "counter": "one",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f101r",
+   "what": "text block 2 (no labels on the page)",
+   "counter": "two",
+   "typed lines": 4,
+   "counter lines": 4,
+   "columns": false
+  },
+  {
+   "page": "f101v",
+   "what": "group 1",
+   "counter": "one",
+   "typed lines": 10,
+   "counter lines": 10,
+   "columns": false
+  },
+  {
+   "page": "f101v",
+   "what": "group 1",
+   "counter": "two",
+   "typed lines": 10,
+   "counter lines": 10,
+   "columns": false
+  }
+ ],
+ "line agreement, single-column blocks": {
+  "checks": 37,
+  "same": 30,
+  "off by one": 7,
+  "off by more": 0
+ },
+ "line agreement, blocks in side-by-side columns": {
+  "checks": 5,
+  "same": 3,
+  "off by one": 2,
+  "off by more": 0
+ },
+ "labels against drawings": [
+  {
+   "page": "f88r",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 5,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 5
+  },
+  {
+   "page": "f88r",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 5,
+   "drawings": 6,
+   "drawings with a word beside (yes)": 6
+  },
+  {
+   "page": "f88r",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 5,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f88r",
+   "group": 2,
+   "counter": "two",
+   "typed plant labels": 5,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f88r",
+   "group": 3,
+   "counter": "one",
+   "typed plant labels": 3,
+   "drawings": 2,
+   "drawings with a word beside (yes)": 2
+  },
+  {
+   "page": "f88r",
+   "group": 3,
+   "counter": "two",
+   "typed plant labels": 3,
+   "drawings": 2,
+   "drawings with a word beside (yes)": 2
+  },
+  {
+   "page": "f88v",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 5,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f88v",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 5,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f88v",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f88v",
+   "group": 2,
+   "counter": "two",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f88v",
+   "group": 3,
+   "counter": "one",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f88v",
+   "group": 3,
+   "counter": "two",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89r1",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f89r1",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 4,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f89r1",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 5,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89r1",
+   "group": 2,
+   "counter": "two",
+   "typed plant labels": 5,
+   "drawings": 2,
+   "drawings with a word beside (yes)": 2
+  },
+  {
+   "page": "f89r1",
+   "group": 3,
+   "counter": "one",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 2
+  },
+  {
+   "page": "f89r1",
+   "group": 3,
+   "counter": "two",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 2
+  },
+  {
+   "page": "f89r2",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f89r2",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 4,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f89r2",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 2,
+   "drawings with a word beside (yes)": 2
+  },
+  {
+   "page": "f89r2",
+   "group": 2,
+   "counter": "two",
+   "typed plant labels": 4,
+   "drawings": 2,
+   "drawings with a word beside (yes)": 1
+  },
+  {
+   "page": "f89r2",
+   "group": 3,
+   "counter": "one",
+   "typed plant labels": 5,
+   "drawings": 7,
+   "drawings with a word beside (yes)": 6
+  },
+  {
+   "page": "f89r2",
+   "group": 3,
+   "counter": "two",
+   "typed plant labels": 5,
+   "drawings": 6,
+   "drawings with a word beside (yes)": 6
+  },
+  {
+   "page": "f89r2",
+   "group": 4,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89r2",
+   "group": 4,
+   "counter": "two",
+   "typed plant labels": 4,
+   "drawings": 4,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f89v2",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 5,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f89v2",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 5,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 5
+  },
+  {
+   "page": "f89v2",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89v2",
+   "group": 2,
+   "counter": "two",
+   "typed plant labels": 4,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89v2",
+   "group": 3,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89v2",
+   "group": 3,
+   "counter": "two",
+   "typed plant labels": 4,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89v1",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 3,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f89v1",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 4,
+   "drawings": 3,
+   "drawings with a word beside (yes)": 3
+  },
+  {
+   "page": "f100r",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 13,
+   "drawings": 11,
+   "drawings with a word beside (yes)": 10
+  },
+  {
+   "page": "f100r",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 13,
+   "drawings": 11,
+   "drawings with a word beside (yes)": 11
+  },
+  {
+   "page": "f100r",
+   "group": 2,
+   "counter": "one",
+   "typed plant labels": 6,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 4
+  },
+  {
+   "page": "f100r",
+   "group": 2,
+   "counter": "two",
+   "typed plant labels": 6,
+   "drawings": 5,
+   "drawings with a word beside (yes)": 5
+  },
+  {
+   "page": "f100v",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 14,
+   "drawings": 13,
+   "drawings with a word beside (yes)": 13
+  },
+  {
+   "page": "f100v",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 14,
+   "drawings": 13,
+   "drawings with a word beside (yes)": 13
+  },
+  {
+   "page": "f101v",
+   "group": 1,
+   "counter": "one",
+   "typed plant labels": 18,
+   "drawings": 13,
+   "drawings with a word beside (yes)": 6
+  },
+  {
+   "page": "f101v",
+   "group": 1,
+   "counter": "two",
+   "typed plant labels": 18,
+   "drawings": 13,
+   "drawings with a word beside (yes)": 8
+  }
+ ],
+ "groups where typed labels equal drawings with a word beside": {
+  "one": 6,
+  "two": 6
+ },
+ "groups compared": {
+  "one": 22,
+  "two": 20
+ },
+ "Q1 units": [
+  {
+   "page": "f88r",
+   "group": 1,
+   "drawings (one)": 5,
+   "drawings (two)": 6,
+   "typed paragraphs": [
+    1
+   ]
+  },
+  {
+   "page": "f88r",
+   "group": 2,
+   "drawings (one)": 5,
+   "drawings (two)": 4,
+   "typed paragraphs": [
+    2
+   ]
+  },
+  {
+   "page": "f88r",
+   "group": 3,
+   "drawings (one)": 2,
+   "drawings (two)": 2,
+   "typed paragraphs": [
+    3
+   ]
+  },
+  {
+   "page": "f88v",
+   "group": 1,
+   "drawings (one)": 4,
+   "drawings (two)": 3,
+   "typed paragraphs": [
+    1
+   ]
+  },
+  {
+   "page": "f88v",
+   "group": 2,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "typed paragraphs": [
+    2
+   ]
+  },
+  {
+   "page": "f88v",
+   "group": 3,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "typed paragraphs": [
+    3
+   ]
+  },
+  {
+   "page": "f89r1",
+   "group": 1,
+   "drawings (one)": 4,
+   "drawings (two)": 4,
+   "typed paragraphs": [
+    1
+   ]
+  },
+  {
+   "page": "f89r1",
+   "group": 2,
+   "drawings (one)": 3,
+   "drawings (two)": 2,
+   "typed paragraphs": [
+    2
+   ]
+  },
+  {
+   "page": "f89r1",
+   "group": 3,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "typed paragraphs": [
+    3
+   ]
+  },
+  {
+   "page": "f89r2",
+   "group": 1,
+   "drawings (one)": 4,
+   "drawings (two)": 4,
+   "typed paragraphs": [
+    1
+   ]
+  },
+  {
+   "page": "f89r2",
+   "group": 2,
+   "drawings (one)": 2,
+   "drawings (two)": 2,
+   "typed paragraphs": [
+    2
+   ]
+  },
+  {
+   "page": "f89r2",
+   "group": 3,
+   "drawings (one)": 7,
+   "drawings (two)": 6,
+   "typed paragraphs": [
+    3
+   ]
+  },
+  {
+   "page": "f89v2",
+   "group": 1,
+   "drawings (one)": 5,
+   "drawings (two)": 5,
+   "typed paragraphs": [
+    1
+   ]
+  },
+  {
+   "page": "f89v2",
+   "group": 2,
+   "drawings (one)": 3,
+   "drawings (two)": 3,
+   "typed paragraphs": [
+    2
+   ]
+  },
+  {
+   "page": "f89v2",
+   "group": 3,
+   "drawings (one)": 5,
+   "drawings (two)": 5,
+   "typed paragraphs": [
+    3
+   ]
+  },
+  {
+   "page": "f100r",
+   "group": 1,
+   "drawings (one)": 11,
+   "drawings (two)": 11,
+   "typed paragraphs": [
+    1
+   ]
+  },
+  {
+   "page": "f100r",
+   "group": 2,
+   "drawings (one)": 5,
+   "drawings (two)": 5,
+   "typed paragraphs": [
+    2
+   ]
+  }
+ ],
+ "Q1 counts": {
+  "units": 17,
+  "pages": 6,
+  "pages that vary in drawings": {
+   "one": 6,
+   "two": 5
+  },
+  "rows of drawings behind the units": 18,
+  "drawings behind the units": {
+   "one": 74,
+   "two": 71
+  },
+  "arrangements in the exact null": 15552
+ },
+ "Q2 counts": {
+  "frozen rule (unsure left out)": {
+   "aligned rows on labelled pages": 20,
+   "drawings with an agreed label status": 66,
+   "of which with no label": 6,
+   "rows with both a labelled and an unlabelled drawing (the only rows a within-row test can use)": 0,
+   "those rows": [],
+   "drawings in those rows": 0,
+   "drawings with an agreed kind other than whole-plant": 1,
+   "unlabelled drawings by row": {
+    "f88r row 4": 1,
+    "f101v row 3": 5
+   }
+  },
+  "unsure counted as no label": {
+   "aligned rows on labelled pages": 20,
+   "drawings with an agreed label status": 67,
+   "of which with no label": 7,
+   "rows with both a labelled and an unlabelled drawing (the only rows a within-row test can use)": 1,
+   "those rows": [
+    "f89r1 row 3"
+   ],
+   "drawings in those rows": 3,
+   "drawings with an agreed kind other than whole-plant": 2,
+   "unlabelled drawings by row": {
+    "f88r row 4": 1,
+    "f89r1 row 3": 1,
+    "f101v row 3": 5
+   }
+  }
+ },
+ "Q3 counts": {
+  "groups on pages both counters described": 20,
+  "groups where labels and labelled drawings match one to one for both counters": 4,
+  "those groups": [
+   {
+    "page": "f88v",
+    "group": 2,
+    "labels": 3,
+    "agreed kinds": {
+     "whole-plant": 3
+    }
+   },
+   {
+    "page": "f88v",
+    "group": 3,
+    "labels": 3,
+    "agreed kinds": {
+     "whole-plant": 3
+    }
+   },
+   {
+    "page": "f89r1",
+    "group": 1,
+    "labels": 4,
+    "agreed kinds": {
+     "whole-plant": 4
+    }
+   },
+   {
+    "page": "f89r2",
+    "group": 1,
+    "labels": 4,
+    "agreed kinds": {
+     "whole-plant": 4
+    }
+   }
+  ],
+  "labels in them": 14,
+  "of which on a drawing whose kind both counters call something other than whole-plant": 0
+ }
+}

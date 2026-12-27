@@ -20,3 +20,13 @@ src/rowlab_planted_summary.py -text
 src/rowlab_plan.py -text
 results/rowlab_plan.json -text
 results/rowlab_planted.json -text
+src/picrec_real.py -text
+src/picrec_core.py -text
+src/picrec_join.py -text
+src/picrec_plant.py -text
+src/picrec_plan.py -text
+results/picrec_join.json -text
+results/picrec_planted.json -text
+results/picrec_plan.json -text
+results/blindcount/counter_one.json -text
+results/blindcount/counter_two.json -text

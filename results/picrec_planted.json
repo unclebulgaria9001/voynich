@@ -1,0 +1,302 @@
+{
+ "what": "planted proof on fake passage lengths and fake labels with the real structure (PICREC-PLAN.md)",
+ "seed": 20261241,
+ "Q1 units": 17,
+ "Q1 arrangements (exact null)": 15552,
+ "Q1 readings per unit (tie_unsure)": {
+  "f88r group 1": [
+   5,
+   6
+  ],
+  "f88r group 2": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "f88r group 3": [
+   2,
+   3
+  ],
+  "f88v group 1": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "f88v group 2": [
+   3,
+   5
+  ],
+  "f88v group 3": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "f89r1 group 1": [
+   4
+  ],
+  "f89r1 group 2": [
+   2,
+   3
+  ],
+  "f89r1 group 3": [
+   3,
+   4
+  ],
+  "f89r2 group 1": [
+   4
+  ],
+  "f89r2 group 2": [
+   2,
+   3
+  ],
+  "f89r2 group 3": [
+   6,
+   7
+  ],
+  "f89v2 group 1": [
+   4,
+   5,
+   6
+  ],
+  "f89v2 group 2": [
+   3,
+   4
+  ],
+  "f89v2 group 3": [
+   4,
+   5,
+   7
+  ],
+  "f100r group 1": [
+   11
+  ],
+  "f100r group 2": [
+   5,
+   6
+  ]
+ },
+ "Q1": {
+  "null none": {
+   "cases": 5000,
+   "correlation planted": 0.0,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.0268,
+   "cannot tell (both pass, position does as well)": 0.0014,
+   "both counters p <= 0.05 (before the guard)": 0.0282,
+   "counter one alone p <= 0.05": 0.0516,
+   "counter two alone p <= 0.05": 0.0518
+  },
+  "tie strong": {
+   "cases": 2000,
+   "correlation planted": 0.8,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.9705,
+   "cannot tell (both pass, position does as well)": 0.012,
+   "both counters p <= 0.05 (before the guard)": 0.9825,
+   "counter one alone p <= 0.05": 0.9945,
+   "counter two alone p <= 0.05": 0.984
+  },
+  "tie medium": {
+   "cases": 2000,
+   "correlation planted": 0.5,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.4415,
+   "cannot tell (both pass, position does as well)": 0.0335,
+   "both counters p <= 0.05 (before the guard)": 0.475,
+   "counter one alone p <= 0.05": 0.604,
+   "counter two alone p <= 0.05": 0.5285
+  },
+  "tie weak": {
+   "cases": 2000,
+   "correlation planted": 0.3,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.1735,
+   "cannot tell (both pass, position does as well)": 0.0125,
+   "both counters p <= 0.05 (before the guard)": 0.186,
+   "counter one alone p <= 0.05": 0.28,
+   "counter two alone p <= 0.05": 0.2485
+  },
+  "tie_unsure strong": {
+   "cases": 2000,
+   "correlation planted": 0.8,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.7595,
+   "cannot tell (both pass, position does as well)": 0.008,
+   "both counters p <= 0.05 (before the guard)": 0.7675,
+   "counter one alone p <= 0.05": 0.798,
+   "counter two alone p <= 0.05": 0.905
+  },
+  "tie_unsure medium": {
+   "cases": 2000,
+   "correlation planted": 0.5,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.297,
+   "cannot tell (both pass, position does as well)": 0.014,
+   "both counters p <= 0.05 (before the guard)": 0.311,
+   "counter one alone p <= 0.05": 0.3955,
+   "counter two alone p <= 0.05": 0.4365
+  },
+  "tie_unsure weak": {
+   "cases": 2000,
+   "correlation planted": 0.3,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.129,
+   "cannot tell (both pass, position does as well)": 0.005,
+   "both counters p <= 0.05 (before the guard)": 0.134,
+   "counter one alone p <= 0.05": 0.202,
+   "counter two alone p <= 0.05": 0.2135
+  },
+  "top_longer strong": {
+   "cases": 2000,
+   "correlation planted": 0.8,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.0005,
+   "cannot tell (both pass, position does as well)": 0.067,
+   "both counters p <= 0.05 (before the guard)": 0.0675,
+   "counter one alone p <= 0.05": 0.2665,
+   "counter two alone p <= 0.05": 0.0705
+  },
+  "top_longer medium": {
+   "cases": 2000,
+   "correlation planted": 0.5,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.037,
+   "cannot tell (both pass, position does as well)": 0.045,
+   "both counters p <= 0.05 (before the guard)": 0.082,
+   "counter one alone p <= 0.05": 0.1825,
+   "counter two alone p <= 0.05": 0.1015
+  },
+  "bottom_longer strong": {
+   "cases": 2000,
+   "correlation planted": 0.8,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.0,
+   "cannot tell (both pass, position does as well)": 0.0,
+   "both counters p <= 0.05 (before the guard)": 0.0,
+   "counter one alone p <= 0.05": 0.0,
+   "counter two alone p <= 0.05": 0.0
+  },
+  "page_size none": {
+   "cases": 2000,
+   "correlation planted": 0.0,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.0235,
+   "cannot tell (both pass, position does as well)": 0.0075,
+   "both counters p <= 0.05 (before the guard)": 0.031,
+   "counter one alone p <= 0.05": 0.051,
+   "counter two alone p <= 0.05": 0.0525
+  },
+  "fill none": {
+   "cases": 2000,
+   "correlation planted": 0.0,
+   "lead (the frozen rule: both counters pass and beat the position guard)": 0.024,
+   "cannot tell (both pass, position does as well)": 0.003,
+   "both counters p <= 0.05 (before the guard)": 0.027,
+   "counter one alone p <= 0.05": 0.0495,
+   "counter two alone p <= 0.05": 0.0515
+  }
+ },
+ "Q1 power at the strong tie (the power bar)": 0.7595,
+ "Q1 false alarm (nothing planted)": 0.0268,
+ "Q2": {
+  "aligned rows on labelled pages": 20,
+  "drawings in them": 77,
+  "row-end drawings (rows of 3+)": 34,
+  "drawings with an agreed part-only kind": 2,
+  "rows whose real agreed unlabelled count is between 1 and n-1": 0,
+  "A (real margins)": {
+   "end none": {
+    "cases": 400,
+    "planted": 1.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "end strong": {
+    "cases": 400,
+    "planted": 20.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "end medium": {
+    "cases": 400,
+    "planted": 5.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "end weak": {
+    "cases": 400,
+    "planted": 2.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "kind none": {
+    "cases": 400,
+    "planted": 1.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "kind strong": {
+    "cases": 400,
+    "planted": 20.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "kind medium": {
+    "cases": 400,
+    "planted": 5.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   },
+   "kind weak": {
+    "cases": 400,
+    "planted": 2.0,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0
+   }
+  },
+  "B (fake margins, information only)": {
+   "end none": {
+    "cases": 400,
+    "planted": 0.1,
+    "own test p <= 0.05": 0.035,
+    "either Q2 test passes Holm over 2": 0.01
+   },
+   "end strong": {
+    "cases": 400,
+    "planted": 0.6,
+    "own test p <= 0.05": 0.9925,
+    "either Q2 test passes Holm over 2": 0.9825
+   },
+   "end medium": {
+    "cases": 400,
+    "planted": 0.4,
+    "own test p <= 0.05": 0.7975,
+    "either Q2 test passes Holm over 2": 0.73
+   },
+   "end weak": {
+    "cases": 400,
+    "planted": 0.25,
+    "own test p <= 0.05": 0.31,
+    "either Q2 test passes Holm over 2": 0.2175
+   },
+   "kind none": {
+    "cases": 400,
+    "planted": 0.1,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0125
+   },
+   "kind strong": {
+    "cases": 400,
+    "planted": 0.6,
+    "own test p <= 0.05": 0.0025,
+    "either Q2 test passes Holm over 2": 0.0075
+   },
+   "kind medium": {
+    "cases": 400,
+    "planted": 0.4,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.02
+   },
+   "kind weak": {
+    "cases": 400,
+    "planted": 0.25,
+    "own test p <= 0.05": 0.0,
+    "either Q2 test passes Holm over 2": 0.0125
+   }
+  }
+ },
+ "Q2 power at strong with the real margins (the power bar)": 0.0,
+ "seconds": 126.8
+}
