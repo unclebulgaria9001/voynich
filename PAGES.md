@@ -3493,6 +3493,10 @@ A full page of writing with no drawing. Down the left margin is a column of smal
 
 **Not sure about:** Star count could be off by one or two near the stain.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 19 stars, red ones painted over the whole star, some left unpainted; only the last has a tail. Brown stain top right, greenish stain along the top edge.
+
+**Correction to the description above:** 18 paragraphs and 19 stars, not 19 paragraphs.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 19 margin stars, some painted red, some with faded yellow centres, some unpainted; the last has a small tail. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f103r), René Zandbergen.
@@ -3511,6 +3515,8 @@ A full page of writing with no drawing. In the left margin is a column of small 
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 45 (low)
 
 **Not sure about:** Stars on the right edge belong to the next page, not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 14 stars, red and pale in turn, none tailed. The stain of 103r shows mirrored at the top left. Stars of the next page show at the right edge.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3531,6 +3537,8 @@ A page of writing with no drawing. A column of small eight-pointed stars runs do
 
 **Not sure about:** Star count could be off by one.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 13 tailed stars, one beside each of 13 paragraphs. The first red ones are whole-star red. Text stops about three quarters down.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 13 tailed stars in the left margin, red or faded-yellow centres. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f104r), René Zandbergen.
@@ -3549,6 +3557,10 @@ A page of writing with no drawing. Down the left margin are small eight-pointed 
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 45 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 13 tailed stars, red and pale in turn, one per paragraph.
+
+**Correction to the description above:** 13 stars, not 14.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3581,6 +3593,8 @@ A page of writing with no drawing. A column of eight-pointed stars runs down the
 
 **Not sure about:** One small star near the third paragraph is tiny; counted.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 15 large tailed stars, red and pale in turn, one per paragraph, and one tiny extra star above the third.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 15 large tailed stars and one small star attached above the third. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f106r), René Zandbergen.
@@ -3599,6 +3613,10 @@ A page of writing with no drawing. Eight-pointed stars sit in the left margin, a
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 44 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 14 tailed stars for 15 paragraphs. The eighth paragraph has none.
+
+**Correction to the description above:** 15 paragraphs and 14 stars.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3619,6 +3637,8 @@ A page of writing with no drawing. A column of eight-pointed stars runs down the
 
 **Not sure about:** A round spot on the right, in the middle, is a hole or mark, not a drawing.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 15 tailed stars for 14 paragraphs. Three dots beside the eleventh star. A round hole at the right.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 15 tailed stars. Three dots by the 11th star are of unclear origin. A small round hole near the right margin. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f107r), René Zandbergen.
@@ -3637,6 +3657,8 @@ A page of writing with no drawing. Small eight-pointed stars with curling tails 
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 50 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 15 short-tailed stars, one per paragraph. Three short strokes by the first star. The same hole, mirrored.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3657,6 +3679,8 @@ A page of writing with no drawing. A column of eight-pointed stars runs down the
 
 **Not sure about:** Count may be off by one.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 16 tailed stars for 14 paragraphs; red ones are whole-star red, three are unpainted, no steady turn-taking. Writing is smaller and tighter than on 104r.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 16 tailed stars, some painted red, some faded yellow, some left white. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f108r), René Zandbergen.
@@ -3675,6 +3699,10 @@ A page of writing with no drawing. Eight-pointed stars sit in the left margin, r
 **Counts:** paragraphs: 14 (medium); margin stars: 14 (medium); text lines: 55 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 16 tailed stars for 7 paragraphs. The lower two thirds is solid text with stars carrying on down the margin. Thin pen strokes join six of those stars to the start of a line. The last line is short and set to the right.
+
+**Correction to the description above:** described with about 14 paragraphs. I see 7 paragraphs and 16 stars; the last paragraph is 24 lines.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3695,6 +3723,10 @@ A page of writing with no drawing. A column of stars runs down the left margin, 
 
 **Not sure about:** Count may be off by one; some paragraphs are very long.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 17 tailed stars for 6 paragraphs. One block of 30 lines fills over half the page, with 11 stars beside it; the first three are crammed within four lines.
+
+**Correction to the description above:** described with about 14 paragraphs. I see 6 and 17 stars; the long paragraph is 30 lines.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 17 tailed stars. One paragraph fills over half the page, so stars do not line up with paragraphs. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f111r), René Zandbergen.
@@ -3713,6 +3745,10 @@ A page of writing with no drawing. Eight-pointed stars run down the left margin,
 **Counts:** paragraphs: 15 (medium); margin stars: 15 (medium); text lines: 52 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 19 stars, mostly without tails, for 8 paragraphs. The top block is 25 lines with 10 stars beside it. Stars sit about a line above the line they go with.
+
+**Correction to the description above:** described with about 15 paragraphs. I see 8 and 19 stars.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3733,6 +3769,8 @@ A page of writing with no drawing. Eight-pointed stars run down the left margin,
 
 **Not sure about:** Count may be off by one.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 12 tailed stars for 11 paragraphs. The right third of the page is blank where the skin's edge curves in.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 12 small-tailed stars. The upper right edge is concave, leaving an unwritten patch, apparently from poor parchment. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f112r), René Zandbergen.
@@ -3751,6 +3789,8 @@ A page of writing with no drawing. Eight-pointed stars are spread down the left 
 **Counts:** paragraphs: 9 (medium); margin stars: 9 (medium); text lines: 48 (low)
 
 **Not sure about:** Stars on the right edge and the writing at the right edge belong to the facing page.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 13 tailed stars, one per paragraph. The top stars sit far out in the margin where the edge curves in.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3771,6 +3811,8 @@ A page of writing with no drawing. A column of small eight-pointed stars runs do
 
 **Not sure about:** Count may be off by one.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 16 tailed stars for 16 paragraphs, but not one each (see the table). The page opens with a doubled tall sign. Two pin holes in the left margin, an oval hole at the right edge.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 16 tailed stars; two tiny round holes in the left margin and an oval insect hole near the right edge. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f113r), René Zandbergen.
@@ -3789,6 +3831,10 @@ A page of writing with no drawing. Eight-pointed stars sit down the left margin,
 **Counts:** paragraphs: 13 (medium); margin stars: 13 (medium); text lines: 46 (low)
 
 **Not sure about:** Stars and writing on the right edge belong to the facing page.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 15 tailed stars, red and pale in turn, one per paragraph. The holes of 113r, mirrored.
+
+**Correction to the description above:** 15 paragraphs and 49 lines, not about 13 and 46.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3821,6 +3867,10 @@ A page of writing with no drawing, written in the same style as the pages before
 
 **Not sure about:** Count may be off by one.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** 13 stars, one per paragraph; the second has no tail and no paint. The writing turns paler and browner from the sixth paragraph down. Several small dark holes.
+
+**Correction to the description above:** 13 paragraphs and 45 lines, not about 14 and 48. the change of ink after the fifth paragraph is there, and the star colours slip at the same place.
+
 **What others say (their claims, summarised in our words):**
 
 - Text-only recipe page with 13 stars, all but the second tailed; many insect holes; the ink colour visibly changes after the fifth paragraph. Source: [voynich.nu](https://www.voynich.nu/q20/index.html#f115r), René Zandbergen.
@@ -3839,6 +3889,10 @@ A page of writing with no drawing. Eight-pointed stars run down the left margin,
 **Counts:** paragraphs: 11 (medium); margin stars: 11 (medium); text lines: 40 (low)
 
 **Not sure about:** Stars on the right edge belong to the facing page and are not counted.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** 13 tailed stars, red and plain in turn, one per paragraph. Stretched, bracket-like tall signs open most paragraphs. A pale pasted patch at the left edge, small holes at the right.
+
+**Correction to the description above:** 13 paragraphs and 45 lines, not about 11 and 40. it says a pasted patch covers part of one star. I see the patch at the left edge beside the sixth and seventh stars; I am not sure it covers any of a star.
 
 **What others say (their claims, summarised in our words):**
 
