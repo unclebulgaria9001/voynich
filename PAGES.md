@@ -2905,6 +2905,10 @@ A page of brown handwriting and nothing else. There is no picture. The page numb
 
 **Counts:** text blocks: 8 (medium); lines of text: 33 (medium)
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** text only. Nine typed paragraphs in one block, with a right-set short line after line 18 and a centred closing line; the lower third is empty. ** one circle. A blue swirl with a sun face in the middle, four people round it (top, left, right, bottom), four pale bands running out to four shell shapes at the corners. Four blocks of writing, one in each quarter, each turned to face a different edge; one ring of writing round the rim and a short ring round the swirl.
+
+**Correction to the description above:** ** the AI description says eight paragraphs and 33 lines. Typed: nine paragraphs, 35 lines counting the right-set line and the centred closing line.
+
 **What others say (their claims, summarised in our words):**
 
 - Left third of the outer sheet of the fold-out bifolio. One panel is text only (35 wavy lines, eight paragraphs). Another is a circle with a central sun, four corner plumes and four blue-clad seated figures, one with a flask. Source: [voynich.nu](https://www.voynich.nu/q14/index.html#f85r), René Zandbergen.
@@ -2923,6 +2927,10 @@ A fold-out seen opened out, with three panels from left to right. The left panel
 **Counts:** panels: 3 (high); round diagrams: 2 (high); small people left: 4 (medium); corner shell shapes: 4 (medium); lines of text right panel: 40 (low)
 
 **Not sure about:** The scale pattern in the middle panel is very dense, so no counts of rings were made.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** (**154 (85r1)) ** text only. Nine typed paragraphs in one block, with a right-set short line after line 18 and a centred closing line; the lower third is empty. (**155 left (85r2)) ** one circle. A blue swirl with a sun face in the middle, four people round it (top, left, right, bottom), four pale bands running out to four shell shapes at the corners. Four blocks of writing, one in each quarter, each turned to face a different edge; one ring of writing round the rim and a short ring round the swirl. (**155 middle (86v4)) ** a disc of scales with blue patches and a crescent moon with a face in the middle. Four small heads sit in the scale ring (about 12, 3, 6 and 8 o'clock). Four rings of writing round it, then a four-line block and a centred closing line below. A small ladder-like mark starts the outer ring at the left. (**155 right (86v6)) ** text only, 45 typed lines in 4 paragraphs. (**156 left (86v5)) ** text only, 38 lines and a right-set closing line, 5 paragraphs. (**156 right (86v3)) ** four scale-covered shapes, one at each corner (a bowl and a funnel at the top, two tubes below), each sending out a spray of dots; small birds sit on two of them. Six blocks of writing: one at the top, one down each side (turned sideways), two in the middle, one upside down at the bottom. A faint pencil circle with a cross is under the middle.
+
+**Correction to the description above:** (**85r1) ** the AI description says eight paragraphs and 33 lines. Typed: nine paragraphs, 35 lines counting the right-set line and the centred closing line. (**86v6) ** the AI description says 40 lines in five paragraphs. Typed: 45 lines in four.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2944,6 +2952,10 @@ Two panels shown side by side. The left panel is a page of writing with the page
 **Counts:** panels: 2 (high); large scaled shapes: 5 (low); text blocks right panel: 5 (medium); lines of text left panel: 33 (medium)
 
 **Not sure about:** The lower left shape is partly cut off, and the pencil lines are very faint.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** ** a disc of scales with blue patches and a crescent moon with a face in the middle. Four small heads sit in the scale ring (about 12, 3, 6 and 8 o'clock). Four rings of writing round it, then a four-line block and a centred closing line below. A small ladder-like mark starts the outer ring at the left. ** text only, 45 typed lines in 4 paragraphs. ** text only, 38 lines and a right-set closing line, 5 paragraphs. ** four scale-covered shapes, one at each corner (a bowl and a funnel at the top, two tubes below), each sending out a spray of dots; small birds sit on two of them. Six blocks of writing: one at the top, one down each side (turned sideways), two in the middle, one upside down at the bottom. A faint pencil circle with a cross is under the middle.
+
+**Correction to the description above:** ** the AI description says 40 lines in five paragraphs. Typed: 45 lines in four.
 
 **What others say (their claims, summarised in our words):**
 
@@ -2986,6 +2998,10 @@ One plant runs up the right side of the page. At the bottom is a thick brown roo
 
 **Possible plant matches (guesses, not identifications):** *Satureja hortensis* (Summer savory) — 1 published; *Centaurea* (Knapweed or Cornflower) — 1 AI; *Cichorium intybus* (chicory) — 1 AI; *Mandragora officinarum* (Mandrake) — 1 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** one plant at the right, text in a column down the left: 2 paragraphs (10 and 6 lines). A bracket-shaped oversized sign opens paragraph 1.
+
+**Correction to the description above:** ** described as paragraphs of 9 and 6 lines. Typed and seen: 10 and 6.
+
 **What others say (their claims, summarised in our words):**
 
 - Herbal page with a plant on the right side: brown roots, two clusters of upright leaves and three flowers partly painted blue. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f87r), René Zandbergen.
@@ -3006,6 +3022,8 @@ Two plants share the page. The right plant has about five tall, feathery, toothe
 **Not sure about:** The red flowers are packed tightly, so the count is rough.
 
 **Possible plant matches (guesses, not identifications):** *Achillea millefolium* (yarrow (German Schafgarbe)) — 1 published, 3 AI; *Tanacetum vulgare* (tansy) — 1 published, 1 AI; *Bellis perennis* (daisy) — 2 AI; *Dianthus* (pink) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** ** two plants. Nine lines across the top, broken by the flower clusters; seven lines low down between the roots. Bracket-shaped first sign on paragraph 1. The left root has an eye-like hole.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3032,6 +3050,8 @@ A page of separate small drawings of roots, leaves and leafy twigs, with three t
 
 **Not sure about:** The count of separate drawings is rough.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** three ornate jars down the left, three rows of roots, one paragraph under each row. Labels sit beside the tops of the roots. A big root-and-leaf drawing along the bottom edge has no label.
+
 **What others say (their claims, summarised in our words):**
 
 - Pharmaceutical page with three ornate containers and twelve small plant fragments in four rows. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f88r), René Zandbergen.
@@ -3056,6 +3076,8 @@ A fold-out with three panels from left to right. Each panel has a column of tall
 **A cautious guess:** It may show a page of parts of plants and their storage jars.
 
 **Not sure about:** Jar and drawing counts are rough, as the drawings overlap the text.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** (**161 (88v, 89r1, 89r2)) ** three, three and four ornate jars; rows of roots, each with one token leaf. 88v and 89r1 have one paragraph under each row. On 89r1 the bottom-middle root has small faces drawn in it. 89r2 has a stitched slit in the text and a torn corner.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3084,6 +3106,8 @@ A page of separate small drawings of roots and leaves with three tall jars at th
 
 **Not sure about:** The photograph is cut off on the left. Drawings overlap the blue-green stains.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** three jars (green, blue, blue). Row 1 labels sit under the roots; row 2 beside them. One root in row 2 is drawn like a red four-legged animal. Bottom row is faint.
+
 **What others say (their claims, summarised in our words):**
 
 - Two halves: one with two containers and six small plant fragments, a wider one with a fold, a stitched tear, three containers and twelve fragments, some like plants elsewhere. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f89v), René Zandbergen.
@@ -3106,6 +3130,8 @@ A fold-out with three panels, left to right. The left panel has two jars at the 
 **Counts:** panels: 3 (high); jars: 2 (medium); blue round fruits: 2 (high); green discs right plant: 38 (low); trumpet cups: 5 (medium); spiky leaves middle: 3 (high)
 
 **Not sure about:** The disc count is rough. The left panel may hold a third jar hidden behind the text.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** (**162 (89v2)) ** three jars (green, blue, blue). Row 1 labels sit under the roots; row 2 beside them. One root in row 2 is drawn like a red four-legged animal. Bottom row is faint. (**163 (89v1, 90r1, 90r2)) ** 89v1 has two jars and two rows of three roots. 90r1: plant with two big blue bulbs, text top left, 8 lines and a right-set short line. 90r2: plant with about 38 green discs; 6 lines split by the stem.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3149,6 +3175,8 @@ A plant with three blue flowers at the top and a long, odd brown root at the bot
 
 **Not sure about:** Leaf count is rough. A faint paint ghost from the other side shows on the left.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** plant with feather leaves and three fan flowers; two 4-line paragraphs low on the page, split by the stem; bracket first sign. ** three blue flowers, toothed leaves, a root drawn like a clawed animal leg; paragraphs of 6 and 5 lines, each split by stems.
+
 **What others say (their claims, summarised in our words):**
 
 - Two big plants: one with claw-like roots, triangular leaves and blue cross-shaped flowers; one fairly realistic with brown roots, tiny leaves and three open flowers. Source: [voynich.nu](https://www.voynich.nu/q15/index.html#f90v), René Zandbergen.
@@ -3170,6 +3198,8 @@ A tall, upright plant on the right. A pale stem with fine red lines runs up the 
 
 **Possible plant matches (guesses, not identifications):** *Helianthus annuus* (sunflower) — 5 published, 1 AI; *Asteraceae* (gerbera-type daisy) — 1 published; *Celosia argentea* (cockscomb) — 1 published; *Cynara cardunculus* (artichoke / cardoon) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** tall plant at the right with a dotted cone head; one paragraph of 32 short lines in a left column. Big stain.
+
 **What others say (their claims, summarised in our words):**
 
 - Single plant with simple red-tinted roots, upright stem and crescent leaves, plus a light brown pod with radiating dots. A scholar proposed sunflower, not generally accepted. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f93r), René Zandbergen.
@@ -3188,6 +3218,10 @@ A plant with a thin pale stem standing in the middle of a cup-shaped orange-brow
 **Counts:** plants: 1; leaf clusters: 6 (high); berry bunches: 3 (high); root shapes: 4 (high); text lines: 9 (medium)
 
 **Possible plant matches (guesses, not identifications):** *Lupinus* (lupine) — 2 published; *Bryonia dioica* (white bryony) — 1 published, 1 AI; *Aconitum* (monkshood) — 1 published; *Arum* (arum) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** ** plant with three bunches of red berries on a cup-shaped base over four tuber shapes; 10 lines across the top, broken by the berries.
+
+**Correction to the description above:** ** described as nine lines. Typed and seen: 10.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3210,6 +3244,8 @@ A plant with five leafy upright branches fanning out from a brown, knotted root.
 
 **Possible plant matches (guesses, not identifications):** *Botrychium lunaria* (moonwort) — 4 published, 1 AI; *Adiantum capillus-veneris* (maidenhair fern) — 2 AI; *Hedera helix* (ivy) — 1 published; *Lunaria annua* (honesty) — 1 published
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** centred plant with six blue berries; 8 full-width lines and a centred closing line of 3 words.
+
 **What others say (their claims, summarised in our words):**
 
 - Plant with thorny brown roots and four stems of small two-tone leaves topped by six small dark blue buds with faded yellow. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f94r), René Zandbergen.
@@ -3228,6 +3264,8 @@ A wide photograph of the book opened out into three panels. Left: a tuft of long
 **Counts:** panels: 3; plants: 3; text blocks: 3; root shapes left: 4 (high)
 
 **Not sure about:** The panel edges are not exact page edges, so the page names are taken from the file name.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** (**169 (94v, 95r1, 95r2, all style B)) ** 94v: fan of leaves, a flower inside the text, four teardrop roots with holes. 95r1: three arching stems, centred, full-width text. 95r2: a clump of leaves and pods standing **on a green mound** with red roots hanging under it.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3250,6 +3288,8 @@ A plant with a thin branching stem. At the top are many round, empty, outline-on
 
 **Not sure about:** The count of round shapes is a rough guess.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** hairy-edged leaves and outline fruit, centred; 7 lines at the top. ** bush of about 40 blue flowers; four paragraphs full width above it; an oversized ruled first sign at top left.
+
 **What others say (their claims, summarised in our words):**
 
 - Two parts: bulbous brown roots with long curving stalks of many blue flowers (wormwood tentatively); and branching roots with hairy-edged leaves and unpainted buds (baneberry tentatively). Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f95v), René Zandbergen.
@@ -3270,6 +3310,8 @@ A bushy plant with a thick, wavy red-brown root along the bottom with about six 
 **Not sure about:** Flower count is a rough estimate.
 
 **Possible plant matches (guesses, not identifications):** *Fumaria officinalis* (fumitory) — 2 published; *Alcea rosea* (Hollyhock) — 1 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** ** hairy-edged leaves and outline fruit, centred; 7 lines at the top. ** bush of about 40 blue flowers; four paragraphs full width above it; an oversized ruled first sign at top left.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3292,6 +3334,8 @@ A plant with a tall central stem and eight green, many-armed leaf clusters, like
 
 **Possible plant matches (guesses, not identifications):** *Angelica archangelica* (Garden Angelica) — 1 published; *Dipsacus* (teasel) — 1 published; *Aconitum* (Monkshood) — 1 AI; *Cannabis sativa* (Hemp) — 1 AI
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** star-leaf plant centre-right; 13 lines in a left column; two tall signs stand above line 1.
+
 **What others say (their claims, summarised in our words):**
 
 - Very large plant with light brown roots, one stem, eight big star-shaped leaves and a large roughly painted bulb on top. Teasel or marigold tentatively. Source: [voynich.nu](https://www.voynich.nu/q17/index.html#f96r), René Zandbergen.
@@ -3312,6 +3356,8 @@ A plant with three tall, thin green stems, the left and right ones curving over 
 **Not sure about:** Bunch and leaf counts are rough.
 
 **Possible plant matches (guesses, not identifications):** *Dioscorea communis* (black bryony) — 3 published, 2 AI; *Rumex acetosa* (common sorrel) — 3 AI; *Blitum bonus-henricus* (good King Henry) — 2 published; *Smilax aspera* (smilax) — 2 published
+
+**A closer look (a second reader, at full size, with the typed text beside it):** ** three stems of arrow-shaped leaves with berry bunches; 13 lines in a left column; bracket sign over line 1.
 
 **What others say (their claims, summarised in our words):**
 
@@ -3350,6 +3396,10 @@ Three rows of small separate drawings, each of one plant piece, with a red jar a
 
 **Not sure about:** Whether the two red jar stacks count as two or three jars.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** ** two plain red cylinder jars; three rows of small whole plants (5, 6 and 5). Row 1 labels are written **above** the plants, one of them on a small squared patch at the top edge; row 2 labels are below, at root level.
+
+**Correction to the description above:** ** two jars, not more: one at the top left and one beside row 3.
+
 **What others say (their claims, summarised in our words):**
 
 - Two simple containers hold 16 pieces, mostly leaves attached to roots, in three rows. One fragment resembles a plant on f96v. Source: [voynich.nu](https://www.voynich.nu/q19/index.html#f100r), René Zandbergen.
@@ -3375,6 +3425,10 @@ Three panels left to right. Left panel (100v): a red-and-blue jar at the top lef
 
 **Not sure about:** The drawing count is rough because the panels overlap.
 
+**A closer look (a second reader, at full size, with the typed text beside it):** (**177 (100v and the two panels of 101r)) ** 100v: one plain jar, 13 small plants in three rows, 13 labels, each beside its plant at root level; one paragraph at the bottom. 101r: three plain jars (one standing among the plants in the bottom row), about 29 small plants, **no label anywhere**; two blocks of text run across both panels.
+
+**Correction to the description above:** (**101r) ** three jars, the third a small plain one among the plants of the bottom row.
+
 **What others say (their claims, summarised in our words):**
 
 - Page 100v: One simple container holds 13 pieces in three rows: leaves with roots and some flowers. Two fragments resemble plants on f13v and f90v. Source: [voynich.nu](https://www.voynich.nu/q19/index.html#f100v), René Zandbergen.
@@ -3399,6 +3453,8 @@ A column of banded jars runs down the left edge: three stacks, each made of two 
 **Counts:** jars: 3 (medium); rows: 3; drawings: 13 (medium); paragraphs: 1; text lines: 9 (medium)
 
 **Not sure about:** The face at the root is small; it may be a drawn face or a bump.
+
+**A closer look (a second reader, at full size, with the typed text beside it):** ** three plain banded jars, three rows of four plants. Labels on the top two rows only, above or beside the plant tops. A small human face is drawn at the foot of the bottom-right plant. The rest of the typed page (18 labels in all) is under the fold and not in this photograph.
 
 **What others say (their claims, summarised in our words):**
 
