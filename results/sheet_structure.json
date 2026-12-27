@@ -1,0 +1,1897 @@
+{
+ "what": "sheet test, structure only (SHEET-PLAN.md). No statistic on any word.",
+ "source": "data/structure/bifolios.tsv (voynich.nu quire pages), checked against the transliteration headers of open pages",
+ "header mismatches": [],
+ "leaves": [
+  {
+   "leaf": "f1",
+   "quire": 1,
+   "sheet": "q01s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f8",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f1r",
+    "f1v"
+   ],
+   "section": "mixed",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 307
+  },
+  {
+   "leaf": "f2",
+   "quire": 1,
+   "sheet": "q01s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f7",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f2r",
+    "f2v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 162
+  },
+  {
+   "leaf": "f3",
+   "quire": 1,
+   "sheet": "q01s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f6",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f3r",
+    "f3v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 199
+  },
+  {
+   "leaf": "f4",
+   "quire": 1,
+   "sheet": "q01s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f5",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f4r",
+    "f4v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 148
+  },
+  {
+   "leaf": "f5",
+   "quire": 1,
+   "sheet": "q01s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f4",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f5r",
+    "f5v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 102
+  },
+  {
+   "leaf": "f6",
+   "quire": 1,
+   "sheet": "q01s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f3",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f7",
+   "quire": 1,
+   "sheet": "q01s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f2",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f7r",
+    "f7v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 144
+  },
+  {
+   "leaf": "f8",
+   "quire": 1,
+   "sheet": "q01s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f1",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f9",
+   "quire": 2,
+   "sheet": "q02s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f16",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f9r",
+    "f9v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 171
+  },
+  {
+   "leaf": "f10",
+   "quire": 2,
+   "sheet": "q02s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f15",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f10r",
+    "f10v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 149
+  },
+  {
+   "leaf": "f11",
+   "quire": 2,
+   "sheet": "q02s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f14",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f11r",
+    "f11v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 108
+  },
+  {
+   "leaf": "f12",
+   "quire": 2,
+   "sheet": "q02s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f13",
+   "status": "missing",
+   "foldout": false,
+   "note": "cut out, stub visible"
+  },
+  {
+   "leaf": "f13",
+   "quire": 2,
+   "sheet": "q02s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f12",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f13r",
+    "f13v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 146
+  },
+  {
+   "leaf": "f14",
+   "quire": 2,
+   "sheet": "q02s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f11",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f14r",
+    "f14v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 151
+  },
+  {
+   "leaf": "f15",
+   "quire": 2,
+   "sheet": "q02s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f10",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f15r",
+    "f15v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 166
+  },
+  {
+   "leaf": "f16",
+   "quire": 2,
+   "sheet": "q02s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f9",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f16r",
+    "f16v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 160
+  },
+  {
+   "leaf": "f17",
+   "quire": 3,
+   "sheet": "q03s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f24",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f17r",
+    "f17v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 213
+  },
+  {
+   "leaf": "f18",
+   "quire": 3,
+   "sheet": "q03s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f23",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f19",
+   "quire": 3,
+   "sheet": "q03s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f22",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f20",
+   "quire": 3,
+   "sheet": "q03s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f21",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f20r",
+    "f20v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 175
+  },
+  {
+   "leaf": "f21",
+   "quire": 3,
+   "sheet": "q03s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f20",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f21r",
+    "f21v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 162
+  },
+  {
+   "leaf": "f22",
+   "quire": 3,
+   "sheet": "q03s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f19",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f22r",
+    "f22v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 188
+  },
+  {
+   "leaf": "f23",
+   "quire": 3,
+   "sheet": "q03s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f18",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f23r",
+    "f23v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 205
+  },
+  {
+   "leaf": "f24",
+   "quire": 3,
+   "sheet": "q03s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f17",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f24r",
+    "f24v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 195
+  },
+  {
+   "leaf": "f25",
+   "quire": 4,
+   "sheet": "q04s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f32",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f25r",
+    "f25v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 107
+  },
+  {
+   "leaf": "f26",
+   "quire": 4,
+   "sheet": "q04s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f31",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f26r",
+    "f26v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 183
+  },
+  {
+   "leaf": "f27",
+   "quire": 4,
+   "sheet": "q04s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f30",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f27r",
+    "f27v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 155
+  },
+  {
+   "leaf": "f28",
+   "quire": 4,
+   "sheet": "q04s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f29",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f28r",
+    "f28v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 136
+  },
+  {
+   "leaf": "f29",
+   "quire": 4,
+   "sheet": "q04s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f28",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f29r",
+    "f29v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 159
+  },
+  {
+   "leaf": "f30",
+   "quire": 4,
+   "sheet": "q04s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f27",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f30r",
+    "f30v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 162
+  },
+  {
+   "leaf": "f31",
+   "quire": 4,
+   "sheet": "q04s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f26",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f32",
+   "quire": 4,
+   "sheet": "q04s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f25",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f33",
+   "quire": 5,
+   "sheet": "q05s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f40",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f33r",
+    "f33v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 188
+  },
+  {
+   "leaf": "f34",
+   "quire": 5,
+   "sheet": "q05s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f39",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f34r",
+    "f34v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 266
+  },
+  {
+   "leaf": "f35",
+   "quire": 5,
+   "sheet": "q05s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f38",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f35r",
+    "f35v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 185
+  },
+  {
+   "leaf": "f36",
+   "quire": 5,
+   "sheet": "q05s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f37",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f37",
+   "quire": 5,
+   "sheet": "q05s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f36",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f37r",
+    "f37v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 167
+  },
+  {
+   "leaf": "f38",
+   "quire": 5,
+   "sheet": "q05s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f35",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f38r",
+    "f38v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 112
+  },
+  {
+   "leaf": "f39",
+   "quire": 5,
+   "sheet": "q05s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f34",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f39r",
+    "f39v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 303
+  },
+  {
+   "leaf": "f40",
+   "quire": 5,
+   "sheet": "q05s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f33",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f40r",
+    "f40v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 208
+  },
+  {
+   "leaf": "f41",
+   "quire": 6,
+   "sheet": "q06s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f48",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f41r",
+    "f41v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "5",
+   "paragraph_words": 162
+  },
+  {
+   "leaf": "f42",
+   "quire": 6,
+   "sheet": "q06s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f47",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f43",
+   "quire": 6,
+   "sheet": "q06s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f46",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f43r",
+    "f43v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 304
+  },
+  {
+   "leaf": "f44",
+   "quire": 6,
+   "sheet": "q06s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f45",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f45",
+   "quire": 6,
+   "sheet": "q06s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f44",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f46",
+   "quire": 6,
+   "sheet": "q06s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f43",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f47",
+   "quire": 6,
+   "sheet": "q06s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f42",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f48",
+   "quire": 6,
+   "sheet": "q06s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f41",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f49",
+   "quire": 7,
+   "sheet": "q07s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 8,
+   "conjugate": "f56",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f50",
+   "quire": 7,
+   "sheet": "q07s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 8,
+   "conjugate": "f55",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f51",
+   "quire": 7,
+   "sheet": "q07s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 8,
+   "conjugate": "f54",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f52",
+   "quire": 7,
+   "sheet": "q07s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 8,
+   "conjugate": "f53",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f52r",
+    "f52v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 147
+  },
+  {
+   "leaf": "f53",
+   "quire": 7,
+   "sheet": "q07s4",
+   "position_in_quire": 5,
+   "leaves_in_quire": 8,
+   "conjugate": "f52",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f53r",
+    "f53v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 134
+  },
+  {
+   "leaf": "f54",
+   "quire": 7,
+   "sheet": "q07s3",
+   "position_in_quire": 6,
+   "leaves_in_quire": 8,
+   "conjugate": "f51",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f54r",
+    "f54v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 203
+  },
+  {
+   "leaf": "f55",
+   "quire": 7,
+   "sheet": "q07s2",
+   "position_in_quire": 7,
+   "leaves_in_quire": 8,
+   "conjugate": "f50",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f55r",
+    "f55v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 229
+  },
+  {
+   "leaf": "f56",
+   "quire": 7,
+   "sheet": "q07s1",
+   "position_in_quire": 8,
+   "leaves_in_quire": 8,
+   "conjugate": "f49",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f56r",
+    "f56v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 194
+  },
+  {
+   "leaf": "f57",
+   "quire": 8,
+   "sheet": "q08s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 10,
+   "conjugate": "f66",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f57r",
+    "f57v"
+   ],
+   "section": "mixed",
+   "language": "mixed",
+   "hand": "mixed",
+   "paragraph_words": 87
+  },
+  {
+   "leaf": "f58",
+   "quire": 8,
+   "sheet": "q08s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 10,
+   "conjugate": "f65",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f58r",
+    "f58v"
+   ],
+   "section": "stars",
+   "language": "A",
+   "hand": "3",
+   "paragraph_words": 753
+  },
+  {
+   "leaf": "f59",
+   "quire": 8,
+   "sheet": "q08s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 10,
+   "conjugate": "f64",
+   "status": "missing",
+   "foldout": false,
+   "note": "three central sheets of quire 8 lost"
+  },
+  {
+   "leaf": "f60",
+   "quire": 8,
+   "sheet": "q08s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 10,
+   "conjugate": "f63",
+   "status": "missing",
+   "foldout": false,
+   "note": "three central sheets of quire 8 lost"
+  },
+  {
+   "leaf": "f61",
+   "quire": 8,
+   "sheet": "q08s5",
+   "position_in_quire": 5,
+   "leaves_in_quire": 10,
+   "conjugate": "f62",
+   "status": "missing",
+   "foldout": false,
+   "note": "three central sheets of quire 8 lost"
+  },
+  {
+   "leaf": "f62",
+   "quire": 8,
+   "sheet": "q08s5",
+   "position_in_quire": 6,
+   "leaves_in_quire": 10,
+   "conjugate": "f61",
+   "status": "missing",
+   "foldout": false,
+   "note": "three central sheets of quire 8 lost"
+  },
+  {
+   "leaf": "f63",
+   "quire": 8,
+   "sheet": "q08s4",
+   "position_in_quire": 7,
+   "leaves_in_quire": 10,
+   "conjugate": "f60",
+   "status": "missing",
+   "foldout": false,
+   "note": "three central sheets of quire 8 lost"
+  },
+  {
+   "leaf": "f64",
+   "quire": 8,
+   "sheet": "q08s3",
+   "position_in_quire": 8,
+   "leaves_in_quire": 10,
+   "conjugate": "f59",
+   "status": "missing",
+   "foldout": false,
+   "note": "three central sheets of quire 8 lost"
+  },
+  {
+   "leaf": "f65",
+   "quire": 8,
+   "sheet": "q08s2",
+   "position_in_quire": 9,
+   "leaves_in_quire": 10,
+   "conjugate": "f58",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f65r",
+    "f65v"
+   ],
+   "section": "herbal",
+   "language": "",
+   "hand": "3",
+   "paragraph_words": 45
+  },
+  {
+   "leaf": "f66",
+   "quire": 8,
+   "sheet": "q08s1",
+   "position_in_quire": 10,
+   "leaves_in_quire": 10,
+   "conjugate": "f57",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f66r",
+    "f66v"
+   ],
+   "section": "mixed",
+   "language": "B",
+   "hand": "5",
+   "paragraph_words": 408
+  },
+  {
+   "leaf": "f67",
+   "quire": 9,
+   "sheet": "q09s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f68",
+   "status": "open",
+   "foldout": true,
+   "note": "",
+   "pages": [
+    "f67r1",
+    "f67r2",
+    "f67v2",
+    "f67v1"
+   ],
+   "section": "mixed",
+   "language": "",
+   "hand": "4",
+   "paragraph_words": 201
+  },
+  {
+   "leaf": "f68",
+   "quire": 9,
+   "sheet": "q09s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f67",
+   "status": "open",
+   "foldout": true,
+   "note": "",
+   "pages": [
+    "f68r1",
+    "f68r2",
+    "f68r3",
+    "f68v3",
+    "f68v2",
+    "f68v1"
+   ],
+   "section": "mixed",
+   "language": "",
+   "hand": "4",
+   "paragraph_words": 167
+  },
+  {
+   "leaf": "f69",
+   "quire": 10,
+   "sheet": "q10s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f70",
+   "status": "held back",
+   "foldout": true,
+   "note": ""
+  },
+  {
+   "leaf": "f70",
+   "quire": 10,
+   "sheet": "q10s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f69",
+   "status": "open",
+   "foldout": true,
+   "note": "",
+   "pages": [
+    "f70r1",
+    "f70r2",
+    "f70v2",
+    "f70v1"
+   ],
+   "section": "mixed",
+   "language": "",
+   "hand": "4",
+   "paragraph_words": 101
+  },
+  {
+   "leaf": "f71",
+   "quire": 11,
+   "sheet": "q11s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f72",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f71r",
+    "f71v"
+   ],
+   "section": "zodiac",
+   "language": "",
+   "hand": "4",
+   "paragraph_words": 0
+  },
+  {
+   "leaf": "f72",
+   "quire": 11,
+   "sheet": "q11s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f71",
+   "status": "held back",
+   "foldout": true,
+   "note": ""
+  },
+  {
+   "leaf": "f73",
+   "quire": 12,
+   "sheet": "q12s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f74",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f73r",
+    "f73v"
+   ],
+   "section": "zodiac",
+   "language": "",
+   "hand": "4",
+   "paragraph_words": 0
+  },
+  {
+   "leaf": "f74",
+   "quire": 12,
+   "sheet": "q12s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f73",
+   "status": "missing",
+   "foldout": false,
+   "note": "cut out, stub visible"
+  },
+  {
+   "leaf": "f75",
+   "quire": 13,
+   "sheet": "q13s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 10,
+   "conjugate": "f84",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f75r",
+    "f75v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 742
+  },
+  {
+   "leaf": "f76",
+   "quire": 13,
+   "sheet": "q13s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 10,
+   "conjugate": "f83",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f76r",
+    "f76v"
+   ],
+   "section": "mixed",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 961
+  },
+  {
+   "leaf": "f77",
+   "quire": 13,
+   "sheet": "q13s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 10,
+   "conjugate": "f82",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f77r",
+    "f77v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 642
+  },
+  {
+   "leaf": "f78",
+   "quire": 13,
+   "sheet": "q13s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 10,
+   "conjugate": "f81",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f78r",
+    "f78v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 585
+  },
+  {
+   "leaf": "f79",
+   "quire": 13,
+   "sheet": "q13s5",
+   "position_in_quire": 5,
+   "leaves_in_quire": 10,
+   "conjugate": "f80",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f79r",
+    "f79v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 739
+  },
+  {
+   "leaf": "f80",
+   "quire": 13,
+   "sheet": "q13s5",
+   "position_in_quire": 6,
+   "leaves_in_quire": 10,
+   "conjugate": "f79",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f81",
+   "quire": 13,
+   "sheet": "q13s4",
+   "position_in_quire": 7,
+   "leaves_in_quire": 10,
+   "conjugate": "f78",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f81r",
+    "f81v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 463
+  },
+  {
+   "leaf": "f82",
+   "quire": 13,
+   "sheet": "q13s3",
+   "position_in_quire": 8,
+   "leaves_in_quire": 10,
+   "conjugate": "f77",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f82r",
+    "f82v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 584
+  },
+  {
+   "leaf": "f83",
+   "quire": 13,
+   "sheet": "q13s2",
+   "position_in_quire": 9,
+   "leaves_in_quire": 10,
+   "conjugate": "f76",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f84",
+   "quire": 13,
+   "sheet": "q13s1",
+   "position_in_quire": 10,
+   "leaves_in_quire": 10,
+   "conjugate": "f75",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f84r",
+    "f84v"
+   ],
+   "section": "balneological",
+   "language": "B",
+   "hand": "2",
+   "paragraph_words": 695
+  },
+  {
+   "leaf": "f85",
+   "quire": 14,
+   "sheet": "q14s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f86",
+   "status": "open",
+   "foldout": true,
+   "note": "one large multi-panel sheet (f85+f86), extra horizontal fold"
+  },
+  {
+   "leaf": "f86",
+   "quire": 14,
+   "sheet": "q14s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f85",
+   "status": "open",
+   "foldout": true,
+   "note": "one large multi-panel sheet (f85+f86), extra horizontal fold"
+  },
+  {
+   "leaf": "f87",
+   "quire": 15,
+   "sheet": "q15s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 4,
+   "conjugate": "f90",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f87r",
+    "f87v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 194
+  },
+  {
+   "leaf": "f88",
+   "quire": 15,
+   "sheet": "q15s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 4,
+   "conjugate": "f89",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f88r",
+    "f88v"
+   ],
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 265
+  },
+  {
+   "leaf": "f89",
+   "quire": 15,
+   "sheet": "q15s2",
+   "position_in_quire": 3,
+   "leaves_in_quire": 4,
+   "conjugate": "f88",
+   "status": "open",
+   "foldout": true,
+   "note": "",
+   "pages": [
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1"
+   ],
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 648
+  },
+  {
+   "leaf": "f90",
+   "quire": 15,
+   "sheet": "q15s1",
+   "position_in_quire": 4,
+   "leaves_in_quire": 4,
+   "conjugate": "f87",
+   "status": "open",
+   "foldout": true,
+   "note": "",
+   "pages": [
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 280
+  },
+  {
+   "leaf": "f91",
+   "quire": 16,
+   "sheet": "q16s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f92",
+   "status": "missing",
+   "foldout": false,
+   "note": "quire 16 lost"
+  },
+  {
+   "leaf": "f92",
+   "quire": 16,
+   "sheet": "q16s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f91",
+   "status": "missing",
+   "foldout": false,
+   "note": "quire 16 lost"
+  },
+  {
+   "leaf": "f93",
+   "quire": 17,
+   "sheet": "q17s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 4,
+   "conjugate": "f96",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f93r",
+    "f93v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 241
+  },
+  {
+   "leaf": "f94",
+   "quire": 17,
+   "sheet": "q17s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 4,
+   "conjugate": "f95",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f94r",
+    "f94v"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 176
+  },
+  {
+   "leaf": "f95",
+   "quire": 17,
+   "sheet": "q17s2",
+   "position_in_quire": 3,
+   "leaves_in_quire": 4,
+   "conjugate": "f94",
+   "status": "open",
+   "foldout": true,
+   "note": "",
+   "pages": [
+    "f95r1",
+    "f95r2",
+    "f95v2",
+    "f95v1"
+   ],
+   "section": "herbal",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 359
+  },
+  {
+   "leaf": "f96",
+   "quire": 17,
+   "sheet": "q17s1",
+   "position_in_quire": 4,
+   "leaves_in_quire": 4,
+   "conjugate": "f93",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f96r",
+    "f96v"
+   ],
+   "section": "herbal",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 140
+  },
+  {
+   "leaf": "f97",
+   "quire": 18,
+   "sheet": "q18s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 2,
+   "conjugate": "f98",
+   "status": "missing",
+   "foldout": false,
+   "note": "quire 18 lost"
+  },
+  {
+   "leaf": "f98",
+   "quire": 18,
+   "sheet": "q18s1",
+   "position_in_quire": 2,
+   "leaves_in_quire": 2,
+   "conjugate": "f97",
+   "status": "missing",
+   "foldout": false,
+   "note": "quire 18 lost"
+  },
+  {
+   "leaf": "f99",
+   "quire": 19,
+   "sheet": "q19s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 4,
+   "conjugate": "f102",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f100",
+   "quire": 19,
+   "sheet": "q19s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 4,
+   "conjugate": "f101",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f100r",
+    "f100v"
+   ],
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 170
+  },
+  {
+   "leaf": "f101",
+   "quire": 19,
+   "sheet": "q19s2",
+   "position_in_quire": 3,
+   "leaves_in_quire": 4,
+   "conjugate": "f100",
+   "status": "open",
+   "foldout": false,
+   "note": "voynich.nu: wide but not treated as a foldout",
+   "pages": [
+    "f101r",
+    "f101v"
+   ],
+   "section": "pharmaceutical",
+   "language": "A",
+   "hand": "1",
+   "paragraph_words": 424
+  },
+  {
+   "leaf": "f102",
+   "quire": 19,
+   "sheet": "q19s1",
+   "position_in_quire": 4,
+   "leaves_in_quire": 4,
+   "conjugate": "f99",
+   "status": "held back",
+   "foldout": true,
+   "note": ""
+  },
+  {
+   "leaf": "f103",
+   "quire": 20,
+   "sheet": "q20s1",
+   "position_in_quire": 1,
+   "leaves_in_quire": 14,
+   "conjugate": "f116",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f103r",
+    "f103v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 986
+  },
+  {
+   "leaf": "f104",
+   "quire": 20,
+   "sheet": "q20s2",
+   "position_in_quire": 2,
+   "leaves_in_quire": 14,
+   "conjugate": "f115",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f104r",
+    "f104v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 925
+  },
+  {
+   "leaf": "f105",
+   "quire": 20,
+   "sheet": "q20s3",
+   "position_in_quire": 3,
+   "leaves_in_quire": 14,
+   "conjugate": "f114",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f106",
+   "quire": 20,
+   "sheet": "q20s4",
+   "position_in_quire": 4,
+   "leaves_in_quire": 14,
+   "conjugate": "f113",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f106r",
+    "f106v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 876
+  },
+  {
+   "leaf": "f107",
+   "quire": 20,
+   "sheet": "q20s5",
+   "position_in_quire": 5,
+   "leaves_in_quire": 14,
+   "conjugate": "f112",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f107r",
+    "f107v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 949
+  },
+  {
+   "leaf": "f108",
+   "quire": 20,
+   "sheet": "q20s6",
+   "position_in_quire": 6,
+   "leaves_in_quire": 14,
+   "conjugate": "f111",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f108r",
+    "f108v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 1075
+  },
+  {
+   "leaf": "f109",
+   "quire": 20,
+   "sheet": "q20s7",
+   "position_in_quire": 7,
+   "leaves_in_quire": 14,
+   "conjugate": "f110",
+   "status": "missing",
+   "foldout": false,
+   "note": "central sheet of quire 20 lost"
+  },
+  {
+   "leaf": "f110",
+   "quire": 20,
+   "sheet": "q20s7",
+   "position_in_quire": 8,
+   "leaves_in_quire": 14,
+   "conjugate": "f109",
+   "status": "missing",
+   "foldout": false,
+   "note": "central sheet of quire 20 lost"
+  },
+  {
+   "leaf": "f111",
+   "quire": 20,
+   "sheet": "q20s6",
+   "position_in_quire": 9,
+   "leaves_in_quire": 14,
+   "conjugate": "f108",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f111r",
+    "f111v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 1192
+  },
+  {
+   "leaf": "f112",
+   "quire": 20,
+   "sheet": "q20s5",
+   "position_in_quire": 10,
+   "leaves_in_quire": 14,
+   "conjugate": "f107",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f112r",
+    "f112v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 821
+  },
+  {
+   "leaf": "f113",
+   "quire": 20,
+   "sheet": "q20s4",
+   "position_in_quire": 11,
+   "leaves_in_quire": 14,
+   "conjugate": "f106",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f113r",
+    "f113v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "3",
+   "paragraph_words": 1031
+  },
+  {
+   "leaf": "f114",
+   "quire": 20,
+   "sheet": "q20s3",
+   "position_in_quire": 12,
+   "leaves_in_quire": 14,
+   "conjugate": "f105",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  },
+  {
+   "leaf": "f115",
+   "quire": 20,
+   "sheet": "q20s2",
+   "position_in_quire": 13,
+   "leaves_in_quire": 14,
+   "conjugate": "f104",
+   "status": "open",
+   "foldout": false,
+   "note": "",
+   "pages": [
+    "f115r",
+    "f115v"
+   ],
+   "section": "stars",
+   "language": "B",
+   "hand": "mixed",
+   "paragraph_words": 871
+  },
+  {
+   "leaf": "f116",
+   "quire": 20,
+   "sheet": "q20s1",
+   "position_in_quire": 14,
+   "leaves_in_quire": 14,
+   "conjugate": "f103",
+   "status": "held back",
+   "foldout": false,
+   "note": ""
+  }
+ ]
+}
