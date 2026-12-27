@@ -10,9 +10,12 @@ The data cannot separate the scribe from the place in the book. In Currier B, ea
 gatherings of pages (quires). No quire in this half has two Currier B scribes with enough text to compare. So "which
 scribe" and "which quire" carry the same information, and no method can split them on these pages.
 
-Inside one scribe's work, the habits do change between sections. Scribe 2 (as the published hand study numbers them)
-uses `-aiin` about 30 to 40 points less often in the balneological pages than in their other pages. So the scribe
-alone does not set the habits.
+Do the habits change between sections inside one scribe's work? **Cannot tell with sheets kept together** (corrected
+27 December 2026). The one exception is scribe 1's `k` / `t` in Currier A, which stands
+([RESHEET-RESULT.md](RESHEET-RESULT.md)).
+Scribe 2 (as the published hand study numbers them) uses `-aiin` about 30 to 40 points less often in the
+balneological pages than in their other pages, but those are only a few sheets, and pages on one sheet are alike.
+This page first said that the habits do change, and so that the scribe alone does not set them.
 
 Whether the scribe adds anything on top of place in the book cannot be tested here. There is no clean two-scribe
 contrast: wherever two scribes share a section they sit in different quires, and wherever they share a quire they
@@ -157,7 +160,8 @@ chance of that (2,000 shuffles).
 "Cannot move" means no Currier B quire has two scribes among the pages with enough cases, so the shuffle changes
 nothing. For `k` / `t` one quire (N) has a second scribe on one small panel; that shuffle has only 6 possible outcomes.
 
-Reading: section matters inside one scribe's work for `k` / `t` and probably `-ain` / `-aiin`. Scribe never shows up
+Reading (corrected 27 December 2026): this first said that section matters inside one scribe's work for `k` / `t` and
+probably `-ain` / `-aiin`. With whole sheets kept together we cannot tell, except for scribe 1's `k` / `t`. Scribe never shows up
 beyond section. But inside Currier B "beyond section" really means "different quire too", and the planted test below
 shows this shuffle has little power. None of these survive the correction for all tests run.
 
@@ -207,7 +211,8 @@ What the table shows:
   they share a quire, they also differ in Currier language, or the second scribe has one small panel (rows 13 and 15).
 - Where three Currier B scribes meet in the herbal pages (rows 5 to 7), 10 of 12 differences have ranges that cross
   zero. Two just clear it (`t` for scribes 2 against 3, two `e` for scribes 3 against 5).
-- One scribe across sections: scribe 2 changes a lot (rows 19 to 22 and 24, `-aiin` and `t`). Scribe 3 does not
+- One scribe across sections (cannot tell with sheets kept together, see the top): scribe 2 changes a lot (rows 19 to
+  22 and 24, `-aiin` and `t`). Scribe 3 does not
   change at all between herbal and stars pages (row 25), though these are 10 quires apart. So one scribe can be
   steady across the book and another not.
 - The only contrast where nothing but the section differs is row 23 (scribe 2, cosmological against text-only panels
@@ -254,7 +259,11 @@ All ten habits together, leave one page out, nearest group average. Accuracy, th
 | Currier B (32 pages) | section | 66% | 44% | 26% (0.001) | | | 31% (0.001) |
 | Currier B (32 pages) | quire | 59% | 25% | 16% (0.001) | | | |
 
-Reading: habits predict all three far better than shuffled labels. The decisive columns are the structured ones.
+Correction, 27 December 2026: these guesses left out one page, not its whole sheet. On fake books with a strong sheet
+effect, that raised a false alarm 50 times in 100. Whether habits predict the section beyond that is now "cannot
+tell" ([RESHEET-PLAN.md](RESHEET-PLAN.md)).
+
+Reading, as first written: habits predict all three far better than shuffled labels. The decisive columns are the structured ones.
 In Currier B, section is predicted far better than chance even when section labels are shuffled only within each
 scribe's pages. Scribe is not predicted better than chance once its labels are shuffled within sections, and cannot
 be tested within quires. Across both languages, scribe prediction is mostly the A-against-B split. Section accuracy

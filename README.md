@@ -67,7 +67,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,477 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,482 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -166,8 +166,9 @@ Open:
   ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 - Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real text tried
   does; no kind of text tried gives it either, first half only ([FAVOURITES.md](FAVOURITES.md), [NEIGHREP.md](NEIGHREP.md)).
-- Picture labels do not behave like names of their section, but turn up on their own page a little more than chance
-  ([LABELREF.md](LABELREF.md)).
+- Picture labels do not behave like names of their section, but turn up on their own page or sheet a little more than
+  elsewhere; page and sheet cannot be told apart. It is a weak hint only ([LABELREF.md](LABELREF.md),
+  [RESHEET-RESULT.md](RESHEET-RESULT.md)).
 - The word `qokedy` comes back two lines down on the bathing pages; unexplained, and not a lead by the rule set in
   advance ([ALTLINES.md](ALTLINES.md)).
 - Scribe or place in the book: these pages cannot separate them, first half only ([HANDS2.md](HANDS2.md)).
@@ -179,9 +180,10 @@ Open:
   the gathering, but only for the Currier A plant pages. What sets the habit for a sheet (one sitting, one batch of
   source, or a rule that changed) is not known ([SHEET-RESULT.md](SHEET-RESULT.md)).
 - Which earlier results that sheet finding touches: a reading audit found most results safe, because they work inside
-  a line or a page. Five tests should be re-run with whole sheets kept together (the section and scribe shares of the
-  page settings, the scribe-or-place side findings, the labels' own-page lift, and the section changes inside one
-  scribe's pages). None has been re-run yet ([SHEET-AUDIT.md](SHEET-AUDIT.md)); the plan is [RESHEET-PLAN.md](RESHEET-PLAN.md).
+  a line or a page ([SHEET-AUDIT.md](SHEET-AUDIT.md)). The parts that could be tested fairly were re-run once with
+  whole sheets kept together: four section and scribe results stand, and the label one is weakened. The other parts
+  are fixed at "cannot tell". These are re-checks on pages already seen, not fresh evidence
+  ([RESHEET-RESULT.md](RESHEET-RESULT.md)).
 - Whether any word goes with a drawn thing. Three planned tests on the recipe pages found nothing, and readers of the
   text alone barely notice a change of subject. A page of stars or moons may still share a word; that test is being
   planned and has not been run.
@@ -221,11 +223,9 @@ Open:
    lapses ([HELDBACK2-PLAN.md](HELDBACK2-PLAN.md)).
 4. The picture-and-text tests were proven on a book that can be read ([GERARD-PROOF.md](GERARD-PROOF.md)). Label
    tests now need the safer whole-text shuffle it found.
-5. Re-running the five tests the sheet audit picked out, with whole sheets kept together, each with its own plan first
-   ([SHEET-AUDIT.md](SHEET-AUDIT.md)).
-6. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
+5. A third sealed set of known-answer texts, and no more tuning on sets whose answers are known. The next fix of the
    workflow is judged only on that third set ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
-7. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
+6. Perhaps a second, weaker plant-name run that adds the names suggested by AI models, declared separately before it
    is run ([PLANTS-AI.md](PLANTS-AI.md)).
 
 The longer list is in [STATUS.md](STATUS.md). Tests waiting their turn, each marked "backlog", are in [BACKLOG.md](BACKLOG.md).
@@ -284,7 +284,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [STROKES.md](STROKES.md) | Strokes counted from the photographs: those page leans are in the ink |
 | [PLACE.md](PLACE.md) | `sh` early and `t` late in a line, found first by others, checked here |
 | [WIDTH.md](WIDTH.md) | Long spellings are not padding for a cramped line |
-| [HANDS.md](HANDS.md) | Do the page settings follow the scribe? Two of four do not, two partly do |
+| [HANDS.md](HANDS.md) | Do the page settings follow the scribe? Two of four show no sign of it; one cannot be told; one partly does |
 | [HANDS2.md](HANDS2.md) | Scribe or place in the book: these pages cannot separate them |
 | [SHEETS.md](SHEETS.md) | Section, place in the book or folded sheet? Section and place cannot be told apart |
 | [CURRIER-A.md](CURRIER-A.md) | Currier A works mostly like Currier B, with three apparent differences |
@@ -379,10 +379,11 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 
 | Document | What it is |
 |---|---|
-| [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together; none re-run yet |
-| [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell" |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,477), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (346 rows) |
+| [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
+| [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
+| [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,482), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (347 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |

@@ -2,13 +2,21 @@
 
 Exploratory. No decoding. Open pages only, Currier B (one of the book's two writing styles).
 
+**Corrected 27 December 2026.** The chance tests on this page moved single pages, but pages on one folded sheet are
+alike, so chance looked smaller than it is. Re-run with whole sheets kept together ([RESHEET-RESULT.md](RESHEET-RESULT.md)):
+
+- Stands: one e or two goes with the section (46%, p 0.0010) and with the scribe (41%, p 0.0044), and ch or sh goes
+  with the section (37%, p 0.0076). A gathering habit would look the same.
+- Cannot tell: the section shares for `-ain` / `-aiin` (32%) and k / t (22%), and the scribe share for ch / sh (19%).
+- The 2% and 3% scribe shares were already "nothing" and stay. The "chance of that" columns below are the old ones.
+
 ## The short answer
 
-**Mostly no. They follow the section of the book more than the scribe**, and section cannot be told apart from place
+**Mostly no. Two of them go with the section of the book**, and section cannot be told apart from place
 in the book, so this could as well read "where the page is in the book" ([SHEETS.md](SHEETS.md); see "A later check"
 below). Two of the four settings (`-ain` or `-aiin`, and k or t) have nothing to do with which scribe wrote
 the page. Pages by the same scribe differ from each other as much as pages by different scribes. One setting (one e
-or two) is partly a scribe's habit, and one (ch or sh) a little.
+or two) partly goes with the scribe. For the last (ch or sh) we cannot tell.
 
 So a page's settings are mostly something that changes from page to page inside one scribe's work. They are not
 simply "who held the pen".
@@ -104,8 +112,9 @@ Only ch / sh keeps a clear same-leaf link once section is allowed for.
 
 **So the better summary is:**
 
-- A good part of a page's settings (a fifth to nearly a half) goes with the **section of the book** it is in. That is
-  far more than goes with the scribe for three of the four settings.
+- For one e / two e (46%) and ch / sh (37%), a good part goes with the **section of the book** the page is in. For
+  `-ain` / `-aiin` (32%) and k / t (22%) we cannot tell this from pages on one sheet being alike (corrected
+  27 December 2026).
 - Most of the rest (half to four fifths) still varies page by page inside a section, and we do not know why.
 - "Settings hold over a leaf and drift" was too strong. Outside ch / sh, the leaf agreement is mostly the section.
 
@@ -117,7 +126,8 @@ page equally, so they differ a little from the hand table above, which weights p
 
 - The page settings are **not** just scribe identity. For `-ain` / `-aiin` and k / t the two main Currier B scribes
   have the same overall rate and the same large page-to-page swing.
-- A fifth to nearly a half of the variation goes with the section of the book (see the correction above).
+- For two of the four settings, 37% and 46% of the variation goes with the section of the book; for the other two we
+  cannot tell (see the corrections above).
 - Something sets the rest page by page, for each scribe. A source text copied page by page with its own
   spelling, a habit that drifts through a writing session, or a deliberate choice per page would all fit. This test
   cannot tell them apart.

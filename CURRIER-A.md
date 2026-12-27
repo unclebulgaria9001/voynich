@@ -50,7 +50,7 @@ New programs (in `src/`): `a_once_run.py`, `a_margin_run.py`, `a_claims_run.py`,
 | Page leans to one e or two | r 0.48 (z 8.1) | r 0.22 (z 1.1) | 13 pages, 675 words | A too small to tell |
 | Page leans to k or t | r 0.41 (z 8.3); spread z 15 | r 0.20 (z 1.7); spread z 10 | 81 pages, 2,767 words | Spread same; moving together too small to tell |
 | Page leans to ch or sh | r 0.48 (z 7.9); spread z 25 | r 0.34 (z 3.9); spread z 6.7 | 83 pages, 3,610 words | Same, a little weaker |
-| Settings go with the section of the book ([HANDS.md](HANDS.md)) | 22% to 46% of page variation, all four clear | k / t 25% (chance 0.0005); others not clear | Herbal 71 pages against pharmaceutical 10 | Same for k / t; the rest A too small to tell |
+| Settings go with the section of the book ([HANDS.md](HANDS.md)) | One e / two e 46% and ch / sh 37%, also with whole sheets kept together; -ain / -aiin 32% and k / t 22% cannot be told from pages on one sheet being alike | k / t 25%, also with whole sheets kept together (chance 0.0033, [RESHEET-RESULT.md](RESHEET-RESULT.md)); others not clear | Herbal 71 pages against pharmaceutical 10 | k / t clear in A, cannot tell in B; the rest A too small to tell |
 | Two sides of a leaf agree, section allowed for | ch / sh r 0.52 (chance 0.002); others weak | ch / sh r −0.05; k / t r 0.13 | 40 to 42 leaf pairs | Different for ch / sh (moderate); rest same (weak in both) |
 | Settings follow the scribe ([HANDS.md](HANDS.md)) | Mostly not | Cannot be tested | 82 of 84 pages are one hand | Cannot be tested |
 | Near copies from the 3 lines above, beyond chance ([NEARCOPY.md](NEARCOPY.md)) | 1.04 times chance (z 5.7) | 1.01 times (z 1.3) | 84 pages, 7,152 words | **Different** (see step 3) |

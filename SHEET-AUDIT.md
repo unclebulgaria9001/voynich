@@ -1,3 +1,5 @@
+Update, 27 December 2026: the parts that could be re-run fairly have now been re-run. Result in [RESHEET-RESULT.md](RESHEET-RESULT.md)
+
 # Which earlier results does the sheet finding touch?
 
 27 December 2026. A reading audit of the project's own write-ups and code, after [SHEET-RESULT.md](SHEET-RESULT.md).

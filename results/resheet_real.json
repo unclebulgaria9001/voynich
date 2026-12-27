@@ -1,0 +1,77 @@
+{
+ "what": "sheet re-checks, one real run on open pages already seen (plan: RESHEET-PLAN.md)",
+ "shuffles": 10000,
+ "seed": 20261231,
+ "test count": 5,
+ "tests": {
+  "1 B one e / two e": {
+   "share": 0.46389342196995803,
+   "shuffled mean": 0.11887796383346678,
+   "p": 0.000999900009999
+  },
+  "1 B ch / sh": {
+   "share": 0.36691666505924814,
+   "shuffled mean": 0.1212528941507097,
+   "p": 0.007599240075992401
+  },
+  "1 A k / t": {
+   "share": 0.24590442253681524,
+   "shuffled mean": 0.05917060722292734,
+   "p": 0.0032996700329967
+  },
+  "2 one e / two e": {
+   "share": 0.4121070274479409,
+   "shuffled mean": 0.11012568544174592,
+   "p": 0.004399560043995601
+  },
+  "4b labels": {
+   "extra share found": 0.06804750566727273,
+   "shuffled mean": 0.042460034819636575,
+   "p": 0.028497150284971504
+  }
+ },
+ "passes_holm": {
+  "1 B one e / two e": true,
+  "1 A k / t": true,
+  "2 one e / two e": true,
+  "1 B ch / sh": true,
+  "4b labels": true
+ },
+ "verdicts": {
+  "1 B one e / two e": "stands",
+  "1 B ch / sh": "stands",
+  "1 A k / t": "stands",
+  "2 one e / two e": "stands",
+  "4b labels": "weakened"
+ },
+ "described only (no p value), labels": {
+  "all": {
+   "own page": {
+    "label words": 799,
+    "extra share found": 0.06804750566727273
+   },
+   "other pages of the sheet": {
+    "label words": 736,
+    "extra share found": 0.019327454268730112
+   },
+   "other sheets": {
+    "label words": 492,
+    "extra share found": 0.06431043369920521
+   }
+  },
+  "without the page with most labels": {
+   "own page": {
+    "label words": 642,
+    "extra share found": 0.0822913025205328
+   },
+   "other pages of the sheet": {
+    "label words": 579,
+    "extra share found": 0.024594237400644755
+   },
+   "other sheets": {
+    "label words": 492,
+    "extra share found": 0.06431043369920521
+   }
+  }
+ }
+}

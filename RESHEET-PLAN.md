@@ -1,3 +1,5 @@
+Run on 27 December 2026, result in [RESHEET-RESULT.md](RESHEET-RESULT.md)
+
 # Re-checking five earlier results with whole sheets kept together: plan and proof on fake books
 
 Plan written 27 December 2026.

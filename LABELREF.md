@@ -1,5 +1,12 @@
 # The label-reference test: do the labels behave like names?
 
+**Corrected 27 December 2026.** The own-page lift below (1.11 times, p 0.0005) is weakened to a hint. Its chance test
+moved label words one at a time, and on fake books with no tie at all that raised a false alarm 39 times in 100.
+Re-run with each page's labels kept together it gives p 0.0285. Label words turn up on their own page or sheet a
+little more than elsewhere; page and sheet cannot be told apart, and the size depends on what is taken as the starting
+point ([RESHEET-RESULT.md](RESHEET-RESULT.md)). The section result (labels do not behave like names of their
+section) is not changed.
+
 This is the brainstorm's round-5 pick for the crib route (see [ROUND5.md](ROUND5.md)). A **crib** is a
 known word that unlocks a cipher, the way "Cleopatra" unlocked Egyptian hieroglyphs. The panel wanted to try
 the manuscript's picture **labels** as a crib: the short words written next to the nymphs, stars, jars and plant
@@ -54,9 +61,9 @@ more than in a random section's — the bars sit on top of the chance line in bo
 they sit on, the topic is where meaning would show up, and it does not.
 
 **There is only a small same-page lift.** At the page level a label word is a little more likely to appear in the
-text on its **own page** than on another page of the same section (about 1.1 times chance, solid in Currier B and
-across all pages). That is the footprint of **same-page word reuse** — the same small word-stock recycled down a
-page — which is exactly the local copying our other tests keep finding. It is not reference to meaning: if it
+text on its **own page** than on another page of the same section (about 1.1 times chance; a weak hint only, see the
+correction at the top). It may be **same-page or same-sheet word reuse** — the same small word-stock recycled down a
+page — or partly the way the test was built. It is not reference to meaning: if it
 were, it would also show at the section level, and it does not.
 
 ## What it means
@@ -72,7 +79,7 @@ no known name to anchor a crib to in the first place.
 
 Like the stacking, near-copy, geometry and grid tests, the label-reference test leaves us with the same picture:
 a tightly structured text whose structure is mostly mechanical and **local**, with only thin real signals on top
-— here, a faint same-page reuse of words, and nothing that behaves like a name.
+— here, at most a faint reuse of words on a page or sheet, and nothing that behaves like a name.
 
 ## Caveats
 

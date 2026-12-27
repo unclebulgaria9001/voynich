@@ -1,0 +1,245 @@
+{
+ "shuffles": 100000,
+ "seed": 987123,
+ "tests": {
+  "1 B one e / two e": {
+   "pages": 53,
+   "sheets that move": 15,
+   "share": 0.4638934219699581,
+   "shuffled mean": 0.11898045093391629,
+   "p": 0.001029989700102999
+  },
+  "1 B ch / sh": {
+   "pages": 65,
+   "sheets that move": 16,
+   "share": 0.3669166650592482,
+   "shuffled mean": 0.1216402849394218,
+   "p": 0.0062599374006259935
+  },
+  "1 A k / t": {
+   "pages": 81,
+   "sheets that move": 24,
+   "share": 0.24590442253681524,
+   "shuffled mean": 0.059597042557654425,
+   "p": 0.0035199648003519965
+  },
+  "2 one e / two e": {
+   "pages": 52,
+   "sheets that move": 18,
+   "share": 0.412107027447942,
+   "shuffled mean": 0.11010785494481122,
+   "p": 0.0036099639003609966
+  },
+  "4b labels": {
+   "label words": 799,
+   "extra share found": 0.06804750566727273,
+   "shuffled mean": 0.042595378873817355,
+   "p": 0.030289697103028968
+  }
+ },
+ "holm": [
+  {
+   "test": "1 B one e / two e",
+   "p": 0.001029989700102999,
+   "mark": 0.01,
+   "passes": true
+  },
+  {
+   "test": "1 A k / t",
+   "p": 0.0035199648003519965,
+   "mark": 0.0125,
+   "passes": true
+  },
+  {
+   "test": "2 one e / two e",
+   "p": 0.0036099639003609966,
+   "mark": 0.016666666666666666,
+   "passes": true
+  },
+  {
+   "test": "1 B ch / sh",
+   "p": 0.0062599374006259935,
+   "mark": 0.025,
+   "passes": true
+  },
+  {
+   "test": "4b labels",
+   "p": 0.030289697103028968,
+   "mark": 0.05,
+   "passes": true
+  }
+ ],
+ "label puzzle, described only": {
+  "each place's own word set (as in the run)": {
+   "expected from the whole book": {
+    "own page": {
+     "label words": 799,
+     "extra share found": 0.06804750566727273
+    },
+    "other pages of the sheet": {
+     "label words": 736,
+     "extra share found": 0.019327454268730112
+    },
+    "other sheets": {
+     "label words": 492,
+     "extra share found": 0.06431043369920521
+    }
+   },
+   "expected from the same section only": {
+    "own page": {
+     "label words": 491,
+     "extra share found": 0.013454803555803432
+    },
+    "other pages of the sheet": {
+     "label words": 428,
+     "extra share found": 0.013752434090619775
+    },
+    "other sheets": {
+     "label words": 492,
+     "extra share found": 0.0004234417344173386
+    }
+   }
+  },
+  "only words that have another sheet in their section": {
+   "expected from the whole book": {
+    "own page": {
+     "label words": 492,
+     "extra share found": 0.09684477772000966
+    },
+    "other pages of the sheet": {
+     "label words": 429,
+     "extra share found": 0.038062837575126456
+    },
+    "other sheets": {
+     "label words": 492,
+     "extra share found": 0.06431043369920521
+    }
+   },
+   "expected from the same section only": {
+    "own page": {
+     "label words": 491,
+     "extra share found": 0.013454803555803432
+    },
+    "other pages of the sheet": {
+     "label words": 428,
+     "extra share found": 0.013752434090619775
+    },
+    "other sheets": {
+     "label words": 492,
+     "extra share found": 0.0004234417344173386
+    }
+   }
+  },
+  "only words that have all three places": {
+   "expected from the whole book": {
+    "own page": {
+     "label words": 429,
+     "extra share found": 0.05675367086682334
+    },
+    "other pages of the sheet": {
+     "label words": 429,
+     "extra share found": 0.038062837575126456
+    },
+    "other sheets": {
+     "label words": 429,
+     "extra share found": 0.03259449747026895
+    }
+   },
+   "expected from the same section only": {
+    "own page": {
+     "label words": 428,
+     "extra share found": 0.026883464993323655
+    },
+    "other pages of the sheet": {
+     "label words": 428,
+     "extra share found": 0.013752434090619775
+    },
+    "other sheets": {
+     "label words": 429,
+     "extra share found": 0.0019425019425019323
+    }
+   }
+  },
+  "words with no other sheet in their section": {
+   "expected from the whole book": {
+    "own page": {
+     "label words": 307,
+     "extra share found": 0.02189682863161613
+    },
+    "other pages of the sheet": {
+     "label words": 307,
+     "extra share found": -0.006853260514475196
+    }
+   }
+  },
+  "label words by section and writing style": {
+   "astronomical|": {
+    "label words": 150,
+    "sheets": 1,
+    "labelled sheets": 1,
+    "own page": 0.03455590386624869,
+    "other sheets": null
+   },
+   "balneological|B": {
+    "label words": 109,
+    "sheets": 5,
+    "labelled sheets": 3,
+    "own page": 0.19201553091513252,
+    "other sheets": 0.14485185136921824
+   },
+   "cosmological|": {
+    "label words": 16,
+    "sheets": 3,
+    "labelled sheets": 2,
+    "own page": -0.27228085354821063,
+    "other sheets": -0.18798095919798877
+   },
+   "cosmological|B": {
+    "label words": 157,
+    "sheets": 1,
+    "labelled sheets": 1,
+    "own page": 0.0098021707641328,
+    "other sheets": null
+   },
+   "herbal|A": {
+    "label words": 5,
+    "sheets": 22,
+    "labelled sheets": 2,
+    "own page": 0.31714474866411313,
+    "other sheets": 0.16367151413199857
+   },
+   "herbal|B": {
+    "label words": 1,
+    "sheets": 8,
+    "labelled sheets": 1,
+    "own page": -0.40225563909774437,
+    "other sheets": -0.4043102994056787
+   },
+   "pharmaceutical|A": {
+    "label words": 143,
+    "sheets": 2,
+    "labelled sheets": 2,
+    "own page": -0.05378275824879308,
+    "other sheets": -0.11411665935941893
+   },
+   "text only|B": {
+    "label words": 58,
+    "sheets": 3,
+    "labelled sheets": 2,
+    "own page": 0.4314678974334938,
+    "other sheets": 0.34160745252901037
+   },
+   "zodiac|": {
+    "label words": 160,
+    "sheets": 3,
+    "labelled sheets": 3,
+    "own page": 0.07847974812174144,
+    "other sheets": 0.09344362311494994
+   }
+  },
+  "labels from a different section met by these texts, expected from the whole book": {
+   "label words": 799,
+   "extra share found": -0.001913838805614079
+  }
+ }
+}

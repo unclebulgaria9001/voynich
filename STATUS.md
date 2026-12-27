@@ -40,6 +40,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 27 December 2026 (UTC): the sheet test, run once by the plan published first in [SHEET-PLAN.md](SHEET-PLAN.md), gave a lead, which means "look closer", not a finding. Inside one gathering, section, writing style and scribe, the two leaves of one folded sheet are more alike in their mix of words than leaves on different sheets: p 0.0001 against all other leaf pairs of the gathering (19 sheets; none of 10,000 shuffles did as well) and p 0.0012 against pairs the same distance apart (17 sheets), both passing Holm across 3 tests. The likeness is in spelling habits (how words start and end, which signs are used), hardly in shared words. 17 of 19 sheets lean the same way, and it survives leaving out any one sheet or gathering; it is much stronger in Currier A (11 sheets) than in Currier B (8). The relay readers' own measures also leaned the same way but were too weak to count by the plan (cannot tell); kind of drawing was fixed at cannot tell. A separate recount with different code gave nearly the same numbers and the same verdicts. If it holds, the plainest reading is that the text was written sheet by sheet, each at one sitting or from one batch of source, before the sheets were nested; it says nothing about meaning. Same sheet and same depth in the gathering are not split by the test (an after-the-run check on herbal A did not support depth), the idea came from readers who had seen these leaves, and it conflicts with FAVOURITES.md and the outside audit's row R121, probably because of different measures. It means later tests that compare pages should treat the sheet as the unit. 3 tests; held-back leaves not used ([SHEET-RESULT.md](SHEET-RESULT.md)).
 
+27 December 2026 (UTC): five earlier results were re-checked once with whole folded sheets kept together, by the plan published first in [RESHEET-PLAN.md](RESHEET-PLAN.md). Four stand: in Currier B one e or two (46%, p 0.0010) and `ch` or `sh` (37%, p 0.0076) go with the section of the book, in Currier A `k` or `t` does (25%, p 0.0033), and in Currier B one e or two goes with the scribe (41%, p 0.0044). The labels' own-page lift is weakened to a hint (p 0.0285; page and sheet cannot be told apart, and its size depends on what is taken as the starting point). The other parts are fixed at "cannot tell". These pages had been seen before, so this is not fresh evidence, and a habit of the gathering would look the same as a section or scribe habit. 5 tests; held-back leaves not used ([RESHEET-RESULT.md](RESHEET-RESULT.md)).
+
 27 December 2026 (UTC): round 15 is complete. Six AI readers (Claude Fable 5.2), one after another, looked at all 161 photographs of the open pages at full size with the typed text beside them, and checked 49 leads, each reader marking every earlier lead as supported, contradicted or cannot tell. Eleven leads (some merged) held up in every pass that could check them: they are about where a word stands (labels, rings, line ends, paragraph starts) and about which pages were written together (the leaf, pages facing across a fold, early or late Currier A pages). Six were contradicted, mostly ones that tied words to what is drawn, such as creature drawings and the commonest word. The thread: a page's mix of words goes with where and when it was made more than with what is drawn on it, with a few exceptions noted. Firm counts include twelves throughout folio 67 recto and 268 margin stars against 232 paragraphs on the starred pages. These are leads, not findings: one model family, readers not blind to earlier notes, measures chosen after looking, and each lead still needs a test planned in advance. None of it says what any word means ([ROUND15.md](ROUND15.md), full notes in [RELAY-NOTES.md](RELAY-NOTES.md)).
 
 27 December 2026: panel round 14 asked all 13 AI models for the story the pictures tell, page by page. Twelve answers were usable. They agree on the outline (plants, sky, bathing, jars, a starred list), which is the standard view. The leads are the pages they could not fit (folio 25 verso, folio 66 recto, part of the big fold-out) and the place where plant pages return late in the book. Nothing was tested. Write-up: [ROUND14.md](ROUND14.md). Round 15, one reader taking in the whole book at once and then a relay through it section by section, is now complete (see the paragraph above): [ROUND15.md](ROUND15.md).
@@ -71,19 +73,22 @@ that we now have a fairly sharp picture of how the text was put on the page.
    straight-down copying of 2% of words is caught clearly. This settles [UNDER.md](UNDER.md) against the geometry
    test, whose strictest yardstick used the third of the page, not the line ([UNDER2.md](UNDER2.md)). Currier A has no extra near copies ([CURRIER-A.md](CURRIER-A.md)), and the line maker's fit
    set copying from the line above to zero ([LINEMAKER.md](LINEMAKER.md)).
-8. **Picture labels do not behave like names of their picture section** (0.99 times chance, p 0.68). On their own
-   page, label words do turn up a little more than chance (1.11 times, p 0.0005), which may be the page reusing its
-   words ([LABELREF.md](LABELREF.md)).
+8. **Picture labels do not behave like names of their picture section** (0.99 times chance, p 0.68). On their
+   own page or sheet, label words turn up a little more than elsewhere; page and sheet cannot be told apart. First given
+   as 1.11 times, p 0.0005; with each page's labels kept together it is a weak hint, p 0.0285
+   ([LABELREF.md](LABELREF.md), [RESHEET-RESULT.md](RESHEET-RESULT.md)).
 9. **A text-maker with no message gets further than any cipher we built**: 6 of the 7 hard measures on pages it was not
    fitted on ([LINEMAKER.md](LINEMAKER.md)). Reused pages, best of several versions: that half was scored three times
    (versions 1, 2 and 3 got 4, 6 and 5 of 7), and the best is the one quoted. It is still not a match.
 10. **A cipher with many changing spellings, as we built it, does not fit**, and that "no" has teeth: the same search
    gets close to a cipher we planted ourselves ([POWER.md](POWER.md)).
-11. **Two of the four page settings do not follow the scribe; the other two partly do** (19% and 41% of the variation
-   between scribes, against 2% and 3% for the first two). Much goes with the section of the book, and section cannot be
-   told apart from place in the book ([HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)). Scribe or place in the book: cannot be separated with these pages, because in Currier B each scribe writes in their
-   own quires. Inside one scribe's work the settings change between sections, so the scribe alone does not set them
-   (exploratory, first half only; [HANDS2.md](HANDS2.md)). They are not padding
+11. **Two of the four page settings show no sign of following the scribe (2% and 3%), one partly does (one e or two,
+   41%), and one cannot be told** (`ch` / `sh`, 19%). For one e or two (46%) and `ch` / `sh` (37%) much goes with the
+   section of the book, also with whole sheets kept together; for the other two we cannot tell
+   ([RESHEET-RESULT.md](RESHEET-RESULT.md)).
+   Section cannot be told apart from place in the book ([HANDS.md](HANDS.md), [SHEETS.md](SHEETS.md)). Scribe or place in the book: cannot be separated with these pages, because in Currier B each scribe writes in their
+   own quires. Whether the settings change between sections inside one scribe's work: cannot tell with sheets kept together, except for scribe 1's `k` / `t` in Currier A, which stands
+   ([HANDS2.md](HANDS2.md), [RESHEET-RESULT.md](RESHEET-RESULT.md)). They are not padding
    for a cramped line ([WIDTH.md](WIDTH.md)).
 12. **Currier A works mostly like Currier B**, with three apparent differences: no page setting for `-ain` / `-aiin`, no
    extra near copies, and `m` words less tied to the line end ([CURRIER-A.md](CURRIER-A.md)). They come from about 140
@@ -135,7 +140,7 @@ The results of 26 December:
 
 | Test | Result |
 |---|---|
-| Do the page settings follow the scribe? | Two of the four do not; the other two partly do (19% and 41%). Much goes with the section of the book, which cannot be told apart from place in the book ([HANDS.md](HANDS.md)). Open: scribe or place in the book cannot be separated with these pages; inside one scribe's work the settings change between sections (exploratory, first half only; [HANDS2.md](HANDS2.md)) |
+| Do the page settings follow the scribe? | Two of the four show no sign of it; one e or two partly does (41%); `ch` / `sh` (19%) cannot be told. For two settings much goes with the section of the book, which cannot be told apart from place in the book ([HANDS.md](HANDS.md), [RESHEET-RESULT.md](RESHEET-RESULT.md)). Open: scribe or place in the book cannot be separated with these pages; change between sections inside one scribe's work: cannot tell with sheets kept together, except for scribe 1's `k` / `t` in Currier A, which stands ([HANDS2.md](HANDS2.md)) |
 | Are long spellings padding for a cramped line? | No. Inside a page, narrow lines do not use more long forms ([WIDTH.md](WIDTH.md)) |
 | `sh` early and `t` late in a line | Real, and found first by Feaster in 2022; it survives matched words ([PLACE.md](PLACE.md)) |
 | Section, place in the book or folded sheet? | Section and place cannot be told apart ([SHEETS.md](SHEETS.md)); the two leaves of one sheet are more alike than leaves on different sheets, a lead from a planned test ([SHEET-RESULT.md](SHEET-RESULT.md)) |
@@ -203,11 +208,12 @@ Done:
   this against [GEOMETRY.md](GEOMETRY.md): a near copy does not sit directly under the word it copies, so glancing up
   the page does not explain them (exploratory, first half only, [UNDER2.md](UNDER2.md)). The pen-refill test could not see refills ([INK.md](INK.md)).
 - **Do the page settings follow the scribe hands?** Scholars have split the book among five hands. Two of the
-  four settings do not follow the hand, and the other two partly do (19% and 41%); a fifth to nearly a half of the variation goes with the section of the book
-  ([HANDS.md](HANDS.md)), and section cannot be told apart from place in the book ([SHEETS.md](SHEETS.md)).
+  four settings show no sign of following the hand, one partly does (one e or two, 41%) and one cannot be told (`ch` /
+  `sh`, 19%). For one e or two and `ch` / `sh`, 46% and 37% of the variation goes with the section of the book; for the
+  other two we cannot tell ([HANDS.md](HANDS.md), [RESHEET-RESULT.md](RESHEET-RESULT.md)). Section cannot be told apart from place in the book ([SHEETS.md](SHEETS.md)).
   Scribe or place in the book: cannot be separated with these pages, because in Currier B each scribe writes in their
-  own quires. Inside one scribe's work the settings change between sections, so the scribe alone does not set them;
-  whether the scribe adds anything on top of place cannot be tested here. The method finds a planted scribe effect only
+  own quires. Whether the settings change between sections inside one scribe's work: cannot tell with sheets kept together, except for scribe 1's `k` / `t` in Currier A, which stands.
+  Whether the scribe adds anything on top of place cannot be tested here. The method finds a planted scribe effect only
   10 to 25% of the time in Currier B, so "no clear scribe effect" is weak evidence, not a no (exploratory, first half
   only; [HANDS2.md](HANDS2.md)).
 - **The narrow-letter lead.** STROKES.md first reported that pages with narrower letters use more of the long forms.
