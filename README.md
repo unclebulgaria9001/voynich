@@ -497,6 +497,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [PATH.md](PATH.md) | The path from here, in four steps, and what we stop doing |
 | [ROUND35.md](ROUND35.md) | Round 35: the 13 models again, with the hard goal only. All chose "show there is no message", by way of a finder that works |
 | [ROUND33.md](ROUND33.md) | Round 33: 13 AI models on the definition and the best path, with every answer in full |
+| [ROUND34-PLAN.md](ROUND34-PLAN.md) | Round 34: do our habits hold on a second typed copy, by another typist? Plan, marks and a trial on 440 books |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md) | A third outside review by a fresh instance of the same AI model, given the inputs, code and outputs: pictures as part of a lock, the last page, labels, the paragraph-end work, a code check, its odds and what to do next, with what we did about each fault |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |

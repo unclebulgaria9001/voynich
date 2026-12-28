@@ -1,0 +1,1957 @@
+{
+ "what": "For books in which the first copy shows the habit: how often the second copy came out as lead, nothing, cannot tell",
+ "rates": "signs, spaces, paragraph marks",
+ "shuffles": 2000,
+ "pours": 400,
+ "strength": {
+  "line above": 0.55,
+  "page": 0.13,
+  "sheet": 0.18,
+  "link": 0.95,
+  "opener": 0.1,
+  "late": 0.55,
+  "label o": 0.22,
+  "label q": 1.0,
+  "label rare": 0.3,
+  "ring o": 0.13,
+  "end": 0.85
+ },
+ "cases": [
+  {
+   "case": "book",
+   "rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.417
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 19.81
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 1.1471
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1086
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0734
+    },
+    "T4": {
+     "first copy shows it": 15,
+     "lead": 15,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2722
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0546
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0725
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.5369
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3312
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8448
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4029
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 18.6
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 1.0975
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1081
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0731
+    },
+    "T4": {
+     "first copy shows it": 16,
+     "lead": 15,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.2611
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0568
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0693
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.5314
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.334
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8333
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4155
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 16.4
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 1.1192
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1619
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 3,
+     "first copy's middle size": 0.1315
+    },
+    "T4": {
+     "first copy shows it": 14,
+     "lead": 11,
+     "nothing": 2,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3792
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0573
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0575
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.5051
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3326
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8033
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 20,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 2,
+     "first copy's middle size": 0.3496
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 14.43
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 1.1618
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1723
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 3,
+     "first copy's middle size": 0.1319
+    },
+    "T4": {
+     "first copy shows it": 15,
+     "lead": 12,
+     "nothing": 2,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3628
+    },
+    "T5": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0577
+    },
+    "T7": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0618
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4843
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3427
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.7699
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 18,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3511
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 11.43
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.9446
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 3,
+     "first copy's middle size": 0.1596
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 16,
+     "nothing": 0,
+     "cannot tell": 4,
+     "first copy's middle size": 0.1311
+    },
+    "T4": {
+     "first copy shows it": 16,
+     "lead": 11,
+     "nothing": 4,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3298
+    },
+    "T5": {
+     "first copy shows it": 16,
+     "lead": 15,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.048
+    },
+    "T7": {
+     "first copy shows it": 18,
+     "lead": 15,
+     "nothing": 0,
+     "cannot tell": 3,
+     "first copy's middle size": 0.0555
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4356
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.364
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.7335
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 14,
+     "lead": 13,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3412
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 19,
+     "nothing": 1,
+     "cannot tell": 0,
+     "first copy's middle size": 5.28
+    },
+    "H1a": {
+     "first copy shows it": 19,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.9122
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.1463
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.1253
+    },
+    "T4": {
+     "first copy shows it": 18,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.2763
+    },
+    "T5": {
+     "first copy shows it": 16,
+     "lead": 14,
+     "nothing": 2,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0398
+    },
+    "T7": {
+     "first copy shows it": 15,
+     "lead": 12,
+     "nothing": 2,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0343
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3923
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.439
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.6623
+    }
+   }
+  },
+  {
+   "case": "typist",
+   "rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 0.417
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 19.81
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 1.1471
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1086
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 16,
+     "cannot tell": 4,
+     "first copy's middle size": 0.0734
+    },
+    "T4": {
+     "first copy shows it": 15,
+     "lead": 0,
+     "nothing": 15,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2722
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 1,
+     "nothing": 13,
+     "cannot tell": 4,
+     "first copy's middle size": 0.0546
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0725
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.5369
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 0.3312
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8448
+    }
+   }
+  },
+  {
+   "case": "typist",
+   "rates": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 0.4
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 18.04
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 1,
+     "nothing": 18,
+     "cannot tell": 1,
+     "first copy's middle size": 1.1068
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1572
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 17,
+     "cannot tell": 3,
+     "first copy's middle size": 0.1216
+    },
+    "T4": {
+     "first copy shows it": 14,
+     "lead": 0,
+     "nothing": 14,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3931
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 0,
+     "nothing": 12,
+     "cannot tell": 6,
+     "first copy's middle size": 0.0567
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0721
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.5265
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 4,
+     "cannot tell": 16,
+     "first copy's middle size": 0.3369
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8342
+    }
+   }
+  },
+  {
+   "case": "typist",
+   "rates": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3974
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 15.91
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 1.0738
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1459
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 1,
+     "nothing": 13,
+     "cannot tell": 6,
+     "first copy's middle size": 0.1151
+    },
+    "T4": {
+     "first copy shows it": 16,
+     "lead": 0,
+     "nothing": 15,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3408
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 1,
+     "nothing": 12,
+     "cannot tell": 5,
+     "first copy's middle size": 0.0558
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0647
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.501
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 20,
+     "first copy's middle size": 0.3395
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.7998
+    }
+   }
+  },
+  {
+   "case": "typist",
+   "rates": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 1,
+     "first copy's middle size": 0.3869
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 14.67
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 0.9928
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1075
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 1,
+     "nothing": 15,
+     "cannot tell": 4,
+     "first copy's middle size": 0.0747
+    },
+    "T4": {
+     "first copy shows it": 17,
+     "lead": 0,
+     "nothing": 14,
+     "cannot tell": 3,
+     "first copy's middle size": 0.2462
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 1,
+     "nothing": 14,
+     "cannot tell": 3,
+     "first copy's middle size": 0.0515
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0557
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 0.4791
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 20,
+     "first copy's middle size": 0.3467
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 0.7569
+    }
+   }
+  },
+  {
+   "case": "typist",
+   "rates": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 18,
+     "lead": 0,
+     "nothing": 18,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3657
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 11.03
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 1.0672
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 0.1682
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 17,
+     "cannot tell": 3,
+     "first copy's middle size": 0.1255
+    },
+    "T4": {
+     "first copy shows it": 16,
+     "lead": 0,
+     "nothing": 16,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3098
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 2,
+     "nothing": 14,
+     "cannot tell": 2,
+     "first copy's middle size": 0.0478
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0594
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4411
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 20,
+     "first copy's middle size": 0.3671
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 12,
+     "cannot tell": 8,
+     "first copy's middle size": 0.7251
+    }
+   }
+  },
+  {
+   "case": "typist",
+   "rates": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 15,
+     "lead": 0,
+     "nothing": 14,
+     "cannot tell": 1,
+     "first copy's middle size": 0.2861
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 16,
+     "cannot tell": 4,
+     "first copy's middle size": 5.7
+    },
+    "H1a": {
+     "first copy shows it": 17,
+     "lead": 0,
+     "nothing": 16,
+     "cannot tell": 1,
+     "first copy's middle size": 0.8719
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 19,
+     "cannot tell": 1,
+     "first copy's middle size": 0.144
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 17,
+     "cannot tell": 3,
+     "first copy's middle size": 0.1256
+    },
+    "T4": {
+     "first copy shows it": 16,
+     "lead": 0,
+     "nothing": 16,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2797
+    },
+    "T5": {
+     "first copy shows it": 16,
+     "lead": 1,
+     "nothing": 9,
+     "cannot tell": 6,
+     "first copy's middle size": 0.0465
+    },
+    "T7": {
+     "first copy shows it": 13,
+     "lead": 0,
+     "nothing": 13,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0367
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 0,
+     "nothing": 20,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3951
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 9,
+     "nothing": 0,
+     "cannot tell": 11,
+     "first copy's middle size": 0.4401
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 1,
+     "nothing": 1,
+     "cannot tell": 18,
+     "first copy's middle size": 0.6509
+    }
+   }
+  },
+  {
+   "case": "whole",
+   "rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4107
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 14.51
+    },
+    "H1a": {
+     "first copy shows it": 13,
+     "lead": 13,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8824
+    },
+    "T2": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.007
+    },
+    "T3": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0005
+    },
+    "T4": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0459
+    },
+    "T5": {
+     "first copy shows it": 3,
+     "lead": 3,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.017
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0857
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0085
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1898
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8719
+    }
+   }
+  },
+  {
+   "case": "whole",
+   "rates": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4064
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 14.01
+    },
+    "H1a": {
+     "first copy shows it": 12,
+     "lead": 12,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.9408
+    },
+    "T2": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.006
+    },
+    "T3": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0021
+    },
+    "T4": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0437
+    },
+    "T5": {
+     "first copy shows it": 3,
+     "lead": 3,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0188
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0866
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0117
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1975
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8732
+    }
+   }
+  },
+  {
+   "case": "whole",
+   "rates": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.411
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 12.69
+    },
+    "H1a": {
+     "first copy shows it": 13,
+     "lead": 13,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.9756
+    },
+    "T2": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0048
+    },
+    "T3": {
+     "first copy shows it": 1,
+     "lead": 0,
+     "nothing": 1,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0022
+    },
+    "T4": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0655
+    },
+    "T5": {
+     "first copy shows it": 3,
+     "lead": 3,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0147
+    },
+    "T7": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0788
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0058
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2169
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8769
+    }
+   }
+  },
+  {
+   "case": "whole",
+   "rates": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4106
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 11.12
+    },
+    "H1a": {
+     "first copy shows it": 10,
+     "lead": 10,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.7887
+    },
+    "T2": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0048
+    },
+    "T3": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0031
+    },
+    "T4": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.047
+    },
+    "T5": {
+     "first copy shows it": 2,
+     "lead": 2,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0129
+    },
+    "T7": {
+     "first copy shows it": 18,
+     "lead": 17,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0699
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0073
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2446
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.88
+    }
+   }
+  },
+  {
+   "case": "whole",
+   "rates": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4005
+    },
+    "P4": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 7.7
+    },
+    "H1a": {
+     "first copy shows it": 12,
+     "lead": 9,
+     "nothing": 0,
+     "cannot tell": 3,
+     "first copy's middle size": 0.7848
+    },
+    "T2": {
+     "first copy shows it": 1,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0039
+    },
+    "T3": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0008
+    },
+    "T4": {
+     "first copy shows it": 1,
+     "lead": 1,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0441
+    },
+    "T5": {
+     "first copy shows it": 2,
+     "lead": 1,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0182
+    },
+    "T7": {
+     "first copy shows it": 14,
+     "lead": 14,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0507
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0103
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2935
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8436
+    }
+   }
+  },
+  {
+   "case": "whole",
+   "rates": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 19,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.4239
+    },
+    "P4": {
+     "first copy shows it": 17,
+     "lead": 16,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 4.56
+    },
+    "H1a": {
+     "first copy shows it": 10,
+     "lead": 8,
+     "nothing": 2,
+     "cannot tell": 0,
+     "first copy's middle size": 0.7512
+    },
+    "T2": {
+     "first copy shows it": 1,
+     "lead": 0,
+     "nothing": 1,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0057
+    },
+    "T3": {
+     "first copy shows it": 1,
+     "lead": 1,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0017
+    },
+    "T4": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.042
+    },
+    "T5": {
+     "first copy shows it": 3,
+     "lead": 2,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0151
+    },
+    "T7": {
+     "first copy shows it": 12,
+     "lead": 8,
+     "nothing": 2,
+     "cannot tell": 2,
+     "first copy's middle size": 0.0433
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.015
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3978
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8226
+    }
+   }
+  },
+  {
+   "case": "both drift",
+   "rates": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0569
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 15.58
+    },
+    "H1a": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0331
+    },
+    "T2": {
+     "first copy shows it": 1,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0045
+    },
+    "T3": {
+     "first copy shows it": 1,
+     "lead": 1,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0024
+    },
+    "T4": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0442
+    },
+    "T5": {
+     "first copy shows it": 1,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0129
+    },
+    "T7": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0
+    },
+    "T8": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0019
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 2,
+     "first copy's middle size": 0.032
+    },
+    "END": {
+     "first copy shows it": 0,
+     "lead": 0,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": -0.0134
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.1,
+    0.0,
+    0.0
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3752
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 13.24
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 1.0535
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1066
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0744
+    },
+    "T4": {
+     "first copy shows it": 15,
+     "lead": 15,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2224
+    },
+    "T5": {
+     "first copy shows it": 19,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0463
+    },
+    "T7": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0623
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4909
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2808
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.8453
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.417
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 16.54
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 1.1393
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1849
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 2,
+     "first copy's middle size": 0.1281
+    },
+    "T4": {
+     "first copy shows it": 18,
+     "lead": 14,
+     "nothing": 2,
+     "cannot tell": 2,
+     "first copy's middle size": 0.3264
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0519
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 19,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0725
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4987
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.4345
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.7141
+    }
+   }
+  },
+  {
+   "case": "book",
+   "rates": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "books": 20,
+   "habits": {
+    "P3": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3829
+    },
+    "P4": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 19.81
+    },
+    "H1a": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 1.1471
+    },
+    "T2": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.1086
+    },
+    "T3": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0734
+    },
+    "T4": {
+     "first copy shows it": 15,
+     "lead": 15,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.2722
+    },
+    "T5": {
+     "first copy shows it": 18,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.0546
+    },
+    "T7": {
+     "first copy shows it": 19,
+     "lead": 18,
+     "nothing": 0,
+     "cannot tell": 1,
+     "first copy's middle size": 0.0654
+    },
+    "T8": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.5369
+    },
+    "LINK": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.3312
+    },
+    "END": {
+     "first copy shows it": 20,
+     "lead": 20,
+     "nothing": 0,
+     "cannot tell": 0,
+     "first copy's middle size": 0.856
+    }
+   }
+  }
+ ]
+}

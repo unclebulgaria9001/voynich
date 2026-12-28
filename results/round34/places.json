@@ -1,0 +1,56 @@
+{
+ "pages in the first copy": 218,
+ "pages in the second copy": 217,
+ "pages in both": 217,
+ "pages whose facts differ": {
+  "leaf": 0,
+  "quire": 0,
+  "bifolio": 0,
+  "section": 0,
+  "language": 0,
+  "hand": 0
+ },
+ "the 21 leaves": {
+  "lines in the first copy": 1184,
+  "lines in the second copy": 1181,
+  "same page and line number": 1181,
+  "and the same kind (first letter)": 1181,
+  "second copy, lines by kind": {
+   "P": 805,
+   "L": 303,
+   "R": 50,
+   "C": 23
+  },
+  "first copy, lines by kind": {
+   "P": 805,
+   "L": 306,
+   "R": 50,
+   "C": 23
+  }
+ },
+ "all pages but the 4 sealed leaves": {
+  "lines in the first copy": 5223,
+  "lines in the second copy": 5055,
+  "same page and line number": 5054,
+  "and the same kind (first letter)": 5054,
+  "second copy, lines by kind": {
+   "P": 3985,
+   "L": 856,
+   "C": 72,
+   "R": 142
+  },
+  "first copy, lines by kind": {
+   "P": 3997,
+   "L": 1000,
+   "C": 84,
+   "R": 142
+  }
+ },
+ "the second copy has any": {
+  "paragraph start mark": true,
+  "paragraph end mark": true,
+  "unsure space": false,
+  "drawing mark": true,
+  "second reading": false
+ }
+}
