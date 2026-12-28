@@ -4,7 +4,7 @@
 
 ## The answer
 
-We have run at least about 5,586 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
+We have run at least about 5,590 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
 The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
@@ -49,6 +49,8 @@ Update, 27 December 2026 (UTC): the word-shape sheet test adds 1 counted test on
 Update, 27 December 2026 (UTC): Round 21, the long-range test, adds 6 counted tests on the book: two measures (how fast the link between far-apart words fades, and how much each word bunches up), each on the whole text and on the Currier A and B parts ([ROUND21-RESULT.md](ROUND21-RESULT.md)). The verdict is a lead on word bunching; the other measure was too weak to use. So the floor rises to at least about 5,496. Round 20 ([ROUND20.md](ROUND20.md)) broke an already-solved cipher, the Zodiac 408, to check a tool. It ran nothing on the manuscript and adds nothing here.
 
 Update, 27 December 2026 (US Eastern): Round 22, the verbose-cipher run, adds 90 counted runs on the book (2 texts, 5 ways of grouping the signs, 9 languages) against one fixed pass mark ([ROUND22-RESULT.md](ROUND22-RESULT.md)). 57 reached the mark, but so did 9 of the 45 control runs on texts with no meaning, so the verdict is "cannot tell" and there is no lead. The floor rises to at least about 5,586.
+
+Update, 27 December 2026 (US Eastern): Round 23 adds 4 counted tests on the book (two 1,000-word samples from each of Currier A and B, cut into sign groups and counted against one fixed range) ([ROUND23-RESULT.md](ROUND23-RESULT.md)). Three texts with no meaning were measured for comparison and are not counted.
 
 If every one of the first 4,257 tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 

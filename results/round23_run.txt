@@ -1,0 +1,7 @@
+manuscript, Currier A, words 1 to 1000               | signs/word 4.04 | groups/word 3.04 BELOW | signs/group 1.33 | distinct groups 48 | pair fill 0.134 | next bits 2.99
+manuscript, Currier A, words 1001 to 2000            | signs/word 3.87 | groups/word 3.00 BELOW | signs/group 1.29 | distinct groups 46 | pair fill 0.116 | next bits 2.61
+manuscript, Currier B, words 1 to 1000               | signs/word 4.12 | groups/word 3.26 BELOW | signs/group 1.26 | distinct groups 44 | pair fill 0.137 | next bits 2.42
+manuscript, Currier B, words 1001 to 2000            | signs/word 4.54 | groups/word 3.70 BELOW | signs/group 1.23 | distinct groups 47 | pair fill 0.127 | next bits 2.42
+control: copy-and-change fake, first 1,000 words     | signs/word 4.38 | groups/word 2.52 BELOW | signs/group 1.73 | distinct groups 31 | pair fill 0.224 | next bits 2.52
+control: chain mimic, first 1,000 words              | signs/word 4.23 | groups/word 3.54 BELOW | signs/group 1.19 | distinct groups 39 | pair fill 0.166 | next bits 2.64
+control: Currier A, words shuffled, first 1,000 words | signs/word 4.12 | groups/word 3.21 BELOW | signs/group 1.28 | distinct groups 61 | pair fill 0.088 | next bits 2.76

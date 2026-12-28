@@ -1,0 +1,65 @@
+[
+ {
+  "signs_per_word": 4.035,
+  "groups_per_word": 3.039,
+  "signs_per_group": 1.3277393879565647,
+  "groups_distinct": 48,
+  "pair_fill": 0.13368055555555555,
+  "next_bits": 2.994059186887541,
+  "label": "manuscript, Currier A, words 1 to 1000"
+ },
+ {
+  "signs_per_word": 3.868,
+  "groups_per_word": 2.999,
+  "signs_per_group": 1.2897632544181394,
+  "groups_distinct": 46,
+  "pair_fill": 0.11625708884688091,
+  "next_bits": 2.6100494738016806,
+  "label": "manuscript, Currier A, words 1001 to 2000"
+ },
+ {
+  "signs_per_word": 4.117,
+  "groups_per_word": 3.256,
+  "signs_per_group": 1.2644348894348894,
+  "groups_distinct": 44,
+  "pair_fill": 0.13739669421487602,
+  "next_bits": 2.4160471126481258,
+  "label": "manuscript, Currier B, words 1 to 1000"
+ },
+ {
+  "signs_per_word": 4.54,
+  "groups_per_word": 3.697,
+  "signs_per_group": 1.2280227211252366,
+  "groups_distinct": 47,
+  "pair_fill": 0.12675418741511996,
+  "next_bits": 2.420823727213943,
+  "label": "manuscript, Currier B, words 1001 to 2000"
+ },
+ {
+  "signs_per_word": 4.38,
+  "groups_per_word": 2.525,
+  "signs_per_group": 1.7346534653465346,
+  "groups_distinct": 31,
+  "pair_fill": 0.22372528616024975,
+  "next_bits": 2.518717717551603,
+  "label": "control: copy-and-change fake, first 1,000 words"
+ },
+ {
+  "signs_per_word": 4.233,
+  "groups_per_word": 3.545,
+  "signs_per_group": 1.1940761636107193,
+  "groups_distinct": 39,
+  "pair_fill": 0.1663379355687048,
+  "next_bits": 2.635759263698759,
+  "label": "control: chain mimic, first 1,000 words"
+ },
+ {
+  "signs_per_word": 4.12,
+  "groups_per_word": 3.207,
+  "signs_per_group": 1.2846897411911444,
+  "groups_distinct": 61,
+  "pair_fill": 0.08841709217952164,
+  "next_bits": 2.764803904573612,
+  "label": "control: Currier A, words shuffled, first 1,000 words"
+ }
+]
