@@ -1,0 +1,52 @@
+{
+ "run": "20261228T193352Z-round37_patterns-5e30",
+ "state": "finished",
+ "started": "2026-12-28T19:33:52+00:00",
+ "ended": "2026-12-28T19:33:53+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 37, a picture: words twice in a row, near copies, tall signs, word length and line edges",
+ "script": "src/round37_patterns.py",
+ "script_fingerprint": "5e30b5cc7bb3d957657a426de5af72bca2657dcb23283979e2efaca78926771c",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/recipe_core.py": "15a6a17339850b182c6875622dc060933a7a9dc149186bc24f017983ff709cc0",
+  "src/round37_core.py": "448139a521aa875d18fcd21342f1776bc6db03773be66488741e54f8f17f6583",
+  "src/round37_patterns.py": "5e30b5cc7bb3d957657a426de5af72bca2657dcb23283979e2efaca78926771c",
+  "src/round37_run.py": "7b01217957f7a46ea35790b3eb6ce74c203fa74d76ef2f3cc360b9ef21096145",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round37_patterns.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round37/patterns.json",
+   "fingerprint": "4a07694707501324229698a70f74f74daaca4b4f90ac99de4ab1fe6e1ad73fa5"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": 10,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 1155,
+  "chain": "e3cdc8c2069d805fde4a1cb860b595ef"
+ }
+}

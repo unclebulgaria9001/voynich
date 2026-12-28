@@ -20,7 +20,7 @@ header p{margin:0 0 12px;color:var(--dim);max-width:68ch}
 .bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;padding-block:16px;align-items:end}
 .bar label,.bar fieldset{display:grid;gap:4px;font-size:15px;color:var(--dim)}fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:4px}
 .a{grid-column:span 5}.b{grid-column:span 4}.c{grid-column:span 3}
-.row{display:flex;gap:6px}button,select{min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:#101a1f;border:1px solid var(--line);border-radius:8px;padding:0 12px;cursor:pointer}
+.row{display:flex;gap:6px;flex-wrap:wrap}.a .row{flex-wrap:nowrap}button,select{min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:#101a1f;border:1px solid var(--line);border-radius:8px;padding:0 12px;cursor:pointer}
 select{width:100%}button[aria-pressed=true]{border:2px solid var(--cyan);font-weight:700;color:var(--cyan)}
 button{flex:none}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 input[type=range]{width:100%;height:44px;accent-color:var(--cyan)}input[type=checkbox]{width:22px;height:22px;accent-color:var(--cyan)}
@@ -37,11 +37,12 @@ input[type=range]{width:100%;height:44px;accent-color:var(--cyan)}input[type=che
 <div id="stage" tabindex="0" role="img" aria-label="Cube of pages with a peak or a dip for each word. Arrow keys turn it, plus and minus zoom."><svg id="lines" aria-hidden="true"></svg><div id="wait">Loading the 3D picture</div></div>
 <div class="bar">
 <label class="a">First page: <span id="pname"></span><div class="row"><button id="prev" type="button">Back</button><input id="page" type="range" min="0" max="217" value="0"><button id="next" type="button">Next</button></div></label>
-<fieldset class="b"><legend>Pages in the cube</legend><div class="row" id="many"></div></fieldset>
-<label class="c chk"><input id="rare" type="checkbox"> Only rarer label words high (15 uses or fewer)</label>
-<label class="c">Join the same word across pages<select id="link"><option value="none">No threads</option><option value="label">Rarer label words</option><option value="few">Words used 2 to 5 times</option><option value="some" selected>Words used 6 to 50 times</option></select></label>
-<label class="b">Follow one plant label through the book<select id="follow"></select></label>
-<fieldset class="a"><legend>Jump to</legend><div class="row" id="jump" style="flex-wrap:wrap"></div></fieldset>
+<fieldset class="c"><legend>Pages in the cube</legend><div class="row" id="many"></div></fieldset>
+<label class="b chk"><input id="rare" type="checkbox"> Only rarer label words high (15 uses or fewer)</label>
+<label class="a">Show a pattern<select id="mode"></select></label>
+<label class="b">Join the same word across pages<select id="link"><option value="none">No threads</option><option value="label">Rarer label words</option><option value="few">Words used 2 to 5 times</option><option value="some" selected>Words used 6 to 50 times</option></select></label>
+<label class="a">Follow one plant label through the book<select id="follow"></select></label>
+<fieldset class="b"><legend>Jump to</legend><div class="row" id="jump" style="flex-wrap:wrap"></div></fieldset>
 <p id="say" aria-live="polite"></p></div>
 <section class="key" id="key"></section>
 <section class="txt"><div><h2>What it shows</h2>
@@ -52,19 +53,39 @@ input[type=range]{width:100%;height:44px;accent-color:var(--cyan)}input[type=che
 <p><b>The bunching is probably luck.</b> It came from four plant labels, each used twice on one page. One of them gave nearly all of the score, and it did so through a flaw in how we scored rare words. Of 17 rarer plant labels, 4 do this. Of 17 ordinary words used about as often, 6 do.</p>
 <p><b>White threads join the same word from page to page.</b> <b>They are not proof of a message.</b> Any text uses its words again. Long pages get more threads, and we did not compare them with luck here.</p>
 <p>So the text does not gather round these labels. It also does not tell us whether there is a message.</p>
+<p>The patterns are pictures too. None of them was compared with luck here.</p>
 <p>Places come from the typed copy by <a href="https://www.voynich.nu/transcr.html">Zandbergen and Landini</a>. Four sealed leaves are left out. The test behind this is <a href="https://github.com/unclebulgaria9001/voynich/blob/main/ROUND37-RESULT.md">Round 37</a>. AI made this, and no person has checked it.</p>
 <p>Read more: <a href="https://github.com/unclebulgaria9001/voynich/blob/main/cube/README.md">how the cube was made</a>, <a href="https://github.com/unclebulgaria9001/voynich#readme">the whole project</a>, and <a href="https://unclebulgaria9001.github.io/voynich/graph/">the map of what we know</a>.</p></div></section>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
-const DATA=/*DATA*/null, FOL=/*FOL*/null, JUMP=/*JUMP*/null, IDS=/*IDS*/null;
+const DATA=/*DATA*/null, FOL=/*FOL*/null, JUMP=/*JUMP*/null, IDS=/*IDS*/null, PAT=/*PAT*/null;
 const P=DATA.pages,$=i=>document.getElementById(i),stage=$('stage'),N=P.length,S=10;
 const COL={u:'#c9d6ff',r:'#35c4d8',l:'#ffd23f',j:'#ff6ad5'};
 const sizes=[1,4,10,40,N];let start=0,count=4,rare=false,follow=-1,link='some',tap=0,note=[];
 const USES={};IDS.forEach((p,i)=>p.forEach((l,r)=>l.forEach((w,c)=>{if(w)(USES[w]=USES[w]||[]).push([i,r,c])})));
 const uses=()=>tap?USES[tap]:follow<0?null:FOL[follow];
 const tri=(c,up,h)=>`<svg viewBox="0 0 56 46" aria-hidden="true"><path d="M2 ${up?40:8}H54" stroke="#5b6d75" stroke-width="2"/><path d="${up?`M14 40L28 ${40-h}L42 40Z`:`M14 8L28 ${8+h}L42 8Z`}" fill="${c}"/></svg>`;
-$('key').innerHTML=[[COL.j,1,38,'3 of 36','jar words are in the text: tallest peaks'],[COL.l,1,28,'10,618','places hold another label word: high peaks'],[COL.r,1,11,'18,590','places hold a word used again: low peaks'],[COL.u,0,24,'4,814','places hold a word used once: dips']].map(k=>`<div>${tri(k[0],k[1],k[2])}<strong>${k[3]}</strong><span>${k[4]}</span></div>`).join('');
+const bits=(i,r,c)=>PAT[i][1][r][1].charCodeAt(2*c+1)-48,len=(i,r,c)=>parseInt(PAT[i][1][r][1][2*c],36);
+const STYLE=P.map(p=>p[1].endsWith(' A')?'A':p[1].endsWith(' B')?'B':'');
+// each pattern: what a word place is (u a dip, r low, l high, j tallest), and the words for each. [colour key, height, name, what it means]
+const MODES={
+ labels:{name:'Labels, words used again, words used once',note:'',is:(i,r,c)=>{const ch=P[i][2][r][c],k=ch.toLowerCase();return ch==='0'?'u':k==='j'?'j':k==='p'||k==='l'?'l':'r'},
+  k:{j:[1,'Jar word','it also stands on a jar'],l:[.82,'Label word','it also stands beside a drawing'],r:[.17,'Used again','the word comes back'],u:[-.42,'Used once','nowhere else in the text']}},
+ tall:{name:'Tall signs: p or f, t, k',note:'Words whose first tall sign is a p or f stand mostly in the first line of a paragraph: 1,302 of 1,562. This habit is well known. Choosing between t and k could hide something, and that is one of the hidden channels we want to test.',is:(i,r,c)=>['r','l','u','j'][bits(i,r,c)>>2],
+  k:{j:[1,'A p or f','mostly in first lines of paragraphs'],l:[.6,'A t first','its first tall sign is a t'],u:[-.42,'A k first','its first tall sign is a k'],r:[.08,'No tall sign','a word without one']}},
+ near:{name:'Near copies and words twice in a row',note:'A near copy is one sign different from the word before it, or from a word close by in the line above. They are common, but our tests found that much of this is chance.',is:(i,r,c)=>{const b=bits(i,r,c);return b&1?'j':b&2?'l':'r'},
+  k:{j:[1,'Twice in a row','the same word stands next to it'],l:[.6,'Near copy','one sign different from a word close by'],r:[.08,'Neither','no close match beside or above']}},
+ edge:{name:'First and last words of lines',note:'The first and last words of a line behave differently from the rest. Tallest: the word that opens a paragraph.',is:(i,r,c)=>c===0?(PAT[i][1][r][0]?'j':'l'):c===P[i][2][r].length-1?'u':'r',
+  k:{j:[1,'Opens a paragraph','its very first word'],l:[.6,'Starts a line','the first word of a line'],u:[-.42,'Ends a line','the last word of a line'],r:[.08,'Inside a line','all other words']}},
+ long:{name:'How long each word is',note:'Height is the number of signs. Voynich words keep close to one length, with very few long ones.',is:(i,r,c)=>{const n=len(i,r,c);return n<3?'u':n<6?'r':n<8?'l':'j'},high:(i,r,c)=>Math.min(1,len(i,r,c)/10),
+  k:{j:[.9,'8 signs or more','a long word'],l:[.65,'6 or 7 signs','longer than most'],r:[.4,'3 to 5 signs','the usual length'],u:[.15,'1 or 2 signs','a short word']}},
+ style:{name:'The two writing styles, A and B',note:'Style A and style B use different mixes of words. Prescott Currier saw this in the 1970s. Choose All to see them as blocks in the cube.',is:i=>({A:'l',B:'r'})[STYLE[i]]||'u',
+  k:{l:[.6,'Style A','a page in style A'],r:[.25,'Style B','a page in style B'],u:[-.3,'Not named','a page given neither style']}}};
+for(const m of Object.values(MODES)){m.n={};P.forEach((p,i)=>p[2].forEach((l,r)=>{for(let c=0;c<l.length;c++){const t=m.is(i,r,c);m.n[t]=(m.n[t]||0)+1}}))}
+$('mode').innerHTML=Object.entries(MODES).map(([k,m])=>`<option value="${k}">${m.name}</option>`).join('');
+let mode='labels';
+const keys=()=>{$('key').innerHTML=Object.entries(MODES[mode].k).map(([t,k])=>`<div>${tri(COL[t],k[0]>0,Math.max(6,Math.abs(k[0])*38))}<strong>${(MODES[mode].n[t]||0).toLocaleString('en-US')}</strong><span>${k[1]}: ${k[2]}</span></div>`).join('')};keys();
 $('many').innerHTML=sizes.map(n=>`<button type="button" data-n="${n}">${n==N?'All':n}</button>`).join('');
 $('jump').innerHTML=JUMP.map((j,i)=>`<button type="button" data-i="${i}">Page ${j.page.slice(1)}</button>`).join('');
 $('follow').innerHTML='<option value="-1">None</option>'+FOL.map((f,i)=>`<option value="${i}">Plant label ${i+1}: ${f.length} uses on ${new Set(f.map(u=>u[0])).size} pages</option>`).join('');
@@ -77,9 +98,9 @@ const up=new T.ConeGeometry(.5,1,4,1);up.rotateY(Math.PI/4);up.translate(0,.5,0)
 const down=up.clone();down.rotateX(Math.PI);
 let group=null,az=.62,el=.42,dist=25,want=true;
 const look={};
-function info(ch){const c=ch.toLowerCase(),common=ch!==c;
- if(ch==='0')return['u',-.42];if(c==='j')return['j',rare&&common?.2:common?.8:1];
- if(c==='p'||c==='l')return rare&&common?['r',.2]:['l',common?.55:.82];return['r',{1:.12,2:.17,3:.22}[ch]]}
+function info(i,r,c){const m=MODES[mode],t=m.is(i,r,c);if(mode!=='labels')return[t,m.high?m.high(i,r,c):m.k[t][0]];
+ const ch=P[i][2][r][c],common=ch!==ch.toLowerCase();if(t==='u')return[t,-.42];if(t==='j')return[t,rare&&common?.2:common?.8:1];
+ if(t==='l')return rare&&common?['r',.2]:[t,common?.55:.82];return[t,{1:.12,2:.17,3:.22}[ch]]}
 function build(){
  start=Math.min(start,N-count);if(group){scene.remove(group);group.traverse(o=>{if(o.geometry&&o.geometry!==up&&o.geometry!==down)o.geometry.dispose();if(o.material)o.material.dispose();if(o.dispose)o.dispose()})}
  group=new T.Group();scene.add(group);
@@ -87,7 +108,7 @@ function build(){
  const gap=S/count,h=Math.min(2.6,gap*(count===1?.3:.95)),cw=S/cols,rh=S/rows,y=k=>S/2-gap*(k+.55);
  look.at=(k,r,c,z=0)=>new T.Vector3(-S/2+(c+.5)*cw,y(k)+z*h,-S/2+(r+.5)*rh);look.y=y;look.h=h;
  const list=[[],[]],hot=new Set((uses()||[]).map(u=>u.join()));
- v.forEach((p,k)=>p[2].forEach((l,r)=>{for(let c=0;c<l.length;c++){let[t,z]=info(l[c]);const on=hot.has([start+k,r,c].join());if(on)z=1;list[z<0?1:0].push([k,r,c,z,on?'#ffffff':COL[t],on])}}));
+ v.forEach((p,k)=>p[2].forEach((l,r)=>{for(let c=0;c<l.length;c++){let[t,z]=info(start+k,r,c);const on=hot.has([start+k,r,c].join());if(on)z=1;list[z<0?1:0].push([k,r,c,z,on?'#ffffff':COL[t],on])}}));
  const m=new T.Matrix4(),q=new T.Quaternion(),col=new T.Color(),bg=new T.Color('#0d171c');
  list.forEach((a,d)=>{const im=new T.InstancedMesh(d?down:up,new T.MeshLambertMaterial(),Math.max(1,a.length));im.count=a.length;
   a.forEach((x,i)=>{const w=x[5]?(count>40?4:1.9):.92;m.compose(look.at(x[0],x[1],x[2]),q,new T.Vector3(cw*w,Math.abs(x[3])*h,rh*w));im.setMatrixAt(i,m);col.set(x[4]);if(uses()&&!x[5])col.lerp(bg,.8);im.setColorAt(i,col)});im.spots=a;group.add(im)});
@@ -107,19 +128,15 @@ function build(){
  else if(link!=='none'){const o=lines();Object.values(USES).forEach(us=>{const n=us.length,u=us[0],lab=/[jpl]/.test(P[u[0]][2][u[1]][u[2]]);if(link==='label'?lab:link==='few'?n<6:n>5)thread(us,o)});
   const n=o.length/2;seg(o,0xffffff,n<40?.9:n<300?.55:n<2000?.25:.1,n<40?.035:n<300?.022:.012)}
  callouts(v);sync();want=true}
-function find(v,set,skip){for(let k=0;k<v.length;k++)for(let r=v[k][2].length>4?2:0;r<v[k][2].length;r++){const l=v[k][2][r];for(let c=0;c<l.length;c++)if(set.includes(l[c])&&!skip.has(k+','+r+','+c)){skip.add(k+','+r+','+c);return[k,r,c]}}}
+function find(v,ok){for(let k=0;k<v.length;k++)for(let r=v[k][2].length>4?2:0;r<v[k][2].length;r++)for(let c=0;c<v[k][2][r].length;c++)if(ok(start+k,r,c))return[k,r,c]}
 function callouts(v){
- note=[];const add=(pos,z,c,b,t)=>note.push({p:look.at(...pos,z),c,b,t}),skip=new Set();
+ note=[];const add=(pos,z,c,b,t)=>note.push({p:look.at(...pos,z),c,b,t});
  if(uses()){const seen={};uses().forEach(u=>(seen[u[0]]=seen[u[0]]||[]).push(u));Object.values(seen).filter(a=>a[0][0]>=start&&a[0][0]<start+count).sort((a,b)=>b.length-a.length).slice(0,6).forEach(a=>add([a[0][0]-start,a[0][1],a[0][2]],1,'#fff','Page '+P[a[0][0]][0].slice(1),a.length+(a.length>1?' uses':' use')+' on this page'))}
  else{
-  JUMP.forEach(j=>{const k=j.i-start;if(k>=0&&k<count&&count<41)add([k,j.at[0][0],j.at[0][1]],.8,COL.l,'Same label twice on page '+j.page.slice(1),`${j.at.length} of its ${j.n} uses`)});
+  if(mode==='labels')JUMP.forEach(j=>{const k=j.i-start;if(k>=0&&k<count&&count<41)add([k,j.at[0][0],j.at[0][1]],.8,COL.l,'Same label twice on page '+j.page.slice(1),`${j.at.length} of its ${j.n} uses`)});
   if(look.best){const b=look.best,k=b.u[0]-start;add([k,b.u[1],b.u[2]],.6,'#fff','Same word, joined','a thread: this word is on '+b.n+' of these '+count+' pages')}
-  let x=find(v,'j',skip);if(x)add(x,1,COL.j,'Jar word','a rare one, on page '+v[x[0]][0].slice(1));
-  else if(x=find(v,'J',skip))add(x,.8,COL.j,'Jar word','a common word, on page '+v[x[0]][0].slice(1));
-  if(x=find(v,'pl',skip))add(x,.82,COL.l,'Label word','high peak: also beside a drawing');
-  if(x=find(v,'0',skip))add(x,-.42,COL.u,'Used once','a dip: nowhere else in the text');
-  if(x=find(v,'12',skip))add(x,.15,COL.r,'Used again','low peak: the word comes back')}
- if(innerWidth<760)note=note.slice(0,uses()?4:3);
+  const m=MODES[mode];for(const t of 'jlur')if(m.k[t]){const rareJar=mode==='labels'&&t==='j'&&find(v,(i,r,c)=>P[i][2][r][c]==='j'),x=rareJar||find(v,(i,r,c)=>m.is(i,r,c)===t);if(x)add(x,info(start+x[0],x[1],x[2])[1],COL[t],m.k[t][1],m.k[t][2]+', here on page '+v[x[0]][0].slice(1))}}
+ if(innerWidth<760)note=note.slice(0,4);
  stage.querySelectorAll('.tag,.pg').forEach(e=>e.remove());
  note.forEach(n=>{const e=document.createElement('div'),b=document.createElement('b');e.className='tag';e.style.setProperty('--c',n.c);b.textContent=n.b;e.append(b,n.t);stage.append(e);n.e=e});
  const step=Math.max(1,Math.ceil(count/10));look.names=[];v.forEach((p,k)=>{if(k%step)return;const e=document.createElement('div');e.className='pg';e.textContent=(count<=10?'Page ':'')+p[0].slice(1);stage.append(e);look.names.push([e,k])})}
@@ -132,11 +149,12 @@ function draw(){
  [all.slice(0,half),all.slice(half)].forEach((side,right)=>{side.sort((a,b)=>a.s[1]-b.s[1]);let low=10;side.forEach((x,i)=>{const e=x.n.e,H=e.offsetHeight,W=e.offsetWidth;let y=Math.max(low,Math.min(x.s[1]-H/2,h-10-side.slice(i).reduce((a,b)=>a+b.n.e.offsetHeight+10,0)+10));low=y+H+10;const X=right?w-W-10:10;e.style.left=X+'px';e.style.top=y+'px';svg+=`<path d="M${right?X:X+W} ${y+H/2}L${x.s[0]} ${x.s[1]}" stroke="${x.n.c}" stroke-width="1.6" fill="none"/><circle cx="${x.s[0]}" cy="${x.s[1]}" r="4.5" fill="none" stroke="${x.n.c}" stroke-width="2"/>`})});
  $('lines').innerHTML=svg}
 function sync(){$('page').max=N-count;$('page').value=start;const a=P[start][0].slice(1),b=P[start+count-1][0].slice(1);$('pname').textContent=count>1?a+' to '+b:a;
- document.querySelectorAll('#many button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===count));$('follow').value=follow;$('link').value=link;
- const u=uses(),np=u&&new Set(u.map(x=>x[0])).size;$('say').textContent=u?`White: one word, used ${u.length} times on ${np} ${np>1?'pages':'page'}. Tap empty space to let go.`:(link==='none'?'':look.tied+(look.tied===1?' word is':' words are')+' joined across these pages. ')+'The first page is on top.'}
-const set=o=>{if('start'in o)start=Math.max(0,o.start);if('count'in o)count=o.count;if('follow'in o){follow=o.follow;tap=0}if('tap'in o){tap=o.tap;follow=-1}if('link'in o)link=o.link;if('rare'in o)rare=o.rare;build()};
+ document.querySelectorAll('#many button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===count));$('follow').value=follow;$('link').value=link;$('mode').value=mode;
+ const u=uses(),np=u&&new Set(u.map(x=>x[0])).size;$('say').textContent=u?`White: one word, used ${u.length} times on ${np} ${np>1?'pages':'page'}. Tap empty space to let go.`:(link==='none'?'':look.tied+(look.tied===1?' word is':' words are')+' joined across these pages. ')+'The first page is on top. '+MODES[mode].note}
+const set=o=>{if('start'in o)start=Math.max(0,o.start);if('count'in o)count=o.count;if('follow'in o){follow=o.follow;tap=0}if('tap'in o){tap=o.tap;follow=-1}if('link'in o)link=o.link;if('mode'in o){mode=o.mode;keys()}if('rare'in o)rare=o.rare;build()};
 $('page').oninput=e=>set({start:+e.target.value});$('prev').onclick=()=>set({start:start-1});$('next').onclick=()=>set({start:start+1});
 $('many').onclick=e=>{if(e.target.dataset.n)set({count:+e.target.dataset.n})};$('rare').onchange=e=>set({rare:e.target.checked});
+$('mode').onchange=e=>set({mode:e.target.value,tap:0,link:e.target.value==='labels'?'some':'none'});
 $('link').onchange=e=>set({link:e.target.value,tap:0});
 $('follow').onchange=e=>set({follow:+e.target.value,...(+e.target.value>=0?{start:0,count:N}:{count:4})});
 $('jump').onclick=e=>{const j=JUMP[e.target.dataset.i];if(j)set({follow:-1,start:Math.min(j.i,N-1),count:1})};
@@ -152,7 +170,7 @@ stage.onpointercancel=e=>{pts.delete(e.pointerId);pinch=0};stage.onpointerup=e=>
 stage.addEventListener('wheel',e=>{if(!e.ctrlKey&&document.activeElement!==stage)return;e.preventDefault();dist=Math.max(8,Math.min(50,dist*(1+e.deltaY*.001)));want=true},{passive:false});
 stage.onkeydown=e=>{const k={ArrowLeft:()=>az-=.1,ArrowRight:()=>az+=.1,ArrowUp:()=>el=Math.min(1.45,el+.08),ArrowDown:()=>el=Math.max(-.3,el-.08),'+':()=>dist=Math.max(8,dist*.9),'=':()=>dist=Math.max(8,dist*.9),'-':()=>dist=Math.min(50,dist*1.1)}[e.key];if(k){k();e.preventDefault();want=true}};
 const ro=new ResizeObserver(()=>want=true);ro.observe(stage);
-window.cube={pick,set,view:(a,b,c)=>{az=a;el=b;dist=c;want=true;draw()},P,FOL,JUMP};
+window.cube={pick,set,notes:()=>note.map(n=>({b:n.b,t:n.t,c:n.c,s:n.p.clone().project(cam).toArray()})),names:()=>look.names.map(([e,k])=>({n:e.textContent,x:parseFloat(e.style.left),y:parseFloat(e.style.top)})),view:(a,b,c)=>{az=a;el=b;dist=c;want=true;draw()},P,FOL,JUMP};
 build();(function loop(){if(want){want=false;draw()}requestAnimationFrame(loop)})()}
 }
 </script></body></html>

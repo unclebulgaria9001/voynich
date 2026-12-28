@@ -28,6 +28,19 @@ Or download `index.html` and open it in a browser. It still needs the internet, 
 
 Common label words get a slightly lower peak than rare ones. A tick box lowers the common ones to low peaks.
 
+## Patterns to choose from
+
+| Pattern | What stands out |
+|---|---|
+| Labels, words used again, words used once | The heights above |
+| Tall signs | Words whose first tall sign is a `p` or `f` stand mostly in the first line of a paragraph: 1,302 of 1,562. This is a known habit. The choice between `t` and `k` is one of the hidden channels we want to test |
+| Near copies, and words twice in a row | 546 word places stand next to the same word. 5,521 are one sign different from a word close by, and much of that is chance ([NEARCOPY.md](../NEARCOPY.md)) |
+| First and last words of lines | Where each line and paragraph starts and ends |
+| How long each word is | Most words keep close to one length |
+| The two writing styles, A and B | Blocks of pages with different mixes of words, as [Prescott Currier](https://www.voynich.nu/extra/curr_main.html) saw |
+
+These are pictures. None was compared with luck here.
+
 ## What it shows
 
 - **Labels and text share many words.** Of 822 different label words, 373 also turn up in the running text. Many are simply common words.
@@ -49,8 +62,8 @@ Not by itself. It does not read the book, and it does not show that there is no 
 
 ## How it was made
 
-- `src/round37_terrain.py`, `src/round37_picture.py` and `src/round37_threads.py` read the pages through the project's one door, as a logged look, not a test. The 4 sealed leaves are left out.
-- They save places and counts, never a word: `results/round37/terrain.json`, `places.json` and `threads.json`.
+- `src/round37_terrain.py`, `src/round37_picture.py` `src/round37_threads.py` and `src/round37_patterns.py` read the pages through the project's one door, as a logged look, not a test. The 4 sealed leaves are left out.
+- They save places and counts, never a word: `results/round37/terrain.json`, `places.json`, `threads.json` and `patterns.json`.
 - `cube/build.py` puts those into `cube/page.html` and writes `cube/index.html`.
 
 ## Sources
