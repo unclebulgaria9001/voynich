@@ -1,39 +1,46 @@
 # The path from here
 
-*28 December 2026. Drawn from the answers of 13 AI models ([ROUND33.md](ROUND33.md)). The words "A", "B" and "C" are explained in [SOLVED.md](SOLVED.md).*
+*28 December 2026, second version. The goal is to read the book (A) or show there is no message of the kinds we searched for (B). See [SOLVED.md](SOLVED.md). Drawn from the second set of answers of 13 AI models ([ROUND35.md](ROUND35.md)).*
 
-**The goal is A or B: read it, or show there is no message of the kinds we searched for.** Working out how the text was made (C) is only a stop on the way.
-
-*This page is being redrawn. Our first question let the models pick C as a goal, and 11 of 13 did. That was the easy road, and the fault was in our question. We are asking again with C ruled out as an answer. Until then the steps below stand, with step 3, the message finder, as the one that matters most: both A and B need it.*
+**We go for B, in a way that also opens the door to A.** All 13 models chose B. None thought the book can be read with what we have. The way to B is a message finder that works. If it finds something, we turn to A at once.
 
 ```
- 1 check the ground  ->  2 seal new counts  ->  4 one hand method, frozen  ->  5 decide
-                         3 mend the message finder  ------------------------->  5 decide
+ 1 a finder that works on books       2 run it once on       3a finds something -> try to READ it (A)
+   made to look like this one    ->     the manuscript   ->
+                                                             3b finds nothing   -> 4 one no-message method
+                                                                                     that predicts new counts (B)
 ```
 
-| Step | What we do | We stop or turn if | What it decides |
-|---|---|---|---|
-| **1. Check the ground** | Do the confirmed habits hold on a second typed copy? Do the typed paragraph ends match the photographs? | A habit is not there: it comes off the list | Which habits any method must explain |
-| **2. Seal new counts** | Publish about ten things nobody has counted, with how to count them. Each must first be shown to tell some made-up books apart | Fewer than about ten are truly untouched: then C cannot be tested fairly, and we say so | Whether a fair test is left |
-| **3. Mend the message finder** | Hide messages in books that have the same habits as this one. The finder must find them, and must not find any in empty books | It fails again: we make no claim about B, and take back any lean that rests on it | Whether B can ever be claimed |
-| **4. One hand method** | Write one method a person could do by hand, for both styles. Freeze it. Predict the sealed counts. Check once | It gets only the built-in habits right: it is not C | C |
-| **5. Decide** | Put 3 and 4 together | - | C alone, B as well, or a turn towards A |
+| Step | What we do | What kills it |
+|---|---|---|
+| **1. A finder that works** | Hide real old texts in made-up books, using each kind of message below, and give all the books this book's habits. Make books with no message that have the same habits. One builder makes the books and seals the answers. Another builds the finder without seeing them. | It misses planted messages, or finds them in empty books, on the sealed set. A kind it cannot find is taken off our claim. If it fails on most kinds, we cannot claim B and will say so |
+| **2. One run** | The finder runs once, on both typed copies | The two copies disagree |
+| **3a. If it finds something** | Work only on the passages it points at. Fix the method on one half and try it on the other. Give the result to people who know the language, without saying where it came from | It reads no better than the same effort on an empty book |
+| **3b. If it finds nothing** | Say so, for the kinds it was proven on only | - |
+| **4. One no-message method** | Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It says beforehand what new counts will show | It misses its own predictions |
 
-A message found at any step turns us towards A.
+## The kinds of message to search for
+
+Hardest to find first. The list is fixed before the finder is built.
+
+1. A word code: whole words swapped for code words. With no code list it can be noticed, but not read.
+2. A short message in a lot of filler.
+3. Several signs for each letter, by a clerk who also copies earlier words.
+4. A message in the choices, not the words: which of two spellings is used.
+5. A message in set places only, such as the first signs of lines, or in an unusual reading order.
+6. Letters written as groups of signs, with the spaces real or ignored.
+7. Heavy shortening, or signs for syllables.
+8. A list or a scheme that runs over several lines.
+
+## What stands on the way, and only there
+
+- **Do the habits hold on a second typed copy?** (Round 34, being built.) Step 4 needs a true list of habits.
+- **Far word pairs, again.** We had put this aside because the figure was seen in [Round 30](ROUND30-RESULT.md). It comes back as one part of the finder, with a new count: loose pairs, after every copied run of words is taken out.
 
 ## What we stop doing
 
-- Building one fake or cipher after another and scoring it on the same old measures. A miss rules out only that build. A pass was often built in.
-- Using the line, page spelling, sheet and paragraph opening habits as evidence for or against a message ([ROUND29-RESULT.md](ROUND29-RESULT.md)).
-- A sharper far word pairs test. That figure has now been seen ([ROUND30-RESULT.md](ROUND30-RESULT.md)).
-
-## Good questions we had not asked
-
-- **Did the writer fix mistakes, and what kind?** Mending a wrong word suggests a finished text was being copied. This can be looked for in the photographs. Three models asked it, all from one maker.
-- **If the known habits are undone, does what is left look more like a language or less?**
-- **How many of our measures are really different from each other?** If they boil down to about three, matching them all is easy.
-- **What is the smallest set of rules that makes all the habits, and could a person work that way?**
-
-Round 31, plants drawn twice, waits. It is about the drawings and is not on this path.
+- Scoring one home-made fake or cipher after another on the same old measures.
+- Using the line, page spelling, sheet and paragraph opening habits for or against a message ([ROUND29-RESULT.md](ROUND29-RESULT.md)).
+- Useful but easy problems that do not lead to A or B.
 
 AI wrote this, and no person has checked it.

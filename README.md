@@ -494,7 +494,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND32-PLAN.md](ROUND32-PLAN.md) | Round 32, real ciphers: does a cipher that can be read back have the line habit too? Plan and pass marks |
 | [ROUND32-RESULT.md](ROUND32-RESULT.md) | Round 32, run once: no cipher has the line habit by itself, one has it with a rule added. Cannot tell |
 | [SOLVED.md](SOLVED.md) | What "solved" would mean: three claims and the proof each one needs |
-| [PATH.md](PATH.md) | The path from here, in five steps, and what we stop doing |
+| [PATH.md](PATH.md) | The path from here, in four steps, and what we stop doing |
+| [ROUND35.md](ROUND35.md) | Round 35: the 13 models again, with the hard goal only. All chose "show there is no message", by way of a finder that works |
 | [ROUND33.md](ROUND33.md) | Round 33: 13 AI models on the definition and the best path, with every answer in full |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md) | A third outside review by a fresh instance of the same AI model, given the inputs, code and outputs: pictures as part of a lock, the last page, labels, the paragraph-end work, a code check, its odds and what to do next, with what we did about each fault |

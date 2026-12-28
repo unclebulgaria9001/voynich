@@ -6,7 +6,9 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
 
-28 December 2026: Round 33, 13 AI models on what "solved" means and the best path ([ROUND33.md](ROUND33.md)). We now have a definition ([SOLVED.md](SOLVED.md)) and a path in five steps ([PATH.md](PATH.md)). The goal is to read the book or show there is no message of the kinds we searched for; how it was made is only a stop on the way. The models are being asked again with that made plain.
+28 December 2026: Round 35, the 13 models again with the hard goal only ([ROUND35.md](ROUND35.md)). All 13 say: aim to show there is no message, of kinds listed beforehand, and none thinks the book can be read with what we have. The way there is a message finder that works on books made to look like this one. The path is redrawn ([PATH.md](PATH.md)). Round 36, the finder, is being built.
+
+28 December 2026: Round 33, 13 AI models on what "solved" means and the best path ([ROUND33.md](ROUND33.md)). We now have a definition ([SOLVED.md](SOLVED.md)) and a path in five steps ([PATH.md](PATH.md)). The goal is to read the book or show there is no message of the kinds we searched for; how it was made is only a stop on the way.
 
 28 December 2026: Round 30, far word pairs, ran once ([ROUND30-RESULT.md](ROUND30-RESULT.md)). The same two words come back together far away more than chance, with a score of 7.8. That is above all 215 fair no-message books and below all 29 full-length real books in the trial, and between our pass marks. Verdict: "cannot tell".
 
