@@ -1,5 +1,7 @@
 # Voynich: code, nonsense or language?
 
+**See it in 3D:** [the word cube](https://unclebulgaria9001.github.io/voynich/cube/) shows every page as a layer, with label words as peaks and threads joining the same word. [The map](https://unclebulgaria9001.github.io/voynich/graph/) links everything we know.
+
 ![A page from the Voynich manuscript: a sun with a face inside a wheel of stars, next to a circular star chart](docs/manuscript-f67r.jpg)
 
 *Folio 67r. Image: Yale University Library (Beinecke), public domain.*
@@ -324,7 +326,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
 | [graph/](graph/README.md) | A map of 661 questions, ideas, findings, tests and sources, linked both ways |
-| [cube/](cube/README.md) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
+| [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
 

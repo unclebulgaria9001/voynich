@@ -1,0 +1,52 @@
+{
+ "run": "20261228T192640Z-round37_threads-4178",
+ "state": "finished",
+ "started": "2026-12-28T19:26:40+00:00",
+ "ended": "2026-12-28T19:26:41+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 37, a picture: threads that join the same word from page to page",
+ "script": "src/round37_threads.py",
+ "script_fingerprint": "4178b1c34666ecdddc97274281920261c188886416795cd1532419e8fee35750",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/recipe_core.py": "15a6a17339850b182c6875622dc060933a7a9dc149186bc24f017983ff709cc0",
+  "src/round37_core.py": "448139a521aa875d18fcd21342f1776bc6db03773be66488741e54f8f17f6583",
+  "src/round37_run.py": "7b01217957f7a46ea35790b3eb6ce74c203fa74d76ef2f3cc360b9ef21096145",
+  "src/round37_threads.py": "4178b1c34666ecdddc97274281920261c188886416795cd1532419e8fee35750",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round37_threads.py"
+ ],
+ "seed": 20261237,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round37/threads.json",
+   "fingerprint": "148893ff603997b23ff1a10a2f6d142295d42298d9e14daef82a50bf69409d3d"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": 1,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 1109,
+  "chain": "7cd85fa5bb32df8a1e7b52eeebe728f8"
+ }
+}

@@ -6,10 +6,14 @@ A picture you can turn, made on 28 December 2026. **It is a picture, not a test.
 
 ## Open it
 
-Download `index.html` and open it in a browser. It needs the internet once, for the 3D drawing tool and the letters.
+**Live page: https://unclebulgaria9001.github.io/voynich/cube/**
+
+Or download `index.html` and open it in a browser. It still needs the internet, for the 3D drawing tool and the letters.
 
 - Drag to turn it. The arrow keys turn it too, and plus and minus zoom.
 - Choose the first page, and how many pages to stack: 1, 4, 10, 40 or all 218.
+- White threads join the same word from page to page. Choose rarer label words, words used 2 to 5 times, or words used 6 to 50 times.
+- Tap a peak to follow that one word through the whole book.
 - Follow one of the 31 small-plant labels through the book.
 - Jump to the four pages where a small-plant label stands twice.
 
@@ -35,6 +39,8 @@ Common label words get a slightly lower peak than rare ones. A tick box lowers t
   - 4 of 17 rarer small-plant labels have two uses on one page. So do 6 of 17 ordinary words used about as often.
 - An AI review with 1,000 made-up books, none with a real tie, found 0.76 or more in 3 of every 100 books of shuffled words. After 18 looks, that is the size luck gives.
 
+- **Threads are not proof of a message.** Any text uses its words again, long pages get more threads, and we did not compare them with luck.
+
 The answer of [Round 37](../ROUND37-RESULT.md) stays the same: nothing.
 
 ## Does it move the goal?
@@ -43,8 +49,8 @@ Not by itself. It does not read the book, and it does not show that there is no 
 
 ## How it was made
 
-- `src/round37_terrain.py` and `src/round37_picture.py` read the pages through the project's one door, as a logged look, not a test. The 4 sealed leaves are left out.
-- They save places and counts, never a word: `results/round37/terrain.json` and `results/round37/places.json`.
+- `src/round37_terrain.py`, `src/round37_picture.py` and `src/round37_threads.py` read the pages through the project's one door, as a logged look, not a test. The 4 sealed leaves are left out.
+- They save places and counts, never a word: `results/round37/terrain.json`, `places.json` and `threads.json`.
 - `cube/build.py` puts those into `cube/page.html` and writes `cube/index.html`.
 
 ## Sources
