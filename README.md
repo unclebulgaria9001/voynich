@@ -42,6 +42,17 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
 - A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
   back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
   comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
+- The newest work is a set of code-breaking tools ([ATTACK-BANK.md](ATTACK-BANK.md)). As a check, the main tool was
+  pointed at a real cipher that was solved long ago, the Zodiac 408, and it read back 401 of the 408 letters
+  ([ROUND20.md](ROUND20.md)). That shows the tool works on a code of a known language. It does not show the manuscript
+  is one. We also tuned the tool with the answer in view, so a clean re-run with every setting frozen first is still
+  to do.
+- A long-range test gave a lead: words in the manuscript bunch together across the book the way topic words do in
+  Latin and Italian, and unlike two made-up texts with no meaning ([ROUND21-RESULT.md](ROUND21-RESULT.md)). A second
+  measure in the same test was too weak to use.
+- Next in this line is the idea that each letter is written as a group of signs (a "verbose" cipher). The tool is
+  being proved on made-up ciphers first, and nothing has been run on the manuscript yet
+  ([ROUND22-PLAN.md](ROUND22-PLAN.md)).
 - The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
   ([SALT-RESULT.md](SALT-RESULT.md)). One of that test's two pass rules was close (p 0.011 against 0.010, and 0.0054 on a
   recount). The "nothing" rests on the other rule, which was added after seeing made-up books. The labels on two sky wheels fit no list of months, zodiac signs, numbers or
@@ -435,10 +446,13 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [FLAIR-RESULT.md](FLAIR-RESULT.md) | The result: one weak lead and three nothings on the folio 57v ring and 66r column. R1 (the column uses the ring's rare shapes) passes only on a generous null and mostly re-states lead 21; nothing new |
 | [SHAPE-PLAN.md](SHAPE-PLAN.md) | Does the sheet likeness survive in word shapes, which a sign-swap key cannot change? A key would lose it, a habit would keep it. Proved on made-up books. Run once: more than a swap — the sheet likeness survives swap-proof word shapes ([SHAPE-RESULT.md](SHAPE-RESULT.md)) |
 | [SHAPE-RESULT.md](SHAPE-RESULT.md) | The result: more than a swap. The folded-sheet likeness survives in word features no sign-swap can change (p 0.0003, holds across two fresh seeds), so a plain per-sheet swap key is unlikely; a writing habit fits. Does not rule out a swap on top of a habit |
-| [ATTACK-BANK.md](ATTACK-BANK.md) | A growing set of code tools, one for each way a famous cipher was broken (Zodiac 408 and 340, Copiale, Linear B, hieroglyphs), plus the rule that each must find a planted answer in a fake before it touches the real book. The homophonic solver is built and proven on fakes (100% on a plain code, 81% on a homophonic one); the crib, grid, null and read-order tools are next ([src/attacks/](src/attacks/)) |
+| [ATTACK-BANK.md](ATTACK-BANK.md) | A growing set of code tools, one for each way a famous cipher was broken (Zodiac 408 and 340, Copiale, Linear B, hieroglyphs), plus the rule that each must find a planted answer in a fake before it touches the real book. The homophonic solver is built and proven on fakes (100% on a plain code, 81% on a homophonic one); the crib, grid, null and read-order tools are next ([src/attacks/](src/attacks/)). On 27 December the fast version of the solver also read back a real solved cipher, the Zodiac 408 ([ROUND20.md](ROUND20.md)) |
 | [MILD-PLAN.md](MILD-PLAN.md) | The mild form of the salt idea (a few spellings set per sheet). Proved on made-up books: cannot tell, because 35 sheets is too few. Not run |
 | [FLAIR-PROOF.md](FLAIR-PROOF.md) | The proof on made-up books. The letter test cannot tell, because the drawn shape is nearly the letter over again; it will not be run. Four small sign tests may run, and have not |
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
+| [ROUND20.md](ROUND20.md) | Round 20: a tool check. Our solver read back a real cipher that was solved in 1969 (the Zodiac 408), 401 of 408 letters. Nothing was run on the manuscript |
+| [ROUND21-RESULT.md](ROUND21-RESULT.md) | Round 21, run once, a lead: words bunch together across the book like topic words in real languages, and unlike two meaningless made-up texts. The plan is [ROUND21-PLAN.md](ROUND21-PLAN.md) |
+| [ROUND22-PLAN.md](ROUND22-PLAN.md) | Round 22, plan only: test the idea that each letter is written as a group of signs, with the tool proved on made-up ciphers first |
 | [SALT-PLAN.md](SALT-PLAN.md) | The plan for round 19: 432 combinations, one counted test, proved on made-up books |
 | [SALT-RESULT.md](SALT-RESULT.md) | The result of round 19: nothing. No combination made the pages agree better. Says which rule was close and what the loop cannot see |
 | [RELAY-NOTES.md](RELAY-NOTES.md) | Round 15's full relay notes: what each of the six readers saw, page by page, its verdict on every lead, and the final ranking (leads and observations only) |

@@ -32,6 +32,16 @@ Every "no" here must come with proof that the test would have said "yes" (a plan
 3. **Several signs for one letter (homophonic).** Signs with similar neighbours and complementary counts. The
    first-look solver already allows several signs to one letter when there are more signs than letters; rerun it on
    a larger sample (`SOLVER_WORDS`) and more restarts if the pointer "partly read" appeared.
+   - **Use the fast engine for this** (`src/attacks/solve_homophonic.rs`, built with `rustc -O`): it tries far more
+     guesses and fits a small-memory laptop. It broke the real Zodiac 408 at 98%, so it is proven on a known answer.
+   - **Four levers decide a homophonic solve** (learned on Zodiac 408 — details in `ATTACK-BANK.md`):
+     fast code; grade on five- and six-letter runs only (three- and four-letter runs make it fill the page with
+     common fragments like "the"/"there" instead of the real words); many fresh starts (about fifty, not six — the
+     right answer sits in a small valley most starts miss); and the found-vs-true score check below.
+   - **To tell a grader problem from a search problem:** on a planted fake, print the score of the reading the
+     solver found next to the score of the true reading. Found score higher than true means the grader is wrong
+     (fix the grader). Found score lower means the grader is fine and the search is too weak (more starts, more
+     guesses).
 4. **One letter written with several signs (verbose cipher).** Low h2 (the next sign is easy to guess), long words,
    signs that sit in fixed places in a word. Fit `controls.verbose` texts (1 to 3 signs a letter) to the same shape
    and compare the frozen measures. Template: `src/verbose_make.py`, `src/verbose_run.py`, and the power check
@@ -59,6 +69,12 @@ result, the shuffle null.
 - Saying "no repeating key" without having found a planted one.
 - Forgetting that a key hidden under a later step (for example a verbose step) can hide a period from the scan.
 - Treating "our version of this cipher does not fit" as "no cipher of this family fits". Say exactly what was built.
+- Believing a homophonic reading because it scores well. The solver always produces a reading and it always looks
+  confident. On a real text with no answer key you cannot tell a true reading from good-scoring nonsense, and the
+  wrong language makes the best-scoring reading the wrong one. A reading counts only if it passes the STOP marks
+  above (reads a word list back, well clear of the shuffled-sign null), not because it looks like words.
+- Tuning the solver against the answer. Picking settings by watching how much of a known answer comes back is
+  teaching to the test; it does not carry to a text with no answer. Tune on fakes, freeze, then run once.
 
 ## Ethics and safety
 

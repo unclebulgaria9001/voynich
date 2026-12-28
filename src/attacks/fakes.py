@@ -23,7 +23,7 @@ def _letters(text):
 BOUND = 0  # the word-gap sign; visible in the manuscript too, so we keep it
 
 
-def make_cipher(plain, kind="homophonic", homophones=3, null_rate=0.1, cols=7, seed=0):
+def make_cipher(plain, kind="homophonic", homophones=3, null_rate=0.1, cols=7, seed=0, spaces=True):
     rng = np.random.default_rng(seed)
     alph = sorted(set(_letters(plain)))
     # assign each letter one or more sign-ids; signs are numbered from 100 up
@@ -46,7 +46,7 @@ def make_cipher(plain, kind="homophonic", homophones=3, null_rate=0.1, cols=7, s
             seq.append(int(rng.choice(letter_signs[ch])))
             truth.append(ch)
             prev_bound = False
-        elif not prev_bound:
+        elif spaces and not prev_bound:
             seq.append(BOUND)
             truth.append("_")
             prev_bound = True

@@ -342,3 +342,22 @@ Seven photographs of the open recipe pages (folios 88 recto; 88 verso and 89 rec
 
 The downloaded XML file itself is not included in this public copy; it can be fetched from the link above. It was read
 as data only, with entity declarations refused. Used in [GERARD-PROOF.md](GERARD-PROOF.md).
+
+## Candidate base languages added 27 December 2026 (for the verbose-cipher round)
+
+For the "which base language" tests, three more real-language corpora were added to `data/compare/`,
+chosen by the manuscript's likely provenance (North Italian / Alpine crossroads). All are public domain or
+openly licensed; each is labelled in its file name with its own era, which is not the manuscript's era.
+
+- `greek_1904_iliad-translation.txt` — modern Greek, Alexandros Palles' translation of the Iliad, Project
+  Gutenberg ebook 36248, https://www.gutenberg.org/ebooks/36248 (public domain). Stands in for Greek letter
+  and word statistics; it is modern Greek, not the medieval/Byzantine Greek of the period.
+- `czech_1920s_novel.txt` — Czech, a translation of Dostoyevsky ("Zapisky z mrtveho domu"), Project
+  Gutenberg ebook 34225, https://www.gutenberg.org/ebooks/34225 (public domain). Modern Czech, not Old Czech.
+- `arabic_classical_quran.txt` — classical Arabic, the Quran, Tanzil "simple-clean" text,
+  https://tanzil.net/ . The Quran text from the Tanzil project is distributed under a Creative Commons
+  Attribution 3.0 licence; credit to the Tanzil project as required. This is the only period-appropriate
+  (classical) one of the three.
+
+Each has a matching `.train.txt` (the first 85% of its words). These are comparison corpora only; no word in
+any of them is given a Voynich meaning.

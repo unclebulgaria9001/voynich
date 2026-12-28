@@ -4,7 +4,7 @@
 
 ## The answer
 
-We have run at least about 5,490 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
+We have run at least about 5,496 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
 The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
@@ -45,6 +45,8 @@ Update, 27 December 2026 (UTC): the wheel search adds 2 counted tests on the boo
 Update, 27 December 2026 (UTC): the sign-flair tests add 4 counted tests on the book (on the ring of folio 57 verso and the column of folio 66 recto: R1 do the column signs use the ring's rare shapes, R2 next-door neighbours, R3 pairs sharing a shape, R4 pairs across pages; 9,999 shuffles; p 0.000016, 0.46, 0.97, 0.37; verdicts R1 a weak lead that re-reads lead 21 under a generous null, R2 to R4 nothing) ([FLAIR-RESULT.md](FLAIR-RESULT.md)). The decorated-first-letter test was fixed at "cannot tell" in the proof and never run, so it is not counted; neither are the made-up-book power checks or the binomial recount. So the floor rises to at least about 5,489 (5,257 stated + 4 = 5,261 stated, plus the 228 estimated).
 
 Update, 27 December 2026 (UTC): the word-shape sheet test adds 1 counted test on the book (does the folded-sheet likeness survive in features no sign-swap can change: repeat pattern, length, repeat kind, ranked sign shares? C1 on the shape value, 10,000 shuffles; p 0.0003, about 3.3 chance-spreads; verdict more than a swap) ([SHAPE-RESULT.md](SHAPE-RESULT.md)). Its made-up-book proof, the two fresh-seed recounts and the independent recompute of the observed number are checks, not counted. So the floor rises to at least about 5,490 (5,261 stated + 1 = 5,262 stated, plus the 228 estimated).
+
+Update, 27 December 2026 (UTC): Round 21, the long-range test, adds 6 counted tests on the book: two measures (how fast the link between far-apart words fades, and how much each word bunches up), each on the whole text and on the Currier A and B parts ([ROUND21-RESULT.md](ROUND21-RESULT.md)). The verdict is a lead on word bunching; the other measure was too weak to use. So the floor rises to at least about 5,496. Round 20 ([ROUND20.md](ROUND20.md)) broke an already-solved cipher, the Zodiac 408, to check a tool. It ran nothing on the manuscript and adds nothing here.
 
 If every one of the first 4,257 tests were pure chance, about 43 would still pass a "1 in 100" bar and about 213 would pass a "1 in 20" bar (4,257 times 0.01 and 0.05). These are simple sums that assume the tests are independent of each other. Many of them share the same pages, so the real spread of lucky hits is wider, and I can't say by how much.
 
