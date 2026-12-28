@@ -472,7 +472,8 @@
   {"id": "i-romance", "kind": "idea", "name": "Everyday Latin or an early Romance language", "text": "Several signs make one letter, and the text is a Romance language used by people who made medicines.", "stance": "Not tested by us", "where": ["COMMUNITY.md"], "status": "ok"},
   {"id": "s-allen", "kind": "source", "name": "Ryan Allen's Voynich research pages", "text": "A public list of tests on the book, including other people's proposed solutions. It keeps 40 pages aside for a last check.", "source_type": "code page", "date": "Read 24 December 2026", "read": "The opening of a few pages", "url": "https://ryanallen.com/voynich/candidates.html", "where": ["COMMUNITY.md"]},
   {"id": "o-scramble", "kind": "task", "name": "Try readings on scrambled words", "text": "Give any proposed reading the same words in random order. If that reads just as well, the reading does not come from the book.", "where": ["COMMUNITY.md"]},
-  {"id": "o-plantnames", "kind": "task", "name": "Try plant names on labels that come back", "text": "Some words written beside drawings also turn up in the running text. Take the names people have proposed for the plant drawn there, in many languages, and look for one key that turns several of these labels into their own plant's name. The same key must then make sense of the text on pages left out of the search. Names dealt to the wrong plants show what luck gives.", "where": ["BACKLOG.md"]}
+  {"id": "o-plantnames", "kind": "task", "name": "Try plant names on labels that come back", "text": "Some words written beside drawings also turn up in the running text. Take the names people have proposed for the plant drawn there, in many languages, and look for one key that turns several of these labels into their own plant's name. The same key must then make sense of the text on pages left out of the search. Names dealt to the wrong plants show what luck gives.", "where": ["BACKLOG.md"]},
+  {"id": "o-jarkeys", "kind": "task", "name": "Test the jar words as keys", "text": "The words on the jars are all different and almost never turn up in the running text. A key would behave like that. Does a jar's word fit the passage beside it better than a word from another jar?", "where": ["BACKLOG.md"]}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -1320,6 +1321,9 @@
   {"from": "o-plantnames", "type": "still open", "to": "i-pictures", "why": "It asks whether a drawing can say what its label says."},
   {"from": "o-plantnames", "type": "still open", "to": "q-decode", "why": "If it worked, it would give a first set of words to match."},
   {"from": "o-plantnames", "type": "uses", "to": "f-ownlabels", "why": "Labels are not special to their own page, so the uses must be found over the whole book."},
-  {"from": "o-plantnames", "type": "uses", "to": "f-nocrib", "why": "No look-alike book gives us words to match, so names are the next thing to try."}
+  {"from": "o-plantnames", "type": "uses", "to": "f-nocrib", "why": "No look-alike book gives us words to match, so names are the next thing to try."},
+  {"from": "o-jarkeys", "type": "still open", "to": "i-cipher", "why": "It asks whether each passage has its own key beside it."},
+  {"from": "o-jarkeys", "type": "uses", "to": "f-jarlabels", "why": "Jar words are hardly ever in the text."},
+  {"from": "o-jarkeys", "type": "uses", "to": "p-jars", "why": "These are the pages with jars."}
  ]
 }
