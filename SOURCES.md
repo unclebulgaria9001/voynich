@@ -474,3 +474,7 @@ Used only for counts of how paragraphs end ([SCRIBES-PLAN.md](SCRIBES-PLAN.md)).
 - CREMMA Medieval collection (BnF fr. 412, the *Sept Sages* pages, KBR 9232), https://github.com/HTR-United/cremma-medieval, licence CC BY 4.0. Transcribed by Ariane Pinche, Prunelle Deleville, Camille Carnaille, Sophie Lecomte, Aminoel Meylan and Simone Ventura.
 - "Towards a general open dataset and model for late medieval Castilian text recognition", by Matthias Gille Levenson, https://doi.org/10.5281/zenodo.7386489, licence CC BY-NC-SA 4.0.
 - "Diplomatic HTR ground truth dataset for an Early New High German transcription model (15th century), Version 2", by Adam Piotr Juszczak and Frederik Skidzun, https://zenodo.org/records/21257167, licence CC BY 4.0.
+
+## Page viewer linked from the eye-check sheet
+
+- Voynich Manuscript Voyager, by Jason Davies, https://www.jasondavies.com/voynich/ (links only; nothing copied).
