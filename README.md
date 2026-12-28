@@ -89,7 +89,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,490 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,590 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -419,7 +419,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,490), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,590), how often each set of pages was used, and the rules since 26 December 2026 |
 | [TRIED.csv](TRIED.csv) | Everything tried, failures included (350 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
