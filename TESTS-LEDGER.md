@@ -4,7 +4,7 @@
 
 ## The answer
 
-We have run at least about 5,598 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
+We have run at least about 5,625 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
 The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
@@ -60,7 +60,7 @@ Most of our strong results sit far beyond those bars, so they do not depend on l
 
 When this page was first written, only two write-ups used a correction for running many tests (the Holm method: ALTLINES.md and CYCLES.md). One more used a Bonferroni rule fixed in advance (CRIB-PLAN.md, run once afterwards: nothing passed, see CRIB-RESULT.md). The other 44 write-ups that run tests used none. Since then, most of the newer planned tests listed in the updates above have used one.
 
-No claim is graded "confirmed on fresh held-back data". The 25 held-back leaves have never been opened for analysis. Every "confirmed" claim rests on the second half of the open leaves, and that half has now been used 11 times as a confirming set (by 9 write-ups), and by about 22 more write-ups that used all open leaves without a split. So it is no longer fresh.
+Update, 28 December 2026: nine claims now hold the grade "confirmed on fresh held-back data", from the one-time run of 27 December 2026 on 21 held-back leaves ([HELDBACK-RESULT.md](HELDBACK-RESULT.md)): first-plan claims 3 and 4, and second-plan tests H1a, T2, T3, T4, T5, T7 and T8. That run adds 27 tests on the book (14 counted, 13 reported only). The 21 leaves are now used. The sentence that follows is how things stood before that run. No claim is graded "confirmed on fresh held-back data". The 25 held-back leaves have never been opened for analysis. Every "confirmed" claim rests on the second half of the open leaves, and that half has now been used 11 times as a confirming set (by 9 write-ups), and by about 22 more write-ups that used all open leaves without a split. So it is no longer fresh.
 
 I read most write-ups in full, but the long panel-round pages (ROUND3.md to ROUND12.md and BRAINSTORM.md) were only skimmed by heading and keyword. A test count hidden in them would be missed.
 
@@ -120,7 +120,7 @@ For context, the outside audit the project reads (community\evidence-ledger-find
 
 Each write-up gets one of five grades. A few rules I kept to:
 
-- "Confirmed on fresh held-back data" needs leaves nobody had looked at. The only such leaves, the 25 held back, have never been opened for analysis, so no claim gets this grade.
+- "Confirmed on fresh held-back data" needs leaves nobody had looked at. The only such leaves were the 25 held back. Until 27 December 2026 they had never been opened, so no claim had this grade; nine claims earned it in the one-time run of that day (see the update above).
 - "Confirmed on reused data" means a pass mark was written first and the second half agreed, but that half, or the quantity, had been seen before.
 - "Exploratory only" means no confirming set, or both halves used without a split, or the write-up says so.
 - "Null result" means the write-up looked for something and did not find it. A null from a weak test is still graded null, with the weakness noted.

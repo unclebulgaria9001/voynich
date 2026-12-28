@@ -39,10 +39,11 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   writing style, not changes of subject ([ROUND16.md](ROUND16.md)). They are not independent: the idea for the planned
   test came from the six readers, who had seen the same leaves. The readers' own first sheet lead, about words with
   `e`, was contradicted by three of them. All of these are leads, not findings.
-- A public, frozen test on never-used pages was planned next, and its run was started on 27 December 2026 (UTC); its
-  write-up is not on this page yet. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
-  back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
-  comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
+- The one-time test on never-used pages has been run (27 December 2026, plans and pass marks public first). Of 14
+  counted claims, 9 were confirmed on fresh pages, 5 came out "cannot tell" and none "not confirmed". Confirmed: pages
+  and folded sheets have their own spelling habits, a line avoids the first sign of the line above, and labels are a
+  different kind of text from paragraphs. All of these are habits of the writing; none says whether there is a message
+  ([HELDBACK-RESULT.md](HELDBACK-RESULT.md)).
 - The newest work is a set of code-breaking tools ([ATTACK-BANK.md](ATTACK-BANK.md)). As a check, the main tool was
   pointed at a real cipher that was solved long ago, the Zodiac 408, and it read back 401 of the 408 letters
   ([ROUND20.md](ROUND20.md)). That shows the tool can read a code of a known language after being tuned with the answer in view. It does not
@@ -97,7 +98,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,598 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,625 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -427,8 +428,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,598), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (350 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,625), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (377 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -466,6 +467,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND23-RESULT.md](ROUND23-RESULT.md) | Round 23 result: nothing, for codes of about two or more signs a letter with the spaces as word breaks. The manuscript's words hold too few sign groups |
 | [ROUND24-PLAN.md](ROUND24-PLAN.md) | The plan for Round 24, fixed before the run: a letter-group cipher that ignores the spaces. Is the stream of signs as hard to guess as a cipher of real text must be? |
 | [ROUND24-RESULT.md](ROUND24-RESULT.md) | Round 24 result: read as "cannot tell". With the spaces ignored, the letter-group idea is not ruled out; the rule we fixed was one-sided |
+| [HELDBACK-RESULT.md](HELDBACK-RESULT.md) | The one-time run on 21 never-used leaves: 9 of 14 counted claims confirmed, 5 cannot tell, none not confirmed; every number, and what went wrong |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
 | [PANEL-ROUND14.md](PANEL-ROUND14.md) | Twelve AI models asked how to tell a true decoding from a false one: the count of where they agree, and every answer in full |
