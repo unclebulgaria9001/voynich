@@ -82,8 +82,8 @@ class Data(unittest.TestCase):
         self.assertIn(("f-lineend-second", "argues against", "f-lineend-fifth"), links)
         self.assertIn(("f-flex", "argues against", "f-picked"), links)
 
-    def test_numbers_idea_is_marked_untested(self):
-        self.assertTrue(self.by["i-numbers"].get("untested"))
+    def test_numbers_idea_is_no_longer_untested(self):
+        self.assertFalse(self.by["i-numbers"].get("untested"))
 
     def test_held_back_pages_are_marked(self):
         held = json.loads((ROOT / "data" / "holdout.json").read_text(encoding="utf8"))["pages"]
