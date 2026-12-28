@@ -1,0 +1,74 @@
+[
+ {
+  "signs_per_word": 27.748251748251747,
+  "groups_per_word": 21.286713286713287,
+  "signs_per_group": 1.3035479632063074,
+  "groups_distinct": 45,
+  "pair_fill": 0.2088888888888889,
+  "next_bits": 3.1191389834990706,
+  "label": "Currier A, sample 1, spaces dropped"
+ },
+ {
+  "signs_per_word": 28.21276595744681,
+  "groups_per_word": 19.01418439716312,
+  "signs_per_group": 1.483774710928758,
+  "groups_distinct": 64,
+  "pair_fill": 0.12646484375,
+  "next_bits": 3.116007630080408,
+  "label": "Currier A, sample 2, spaces dropped"
+ },
+ {
+  "signs_per_word": 41.94736842105263,
+  "groups_per_word": 33.63157894736842,
+  "signs_per_group": 1.2472613458528952,
+  "groups_distinct": 42,
+  "pair_fill": 0.20861678004535147,
+  "next_bits": 2.760443454739686,
+  "label": "Currier B, sample 1, spaces dropped"
+ },
+ {
+  "signs_per_word": 38.70873786407767,
+  "groups_per_word": 29.339805825242717,
+  "signs_per_group": 1.3193249503639974,
+  "groups_distinct": 50,
+  "pair_fill": 0.164,
+  "next_bits": 2.867873833777172,
+  "label": "Currier B, sample 2, spaces dropped"
+ },
+ {
+  "signs_per_word": 32.925619834710744,
+  "groups_per_word": 19.330578512396695,
+  "signs_per_group": 1.7032920051303977,
+  "groups_distinct": 85,
+  "pair_fill": 0.09591695501730103,
+  "next_bits": 3.3487352546335067,
+  "label": "Currier A, sample 1, space kept as a sign"
+ },
+ {
+  "signs_per_word": 36.98148148148148,
+  "groups_per_word": 24.65740740740741,
+  "signs_per_group": 1.4998122418325197,
+  "groups_distinct": 54,
+  "pair_fill": 0.15123456790123457,
+  "next_bits": 3.002130752457356,
+  "label": "Currier A, sample 2, space kept as a sign"
+ },
+ {
+  "signs_per_word": 51.37662337662338,
+  "groups_per_word": 31.181818181818183,
+  "signs_per_group": 1.647646813827572,
+  "groups_distinct": 65,
+  "pair_fill": 0.13562130177514792,
+  "next_bits": 3.029781601267597,
+  "label": "Currier B, sample 1, space kept as a sign"
+ },
+ {
+  "signs_per_word": 46.41860465116279,
+  "groups_per_word": 25.348837209302324,
+  "signs_per_group": 1.8311926605504587,
+  "groups_distinct": 91,
+  "pair_fill": 0.08380630358652337,
+  "next_bits": 3.0978340053933167,
+  "label": "Currier B, sample 2, space kept as a sign"
+ }
+]
