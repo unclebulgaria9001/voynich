@@ -1,4 +1,4 @@
-# Four tests we built and did not run on the manuscript
+# Five tests we built and did not run on the manuscript
 
 Date: 28 December 2026. Status: none of these was run on the manuscript. Nothing here adds to the test count.
 
@@ -12,6 +12,7 @@ Each test below was tried on made-up texts first. Each one failed that trial in 
 | 2 | Chosen or changed (page spacing) | The same question, using the width of the space between words | It can see "chosen" but not "changed" in the part of the link that fades. One part is circular. |
 | 3 | Returns | Does the text come back to an earlier topic, as books do? | Real books and a copy-and-change maker overlap. Planted returns were not found even at 20%. |
 | 4 | Far pairs | Do the same two words sit side by side again, far away? | A maker that copies short runs from far back passes for a real book. |
+| 5 | Fixed or shaped (paragraph ends) | Was the text fixed before it was written, or shaped on the page? | A copyist who adds or drops a small word at the end looks exactly like a writer shaping the text. |
 
 ## 1. Chosen or changed, from word pairs
 
@@ -42,6 +43,36 @@ Counting every use of a word pair that repeats far away, real books score 20 to 
 
 But a maker that copies runs of 2 to 4 words from far back, about 1 word in 20, passes for a real book. It also stays inside the manuscript's published counts of repeated runs, so nothing we have published would catch it. The test would need about 75% real words to work on a thinned text.
 
+## 5. Fixed text or shaped on the page, from paragraph ends
+
+This followed the paragraph-ends results ([PARAEND-RESULT.md](PARAEND-RESULT.md), [SCRIBES-RESULT.md](SCRIBES-RESULT.md)). The idea: a copyist cannot change how many words a paragraph has, so to end mid-line a copyist must pack lines tighter or looser. A writer shaping the text can just stop.
+
+```
+ 1. tight or loose lines in a paragraph  --+
+                                           +-->  do they go together?   yes: lines were repacked
+ 2. how full its last line is            --+                            no:  says nothing either way
+```
+
+The measure asks whether how tightly a paragraph is packed, against its neighbours on the page, goes with how full its last line is. On made-up books (20 to set the marks, 20 others to test them):
+
+| Maker of the made-up book | Called "lead" |
+|---|---|
+| Text that just runs out | 0 of 20 |
+| Writer shaping the text | 0 of 20 |
+| Copyist repacking, with 6% or 10% room in each line | 16 of 20 |
+| Copyist repacking the last lines only | 18 of 20 |
+| Copyist who only rescues a lone last word (the best fit to the manuscript's known shares) | 5 to 7 of 20 |
+| Copyist who adds or drops a small word at the end | 2 of 20 |
+
+Why it stopped:
+
+- A copyist who adds or drops a small word at the end cannot be told from a writer shaping the text by any count of words, lines or widths. So the test could at most say "lines were repacked", never "fixed" or "shaped".
+- The copyist that fits the manuscript best is caught only about a quarter to a third of the time.
+- A plain layout effect cancels the signal: if a last line has the page's usual room instead of the room of the line above (as below a drawing), the measure drops by 0.12, as much as a repacking copyist raises it. So "nothing" would not clear a copyist.
+- Two side ideas also failed: paragraph length only helps when the copyist has too little room to match the manuscript, and "the typist missed breaks after full lines" leaves the same sign as that layout effect. Only the photographs can settle the second.
+
+One check on real text, not the manuscript: the French scribe who fills last lines (98 paragraphs) shows no repacking (-0.045), matching the made-up copyist who fills.
+
 ## What this means
 
-Tests 1 and 2 asked a question the data cannot answer with these tools. Tests 3 and 4 can each be beaten by a simple maker. None of the four says anything about the manuscript, for or against.
+Tests 1 and 2 asked a question the data cannot answer with these tools. Tests 3 and 4 can each be beaten by a simple maker. Test 5 cannot come out both ways fairly. None of the five says anything about the manuscript, for or against.

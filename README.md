@@ -480,7 +480,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [PARAEND-RESULT.md](PARAEND-RESULT.md) | The result: a lead. Paragraphs almost never end on a one-word line (11 of 667 against about 72), but full last lines are scarce too, and only one real scribe has been measured for comparison |
 | [SCRIBES-PLAN.md](SCRIBES-PLAN.md) | The plan, published first: do real medieval copyists avoid ending a paragraph on one word? |
 | [SCRIBES-RESULT.md](SCRIBES-RESULT.md) | The result: a weak lead. Two of three groups of real scribes do not avoid it, but the one large scribe does. Real scribes fill their last lines; the Voynich manuscript rarely does |
-| [PROOFS-NOT-RUN.md](PROOFS-NOT-RUN.md) | Four tests we built, tried on made-up texts and stopped before the manuscript (chosen or changed by word pairs and by spacing, returns, far pairs), and why each stopped |
+| [PROOFS-NOT-RUN.md](PROOFS-NOT-RUN.md) | Five tests we built, tried on made-up texts and stopped before the manuscript (chosen or changed by word pairs and by spacing, returns, far pairs, fixed or shaped), and why each stopped |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
