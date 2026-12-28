@@ -62,6 +62,10 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   signs a letter: "nothing" for that form ([ROUND23-RESULT.md](ROUND23-RESULT.md)). If the hidden text ignores the
   spaces: "cannot tell" ([ROUND24-RESULT.md](ROUND24-RESULT.md)); the rule we fixed gave the word "lead", but the rule
   was one-sided and no meaningless text was run beside it.
+- Paragraphs almost never end on a one-word line: 11 of 667, where a text that simply runs out gives about 72
+  (a lead, re-measured under a plan after a reviewer first saw it). Last lines bunch in the middle of the line. It may
+  mean the text was shaped while it was written, but we have measured only one real scribe for comparison, so it says
+  nothing yet about a message ([PARAEND-RESULT.md](PARAEND-RESULT.md)).
 - An outside review by one AI model of the whole record, 28 December 2026, found the two Round 21 faults above and
   judged several of our verdict words too strong. Its answers are in [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md).
 - The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
@@ -98,7 +102,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,625 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,637 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -428,8 +432,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,625), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (377 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,637), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (378 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -469,6 +473,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND24-RESULT.md](ROUND24-RESULT.md) | Round 24 result: read as "cannot tell". With the spaces ignored, the letter-group idea is not ruled out; the rule we fixed was one-sided |
 | [HELDBACK-RESULT.md](HELDBACK-RESULT.md) | The one-time run on 21 never-used leaves: 9 of 14 counted claims confirmed, 5 cannot tell, none not confirmed; every number, and what went wrong |
 | [PARAEND-PLAN.md](PARAEND-PLAN.md) | A plan, fixed before the measurement: do paragraphs avoid ending on a one-word line? What a text that simply runs out gives (about 1 in 9), one real scribe for comparison, fakes with a known answer, and the verdict rule |
+| [PARAEND-RESULT.md](PARAEND-RESULT.md) | The result: a lead. Paragraphs almost never end on a one-word line (11 of 667 against about 72), but full last lines are scarce too, and only one real scribe has been measured for comparison |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
