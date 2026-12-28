@@ -1,0 +1,88 @@
+null 0 100 leads 1 50.2s
+strong 0 100 leads 50 51.1s
+medium 0 100 leads 4 51.8s
+weak 0 100 leads 2 52.3s
+sheet_only 0 100 leads 0 50.6s
+near_only 0 100 leads 0 50.8s
+word_all 0 200 leads 200 5.1s pages 71 sheets 22
+stem_all 0 200 leads 199 5.3s pages 71 sheets 22
+word_2of3 0 200 leads 193 5.3s pages 71 sheets 22
+common_all 0 200 leads 198 5.0s pages 71 sheets 22
+null 0 200 leads 1 4.7s pages 71 sheets 22
+null for A: (1000, 2), 16.0s; hypotheses {'T1': 4608, 'T2': 4608, 'total': 9216}
+null for C: (1000, 3), 93.9s; hypotheses {'T1': 28028, 'T2': 28028, 'T4': 6, 'total': 56062}
+A sub_none 0+40: leads 40/40, 116.3s
+A sub_copy 0+40: leads 40/40, 118.6s
+A sub_ref 0+40: leads 40/40, 118.6s
+A sub_sign1 0+40: leads 40/40, 126.4s
+A sub_sign2 0+40: leads 40/40, 122.7s
+A sub_sign3 0+40: leads 40/40, 132.9s
+A sub_swap 0+40: leads 40/40, 134.6s
+A subI2_ref 0+40: leads 40/40, 128.3s
+A edges_copy 0+40: leads 40/40, 121.6s
+A homo_copy 0+40: leads 39/40, 158.0s
+A unlisted_copy 0+40: leads 40/40, 193.0s
+A null_decoy 0+80: leads 1/80, 25.9s
+A null_decoy 80+80: leads 0/80, 18.3s
+A null_decoy 160+80: leads 4/80, 28.0s
+A null_decoy 240+80: leads 0/80, 14.8s
+A null_decoy 320+80: leads 0/80, 26.3s
+A null_decoy 400+80: leads 0/80, 5.2s
+A null_page 0+80: leads 0/80, 1.6s
+A null_page 80+80: leads 0/80, 1.3s
+A null_page 160+80: leads 0/80, 16.7s
+A null_page 240+80: leads 0/80, 1.1s
+C sub_ref 0+10: leads 10/10, 127.5s
+C sub_ref 10+10: leads 10/10, 135.0s
+C roman_ref 0+10: leads 10/10, 131.1s
+C roman_ref 10+10: leads 10/10, 115.6s
+C latin_ref 0+10: leads 10/10, 97.4s
+C latin_ref 10+10: leads 10/10, 91.6s
+C week_ref 0+10: leads 10/10, 118.4s
+C week_ref 10+10: leads 10/10, 113.9s
+C sub_none 0+10: leads 10/10, 112.0s
+C sub_none 10+10: leads 10/10, 115.1s
+C sub_copy 0+10: leads 10/10, 123.7s
+C sub_copy 10+10: leads 10/10, 100.8s
+C sub_sign1 0+10: leads 10/10, 111.1s
+C sub_sign1 10+10: leads 10/10, 123.4s
+C sub_sign2 0+10: leads 10/10, 109.3s
+C sub_sign2 10+10: leads 10/10, 111.7s
+C sub_sign3 0+10: leads 10/10, 149.1s
+C sub_sign3 10+10: leads 10/10, 142.2s
+C sub_swap 0+10: leads 10/10, 132.1s
+C sub_swap 10+10: leads 10/10, 141.0s
+C subI2_ref 0+10: leads 10/10, 104.2s
+C subI2_ref 10+10: leads 10/10, 120.8s
+C edges_copy 0+10: leads 10/10, 122.6s
+C edges_copy 10+10: leads 10/10, 110.9s
+C homo_copy 0+10: leads 10/10, 135.3s
+C homo_copy 10+10: leads 10/10, 169.9s
+C unlisted_copy 0+10: leads 10/10, 107.2s
+C unlisted_copy 10+10: leads 10/10, 99.2s
+C null_decoy 0+20: leads 0/20, 0.8s
+C null_decoy 20+20: leads 0/20, 16.2s
+C null_decoy 40+20: leads 0/20, 0.8s
+C null_decoy 60+20: leads 0/20, 0.7s
+C null_decoy 80+20: leads 1/20, 24.0s
+C null_decoy 100+20: leads 0/20, 0.7s
+C null_decoy 120+20: leads 0/20, 23.2s
+C null_decoy 140+20: leads 0/20, 0.8s
+C null_decoy 160+20: leads 0/20, 14.2s
+C null_decoy 180+20: leads 0/20, 17.8s
+C null_decoy 200+20: leads 0/20, 0.7s
+C null_decoy 220+20: leads 0/20, 0.7s
+C null_decoy 240+20: leads 0/20, 14.0s
+C null_decoy 260+20: leads 0/20, 0.7s
+C null_decoy 280+20: leads 1/20, 25.7s
+C null_page 0+20: leads 7/20, 174.3s
+C null_page 20+20: leads 8/20, 182.9s
+C null_page 40+20: leads 8/20, 172.2s
+C null_page 60+20: leads 4/20, 158.9s
+C null_page 80+20: leads 7/20, 225.0s
+C null_page 100+20: leads 5/20, 198.2s
+C null_page 120+20: leads 5/20, 151.0s
+C null_page 140+20: leads 2/20, 148.8s
+C null_page 160+20: leads 8/20, 217.0s
+C null_page 180+20: leads 6/20, 194.8s
+CHAIN DONE

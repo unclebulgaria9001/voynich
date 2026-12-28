@@ -1,0 +1,234 @@
+null_none 1000 cases 99.9 s
+  row       lead: 15/1000
+  page      lead: 13/1000
+  neighbour lead: 17/1000
+  R_first  p<=0.05: 62/1000  Holm: 6/1000
+  R_last   p<=0.05: 49/1000  Holm: 6/1000
+  R_spell  p<=0.05: 58/1000  Holm: 5/1000
+  P_first  p<=0.05: 53/1000  Holm: 3/1000
+  P_last   p<=0.05: 44/1000  Holm: 5/1000
+  P_spell  p<=0.05: 43/1000  Holm: 7/1000
+  N_first  p<=0.05: 43/1000  Holm: 8/1000
+  N_last   p<=0.05: 40/1000  Holm: 6/1000
+  N_spell  p<=0.05: 36/1000  Holm: 3/1000
+null_none 1000 cases 99.5 s
+  row       lead: 10/1000
+  page      lead: 13/1000
+  neighbour lead: 8/1000
+  R_first  p<=0.05: 60/1000  Holm: 3/1000
+  R_last   p<=0.05: 49/1000  Holm: 4/1000
+  R_spell  p<=0.05: 41/1000  Holm: 4/1000
+  P_first  p<=0.05: 51/1000  Holm: 7/1000
+  P_last   p<=0.05: 54/1000  Holm: 3/1000
+  P_spell  p<=0.05: 43/1000  Holm: 5/1000
+  N_first  p<=0.05: 38/1000  Holm: 1/1000
+  N_last   p<=0.05: 40/1000  Holm: 4/1000
+  N_spell  p<=0.05: 39/1000  Holm: 3/1000
+begin_strong 500 cases 49.9 s
+  row       lead: 500/500
+  page      lead: 61/500
+  neighbour lead: 9/500
+  R_first  p<=0.05: 500/500  Holm: 500/500
+  R_last   p<=0.05: 37/500  Holm: 7/500
+  R_spell  p<=0.05: 500/500  Holm: 498/500
+  P_first  p<=0.05: 76/500  Holm: 41/500
+  P_last   p<=0.05: 35/500  Holm: 5/500
+  P_spell  p<=0.05: 60/500  Holm: 32/500
+  N_first  p<=0.05: 5/500  Holm: 2/500
+  N_last   p<=0.05: 29/500  Holm: 4/500
+  N_spell  p<=0.05: 23/500  Holm: 4/500
+begin_medium 500 cases 49.5 s
+  row       lead: 432/500
+  page      lead: 25/500
+  neighbour lead: 7/500
+  R_first  p<=0.05: 483/500  Holm: 431/500
+  R_last   p<=0.05: 32/500  Holm: 5/500
+  R_spell  p<=0.05: 361/500  Holm: 181/500
+  P_first  p<=0.05: 40/500  Holm: 15/500
+  P_last   p<=0.05: 25/500  Holm: 3/500
+  P_spell  p<=0.05: 56/500  Holm: 11/500
+  N_first  p<=0.05: 15/500  Holm: 2/500
+  N_last   p<=0.05: 24/500  Holm: 3/500
+  N_spell  p<=0.05: 9/500  Holm: 2/500
+begin_weak 500 cases 49.2 s
+  row       lead: 133/500
+  page      lead: 10/500
+  neighbour lead: 6/500
+  R_first  p<=0.05: 289/500  Holm: 128/500
+  R_last   p<=0.05: 25/500  Holm: 1/500
+  R_spell  p<=0.05: 115/500  Holm: 26/500
+  P_first  p<=0.05: 33/500  Holm: 5/500
+  P_last   p<=0.05: 22/500  Holm: 2/500
+  P_spell  p<=0.05: 39/500  Holm: 7/500
+  N_first  p<=0.05: 15/500  Holm: 1/500
+  N_last   p<=0.05: 27/500  Holm: 4/500
+  N_spell  p<=0.05: 14/500  Holm: 1/500
+end_strong 500 cases 50.7 s
+  row       lead: 500/500
+  page      lead: 36/500
+  neighbour lead: 4/500
+  R_first  p<=0.05: 33/500  Holm: 8/500
+  R_last   p<=0.05: 500/500  Holm: 500/500
+  R_spell  p<=0.05: 500/500  Holm: 500/500
+  P_first  p<=0.05: 27/500  Holm: 5/500
+  P_last   p<=0.05: 49/500  Holm: 28/500
+  P_spell  p<=0.05: 34/500  Holm: 13/500
+  N_first  p<=0.05: 23/500  Holm: 2/500
+  N_last   p<=0.05: 5/500  Holm: 1/500
+  N_spell  p<=0.05: 18/500  Holm: 1/500
+end_medium 500 cases 49.9 s
+  row       lead: 464/500
+  page      lead: 23/500
+  neighbour lead: 8/500
+  R_first  p<=0.05: 23/500  Holm: 5/500
+  R_last   p<=0.05: 493/500  Holm: 461/500
+  R_spell  p<=0.05: 412/500  Holm: 260/500
+  P_first  p<=0.05: 32/500  Holm: 1/500
+  P_last   p<=0.05: 41/500  Holm: 16/500
+  P_spell  p<=0.05: 41/500  Holm: 7/500
+  N_first  p<=0.05: 25/500  Holm: 5/500
+  N_last   p<=0.05: 19/500  Holm: 2/500
+  N_spell  p<=0.05: 22/500  Holm: 1/500
+end_weak 500 cases 50.9 s
+  row       lead: 128/500
+  page      lead: 11/500
+  neighbour lead: 3/500
+  R_first  p<=0.05: 35/500  Holm: 4/500
+  R_last   p<=0.05: 295/500  Holm: 117/500
+  R_spell  p<=0.05: 134/500  Holm: 31/500
+  P_first  p<=0.05: 23/500  Holm: 5/500
+  P_last   p<=0.05: 26/500  Holm: 4/500
+  P_spell  p<=0.05: 20/500  Holm: 2/500
+  N_first  p<=0.05: 27/500  Holm: 1/500
+  N_last   p<=0.05: 19/500  Holm: 0/500
+  N_spell  p<=0.05: 21/500  Holm: 2/500
+shift_strong 500 cases 50.8 s
+  row       lead: 480/500
+  page      lead: 265/500
+  neighbour lead: 64/500
+  R_first  p<=0.05: 498/500  Holm: 478/500
+  R_last   p<=0.05: 37/500  Holm: 7/500
+  R_spell  p<=0.05: 407/500  Holm: 248/500
+  P_first  p<=0.05: 330/500  Holm: 239/500
+  P_last   p<=0.05: 22/500  Holm: 8/500
+  P_spell  p<=0.05: 203/500  Holm: 127/500
+  N_first  p<=0.05: 153/500  Holm: 40/500
+  N_last   p<=0.05: 16/500  Holm: 5/500
+  N_spell  p<=0.05: 71/500  Holm: 26/500
+shift_medium 500 cases 64.2 s
+  row       lead: 163/500
+  page      lead: 80/500
+  neighbour lead: 15/500
+  R_first  p<=0.05: 318/500  Holm: 156/500
+  R_last   p<=0.05: 22/500  Holm: 5/500
+  R_spell  p<=0.05: 121/500  Holm: 26/500
+  P_first  p<=0.05: 182/500  Holm: 70/500
+  P_last   p<=0.05: 22/500  Holm: 2/500
+  P_spell  p<=0.05: 101/500  Holm: 23/500
+  N_first  p<=0.05: 46/500  Holm: 7/500
+  N_last   p<=0.05: 21/500  Holm: 4/500
+  N_spell  p<=0.05: 26/500  Holm: 5/500
+shift_weak 500 cases 75.3 s
+  row       lead: 29/500
+  page      lead: 22/500
+  neighbour lead: 8/500
+  R_first  p<=0.05: 123/500  Holm: 21/500
+  R_last   p<=0.05: 30/500  Holm: 3/500
+  R_spell  p<=0.05: 58/500  Holm: 10/500
+  P_first  p<=0.05: 75/500  Holm: 14/500
+  P_last   p<=0.05: 21/500  Holm: 1/500
+  P_spell  p<=0.05: 52/500  Holm: 10/500
+  N_first  p<=0.05: 30/500  Holm: 5/500
+  N_last   p<=0.05: 21/500  Holm: 3/500
+  N_spell  p<=0.05: 19/500  Holm: 0/500
+page_strong 500 cases 79.4 s
+  row       lead: 7/500
+  page      lead: 500/500
+  neighbour lead: 6/500
+  R_first  p<=0.05: 14/500  Holm: 3/500
+  R_last   p<=0.05: 16/500  Holm: 3/500
+  R_spell  p<=0.05: 18/500  Holm: 1/500
+  P_first  p<=0.05: 482/500  Holm: 470/500
+  P_last   p<=0.05: 489/500  Holm: 484/500
+  P_spell  p<=0.05: 500/500  Holm: 500/500
+  N_first  p<=0.05: 13/500  Holm: 2/500
+  N_last   p<=0.05: 12/500  Holm: 1/500
+  N_spell  p<=0.05: 12/500  Holm: 5/500
+page_medium 500 cases 80.1 s
+  row       lead: 11/500
+  page      lead: 480/500
+  neighbour lead: 6/500
+  R_first  p<=0.05: 31/500  Holm: 5/500
+  R_last   p<=0.05: 17/500  Holm: 2/500
+  R_spell  p<=0.05: 24/500  Holm: 6/500
+  P_first  p<=0.05: 412/500  Holm: 329/500
+  P_last   p<=0.05: 450/500  Holm: 380/500
+  P_spell  p<=0.05: 459/500  Holm: 394/500
+  N_first  p<=0.05: 24/500  Holm: 3/500
+  N_last   p<=0.05: 20/500  Holm: 3/500
+  N_spell  p<=0.05: 10/500  Holm: 0/500
+page_weak 500 cases 73.7 s
+  row       lead: 5/500
+  page      lead: 188/500
+  neighbour lead: 6/500
+  R_first  p<=0.05: 23/500  Holm: 1/500
+  R_last   p<=0.05: 25/500  Holm: 3/500
+  R_spell  p<=0.05: 17/500  Holm: 2/500
+  P_first  p<=0.05: 221/500  Holm: 88/500
+  P_last   p<=0.05: 237/500  Holm: 110/500
+  P_spell  p<=0.05: 211/500  Holm: 72/500
+  N_first  p<=0.05: 25/500  Holm: 3/500
+  N_last   p<=0.05: 20/500  Holm: 0/500
+  N_spell  p<=0.05: 19/500  Holm: 3/500
+copy_strong 500 cases 71.4 s
+  row       lead: 500/500
+  page      lead: 78/500
+  neighbour lead: 500/500
+  R_first  p<=0.05: 500/500  Holm: 493/500
+  R_last   p<=0.05: 498/500  Holm: 495/500
+  R_spell  p<=0.05: 500/500  Holm: 500/500
+  P_first  p<=0.05: 52/500  Holm: 37/500
+  P_last   p<=0.05: 43/500  Holm: 20/500
+  P_spell  p<=0.05: 68/500  Holm: 43/500
+  N_first  p<=0.05: 494/500  Holm: 479/500
+  N_last   p<=0.05: 498/500  Holm: 491/500
+  N_spell  p<=0.05: 500/500  Holm: 500/500
+copy_medium 500 cases 73.3 s
+  row       lead: 453/500
+  page      lead: 40/500
+  neighbour lead: 478/500
+  R_first  p<=0.05: 371/500  Holm: 242/500
+  R_last   p<=0.05: 390/500  Holm: 259/500
+  R_spell  p<=0.05: 491/500  Holm: 450/500
+  P_first  p<=0.05: 40/500  Holm: 13/500
+  P_last   p<=0.05: 33/500  Holm: 14/500
+  P_spell  p<=0.05: 46/500  Holm: 18/500
+  N_first  p<=0.05: 380/500  Holm: 288/500
+  N_last   p<=0.05: 406/500  Holm: 315/500
+  N_spell  p<=0.05: 493/500  Holm: 470/500
+copy_weak 500 cases 72.8 s
+  row       lead: 210/500
+  page      lead: 18/500
+  neighbour lead: 230/500
+  R_first  p<=0.05: 174/500  Holm: 55/500
+  R_last   p<=0.05: 188/500  Holm: 71/500
+  R_spell  p<=0.05: 345/500  Holm: 189/500
+  P_first  p<=0.05: 31/500  Holm: 8/500
+  P_last   p<=0.05: 30/500  Holm: 6/500
+  P_spell  p<=0.05: 40/500  Holm: 6/500
+  N_first  p<=0.05: 185/500  Holm: 63/500
+  N_last   p<=0.05: 239/500  Holm: 96/500
+  N_spell  p<=0.05: 339/500  Holm: 177/500
+reuse_none 500 cases 71.4 s
+  row       lead: 8/500
+  page      lead: 17/500
+  neighbour lead: 8/500
+  R_first  p<=0.05: 34/500  Holm: 3/500
+  R_last   p<=0.05: 28/500  Holm: 4/500
+  R_spell  p<=0.05: 26/500  Holm: 3/500
+  P_first  p<=0.05: 39/500  Holm: 5/500
+  P_last   p<=0.05: 45/500  Holm: 5/500
+  P_spell  p<=0.05: 57/500  Holm: 10/500
+  N_first  p<=0.05: 29/500  Holm: 2/500
+  N_last   p<=0.05: 33/500  Holm: 5/500
+  N_spell  p<=0.05: 17/500  Holm: 1/500

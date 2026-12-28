@@ -1,0 +1,17 @@
+reference {'books': 200, 'found': 0.365, 'gap over noise (one sheet, median over choices)': 0.6583057319895077}
+K2 {'books': 200, 'found': 0.63, 'gap over noise (one sheet, median over choices)': 0.6759316691523529}
+K4 {'books': 200, 'found': 0.245, 'gap over noise (one sheet, median over choices)': 0.6481919997906613}
+K2 half {'books': 200, 'found': 0.125, 'gap over noise (one sheet, median over choices)': 0.6780671884778963}
+K3 half {'books': 200, 'found': 0.125, 'gap over noise (one sheet, median over choices)': 0.6593053727365215}
+K4 half {'books': 200, 'found': 0.025, 'gap over noise (one sheet, median over choices)': 0.6748049611905427}
+K3 small {'books': 200, 'found': 0.14, 'gap over noise (one sheet, median over choices)': 0.4992098286456442}
+K3 more copying {'books': 200, 'found': 0.365, 'gap over noise (one sheet, median over choices)': 0.6010216502919548}
+K3 all sheet {'books': 200, 'found': 0.98, 'gap over noise (one sheet, median over choices)': 1.3708751746933359}
+K3 sheet share 0.5 {'books': 200, 'found': 0.75, 'gap over noise (one sheet, median over choices)': 0.7818157948777378}
+K3 sheet share 0.6 {'books': 200, 'found': 0.82, 'gap over noise (one sheet, median over choices)': 0.9027595731826334}
+K3 sheet share 0.7 {'books': 200, 'found': 0.945, 'gap over noise (one sheet, median over choices)': 1.023611620409679}
+K3 sheet share 0.8 {'books': 200, 'found': 0.95, 'gap over noise (one sheet, median over choices)': 1.1663962870740727}
+
+real	2m55.046s
+user	0m0.016s
+sys	0m0.062s

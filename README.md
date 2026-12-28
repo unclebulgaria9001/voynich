@@ -107,7 +107,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,637 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,638 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -437,8 +437,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,637), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (382 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,638), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (383 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -490,6 +490,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND29-PLAN.md](ROUND29-PLAN.md) | Round 29, the fake book test: do other people's made-up Voynich books, with no message in them, pass our own checks? Plan and pass marks |
 | [ROUND29-RESULT.md](ROUND29-RESULT.md) | Round 29, run once: no-message books pass four of the five habits we could ask, so those four cannot tell a message from no message |
 | [ROUND30-PLAN.md](ROUND30-PLAN.md) | Round 30, far word pairs: do the same two words come back together far away in the book? Plan, pass marks and a trial on 909 books |
+| [ROUND30-RESULT.md](ROUND30-RESULT.md) | Round 30, run once: score 7.8, above every fair fake and below every full-length real book. Cannot tell |
 | [ROUND32-PLAN.md](ROUND32-PLAN.md) | Round 32, real ciphers: does a cipher that can be read back have the line habit too? Plan and pass marks |
 | [ROUND32-RESULT.md](ROUND32-RESULT.md) | Round 32, run once: no cipher has the line habit by itself, one has it with a rule added. Cannot tell |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |

@@ -5,10 +5,433 @@
 2026-12-24T16:28:39	all	ZL3b-n.txt	count words per section to size the held-back part
 2026-12-24T16:32:32	all	ZL3b-n.txt	sanity check of the loader against published whole-book totals
 2026-12-24T16:32:32	all	IT2a-n.txt	sanity check of the loader against published whole-book totals
-2026-12-28T15:46:22+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
-2026-12-28T15:46:23+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
-2026-12-28T15:46:23+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
-2026-12-28T15:46:24+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
-2026-12-28T15:46:26+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
-2026-12-28T15:46:26+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
-2026-12-28T15:46:26+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-27T15:08:07	heldback	ZL3b-n.txt	HELDBACK-PLAN one-time run of src/heldback_run.py, frozen code sha256 5a0065226abd64575e20d62fb128a68cb65a30cc35a864dc29c48b4e5607e703
+2026-12-27T15:08:20	heldback	ZL3b-n.txt	HELDBACK2-PLAN one-time second run of src/heldback2_real.py, frozen code sha256 4ad84c9132c043c47b89a6a5f95a9d3fd064b3080ec85f464e2afc8fefeba263
+2026-12-28T01:11:30	all	ZL3b-n.txt	second outside review, owner decision 2026-12-28
+2026-12-28T01:12:00	all	ZL3b-n.txt	second outside review, owner decision 2026-12-28
+2026-12-28T01:38:00	all	ZL3b-n.txt	PARAEND one-time measurement of paragraph ends, as published in PARAEND-PLAN.md
+2026-12-28T01:39:09	all	IT2a-n.txt	PARAEND one-time measurement of paragraph ends, as published in PARAEND-PLAN.md
+2026-12-28T08:33:27	all	ZL3b-n.txt	EYECHECK: sample of paragraph ends for a person to check against the photographs (places and counts only)
+2026-12-28T08:34:09	all	ZL3b-n.txt	EYECHECK: sample of paragraph ends for a person to check against the photographs (places and counts only)
+2026-12-28T08:39:25	all	ZL3b-n.txt	REVIEW3: kinds of unit, key-like places, paragraph-end units (counts only)
+2026-12-28T08:39:56	all	ZL3b-n.txt	REVIEW3: paragraph-end unit kinds and possible missed breaks (counts only)
+2026-12-28T08:40:24	all	ZL3b-n.txt	REVIEW3: last-line fill by position on page and next opener (counts only)
+2026-12-28T08:42:10	all	ZL3b-n.txt	REVIEW3: eye-check sheet line numbers against text-line counts
+2026-12-28T08:42:57	all	ZL3b-n.txt	REVIEW3: zodiac label overlap and neighbour likeness (counts only)
+2026-12-28T08:45:06	all	ZL3b-n.txt	REVIEW3: single-sign columns and f57v rings, order and repeats (counts only)
+2026-12-28T08:49:26	all	ZL3b-n.txt	PARAEND follow-up (unplanned): kind of each paragraph's last line, counts only
+2026-12-28T08:51:02	all	ZL3b-n.txt	EYECHECK v2: pages for a person to mark paragraph ends on (places and counts only)
+2026-12-28T09:13:35	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:35	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:35	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:36	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:36	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:36	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:36	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:37	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:37	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:37	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:37	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:38	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:39	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:39	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:39	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:39	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:40	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:40	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:41	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:41	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:42	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:42	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:42	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:42	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:43	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:43	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:44	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:44	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:45	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:45	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:45	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:45	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:57	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:57	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:57	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:57	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:58	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:58	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:58	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:58	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:59	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:59	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:59	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:13:59	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:00	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:00	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:01	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:01	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:02	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:02	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:02	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:02	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:03	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:04	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:04	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:04	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:05	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:05	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:05	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:05	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:06	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:07	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:07	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:07	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:14:13	all	ZL3b-n.txt	build: line kinds, row marks and paragraph marks only, to design the block table
+2026-12-28T09:15:53	all	ZL3b-n.txt	book.py, build: test which reading of unsure spaces the outside map follows
+2026-12-28T09:15:53	all	ZL3b-n.txt	book.py, build: test which reading of unsure spaces the outside map follows
+2026-12-28T09:15:53	all	ZL3b-n.txt	book.py, build: test which reading of unsure spaces the outside map follows
+2026-12-28T09:15:54	all	ZL3b-n.txt	book.py, build: test which reading of unsure spaces the outside map follows
+2026-12-28T09:16:56	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:16:56	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:16:56	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:16:57	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:16:57	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:45	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:19:45	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:19:45	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:47	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:48	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:49	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:49	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:50	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:51	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:51	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:54	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:54	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:54	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:55	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:56	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:19:58	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:01	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:01	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:01	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:01	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:02	all	ZL3b-n.txt	book.py, exploration: self-check of the door, nothing is reported
+2026-12-28T09:20:18	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:18	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:18	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:18	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:19	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:19	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:20	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:21	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:21	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:22	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:22	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:23	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:25	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:25	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:26	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:26	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:27	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:29	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:31	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:31	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:32	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:32	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:20:32	all	ZL3b-n.txt	book.py, exploration: self-check of the door, nothing is reported
+2026-12-28T09:20:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:47	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:20:47	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:39	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:39	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:39	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:39	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:39	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:41	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:41	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:42	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:42	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:43	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:44	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:44	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:46	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:47	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:48	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:48	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:25:50	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:52	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:52	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:53	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:53	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:25:53	all	ZL3b-n.txt	book.py, exploration: self-check of the door, nothing is reported
+2026-12-28T09:48:35	all	ZL3b-n.txt	book.py, build: design of the word check: which table cells hold a typed word
+2026-12-28T09:48:35	all	ZL3b-n.txt	book.py, build: design of the word check: which table cells hold a typed word
+2026-12-28T09:48:35	all	IT2a-n.txt	book.py, build: design of the word check: which table cells hold a typed word
+2026-12-28T09:48:35	all	IT2a-n.txt	book.py, build: design of the word check: which table cells hold a typed word
+2026-12-28T09:50:36	all	ZL3b-n.txt	book.py, exploration: self-check of the door, nothing is reported
+2026-12-28T09:50:39	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:50:39	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:50:39	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:39	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:40	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:41	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:41	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:43	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:43	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:43	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:44	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:44	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:47	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:47	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:48	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:49	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:49	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T09:50:51	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:50:53	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:50:54	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:50:54	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T09:50:54	all	ZL3b-n.txt	book.py, build: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:53:48+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:53:48+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:53:48+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:53:48+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:53:49+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:53:49+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:53:49+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:53:51+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:53:51+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:53:51+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T09:53:54	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:54+00:00	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:54	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:54+00:00	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:55	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:55+00:00	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:55	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:55+00:00	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:56	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:56+00:00	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:56	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:56+00:00	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:57	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:57+00:00	heldback	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:58	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:58+00:00	all	ZL3b-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:59	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:59+00:00	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:53:59	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:53:59+00:00	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:54:00	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:54:01+00:00	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:54:01	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:54:01+00:00	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:54:02	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:54:02+00:00	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:54:02	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:54:03+00:00	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:54:04	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:54:04+00:00	heldback	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T09:54:04	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:54:04+00:00	all	IT2a-n.txt	build: compare the loader before and after an additive change, hashes only
+2026-12-28T14:56:13+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:56:13+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:56:13+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:56:14+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:14+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:14+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:14+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:16+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:16+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:17+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:17+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:18+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:18+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:23+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:23+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:24+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:24+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:56:30+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:30+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:34+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:34+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:34+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:35+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:35+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:35+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:36+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:36+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:56:37+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:20+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:57:20+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:57:20+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:57:21+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:21+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:21+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:22+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:23+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:23+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:24+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:25+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:26+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:26+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:28+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:28+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:29+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:30+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T14:57:32+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:33+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:37+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:38+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:39+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:39+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:40+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:40+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:41+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:42+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:44+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T14:57:53+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:57:53+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:57:53+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:58:01+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:58:01+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:58:01+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T14:58:01+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:58:02+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:58:03+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T14:58:03+00:00	all	ZL3b-n.txt	book.py, build: first layer of the model: places only, no words
+2026-12-28T15:00:16+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:00:17+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:00:17+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:00:17+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:17+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:18+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:18+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:19+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:19+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:21+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:21+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:22+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:22+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:25+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:25+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:26+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:26+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:00:29+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:29+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:33+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:33+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:33+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:34+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:34+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:34+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:35+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:35+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:36+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:00:39+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:00:39+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:00:39+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:01:26+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:01:27+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:01:27+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:01:27+00:00	all	ZL3b-n.txt	book.py, build: Round 29: the empty page shape for made-up books, no words
+2026-12-28T15:01:28+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:01:28+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:01:28+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:06:19+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:06:20+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:06:20+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:08:32+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:08:32+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:08:32+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:08:32+00:00	all	ZL3b-n.txt	book.py, exploration: Round 29 proof: remake the recorded made-up books of the held-back plans from open pages
+2026-12-28T15:10:34+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:10:34+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:10:34+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:10:34+00:00	all	ZL3b-n.txt	book.py, exploration: Round 29 proof: remake the recorded made-up books of the held-back plans from open pages
+2026-12-28T15:12:22+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:12:22+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:12:22+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:12:23+00:00	all	ZL3b-n.txt	book.py, exploration: Round 29 proof: remake the recorded made-up books of the held-back plans from open pages
+2026-12-28T15:14:17+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:14:17+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:14:17+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:14:17+00:00	all	ZL3b-n.txt	book.py, exploration: Round 29 proof: remake the recorded made-up books of the held-back plans from open pages
+2026-12-28T15:18:13+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:18:13+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:18:13+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:38:14+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:38:14+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:38:14+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:42:57+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:42:58+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:42:58+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:46:41+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:46:41+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:46:41+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:46:41+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:41+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:41+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:42+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:42+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:43+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:43+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:43+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:44+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:44+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:46+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:47+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:47+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:48+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:46:49+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:50+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:53+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:53+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:53+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:53+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:54+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:54+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:54+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:54+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:55+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:46:57+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:46:57+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:46:57+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:47:10+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:47:10+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:47:10+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:47:10+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:10+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:11+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:11+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:12+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:12+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:14+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:14+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:15+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:15+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:18+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:18+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:19+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:19+00:00	all	ZL3b-n.txt	book.py, self-check: first layer of the model: places only, no words
+2026-12-28T15:47:22+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:23+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:27+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:27+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:28+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:28+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:29+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:29+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:29+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:30+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:31+00:00	all	ZL3b-n.txt	book.py, self-check: self-check of the model tables: totals and a search for words, nothing printed
+2026-12-28T15:47:35+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:47:35+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:47:35+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:52:14+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:52:14+00:00	all	ZL3b-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table
+2026-12-28T15:52:14+00:00	all	IT2a-n.txt	book.py, word check: is there a typed word in a reason, verdict, command line or table

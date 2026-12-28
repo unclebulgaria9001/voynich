@@ -6,6 +6,8 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
 
+28 December 2026: Round 30, far word pairs, ran once ([ROUND30-RESULT.md](ROUND30-RESULT.md)). The same two words come back together far away more than chance, with a score of 7.8. That is above all 215 fair no-message books and below all 29 full-length real books in the trial, and between our pass marks. Verdict: "cannot tell".
+
 28 December 2026: Round 32, real ciphers, ran once ([ROUND32-RESULT.md](ROUND32-RESULT.md)). No cipher we tried avoids the first sign of the line above by itself. With a rule added, a cipher that can be read back does it in 5 of 5 books, just as a no-message book with a rule does. Verdict: "cannot tell". The habit points to someone who could see the line above, not to a message or to none.
 
 28 December 2026: Round 29, the fake book test, ran once ([ROUND29-RESULT.md](ROUND29-RESULT.md)). Books made by programs with no message in them pass four of the five confirmed habits we could ask: the line above, page spelling, folded sheets and paragraph openings. So those four cannot tell a message from no message. Three of the four were built in by makers who had seen the real book. The fifth habit is "cannot tell". Next is Round 30, far word pairs.
