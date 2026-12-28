@@ -326,6 +326,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
 | [graph/](graph/README.md) | A map of 661 questions, ideas, findings, tests and sources, linked both ways |
+| [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |

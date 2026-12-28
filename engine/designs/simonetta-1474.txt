@@ -1,0 +1,9 @@
+# What Cicco Simonetta said in 1474 makes a cipher hard to break: two whole alphabets, empty signs,
+# and one sign for "qu". He also advised mixing Latin with everyday speech: use langs=latin+italian for that.
+# Source: https://www.gutenberg.org/ebooks/28227
+signs_per_vowel 2
+signs_per_consonant 2
+empty_signs 4
+doubled_letters no
+pair_signs qu
+code_words 0
