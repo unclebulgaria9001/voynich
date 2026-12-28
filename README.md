@@ -481,6 +481,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SCRIBES-PLAN.md](SCRIBES-PLAN.md) | The plan, published first: do real medieval copyists avoid ending a paragraph on one word? |
 | [SCRIBES-RESULT.md](SCRIBES-RESULT.md) | The result: a weak lead. Two of three groups of real scribes do not avoid it, but the one large scribe does. Real scribes fill their last lines; the Voynich manuscript rarely does |
 | [PROOFS-NOT-RUN.md](PROOFS-NOT-RUN.md) | Five tests we built, tried on made-up texts and stopped before the manuscript (chosen or changed by word pairs and by spacing, returns, far pairs, fixed or shaped), and why each stopped |
+| [HUMAN-EYES.md](HUMAN-EYES.md) | Ten questions about the pictures for anyone with eyes: colours, animals, faint words. Please answer |
 | [EYECHECK.md](EYECHECK.md) | A sheet for a person: 15 pages and 11 one-word lines to check against the photographs. Not yet filled in |
 | [MODEL-PLAN.md](MODEL-PLAN.md) | Round 28, the graph: one map of the book, the pictures, every test with its code and results, and what it might be. What is built so far is in [model/](model/README.md) |
 | [MODEL-CRITIQUE.md](MODEL-CRITIQUE.md) | An outside AI's critique of the graph's first design, in full |
