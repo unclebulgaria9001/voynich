@@ -16,6 +16,8 @@ that we now have a fairly sharp picture of how the text was put on the page.
 
 27 December 2026: three tools that look for sign groups of mixed length were built and proved on made-up ciphers; the one that uses no language did best ([GROUPING.md](GROUPING.md)). A panel of twelve AI models was asked where the plan is still weak: all twelve chose that tool, eleven said the new pass mark still needs a fake text that keeps which word follows which, and two pointed out that the sums may not work (a five-sign word would be only two or three letters) ([PANEL-ROUND14.md](PANEL-ROUND14.md)). Herbals, medical books and recipe books were added in seven languages ([SOURCES.md](SOURCES.md)).
 
+27 December 2026: the next manuscript test is planned and frozen, not yet run: cut the words into sign groups and count them. If each group were a letter, a word should hold about 4 to 6 groups, as real words hold letters ([ROUND23-PLAN.md](ROUND23-PLAN.md)). The grouping tool passed a harder proof first ([GROUPING.md](GROUPING.md)), and books in Venetian, Genoese, Occitan, Bavarian German, Spanish and Catalan were added ([SOURCES.md](SOURCES.md)).
+
 26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark (10 of 24 right, 4 partly right, 18 of 48 points); see [BENCH-SCORE.md](BENCH-SCORE.md).
 
 26 December 2026: the fixed workflow failed a second, fresh blind test too: 14 of 39 right, 21 of 78 points (pass mark 33 right, fixed in advance), no meaningless text called a message, three real texts called meaningless; see [BENCH2-SCORE.md](BENCH2-SCORE.md).

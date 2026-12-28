@@ -441,3 +441,28 @@ word as reliable. In the Italian and French files the old long "s" had been read
 
 With these, 159 of the 242 plants missing in Italian and 140 of the 270 missing in German are now named. The
 matching rule is loose (the start of a word), so the true figures are somewhat lower.
+
+## Regional languages of northern Italy and its neighbours (27 December 2026)
+
+Added because the written languages of the region around 1400 to 1500 were more than Latin and Tuscan. Texts
+from the Internet Archive were read off page images by machine and hold reading errors. Editors' notes and
+introductions are cut as far as we could. For the Wikisource texts we did not open each page's own licence line;
+Wikisource's general terms are Creative Commons Attribution-ShareAlike, and the old texts are out of copyright.
+
+| File in `data/compare/` | What it is | From | Terms, as the source states them | Words | Caution |
+|---|---|---|---|---|---|
+| `venetian_1453_chronicle_barbaro-constantinople.txt` | Nicolò Barbaro's diary of the siege of Constantinople, 1453 (1856 edition) | https://vec.wikisource.org/wiki/Giornale_dell%27assedio_di_Costantinopoli_1453 | Venetian Wikisource | about 25,300 | Some editor's headings may remain |
+| `venetian_1387_law_mariegole-chioggia.txt` | Guild rule books from Chioggia and Venice, 1200s to 1400s | https://vec.wikisource.org/wiki/Mariegola_de_santa_Croce and three sister pages | Venetian Wikisource | about 6,500 | Rules: wording repeats |
+| `venetian_1530_prose_sanudo-testament-chinazzo.txt` | Marin Sanudo's will (1530) and a fragment of Daniele Chinazzo's chronicle (1386) | https://vec.wikisource.org/wiki/Testamento_de_Marin_Sanudo | Venetian Wikisource | about 5,200 | Two texts joined; Latin legal phrases |
+| `ligurian_1400_prose_genoese-studj-liguri.txt` | Genoese letters, a Passion story and a chronicle extract, 1300s and 1400s | https://it.wikisource.org/wiki/Studj_liguri/Il_dialetto_nei_primi_secoli/Testi | Italian Wikisource | about 10,900 | A few editor's lines may remain |
+| `occitan_1356_prose_leys-d-amors-grammar.txt` | Las Leys d'Amors, volume 3, a grammar in Old Occitan, 1356 (Joseph Anglade's 1919 edition) | https://archive.org/details/lasleysdamorsanglade3 | Public Domain Mark | about 40,800 | A grammar: many word lists, some Latin |
+| `german_1350_plants_megenberg-bavarian.txt` | Konrad von Megenberg, Buch der Natur, about 1350, Bavarian (Franz Pfeiffer's 1861 edition) | https://archive.org/details/b24880681 | Public Domain Mark | about 152,900 | Editor regularised the spelling |
+| `spanish_1423_prose_villena-arte-cisoria.txt` | Enrique de Villena, Arte cisoria (carving at table), 1423 | https://archive.org/details/A041107 | Public Domain Mark | about 26,000 | Moderate scan |
+| `spanish_1545_medicine_sevillana-medicina.txt` | Juan de Aviñón, Sevillana medicina, written about 1381, in the 1545 printing | https://archive.org/details/sevillanamedicin00juan | "NOT_IN_COPYRIGHT" | about 82,900 | Spelling of 1545, not 1381 |
+| `spanish_1335_prose_conde-lucanor.txt` | Don Juan Manuel, El conde Lucanor, 1335 (1902 edition) | https://archive.org/details/ElLibroDePatronio1902 | Public Domain Mark | about 61,000 | Long "s" repaired by script |
+| `catalan_1328_chronicle_muntaner.txt` | Ramon Muntaner, Crònica, 1325 to 1328 (1886 edition) | https://archive.org/details/arxiuhistorich-textoimpreso | Public Domain Mark | about 222,300 | A few garbled words |
+| `catalan_1490_prose_tirant-lo-blanch-ch1-78.txt` | Joanot Martorell, Tirant lo Blanch, chapters 1 to 78 | https://ca.wikisource.org/wiki/Tirant_lo_Blanch_(1873-1905) | Catalan Wikisource | about 66,800 | About a sixth of the book |
+
+Not found as free, clean text: the Venetian cookbook (Libro per cuoco), Sanudo's diaries, any Occitan recipe or
+medical text, the Catalan cookbook Sent Soví. Not yet searched: Lombard, Emilian, Piedmontese, Friulian, Ladin,
+Slovene, Judeo-Italian, Yiddish.

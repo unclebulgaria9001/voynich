@@ -59,6 +59,32 @@ only 1.5 to 2.9 and a medieval herbal in verse scored below zero. The kind of bo
 Pliny's plant books lifted the same unseen texts to 2.7 to 3.8 (recipes), 2.8 to 4.2 (herbal), 5.7 to 7.9 (a plant
 catalogue) and 5.8 to 8.4 (medicine) at 3,000 to 6,000 letters.
 
+**6. Can word order with structure but no language fool it?** (Asked by the review panel,
+[PANEL-ROUND14.md](PANEL-ROUND14.md).) "Relabel" keeps a real text's exact word order, so repeats, favourite
+neighbours and topic clusters all stay, but gives every word the spelling of a different word. "Stutter" also
+repeats a word straight after itself one time in ten. First settings, map fitted on the first half and order
+tested on the second (`src/attacks/wordorder_relabel.py`):
+
+| Cipher of | Latin | Italian |
+|---|---|---|
+| Real text | 3.8, beats 200 of 200 | 13.9, beats 200 of 200 |
+| Relabel | 0.5, beats 139 of 200 | 1.0, beats 166 of 200 |
+| Stutter | 0.6, beats 149 of 200 | -0.2, beats 87 of 200 |
+| Word-shuffled text | -0.7, beats 53 of 200 | 0.7, beats 150 of 200 |
+
+**7. The sharper settings on made-up Latin ciphers** (`src/attacks/wordorder_sharp.py`): 12,000 letters
+enciphered, map fitted on the first half, order tested on the second with a 6-letter model that knows word gaps,
+built from other books (the trial records, the Confessions, a second travel volume, Pliny's plant books).
+
+| Latin text enciphered | Real text | Relabel | Word-shuffled |
+|---|---|---|---|
+| Travel journal | 10.0, beats 200 of 200 | -0.6 | 0.3 |
+| Medicine | 8.7, beats 200 of 200 | 1.3 | 1.9 |
+| Recipes | 5.2, beats 200 of 200 | -2.6 | 0.7 |
+
+The fakes wander between -2.6 and 1.9, so a fixed mark of "above 3" would be too close. The mark should be a
+margin over the highest fake in the same run.
+
 ## Where this leaves the pass mark
 
 Settings to use: 6-letter runs, a model that knows word gaps, at least 3,000 letters in the checked half (6,000
@@ -68,7 +94,9 @@ collected.
 
 ## Honest limits
 
-- Not yet proved with the sharper settings on made-up ciphers; step 4 used the first settings.
+- The sharper settings are proved on fixed-pair Latin ciphers only (step 7): one cipher per text, one language.
+- Our "relabel" fake is made from ordinary books. A fake built from the manuscript's own word-to-word counts is
+  still needed as a control in any manuscript run.
 - Not yet proved on ciphers with groups of mixed length, which is the next tool.
 - A pure list of names would still slip past it.
 - It needs word gaps to be real. If the manuscript's spaces are not word breaks, it does not apply.

@@ -1,0 +1,12 @@
+latin_1484_travel: 12000 letters enciphered, order tested on the second half
+   TRUE    : +10.0 sd | beats 200/200
+   RELABEL :  -0.6 sd | beats 59/200
+   SHUFFLED:  +0.3 sd | beats 127/200
+latin_1521_medicine: 12001 letters enciphered, order tested on the second half
+   TRUE    :  +8.7 sd | beats 200/200
+   RELABEL :  +1.3 sd | beats 181/200
+   SHUFFLED:  +1.9 sd | beats 195/200
+latin_0400_cookery: 12007 letters enciphered, order tested on the second half
+   TRUE    :  +5.2 sd | beats 200/200
+   RELABEL :  -2.6 sd | beats 1/200
+   SHUFFLED:  +0.7 sd | beats 153/200
