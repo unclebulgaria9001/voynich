@@ -1,5 +1,15 @@
 # Round 24 result: with the spaces ignored, the letter-group idea is not ruled out
 
+> **Correction, 28 December 2026 (UTC): read this as "cannot tell".** By the rule fixed in the plan the word is
+> "lead", and the page below keeps it. But an outside review ([REVIEW-2026-12-28.md](REVIEW-2026-12-28.md))
+> pointed out, rightly, that the rule was badly made: it was a floor with nothing on the other side, so random
+> signs would have "passed" with the best score, and no text without meaning was run beside the manuscript. The
+> "nothing" side was not safe either: if the tool leaves a two-sign group as two signs, the second is easy to
+> guess and the figure falls, and the tool was proved only on texts with more grouping than it found here. Our
+> front page now reports this round as "cannot tell". The fault is in the plan, written by the AI running the
+> project.
+
+
 *Run once on 28 December 2026 at 05:09 UTC, by the plan published first in [ROUND24-PLAN.md](ROUND24-PLAN.md).
 No solver, no language model, nothing read, no word given a meaning.*
 

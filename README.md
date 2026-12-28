@@ -39,22 +39,30 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   writing style, not changes of subject ([ROUND16.md](ROUND16.md)). They are not independent: the idea for the planned
   test came from the six readers, who had seen the same leaves. The readers' own first sheet lead, about words with
   `e`, was contradicted by three of them. All of these are leads, not findings.
-- A public, frozen test on never-used pages comes next. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
+- A public, frozen test on never-used pages was planned next, and its run was started on 27 December 2026 (UTC); its
+  write-up is not on this page yet. The plan checks 7 earlier claims on 21 of the 25 leaves we kept
   back unopened, with pass marks fixed in advance, and keeps 4 leaves sealed. It runs once, after a 24-hour wait for
   comments, and its result is published whatever it is ([HELDBACK-PLAN.md](HELDBACK-PLAN.md)).
 - The newest work is a set of code-breaking tools ([ATTACK-BANK.md](ATTACK-BANK.md)). As a check, the main tool was
   pointed at a real cipher that was solved long ago, the Zodiac 408, and it read back 401 of the 408 letters
-  ([ROUND20.md](ROUND20.md)). That shows the tool works on a code of a known language. It does not show the manuscript
-  is one. We also tuned the tool with the answer in view, so a clean re-run with every setting frozen first is still
+  ([ROUND20.md](ROUND20.md)). That shows the tool can read a code of a known language after being tuned with the answer in view. It does not
+  show the manuscript is one. Because of that tuning, a clean re-run with every setting frozen first is still
   to do.
-- A long-range test gave a lead: words in the manuscript bunch together across the book the way topic words do in
-  Latin and Italian, and unlike two made-up texts with no meaning ([ROUND21-RESULT.md](ROUND21-RESULT.md)). A second
-  measure in the same test was too weak to use.
+- A long-range test (do words bunch together across the book as topic words do?) is "cannot tell" by the rule
+  fixed beforehand: one of its two measures leaned that way and the other failed for every text. We first reported it
+  as a lead, which was wrong. That run also read an outside typed copy of the whole book, held-back leaves included,
+  which broke our own rule ([ROUND21-RESULT.md](ROUND21-RESULT.md), corrected 28 December 2026).
 - We then tested the idea that each letter is written as a fixed group of signs (a "verbose" cipher). The result is
   "cannot tell": many manuscript runs reached the pass mark, but so did texts with no meaning, so the pass mark
   does not work on text like this and nothing was learned about the manuscript
-  ([ROUND22-RESULT.md](ROUND22-RESULT.md)). Tools for groups of mixed length are being built and proved on
-  made-up ciphers next.
+  ([ROUND22-RESULT.md](ROUND22-RESULT.md)). Tools for groups of mixed length were then built and proved on
+  made-up ciphers ([GROUPING.md](GROUPING.md)).
+- Two cheaper checks followed. If the spaces are word breaks, the words are too short for a code of about two or more
+  signs a letter: "nothing" for that form ([ROUND23-RESULT.md](ROUND23-RESULT.md)). If the hidden text ignores the
+  spaces: "cannot tell" ([ROUND24-RESULT.md](ROUND24-RESULT.md)); the rule we fixed gave the word "lead", but the rule
+  was one-sided and no meaningless text was run beside it.
+- An outside review by one AI model of the whole record, 28 December 2026, found the two Round 21 faults above and
+  judged several of our verdict words too strong. Its answers are in [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md).
 - The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
   ([SALT-RESULT.md](SALT-RESULT.md)). One of that test's two pass rules was close (p 0.011 against 0.010, and 0.0054 on a
   recount). The "nothing" rests on the other rule, which was added after seeing made-up books. The labels on two sky wheels fit no list of months, zodiac signs, numbers or
@@ -453,11 +461,12 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [FLAIR-PROOF.md](FLAIR-PROOF.md) | The proof on made-up books. The letter test cannot tell, because the drawn shape is nearly the letter over again; it will not be run. Four small sign tests may run, and have not |
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
 | [ROUND20.md](ROUND20.md) | Round 20: a tool check. Our solver read back a real cipher that was solved in 1969 (the Zodiac 408), 401 of 408 letters. Nothing was run on the manuscript |
-| [ROUND21-RESULT.md](ROUND21-RESULT.md) | Round 21, run once, a lead: words bunch together across the book like topic words in real languages, and unlike two meaningless made-up texts. The plan is [ROUND21-PLAN.md](ROUND21-PLAN.md) |
+| [ROUND21-RESULT.md](ROUND21-RESULT.md) | Round 21, run once: "cannot tell" by its own plan (first reported as a lead, corrected 28 December 2026). Do words bunch together across the book like topic words? It also read held-back leaves by mistake. The plan is [ROUND21-PLAN.md](ROUND21-PLAN.md) |
 | [ROUND23-PLAN.md](ROUND23-PLAN.md) | The plan for Round 23, fixed before the run: if each group of signs were a letter, do the manuscript's words hold enough groups to be words? |
-| [ROUND23-RESULT.md](ROUND23-RESULT.md) | Round 23 result: nothing. The manuscript's words hold too few sign groups for each group to be a letter of a word in seven languages |
+| [ROUND23-RESULT.md](ROUND23-RESULT.md) | Round 23 result: nothing, for codes of about two or more signs a letter with the spaces as word breaks. The manuscript's words hold too few sign groups |
 | [ROUND24-PLAN.md](ROUND24-PLAN.md) | The plan for Round 24, fixed before the run: a letter-group cipher that ignores the spaces. Is the stream of signs as hard to guess as a cipher of real text must be? |
-| [ROUND24-RESULT.md](ROUND24-RESULT.md) | Round 24 result: a weak lead. With the spaces ignored, the letter-group idea is not ruled out, and why that says little |
+| [ROUND24-RESULT.md](ROUND24-RESULT.md) | Round 24 result: read as "cannot tell". With the spaces ignored, the letter-group idea is not ruled out; the rule we fixed was one-sided |
+| [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
 | [PANEL-ROUND14.md](PANEL-ROUND14.md) | Twelve AI models asked how to tell a true decoding from a false one: the count of where they agree, and every answer in full |
 | [WORDORDER.md](WORDORDER.md) | Tool-building after Round 22: a pass mark that regular word shapes cannot fool (does a reading lose score when its words are shuffled?), measured on real books and made-up ciphers |

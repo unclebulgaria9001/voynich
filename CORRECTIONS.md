@@ -85,6 +85,12 @@ The quotes were nearly all exact. Two were credited to the wrong file. The mergi
 | 61 | Old readings left in HANDS2 | Already explained | Already marked corrected there. No change. |
 | 62 | Different "what's next" lists (README against STATUS) | Real | STATUS now points to the held-back run first. |
 | 63 | Slips in how the work was done | Not real | Already on record, and not contradictions. No change. |
+| 64 | Round 21 called a "lead" when its own plan gave "cannot tell" (ROUND21-RESULT against ROUND21-PLAN) | Real | Correction at the top of ROUND21-RESULT; README and STATUS now say "cannot tell". Found by an outside review, 28 December 2026. |
+| 65 | Round 21 said no held-back leaf was touched; it read a whole-book file that includes them, reserve leaves among them (ROUND21-RESULT against HELDBACK-PLAN) | Real | Correction at the top of ROUND21-RESULT; note in STATUS. |
+| 66 | Round 24 called a "lead" on a one-sided rule with no meaningless text beside it (ROUND24-RESULT) | Real | Note at the top of ROUND24-RESULT; README and STATUS now say "cannot tell". |
+| 67 | Round 23 "closes that form of the idea" (STATUS against ROUND23-PLAN, Limits) | Real | Note at the top of ROUND23-RESULT; STATUS now says which codes it closes. |
+| 68 | "It works on real books and on made-up ciphers" (STATUS against WORDORDER, Honest limits) | Real | STATUS now says what was tested and what was not. |
+| 69 | Front-page list stale: tools "being built", held-back run "comes next", Rounds 23 and 24 missing (README) | Real | README list brought up to date. |
 
 ## Found along the way
 

@@ -1,5 +1,15 @@
 # Round 23 result: the sums do not work for "one letter = a group of signs"
 
+> **Note added 28 December 2026 (UTC), after an outside review ([REVIEW-2026-12-28.md](REVIEW-2026-12-28.md)).**
+> The verdict stands by the rule fixed beforehand, but its reach is narrower than this page says. The plan allowed
+> 5% for the tool's error. The plan's own "Limits" show that on text with about one sign a letter the tool counts
+> about 13% low (Latin 4.88 against 5.60), and the manuscript came out in that low-grouping zone. With a 13%
+> allowance the lower limit would be about 3.5, and the second Currier B sample (3.70) would be inside it. So:
+> the result closes codes of about two or more signs a letter with the spaces as word breaks, which is plain
+> division on a four-sign word. It does not close a code of mostly one sign a letter, where Currier B is near
+> the edge. The samples were also only the first 2,000 words of each "language".
+
+
 *Run once on 28 December 2026 at 04:56 UTC (27 December, US Eastern), by the plan published first in
 [ROUND23-PLAN.md](ROUND23-PLAN.md). No solver, no language model, nothing read, no word given a meaning.*
 

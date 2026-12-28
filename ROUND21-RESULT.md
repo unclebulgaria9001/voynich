@@ -1,5 +1,29 @@
 # Round 21 — the long-range test (result)
 
+> **Correction, 28 December 2026 (UTC). Two faults in this page, both found by an outside review
+> ([REVIEW-2026-12-28.md](REVIEW-2026-12-28.md)) and confirmed.**
+>
+> **1. The verdict should be "cannot tell", not "lead".** The plan ([ROUND21-PLAN.md](ROUND21-PLAN.md)) said a
+> text "has long-range structure" only if both measures pass. The first measure failed for every text, real
+> languages included. By the plan's own rule that is "cannot tell: mixed or underpowered". This page dropped the
+> failed measure after the run and called a lead on the other one. On the measure that was kept, Currier A (1.25)
+> did not reach the mark (1.3), and German, a real language, scored 1.14, beside a fake at 1.08. The fakes also
+> have no page-by-page spelling habits, which alone can make words bunch.
+>
+> **2. Held-back leaves were read. The line below saying none was touched is wrong.** This run did not use the
+> project's loader. It read an outside typed copy of the whole book directly (the first 10,000 words of the whole
+> book and of each "language"). That copy includes held-back leaves, and among them reserve leaves that
+> [HELDBACK-PLAN.md](HELDBACK-PLAN.md) says stay sealed (f8 is certainly inside the words read; f48, f49 and f51
+> may be). Nobody looked at those pages' words, and only whole-text figures came out of them, but they are no
+> longer untouched. The quick check that led to this round used the same file. The frozen held-back run itself
+> was started earlier the same day, before this round, so it was not affected.
+>
+> The words "long, uniform word lengths" and "the signature of a verbose cipher" below are also withdrawn:
+> Round 23 found the words too short for that.
+>
+> The page below is left as first written.
+
+
 *Run 27 December 2026 (UTC). Plan and pass marks were fixed first, in `ROUND21-PLAN.md`. No decode was
 attempted; no held-back leaf was touched. Verdict words only.*
 
