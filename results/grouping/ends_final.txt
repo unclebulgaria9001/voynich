@@ -1,0 +1,74 @@
+marks: recall >= 0.95, precision >= 0.95, dictionary within 25% of groups used; 5 of 6 ciphers per setting. method = final {'noise': True, 'split_compounds': 15, 'cross_starts': True}
+setting                           lang    seed | recall   prec | dict found/used | lam | pass
+head+tail, err 0%, 3000 letters   latin_1    1 |  1.000  0.994 |   32 / 44   | 0.5 | FAIL
+head+tail, err 0%, 3000 letters   latin_1    2 |  0.977  1.000 |   39 / 43   | 2.0 | pass
+head+tail, err 0%, 3000 letters   latin_1    3 |  0.964  0.967 |   39 / 45   | 2.0 | pass
+head+tail, err 0%, 3000 letters   italian    1 |  0.990  0.989 |   37 / 41   | 2.0 | pass
+head+tail, err 0%, 3000 letters   italian    2 |  1.000  1.000 |   37 / 41   | 0.5 | pass
+head+tail, err 0%, 3000 letters   italian    3 |  1.000  1.000 |   36 / 42   | 0.5 | pass
+head+tail, err 1%, 3000 letters   latin_1    1 |  1.000  0.993 |   33 / 44   | 0.5 | pass
+head+tail, err 1%, 3000 letters   latin_1    2 |  0.976  0.997 |   44 / 43   | 2.0 | pass
+head+tail, err 1%, 3000 letters   latin_1    3 |  0.966  0.964 |   38 / 45   | 2.0 | pass
+head+tail, err 1%, 3000 letters   italian    1 |  0.995  0.986 |   38 / 41   | 0.5 | pass
+head+tail, err 1%, 3000 letters   italian    2 |  1.000  0.999 |   41 / 41   | 0.5 | pass
+head+tail, err 1%, 3000 letters   italian    3 |  0.991  0.992 |   43 / 42   | 1.0 | pass
+head+tail, err 2%, 3000 letters   latin_1    1 |  1.000  0.995 |   38 / 44   | 2.0 | pass
+head+tail, err 2%, 3000 letters   latin_1    2 |  0.977  1.000 |   37 / 43   | 2.0 | pass
+head+tail, err 2%, 3000 letters   latin_1    3 |  0.964  0.961 |   45 / 45   | 0.5 | pass
+head+tail, err 2%, 3000 letters   italian    1 |  0.991  0.979 |   38 / 41   | 0.5 | pass
+head+tail, err 2%, 3000 letters   italian    2 |  0.999  0.997 |   39 / 41   | 0.5 | pass
+head+tail, err 2%, 3000 letters   italian    3 |  1.000  0.998 |   45 / 42   | 0.5 | pass
+head+tail, err 4%, 3000 letters   latin_1    1 |  0.998  0.996 |   45 / 44   | 2.0 | pass
+head+tail, err 4%, 3000 letters   latin_1    2 |  0.976  0.997 |   45 / 43   | 1.0 | pass
+head+tail, err 4%, 3000 letters   latin_1    3 |  0.966  0.963 |   45 / 45   | 2.0 | pass
+head+tail, err 4%, 3000 letters   italian    1 |  0.992  0.989 |   46 / 41   | 1.0 | pass
+head+tail, err 4%, 3000 letters   italian    2 |  0.999  0.997 |   46 / 41   | 1.0 | pass
+head+tail, err 4%, 3000 letters   italian    3 |  0.995  0.995 |   49 / 42   | 2.0 | pass
+random groups, err 0%, 3000 letterslatin_1    1 |  1.000  1.000 |   37 / 40   | 1.0 | pass
+random groups, err 0%, 3000 letterslatin_1    2 |  0.992  0.999 |   39 / 46   | 2.0 | pass
+random groups, err 0%, 3000 letterslatin_1    3 |  1.000  0.997 |   44 / 47   | 0.5 | pass
+random groups, err 0%, 3000 lettersitalian    1 |  1.000  0.999 |   39 / 39   | 0.5 | pass
+random groups, err 0%, 3000 lettersitalian    2 |  0.996  1.000 |   40 / 41   | 0.5 | pass
+random groups, err 0%, 3000 lettersitalian    3 |  1.000  1.000 |   44 / 45   | 0.5 | pass
+random groups, err 1%, 3000 letterslatin_1    1 |  1.000  1.000 |   39 / 40   | 1.0 | pass
+random groups, err 1%, 3000 letterslatin_1    2 |  0.991  0.997 |   43 / 46   | 1.0 | pass
+random groups, err 1%, 3000 letterslatin_1    3 |  1.000  0.996 |   46 / 47   | 1.0 | pass
+random groups, err 1%, 3000 lettersitalian    1 |  0.998  0.997 |   44 / 39   | 0.5 | pass
+random groups, err 1%, 3000 lettersitalian    2 |  0.996  0.999 |   42 / 41   | 1.0 | pass
+random groups, err 1%, 3000 lettersitalian    3 |  0.999  0.997 |   46 / 45   | 1.0 | pass
+random groups, err 2%, 3000 letterslatin_1    1 |  0.998  0.998 |   40 / 40   | 1.0 | pass
+random groups, err 2%, 3000 letterslatin_1    2 |  0.991  0.997 |   43 / 46   | 1.0 | pass
+random groups, err 2%, 3000 letterslatin_1    3 |  0.999  0.996 |   47 / 47   | 0.5 | pass
+random groups, err 2%, 3000 lettersitalian    1 |  0.996  0.993 |   44 / 39   | 1.0 | pass
+random groups, err 2%, 3000 lettersitalian    2 |  0.995  0.999 |   42 / 41   | 1.0 | pass
+random groups, err 2%, 3000 lettersitalian    3 |  0.998  0.998 |   46 / 45   | 1.0 | pass
+random groups, err 4%, 3000 letterslatin_1    1 |  0.998  0.994 |   48 / 40   | 1.0 | pass
+random groups, err 4%, 3000 letterslatin_1    2 |  0.989  0.997 |   44 / 46   | 1.0 | pass
+random groups, err 4%, 3000 letterslatin_1    3 |  0.997  0.992 |   49 / 47   | 1.0 | pass
+random groups, err 4%, 3000 lettersitalian    1 |  0.989  0.984 |   48 / 39   | 1.0 | pass
+random groups, err 4%, 3000 lettersitalian    2 |  0.997  0.994 |   41 / 41   | 0.5 | pass
+random groups, err 4%, 3000 lettersitalian    3 |  0.993  0.988 |   49 / 45   | 2.0 | pass
+head+tail, err 2%, 6000 letters   latin_1    1 |  0.999  0.998 |   43 / 45   | 0.5 | pass
+head+tail, err 2%, 6000 letters   latin_1    2 |  0.999  0.998 |   48 / 44   | 1.0 | pass
+head+tail, err 2%, 6000 letters   latin_1    3 |  0.998  0.997 |   49 / 46   | 2.0 | pass
+head+tail, err 2%, 6000 letters   latin_1    4 |  0.999  0.998 |   41 / 44   | 0.5 | pass
+head+tail, err 2%, 6000 letters   latin_1    5 |  0.997  0.997 |   45 / 36   | 0.5 | pass
+head+tail, err 2%, 6000 letters   latin_1    6 |  0.993  0.991 |   52 / 51   | 0.5 | pass
+head+tail, err 2%, 6000 letters   italian    1 |  0.961  0.983 |   68 / 42   | 0.5 | FAIL
+head+tail, err 2%, 6000 letters   italian    2 |  0.995  0.993 |   48 / 41   | 1.0 | pass
+head+tail, err 2%, 6000 letters   italian    3 |  0.991  0.991 |   49 / 42   | 0.5 | pass
+head+tail, err 2%, 6000 letters   italian    4 |  1.000  0.997 |   41 / 41   | 2.0 | pass
+head+tail, err 2%, 6000 letters   italian    5 |  0.990  0.992 |   38 / 33   | 0.5 | pass
+head+tail, err 2%, 6000 letters   italian    6 |  0.993  0.992 |   49 / 46   | 4.0 | pass
+
+by setting (needs 5 of 6, or 10 of 12):
+  head+tail, err 0%, 3000 letters    recall 0.989 (min 0.964)  prec 0.992 (min 0.967)  dict 36.7 vs 42.7  -> 5/6 PASS
+  head+tail, err 1%, 3000 letters    recall 0.988 (min 0.966)  prec 0.989 (min 0.964)  dict 39.5 vs 42.7  -> 6/6 PASS
+  head+tail, err 2%, 3000 letters    recall 0.988 (min 0.964)  prec 0.988 (min 0.961)  dict 40.3 vs 42.7  -> 6/6 PASS
+  head+tail, err 4%, 3000 letters    recall 0.988 (min 0.966)  prec 0.989 (min 0.963)  dict 46.0 vs 42.7  -> 6/6 PASS
+  random groups, err 0%, 3000 letters recall 0.998 (min 0.992)  prec 0.999 (min 0.997)  dict 40.5 vs 43.0  -> 6/6 PASS
+  random groups, err 1%, 3000 letters recall 0.997 (min 0.991)  prec 0.998 (min 0.996)  dict 43.3 vs 43.0  -> 6/6 PASS
+  random groups, err 2%, 3000 letters recall 0.996 (min 0.991)  prec 0.997 (min 0.993)  dict 43.7 vs 43.0  -> 6/6 PASS
+  random groups, err 4%, 3000 letters recall 0.994 (min 0.989)  prec 0.991 (min 0.984)  dict 46.5 vs 43.0  -> 6/6 PASS
+  head+tail, err 2%, 6000 letters    recall 0.993 (min 0.961)  prec 0.994 (min 0.983)  dict 47.6 vs 42.6  -> 11/12 PASS
+total 68 s
