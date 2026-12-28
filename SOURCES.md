@@ -398,3 +398,28 @@ licence. Wiki markup is removed, letters are lower-cased and punctuation dropped
 |---|---|---|---|
 | `latin_0077_plants_pliny.txt` | Pliny the Elder, Natural History, books 12 to 27: trees, crops, garden plants and remedies made from plants, about the year 77 | https://la.wikisource.org/wiki/Naturalis_Historia | about 159,900 |
 | `latin_1070_herbal_verse.txt` | "Macer Floridus", On the Powers of Herbs, by Odo of Meung, 1000s: the most copied medieval herbal. It is in verse | https://la.wikisource.org/wiki/De_viribus_herbarum | about 13,900 |
+
+## Plant, medical and recipe books in other languages (27 December 2026)
+
+Collected so that a language model can be built from the kind of text the manuscript's pictures suggest. Website
+headers, editors' introductions and footnotes are cut as far as we could; letters are lower-cased and punctuation
+dropped. Several are later than the Middle Ages because no older plain text with clear terms was found; the
+"Caution" column says so.
+
+| File in `data/compare/` | What it is | From | Terms, as the source states them | Words | Caution |
+|---|---|---|---|---|---|
+| `latin_0840_plants_hortulus.txt` | Walahfrid Strabo, Hortulus, a garden poem, about 840 | https://la.wikisource.org/wiki/Hortulus | Wikisource, Creative Commons Attribution-ShareAlike; the poem is out of copyright | about 2,800 | Verse; short |
+| `italian_1350_recipes_cucina14.txt` | Il libro della cucina del secolo XIV, a Tuscan cookbook, edited by Francesco Zambrini, 1863 | https://www.gutenberg.org/ebooks/33954 | Project Gutenberg, public domain in the USA | about 11,300 | Editor lightly changed spellings |
+| `italian_1585_plants_sassetti.txt` | Filippo Sassetti, Discorso sopra il cinnamomo, 1580s | https://it.wikisource.org/wiki/Discorso_sopra_il_cinnamomo | Italian Wikisource (Creative Commons Attribution-ShareAlike); the text is out of copyright | about 5,200 | About one plant only |
+| `german_1350_recipes_guterspeise.txt` | Das Buoch von guoter Spise, about 1350, from the 1844 Stuttgart printing | https://de.wikisource.org/wiki/Das_Buoch_von_guoter_Spise | German Wikisource (Creative Commons Attribution-ShareAlike); the 1844 edition is out of copyright | about 8,000 | Middle High German |
+| `french_1490_recipes_taillevent.txt` | Taillevent, Le Viandier, as printed about 1490 | https://www.gutenberg.org/ebooks/26567 | Project Gutenberg, public domain in the USA | about 13,600 | The year in the file name is our estimate |
+| `french_1393_recipes_menagier.txt` | Le Ménagier de Paris, 1393: the cookery, menus and gardening parts, from the 1846 edition | https://www.gutenberg.org/ebooks/44070 | Project Gutenberg, public domain in the USA | about 45,000 | A few stray caption words at the end |
+| `french_1771_plants_rousseau.txt` | Jean-Jacques Rousseau, Lettres élémentaires sur la botanique, written 1771 to 1773 | https://fr.wikisource.org/wiki/Lettres_%C3%A9l%C3%A9mentaires_sur_la_botanique | French Wikisource (Creative Commons Attribution-ShareAlike); the 1782 edition is out of copyright | about 15,700 | Much later than the manuscript |
+| `greek_0065_plants_dioscorides.txt` | Dioscorides, De materia medica, about the year 65, Max Wellmann's edition | https://github.com/OpenGreekAndLatin/First1KGreek (file `data/tlg0656/tlg001/tlg0656.tlg001.1st1K-grc1.xml`) | Creative Commons Attribution-ShareAlike 4.0, stated in the file | about 94,600 | Ancient Greek; the file ends at the preface to book 5 and we have not checked why |
+| `greek_0400bc_medicine_hippocrates.txt` | Hippocrates, On Ancient Medicine and Airs, Waters, Places, about 400 BC | https://github.com/PerseusDL/canonical-greekLit (files `data/tlg0627/tlg001` and `tlg002`) | Creative Commons Attribution-ShareAlike, stated in the files | about 13,000 | Ancient Greek; two short works |
+| `hebrew_1180_medicine_maimonides-deot.txt` | Maimonides, Mishneh Torah, Laws of Dispositions, chapters 4 and 5 (health and diet), about 1180 | https://www.sefaria.org/Mishneh_Torah%2C_Human_Dispositions.4 | Sefaria, version "Wikisource Mishneh Torah", Creative Commons Attribution-ShareAlike | about 2,700 | Short; a health code, not a medical textbook |
+| `czech_1877_recipes_trivaldova.txt` | Gabriela Trivaldová, Nová pražská kuchařka, a Prague cookbook, 1877 | https://cs.wikisource.org/wiki/Nov%C3%A1_pra%C5%BEsk%C3%A1_kucha%C5%99ka | Czech Wikisource, marked public domain (author died more than 70 years ago) | about 72,000 | Much later than the manuscript |
+
+Looked for and not found as clean text with clear terms: the Salerno health poem (Regimen sanitatis Salernitanum),
+Hildegard's Physica, the Herbal of Pseudo-Apuleius, Circa instans, the Antidotarium Nicolai, Maestro Martino's
+cookbook, the Gart der Gesundheit, a French herbal, and any old Hebrew or Czech herbal.
