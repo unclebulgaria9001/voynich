@@ -1,0 +1,735 @@
+{
+ "least_size": {
+  "SHARE": 0.16,
+  "BUILD": 0.71,
+  "COUNT": 0.35,
+  "RECIPE": 0.49,
+  "JOIN": 0.26,
+  "AMOUNT": 0.48
+ },
+ "false_leads": {
+  "none": {
+   "books": 150,
+   "any_lead": 1,
+   "by_test": {
+    "SHARE": 0,
+    "BUILD": 0,
+    "COUNT": 1,
+    "RECIPE": 0,
+    "JOIN": 0,
+    "AMOUNT": 1
+   }
+  },
+  "skribe": {
+   "books": 150,
+   "any_lead": 0,
+   "by_test": {
+    "SHARE": 0,
+    "BUILD": 0,
+    "COUNT": 0,
+    "RECIPE": 0,
+    "JOIN": 0,
+    "AMOUNT": 0
+   }
+  },
+  "page": {
+   "books": 150,
+   "any_lead": 3,
+   "by_test": {
+    "SHARE": 0,
+    "BUILD": 0,
+    "COUNT": 1,
+    "RECIPE": 0,
+    "JOIN": 2,
+    "AMOUNT": 0
+   }
+  },
+  "neighbours": {
+   "books": 150,
+   "any_lead": 2,
+   "by_test": {
+    "SHARE": 0,
+    "BUILD": 1,
+    "COUNT": 0,
+    "RECIPE": 0,
+    "JOIN": 1,
+    "AMOUNT": 0
+   }
+  },
+  "page and neighbours": {
+   "books": 150,
+   "any_lead": 5,
+   "by_test": {
+    "SHARE": 3,
+    "BUILD": 2,
+    "COUNT": 0,
+    "RECIPE": 0,
+    "JOIN": 1,
+    "AMOUNT": 1
+   }
+  }
+ },
+ "share_with_p_under_5_in_100": {
+  "none": {
+   "SHARE": 0.067,
+   "BUILD": 0.067,
+   "COUNT": 0.053,
+   "RECIPE": 0.057,
+   "JOIN": 0.053,
+   "AMOUNT": 0.047
+  },
+  "skribe": {
+   "SHARE": 0.043,
+   "BUILD": 0.047,
+   "COUNT": 0.047,
+   "RECIPE": 0.063,
+   "JOIN": 0.1,
+   "AMOUNT": 0.0
+  },
+  "page": {
+   "SHARE": 0.05,
+   "BUILD": 0.047,
+   "COUNT": 0.047,
+   "RECIPE": 0.037,
+   "JOIN": 0.07,
+   "AMOUNT": 0.007
+  },
+  "neighbours": {
+   "SHARE": 0.743,
+   "BUILD": 0.527,
+   "COUNT": 0.057,
+   "RECIPE": 0.027,
+   "JOIN": 0.057,
+   "AMOUNT": 0.003
+  },
+  "page and neighbours": {
+   "SHARE": 0.663,
+   "BUILD": 0.47,
+   "COUNT": 0.047,
+   "RECIPE": 0.047,
+   "JOIN": 0.06,
+   "AMOUNT": 0.017
+  }
+ },
+ "seen": {
+  "rule | first signs | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 1.0,
+   "COUNT": 1.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 1.0,
+   "COUNT": 0.66,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.96,
+   "COUNT": 0.18,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs | 0.25": {
+   "SHARE": 0.02,
+   "BUILD": 0.52,
+   "COUNT": 0.04,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | last signs | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 1.0,
+   "COUNT": 1.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | last signs | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 1.0,
+   "COUNT": 0.66,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | last signs | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.88,
+   "COUNT": 0.18,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | last signs | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.38,
+   "COUNT": 0.04,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first two signs | 1.0": {
+   "SHARE": 0.26,
+   "BUILD": 1.0,
+   "COUNT": 0.24,
+   "RECIPE": 0.02,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first two signs | 0.75": {
+   "SHARE": 0.1,
+   "BUILD": 1.0,
+   "COUNT": 0.24,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first two signs | 0.5": {
+   "SHARE": 0.02,
+   "BUILD": 0.92,
+   "COUNT": 0.06,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first two signs | 0.25": {
+   "SHARE": 0.02,
+   "BUILD": 0.36,
+   "COUNT": 0.04,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back | 1.0": {
+   "SHARE": 1.0,
+   "BUILD": 1.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back | 0.75": {
+   "SHARE": 1.0,
+   "BUILD": 1.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back | 0.5": {
+   "SHARE": 0.8,
+   "BUILD": 0.94,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back | 0.25": {
+   "SHARE": 0.18,
+   "BUILD": 0.42,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | mixed pieces | 1.0": {
+   "SHARE": 0.32,
+   "BUILD": 0.8,
+   "COUNT": 0.0,
+   "RECIPE": 0.02,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | mixed pieces | 0.75": {
+   "SHARE": 0.12,
+   "BUILD": 0.32,
+   "COUNT": 0.02,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | mixed pieces | 0.5": {
+   "SHARE": 0.04,
+   "BUILD": 0.14,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | mixed pieces | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.02,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 1 in 4 wrong | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 1.0,
+   "COUNT": 1.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 1 in 4 wrong | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.96,
+   "COUNT": 0.44,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 1 in 4 wrong | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.74,
+   "COUNT": 0.22,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 1 in 4 wrong | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.26,
+   "COUNT": 0.06,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, order lost | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.92,
+   "COUNT": 1.0,
+   "RECIPE": 0.02,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, order lost | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.72,
+   "COUNT": 0.64,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, order lost | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.34,
+   "COUNT": 0.18,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, order lost | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.12,
+   "COUNT": 0.06,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 1 in 4 wrong | 1.0": {
+   "SHARE": 0.88,
+   "BUILD": 1.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 1 in 4 wrong | 0.75": {
+   "SHARE": 0.44,
+   "BUILD": 0.92,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 1 in 4 wrong | 0.5": {
+   "SHARE": 0.06,
+   "BUILD": 0.46,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 1 in 4 wrong | 0.25": {
+   "SHARE": 0.06,
+   "BUILD": 0.16,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | length is the number of plants | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 1.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | length is the number of plants | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.7,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | length is the number of plants | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.24,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | length is the number of plants | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.02,
+   "COUNT": 0.06,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 3 spellings | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 1.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 3 spellings | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.68,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 3 spellings | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.02,
+   "COUNT": 0.24,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | first signs, 3 spellings | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.12,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 3 spellings | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.02,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 3 spellings | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 3 spellings | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.02,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "rule | front and back, 3 spellings | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | plain | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.98,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | plain | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.36,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | plain | 0.1": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.04,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | one sign changed | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.9,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | one sign changed | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.4,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | one sign changed | 0.1": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.08,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | first three signs | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.98,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | first three signs | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.3,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | first three signs | 0.1": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.02,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | inside | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.98,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | inside | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.44,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | inside | 0.1": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.06,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | split | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.88,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | split | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.26,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | split | 0.1": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.06,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | cipher, 3 spellings | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | cipher, 3 spellings | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "told | cipher, 3 spellings | 0.1": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "list | joining word | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 1.0,
+   "AMOUNT": 0.9
+  },
+  "list | joining word | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.4,
+   "AMOUNT": 0.36
+  },
+  "list | joining word | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.08,
+   "AMOUNT": 0.04
+  },
+  "list | joining word | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "list | word beginning | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.38,
+   "AMOUNT": 0.0
+  },
+  "list | word beginning | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.08,
+   "AMOUNT": 0.0
+  },
+  "list | word beginning | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "list | word beginning | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "list | number words | 1.0": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.08,
+   "AMOUNT": 0.96
+  },
+  "list | number words | 0.75": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.06,
+   "AMOUNT": 0.28
+  },
+  "list | number words | 0.5": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  },
+  "list | number words | 0.25": {
+   "SHARE": 0.0,
+   "BUILD": 0.0,
+   "COUNT": 0.0,
+   "RECIPE": 0.0,
+   "JOIN": 0.0,
+   "AMOUNT": 0.0
+  }
+ },
+ "cases": {
+  "SHARE": [
+   27,
+   28,
+   29
+  ],
+  "BUILD": [
+   27,
+   28,
+   29
+  ],
+  "COUNT": [
+   27,
+   28,
+   29
+  ],
+  "RECIPE": [
+   31,
+   32
+  ],
+  "JOIN": [
+   30
+  ],
+  "AMOUNT": [
+   30
+  ]
+ }
+}
