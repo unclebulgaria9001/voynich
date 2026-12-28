@@ -1,0 +1,777 @@
+{
+ "scribes": {
+  "wauchier_bnf_fr_412": {
+   "paragraphs": 98,
+   "one_word_observed": 5,
+   "one_word_expected": 16.16,
+   "share_observed": 0.051,
+   "share_expected": 0.1649,
+   "ratio_observed_to_expected": 0.309,
+   "pours_as_low_or_lower": 0.001,
+   "middle_95_of_pours": [
+    10.0,
+    23.0
+   ],
+   "verdict": "avoids",
+   "observed": {
+    "n": 98,
+    "one": 0.05102040816326531,
+    "two": 0.05102040816326531,
+    "full": 0.6938775510204082,
+    "over": 0.05102040816326531,
+    "short": 0.01020408163265306,
+    "fill_mean": 0.8711814243132413,
+    "fifths": [
+     0.01020408163265306,
+     0.11224489795918367,
+     0.07142857142857142,
+     0.030612244897959183,
+     0.32653061224489793,
+     0.4489795918367347
+    ],
+    "pen_log": -0.009403008908780361,
+    "pen_over": 0.04081632653061224,
+    "reviewer_expect_one": 0.15754426978916758
+   },
+   "expected_free_pour": {
+    "one": 0.16485204081632654,
+    "two": 0.14866836734693878,
+    "full": 0.23566836734693877,
+    "over": 0.041198979591836736,
+    "short": 0.08324489795918368,
+    "fill_mean": 0.6298977447520238,
+    "pen_log": -0.013100871037621786
+   },
+   "expected_spread": {
+    "one": 0.03582972560286142,
+    "two": 0.03578443511560728,
+    "full": 0.042190366744346876,
+    "over": 0.019142089509651287,
+    "short": 0.027603947650005123,
+    "fill_mean": 0.029651333722493543,
+    "pen_log": 0.011537052875911408
+   },
+   "pixel_version": {
+    "n": 98,
+    "short_under_0.2": 0.0,
+    "full_0.9_or_more": 0.7244897959183674,
+    "over_1.1": 0.01020408163265306
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 6,
+   "observed_without_those": {
+    "n": 92,
+    "one": 0.03260869565217391,
+    "two": 0.05434782608695652,
+    "full": 0.7282608695652174,
+    "over": 0.05434782608695652,
+    "short": 0.010869565217391304,
+    "fill_mean": 0.8918150063154668,
+    "fifths": [
+     0.010869565217391304,
+     0.08695652173913043,
+     0.06521739130434782,
+     0.03260869565217391,
+     0.33695652173913043,
+     0.4673913043478261
+    ],
+    "pen_log": -0.016011461301354283,
+    "pen_over": 0.03260869565217391,
+    "reviewer_expect_one": 0.15698516459386008
+   }
+  },
+  "regimiento_madrid_A": {
+   "paragraphs": 23,
+   "one_word_observed": 4,
+   "one_word_expected": 4.54,
+   "share_observed": 0.1739,
+   "share_expected": 0.1972,
+   "ratio_observed_to_expected": 0.882,
+   "pours_as_low_or_lower": 0.514,
+   "middle_95_of_pours": [
+    1.0,
+    8.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 23,
+    "one": 0.17391304347826086,
+    "two": 0.21739130434782608,
+    "full": 0.17391304347826086,
+    "over": 0.0,
+    "short": 0.13043478260869565,
+    "fill_mean": 0.6204220470409956,
+    "fifths": [
+     0.13043478260869565,
+     0.08695652173913043,
+     0.21739130434782608,
+     0.2608695652173913,
+     0.21739130434782608,
+     0.08695652173913043
+    ],
+    "pen_log": -0.08742083738792354,
+    "pen_over": 0.043478260869565216,
+    "reviewer_expect_one": 0.1666666666666666
+   },
+   "expected_free_pour": {
+    "one": 0.1972391304347826,
+    "two": 0.15404347826086956,
+    "full": 0.23806521739130435,
+    "over": 0.03023913043478261,
+    "short": 0.09208695652173912,
+    "fill_mean": 0.6154327104972172,
+    "pen_log": -0.08415000606818224
+   },
+   "expected_spread": {
+    "one": 0.07724788555233236,
+    "two": 0.07548395841048408,
+    "full": 0.08688475027222944,
+    "over": 0.03369999270781251,
+    "short": 0.05503180039595666,
+    "fill_mean": 0.05892547817992988,
+    "pen_log": 0.02886811818203743
+   },
+   "pixel_version": {
+    "n": 23,
+    "short_under_0.2": 0.13043478260869565,
+    "full_0.9_or_more": 0.13043478260869565,
+    "over_1.1": 0.0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 13,
+   "observed_without_those": {
+    "n": 10,
+    "one": 0.0,
+    "two": 0.0,
+    "full": 0.3,
+    "over": 0.0,
+    "short": 0.0,
+    "fill_mean": 0.8353420467185761,
+    "fifths": [
+     0.0,
+     0.0,
+     0.0,
+     0.4,
+     0.5,
+     0.1
+    ],
+    "pen_log": -0.21364795990172092,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.16666666666666669
+   }
+  },
+  "regimiento_sevilla_Z": {
+   "paragraphs": 27,
+   "one_word_observed": 3,
+   "one_word_expected": 3.94,
+   "share_observed": 0.1111,
+   "share_expected": 0.1458,
+   "ratio_observed_to_expected": 0.762,
+   "pours_as_low_or_lower": 0.4325,
+   "middle_95_of_pours": [
+    1.0,
+    8.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 27,
+    "one": 0.1111111111111111,
+    "two": 0.2222222222222222,
+    "full": 0.48148148148148145,
+    "over": 0.07407407407407407,
+    "short": 0.07407407407407407,
+    "fill_mean": 0.6987499195101534,
+    "fifths": [
+     0.07407407407407407,
+     0.2222222222222222,
+     0.07407407407407407,
+     0.1111111111111111,
+     0.25925925925925924,
+     0.25925925925925924
+    ],
+    "pen_log": -0.03039353149310757,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.14184303350970012
+   },
+   "expected_free_pour": {
+    "one": 0.14583333333333331,
+    "two": 0.13859259259259257,
+    "full": 0.21944444444444444,
+    "over": 0.02459259259259259,
+    "short": 0.10101851851851851,
+    "fill_mean": 0.6087513226603896,
+    "pen_log": -0.03720657480350137
+   },
+   "expected_spread": {
+    "one": 0.06980861304608751,
+    "two": 0.06656819888565904,
+    "full": 0.0788582360896879,
+    "over": 0.02932959197988351,
+    "short": 0.058305328374621365,
+    "fill_mean": 0.056912861144613004,
+    "pen_log": 0.01865559497994487
+   },
+   "pixel_version": {
+    "n": 27,
+    "short_under_0.2": 0.07407407407407407,
+    "full_0.9_or_more": 0.48148148148148145,
+    "over_1.1": 0.0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 3,
+   "observed_without_those": {
+    "n": 24,
+    "one": 0.125,
+    "two": 0.25,
+    "full": 0.4583333333333333,
+    "over": 0.08333333333333333,
+    "short": 0.08333333333333333,
+    "fill_mean": 0.6754089615931719,
+    "fifths": [
+     0.08333333333333333,
+     0.25,
+     0.08333333333333333,
+     0.08333333333333333,
+     0.25,
+     0.25
+    ],
+    "pen_log": -0.03407384505547908,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.14246031746031743
+   }
+  },
+  "regimiento_salamanca_L": {
+   "paragraphs": 14,
+   "one_word_observed": 4,
+   "one_word_expected": 2.19,
+   "share_observed": 0.2857,
+   "share_expected": 0.1563,
+   "ratio_observed_to_expected": 1.828,
+   "pours_as_low_or_lower": 0.9415,
+   "middle_95_of_pours": [
+    0.0,
+    5.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 14,
+    "one": 0.2857142857142857,
+    "two": 0.14285714285714285,
+    "full": 0.35714285714285715,
+    "over": 0.0,
+    "short": 0.14285714285714285,
+    "fill_mean": 0.6576453996504051,
+    "fifths": [
+     0.14285714285714285,
+     0.2857142857142857,
+     0.0,
+     0.0,
+     0.35714285714285715,
+     0.21428571428571427
+    ],
+    "pen_log": 0.03795060810929636,
+    "pen_over": 0.14285714285714285,
+    "reviewer_expect_one": 0.17244897959183672
+   },
+   "expected_free_pour": {
+    "one": 0.15628571428571428,
+    "two": 0.153,
+    "full": 0.267,
+    "over": 0.06521428571428571,
+    "short": 0.0785,
+    "fill_mean": 0.6530736015280838,
+    "pen_log": 0.025989431166221027
+   },
+   "expected_spread": {
+    "one": 0.09738038188213376,
+    "two": 0.09767281910458372,
+    "full": 0.1179189448350875,
+    "over": 0.06366489918122153,
+    "short": 0.06959060310714606,
+    "fill_mean": 0.08244342797432173,
+    "pen_log": 0.02469433121988204
+   },
+   "pixel_version": {
+    "n": 14,
+    "short_under_0.2": 0.07142857142857142,
+    "full_0.9_or_more": 0.35714285714285715,
+    "over_1.1": 0.0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 1,
+   "observed_without_those": {
+    "n": 13,
+    "one": 0.3076923076923077,
+    "two": 0.15384615384615385,
+    "full": 0.38461538461538464,
+    "over": 0.0,
+    "short": 0.15384615384615385,
+    "fill_mean": 0.6433296611619748,
+    "fifths": [
+     0.15384615384615385,
+     0.3076923076923077,
+     0.0,
+     0.0,
+     0.3076923076923077,
+     0.23076923076923078
+    ],
+    "pen_log": 0.034995041134275005,
+    "pen_over": 0.15384615384615385,
+    "reviewer_expect_one": 0.17472527472527472
+   }
+  },
+  "regimiento_valencia_S_hand_C": {
+   "paragraphs": 24,
+   "one_word_observed": 1,
+   "one_word_expected": 3.1,
+   "share_observed": 0.0417,
+   "share_expected": 0.1292,
+   "ratio_observed_to_expected": 0.323,
+   "pours_as_low_or_lower": 0.157,
+   "middle_95_of_pours": [
+    0.0,
+    7.0
+   ],
+   "verdict": "unclear",
+   "observed": {
+    "n": 24,
+    "one": 0.041666666666666664,
+    "two": 0.16666666666666666,
+    "full": 0.375,
+    "over": 0.08333333333333333,
+    "short": 0.041666666666666664,
+    "fill_mean": 0.7371933839717709,
+    "fifths": [
+     0.041666666666666664,
+     0.08333333333333333,
+     0.20833333333333334,
+     0.20833333333333334,
+     0.20833333333333334,
+     0.25
+    ],
+    "pen_log": -0.0055040137913339796,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.13194444444444445
+   },
+   "expected_free_pour": {
+    "one": 0.12916666666666665,
+    "two": 0.12483333333333334,
+    "full": 0.21066666666666667,
+    "over": 0.024124999999999997,
+    "short": 0.10033333333333333,
+    "fill_mean": 0.6106428999809406,
+    "pen_log": -0.009837524509236091
+   },
+   "expected_spread": {
+    "one": 0.06851601597031488,
+    "two": 0.06684850201928404,
+    "full": 0.08115768259656288,
+    "over": 0.029952479724835248,
+    "short": 0.06145707625833027,
+    "fill_mean": 0.06033667555701977,
+    "pen_log": 0.01683823815473592
+   },
+   "pixel_version": {
+    "n": 24,
+    "short_under_0.2": 0.041666666666666664,
+    "full_0.9_or_more": 0.4166666666666667,
+    "over_1.1": 0.041666666666666664
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 14,
+   "observed_without_those": {
+    "n": 10,
+    "one": 0.0,
+    "two": 0.0,
+    "full": 0.8,
+    "over": 0.2,
+    "short": 0.0,
+    "fill_mean": 1.0014935225387411,
+    "fifths": [
+     0.0,
+     0.0,
+     0.0,
+     0.1,
+     0.3,
+     0.6
+    ],
+    "pen_log": -0.007223289019820332,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.13452380952380952
+   }
+  },
+  "regimiento_valencia_S_hand_D": {
+   "paragraphs": 30,
+   "one_word_observed": 3,
+   "one_word_expected": 4.0,
+   "share_observed": 0.1,
+   "share_expected": 0.1332,
+   "ratio_observed_to_expected": 0.751,
+   "pours_as_low_or_lower": 0.4105,
+   "middle_95_of_pours": [
+    1.0,
+    8.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 30,
+    "one": 0.1,
+    "two": 0.13333333333333333,
+    "full": 0.4,
+    "over": 0.0,
+    "short": 0.06666666666666667,
+    "fill_mean": 0.7118907830176333,
+    "fifths": [
+     0.06666666666666667,
+     0.1,
+     0.26666666666666666,
+     0.1,
+     0.23333333333333334,
+     0.23333333333333334
+    ],
+    "pen_log": -0.005793032629391232,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.13928571428571426
+   },
+   "expected_free_pour": {
+    "one": 0.13318333333333332,
+    "two": 0.1269,
+    "full": 0.21551666666666666,
+    "over": 0.02408333333333333,
+    "short": 0.09423333333333334,
+    "fill_mean": 0.6124185506709517,
+    "pen_log": -0.013070530114748007
+   },
+   "expected_spread": {
+    "one": 0.06027234256089419,
+    "two": 0.06175894896917999,
+    "full": 0.07230191137783902,
+    "over": 0.027618306127156555,
+    "short": 0.05268429030028254,
+    "fill_mean": 0.05244682250286537,
+    "pen_log": 0.014581112785694768
+   },
+   "pixel_version": {
+    "n": 30,
+    "short_under_0.2": 0.03333333333333333,
+    "full_0.9_or_more": 0.36666666666666664,
+    "over_1.1": 0.0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 17,
+   "observed_without_those": {
+    "n": 13,
+    "one": 0.0,
+    "two": 0.0,
+    "full": 0.8461538461538461,
+    "over": 0.0,
+    "short": 0.0,
+    "fill_mean": 0.9635851535635243,
+    "fifths": [
+     0.0,
+     0.0,
+     0.07692307692307693,
+     0.0,
+     0.38461538461538464,
+     0.5384615384615384
+    ],
+    "pen_log": 0.013728155624369149,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.14010989010989008
+   }
+  },
+  "sept_sages_bnf_fr_22549": {
+   "paragraphs": 32,
+   "one_word_observed": 3,
+   "one_word_expected": 5.79,
+   "share_observed": 0.0938,
+   "share_expected": 0.1809,
+   "ratio_observed_to_expected": 0.518,
+   "pours_as_low_or_lower": 0.152,
+   "middle_95_of_pours": [
+    2.0,
+    10.024999999999864
+   ],
+   "verdict": "unclear",
+   "observed": {
+    "n": 32,
+    "one": 0.09375,
+    "two": 0.125,
+    "full": 0.5625,
+    "over": 0.125,
+    "short": 0.03125,
+    "fill_mean": 0.8485018625782171,
+    "fifths": [
+     0.03125,
+     0.09375,
+     0.09375,
+     0.0625,
+     0.28125,
+     0.4375
+    ],
+    "pen_log": 0.012288340890103704,
+    "pen_over": 0.125,
+    "reviewer_expect_one": 0.20189168470418478
+   },
+   "expected_free_pour": {
+    "one": 0.18090625,
+    "two": 0.18015625,
+    "full": 0.25121875,
+    "over": 0.06246875,
+    "short": 0.06915625,
+    "fill_mean": 0.655011193958377,
+    "pen_log": 0.0077607559498145285
+   },
+   "expected_spread": {
+    "one": 0.0691358419955778,
+    "two": 0.06848510758506188,
+    "full": 0.0759154996422832,
+    "over": 0.04185632745998507,
+    "short": 0.045162802292788476,
+    "fill_mean": 0.0537316103400888,
+    "pen_log": 0.022833163671768287
+   },
+   "pixel_version": {
+    "n": 32,
+    "short_under_0.2": 0.03125,
+    "full_0.9_or_more": 0.65625,
+    "over_1.1": 0.0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 0,
+   "observed_without_those": {
+    "n": 32,
+    "one": 0.09375,
+    "two": 0.125,
+    "full": 0.5625,
+    "over": 0.125,
+    "short": 0.03125,
+    "fill_mean": 0.8485018625782171,
+    "fifths": [
+     0.03125,
+     0.09375,
+     0.09375,
+     0.0625,
+     0.28125,
+     0.4375
+    ],
+    "pen_log": 0.012288340890103704,
+    "pen_over": 0.125,
+    "reviewer_expect_one": 0.20189168470418478
+   }
+  },
+  "examens_moraux_kbr_9232": {
+   "paragraphs": 30,
+   "one_word_observed": 5,
+   "one_word_expected": 4.26,
+   "share_observed": 0.1667,
+   "share_expected": 0.142,
+   "ratio_observed_to_expected": 1.174,
+   "pours_as_low_or_lower": 0.7515,
+   "middle_95_of_pours": [
+    1.0,
+    8.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 30,
+    "one": 0.16666666666666666,
+    "two": 0.1,
+    "full": 0.16666666666666666,
+    "over": 0.0,
+    "short": 0.03333333333333333,
+    "fill_mean": 0.5978954291821937,
+    "fifths": [
+     0.03333333333333333,
+     0.23333333333333334,
+     0.16666666666666666,
+     0.3333333333333333,
+     0.13333333333333333,
+     0.1
+    ],
+    "pen_log": 0.007803293213180431,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.14855006105006105
+   },
+   "expected_free_pour": {
+    "one": 0.142,
+    "two": 0.13888333333333333,
+    "full": 0.23366666666666666,
+    "over": 0.02885,
+    "short": 0.08813333333333333,
+    "fill_mean": 0.623102017970967,
+    "pen_log": -0.0013294108775423607
+   },
+   "expected_spread": {
+    "one": 0.06464776356018306,
+    "two": 0.062305499578911794,
+    "full": 0.076846889621145,
+    "over": 0.0301184651741161,
+    "short": 0.05187874752193276,
+    "fill_mean": 0.05420863631906251,
+    "pen_log": 0.01566521636783702
+   },
+   "pixel_version": {
+    "n": 30,
+    "short_under_0.2": 0.0,
+    "full_0.9_or_more": 0.16666666666666666,
+    "over_1.1": 0.0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 5,
+   "observed_without_those": {
+    "n": 25,
+    "one": 0.12,
+    "two": 0.12,
+    "full": 0.16,
+    "over": 0.0,
+    "short": 0.04,
+    "fill_mean": 0.6036634633252279,
+    "fifths": [
+     0.04,
+     0.2,
+     0.2,
+     0.32,
+     0.16,
+     0.08
+    ],
+    "pen_log": 0.004113296416069711,
+    "pen_over": 0.0,
+    "reviewer_expect_one": 0.14924908424908423
+   }
+  },
+  "formulary_munich_463": {
+   "paragraphs": 24,
+   "one_word_observed": 1,
+   "one_word_expected": 2.76,
+   "share_observed": 0.0417,
+   "share_expected": 0.1149,
+   "ratio_observed_to_expected": 0.363,
+   "pours_as_low_or_lower": 0.211,
+   "middle_95_of_pours": [
+    0.0,
+    6.0
+   ],
+   "verdict": "unclear",
+   "observed": {
+    "n": 24,
+    "one": 0.041666666666666664,
+    "two": 0.0,
+    "full": 0.7083333333333334,
+    "over": 0.041666666666666664,
+    "short": 0.041666666666666664,
+    "fill_mean": 0.8781248971316121,
+    "fifths": [
+     0.041666666666666664,
+     0.125,
+     0.0,
+     0.0,
+     0.4583333333333333,
+     0.375
+    ],
+    "pen_log": -0.03472418578709875,
+    "pen_over": 0.041666666666666664,
+    "reviewer_expect_one": 0.11423611111111114
+   },
+   "expected_free_pour": {
+    "one": 0.1149375,
+    "two": 0.11420833333333333,
+    "full": 0.165625,
+    "over": 0.011229166666666667,
+    "short": 0.12508333333333332,
+    "fill_mean": 0.5752737405883498,
+    "pen_log": -0.04154050858595311
+   },
+   "expected_spread": {
+    "one": 0.06353555640020266,
+    "two": 0.0647098089550572,
+    "full": 0.07650543508288953,
+    "over": 0.020660522860303197,
+    "short": 0.06752052157184017,
+    "fill_mean": 0.05787155775257317,
+    "pen_log": 0.013696107466747695
+   },
+   "pixel_version": {
+    "n": 24,
+    "short_under_0.2": 0.041666666666666664,
+    "full_0.9_or_more": 0.8333333333333334,
+    "over_1.1": 0.041666666666666664
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 0,
+   "observed_without_those": {
+    "n": 24,
+    "one": 0.041666666666666664,
+    "two": 0.0,
+    "full": 0.7083333333333334,
+    "over": 0.041666666666666664,
+    "short": 0.041666666666666664,
+    "fill_mean": 0.8781248971316121,
+    "fifths": [
+     0.041666666666666664,
+     0.125,
+     0.0,
+     0.0,
+     0.4583333333333333,
+     0.375
+    ],
+    "pen_log": -0.03472418578709875,
+    "pen_over": 0.041666666666666664,
+    "reviewer_expect_one": 0.11423611111111114
+   }
+  }
+ },
+ "units": {
+  "Wauchier, Paris BnF fr. 412": {
+   "members": [
+    "wauchier_bnf_fr_412"
+   ],
+   "paragraphs": 98,
+   "one_word_observed": 5,
+   "one_word_expected": 16.16,
+   "share_observed": 0.051,
+   "share_expected": 0.1649,
+   "ratio_observed_to_expected": 0.309,
+   "pours_as_low_or_lower": 0.001,
+   "middle_95_of_pours": [
+    10.0,
+    23.0
+   ],
+   "verdict": "avoids"
+  },
+  "Regimiento de los principes, five hands": {
+   "members": [
+    "regimiento_madrid_A",
+    "regimiento_sevilla_Z",
+    "regimiento_salamanca_L",
+    "regimiento_valencia_S_hand_C",
+    "regimiento_valencia_S_hand_D"
+   ],
+   "paragraphs": 118,
+   "one_word_observed": 15,
+   "one_word_expected": 17.76,
+   "share_observed": 0.1271,
+   "share_expected": 0.1505,
+   "ratio_observed_to_expected": 0.845,
+   "pours_as_low_or_lower": 0.2895,
+   "middle_95_of_pours": [
+    11.0,
+    26.0
+   ],
+   "verdict": "does not avoid"
+  },
+  "Two smaller Old French prose books": {
+   "members": [
+    "sept_sages_bnf_fr_22549",
+    "examens_moraux_kbr_9232"
+   ],
+   "paragraphs": 62,
+   "one_word_observed": 8,
+   "one_word_expected": 10.05,
+   "share_observed": 0.129,
+   "share_expected": 0.1621,
+   "ratio_observed_to_expected": 0.796,
+   "pours_as_low_or_lower": 0.3145,
+   "middle_95_of_pours": [
+    4.975000000000001,
+    16.0
+   ],
+   "verdict": "does not avoid"
+  }
+ },
+ "overall": "lead",
+ "report_only": [
+  "formulary_munich_463"
+ ]
+}

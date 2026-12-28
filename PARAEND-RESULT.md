@@ -1,5 +1,7 @@
 # Paragraph ends: the result
 
+*Follow-up, 28 December 2026: real medieval scribes have now been counted the same way ([SCRIBES-RESULT.md](SCRIBES-RESULT.md)). Some avoid a lone last word and some do not, so the lone-word figure alone proves little; the scarce full last lines look like the more unusual part.*
+
 *Measured once on 28 December 2026, 06:38 UTC, by the plan published first ([PARAEND-PLAN.md](PARAEND-PLAN.md); the
 public copy was checked against it before the run). The verdict words are "lead", "nothing" and "cannot tell". A
 lead means "look closer". No word was given a meaning, and this is not a solution.*

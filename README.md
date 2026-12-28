@@ -66,6 +66,10 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   (a lead, re-measured under a plan after a reviewer first saw it). Last lines bunch in the middle of the line. It may
   mean the text was shaped while it was written, but we have measured only one real scribe for comparison, so it says
   nothing yet about a message ([PARAEND-RESULT.md](PARAEND-RESULT.md)).
+- Real medieval scribes, counted the same way: some avoid a lone last word and some do not, so that habit alone
+  proves little. Those who avoid it fill the last line; the Voynich manuscript has few full last lines as well, which
+  none of nine real scribes shows. That last point was seen after the run and is not yet tested
+  ([SCRIBES-RESULT.md](SCRIBES-RESULT.md)).
 - An outside review by one AI model of the whole record, 28 December 2026, found the two Round 21 faults above and
   judged several of our verdict words too strong. Its answers are in [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md).
 - The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
@@ -433,7 +437,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,637), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (378 rows) |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (379 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -474,6 +478,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [HELDBACK-RESULT.md](HELDBACK-RESULT.md) | The one-time run on 21 never-used leaves: 9 of 14 counted claims confirmed, 5 cannot tell, none not confirmed; every number, and what went wrong |
 | [PARAEND-PLAN.md](PARAEND-PLAN.md) | A plan, fixed before the measurement: do paragraphs avoid ending on a one-word line? What a text that simply runs out gives (about 1 in 9), one real scribe for comparison, fakes with a known answer, and the verdict rule |
 | [PARAEND-RESULT.md](PARAEND-RESULT.md) | The result: a lead. Paragraphs almost never end on a one-word line (11 of 667 against about 72), but full last lines are scarce too, and only one real scribe has been measured for comparison |
+| [SCRIBES-PLAN.md](SCRIBES-PLAN.md) | The plan, published first: do real medieval copyists avoid ending a paragraph on one word? |
+| [SCRIBES-RESULT.md](SCRIBES-RESULT.md) | The result: a weak lead. Two of three groups of real scribes do not avoid it, but the one large scribe does. Real scribes fill their last lines; the Voynich manuscript rarely does |
 | [PROOFS-NOT-RUN.md](PROOFS-NOT-RUN.md) | Four tests we built, tried on made-up texts and stopped before the manuscript (chosen or changed by word pairs and by spacing, returns, far pairs), and why each stopped |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
