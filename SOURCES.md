@@ -370,3 +370,20 @@ any of them is given a Voynich meaning.
   the main text is used; the editor's modern-French summary, the list of variant readings and the table of
   contents are left out. Letters are lower-cased, accents removed and punctuation dropped, as for the other
   texts. About 55,300 words. Its `.train.txt` is the first 85% of its words.
+
+## More Latin books (27 December 2026)
+
+Added so that a Latin language model can be built from one set of books and tested on another. All are Project
+Gutenberg texts, public domain in the USA. The Gutenberg header and licence text are cut off; letters are
+lower-cased, accents removed, punctuation and page numbers dropped. Editors' notes inside the text are not all
+removed, so each file holds a little that is not the author's Latin.
+
+| File in `data/compare/` | What it is | From | Words |
+|---|---|---|---|
+| `latin_1484_travel_vol2.txt` | Felix Fabri's pilgrim journal, volume 2, 1480s | https://www.gutenberg.org/ebooks/60772 | about 167,600 |
+| `latin_1484_travel_vol3.txt` | The same, volume 3 | https://www.gutenberg.org/ebooks/63139 | about 189,000 |
+| `latin_1310_trial.txt` | Records of the trial of the Templars, 1309 to 1311, volume 1, edited by Jules Michelet. Medieval legal Latin; the editor's short French preface is still in it | https://www.gutenberg.org/ebooks/22919 | about 203,700 |
+| `latin_0400_confessions.txt` | Augustine, Confessions, about the year 400 | https://www.gutenberg.org/ebooks/33849 | about 128,900 |
+| `latin_1521_medicine.txt` | Galen, On Temperaments, in Thomas Linacre's Latin translation printed in 1521. The English introduction is cut off | https://www.gutenberg.org/ebooks/58978 | about 30,200 |
+| `latin_0400_cookery.txt` | Apicius, On Cookery: recipes, late Roman | https://www.gutenberg.org/ebooks/16439 | about 25,900 |
+| `latin_0050bc_war.txt` | Julius Caesar, The Gallic War, books 1 to 4 | https://www.gutenberg.org/ebooks/218 | about 20,100 |
