@@ -60,7 +60,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 
 | Idea | What we did | Verdict | Where |
 |---|---|---|---|
-| A plain language, letter for letter | Ten measures against five old books and 311 languages | Ruled out, about 19 in 20 | [RESULTS.md](RESULTS.md) |
+| A plain language, letter for letter | Ten measures against five old books and 311 languages | Ruled out in our judgement, about 19 in 20; our own planted check is still owed | [RESULTS.md](RESULTS.md) |
 | A simple one-sign-per-letter code | The letters stay too easy to guess | Ruled out | [KNOWN.md](KNOWN.md) |
 | A many-signs-per-letter code, fixed | Built it, fitted it, scored it | No nearer: misses the tie and split words | [RESULTS.md](RESULTS.md) |
 | Copy-and-change nonsense | Our stand-in, and the authors' own sample | No single maker fits everything | [RESULTS.md](RESULTS.md) |

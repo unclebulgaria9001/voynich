@@ -1,6 +1,6 @@
 # Where we are and what is next
 
-*Updated 27 December 2026 (UTC). The one-page progress note. The full list of everything tried is in
+*Updated 28 December 2026 (UTC). The one-page progress note. The full list of everything tried is in
 [SUMMARY.md](SUMMARY.md).*
 
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
@@ -86,7 +86,7 @@ that we now have a list of habits in how the text was put on the page. Most were
 
 ## The picture so far
 
-1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out, and so is a
+1. **It is not plain prose in a simple code.** A plain language written letter for letter is ruled out in our judgement (about 19 in 20; our own planted check is still owed), and so is a
    one-sign-per-letter code ([RESULTS.md](RESULTS.md), [KNOWN.md](KNOWN.md)). The strong support is from outside work;
    our own planted check is still owed (see "Still to do").
 2. **Words are built from slots**: a front part, a middle and an ending.

@@ -136,7 +136,7 @@ for looking, not for claiming.
 4. **None of this separates a message from no message.** A scribe copying real text and a scribe making text by a
    habit could both leave every one of these marks. The outside review of 28 December makes the same point
    ([REVIEW-2026-12-28.md](REVIEW-2026-12-28.md)).
-5. **The five "cannot tell" claims keep their old grades.** The fresh check was too small for them. It does not count
+5. **The five "cannot tell" claims keep their old grades** (but claim 5's old figure of 1.45 did not hold on the fresh pages; see the correction at the top)**.** The fresh check was too small for them. It does not count
    against them.
 
 ## 5. What went wrong, and limits
