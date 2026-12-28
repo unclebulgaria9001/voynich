@@ -1,0 +1,6773 @@
+[
+ {
+  "book": "book_001",
+  "answer": "cannot tell",
+  "score": 1.094,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 1.09,
+   "word starts with o or q, or not, every 2": 0.88,
+   "e or ee, every 1": 0.29
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_002",
+  "answer": "no message",
+  "score": 0.413,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 0.41,
+   "ch or sh, every 4": -0.9,
+   "word long or short (5 signs or more), every 2": -1.27
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "book_003",
+  "answer": "no message",
+  "score": -0.683,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 5",
+  "three best channels": {
+   "every 9 words, from word 5": -1.88,
+   "y or dy, every 3": -2.03,
+   "last word but one of each line": -2.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_004",
+  "answer": "no message",
+  "score": 0.373,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 0.37,
+   "every 8 words, from word 3": -0.42,
+   "every 7 words, from word 3": -0.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_005",
+  "answer": "no message",
+  "score": 0.289,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 0.29,
+   "first sign of the second word of each line": -0.97,
+   "every 6 words, from word 6": -1.01
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_006",
+  "answer": "cannot tell",
+  "score": 1.91,
+  "score from": "running text",
+  "best channel": "every 4 words, from word 3",
+  "three best channels": {
+   "every 4 words, from word 3": -1.06,
+   "ain or aiin, every 1": -1.86,
+   "every 9 words, from word 8": -2.5
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_007",
+  "answer": "no message",
+  "score": 0.366,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 5",
+  "three best channels": {
+   "every 9 words, from word 5": 0.14,
+   "words of 5 signs": -1.39,
+   "every 2 words, from word 1": -1.46
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_008",
+  "answer": "message",
+  "score": 40.735,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 40.74,
+   "every 2 words, from word 1": 37.81,
+   "every 3 words, from word 3": 4.98
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_009",
+  "answer": "no message",
+  "score": -0.146,
+  "score from": "running text",
+  "best channel": "last word of each line",
+  "three best channels": {
+   "last word of each line": -1.21,
+   "k or t, every 1": -1.25,
+   "k or t, every 3": -1.93
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_010",
+  "answer": "cannot tell",
+  "score": 0.59,
+  "score from": "hidden channels",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 0.59,
+   "every 5 words, from word 2": -1.29,
+   "last word but one of each line": -1.41
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_011",
+  "answer": "message",
+  "score": 2.827,
+  "score from": "running text",
+  "best channel": "word starts with o or q, or not, every 2",
+  "three best channels": {
+   "word starts with o or q, or not, every 2": 0.91,
+   "every 8 words, from word 3": -1.08,
+   "lines read there and back": -1.32
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_012",
+  "answer": "no message",
+  "score": -0.215,
+  "score from": "hidden channels",
+  "best channel": "words of 2 signs",
+  "three best channels": {
+   "words of 2 signs": -0.22,
+   "ch or sh, every 3": -2.05,
+   "word length odd or even, every 1": -2.1
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_013",
+  "answer": "no message",
+  "score": -0.962,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 4",
+  "three best channels": {
+   "every 10 words, from word 4": -0.96,
+   "every 6 words, from word 5": -1.73,
+   "word starts with o or q, or not, every 1": -2.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_014",
+  "answer": "message",
+  "score": 47.204,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 3",
+  "three best channels": {
+   "every 3 words, from word 3": 31.39,
+   "every 2 words, from word 2": 30.08,
+   "every 3 words, from word 1": 25.76
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_015",
+  "answer": "message",
+  "score": 20.174,
+  "score from": "running text",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 16.28,
+   "every 2 words, from word 1": 8.68,
+   "every 2 words, from word 2": 5.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_016",
+  "answer": "message",
+  "score": 26.767,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.3,
+   "every 2 words, from word 1": 13.82,
+   "every 3 words, from word 2": 2.7
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_017",
+  "answer": "message",
+  "score": 30.447,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 30.45,
+   "every 2 words, from word 2": 17.9,
+   "words with no tall or bench sign": 5.16
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_018",
+  "answer": "message",
+  "score": 82.484,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 68.25,
+   "every 3 words, from word 1": 58.29,
+   "every 3 words, from word 3": 57.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_019",
+  "answer": "message",
+  "score": 19.037,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 19.04,
+   "k or t, every 3": 10.78,
+   "words of 3 signs": -0.5
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_020",
+  "answer": "message",
+  "score": 2.58,
+  "score from": "hidden channels",
+  "best channel": "y or dy, every 1",
+  "three best channels": {
+   "y or dy, every 1": 2.58,
+   "word with or without a tall sign, every 1": -0.05,
+   "every 10 words, from word 6": -1.99
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_021",
+  "answer": "message",
+  "score": 14.065,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 7.61,
+   "every 2 words, from word 2": 0.64,
+   "every 7 words, from word 2": -0.69
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_022",
+  "answer": "message",
+  "score": 78.909,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 65.52,
+   "every 3 words, from word 1": 61.6,
+   "every 3 words, from word 3": 59.69
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_023",
+  "answer": "cannot tell",
+  "score": 0.785,
+  "score from": "running text",
+  "best channel": "word starts with o or q, or not, every 1",
+  "three best channels": {
+   "word starts with o or q, or not, every 1": -0.28,
+   "word length odd or even, every 2": -0.57,
+   "ch or sh, every 4": -1.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_024",
+  "answer": "cannot tell",
+  "score": 0.626,
+  "score from": "hidden channels",
+  "best channel": "words of 2 signs",
+  "three best channels": {
+   "words of 2 signs": 0.63,
+   "second word of each line": -0.44,
+   "down the columns": -1.08
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_025",
+  "answer": "no message",
+  "score": -0.981,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 7",
+  "three best channels": {
+   "every 8 words, from word 7": -0.98,
+   "word starts with o or q, or not, every 2": -1.02,
+   "last word of each line": -1.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_026",
+  "answer": "no message",
+  "score": 0.255,
+  "score from": "hidden channels",
+  "best channel": "word starts with o or q, or not, every 1",
+  "three best channels": {
+   "word starts with o or q, or not, every 1": 0.25,
+   "every 10 words, from word 9": -1.4,
+   "k or t, every 1": -2.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_027",
+  "answer": "message",
+  "score": 17.931,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.16,
+   "every 2 words, from word 1": 11.51,
+   "words that start with o or q": 6.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_028",
+  "answer": "cannot tell",
+  "score": 2.436,
+  "score from": "running text",
+  "best channel": "word ends in y or not, every 2",
+  "three best channels": {
+   "word ends in y or not, every 2": 0.19,
+   "every 6 words, from word 2": 0.06,
+   "every 8 words, from word 7": 0.01
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_029",
+  "answer": "no message",
+  "score": 0.261,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 4",
+  "three best channels": {
+   "every 7 words, from word 4": 0.26,
+   "k or t, every 3": -0.22,
+   "words of 6 signs": -1.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_030",
+  "answer": "cannot tell",
+  "score": 0.544,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": -0.87,
+   "first sign of each paragraph": -1.07,
+   "y or dy, every 1": -1.29
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_031",
+  "answer": "no message",
+  "score": 0.27,
+  "score from": "running text",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": -0.71,
+   "every 8 words, from word 5": -1.49,
+   "every 6 words, from word 4": -2.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_032",
+  "answer": "no message",
+  "score": -0.016,
+  "score from": "hidden channels",
+  "best channel": "words that start with a tall sign",
+  "three best channels": {
+   "words that start with a tall sign": -0.02,
+   "e or ee, every 1": -1.38,
+   "first sign of each word": -1.82
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_033",
+  "answer": "cannot tell",
+  "score": 1.413,
+  "score from": "hidden channels",
+  "best channel": "word ends in y or not, every 1",
+  "three best channels": {
+   "word ends in y or not, every 1": 1.41,
+   "k or t, every 3": -0.9,
+   "y or dy, every 4": -1.26
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_034",
+  "answer": "no message",
+  "score": 0.374,
+  "score from": "running text",
+  "best channel": "words of 7 signs",
+  "three best channels": {
+   "words of 7 signs": 0.36,
+   "word long or short (5 signs or more), every 2": -0.03,
+   "every 7 words, from word 3": -1.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_035",
+  "answer": "message",
+  "score": 28.922,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 24.8,
+   "every 2 words, from word 1": 22.34,
+   "every 3 words, from word 1": 5.64
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_036",
+  "answer": "message",
+  "score": 29.884,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 29.88,
+   "every 2 words, from word 1": 13.31,
+   "words that start with o or q": 4.99
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_037",
+  "answer": "no message",
+  "score": -0.47,
+  "score from": "hidden channels",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": -0.47,
+   "words of 6 signs": -1.27,
+   "word with or without a tall sign, every 1": -1.52
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_038",
+  "answer": "message",
+  "score": 9.216,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 3.23,
+   "every 2 words, from word 2": 2.41,
+   "every 9 words, from word 3": 2.35
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_039",
+  "answer": "no message",
+  "score": -0.527,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": -0.53,
+   "bottom up, over the line ends": -0.61,
+   "every 7 words, from word 2": -1.41
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_040",
+  "answer": "cannot tell",
+  "score": 0.986,
+  "score from": "running text",
+  "best channel": "word starts with o or q, or not, every 2",
+  "three best channels": {
+   "word starts with o or q, or not, every 2": 0.29,
+   "words that start with a tall sign": -0.72,
+   "ch or sh, every 4": -1.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_041",
+  "answer": "message",
+  "score": 34.291,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 34.29,
+   "every 2 words, from word 1": 22.46,
+   "every 3 words, from word 3": 7.32
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_042",
+  "answer": "no message",
+  "score": 0.021,
+  "score from": "running text",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": -0.77,
+   "last word but one of each line": -1.46,
+   "every 9 words, from word 4": -1.7
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_043",
+  "answer": "message",
+  "score": 23.762,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 17.94,
+   "every 2 words, from word 1": 14.17,
+   "words with no tall or bench sign": 9.85
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_044",
+  "answer": "message",
+  "score": 23.156,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 18.1,
+   "every 2 words, from word 1": 14.82,
+   "words with no tall or bench sign": 10.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_045",
+  "answer": "cannot tell",
+  "score": 0.65,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 4",
+  "three best channels": {
+   "every 6 words, from word 4": -0.52,
+   "ch or sh, every 2": -0.6,
+   "ain or aiin, every 1": -0.78
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_046",
+  "answer": "no message",
+  "score": -0.236,
+  "score from": "running text",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": -1.81,
+   "every 7 words, from word 2": -1.87,
+   "words of 6 signs": -2.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_047",
+  "answer": "message",
+  "score": 64.879,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 64.88,
+   "third word of each line": 18.84,
+   "second word of each line": 14.22
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "book_048",
+  "answer": "message",
+  "score": 73.369,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 73.37,
+   "every 2 words, from word 1": 67.01,
+   "every 3 words, from word 3": 42.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_049",
+  "answer": "cannot tell",
+  "score": 2.015,
+  "score from": "running text",
+  "best channel": "last sign of each word",
+  "three best channels": {
+   "last sign of each word": -1.81,
+   "every 10 words, from word 1": -2.19,
+   "e or ee, every 4": -2.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_050",
+  "answer": "message",
+  "score": 7.443,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 7.44,
+   "words of 2 signs": 1.45,
+   "lines read there and back": 0.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_051",
+  "answer": "cannot tell",
+  "score": 1.583,
+  "score from": "running text",
+  "best channel": "words of 4 signs",
+  "three best channels": {
+   "words of 4 signs": -0.58,
+   "every 8 words, from word 8": -1.52,
+   "every 7 words, from word 3": -1.74
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_052",
+  "answer": "no message",
+  "score": -0.393,
+  "score from": "hidden channels",
+  "best channel": "word ends in y or not, every 1",
+  "three best channels": {
+   "word ends in y or not, every 1": -0.39,
+   "bottom up, over the line ends": -1.07,
+   "words of 6 signs": -2.08
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_053",
+  "answer": "message",
+  "score": 2.791,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 0.56,
+   "every 6 words, from word 5": -0.25,
+   "every 2 words, from word 1": -0.54
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_054",
+  "answer": "message",
+  "score": 68.094,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 68.09,
+   "every 2 words, from word 1": 44.55,
+   "every 3 words, from word 1": 42.81
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_055",
+  "answer": "cannot tell",
+  "score": 2.107,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": 2.11,
+   "every 4 words, from word 2": -0.69,
+   "last sign of each line": -0.72
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_056",
+  "answer": "no message",
+  "score": -0.663,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 5",
+  "three best channels": {
+   "every 8 words, from word 5": -0.66,
+   "every 3 words, from word 2": -1.11,
+   "every 10 words, from word 3": -1.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_057",
+  "answer": "message",
+  "score": 24.113,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 13.34,
+   "every 2 words, from word 1": 9.88,
+   "words of 6 signs": 4.17
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "book_058",
+  "answer": "cannot tell",
+  "score": 1.417,
+  "score from": "running text",
+  "best channel": "ain or aiin, every 4",
+  "three best channels": {
+   "ain or aiin, every 4": 0.11,
+   "every 3 words, from word 3": -0.82,
+   "every 9 words, from word 4": -1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_059",
+  "answer": "message",
+  "score": 19.285,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 10.84,
+   "every 2 words, from word 1": 9.13,
+   "bottom up, over the line ends": 5.89
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_060",
+  "answer": "message",
+  "score": 19.403,
+  "score from": "running text",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 18.07,
+   "every 2 words, from word 2": 6.76,
+   "every 2 words, from word 1": 5.8
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_061",
+  "answer": "message",
+  "score": 23.731,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 17.88,
+   "every 2 words, from word 1": 13.29,
+   "words that start with o or q": 8.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_062",
+  "answer": "message",
+  "score": 16.495,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 10.08,
+   "every 2 words, from word 2": 8.24,
+   "words that start with o or q": 7.69
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_063",
+  "answer": "cannot tell",
+  "score": 0.601,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 5",
+  "three best channels": {
+   "every 8 words, from word 5": 0.6,
+   "words of 7 signs": -1.56,
+   "first sign of the second word of each line": -1.58
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_064",
+  "answer": "message",
+  "score": 27.967,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 27.97,
+   "every 10 words, from word 2": 2.28,
+   "word ends in y or not, every 1": -0.02
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_065",
+  "answer": "message",
+  "score": 67.725,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 67.72,
+   "every 2 words, from word 1": 47.03,
+   "every 3 words, from word 1": 33.94
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_066",
+  "answer": "message",
+  "score": 79.524,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 79.52,
+   "every 2 words, from word 1": 64.14,
+   "every 3 words, from word 3": 37.25
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_067",
+  "answer": "message",
+  "score": 14.874,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 12.21,
+   "every 2 words, from word 1": 8.18,
+   "every 7 words, from word 2": -0.46
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_068",
+  "answer": "no message",
+  "score": -1.225,
+  "score from": "running text",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": -1.82,
+   "every 3 words, from word 2": -2.21,
+   "every 7 words, from word 1": -2.76
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_069",
+  "answer": "cannot tell",
+  "score": 2.184,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 3",
+  "three best channels": {
+   "every 10 words, from word 3": 2.18,
+   "word ends in y or not, every 1": -0.21,
+   "last sign of each line": -0.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_070",
+  "answer": "message",
+  "score": 3.681,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 1",
+  "three best channels": {
+   "every 9 words, from word 1": -1.1,
+   "ch or sh, every 2": -1.41,
+   "every 4 words, from word 1": -1.65
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_071",
+  "answer": "cannot tell",
+  "score": 1.941,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 1.94,
+   "first sign of each paragraph": -0.49,
+   "word long or short (5 signs or more), every 1": -1.62
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_072",
+  "answer": "message",
+  "score": 27.126,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 22.48,
+   "every 2 words, from word 1": 17.74,
+   "words that start with o or q": 4.4
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_073",
+  "answer": "cannot tell",
+  "score": 0.731,
+  "score from": "running text",
+  "best channel": "every 8 words, from word 1",
+  "three best channels": {
+   "every 8 words, from word 1": -0.66,
+   "first word of each line odd or even": -1.26,
+   "word starts with o or q, or not, every 2": -2.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_074",
+  "answer": "no message",
+  "score": -0.15,
+  "score from": "hidden channels",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": -0.15,
+   "every 7 words, from word 7": -0.58,
+   "words that start with ch or sh": -1.27
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_075",
+  "answer": "message",
+  "score": 14.612,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 6.82,
+   "every 2 words, from word 1": 3.1,
+   "words that start with o or q": -0.91
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_076",
+  "answer": "message",
+  "score": 56.458,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 39.14,
+   "every 2 words, from word 1": 29.35,
+   "every 3 words, from word 3": 22.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_077",
+  "answer": "no message",
+  "score": -0.861,
+  "score from": "running text",
+  "best channel": "words that start with a tall sign",
+  "three best channels": {
+   "words that start with a tall sign": -1.04,
+   "word with or without a tall sign, every 2": -1.36,
+   "bottom up, over the line ends": -1.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_078",
+  "answer": "message",
+  "score": 5.597,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 5.6,
+   "k or t, every 3": 0.94,
+   "every 10 words, from word 2": -1.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_079",
+  "answer": "no message",
+  "score": -0.198,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 8",
+  "three best channels": {
+   "every 10 words, from word 8": -0.2,
+   "k or t, every 2": -1.11,
+   "down the columns": -1.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_080",
+  "answer": "cannot tell",
+  "score": 2.512,
+  "score from": "hidden channels",
+  "best channel": "words of 7 signs",
+  "three best channels": {
+   "words of 7 signs": 2.51,
+   "words of 3 signs": 0.91,
+   "every 7 words, from word 7": 0.17
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_081",
+  "answer": "cannot tell",
+  "score": 0.782,
+  "score from": "running text",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": -0.41,
+   "every 7 words, from word 6": -0.7,
+   "every 10 words, from word 4": -1.78
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_082",
+  "answer": "no message",
+  "score": -0.634,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": -0.63,
+   "k or t, every 3": -0.67,
+   "every 8 words, from word 7": -1.29
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_083",
+  "answer": "no message",
+  "score": 0.087,
+  "score from": "hidden channels",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 0.09,
+   "k or t, every 2": -0.75,
+   "every 10 words, from word 7": -1.25
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_084",
+  "answer": "cannot tell",
+  "score": 0.863,
+  "score from": "running text",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": -1.48,
+   "ch or sh, every 4": -2.27,
+   "every 9 words, from word 3": -2.68
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_085",
+  "answer": "no message",
+  "score": -0.293,
+  "score from": "running text",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": -0.5,
+   "k or t, every 3": -1.22,
+   "e or ee, every 1": -1.73
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_086",
+  "answer": "message",
+  "score": 9.228,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 8.12,
+   "every 2 words, from word 2": 7.29,
+   "every 3 words, from word 2": -1.33
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_087",
+  "answer": "message",
+  "score": 25.093,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 13.87,
+   "every 2 words, from word 1": 7.92,
+   "every 3 words, from word 1": 6.7
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_088",
+  "answer": "no message",
+  "score": -0.854,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 4",
+  "three best channels": {
+   "every 7 words, from word 4": -0.85,
+   "e or ee, every 3": -1.3,
+   "word with or without a tall sign, every 1": -1.3
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_089",
+  "answer": "message",
+  "score": 21.11,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 20.73,
+   "every 2 words, from word 1": 17.36,
+   "words that start with o or q": 3.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_090",
+  "answer": "message",
+  "score": 23.83,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 23.83,
+   "every 2 words, from word 1": 10.5,
+   "words with no tall or bench sign": 3.61
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_091",
+  "answer": "message",
+  "score": 15.877,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 10.51,
+   "every 2 words, from word 2": 10.42,
+   "words with no tall or bench sign": 4.97
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_092",
+  "answer": "message",
+  "score": 26.807,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 16.73,
+   "every 2 words, from word 2": 15.97,
+   "every 2 words, from word 1": 15.03
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_093",
+  "answer": "message",
+  "score": 3.925,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 3.35,
+   "every 2 words, from word 2": 2.36,
+   "words of 3 signs": -0.92
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_094",
+  "answer": "cannot tell",
+  "score": 1.791,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 7",
+  "three best channels": {
+   "every 10 words, from word 7": -0.48,
+   "y or dy, every 2": -1.17,
+   "every 9 words, from word 5": -1.32
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_095",
+  "answer": "message",
+  "score": 12.581,
+  "score from": "running text",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 1.08,
+   "last sign of each word": 0.3,
+   "first sign of the second word of each line": -0.98
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_096",
+  "answer": "message",
+  "score": 23.645,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 19.02,
+   "every 2 words, from word 1": 17.12,
+   "every 3 words, from word 3": 8.8
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_097",
+  "answer": "no message",
+  "score": 0.522,
+  "score from": "running text",
+  "best channel": "every 5 words, from word 2",
+  "three best channels": {
+   "every 5 words, from word 2": 0.5,
+   "lines read there and back": -1.44,
+   "every 2 words, from word 1": -1.77
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_098",
+  "answer": "cannot tell",
+  "score": 1.052,
+  "score from": "hidden channels",
+  "best channel": "every 5 words, from word 4",
+  "three best channels": {
+   "every 5 words, from word 4": 1.05,
+   "word long or short (5 signs or more), every 1": 0.18,
+   "lines read there and back": -1.75
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_099",
+  "answer": "no message",
+  "score": -0.31,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": -1.0,
+   "words of 5 signs": -1.25,
+   "k or t, every 1": -1.45
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_100",
+  "answer": "no message",
+  "score": 0.511,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 4",
+  "three best channels": {
+   "every 6 words, from word 4": -0.29,
+   "word ends in y or not, every 1": -0.59,
+   "every 2 words, from word 2": -1.7
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_101",
+  "answer": "no message",
+  "score": -0.648,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 4",
+  "three best channels": {
+   "every 7 words, from word 4": -0.65,
+   "every 6 words, from word 2": -1.07,
+   "every 4 words, from word 1": -2.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_102",
+  "answer": "cannot tell",
+  "score": 0.899,
+  "score from": "running text",
+  "best channel": "words of 2 signs",
+  "three best channels": {
+   "words of 2 signs": 0.46,
+   "last sign of each line": -0.27,
+   "every 9 words, from word 2": -1.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_103",
+  "answer": "no message",
+  "score": -0.36,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 2",
+  "three best channels": {
+   "every 6 words, from word 2": -1.11,
+   "every 4 words, from word 3": -1.59,
+   "e or ee, every 2": -2.92
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_104",
+  "answer": "message",
+  "score": 7.862,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 1.3,
+   "every 7 words, from word 1": -0.65,
+   "every 7 words, from word 4": -1.37
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_105",
+  "answer": "message",
+  "score": 4.033,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 4.03,
+   "every 8 words, from word 5": -0.34,
+   "bottom up, over the line ends": -0.76
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_106",
+  "answer": "cannot tell",
+  "score": 0.992,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 5",
+  "three best channels": {
+   "every 9 words, from word 5": -0.4,
+   "bottom up, over the line ends": -0.72,
+   "every 5 words, from word 1": -1.58
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_107",
+  "answer": "no message",
+  "score": -0.404,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": -0.4,
+   "first sign of each word": -1.06,
+   "every 9 words, from word 8": -1.42
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_108",
+  "answer": "message",
+  "score": 3.939,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 3.94,
+   "lines read there and back": 1.85,
+   "words with no tall or bench sign": -0.65
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_109",
+  "answer": "message",
+  "score": 24.283,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 18.45,
+   "every 2 words, from word 1": 17.22,
+   "every 3 words, from word 1": 4.88
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_110",
+  "answer": "message",
+  "score": 3.145,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 3.15,
+   "second sign of each line": -0.5,
+   "k or t, every 1": -1.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_111",
+  "answer": "cannot tell",
+  "score": 0.781,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 8",
+  "three best channels": {
+   "every 10 words, from word 8": 0.78,
+   "every 4 words, from word 3": -0.12,
+   "word with or without a tall sign, every 2": -0.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_112",
+  "answer": "message",
+  "score": 7.604,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 3.63,
+   "every 2 words, from word 2": 2.54,
+   "every 3 words, from word 1": 1.11
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_113",
+  "answer": "message",
+  "score": 28.512,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 21.27,
+   "every 3 words, from word 2": 15.77,
+   "every 3 words, from word 3": 15.73
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_114",
+  "answer": "no message",
+  "score": 0.281,
+  "score from": "running text",
+  "best channel": "first sign of each paragraph",
+  "three best channels": {
+   "first sign of each paragraph": -0.43,
+   "ain or aiin, every 1": -1.12,
+   "ch or sh, every 4": -1.14
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_115",
+  "answer": "no message",
+  "score": -0.796,
+  "score from": "running text",
+  "best channel": "every 8 words, from word 8",
+  "three best channels": {
+   "every 8 words, from word 8": -1.09,
+   "every 3 words, from word 1": -1.17,
+   "words of 5 signs": -1.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_116",
+  "answer": "cannot tell",
+  "score": 1.324,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 3",
+  "three best channels": {
+   "ch or sh, every 3": 1.32,
+   "every 7 words, from word 3": -0.45,
+   "k or t, every 4": -0.96
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_117",
+  "answer": "message",
+  "score": 5.726,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 10",
+  "three best channels": {
+   "every 10 words, from word 10": -0.83,
+   "ain or aiin, every 1": -1.87,
+   "word starts with o or q, or not, every 2": -1.95
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_118",
+  "answer": "cannot tell",
+  "score": 1.286,
+  "score from": "hidden channels",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 1.29,
+   "every 5 words, from word 2": 0.63,
+   "every 10 words, from word 8": 0.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_119",
+  "answer": "cannot tell",
+  "score": 0.64,
+  "score from": "hidden channels",
+  "best channel": "first sign of each paragraph",
+  "three best channels": {
+   "first sign of each paragraph": 0.64,
+   "first sign of the second word of each line": -0.13,
+   "down the columns": -1.65
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_120",
+  "answer": "message",
+  "score": 27.964,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 22.94,
+   "every 2 words, from word 2": 20.63,
+   "words with no tall or bench sign": 15.85
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_121",
+  "answer": "no message",
+  "score": 0.05,
+  "score from": "hidden channels",
+  "best channel": "words of 7 signs",
+  "three best channels": {
+   "words of 7 signs": 0.05,
+   "every 10 words, from word 10": -1.24,
+   "every 8 words, from word 5": -2.16
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_122",
+  "answer": "no message",
+  "score": 0.077,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": 0.08,
+   "e or ee, every 2": -0.35,
+   "words of 4 signs": -0.81
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_123",
+  "answer": "message",
+  "score": 6.99,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 3.76,
+   "words that start with ch or sh": 2.04,
+   "every 3 words, from word 1": 0.89
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_124",
+  "answer": "message",
+  "score": 20.14,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 18.47,
+   "every 2 words, from word 1": 14.6,
+   "e or ee, every 1": 4.08
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_125",
+  "answer": "no message",
+  "score": -1.158,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": -1.16,
+   "words of 3 signs": -1.39,
+   "every 8 words, from word 3": -1.69
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_126",
+  "answer": "message",
+  "score": 9.869,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 2.89,
+   "ain or aiin, every 2": -0.1,
+   "every 2 words, from word 1": -0.3
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_127",
+  "answer": "message",
+  "score": 70.98,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 67.89,
+   "every 2 words, from word 1": 58.07,
+   "every 3 words, from word 3": 42.2
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_128",
+  "answer": "cannot tell",
+  "score": 0.772,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 7",
+  "three best channels": {
+   "every 10 words, from word 7": 0.77,
+   "every 5 words, from word 5": -0.83,
+   "every 5 words, from word 4": -1.02
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_129",
+  "answer": "no message",
+  "score": 0.03,
+  "score from": "hidden channels",
+  "best channel": "y or dy, every 1",
+  "three best channels": {
+   "y or dy, every 1": 0.03,
+   "words that start with a tall sign": -0.46,
+   "every 7 words, from word 6": -0.68
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_130",
+  "answer": "message",
+  "score": 4.593,
+  "score from": "hidden channels",
+  "best channel": "first word of each line",
+  "three best channels": {
+   "first word of each line": 4.59,
+   "second sign of each line": -0.14,
+   "every 6 words, from word 5": -0.56
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "book_131",
+  "answer": "no message",
+  "score": -0.981,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": -0.98,
+   "every 7 words, from word 1": -1.32,
+   "first sign of each paragraph": -1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_132",
+  "answer": "cannot tell",
+  "score": 0.532,
+  "score from": "hidden channels",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 0.53,
+   "every 10 words, from word 8": -0.16,
+   "y or dy, every 1": -0.78
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_133",
+  "answer": "cannot tell",
+  "score": 0.714,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 5",
+  "three best channels": {
+   "every 10 words, from word 5": -1.04,
+   "word with or without a tall sign, every 2": -1.19,
+   "words with no tall or bench sign": -1.73
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "book_134",
+  "answer": "no message",
+  "score": 0.255,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 0.25,
+   "every 5 words, from word 2": -0.98,
+   "y or dy, every 2": -1.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_135",
+  "answer": "message",
+  "score": 9.096,
+  "score from": "hidden channels",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": 9.1,
+   "every 9 words, from word 3": 0.3,
+   "every 5 words, from word 4": -1.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_136",
+  "answer": "message",
+  "score": 2.625,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 0.86,
+   "y or dy, every 4": -1.21,
+   "words that start with o or q": -1.24
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_137",
+  "answer": "message",
+  "score": 49.544,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 1",
+  "three best channels": {
+   "every 3 words, from word 1": 37.71,
+   "every 2 words, from word 2": 35.09,
+   "every 3 words, from word 3": 34.6
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_138",
+  "answer": "no message",
+  "score": 0.319,
+  "score from": "hidden channels",
+  "best channel": "every 6 words, from word 3",
+  "three best channels": {
+   "every 6 words, from word 3": 0.32,
+   "words with no tall or bench sign": -0.46,
+   "every 3 words, from word 1": -1.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_139",
+  "answer": "no message",
+  "score": -0.269,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": -0.27,
+   "ain or aiin, every 2": -0.59,
+   "every 10 words, from word 4": -1.17
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_140",
+  "answer": "message",
+  "score": 35.102,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 29.38,
+   "every 2 words, from word 1": 23.3,
+   "words with no tall or bench sign": 4.76
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_141",
+  "answer": "message",
+  "score": 9.742,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 2.72,
+   "every 7 words, from word 6": 1.36,
+   "every 2 words, from word 1": -0.82
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_142",
+  "answer": "cannot tell",
+  "score": 0.579,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": 0.58,
+   "words with no tall or bench sign": 0.21,
+   "word ends in y or not, every 1": -0.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_143",
+  "answer": "no message",
+  "score": 0.374,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 5",
+  "three best channels": {
+   "every 9 words, from word 5": 0.03,
+   "word with or without a tall sign, every 1": -1.05,
+   "words of 6 signs": -1.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_144",
+  "answer": "no message",
+  "score": 0.137,
+  "score from": "running text",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": -0.57,
+   "words that start with o or q": -1.04,
+   "every 6 words, from word 5": -1.93
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_145",
+  "answer": "message",
+  "score": 38.491,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": 38.49,
+   "word long or short (5 signs or more), every 2": -2.09,
+   "every 7 words, from word 2": -2.49
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_146",
+  "answer": "message",
+  "score": 27.05,
+  "score from": "hidden channels",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 27.05,
+   "first word of each line": 5.17,
+   "last word of each line": 4.83
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_147",
+  "answer": "no message",
+  "score": -0.016,
+  "score from": "running text",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": -0.4,
+   "k or t, every 4": -0.49,
+   "words of 4 signs": -1.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_148",
+  "answer": "message",
+  "score": 24.852,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 24.66,
+   "every 2 words, from word 1": 20.4,
+   "every 3 words, from word 3": 6.94
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_149",
+  "answer": "no message",
+  "score": 0.328,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 0.33,
+   "ch or sh, every 2": 0.23,
+   "third word of each line": 0.2
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_150",
+  "answer": "no message",
+  "score": -0.169,
+  "score from": "running text",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": -1.04,
+   "every 4 words, from word 2": -1.16,
+   "every 10 words, from word 7": -1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_151",
+  "answer": "message",
+  "score": 17.816,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.53,
+   "every 2 words, from word 1": 11.78,
+   "every 3 words, from word 1": 6.3
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_152",
+  "answer": "cannot tell",
+  "score": 0.766,
+  "score from": "running text",
+  "best channel": "first sign of each paragraph",
+  "three best channels": {
+   "first sign of each paragraph": -0.84,
+   "every 10 words, from word 9": -1.37,
+   "every 6 words, from word 3": -1.79
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_153",
+  "answer": "cannot tell",
+  "score": 1.659,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 2",
+  "three best channels": {
+   "every 9 words, from word 2": 0.0,
+   "every 2 words, from word 2": -1.02,
+   "word ends in y or not, every 1": -2.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_154",
+  "answer": "message",
+  "score": 6.4,
+  "score from": "running text",
+  "best channel": "word long or short (5 signs or more), every 2",
+  "three best channels": {
+   "word long or short (5 signs or more), every 2": 1.88,
+   "every 2 words, from word 1": -0.51,
+   "words of 5 signs": -0.64
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_155",
+  "answer": "message",
+  "score": 6.141,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 0.35,
+   "words of 3 signs": 0.03,
+   "every 2 words, from word 1": -0.54
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_156",
+  "answer": "no message",
+  "score": -0.057,
+  "score from": "running text",
+  "best channel": "ain or aiin, every 2",
+  "three best channels": {
+   "ain or aiin, every 2": -1.39,
+   "every 6 words, from word 4": -1.61,
+   "k or t, every 3": -1.85
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_157",
+  "answer": "message",
+  "score": 12.643,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.57,
+   "every 2 words, from word 1": 1.23,
+   "word length odd or even, every 2": -0.02
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_158",
+  "answer": "cannot tell",
+  "score": 0.77,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 3",
+  "three best channels": {
+   "every 6 words, from word 3": -0.15,
+   "ch or sh, every 1": -0.72,
+   "k or t, every 1": -0.79
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_159",
+  "answer": "no message",
+  "score": -0.332,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": -0.33,
+   "every 6 words, from word 6": -0.76,
+   "every 6 words, from word 3": -0.94
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_160",
+  "answer": "no message",
+  "score": 0.483,
+  "score from": "hidden channels",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 0.48,
+   "words of 5 signs": -0.14,
+   "ain or aiin, every 1": -0.47
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "book_161",
+  "answer": "cannot tell",
+  "score": 1.051,
+  "score from": "running text",
+  "best channel": "ch or sh, every 4",
+  "three best channels": {
+   "ch or sh, every 4": -0.12,
+   "words of 3 signs": -0.52,
+   "every 8 words, from word 1": -0.75
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_162",
+  "answer": "message",
+  "score": 3.463,
+  "score from": "running text",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": -0.48,
+   "every 7 words, from word 4": -1.2,
+   "last sign of each line": -1.25
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_163",
+  "answer": "message",
+  "score": 6.54,
+  "score from": "hidden channels",
+  "best channel": "last sign of each word",
+  "three best channels": {
+   "last sign of each word": 6.54,
+   "every 3 words, from word 3": 2.79,
+   "word with or without a tall sign, every 2": 0.13
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "book_164",
+  "answer": "message",
+  "score": 16.243,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 13.79,
+   "every 2 words, from word 2": 12.48,
+   "every 3 words, from word 1": 3.78
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_165",
+  "answer": "message",
+  "score": 36.188,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 36.19,
+   "every 2 words, from word 1": 28.99,
+   "every 3 words, from word 3": 7.2
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_166",
+  "answer": "message",
+  "score": 5.257,
+  "score from": "running text",
+  "best channel": "ch or sh, every 2",
+  "three best channels": {
+   "ch or sh, every 2": 2.32,
+   "word starts with o or q, or not, every 2": 1.54,
+   "every 2 words, from word 2": 1.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_167",
+  "answer": "cannot tell",
+  "score": 0.581,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 4",
+  "three best channels": {
+   "every 6 words, from word 4": 0.43,
+   "every 2 words, from word 2": -0.03,
+   "every 10 words, from word 7": -0.1
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_168",
+  "answer": "message",
+  "score": 30.59,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 30.59,
+   "third word of each line": 9.14,
+   "second word of each line": 7.8
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_169",
+  "answer": "no message",
+  "score": 0.015,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 8",
+  "three best channels": {
+   "every 10 words, from word 8": 0.01,
+   "every 5 words, from word 1": -0.04,
+   "word length odd or even, every 1": -0.1
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_170",
+  "answer": "no message",
+  "score": -1.102,
+  "score from": "running text",
+  "best channel": "word ends in y or not, every 2",
+  "three best channels": {
+   "word ends in y or not, every 2": -1.33,
+   "word ends in y or not, every 1": -2.43,
+   "ch or sh, every 2": -3.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_171",
+  "answer": "cannot tell",
+  "score": 0.914,
+  "score from": "running text",
+  "best channel": "words of 6 signs",
+  "three best channels": {
+   "words of 6 signs": -0.58,
+   "every 9 words, from word 5": -0.65,
+   "k or t, every 4": -1.26
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "book_172",
+  "answer": "message",
+  "score": 10.707,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 2.63,
+   "word length odd or even, every 1": 1.72,
+   "words of 3 signs": 1.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_173",
+  "answer": "message",
+  "score": 3.069,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 1.27,
+   "every 2 words, from word 1": -1.09,
+   "word ends in y or not, every 2": -1.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_174",
+  "answer": "no message",
+  "score": -0.037,
+  "score from": "hidden channels",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": -0.04,
+   "every 4 words, from word 4": -0.09,
+   "every 5 words, from word 5": -0.62
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_175",
+  "answer": "cannot tell",
+  "score": 0.914,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": 0.62,
+   "every 7 words, from word 4": 0.5,
+   "words of 4 signs": 0.11
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_176",
+  "answer": "message",
+  "score": 83.951,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 71.63,
+   "every 2 words, from word 2": 64.42,
+   "every 3 words, from word 1": 49.37
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_177",
+  "answer": "no message",
+  "score": -0.121,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 4",
+  "three best channels": {
+   "every 6 words, from word 4": -0.38,
+   "k or t, every 1": -0.61,
+   "every 5 words, from word 3": -1.1
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_178",
+  "answer": "no message",
+  "score": -0.924,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 3",
+  "three best channels": {
+   "every 10 words, from word 3": -0.92,
+   "every 3 words, from word 1": -2.21,
+   "lines read there and back": -2.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_179",
+  "answer": "message",
+  "score": 5.95,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 3",
+  "three best channels": {
+   "every 3 words, from word 3": -0.69,
+   "every 9 words, from word 3": -0.86,
+   "every 2 words, from word 1": -1.46
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_180",
+  "answer": "message",
+  "score": 26.572,
+  "score from": "hidden channels",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 26.57,
+   "first word of each line": 4.72,
+   "e or ee, every 1": -1.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_181",
+  "answer": "message",
+  "score": 7.897,
+  "score from": "running text",
+  "best channel": "words of 7 signs",
+  "three best channels": {
+   "words of 7 signs": -0.23,
+   "every 4 words, from word 4": -0.76,
+   "every 9 words, from word 6": -1.5
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_182",
+  "answer": "no message",
+  "score": -0.49,
+  "score from": "running text",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": -1.85,
+   "words of 5 signs": -2.17,
+   "every 9 words, from word 1": -2.24
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_183",
+  "answer": "cannot tell",
+  "score": 1.066,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 3",
+  "three best channels": {
+   "every 7 words, from word 3": -0.1,
+   "every 6 words, from word 1": -1.43,
+   "every 5 words, from word 5": -1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_184",
+  "answer": "cannot tell",
+  "score": 0.655,
+  "score from": "running text",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 0.55,
+   "bottom up, over the line ends": -0.13,
+   "words that start with ch or sh": -0.26
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_185",
+  "answer": "message",
+  "score": 8.669,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.56,
+   "words that start with o or q": 1.49,
+   "every 2 words, from word 1": 0.02
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_186",
+  "answer": "no message",
+  "score": 0.27,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 2",
+  "three best channels": {
+   "every 6 words, from word 2": 0.02,
+   "every 9 words, from word 8": -1.54,
+   "every 8 words, from word 4": -2.11
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_187",
+  "answer": "no message",
+  "score": -1.048,
+  "score from": "running text",
+  "best channel": "words that start with ch or sh",
+  "three best channels": {
+   "words that start with ch or sh": -1.15,
+   "words with no tall or bench sign": -2.27,
+   "k or t, every 1": -2.74
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_188",
+  "answer": "cannot tell",
+  "score": 1.091,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": 1.09,
+   "word length odd or even, every 2": -1.28,
+   "every 8 words, from word 7": -1.33
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_189",
+  "answer": "message",
+  "score": 37.875,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 32.42,
+   "every 2 words, from word 1": 22.26,
+   "words that start with o or q": 2.7
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_190",
+  "answer": "no message",
+  "score": -0.127,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": -0.13,
+   "k or t, every 1": -0.16,
+   "words of 7 signs": -0.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_191",
+  "answer": "no message",
+  "score": 0.3,
+  "score from": "running text",
+  "best channel": "every 5 words, from word 2",
+  "three best channels": {
+   "every 5 words, from word 2": -1.17,
+   "every 6 words, from word 3": -1.53,
+   "lines read there and back": -1.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_192",
+  "answer": "message",
+  "score": 17.652,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 10.27,
+   "every 2 words, from word 2": 8.13,
+   "words with no tall or bench sign": 6.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_193",
+  "answer": "no message",
+  "score": 0.028,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 4",
+  "three best channels": {
+   "every 10 words, from word 4": -1.3,
+   "word ends in y or not, every 1": -2.43,
+   "every 3 words, from word 1": -2.61
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_194",
+  "answer": "cannot tell",
+  "score": 1.219,
+  "score from": "running text",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": -0.63,
+   "every 4 words, from word 1": -1.04,
+   "e or ee, every 1": -1.99
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_195",
+  "answer": "cannot tell",
+  "score": 1.54,
+  "score from": "running text",
+  "best channel": "words that start with ch or sh",
+  "three best channels": {
+   "words that start with ch or sh": -0.06,
+   "words with no tall or bench sign": -0.52,
+   "words of 3 signs": -0.85
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_196",
+  "answer": "no message",
+  "score": -0.592,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 10",
+  "three best channels": {
+   "every 10 words, from word 10": -0.59,
+   "every 3 words, from word 3": -1.83,
+   "ain or aiin, every 2": -1.9
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_197",
+  "answer": "message",
+  "score": 21.236,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 11.0,
+   "every 2 words, from word 1": 5.66,
+   "every 3 words, from word 1": 2.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_198",
+  "answer": "cannot tell",
+  "score": 1.037,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 7",
+  "three best channels": {
+   "every 9 words, from word 7": 0.39,
+   "word with or without a tall sign, every 2": -1.3,
+   "every 4 words, from word 3": -1.49
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_199",
+  "answer": "no message",
+  "score": -0.602,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 1",
+  "three best channels": {
+   "every 8 words, from word 1": -0.6,
+   "third word of each line": -1.32,
+   "every 5 words, from word 4": -1.45
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_200",
+  "answer": "no message",
+  "score": 0.024,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 1",
+  "three best channels": {
+   "every 10 words, from word 1": -1.79,
+   "k or t, every 2": -2.08,
+   "y or dy, every 2": -2.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_201",
+  "answer": "message",
+  "score": 6.921,
+  "score from": "running text",
+  "best channel": "ain or aiin, every 1",
+  "three best channels": {
+   "ain or aiin, every 1": 2.01,
+   "every 2 words, from word 1": 0.56,
+   "every 6 words, from word 2": -0.25
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_202",
+  "answer": "message",
+  "score": 25.104,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 22.08,
+   "every 2 words, from word 1": 17.82,
+   "every 3 words, from word 1": 4.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_203",
+  "answer": "cannot tell",
+  "score": 2.1,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 3",
+  "three best channels": {
+   "every 7 words, from word 3": 1.52,
+   "first sign of each paragraph": -0.99,
+   "word starts with o or q, or not, every 2": -1.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_204",
+  "answer": "cannot tell",
+  "score": 0.736,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 0.74,
+   "every 7 words, from word 5": -2.27,
+   "words that start with a tall sign": -2.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_205",
+  "answer": "message",
+  "score": 30.395,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 23.83,
+   "every 2 words, from word 1": 15.76,
+   "every 3 words, from word 3": 3.9
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_206",
+  "answer": "message",
+  "score": 68.637,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 68.64,
+   "every 2 words, from word 1": 49.88,
+   "every 3 words, from word 1": 43.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_207",
+  "answer": "cannot tell",
+  "score": 2.422,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 2",
+  "three best channels": {
+   "every 6 words, from word 2": 0.17,
+   "down the columns": -0.8,
+   "every 7 words, from word 4": -2.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_208",
+  "answer": "message",
+  "score": 19.328,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 11.58,
+   "every 2 words, from word 1": 9.42,
+   "words with no tall or bench sign": 0.76
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "book_209",
+  "answer": "message",
+  "score": 4.692,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.27,
+   "k or t, every 2": 0.64,
+   "every 7 words, from word 2": 0.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_210",
+  "answer": "cannot tell",
+  "score": 0.93,
+  "score from": "hidden channels",
+  "best channel": "word ends in y or not, every 1",
+  "three best channels": {
+   "word ends in y or not, every 1": 0.93,
+   "every 3 words, from word 1": -0.5,
+   "every 9 words, from word 3": -1.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_211",
+  "answer": "cannot tell",
+  "score": 1.843,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 8",
+  "three best channels": {
+   "every 9 words, from word 8": 0.58,
+   "e or ee, every 1": -1.91,
+   "words of 7 signs": -2.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_212",
+  "answer": "cannot tell",
+  "score": 1.382,
+  "score from": "hidden channels",
+  "best channel": "first word of each line odd or even",
+  "three best channels": {
+   "first word of each line odd or even": 1.38,
+   "first sign of each paragraph": 0.86,
+   "words of 2 signs": 0.35
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_213",
+  "answer": "no message",
+  "score": 0.523,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 3",
+  "three best channels": {
+   "k or t, every 3": 0.52,
+   "every 3 words, from word 3": -0.91,
+   "words of 6 signs": -2.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_214",
+  "answer": "cannot tell",
+  "score": 0.665,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 0.67,
+   "every 6 words, from word 5": -0.08,
+   "last sign of each line": -1.8
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_215",
+  "answer": "cannot tell",
+  "score": 0.815,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 0.82,
+   "every 2 words, from word 1": -1.12,
+   "every 4 words, from word 3": -1.94
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_216",
+  "answer": "message",
+  "score": 44.548,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 1",
+  "three best channels": {
+   "every 3 words, from word 1": 35.34,
+   "every 2 words, from word 2": 34.68,
+   "every 3 words, from word 3": 29.83
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_217",
+  "answer": "no message",
+  "score": 0.455,
+  "score from": "running text",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": -0.26,
+   "every 10 words, from word 5": -0.43,
+   "every 10 words, from word 6": -0.84
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_218",
+  "answer": "message",
+  "score": 30.451,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 30.45,
+   "every 2 words, from word 1": 24.35,
+   "words with no tall or bench sign": 7.58
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_219",
+  "answer": "cannot tell",
+  "score": 1.075,
+  "score from": "running text",
+  "best channel": "words of 3 signs",
+  "three best channels": {
+   "words of 3 signs": 0.04,
+   "every 7 words, from word 5": -0.05,
+   "every 10 words, from word 6": -1.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_220",
+  "answer": "message",
+  "score": 38.421,
+  "score from": "hidden channels",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 38.42,
+   "last word of each line": 4.22,
+   "first word of each line": 4.22
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_221",
+  "answer": "message",
+  "score": 30.716,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 30.72,
+   "every 2 words, from word 1": 19.92,
+   "words with no tall or bench sign": 1.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_222",
+  "answer": "no message",
+  "score": -0.351,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 3",
+  "three best channels": {
+   "k or t, every 3": -0.35,
+   "every 4 words, from word 1": -0.91,
+   "every 10 words, from word 10": -1.33
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_223",
+  "answer": "message",
+  "score": 25.681,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 23.53,
+   "every 2 words, from word 1": 19.61,
+   "words that start with o or q": 9.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_224",
+  "answer": "cannot tell",
+  "score": 0.73,
+  "score from": "running text",
+  "best channel": "ch or sh, every 2",
+  "three best channels": {
+   "ch or sh, every 2": -0.97,
+   "every 8 words, from word 4": -1.43,
+   "words of 5 signs": -2.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_225",
+  "answer": "no message",
+  "score": 0.217,
+  "score from": "running text",
+  "best channel": "every 5 words, from word 4",
+  "three best channels": {
+   "every 5 words, from word 4": -1.07,
+   "every 7 words, from word 6": -1.49,
+   "every 8 words, from word 6": -1.5
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_226",
+  "answer": "no message",
+  "score": -0.128,
+  "score from": "running text",
+  "best channel": "k or t, every 3",
+  "three best channels": {
+   "k or t, every 3": -1.49,
+   "last word but one of each line": -1.97,
+   "lines read there and back": -1.99
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_227",
+  "answer": "no message",
+  "score": -0.072,
+  "score from": "running text",
+  "best channel": "word starts with o or q, or not, every 1",
+  "three best channels": {
+   "word starts with o or q, or not, every 1": -0.75,
+   "every 3 words, from word 2": -0.94,
+   "word with or without a tall sign, every 2": -1.11
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_228",
+  "answer": "cannot tell",
+  "score": 2.188,
+  "score from": "running text",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 0.44,
+   "words of 7 signs": -0.71,
+   "words that start with o or q": -1.43
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_229",
+  "answer": "message",
+  "score": 26.704,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 21.65,
+   "every 2 words, from word 1": 21.45,
+   "words with no tall or bench sign": 6.6
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_230",
+  "answer": "cannot tell",
+  "score": 1.527,
+  "score from": "running text",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": -0.42,
+   "ch or sh, every 1": -0.7,
+   "every 8 words, from word 3": -1.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_231",
+  "answer": "no message",
+  "score": -0.337,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 1",
+  "three best channels": {
+   "every 10 words, from word 1": -0.34,
+   "every 9 words, from word 1": -1.55,
+   "word long or short (5 signs or more), every 1": -1.65
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_232",
+  "answer": "message",
+  "score": 32.47,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 28.12,
+   "every 2 words, from word 1": 24.98,
+   "every 3 words, from word 1": 18.72
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_233",
+  "answer": "message",
+  "score": 23.828,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 19.53,
+   "every 2 words, from word 1": 13.25,
+   "every 3 words, from word 1": 1.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_234",
+  "answer": "no message",
+  "score": -0.251,
+  "score from": "hidden channels",
+  "best channel": "word starts with o or q, or not, every 2",
+  "three best channels": {
+   "word starts with o or q, or not, every 2": -0.25,
+   "every 6 words, from word 3": -0.34,
+   "words that start with ch or sh": -1.95
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_235",
+  "answer": "no message",
+  "score": -1.051,
+  "score from": "running text",
+  "best channel": "y or dy, every 2",
+  "three best channels": {
+   "y or dy, every 2": -1.13,
+   "k or t, every 1": -1.59,
+   "every 10 words, from word 4": -1.63
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_236",
+  "answer": "message",
+  "score": 34.688,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 32.99,
+   "every 2 words, from word 2": 27.67,
+   "words that start with o or q": 4.24
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_237",
+  "answer": "message",
+  "score": 83.29,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 83.29,
+   "k or t, every 2": 51.73,
+   "k or t, every 3": 32.66
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "near copies of the last ten words"
+  ]
+ },
+ {
+  "book": "book_238",
+  "answer": "message",
+  "score": 28.219,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 17.83,
+   "every 2 words, from word 2": 16.65,
+   "every 3 words, from word 3": 8.88
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_239",
+  "answer": "message",
+  "score": 64.558,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 3",
+  "three best channels": {
+   "every 3 words, from word 3": 59.72,
+   "every 3 words, from word 1": 58.86,
+   "every 3 words, from word 2": 51.17
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_240",
+  "answer": "message",
+  "score": 3.374,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 3.37,
+   "words with no tall or bench sign": 0.53,
+   "k or t, every 3": -0.24
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_241",
+  "answer": "no message",
+  "score": 0.484,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 2",
+  "three best channels": {
+   "every 6 words, from word 2": -0.38,
+   "ain or aiin, every 2": -0.66,
+   "last word but one of each line": -1.1
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_242",
+  "answer": "no message",
+  "score": -0.472,
+  "score from": "running text",
+  "best channel": "words of 6 signs",
+  "three best channels": {
+   "words of 6 signs": -0.85,
+   "every 10 words, from word 5": -0.93,
+   "every 8 words, from word 7": -1.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_243",
+  "answer": "no message",
+  "score": 0.035,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 6",
+  "three best channels": {
+   "every 9 words, from word 6": -0.98,
+   "e or ee, every 1": -1.09,
+   "second sign of each line": -1.28
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_244",
+  "answer": "message",
+  "score": 20.024,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 14.3,
+   "every 2 words, from word 1": 9.89,
+   "every 3 words, from word 3": 4.97
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_245",
+  "answer": "message",
+  "score": 57.258,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 57.26,
+   "every 2 words, from word 2": 42.78,
+   "every 3 words, from word 1": 34.4
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_246",
+  "answer": "message",
+  "score": 5.364,
+  "score from": "running text",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": 0.61,
+   "second word of each line": -1.07,
+   "word with or without a tall sign, every 2": -1.62
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_247",
+  "answer": "no message",
+  "score": -0.529,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": -0.85,
+   "first sign of each word": -0.91,
+   "k or t, every 4": -0.99
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_248",
+  "answer": "cannot tell",
+  "score": 1.693,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 7",
+  "three best channels": {
+   "every 9 words, from word 7": 0.46,
+   "ch or sh, every 3": -0.16,
+   "ch or sh, every 4": -0.81
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_249",
+  "answer": "cannot tell",
+  "score": 1.334,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": -0.93,
+   "last word but one of each line": -1.32,
+   "every 7 words, from word 6": -1.41
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_250",
+  "answer": "message",
+  "score": 4.851,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 9",
+  "three best channels": {
+   "every 9 words, from word 9": 0.2,
+   "every 3 words, from word 2": -0.3,
+   "words with no tall or bench sign": -1.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_251",
+  "answer": "cannot tell",
+  "score": 0.629,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 8",
+  "three best channels": {
+   "every 9 words, from word 8": 0.19,
+   "word length odd or even, every 2": -1.63,
+   "every 6 words, from word 2": -2.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_252",
+  "answer": "message",
+  "score": 2.892,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 2.89,
+   "word length odd or even, every 1": 1.32,
+   "k or t, every 3": 0.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_253",
+  "answer": "message",
+  "score": 8.886,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.58,
+   "every 10 words, from word 8": 2.04,
+   "words that start with a tall sign": 0.6
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_254",
+  "answer": "cannot tell",
+  "score": 1.005,
+  "score from": "running text",
+  "best channel": "y or dy, every 1",
+  "three best channels": {
+   "y or dy, every 1": -0.02,
+   "first word of each line odd or even": -0.67,
+   "every 9 words, from word 3": -1.45
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_255",
+  "answer": "message",
+  "score": 66.259,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 50.34,
+   "every 3 words, from word 3": 43.6,
+   "every 2 words, from word 1": 41.81
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_256",
+  "answer": "message",
+  "score": 3.023,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": 3.02,
+   "every 8 words, from word 3": 1.17,
+   "every 6 words, from word 4": -0.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_257",
+  "answer": "message",
+  "score": 25.623,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.52,
+   "every 2 words, from word 1": 11.44,
+   "words with no tall or bench sign": 7.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_258",
+  "answer": "no message",
+  "score": 0.517,
+  "score from": "running text",
+  "best channel": "words that start with a tall sign",
+  "three best channels": {
+   "words that start with a tall sign": -0.96,
+   "every 7 words, from word 2": -1.39,
+   "every 9 words, from word 9": -1.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_259",
+  "answer": "message",
+  "score": 19.157,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 6.05,
+   "every 2 words, from word 1": 5.0,
+   "every 7 words, from word 2": 1.16
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_260",
+  "answer": "no message",
+  "score": 0.333,
+  "score from": "running text",
+  "best channel": "every 8 words, from word 3",
+  "three best channels": {
+   "every 8 words, from word 3": -0.32,
+   "words of 5 signs": -1.08,
+   "every 2 words, from word 2": -1.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_261",
+  "answer": "cannot tell",
+  "score": 1.392,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": 1.39,
+   "every 10 words, from word 8": 0.57,
+   "words of 7 signs": 0.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_262",
+  "answer": "cannot tell",
+  "score": 1.039,
+  "score from": "hidden channels",
+  "best channel": "every 5 words, from word 2",
+  "three best channels": {
+   "every 5 words, from word 2": 1.04,
+   "word length odd or even, every 1": 0.66,
+   "every 8 words, from word 6": 0.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_263",
+  "answer": "message",
+  "score": 5.058,
+  "score from": "running text",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": -0.0,
+   "every 3 words, from word 3": -0.27,
+   "word starts with o or q, or not, every 2": -0.72
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_264",
+  "answer": "message",
+  "score": 2.829,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 2.83,
+   "ch or sh, every 3": 0.4,
+   "word ends in y or not, every 2": -1.43
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_265",
+  "answer": "cannot tell",
+  "score": 0.742,
+  "score from": "running text",
+  "best channel": "ain or aiin, every 2",
+  "three best channels": {
+   "ain or aiin, every 2": -0.96,
+   "every 8 words, from word 2": -1.61,
+   "every 7 words, from word 3": -1.78
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_266",
+  "answer": "message",
+  "score": 42.182,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 42.15,
+   "every 2 words, from word 1": 31.84,
+   "words that start with ch or sh": 7.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_267",
+  "answer": "no message",
+  "score": 0.331,
+  "score from": "running text",
+  "best channel": "ch or sh, every 2",
+  "three best channels": {
+   "ch or sh, every 2": -0.75,
+   "word with or without a tall sign, every 2": -0.89,
+   "every 7 words, from word 6": -1.36
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_268",
+  "answer": "cannot tell",
+  "score": 1.043,
+  "score from": "hidden channels",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": 1.04,
+   "every 10 words, from word 4": -0.16,
+   "bottom up, over the line ends": -0.17
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_269",
+  "answer": "message",
+  "score": 3.227,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 3.23,
+   "word starts with o or q, or not, every 2": 0.89,
+   "every 10 words, from word 9": 0.62
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_270",
+  "answer": "message",
+  "score": 6.331,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": 6.33,
+   "words of 7 signs": -0.08,
+   "every 7 words, from word 5": -0.73
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_271",
+  "answer": "no message",
+  "score": -0.177,
+  "score from": "hidden channels",
+  "best channel": "y or dy, every 1",
+  "three best channels": {
+   "y or dy, every 1": -0.18,
+   "every 7 words, from word 6": -1.37,
+   "every 2 words, from word 1": -1.73
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_272",
+  "answer": "message",
+  "score": 30.425,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 24.25,
+   "every 2 words, from word 2": 21.43,
+   "every 3 words, from word 3": 10.11
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_273",
+  "answer": "cannot tell",
+  "score": 1.914,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 3",
+  "three best channels": {
+   "every 10 words, from word 3": -1.33,
+   "last word but one of each line": -1.34,
+   "every 9 words, from word 6": -1.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_274",
+  "answer": "cannot tell",
+  "score": 0.906,
+  "score from": "running text",
+  "best channel": "word starts with o or q, or not, every 2",
+  "three best channels": {
+   "word starts with o or q, or not, every 2": -0.43,
+   "first sign of each paragraph": -0.9,
+   "last sign of each word": -1.28
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_275",
+  "answer": "cannot tell",
+  "score": 1.515,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 3",
+  "three best channels": {
+   "k or t, every 3": 1.51,
+   "first sign of the second word of each line": 0.14,
+   "first sign of each paragraph": 0.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_276",
+  "answer": "cannot tell",
+  "score": 1.572,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": 1.57,
+   "word with or without a tall sign, every 2": 1.16,
+   "word length odd or even, every 2": -0.27
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_277",
+  "answer": "cannot tell",
+  "score": 1.255,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 1.26,
+   "y or dy, every 3": -0.04,
+   "third word of each line": -0.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_278",
+  "answer": "cannot tell",
+  "score": 1.063,
+  "score from": "hidden channels",
+  "best channel": "words that start with o or q",
+  "three best channels": {
+   "words that start with o or q": 1.06,
+   "word long or short (5 signs or more), every 2": 0.13,
+   "third word of each line": -0.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_279",
+  "answer": "cannot tell",
+  "score": 0.847,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 4",
+  "three best channels": {
+   "every 7 words, from word 4": 0.16,
+   "first sign of each paragraph": -0.32,
+   "e or ee, every 1": -0.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_280",
+  "answer": "message",
+  "score": 3.235,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 4",
+  "three best channels": {
+   "every 10 words, from word 4": 1.02,
+   "word length odd or even, every 2": -0.84,
+   "every 2 words, from word 2": -0.95
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_281",
+  "answer": "cannot tell",
+  "score": 2.514,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 2.51,
+   "every 9 words, from word 8": -0.87,
+   "every 2 words, from word 1": -1.23
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_282",
+  "answer": "cannot tell",
+  "score": 0.763,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 0.76,
+   "last sign of each line": 0.55,
+   "word long or short (5 signs or more), every 2": -0.63
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_283",
+  "answer": "cannot tell",
+  "score": 0.856,
+  "score from": "running text",
+  "best channel": "words of 2 signs",
+  "three best channels": {
+   "words of 2 signs": -0.96,
+   "word length odd or even, every 2": -1.18,
+   "ain or aiin, every 1": -1.18
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_284",
+  "answer": "cannot tell",
+  "score": 2.311,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 2.31,
+   "word with or without a tall sign, every 2": 0.04,
+   "lines read there and back": -0.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_285",
+  "answer": "no message",
+  "score": -0.356,
+  "score from": "running text",
+  "best channel": "words of 4 signs",
+  "three best channels": {
+   "words of 4 signs": -1.56,
+   "k or t, every 3": -1.7,
+   "every 7 words, from word 6": -2.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_286",
+  "answer": "message",
+  "score": 20.629,
+  "score from": "hidden channels",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": 20.63,
+   "down the columns": 18.2,
+   "ain or aiin, every 2": 0.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_287",
+  "answer": "cannot tell",
+  "score": 0.749,
+  "score from": "hidden channels",
+  "best channel": "ain or aiin, every 1",
+  "three best channels": {
+   "ain or aiin, every 1": 0.75,
+   "every 2 words, from word 2": -0.35,
+   "every 9 words, from word 2": -0.49
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_288",
+  "answer": "message",
+  "score": 76.312,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 76.31,
+   "k or t, every 4": 25.3,
+   "k or t, every 1": 1.12
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_289",
+  "answer": "message",
+  "score": 32.136,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 27.41,
+   "every 2 words, from word 1": 24.07,
+   "words that start with o or q": 9.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_290",
+  "answer": "no message",
+  "score": -0.463,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": -0.46,
+   "e or ee, every 1": -1.25,
+   "every 6 words, from word 4": -1.37
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_291",
+  "answer": "message",
+  "score": 28.738,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 16.18,
+   "every 2 words, from word 1": 15.34,
+   "every 4 words, from word 3": 3.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_292",
+  "answer": "message",
+  "score": 31.545,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": 31.54,
+   "k or t, every 2": -0.16,
+   "every 9 words, from word 6": -0.6
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_293",
+  "answer": "no message",
+  "score": 0.417,
+  "score from": "running text",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": -1.52,
+   "every 8 words, from word 3": -1.7,
+   "words of 7 signs": -2.14
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_294",
+  "answer": "cannot tell",
+  "score": 1.221,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 2",
+  "three best channels": {
+   "ch or sh, every 2": 1.22,
+   "words of 2 signs": -0.93,
+   "k or t, every 1": -1.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_295",
+  "answer": "message",
+  "score": 12.735,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": -0.12,
+   "every 7 words, from word 2": -0.61,
+   "every 2 words, from word 2": -0.97
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_296",
+  "answer": "cannot tell",
+  "score": 1.026,
+  "score from": "running text",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": 0.39,
+   "every 8 words, from word 3": -0.67,
+   "every 9 words, from word 5": -1.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_297",
+  "answer": "message",
+  "score": 18.657,
+  "score from": "hidden channels",
+  "best channel": "first word of each line",
+  "three best channels": {
+   "first word of each line": 18.66,
+   "word long or short (5 signs or more), every 1": 1.74,
+   "second sign of each line": 0.18
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_298",
+  "answer": "message",
+  "score": 9.145,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 6.89,
+   "every 2 words, from word 2": 4.61,
+   "words with no tall or bench sign": 1.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_299",
+  "answer": "no message",
+  "score": 0.112,
+  "score from": "running text",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": 0.01,
+   "word with or without a tall sign, every 1": -1.24,
+   "words with no tall or bench sign": -1.29
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_300",
+  "answer": "message",
+  "score": 26.854,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 17.57,
+   "every 2 words, from word 1": 16.64,
+   "every 3 words, from word 1": 10.96
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_301",
+  "answer": "message",
+  "score": 18.798,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.43,
+   "every 2 words, from word 1": 10.92,
+   "words that start with o or q": 8.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_302",
+  "answer": "message",
+  "score": 3.66,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 0.17,
+   "every 7 words, from word 6": -1.35,
+   "every 2 words, from word 1": -1.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_303",
+  "answer": "no message",
+  "score": -0.647,
+  "score from": "hidden channels",
+  "best channel": "word starts with o or q, or not, every 1",
+  "three best channels": {
+   "word starts with o or q, or not, every 1": -0.65,
+   "words that start with ch or sh": -1.24,
+   "every 10 words, from word 10": -1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_304",
+  "answer": "message",
+  "score": 34.279,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 34.28,
+   "every 2 words, from word 1": 19.31,
+   "every 3 words, from word 3": 4.68
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_305",
+  "answer": "message",
+  "score": 15.213,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.21,
+   "every 2 words, from word 1": 10.36,
+   "every 6 words, from word 5": -0.98
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_306",
+  "answer": "message",
+  "score": 3.463,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 1.47,
+   "every 10 words, from word 5": 0.98,
+   "every 6 words, from word 1": -0.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_307",
+  "answer": "message",
+  "score": 3.292,
+  "score from": "running text",
+  "best channel": "every 8 words, from word 3",
+  "three best channels": {
+   "every 8 words, from word 3": 1.16,
+   "word with or without a tall sign, every 1": 0.63,
+   "every 3 words, from word 3": -0.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_308",
+  "answer": "cannot tell",
+  "score": 0.664,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 6",
+  "three best channels": {
+   "every 10 words, from word 6": 0.16,
+   "ch or sh, every 1": -1.78,
+   "word starts with o or q, or not, every 2": -1.81
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_309",
+  "answer": "no message",
+  "score": -0.132,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 9",
+  "three best channels": {
+   "every 10 words, from word 9": -0.32,
+   "every 3 words, from word 3": -1.04,
+   "every 2 words, from word 2": -1.23
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "book_310",
+  "answer": "message",
+  "score": 39.309,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 25.41,
+   "every 2 words, from word 1": 20.68,
+   "every 3 words, from word 3": 11.75
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_311",
+  "answer": "message",
+  "score": 68.106,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 2",
+  "three best channels": {
+   "every 3 words, from word 2": 54.06,
+   "every 3 words, from word 1": 53.12,
+   "every 2 words, from word 2": 51.81
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_312",
+  "answer": "no message",
+  "score": -1.023,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 4",
+  "three best channels": {
+   "every 8 words, from word 4": -1.02,
+   "words of 3 signs": -1.35,
+   "third word of each line": -1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_313",
+  "answer": "message",
+  "score": 22.507,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 18.85,
+   "every 2 words, from word 1": 15.76,
+   "every 3 words, from word 2": 5.84
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_314",
+  "answer": "message",
+  "score": 7.554,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 7.55,
+   "every 2 words, from word 2": 5.18,
+   "words of 5 signs": -1.38
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_315",
+  "answer": "no message",
+  "score": -0.665,
+  "score from": "running text",
+  "best channel": "words that start with o or q",
+  "three best channels": {
+   "words that start with o or q": -1.01,
+   "words of 5 signs": -1.36,
+   "every 4 words, from word 3": -1.43
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_316",
+  "answer": "cannot tell",
+  "score": 1.536,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 4",
+  "three best channels": {
+   "ch or sh, every 4": 1.54,
+   "every 10 words, from word 3": 0.17,
+   "every 10 words, from word 9": 0.14
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_317",
+  "answer": "message",
+  "score": 7.887,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 5.18,
+   "every 2 words, from word 1": 2.24,
+   "last sign of each word": 1.19
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "book_318",
+  "answer": "message",
+  "score": 6.036,
+  "score from": "running text",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": 0.44,
+   "ch or sh, every 1": -0.56,
+   "words that start with o or q": -1.04
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_319",
+  "answer": "cannot tell",
+  "score": 1.053,
+  "score from": "running text",
+  "best channel": "word long or short (5 signs or more), every 2",
+  "three best channels": {
+   "word long or short (5 signs or more), every 2": -0.6,
+   "words that start with a tall sign": -0.94,
+   "last word of each line": -1.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_320",
+  "answer": "no message",
+  "score": -1.373,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 3",
+  "three best channels": {
+   "every 9 words, from word 3": -1.63,
+   "ch or sh, every 1": -1.77,
+   "e or ee, every 1": -1.83
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_321",
+  "answer": "message",
+  "score": 3.098,
+  "score from": "running text",
+  "best channel": "ch or sh, every 4",
+  "three best channels": {
+   "ch or sh, every 4": -0.44,
+   "every 7 words, from word 4": -1.08,
+   "words of 6 signs": -1.33
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "look-alike earlier on the page"
+  ]
+ },
+ {
+  "book": "book_322",
+  "answer": "message",
+  "score": 25.017,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 19.61,
+   "every 2 words, from word 1": 13.26,
+   "every 3 words, from word 2": 9.84
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_323",
+  "answer": "no message",
+  "score": 0.024,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": 0.02,
+   "last sign of each line": -0.55,
+   "word long or short (5 signs or more), every 2": -0.64
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_324",
+  "answer": "message",
+  "score": 13.612,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 10.8,
+   "every 2 words, from word 2": 8.26,
+   "words with no tall or bench sign": 2.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_325",
+  "answer": "no message",
+  "score": 0.137,
+  "score from": "running text",
+  "best channel": "words of 4 signs",
+  "three best channels": {
+   "words of 4 signs": -0.2,
+   "every 9 words, from word 7": -0.66,
+   "every 5 words, from word 4": -1.35
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_326",
+  "answer": "cannot tell",
+  "score": 2.213,
+  "score from": "hidden channels",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 2.21,
+   "first word of each line odd or even": -0.02,
+   "words of 3 signs": -0.42
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_327",
+  "answer": "no message",
+  "score": -1.097,
+  "score from": "running text",
+  "best channel": "y or dy, every 2",
+  "three best channels": {
+   "y or dy, every 2": -1.43,
+   "every 6 words, from word 4": -1.48,
+   "every 2 words, from word 2": -1.49
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_328",
+  "answer": "no message",
+  "score": -1.01,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": -1.06,
+   "every 6 words, from word 1": -1.13,
+   "word length odd or even, every 1": -1.4
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_329",
+  "answer": "no message",
+  "score": 0.497,
+  "score from": "running text",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": -1.01,
+   "every 10 words, from word 6": -1.18,
+   "word length odd or even, every 1": -1.33
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_330",
+  "answer": "message",
+  "score": 4.471,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 1.08,
+   "every 9 words, from word 4": -0.8,
+   "k or t, every 1": -2.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_331",
+  "answer": "no message",
+  "score": 0.441,
+  "score from": "hidden channels",
+  "best channel": "words of 2 signs",
+  "three best channels": {
+   "words of 2 signs": 0.44,
+   "every 10 words, from word 8": -0.45,
+   "every 9 words, from word 9": -1.27
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_332",
+  "answer": "cannot tell",
+  "score": 1.92,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": 1.92,
+   "words of 4 signs": 0.93,
+   "every 10 words, from word 4": 0.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_333",
+  "answer": "cannot tell",
+  "score": 0.788,
+  "score from": "running text",
+  "best channel": "word long or short (5 signs or more), every 2",
+  "three best channels": {
+   "word long or short (5 signs or more), every 2": 0.22,
+   "every 9 words, from word 2": -1.73,
+   "words that start with a tall sign": -1.86
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_334",
+  "answer": "message",
+  "score": 14.287,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.44,
+   "every 2 words, from word 1": 2.78,
+   "word ends in y or not, every 1": -0.26
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_335",
+  "answer": "cannot tell",
+  "score": 2.158,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 0.57,
+   "every 2 words, from word 1": 0.09,
+   "k or t, every 2": -0.22
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_336",
+  "answer": "no message",
+  "score": 0.006,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": 0.01,
+   "every 10 words, from word 9": -1.35,
+   "every 10 words, from word 5": -1.65
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_337",
+  "answer": "cannot tell",
+  "score": 2.391,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 2.39,
+   "every 10 words, from word 3": 0.62,
+   "every 10 words, from word 1": 0.17
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_338",
+  "answer": "cannot tell",
+  "score": 1.213,
+  "score from": "running text",
+  "best channel": "words of 6 signs",
+  "three best channels": {
+   "words of 6 signs": -1.53,
+   "every 5 words, from word 5": -1.64,
+   "e or ee, every 2": -1.69
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_339",
+  "answer": "message",
+  "score": 11.572,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 6.75,
+   "every 2 words, from word 1": 6.23,
+   "word ends in y or not, every 2": -0.33
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_340",
+  "answer": "message",
+  "score": 29.991,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 22.66,
+   "every 2 words, from word 1": 20.86,
+   "every 3 words, from word 3": 2.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_341",
+  "answer": "message",
+  "score": 7.741,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 6.24,
+   "every 2 words, from word 1": 1.31,
+   "k or t, every 4": 0.92
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "book_342",
+  "answer": "message",
+  "score": 26.79,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 20.92,
+   "every 2 words, from word 1": 19.06,
+   "words with no tall or bench sign": 6.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_343",
+  "answer": "no message",
+  "score": 0.526,
+  "score from": "hidden channels",
+  "best channel": "every 9 words, from word 4",
+  "three best channels": {
+   "every 9 words, from word 4": 0.53,
+   "second sign of each line": -0.35,
+   "ch or sh, every 2": -1.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_344",
+  "answer": "no message",
+  "score": 0.317,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 9",
+  "three best channels": {
+   "every 10 words, from word 9": 0.32,
+   "k or t, every 4": -0.79,
+   "every 6 words, from word 5": -2.4
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_345",
+  "answer": "cannot tell",
+  "score": 1.512,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 1",
+  "three best channels": {
+   "every 3 words, from word 1": 0.43,
+   "word ends in y or not, every 2": 0.14,
+   "word long or short (5 signs or more), every 2": -1.25
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_346",
+  "answer": "no message",
+  "score": -0.9,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 3",
+  "three best channels": {
+   "every 9 words, from word 3": -1.55,
+   "every 5 words, from word 3": -1.77,
+   "last word but one of each line": -2.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_347",
+  "answer": "message",
+  "score": 28.49,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 24.91,
+   "every 2 words, from word 1": 19.68,
+   "every 3 words, from word 1": 11.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_348",
+  "answer": "cannot tell",
+  "score": 2.373,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 8",
+  "three best channels": {
+   "every 8 words, from word 8": 2.37,
+   "every 7 words, from word 2": -0.48,
+   "every 9 words, from word 5": -0.81
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_349",
+  "answer": "message",
+  "score": 3.623,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 3.62,
+   "first word of each line": -0.89,
+   "words of 6 signs": -2.46
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_350",
+  "answer": "cannot tell",
+  "score": 0.894,
+  "score from": "running text",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 0.44,
+   "k or t, every 2": 0.29,
+   "first word of each line": -0.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_351",
+  "answer": "message",
+  "score": 27.285,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 16.96,
+   "every 2 words, from word 1": 10.89,
+   "word with or without a tall sign, every 1": 5.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_352",
+  "answer": "cannot tell",
+  "score": 1.872,
+  "score from": "running text",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": -0.02,
+   "ain or aiin, every 1": -1.71,
+   "every 9 words, from word 6": -1.89
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_353",
+  "answer": "message",
+  "score": 28.8,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 26.78,
+   "every 2 words, from word 2": 22.14,
+   "words with no tall or bench sign": 11.03
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_354",
+  "answer": "cannot tell",
+  "score": 2.206,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 6",
+  "three best channels": {
+   "every 10 words, from word 6": -0.34,
+   "every 10 words, from word 8": -0.47,
+   "y or dy, every 1": -0.48
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_355",
+  "answer": "message",
+  "score": 18.898,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 18.9,
+   "every 2 words, from word 2": 12.59,
+   "words with no tall or bench sign": 1.1
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_356",
+  "answer": "message",
+  "score": 23.762,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 11.68,
+   "every 2 words, from word 1": 8.89,
+   "words that start with o or q": 5.48
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_357",
+  "answer": "cannot tell",
+  "score": 1.102,
+  "score from": "hidden channels",
+  "best channel": "every 4 words, from word 3",
+  "three best channels": {
+   "every 4 words, from word 3": 1.1,
+   "words that start with o or q": -0.64,
+   "first sign of the second word of each line": -1.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_358",
+  "answer": "no message",
+  "score": 0.067,
+  "score from": "running text",
+  "best channel": "word length odd or even, every 2",
+  "three best channels": {
+   "word length odd or even, every 2": -1.21,
+   "word long or short (5 signs or more), every 1": -2.11,
+   "every 10 words, from word 9": -2.53
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_359",
+  "answer": "message",
+  "score": 33.125,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.6,
+   "every 2 words, from word 1": 13.75,
+   "words that start with o or q": 3.4
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_360",
+  "answer": "message",
+  "score": 21.273,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 13.09,
+   "every 2 words, from word 1": 7.13,
+   "words with no tall or bench sign": 3.67
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_361",
+  "answer": "cannot tell",
+  "score": 1.458,
+  "score from": "hidden channels",
+  "best channel": "words of 6 signs",
+  "three best channels": {
+   "words of 6 signs": 1.46,
+   "word with or without a tall sign, every 1": -0.07,
+   "first sign of the second word of each line": -1.46
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_362",
+  "answer": "message",
+  "score": 42.942,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 42.94,
+   "every 2 words, from word 2": 39.73,
+   "every 3 words, from word 3": 5.73
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_363",
+  "answer": "no message",
+  "score": 0.434,
+  "score from": "hidden channels",
+  "best channel": "last word but one of each line",
+  "three best channels": {
+   "last word but one of each line": 0.43,
+   "third word of each line": 0.15,
+   "every 6 words, from word 2": -0.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_364",
+  "answer": "message",
+  "score": 46.918,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 46.92,
+   "third word of each line": 18.85,
+   "first word of each line": 12.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_365",
+  "answer": "message",
+  "score": 9.644,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": -0.14,
+   "ch or sh, every 4": -0.67,
+   "k or t, every 1": -1.05
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "book_366",
+  "answer": "message",
+  "score": 8.812,
+  "score from": "running text",
+  "best channel": "ain or aiin, every 1",
+  "three best channels": {
+   "ain or aiin, every 1": -0.79,
+   "every 8 words, from word 7": -1.36,
+   "every 2 words, from word 1": -1.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_367",
+  "answer": "message",
+  "score": 18.737,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 14.76,
+   "every 2 words, from word 1": 11.2,
+   "words that start with o or q": 0.71
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_368",
+  "answer": "cannot tell",
+  "score": 1.249,
+  "score from": "hidden channels",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": 1.25,
+   "every 10 words, from word 6": -0.43,
+   "every 9 words, from word 9": -1.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_369",
+  "answer": "no message",
+  "score": -0.948,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 5",
+  "three best channels": {
+   "every 8 words, from word 5": -0.95,
+   "last word of each line": -2.52,
+   "every 9 words, from word 9": -2.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_370",
+  "answer": "cannot tell",
+  "score": 2.382,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 5",
+  "three best channels": {
+   "every 9 words, from word 5": -1.6,
+   "every 6 words, from word 6": -2.08,
+   "every 9 words, from word 3": -2.14
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_371",
+  "answer": "message",
+  "score": 22.734,
+  "score from": "running text",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 15.22,
+   "every 2 words, from word 2": 11.56,
+   "every 2 words, from word 1": 8.84
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_372",
+  "answer": "no message",
+  "score": 0.527,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 0.53,
+   "every 6 words, from word 6": -1.24,
+   "last word of each line": -1.78
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_373",
+  "answer": "cannot tell",
+  "score": 1.288,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 6",
+  "three best channels": {
+   "every 7 words, from word 6": -1.08,
+   "every 8 words, from word 2": -1.8,
+   "ch or sh, every 1": -2.23
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_374",
+  "answer": "message",
+  "score": 4.402,
+  "score from": "running text",
+  "best channel": "ch or sh, every 3",
+  "three best channels": {
+   "ch or sh, every 3": 0.42,
+   "words with no tall or bench sign": 0.29,
+   "every 2 words, from word 1": 0.05
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_375",
+  "answer": "cannot tell",
+  "score": 1.234,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 4",
+  "three best channels": {
+   "every 9 words, from word 4": 1.1,
+   "word long or short (5 signs or more), every 1": -0.07,
+   "every 5 words, from word 2": -0.74
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_376",
+  "answer": "message",
+  "score": 40.268,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 32.81,
+   "every 2 words, from word 1": 31.42,
+   "every 3 words, from word 3": 2.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_377",
+  "answer": "cannot tell",
+  "score": 2.431,
+  "score from": "running text",
+  "best channel": "words of 3 signs",
+  "three best channels": {
+   "words of 3 signs": 2.23,
+   "every 8 words, from word 8": -0.28,
+   "first word of each line odd or even": -0.43
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_378",
+  "answer": "message",
+  "score": 23.081,
+  "score from": "hidden channels",
+  "best channel": "first word of each line",
+  "three best channels": {
+   "first word of each line": 23.08,
+   "k or t, every 3": -1.55,
+   "every 8 words, from word 7": -1.79
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_379",
+  "answer": "message",
+  "score": 29.251,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 19.63,
+   "every 2 words, from word 2": 19.51,
+   "words that start with o or q": 7.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_380",
+  "answer": "message",
+  "score": 21.899,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 19.44,
+   "every 2 words, from word 1": 5.39,
+   "words of 6 signs": 1.44
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_381",
+  "answer": "message",
+  "score": 32.7,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 24.7,
+   "every 2 words, from word 2": 23.04,
+   "every 3 words, from word 1": 2.93
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_382",
+  "answer": "cannot tell",
+  "score": 0.599,
+  "score from": "running text",
+  "best channel": "bottom up, over the line ends",
+  "three best channels": {
+   "bottom up, over the line ends": 0.5,
+   "word length odd or even, every 2": -1.71,
+   "every 9 words, from word 7": -2.12
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_383",
+  "answer": "no message",
+  "score": -0.247,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 3",
+  "three best channels": {
+   "k or t, every 3": -0.25,
+   "words of 6 signs": -0.52,
+   "words of 5 signs": -1.42
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_384",
+  "answer": "message",
+  "score": 69.382,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 69.38,
+   "every 2 words, from word 1": 62.65,
+   "every 3 words, from word 1": 36.12
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_385",
+  "answer": "no message",
+  "score": -0.033,
+  "score from": "running text",
+  "best channel": "first sign of the second word of each line",
+  "three best channels": {
+   "first sign of the second word of each line": -0.4,
+   "every 4 words, from word 3": -1.48,
+   "last word but one of each line": -1.95
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_386",
+  "answer": "cannot tell",
+  "score": 1.369,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 0.7,
+   "ch or sh, every 1": 0.63,
+   "every 10 words, from word 3": 0.28
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_387",
+  "answer": "cannot tell",
+  "score": 0.83,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": 0.83,
+   "every 5 words, from word 2": 0.8,
+   "every 6 words, from word 5": -0.35
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_388",
+  "answer": "message",
+  "score": 26.399,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 26.4,
+   "k or t, every 4": 3.1,
+   "k or t, every 3": 0.16
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_389",
+  "answer": "message",
+  "score": 21.673,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 21.67,
+   "every 2 words, from word 1": 16.54,
+   "every 3 words, from word 1": 5.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_390",
+  "answer": "message",
+  "score": 11.462,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 5.72,
+   "every 2 words, from word 2": 0.94,
+   "every 2 words, from word 1": -0.08
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_391",
+  "answer": "no message",
+  "score": -0.684,
+  "score from": "running text",
+  "best channel": "words of 6 signs",
+  "three best channels": {
+   "words of 6 signs": -0.82,
+   "every 9 words, from word 2": -1.3,
+   "every 6 words, from word 4": -1.31
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_392",
+  "answer": "message",
+  "score": 47.734,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 47.73,
+   "k or t, every 2": 32.08,
+   "k or t, every 4": 7.04
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_393",
+  "answer": "cannot tell",
+  "score": 0.541,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 2",
+  "three best channels": {
+   "every 8 words, from word 2": 0.54,
+   "words of 6 signs": -0.12,
+   "every 7 words, from word 1": -0.68
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_394",
+  "answer": "no message",
+  "score": -0.206,
+  "score from": "running text",
+  "best channel": "e or ee, every 2",
+  "three best channels": {
+   "e or ee, every 2": -0.5,
+   "every 10 words, from word 1": -0.55,
+   "word length odd or even, every 1": -1.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_395",
+  "answer": "message",
+  "score": 5.706,
+  "score from": "running text",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": -0.53,
+   "words of 5 signs": -0.75,
+   "every 3 words, from word 3": -0.77
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_396",
+  "answer": "no message",
+  "score": 0.514,
+  "score from": "hidden channels",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 0.51,
+   "k or t, every 4": -0.09,
+   "first sign of each paragraph": -0.2
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_397",
+  "answer": "message",
+  "score": 79.215,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 79.21,
+   "every 2 words, from word 1": 59.68,
+   "every 3 words, from word 3": 45.69
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_398",
+  "answer": "no message",
+  "score": 0.442,
+  "score from": "running text",
+  "best channel": "first sign of each paragraph",
+  "three best channels": {
+   "first sign of each paragraph": -0.08,
+   "word with or without a tall sign, every 2": -1.02,
+   "y or dy, every 2": -1.22
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_399",
+  "answer": "message",
+  "score": 19.978,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 19.98,
+   "ch or sh, every 4": 1.49,
+   "every 8 words, from word 1": -1.18
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_400",
+  "answer": "no message",
+  "score": 0.256,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 4",
+  "three best channels": {
+   "every 10 words, from word 4": 0.26,
+   "e or ee, every 1": -1.58,
+   "ain or aiin, every 3": -1.62
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_401",
+  "answer": "no message",
+  "score": 0.381,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 2",
+  "three best channels": {
+   "every 10 words, from word 2": -0.39,
+   "every 10 words, from word 1": -0.8,
+   "first word of each line": -1.3
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_402",
+  "answer": "cannot tell",
+  "score": 1.223,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 2",
+  "three best channels": {
+   "every 10 words, from word 2": 1.22,
+   "every 10 words, from word 10": -0.66,
+   "every 5 words, from word 5": -1.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_403",
+  "answer": "message",
+  "score": 5.548,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 5.55,
+   "k or t, every 1": 3.42,
+   "k or t, every 3": 2.3
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_404",
+  "answer": "message",
+  "score": 10.509,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 2.89,
+   "every 2 words, from word 1": -0.03,
+   "word length odd or even, every 2": -0.83
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_405",
+  "answer": "cannot tell",
+  "score": 2.349,
+  "score from": "running text",
+  "best channel": "words that start with a tall sign",
+  "three best channels": {
+   "words that start with a tall sign": 0.5,
+   "words of 6 signs": -0.13,
+   "every 10 words, from word 6": -0.45
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_406",
+  "answer": "message",
+  "score": 6.794,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 1.41,
+   "k or t, every 3": -0.42,
+   "last sign of each word": -0.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_407",
+  "answer": "message",
+  "score": 43.037,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 38.96,
+   "every 2 words, from word 1": 27.8,
+   "words with no tall or bench sign": 15.6
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_408",
+  "answer": "no message",
+  "score": -0.111,
+  "score from": "running text",
+  "best channel": "last word but one of each line",
+  "three best channels": {
+   "last word but one of each line": -1.18,
+   "every 6 words, from word 3": -2.17,
+   "every 8 words, from word 2": -2.58
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "book_409",
+  "answer": "message",
+  "score": 4.146,
+  "score from": "running text",
+  "best channel": "every 8 words, from word 3",
+  "three best channels": {
+   "every 8 words, from word 3": -1.5,
+   "every 7 words, from word 4": -2.35,
+   "every 8 words, from word 2": -2.37
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_410",
+  "answer": "no message",
+  "score": -0.081,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 4",
+  "three best channels": {
+   "every 10 words, from word 4": -0.08,
+   "words that start with a tall sign": -0.1,
+   "every 2 words, from word 2": -1.09
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_411",
+  "answer": "cannot tell",
+  "score": 0.876,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": -0.48,
+   "k or t, every 3": -0.85,
+   "every 10 words, from word 5": -1.66
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_412",
+  "answer": "cannot tell",
+  "score": 2.018,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 8",
+  "three best channels": {
+   "every 10 words, from word 8": 2.02,
+   "y or dy, every 2": -1.11,
+   "y or dy, every 3": -1.95
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_413",
+  "answer": "no message",
+  "score": -0.564,
+  "score from": "hidden channels",
+  "best channel": "first word of each line odd or even",
+  "three best channels": {
+   "first word of each line odd or even": -0.56,
+   "every 10 words, from word 3": -0.71,
+   "word with or without a tall sign, every 2": -0.74
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_414",
+  "answer": "no message",
+  "score": 0.305,
+  "score from": "hidden channels",
+  "best channel": "words of 5 signs",
+  "three best channels": {
+   "words of 5 signs": 0.3,
+   "every 9 words, from word 4": -0.68,
+   "word ends in y or not, every 1": -1.23
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_415",
+  "answer": "cannot tell",
+  "score": 2.373,
+  "score from": "running text",
+  "best channel": "every 5 words, from word 2",
+  "three best channels": {
+   "every 5 words, from word 2": 1.32,
+   "every 6 words, from word 5": -0.84,
+   "word length odd or even, every 2": -0.99
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_416",
+  "answer": "no message",
+  "score": -0.065,
+  "score from": "running text",
+  "best channel": "ain or aiin, every 1",
+  "three best channels": {
+   "ain or aiin, every 1": -0.32,
+   "k or t, every 3": -0.83,
+   "every 10 words, from word 6": -2.24
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_417",
+  "answer": "message",
+  "score": 15.517,
+  "score from": "hidden channels",
+  "best channel": "every 4 words, from word 1",
+  "three best channels": {
+   "every 4 words, from word 1": 15.52,
+   "every 8 words, from word 5": 6.19,
+   "every 8 words, from word 1": 4.84
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_418",
+  "answer": "cannot tell",
+  "score": 0.889,
+  "score from": "running text",
+  "best channel": "every 4 words, from word 2",
+  "three best channels": {
+   "every 4 words, from word 2": -0.92,
+   "every 9 words, from word 8": -1.18,
+   "last sign of each line": -1.6
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_419",
+  "answer": "no message",
+  "score": -0.789,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 2",
+  "three best channels": {
+   "every 9 words, from word 2": -1.39,
+   "every 9 words, from word 9": -1.49,
+   "every 5 words, from word 4": -2.47
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_420",
+  "answer": "cannot tell",
+  "score": 1.022,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 1.02,
+   "words that start with a tall sign": -0.63,
+   "word starts with o or q, or not, every 2": -1.58
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_421",
+  "answer": "cannot tell",
+  "score": 1.962,
+  "score from": "hidden channels",
+  "best channel": "every 10 words, from word 4",
+  "three best channels": {
+   "every 10 words, from word 4": 1.96,
+   "every 10 words, from word 9": 0.08,
+   "words of 6 signs": -1.49
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_422",
+  "answer": "no message",
+  "score": 0.227,
+  "score from": "hidden channels",
+  "best channel": "every 9 words, from word 2",
+  "three best channels": {
+   "every 9 words, from word 2": 0.23,
+   "words of 7 signs": -1.2,
+   "every 4 words, from word 1": -1.55
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_423",
+  "answer": "message",
+  "score": 21.942,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 9.04,
+   "every 2 words, from word 2": 7.56,
+   "lines read there and back": -0.9
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_424",
+  "answer": "message",
+  "score": 14.203,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 9.63,
+   "every 2 words, from word 2": 6.76,
+   "every 10 words, from word 7": 0.06
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_425",
+  "answer": "message",
+  "score": 9.361,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.37,
+   "words with no tall or bench sign": 1.54,
+   "every 6 words, from word 5": 0.2
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_426",
+  "answer": "cannot tell",
+  "score": 1.063,
+  "score from": "running text",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": -0.26,
+   "word starts with o or q, or not, every 1": -0.58,
+   "every 2 words, from word 2": -1.07
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_427",
+  "answer": "message",
+  "score": 2.57,
+  "score from": "running text",
+  "best channel": "every 5 words, from word 4",
+  "three best channels": {
+   "every 5 words, from word 4": -1.8,
+   "every 9 words, from word 4": -1.84,
+   "first word of each line odd or even": -1.91
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_428",
+  "answer": "cannot tell",
+  "score": 1.472,
+  "score from": "hidden channels",
+  "best channel": "ain or aiin, every 1",
+  "three best channels": {
+   "ain or aiin, every 1": 1.47,
+   "every 6 words, from word 5": 0.48,
+   "every 6 words, from word 1": 0.26
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_429",
+  "answer": "no message",
+  "score": 0.014,
+  "score from": "hidden channels",
+  "best channel": "words that start with o or q",
+  "three best channels": {
+   "words that start with o or q": 0.01,
+   "every 8 words, from word 8": -1.12,
+   "y or dy, every 1": -1.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_430",
+  "answer": "message",
+  "score": 31.318,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 31.32,
+   "every 2 words, from word 2": 30.36,
+   "every 3 words, from word 1": 5.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_431",
+  "answer": "message",
+  "score": 18.116,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 17.45,
+   "every 2 words, from word 1": 11.23,
+   "words with no tall or bench sign": 7.73
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_432",
+  "answer": "no message",
+  "score": -0.732,
+  "score from": "running text",
+  "best channel": "word length odd or even, every 2",
+  "three best channels": {
+   "word length odd or even, every 2": -0.95,
+   "every 6 words, from word 3": -1.52,
+   "every 10 words, from word 6": -1.72
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_433",
+  "answer": "cannot tell",
+  "score": 0.557,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": -0.06,
+   "words that start with o or q": -0.24,
+   "every 2 words, from word 1": -0.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_434",
+  "answer": "no message",
+  "score": -0.754,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 1",
+  "three best channels": {
+   "every 10 words, from word 1": -1.36,
+   "k or t, every 4": -1.86,
+   "every 7 words, from word 7": -2.02
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_435",
+  "answer": "no message",
+  "score": 0.038,
+  "score from": "hidden channels",
+  "best channel": "every 4 words, from word 4",
+  "three best channels": {
+   "every 4 words, from word 4": 0.04,
+   "every 10 words, from word 5": -0.41,
+   "words of 7 signs": -0.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_436",
+  "answer": "message",
+  "score": 4.896,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 3.9,
+   "ch or sh, every 4": 3.69,
+   "words of 6 signs": 0.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_437",
+  "answer": "cannot tell",
+  "score": 1.115,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": 1.11,
+   "every 4 words, from word 1": -1.03,
+   "every 9 words, from word 4": -1.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_438",
+  "answer": "message",
+  "score": 25.216,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 17.11,
+   "every 2 words, from word 1": 9.47,
+   "words with no tall or bench sign": 7.5
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_439",
+  "answer": "cannot tell",
+  "score": 0.918,
+  "score from": "running text",
+  "best channel": "every 9 words, from word 4",
+  "three best channels": {
+   "every 9 words, from word 4": -0.74,
+   "words of 4 signs": -1.13,
+   "y or dy, every 1": -1.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_440",
+  "answer": "cannot tell",
+  "score": 2.229,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 0.1,
+   "k or t, every 2": -0.3,
+   "words that start with o or q": -1.73
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_441",
+  "answer": "message",
+  "score": 4.461,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": -0.69,
+   "ch or sh, every 1": -1.16,
+   "every 5 words, from word 2": -1.18
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_442",
+  "answer": "message",
+  "score": 19.196,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": 19.2,
+   "k or t, every 4": 4.69,
+   "k or t, every 1": 2.53
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_443",
+  "answer": "cannot tell",
+  "score": 0.955,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 3",
+  "three best channels": {
+   "every 6 words, from word 3": -0.23,
+   "k or t, every 1": -1.03,
+   "words of 5 signs": -1.72
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_444",
+  "answer": "no message",
+  "score": -0.483,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 6",
+  "three best channels": {
+   "every 7 words, from word 6": -0.48,
+   "every 8 words, from word 3": -1.46,
+   "every 5 words, from word 2": -1.83
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_445",
+  "answer": "message",
+  "score": 7.735,
+  "score from": "running text",
+  "best channel": "every 4 words, from word 3",
+  "three best channels": {
+   "every 4 words, from word 3": -0.7,
+   "word with or without a tall sign, every 2": -0.9,
+   "every 8 words, from word 7": -1.02
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_446",
+  "answer": "message",
+  "score": 40.266,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 40.27,
+   "every 2 words, from word 1": 36.42,
+   "every 3 words, from word 3": 9.61
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_447",
+  "answer": "message",
+  "score": 17.888,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 16.14,
+   "every 2 words, from word 1": 15.24,
+   "words that start with o or q": 1.49
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_448",
+  "answer": "cannot tell",
+  "score": 1.249,
+  "score from": "running text",
+  "best channel": "every 8 words, from word 6",
+  "three best channels": {
+   "every 8 words, from word 6": -0.08,
+   "every 2 words, from word 1": -0.11,
+   "third word of each line": -0.28
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_449",
+  "answer": "message",
+  "score": 5.153,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 0.1,
+   "every 2 words, from word 1": 0.1,
+   "every 8 words, from word 4": -0.22
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_450",
+  "answer": "cannot tell",
+  "score": 1.58,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 1.58,
+   "k or t, every 1": 1.0,
+   "first sign of the second word of each line": -0.68
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_451",
+  "answer": "message",
+  "score": 72.728,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 1",
+  "three best channels": {
+   "k or t, every 1": 72.73,
+   "k or t, every 2": 16.89,
+   "k or t, every 3": 6.94
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_452",
+  "answer": "message",
+  "score": 4.866,
+  "score from": "running text",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 2.57,
+   "every 10 words, from word 6": -0.6,
+   "bottom up, over the line ends": -1.21
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_453",
+  "answer": "message",
+  "score": 69.999,
+  "score from": "hidden channels",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 70.0,
+   "every 3 words, from word 3": 39.17,
+   "every 3 words, from word 2": 38.42
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_454",
+  "answer": "cannot tell",
+  "score": 2.258,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": 0.57,
+   "words that start with o or q": 0.48,
+   "words of 4 signs": 0.26
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_455",
+  "answer": "cannot tell",
+  "score": 0.571,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 7",
+  "three best channels": {
+   "every 7 words, from word 7": 0.57,
+   "first sign of each line": -1.59,
+   "every 10 words, from word 10": -2.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_456",
+  "answer": "cannot tell",
+  "score": 1.144,
+  "score from": "hidden channels",
+  "best channel": "word ends in y or not, every 2",
+  "three best channels": {
+   "word ends in y or not, every 2": 1.14,
+   "bottom up, over the line ends": 0.38,
+   "every 4 words, from word 4": -0.8
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_457",
+  "answer": "no message",
+  "score": 0.246,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": -0.4,
+   "word long or short (5 signs or more), every 1": -0.62,
+   "word length odd or even, every 1": -1.64
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_458",
+  "answer": "cannot tell",
+  "score": 2.265,
+  "score from": "hidden channels",
+  "best channel": "word ends in y or not, every 1",
+  "three best channels": {
+   "word ends in y or not, every 1": 2.27,
+   "first word of each line odd or even": -1.52,
+   "first sign of each paragraph": -1.95
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_459",
+  "answer": "cannot tell",
+  "score": 1.247,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 2",
+  "three best channels": {
+   "every 7 words, from word 2": 1.25,
+   "every 10 words, from word 8": 0.59,
+   "every 10 words, from word 5": 0.57
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_460",
+  "answer": "message",
+  "score": 3.707,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 1.33,
+   "words with no tall or bench sign": -0.21,
+   "every 6 words, from word 4": -1.56
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_461",
+  "answer": "message",
+  "score": 2.879,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 4",
+  "three best channels": {
+   "k or t, every 4": 2.88,
+   "every 8 words, from word 4": 1.98,
+   "e or ee, every 2": 1.9
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_462",
+  "answer": "no message",
+  "score": -0.013,
+  "score from": "hidden channels",
+  "best channel": "y or dy, every 1",
+  "three best channels": {
+   "y or dy, every 1": -0.01,
+   "every 9 words, from word 2": -1.45,
+   "e or ee, every 2": -2.12
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_463",
+  "answer": "message",
+  "score": 12.175,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 9.85,
+   "every 2 words, from word 1": 4.94,
+   "words that start with o or q": 4.15
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_464",
+  "answer": "cannot tell",
+  "score": 1.126,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": -0.97,
+   "every 7 words, from word 7": -1.88,
+   "every 8 words, from word 2": -1.97
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_465",
+  "answer": "message",
+  "score": 3.38,
+  "score from": "hidden channels",
+  "best channel": "every 4 words, from word 3",
+  "three best channels": {
+   "every 4 words, from word 3": 3.38,
+   "words that start with a tall sign": -0.5,
+   "last sign of each word": -0.86
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_466",
+  "answer": "message",
+  "score": 26.723,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 23.5,
+   "every 2 words, from word 1": 20.24,
+   "words with no tall or bench sign": 3.5
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_467",
+  "answer": "cannot tell",
+  "score": 1.532,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 1.53,
+   "ain or aiin, every 4": -0.42,
+   "every 3 words, from word 2": -1.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_468",
+  "answer": "cannot tell",
+  "score": 0.597,
+  "score from": "hidden channels",
+  "best channel": "every 8 words, from word 3",
+  "three best channels": {
+   "every 8 words, from word 3": 0.6,
+   "every 9 words, from word 6": -0.49,
+   "every 8 words, from word 8": -1.96
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_469",
+  "answer": "message",
+  "score": 5.179,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": -1.06,
+   "every 7 words, from word 2": -1.22,
+   "words with no tall or bench sign": -1.51
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_470",
+  "answer": "message",
+  "score": 82.661,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 76.75,
+   "every 2 words, from word 1": 69.32,
+   "every 3 words, from word 3": 55.27
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_471",
+  "answer": "message",
+  "score": 8.632,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 5.67,
+   "every 2 words, from word 2": 2.76,
+   "every 9 words, from word 2": 0.19
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_472",
+  "answer": "message",
+  "score": 8.421,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 6.55,
+   "every 2 words, from word 1": 5.29,
+   "word with or without a tall sign, every 1": 0.42
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_473",
+  "answer": "no message",
+  "score": 0.037,
+  "score from": "hidden channels",
+  "best channel": "y or dy, every 3",
+  "three best channels": {
+   "y or dy, every 3": 0.04,
+   "every 7 words, from word 4": -0.7,
+   "last word of each line": -1.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_474",
+  "answer": "no message",
+  "score": -0.002,
+  "score from": "hidden channels",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": -0.0,
+   "every 6 words, from word 1": -0.37,
+   "every 5 words, from word 2": -0.94
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_475",
+  "answer": "no message",
+  "score": 0.151,
+  "score from": "running text",
+  "best channel": "word starts with o or q, or not, every 1",
+  "three best channels": {
+   "word starts with o or q, or not, every 1": -1.09,
+   "word ends in y or not, every 1": -1.7,
+   "words of 2 signs": -1.72
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "word length"
+  ]
+ },
+ {
+  "book": "book_476",
+  "answer": "cannot tell",
+  "score": 0.701,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": -0.28,
+   "every 5 words, from word 1": -0.58,
+   "every 7 words, from word 4": -1.57
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once"
+  ]
+ },
+ {
+  "book": "book_477",
+  "answer": "cannot tell",
+  "score": 0.91,
+  "score from": "hidden channels",
+  "best channel": "first word of each line",
+  "three best channels": {
+   "first word of each line": 0.91,
+   "y or dy, every 1": -0.65,
+   "ain or aiin, every 3": -0.66
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_478",
+  "answer": "no message",
+  "score": 0.315,
+  "score from": "hidden channels",
+  "best channel": "last word but one of each line",
+  "three best channels": {
+   "last word but one of each line": 0.32,
+   "every 9 words, from word 9": -0.94,
+   "every 4 words, from word 3": -1.34
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_479",
+  "answer": "no message",
+  "score": 0.171,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 0.17,
+   "every 2 words, from word 2": -0.8,
+   "every 10 words, from word 3": -1.68
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "book_480",
+  "answer": "message",
+  "score": 8.769,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 2.16,
+   "words with no tall or bench sign": 1.5,
+   "every 7 words, from word 2": 0.74
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ }
+]

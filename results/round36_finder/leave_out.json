@@ -1,0 +1,1044 @@
+{
+ "by plain text": {
+  "message": {
+   "list over lines": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.722,
+    "finder, all": 1.0
+   },
+   "many signs, copying clerk": {
+    "books": 20,
+    "said message": 16,
+    "said cannot tell": 4,
+    "said no message": 0,
+    "finder, same words": 0.994,
+    "simple counts, same words": 0.537,
+    "finder, all": 0.967
+   },
+   "message in filler, 10%": {
+    "books": 10,
+    "said message": 4,
+    "said cannot tell": 4,
+    "said no message": 2,
+    "finder, same words": 0.744,
+    "simple counts, same words": 0.849,
+    "finder, all": 0.751
+   },
+   "message in filler, 100%": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.795,
+    "finder, all": 1.0
+   },
+   "message in filler, 25%": {
+    "books": 10,
+    "said message": 4,
+    "said cannot tell": 5,
+    "said no message": 1,
+    "finder, same words": 0.816,
+    "simple counts, same words": 0.894,
+    "finder, all": 0.838
+   },
+   "message in filler, 50%": {
+    "books": 10,
+    "said message": 9,
+    "said cannot tell": 1,
+    "said no message": 0,
+    "finder, same words": 0.968,
+    "simple counts, same words": 0.724,
+    "finder, all": 0.97
+   },
+   "odd order": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.509,
+    "finder, all": 1.0
+   },
+   "set places, a word for a letter": {
+    "books": 5,
+    "said message": 4,
+    "said cannot tell": 1,
+    "said no message": 0,
+    "finder, same words": 0.991,
+    "simple counts, same words": 0.639,
+    "finder, all": 0.991
+   },
+   "set places, a word for a word": {
+    "books": 5,
+    "said message": 5,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.894,
+    "finder, all": 1.0
+   },
+   "shortened": {
+    "books": 10,
+    "said message": 5,
+    "said cannot tell": 4,
+    "said no message": 1,
+    "finder, same words": 0.95,
+    "simple counts, same words": 0.267,
+    "finder, all": 0.841
+   },
+   "sign groups, spaces ignored": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.648,
+    "finder, all": 1.0
+   },
+   "sign groups, spaces real": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.352,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 1": {
+    "books": 6,
+    "said message": 6,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.501,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 2": {
+    "books": 8,
+    "said message": 7,
+    "said cannot tell": 0,
+    "said no message": 1,
+    "finder, same words": 0.92,
+    "simple counts, same words": 0.49,
+    "finder, all": 0.929
+   },
+   "spelling choice, every 3": {
+    "books": 6,
+    "said message": 2,
+    "said cannot tell": 3,
+    "said no message": 1,
+    "finder, same words": 0.665,
+    "simple counts, same words": 0.491,
+    "finder, all": 0.678
+   },
+   "syllables": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.713,
+    "finder, all": 1.0
+   },
+   "word code": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.669,
+    "finder, all": 1.0
+   }
+  },
+  "no message": {
+   "copy and change": {
+    "books": 25,
+    "said message": 1,
+    "said cannot tell": 14,
+    "said no message": 10
+   },
+   "far-run copier": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 19,
+    "said no message": 6
+   },
+   "fitting writer": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 7,
+    "said no message": 18
+   },
+   "line maker": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 12,
+    "said no message": 13
+   },
+   "shuffled real book": {
+    "books": 25,
+    "said message": 1,
+    "said cannot tell": 12,
+    "said no message": 12
+   },
+   "skribe": {
+    "books": 25,
+    "said message": 2,
+    "said cannot tell": 9,
+    "said no message": 14
+   },
+   "table writer": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 12,
+    "said no message": 13
+   },
+   "topic writer": {
+    "books": 25,
+    "said message": 1,
+    "said cannot tell": 13,
+    "said no message": 11
+   }
+  },
+  "all": {
+   "finder": 0.954,
+   "simple counts": 0.632,
+   "message books": 200,
+   "called message": 172,
+   "called no message": 6,
+   "no-message books": 200,
+   "false alarms": 5,
+   "rightly called no message": 97
+  }
+ },
+ "by word stock": {
+  "message": {
+   "list over lines": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.617,
+    "finder, all": 1.0
+   },
+   "many signs, copying clerk": {
+    "books": 20,
+    "said message": 16,
+    "said cannot tell": 4,
+    "said no message": 0,
+    "finder, same words": 0.991,
+    "simple counts, same words": 0.463,
+    "finder, all": 0.963
+   },
+   "message in filler, 10%": {
+    "books": 10,
+    "said message": 4,
+    "said cannot tell": 2,
+    "said no message": 4,
+    "finder, same words": 0.74,
+    "simple counts, same words": 0.456,
+    "finder, all": 0.744
+   },
+   "message in filler, 100%": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.89,
+    "finder, all": 1.0
+   },
+   "message in filler, 25%": {
+    "books": 10,
+    "said message": 3,
+    "said cannot tell": 6,
+    "said no message": 1,
+    "finder, same words": 0.835,
+    "simple counts, same words": 0.368,
+    "finder, all": 0.859
+   },
+   "message in filler, 50%": {
+    "books": 10,
+    "said message": 9,
+    "said cannot tell": 1,
+    "said no message": 0,
+    "finder, same words": 0.971,
+    "simple counts, same words": 0.529,
+    "finder, all": 0.975
+   },
+   "odd order": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.448,
+    "finder, all": 1.0
+   },
+   "set places, a word for a letter": {
+    "books": 5,
+    "said message": 5,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 0.998,
+    "simple counts, same words": 0.59,
+    "finder, all": 0.996
+   },
+   "set places, a word for a word": {
+    "books": 5,
+    "said message": 5,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.513,
+    "finder, all": 1.0
+   },
+   "shortened": {
+    "books": 10,
+    "said message": 6,
+    "said cannot tell": 3,
+    "said no message": 1,
+    "finder, same words": 0.95,
+    "simple counts, same words": 0.4,
+    "finder, all": 0.828
+   },
+   "sign groups, spaces ignored": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.529,
+    "finder, all": 1.0
+   },
+   "sign groups, spaces real": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.29,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 1": {
+    "books": 6,
+    "said message": 6,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.47,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 2": {
+    "books": 8,
+    "said message": 7,
+    "said cannot tell": 1,
+    "said no message": 0,
+    "finder, same words": 0.979,
+    "simple counts, same words": 0.391,
+    "finder, all": 0.981
+   },
+   "spelling choice, every 3": {
+    "books": 6,
+    "said message": 2,
+    "said cannot tell": 1,
+    "said no message": 3,
+    "finder, same words": 0.567,
+    "simple counts, same words": 0.534,
+    "finder, all": 0.589
+   },
+   "syllables": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.762,
+    "finder, all": 1.0
+   },
+   "word code": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.754,
+    "finder, all": 1.0
+   }
+  },
+  "no message": {
+   "copy and change": {
+    "books": 25,
+    "said message": 1,
+    "said cannot tell": 8,
+    "said no message": 16
+   },
+   "far-run copier": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 15,
+    "said no message": 10
+   },
+   "fitting writer": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 5,
+    "said no message": 20
+   },
+   "line maker": {
+    "books": 25,
+    "said message": 1,
+    "said cannot tell": 10,
+    "said no message": 14
+   },
+   "shuffled real book": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 10,
+    "said no message": 15
+   },
+   "skribe": {
+    "books": 25,
+    "said message": 2,
+    "said cannot tell": 7,
+    "said no message": 16
+   },
+   "table writer": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 13,
+    "said no message": 12
+   },
+   "topic writer": {
+    "books": 25,
+    "said message": 0,
+    "said cannot tell": 11,
+    "said no message": 14
+   }
+  },
+  "all": {
+   "finder": 0.953,
+   "simple counts": 0.502,
+   "message books": 200,
+   "called message": 173,
+   "called no message": 9,
+   "no-message books": 200,
+   "false alarms": 4,
+   "rightly called no message": 117
+  }
+ },
+ "each score alone, against all no-message books": {
+  "words 1": {
+   "list over lines": 0.988,
+   "many signs, copying clerk": 0.974,
+   "message in filler, 10%": 0.69,
+   "message in filler, 100%": 0.961,
+   "message in filler, 25%": 0.626,
+   "message in filler, 50%": 0.927,
+   "odd order": 0.971,
+   "set places, a word for a letter": 0.781,
+   "set places, a word for a word": 0.441,
+   "shortened": 0.945,
+   "sign groups, spaces ignored": 0.988,
+   "sign groups, spaces real": 0.991,
+   "spelling choice, every 1": 0.166,
+   "spelling choice, every 2": 0.301,
+   "spelling choice, every 3": 0.682,
+   "syllables": 0.965,
+   "word code": 0.967
+  },
+  "words 1 unseen": {
+   "list over lines": 0.992,
+   "many signs, copying clerk": 0.986,
+   "message in filler, 10%": 0.657,
+   "message in filler, 100%": 0.969,
+   "message in filler, 25%": 0.495,
+   "message in filler, 50%": 0.764,
+   "odd order": 0.974,
+   "set places, a word for a letter": 0.874,
+   "set places, a word for a word": 0.507,
+   "shortened": 0.938,
+   "sign groups, spaces ignored": 0.99,
+   "sign groups, spaces real": 0.989,
+   "spelling choice, every 1": 0.253,
+   "spelling choice, every 2": 0.425,
+   "spelling choice, every 3": 0.667,
+   "syllables": 0.995,
+   "word code": 0.97
+  },
+  "pieces 1": {
+   "list over lines": 0.946,
+   "many signs, copying clerk": 0.98,
+   "message in filler, 10%": 0.642,
+   "message in filler, 100%": 0.939,
+   "message in filler, 25%": 0.644,
+   "message in filler, 50%": 0.834,
+   "odd order": 0.94,
+   "set places, a word for a letter": 0.658,
+   "set places, a word for a word": 0.38,
+   "shortened": 0.945,
+   "sign groups, spaces ignored": 0.981,
+   "sign groups, spaces real": 0.983,
+   "spelling choice, every 1": 0.319,
+   "spelling choice, every 2": 0.43,
+   "spelling choice, every 3": 0.626,
+   "syllables": 0.942,
+   "word code": 0.938
+  },
+  "pieces 1 unseen": {
+   "list over lines": 0.909,
+   "many signs, copying clerk": 0.989,
+   "message in filler, 10%": 0.512,
+   "message in filler, 100%": 0.888,
+   "message in filler, 25%": 0.517,
+   "message in filler, 50%": 0.452,
+   "odd order": 0.803,
+   "set places, a word for a letter": 0.709,
+   "set places, a word for a word": 0.287,
+   "shortened": 0.945,
+   "sign groups, spaces ignored": 0.97,
+   "sign groups, spaces real": 0.968,
+   "spelling choice, every 1": 0.372,
+   "spelling choice, every 2": 0.504,
+   "spelling choice, every 3": 0.653,
+   "syllables": 0.912,
+   "word code": 0.784
+  },
+  "words 2": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.826,
+   "message in filler, 10%": 0.586,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.756,
+   "message in filler, 50%": 0.916,
+   "odd order": 1.0,
+   "set places, a word for a letter": 0.468,
+   "set places, a word for a word": 0.593,
+   "shortened": 0.768,
+   "sign groups, spaces ignored": 0.994,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.45,
+   "spelling choice, every 2": 0.331,
+   "spelling choice, every 3": 0.443,
+   "syllables": 1.0,
+   "word code": 1.0
+  },
+  "words 2 unseen": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.557,
+   "message in filler, 10%": 0.442,
+   "message in filler, 100%": 0.879,
+   "message in filler, 25%": 0.584,
+   "message in filler, 50%": 0.576,
+   "odd order": 0.813,
+   "set places, a word for a letter": 0.557,
+   "set places, a word for a word": 0.606,
+   "shortened": 0.632,
+   "sign groups, spaces ignored": 0.689,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.521,
+   "spelling choice, every 2": 0.366,
+   "spelling choice, every 3": 0.542,
+   "syllables": 0.98,
+   "word code": 0.932
+  },
+  "pieces 2": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.92,
+   "message in filler, 10%": 0.369,
+   "message in filler, 100%": 0.998,
+   "message in filler, 25%": 0.717,
+   "message in filler, 50%": 0.89,
+   "odd order": 0.992,
+   "set places, a word for a letter": 0.263,
+   "set places, a word for a word": 0.471,
+   "shortened": 0.799,
+   "sign groups, spaces ignored": 0.979,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.603,
+   "spelling choice, every 2": 0.458,
+   "spelling choice, every 3": 0.482,
+   "syllables": 1.0,
+   "word code": 0.999
+  },
+  "pieces 2 unseen": {
+   "list over lines": 0.987,
+   "many signs, copying clerk": 0.867,
+   "message in filler, 10%": 0.302,
+   "message in filler, 100%": 0.626,
+   "message in filler, 25%": 0.581,
+   "message in filler, 50%": 0.609,
+   "odd order": 0.443,
+   "set places, a word for a letter": 0.242,
+   "set places, a word for a word": 0.487,
+   "shortened": 0.718,
+   "sign groups, spaces ignored": 0.865,
+   "sign groups, spaces real": 0.994,
+   "spelling choice, every 1": 0.621,
+   "spelling choice, every 2": 0.46,
+   "spelling choice, every 3": 0.408,
+   "syllables": 0.561,
+   "word code": 0.683
+  },
+  "words 3": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.732,
+   "message in filler, 10%": 0.586,
+   "message in filler, 100%": 0.926,
+   "message in filler, 25%": 0.77,
+   "message in filler, 50%": 0.79,
+   "odd order": 0.931,
+   "set places, a word for a letter": 0.466,
+   "set places, a word for a word": 0.52,
+   "shortened": 0.679,
+   "sign groups, spaces ignored": 0.865,
+   "sign groups, spaces real": 0.993,
+   "spelling choice, every 1": 0.698,
+   "spelling choice, every 2": 0.633,
+   "spelling choice, every 3": 0.657,
+   "syllables": 1.0,
+   "word code": 0.997
+  },
+  "words 3 unseen": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.627,
+   "message in filler, 10%": 0.498,
+   "message in filler, 100%": 0.554,
+   "message in filler, 25%": 0.614,
+   "message in filler, 50%": 0.47,
+   "odd order": 0.428,
+   "set places, a word for a letter": 0.435,
+   "set places, a word for a word": 0.516,
+   "shortened": 0.441,
+   "sign groups, spaces ignored": 0.591,
+   "sign groups, spaces real": 0.849,
+   "spelling choice, every 1": 0.642,
+   "spelling choice, every 2": 0.646,
+   "spelling choice, every 3": 0.68,
+   "syllables": 0.796,
+   "word code": 0.717
+  },
+  "pieces 3": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.56,
+   "message in filler, 10%": 0.522,
+   "message in filler, 100%": 0.922,
+   "message in filler, 25%": 0.704,
+   "message in filler, 50%": 0.76,
+   "odd order": 0.875,
+   "set places, a word for a letter": 0.619,
+   "set places, a word for a word": 0.693,
+   "shortened": 0.711,
+   "sign groups, spaces ignored": 0.653,
+   "sign groups, spaces real": 0.997,
+   "spelling choice, every 1": 0.766,
+   "spelling choice, every 2": 0.645,
+   "spelling choice, every 3": 0.422,
+   "syllables": 0.989,
+   "word code": 0.945
+  },
+  "pieces 3 unseen": {
+   "list over lines": 0.822,
+   "many signs, copying clerk": 0.546,
+   "message in filler, 10%": 0.484,
+   "message in filler, 100%": 0.554,
+   "message in filler, 25%": 0.592,
+   "message in filler, 50%": 0.496,
+   "odd order": 0.652,
+   "set places, a word for a letter": 0.587,
+   "set places, a word for a word": 0.709,
+   "shortened": 0.665,
+   "sign groups, spaces ignored": 0.519,
+   "sign groups, spaces real": 0.869,
+   "spelling choice, every 1": 0.754,
+   "spelling choice, every 2": 0.613,
+   "spelling choice, every 3": 0.393,
+   "syllables": 0.575,
+   "word code": 0.633
+  },
+  "words 4": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.487,
+   "message in filler, 10%": 0.743,
+   "message in filler, 100%": 0.923,
+   "message in filler, 25%": 0.621,
+   "message in filler, 50%": 0.621,
+   "odd order": 0.737,
+   "set places, a word for a letter": 0.38,
+   "set places, a word for a word": 0.597,
+   "shortened": 0.523,
+   "sign groups, spaces ignored": 0.648,
+   "sign groups, spaces real": 0.964,
+   "spelling choice, every 1": 0.625,
+   "spelling choice, every 2": 0.573,
+   "spelling choice, every 3": 0.507,
+   "syllables": 0.938,
+   "word code": 0.839
+  },
+  "words 4 unseen": {
+   "list over lines": 0.97,
+   "many signs, copying clerk": 0.409,
+   "message in filler, 10%": 0.688,
+   "message in filler, 100%": 0.581,
+   "message in filler, 25%": 0.546,
+   "message in filler, 50%": 0.58,
+   "odd order": 0.467,
+   "set places, a word for a letter": 0.417,
+   "set places, a word for a word": 0.586,
+   "shortened": 0.397,
+   "sign groups, spaces ignored": 0.44,
+   "sign groups, spaces real": 0.724,
+   "spelling choice, every 1": 0.529,
+   "spelling choice, every 2": 0.565,
+   "spelling choice, every 3": 0.482,
+   "syllables": 0.737,
+   "word code": 0.49
+  },
+  "pieces 4": {
+   "list over lines": 0.968,
+   "many signs, copying clerk": 0.536,
+   "message in filler, 10%": 0.628,
+   "message in filler, 100%": 0.69,
+   "message in filler, 25%": 0.352,
+   "message in filler, 50%": 0.613,
+   "odd order": 0.494,
+   "set places, a word for a letter": 0.633,
+   "set places, a word for a word": 0.519,
+   "shortened": 0.541,
+   "sign groups, spaces ignored": 0.546,
+   "sign groups, spaces real": 0.941,
+   "spelling choice, every 1": 0.468,
+   "spelling choice, every 2": 0.595,
+   "spelling choice, every 3": 0.673,
+   "syllables": 0.919,
+   "word code": 0.669
+  },
+  "pieces 4 unseen": {
+   "list over lines": 0.701,
+   "many signs, copying clerk": 0.535,
+   "message in filler, 10%": 0.638,
+   "message in filler, 100%": 0.506,
+   "message in filler, 25%": 0.335,
+   "message in filler, 50%": 0.644,
+   "odd order": 0.311,
+   "set places, a word for a letter": 0.637,
+   "set places, a word for a word": 0.517,
+   "shortened": 0.56,
+   "sign groups, spaces ignored": 0.543,
+   "sign groups, spaces real": 0.836,
+   "spelling choice, every 1": 0.397,
+   "spelling choice, every 2": 0.581,
+   "spelling choice, every 3": 0.626,
+   "syllables": 0.454,
+   "word code": 0.467
+  },
+  "groups 1": {
+   "list over lines": 0.996,
+   "many signs, copying clerk": 0.96,
+   "message in filler, 10%": 0.74,
+   "message in filler, 100%": 0.962,
+   "message in filler, 25%": 0.656,
+   "message in filler, 50%": 0.925,
+   "odd order": 0.959,
+   "set places, a word for a letter": 0.648,
+   "set places, a word for a word": 0.572,
+   "shortened": 0.945,
+   "sign groups, spaces ignored": 0.964,
+   "sign groups, spaces real": 0.976,
+   "spelling choice, every 1": 0.198,
+   "spelling choice, every 2": 0.229,
+   "spelling choice, every 3": 0.723,
+   "syllables": 0.951,
+   "word code": 0.962
+  },
+  "groups 1 unseen": {
+   "list over lines": 0.959,
+   "many signs, copying clerk": 0.971,
+   "message in filler, 10%": 0.761,
+   "message in filler, 100%": 0.953,
+   "message in filler, 25%": 0.677,
+   "message in filler, 50%": 0.873,
+   "odd order": 0.952,
+   "set places, a word for a letter": 0.647,
+   "set places, a word for a word": 0.652,
+   "shortened": 0.947,
+   "sign groups, spaces ignored": 0.956,
+   "sign groups, spaces real": 0.961,
+   "spelling choice, every 1": 0.263,
+   "spelling choice, every 2": 0.278,
+   "spelling choice, every 3": 0.758,
+   "syllables": 0.953,
+   "word code": 0.952
+  },
+  "groups 2": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.996,
+   "message in filler, 10%": 0.811,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.624,
+   "message in filler, 50%": 0.975,
+   "odd order": 1.0,
+   "set places, a word for a letter": 0.458,
+   "set places, a word for a word": 0.606,
+   "shortened": 0.988,
+   "sign groups, spaces ignored": 0.999,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.352,
+   "spelling choice, every 2": 0.474,
+   "spelling choice, every 3": 0.672,
+   "syllables": 1.0,
+   "word code": 1.0
+  },
+  "groups 2 unseen": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.995,
+   "message in filler, 10%": 0.782,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.629,
+   "message in filler, 50%": 0.919,
+   "odd order": 1.0,
+   "set places, a word for a letter": 0.456,
+   "set places, a word for a word": 0.622,
+   "shortened": 0.977,
+   "sign groups, spaces ignored": 0.998,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.382,
+   "spelling choice, every 2": 0.544,
+   "spelling choice, every 3": 0.711,
+   "syllables": 0.993,
+   "word code": 1.0
+  },
+  "groups 3": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.853,
+   "message in filler, 10%": 0.65,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.595,
+   "message in filler, 50%": 0.812,
+   "odd order": 0.997,
+   "set places, a word for a letter": 0.559,
+   "set places, a word for a word": 0.444,
+   "shortened": 0.742,
+   "sign groups, spaces ignored": 0.939,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.376,
+   "spelling choice, every 2": 0.621,
+   "spelling choice, every 3": 0.514,
+   "syllables": 1.0,
+   "word code": 0.996
+  },
+  "groups 3 unseen": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.856,
+   "message in filler, 10%": 0.576,
+   "message in filler, 100%": 0.996,
+   "message in filler, 25%": 0.521,
+   "message in filler, 50%": 0.702,
+   "odd order": 0.908,
+   "set places, a word for a letter": 0.635,
+   "set places, a word for a word": 0.461,
+   "shortened": 0.696,
+   "sign groups, spaces ignored": 0.826,
+   "sign groups, spaces real": 0.998,
+   "spelling choice, every 1": 0.379,
+   "spelling choice, every 2": 0.568,
+   "spelling choice, every 3": 0.469,
+   "syllables": 0.956,
+   "word code": 0.975
+  },
+  "groups 4": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.586,
+   "message in filler, 10%": 0.729,
+   "message in filler, 100%": 0.985,
+   "message in filler, 25%": 0.609,
+   "message in filler, 50%": 0.544,
+   "odd order": 0.607,
+   "set places, a word for a letter": 0.419,
+   "set places, a word for a word": 0.494,
+   "shortened": 0.538,
+   "sign groups, spaces ignored": 0.746,
+   "sign groups, spaces real": 0.999,
+   "spelling choice, every 1": 0.573,
+   "spelling choice, every 2": 0.314,
+   "spelling choice, every 3": 0.684,
+   "syllables": 0.944,
+   "word code": 0.907
+  },
+  "groups 4 unseen": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.586,
+   "message in filler, 10%": 0.707,
+   "message in filler, 100%": 0.905,
+   "message in filler, 25%": 0.525,
+   "message in filler, 50%": 0.455,
+   "odd order": 0.364,
+   "set places, a word for a letter": 0.482,
+   "set places, a word for a word": 0.485,
+   "shortened": 0.496,
+   "sign groups, spaces ignored": 0.715,
+   "sign groups, spaces real": 0.924,
+   "spelling choice, every 1": 0.542,
+   "spelling choice, every 2": 0.333,
+   "spelling choice, every 3": 0.719,
+   "syllables": 0.825,
+   "word code": 0.751
+  },
+  "near": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.673,
+   "message in filler, 10%": 0.789,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.883,
+   "message in filler, 50%": 0.984,
+   "odd order": 1.0,
+   "set places, a word for a letter": 0.358,
+   "set places, a word for a word": 0.775,
+   "shortened": 0.659,
+   "sign groups, spaces ignored": 0.98,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.527,
+   "spelling choice, every 2": 0.481,
+   "spelling choice, every 3": 0.33,
+   "syllables": 1.0,
+   "word code": 1.0
+  },
+  "near unseen": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.553,
+   "message in filler, 10%": 0.638,
+   "message in filler, 100%": 0.973,
+   "message in filler, 25%": 0.604,
+   "message in filler, 50%": 0.814,
+   "odd order": 0.881,
+   "set places, a word for a letter": 0.494,
+   "set places, a word for a word": 0.758,
+   "shortened": 0.431,
+   "sign groups, spaces ignored": 0.8,
+   "sign groups, spaces real": 0.992,
+   "spelling choice, every 1": 0.451,
+   "spelling choice, every 2": 0.486,
+   "spelling choice, every 3": 0.316,
+   "syllables": 0.909,
+   "word code": 0.959
+  },
+  "topic": {
+   "list over lines": 0.626,
+   "many signs, copying clerk": 0.243,
+   "message in filler, 10%": 0.416,
+   "message in filler, 100%": 0.736,
+   "message in filler, 25%": 0.447,
+   "message in filler, 50%": 0.705,
+   "odd order": 0.79,
+   "set places, a word for a letter": 0.37,
+   "set places, a word for a word": 0.334,
+   "shortened": 0.623,
+   "sign groups, spaces ignored": 0.705,
+   "sign groups, spaces real": 0.772,
+   "spelling choice, every 1": 0.312,
+   "spelling choice, every 2": 0.424,
+   "spelling choice, every 3": 0.305,
+   "syllables": 0.799,
+   "word code": 0.781
+  },
+  "running text, all together": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.988,
+   "message in filler, 10%": 0.754,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.904,
+   "message in filler, 50%": 0.986,
+   "odd order": 1.0,
+   "set places, a word for a letter": 0.341,
+   "set places, a word for a word": 0.689,
+   "shortened": 0.881,
+   "sign groups, spaces ignored": 1.0,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 0.561,
+   "spelling choice, every 2": 0.467,
+   "spelling choice, every 3": 0.517,
+   "syllables": 1.0,
+   "word code": 1.0
+  },
+  "hidden channels, the best": {
+   "list over lines": 1.0,
+   "many signs, copying clerk": 0.603,
+   "message in filler, 10%": 0.655,
+   "message in filler, 100%": 1.0,
+   "message in filler, 25%": 0.713,
+   "message in filler, 50%": 0.765,
+   "odd order": 0.998,
+   "set places, a word for a letter": 0.996,
+   "set places, a word for a word": 1.0,
+   "shortened": 0.742,
+   "sign groups, spaces ignored": 0.991,
+   "sign groups, spaces real": 1.0,
+   "spelling choice, every 1": 1.0,
+   "spelling choice, every 2": 0.975,
+   "spelling choice, every 3": 0.648,
+   "syllables": 1.0,
+   "word code": 1.0
+  }
+ },
+ "best channel, message books found by a channel": {
+  "word code": {
+   "every 2 words, from word 2": 1,
+   "every 2 words, from word 1": 1
+  },
+  "message in filler, 100%": {
+   "every 2 words, from word 2": 2,
+   "every 2 words, from word 1": 1
+  },
+  "message in filler, 25%": {
+   "k or t, every 3": 1
+  },
+  "message in filler, 10%": {
+   "every 2 words, from word 2": 1
+  },
+  "spelling choice, every 2": {
+   "k or t, every 2": 7
+  },
+  "spelling choice, every 1": {
+   "k or t, every 1": 6
+  },
+  "spelling choice, every 3": {
+   "k or t, every 3": 2
+  },
+  "set places, a word for a letter": {
+   "every 5 words, from word 1": 3,
+   "last word of each line": 1
+  },
+  "set places, a word for a word": {
+   "last word of each line": 2,
+   "every 5 words, from word 1": 2,
+   "first word of each line": 1
+  },
+  "odd order": {
+   "bottom up, over the line ends": 2
+  },
+  "sign groups, spaces real": {
+   "every 2 words, from word 2": 4
+  },
+  "sign groups, spaces ignored": {
+   "every 2 words, from word 2": 5,
+   "every 2 words, from word 1": 1
+  },
+  "shortened": {
+   "every 2 words, from word 2": 1
+  },
+  "syllables": {
+   "every 2 words, from word 2": 4,
+   "every 2 words, from word 1": 1
+  },
+  "list over lines": {
+   "every 2 words, from word 2": 12,
+   "every 2 words, from word 1": 1
+  }
+ }
+}

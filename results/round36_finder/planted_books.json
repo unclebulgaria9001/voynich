@@ -1,0 +1,991 @@
+[
+ {
+  "book": "planted_001",
+  "channel": "first sign of each line",
+  "host": "more_177",
+  "letters": 3997,
+  "answer": "message",
+  "score": 45.179,
+  "score from": "hidden channels",
+  "best channel": "first sign of each line",
+  "three best channels": {
+   "first sign of each line": 45.18,
+   "every 2 words, from word 2": 0.78,
+   "every 9 words, from word 3": 0.2
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "planted_002",
+  "channel": "first sign of each line",
+  "host": "more_142",
+  "letters": 3997,
+  "answer": "message",
+  "score": 39.475,
+  "score from": "hidden channels",
+  "best channel": "first sign of each line",
+  "three best channels": {
+   "first sign of each line": 39.48,
+   "ch or sh, every 1": 2.94,
+   "every 8 words, from word 7": -0.77
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "planted_003",
+  "channel": "first sign of each line",
+  "host": "more_137",
+  "letters": 3997,
+  "answer": "message",
+  "score": 38.094,
+  "score from": "hidden channels",
+  "best channel": "first sign of each line",
+  "three best channels": {
+   "first sign of each line": 38.09,
+   "k or t, every 2": -0.53,
+   "words of 5 signs": -1.22
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "planted_004",
+  "channel": "first sign of each line",
+  "host": "more_171",
+  "letters": 3997,
+  "answer": "message",
+  "score": 44.783,
+  "score from": "hidden channels",
+  "best channel": "first sign of each line",
+  "three best channels": {
+   "first sign of each line": 44.78,
+   "bottom up, over the line ends": -0.18,
+   "every 9 words, from word 2": -0.24
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "planted_005",
+  "channel": "last sign of each line",
+  "host": "more_145",
+  "letters": 3997,
+  "answer": "message",
+  "score": 52.345,
+  "score from": "hidden channels",
+  "best channel": "last sign of each line",
+  "three best channels": {
+   "last sign of each line": 52.35,
+   "last word of each line": 2.44,
+   "every 10 words, from word 8": -0.25
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_006",
+  "channel": "last sign of each line",
+  "host": "more_135",
+  "letters": 3997,
+  "answer": "message",
+  "score": 49.328,
+  "score from": "hidden channels",
+  "best channel": "last sign of each line",
+  "three best channels": {
+   "last sign of each line": 49.33,
+   "last word of each line": 3.69,
+   "ch or sh, every 1": 1.27
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign"
+  ]
+ },
+ {
+  "book": "planted_007",
+  "channel": "last sign of each line",
+  "host": "more_199",
+  "letters": 3997,
+  "answer": "message",
+  "score": 43.507,
+  "score from": "hidden channels",
+  "best channel": "last sign of each line",
+  "three best channels": {
+   "last sign of each line": 43.51,
+   "word ends in y or not, every 1": 3.11,
+   "words that start with ch or sh": -0.46
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_008",
+  "channel": "last sign of each line",
+  "host": "more_215",
+  "letters": 3997,
+  "answer": "message",
+  "score": 32.572,
+  "score from": "hidden channels",
+  "best channel": "last sign of each line",
+  "three best channels": {
+   "last sign of each line": 32.57,
+   "every 5 words, from word 2": 0.15,
+   "every 8 words, from word 3": -0.15
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "planted_009",
+  "channel": "first sign of each word",
+  "host": "more_157",
+  "letters": 26191,
+  "answer": "message",
+  "score": 79.661,
+  "score from": "hidden channels",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": 79.66,
+   "word length odd or even, every 1": 0.42,
+   "word starts with o or q, or not, every 2": 0.25
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_010",
+  "channel": "first sign of each word",
+  "host": "more_166",
+  "letters": 26191,
+  "answer": "message",
+  "score": 68.506,
+  "score from": "hidden channels",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": 68.51,
+   "word starts with o or q, or not, every 2": 1.41,
+   "k or t, every 1": 0.95
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "planted_011",
+  "channel": "first sign of each word",
+  "host": "more_169",
+  "letters": 26191,
+  "answer": "message",
+  "score": 78.88,
+  "score from": "hidden channels",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": 78.88,
+   "every 10 words, from word 1": 0.34,
+   "ch or sh, every 1": -0.15
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "planted_012",
+  "channel": "first sign of each word",
+  "host": "more_218",
+  "letters": 26191,
+  "answer": "message",
+  "score": 59.016,
+  "score from": "hidden channels",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": 59.02,
+   "k or t, every 2": -1.1,
+   "every 5 words, from word 2": -1.32
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "planted_013",
+  "channel": "last sign of each word",
+  "host": "more_190",
+  "letters": 26191,
+  "answer": "message",
+  "score": 75.957,
+  "score from": "hidden channels",
+  "best channel": "last sign of each word",
+  "three best channels": {
+   "last sign of each word": 75.96,
+   "word ends in y or not, every 1": 18.51,
+   "every 9 words, from word 5": -0.24
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "planted_014",
+  "channel": "last sign of each word",
+  "host": "more_181",
+  "letters": 26191,
+  "answer": "message",
+  "score": 52.453,
+  "score from": "hidden channels",
+  "best channel": "last sign of each word",
+  "three best channels": {
+   "last sign of each word": 52.45,
+   "word ends in y or not, every 1": 14.62,
+   "word long or short (5 signs or more), every 1": 10.65
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y"
+  ]
+ },
+ {
+  "book": "planted_015",
+  "channel": "last sign of each word",
+  "host": "more_206",
+  "letters": 26191,
+  "answer": "message",
+  "score": 30.698,
+  "score from": "hidden channels",
+  "best channel": "last sign of each word",
+  "three best channels": {
+   "last sign of each word": 30.7,
+   "word ends in y or not, every 1": 24.51,
+   "words of 3 signs": 1.48
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running"
+  ]
+ },
+ {
+  "book": "planted_016",
+  "channel": "last sign of each word",
+  "host": "more_220",
+  "letters": 26191,
+  "answer": "message",
+  "score": 31.183,
+  "score from": "hidden channels",
+  "best channel": "last sign of each word",
+  "three best channels": {
+   "last sign of each word": 31.18,
+   "word ends in y or not, every 1": 7.97,
+   "every 8 words, from word 8": 0.69
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "planted_017",
+  "channel": "word length odd or even, every 1",
+  "host": "more_204",
+  "letters": 6832,
+  "answer": "message",
+  "score": 255.256,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 255.26,
+   "word length odd or even, every 2": 91.9,
+   "k or t, every 1": 0.1
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_018",
+  "channel": "word length odd or even, every 1",
+  "host": "more_144",
+  "letters": 6832,
+  "answer": "message",
+  "score": 244.452,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 244.45,
+   "word length odd or even, every 2": 104.63,
+   "word long or short (5 signs or more), every 2": 0.95
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_019",
+  "channel": "word length odd or even, every 1",
+  "host": "more_208",
+  "letters": 6832,
+  "answer": "message",
+  "score": 245.426,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 245.43,
+   "word length odd or even, every 2": 98.41,
+   "every 3 words, from word 2": -1.27
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_020",
+  "channel": "word length odd or even, every 1",
+  "host": "more_187",
+  "letters": 6832,
+  "answer": "message",
+  "score": 145.335,
+  "score from": "hidden channels",
+  "best channel": "word length odd or even, every 1",
+  "three best channels": {
+   "word length odd or even, every 1": 145.33,
+   "word length odd or even, every 2": 47.1,
+   "every 7 words, from word 5": -0.6
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_021",
+  "channel": "word with or without a tall sign, every 1",
+  "host": "more_197",
+  "letters": 6832,
+  "answer": "message",
+  "score": 94.03,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 94.03,
+   "word with or without a tall sign, every 2": 49.75,
+   "word long or short (5 signs or more), every 1": -0.02
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_022",
+  "channel": "word with or without a tall sign, every 1",
+  "host": "more_184",
+  "letters": 6832,
+  "answer": "message",
+  "score": 135.758,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 135.76,
+   "word with or without a tall sign, every 2": 63.44,
+   "every 2 words, from word 2": -0.72
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_023",
+  "channel": "word with or without a tall sign, every 1",
+  "host": "more_179",
+  "letters": 6832,
+  "answer": "message",
+  "score": 127.693,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 127.69,
+   "word with or without a tall sign, every 2": 84.55,
+   "every 10 words, from word 9": -1.73
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_024",
+  "channel": "word with or without a tall sign, every 1",
+  "host": "more_185",
+  "letters": 6832,
+  "answer": "message",
+  "score": 160.597,
+  "score from": "hidden channels",
+  "best channel": "word with or without a tall sign, every 1",
+  "three best channels": {
+   "word with or without a tall sign, every 1": 160.6,
+   "word with or without a tall sign, every 2": 90.24,
+   "word long or short (5 signs or more), every 1": 2.84
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_025",
+  "channel": "ch or sh, every 1",
+  "host": "more_221",
+  "letters": 3203,
+  "answer": "message",
+  "score": 108.318,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 108.32,
+   "ch or sh, every 2": 62.07,
+   "ch or sh, every 4": 29.2
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_026",
+  "channel": "ch or sh, every 1",
+  "host": "more_207",
+  "letters": 3230,
+  "answer": "message",
+  "score": 79.971,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 79.97,
+   "ch or sh, every 2": 34.32,
+   "ch or sh, every 3": 25.04
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_027",
+  "channel": "ch or sh, every 1",
+  "host": "more_156",
+  "letters": 3652,
+  "answer": "message",
+  "score": 134.763,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 134.76,
+   "ch or sh, every 2": 65.26,
+   "ch or sh, every 3": 43.31
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_028",
+  "channel": "ch or sh, every 1",
+  "host": "more_150",
+  "letters": 2893,
+  "answer": "message",
+  "score": 117.272,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 117.27,
+   "ch or sh, every 2": 42.6,
+   "ch or sh, every 3": 23.34
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_029",
+  "channel": "e or ee, every 1",
+  "host": "more_200",
+  "letters": 746,
+  "answer": "message",
+  "score": 7.444,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": 7.44,
+   "y or dy, every 1": 4.84,
+   "e or ee, every 2": 2.22
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_030",
+  "channel": "e or ee, every 1",
+  "host": "more_198",
+  "letters": 676,
+  "answer": "message",
+  "score": 22.306,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": 22.31,
+   "e or ee, every 3": 6.19,
+   "e or ee, every 2": 3.59
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_031",
+  "channel": "e or ee, every 1",
+  "host": "more_161",
+  "letters": 817,
+  "answer": "message",
+  "score": 10.304,
+  "score from": "hidden channels",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": 10.3,
+   "e or ee, every 2": 3.12,
+   "e or ee, every 4": 2.86
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_032",
+  "channel": "e or ee, every 1",
+  "host": "more_172",
+  "letters": 257,
+  "answer": "no message",
+  "score": -0.966,
+  "score from": "hidden channels",
+  "best channel": "k or t, every 2",
+  "three best channels": {
+   "k or t, every 2": -0.97,
+   "e or ee, every 1": -1.2,
+   "k or t, every 1": -1.25
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "planted_033",
+  "channel": "second word of each line",
+  "host": "more_158",
+  "letters": 14953,
+  "answer": "message",
+  "score": 14.756,
+  "score from": "hidden channels",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": 14.76,
+   "first sign of the second word of each line": 7.03,
+   "last word of each line": 0.33
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_034",
+  "channel": "second word of each line",
+  "host": "more_216",
+  "letters": 13702,
+  "answer": "message",
+  "score": 19.878,
+  "score from": "hidden channels",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": 19.88,
+   "down the columns": 15.64,
+   "first sign of the second word of each line": 6.39
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_035",
+  "channel": "second word of each line",
+  "host": "more_180",
+  "letters": 13643,
+  "answer": "message",
+  "score": 11.402,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 11.4,
+   "second word of each line": 11.12,
+   "first sign of the second word of each line": 6.67
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y"
+  ]
+ },
+ {
+  "book": "planted_036",
+  "channel": "second word of each line",
+  "host": "more_224",
+  "letters": 13267,
+  "answer": "message",
+  "score": 14.52,
+  "score from": "hidden channels",
+  "best channel": "second word of each line",
+  "three best channels": {
+   "second word of each line": 14.52,
+   "down the columns": 12.36,
+   "first sign of the second word of each line": 5.27
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_037",
+  "channel": "every 7 words, from word 1",
+  "host": "more_155",
+  "letters": 11009,
+  "answer": "message",
+  "score": 9.929,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 9.93,
+   "ch or sh, every 1": 0.08,
+   "words of 6 signs": -0.03
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_038",
+  "channel": "every 7 words, from word 1",
+  "host": "more_196",
+  "letters": 12777,
+  "answer": "message",
+  "score": 7.951,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 7.95,
+   "words that start with o or q": 1.54,
+   "bottom up, over the line ends": 1.01
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_039",
+  "channel": "every 7 words, from word 1",
+  "host": "more_191",
+  "letters": 12918,
+  "answer": "message",
+  "score": 10.652,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 10.65,
+   "every 2 words, from word 1": -1.09,
+   "ch or sh, every 3": -1.18
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_040",
+  "channel": "every 7 words, from word 1",
+  "host": "more_170",
+  "letters": 10423,
+  "answer": "message",
+  "score": 12.789,
+  "score from": "hidden channels",
+  "best channel": "every 7 words, from word 1",
+  "three best channels": {
+   "every 7 words, from word 1": 12.79,
+   "k or t, every 3": -0.87,
+   "every 10 words, from word 5": -1.59
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_041",
+  "channel": "down the columns",
+  "host": "more_226",
+  "letters": 78679,
+  "answer": "message",
+  "score": 31.044,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 31.04,
+   "third word of each line": 22.35,
+   "first word of each line": 16.48
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "word length",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "look-alike earlier on the page",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_042",
+  "channel": "down the columns",
+  "host": "more_225",
+  "letters": 110500,
+  "answer": "message",
+  "score": 31.497,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 31.5,
+   "third word of each line": 23.98,
+   "first word of each line": 12.71
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_043",
+  "channel": "down the columns",
+  "host": "more_173",
+  "letters": 56338,
+  "answer": "message",
+  "score": 28.489,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 28.49,
+   "first word of each line": 19.63,
+   "third word of each line": 19.57
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "word length",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "look-alike earlier on the page",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_044",
+  "channel": "down the columns",
+  "host": "more_159",
+  "letters": 52991,
+  "answer": "message",
+  "score": 22.418,
+  "score from": "hidden channels",
+  "best channel": "down the columns",
+  "three best channels": {
+   "down the columns": 22.42,
+   "second word of each line": 9.65,
+   "first sign of the second word of each line": 7.15
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "look-alike earlier on the page",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_045",
+  "channel": "words of 5 signs",
+  "host": "more_210",
+  "letters": 14582,
+  "answer": "message",
+  "score": 13.893,
+  "score from": "hidden channels",
+  "best channel": "words of 5 signs",
+  "three best channels": {
+   "words of 5 signs": 13.89,
+   "word ends in y or not, every 1": -0.1,
+   "every 4 words, from word 1": -0.13
+  },
+  "outside what I was trained on": false,
+  "habits outside": []
+ },
+ {
+  "book": "planted_046",
+  "channel": "words of 5 signs",
+  "host": "more_143",
+  "letters": 10699,
+  "answer": "message",
+  "score": 13.535,
+  "score from": "hidden channels",
+  "best channel": "words of 5 signs",
+  "three best channels": {
+   "words of 5 signs": 13.53,
+   "every 10 words, from word 1": 0.98,
+   "word long or short (5 signs or more), every 1": 0.12
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "book": "planted_047",
+  "channel": "words of 5 signs",
+  "host": "more_183",
+  "letters": 11504,
+  "answer": "message",
+  "score": 11.53,
+  "score from": "hidden channels",
+  "best channel": "words of 5 signs",
+  "three best channels": {
+   "words of 5 signs": 11.53,
+   "words of 6 signs": 0.21,
+   "word with or without a tall sign, every 2": -0.24
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "line starts with d, s or y",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "book": "planted_048",
+  "channel": "words of 5 signs",
+  "host": "more_148",
+  "letters": 12978,
+  "answer": "message",
+  "score": 11.884,
+  "score from": "hidden channels",
+  "best channel": "words of 5 signs",
+  "three best channels": {
+   "words of 5 signs": 11.88,
+   "every 9 words, from word 2": -1.19,
+   "last word of each line": -1.52
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ }
+]

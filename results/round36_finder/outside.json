@@ -1,0 +1,889 @@
+[
+ {
+  "kind": "skribe, whole",
+  "message": false,
+  "words": 31436,
+  "book": "fakebooks/skribe_whole/seed_1",
+  "answer": "message",
+  "score": 7.334,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 7.33,
+   "every 7 words, from word 6": -1.08,
+   "words that start with o or q": -1.11
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line ends in m"
+  ]
+ },
+ {
+  "kind": "skribe, whole",
+  "message": false,
+  "words": 31436,
+  "book": "fakebooks/skribe_whole/seed_2",
+  "answer": "cannot tell",
+  "score": 1.451,
+  "score from": "running text",
+  "best channel": "word long or short (5 signs or more), every 2",
+  "three best channels": {
+   "word long or short (5 signs or more), every 2": 1.03,
+   "word long or short (5 signs or more), every 1": 0.54,
+   "every 8 words, from word 2": 0.47
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line ends in m"
+  ]
+ },
+ {
+  "kind": "skribe, whole",
+  "message": false,
+  "words": 31436,
+  "book": "fakebooks/skribe_whole/seed_3",
+  "answer": "cannot tell",
+  "score": 1.42,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 1.42,
+   "every 9 words, from word 2": 1.08,
+   "word long or short (5 signs or more), every 2": -0.64
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line ends in m",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "skribe, whole",
+  "message": false,
+  "words": 31436,
+  "book": "fakebooks/skribe_whole/seed_4",
+  "answer": "message",
+  "score": 4.713,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 4.71,
+   "words that start with a tall sign": -0.03,
+   "word long or short (5 signs or more), every 2": -0.51
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line ends in m"
+  ]
+ },
+ {
+  "kind": "skribe, whole",
+  "message": false,
+  "words": 31436,
+  "book": "fakebooks/skribe_whole/seed_5",
+  "answer": "message",
+  "score": 7.109,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 7.11,
+   "e or ee, every 3": 2.04,
+   "k or t, every 1": 0.21
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line ends in m",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "skribe, odd to even leaves",
+  "message": false,
+  "words": 16037,
+  "book": "fakebooks/skribe_odd/seed_1",
+  "answer": "cannot tell",
+  "score": 2.307,
+  "score from": "hidden channels",
+  "best channel": "y or dy, every 1",
+  "three best channels": {
+   "y or dy, every 1": 2.31,
+   "every 10 words, from word 10": -0.54,
+   "word long or short (5 signs or more), every 1": -1.21
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "near copies of the last ten words"
+  ]
+ },
+ {
+  "kind": "skribe, odd to even leaves",
+  "message": false,
+  "words": 16037,
+  "book": "fakebooks/skribe_odd/seed_2",
+  "answer": "cannot tell",
+  "score": 0.787,
+  "score from": "running text",
+  "best channel": "words that start with o or q",
+  "three best channels": {
+   "words that start with o or q": 0.12,
+   "last word but one of each line": -1.6,
+   "down the columns": -1.97
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words"
+  ]
+ },
+ {
+  "kind": "skribe, odd to even leaves",
+  "message": false,
+  "words": 16037,
+  "book": "fakebooks/skribe_odd/seed_3",
+  "answer": "cannot tell",
+  "score": 0.666,
+  "score from": "running text",
+  "best channel": "e or ee, every 1",
+  "three best channels": {
+   "e or ee, every 1": -0.79,
+   "every 4 words, from word 3": -1.22,
+   "word long or short (5 signs or more), every 2": -1.5
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "near copies of the last ten words"
+  ]
+ },
+ {
+  "kind": "skribe, odd to even leaves",
+  "message": false,
+  "words": 16037,
+  "book": "fakebooks/skribe_odd/seed_4",
+  "answer": "no message",
+  "score": 0.407,
+  "score from": "hidden channels",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": 0.41,
+   "word long or short (5 signs or more), every 1": -0.43,
+   "every 10 words, from word 8": -1.5
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "skribe, odd to even leaves",
+  "message": false,
+  "words": 16037,
+  "book": "fakebooks/skribe_odd/seed_5",
+  "answer": "no message",
+  "score": 0.282,
+  "score from": "hidden channels",
+  "best channel": "words that start with o or q",
+  "three best channels": {
+   "words that start with o or q": 0.28,
+   "first sign of each paragraph": -1.65,
+   "last sign of each line": -1.67
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "near copies of the last ten words"
+  ]
+ },
+ {
+  "kind": "our line maker",
+  "message": false,
+  "words": 33611,
+  "book": "fakebooks/linemaker2/seed_1",
+  "answer": "no message",
+  "score": -0.56,
+  "score from": "running text",
+  "best channel": "word with or without a tall sign, every 2",
+  "three best channels": {
+   "word with or without a tall sign, every 2": -1.01,
+   "word length odd or even, every 2": -1.5,
+   "word long or short (5 signs or more), every 2": -1.56
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "our line maker",
+  "message": false,
+  "words": 33611,
+  "book": "fakebooks/linemaker2/seed_2",
+  "answer": "cannot tell",
+  "score": 0.936,
+  "score from": "running text",
+  "best channel": "last word but one of each line",
+  "three best channels": {
+   "last word but one of each line": -0.42,
+   "ch or sh, every 2": -1.13,
+   "every 8 words, from word 3": -1.31
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "our line maker",
+  "message": false,
+  "words": 33611,
+  "book": "fakebooks/linemaker2/seed_3",
+  "answer": "message",
+  "score": 3.472,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 1",
+  "three best channels": {
+   "ch or sh, every 1": 3.47,
+   "word long or short (5 signs or more), every 2": 1.58,
+   "every 10 words, from word 10": -0.85
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "our line maker",
+  "message": false,
+  "words": 33611,
+  "book": "fakebooks/linemaker2/seed_4",
+  "answer": "cannot tell",
+  "score": 2.523,
+  "score from": "running text",
+  "best channel": "every 6 words, from word 3",
+  "three best channels": {
+   "every 6 words, from word 3": -0.78,
+   "every 10 words, from word 7": -0.95,
+   "words of 7 signs": -1.17
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "our line maker",
+  "message": false,
+  "words": 33611,
+  "book": "fakebooks/linemaker2/seed_5",
+  "answer": "message",
+  "score": 3.466,
+  "score from": "hidden channels",
+  "best channel": "word ends in y or not, every 1",
+  "three best channels": {
+   "word ends in y or not, every 1": 3.47,
+   "words that start with o or q": 0.65,
+   "word long or short (5 signs or more), every 1": -0.98
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "markelov copying program",
+  "message": false,
+  "words": 7231,
+  "book": "fakebooks/markelov/seed_1",
+  "answer": "no message",
+  "score": -0.179,
+  "score from": "hidden channels",
+  "best channel": "last word but one of each line",
+  "three best channels": {
+   "last word but one of each line": -0.18,
+   "every 5 words, from word 2": -0.4,
+   "first word of each line": -1.75
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "near copies of the last ten words",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "markelov copying program",
+  "message": false,
+  "words": 7231,
+  "book": "fakebooks/markelov/seed_2",
+  "answer": "cannot tell",
+  "score": 0.708,
+  "score from": "hidden channels",
+  "best channel": "words of 4 signs",
+  "three best channels": {
+   "words of 4 signs": 0.71,
+   "every 10 words, from word 8": -0.4,
+   "every 8 words, from word 3": -1.55
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "near copies of the last ten words",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "markelov copying program",
+  "message": false,
+  "words": 7231,
+  "book": "fakebooks/markelov/seed_3",
+  "answer": "cannot tell",
+  "score": 1.081,
+  "score from": "hidden channels",
+  "best channel": "last word but one of each line",
+  "three best channels": {
+   "last word but one of each line": 1.08,
+   "every 5 words, from word 4": 0.47,
+   "every 10 words, from word 4": -1.43
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "word length",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "near copies of the last ten words",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "markelov copying program",
+  "message": false,
+  "words": 7231,
+  "book": "fakebooks/markelov/seed_4",
+  "answer": "cannot tell",
+  "score": 1.163,
+  "score from": "running text",
+  "best channel": "third word of each line",
+  "three best channels": {
+   "third word of each line": 1.04,
+   "every 10 words, from word 10": 1.02,
+   "every 6 words, from word 5": 0.8
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "near copies of the last ten words",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "markelov copying program",
+  "message": false,
+  "words": 7231,
+  "book": "fakebooks/markelov/seed_5",
+  "answer": "cannot tell",
+  "score": 1.083,
+  "score from": "hidden channels",
+  "best channel": "every 4 words, from word 4",
+  "three best channels": {
+   "every 4 words, from word 4": 1.08,
+   "word with or without a tall sign, every 2": -0.2,
+   "every 5 words, from word 2": -1.5
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "near copies of the last ten words",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "Naibbe cipher",
+  "message": true,
+  "words": 34161,
+  "book": "fakebooks/naibbe/seed_1",
+  "answer": "cannot tell",
+  "score": 1.488,
+  "score from": "hidden channels",
+  "best channel": "ch or sh, every 3",
+  "three best channels": {
+   "ch or sh, every 3": 1.49,
+   "k or t, every 1": 1.07,
+   "word long or short (5 signs or more), every 1": -0.97
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "Naibbe cipher",
+  "message": true,
+  "words": 34161,
+  "book": "fakebooks/naibbe/seed_2",
+  "answer": "no message",
+  "score": -0.172,
+  "score from": "running text",
+  "best channel": "lines read there and back",
+  "three best channels": {
+   "lines read there and back": -0.23,
+   "every 10 words, from word 10": -1.96,
+   "words with no tall or bench sign": -1.96
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "Naibbe cipher",
+  "message": true,
+  "words": 34161,
+  "book": "fakebooks/naibbe/seed_3",
+  "answer": "cannot tell",
+  "score": 0.769,
+  "score from": "running text",
+  "best channel": "every 7 words, from word 4",
+  "three best channels": {
+   "every 7 words, from word 4": 0.09,
+   "k or t, every 1": -0.48,
+   "words of 7 signs": -1.1
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "Naibbe cipher",
+  "message": true,
+  "words": 34161,
+  "book": "fakebooks/naibbe/seed_4",
+  "answer": "cannot tell",
+  "score": 1.415,
+  "score from": "running text",
+  "best channel": "every 10 words, from word 5",
+  "three best channels": {
+   "every 10 words, from word 5": -0.66,
+   "every 4 words, from word 2": -1.13,
+   "word ends in y or not, every 2": -2.23
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "Naibbe cipher",
+  "message": true,
+  "words": 34161,
+  "book": "fakebooks/naibbe/seed_5",
+  "answer": "cannot tell",
+  "score": 0.874,
+  "score from": "running text",
+  "best channel": "ch or sh, every 2",
+  "three best channels": {
+   "ch or sh, every 2": -1.4,
+   "every 10 words, from word 1": -1.95,
+   "every 5 words, from word 2": -1.97
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "latin_0077_plants_pliny",
+  "answer": "message",
+  "score": 2.795,
+  "score from": "running text",
+  "best channel": "word ends in y or not, every 1",
+  "three best channels": {
+   "word ends in y or not, every 1": 1.39,
+   "last sign of each word": 1.32,
+   "every 2 words, from word 2": -0.79
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "german_1611_plants_mattioli",
+  "answer": "message",
+  "score": 22.489,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 18.2,
+   "every 2 words, from word 1": 14.14,
+   "words with no tall or bench sign": 9.88
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "italian_1568_plants_mattioli",
+  "answer": "message",
+  "score": 32.221,
+  "score from": "hidden channels",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 32.22,
+   "words with no tall or bench sign": 8.76,
+   "every 2 words, from word 2": 7.48
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "french_1557_plants_dodoens",
+  "answer": "message",
+  "score": 24.903,
+  "score from": "running text",
+  "best channel": "words that start with a tall sign",
+  "three best channels": {
+   "words that start with a tall sign": 15.45,
+   "words with no tall or bench sign": 14.77,
+   "first sign of each word": 14.75
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "greek_0065_plants_dioscorides",
+  "answer": "message",
+  "score": 17.579,
+  "score from": "running text",
+  "best channel": "word long or short (5 signs or more), every 1",
+  "three best channels": {
+   "word long or short (5 signs or more), every 1": 16.1,
+   "words with no tall or bench sign": 12.93,
+   "every 2 words, from word 2": 9.49
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "hebrew_1204_philosophy",
+  "answer": "message",
+  "score": 10.457,
+  "score from": "running text",
+  "best channel": "words of 2 signs",
+  "three best channels": {
+   "words of 2 signs": 9.23,
+   "words with no tall or bench sign": 8.25,
+   "every 2 words, from word 1": 5.2
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "spanish_1545_medicine_sevillana-medicina",
+  "answer": "message",
+  "score": 37.997,
+  "score from": "running text",
+  "best channel": "first sign of each word",
+  "three best channels": {
+   "first sign of each word": 25.65,
+   "words with no tall or bench sign": 22.6,
+   "every 2 words, from word 2": 17.14
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "czech_1920s_novel",
+  "answer": "message",
+  "score": 11.651,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 6.71,
+   "every 2 words, from word 1": 6.16,
+   "words with no tall or bench sign": 3.41
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 30049,
+  "book": "latin_1521_medicine",
+  "answer": "message",
+  "score": 10.948,
+  "score from": "running text",
+  "best channel": "words with no tall or bench sign",
+  "three best channels": {
+   "words with no tall or bench sign": 5.5,
+   "word long or short (5 signs or more), every 1": 4.79,
+   "every 2 words, from word 2": 4.75
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 25558,
+  "book": "latin_0400_cookery",
+  "answer": "message",
+  "score": 42.277,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 28.23,
+   "every 2 words, from word 1": 21.49,
+   "every 3 words, from word 3": 19.89
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "words seen once",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "joined Latin cookery and war",
+  "answer": "message",
+  "score": 41.394,
+  "score from": "running text",
+  "best channel": "every 3 words, from word 1",
+  "three best channels": {
+   "every 3 words, from word 1": 24.52,
+   "every 2 words, from word 2": 24.1,
+   "every 3 words, from word 3": 23.25
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "joined Latin medicine, herbs, animals",
+  "answer": "message",
+  "score": 11.079,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 4.23,
+   "words with no tall or bench sign": 4.18,
+   "every 2 words, from word 1": 2.96
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line ends in m",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "joined Italian and Venetian",
+  "answer": "message",
+  "score": 23.424,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 1",
+  "three best channels": {
+   "every 2 words, from word 1": 16.56,
+   "every 2 words, from word 2": 15.57,
+   "first sign of each word": 11.74
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "joined French",
+  "answer": "message",
+  "score": 25.58,
+  "score from": "running text",
+  "best channel": "every 2 words, from word 2",
+  "three best channels": {
+   "every 2 words, from word 2": 15.71,
+   "first sign of each word": 12.04,
+   "every 2 words, from word 1": 11.98
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "different words",
+   "words seen once",
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ },
+ {
+  "kind": "plain old book",
+  "message": true,
+  "words": 34161,
+  "book": "joined Spanish and Venetian",
+  "answer": "message",
+  "score": 14.816,
+  "score from": "running text",
+  "best channel": "words of 7 signs",
+  "three best channels": {
+   "words of 7 signs": 7.15,
+   "last sign of each word": 6.4,
+   "every 2 words, from word 1": 5.16
+  },
+  "outside what I was trained on": true,
+  "habits outside": [
+   "spread of word length",
+   "same word twice running",
+   "line starts with d, s or y",
+   "paragraph starts with a tall sign",
+   "line avoids the sign above"
+  ]
+ }
+]
