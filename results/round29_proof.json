@@ -1,0 +1,859 @@
+{
+ "1 recorded made-up books": {
+  "first plan, made-up set 1, P3": {
+   "recorded": 0.5304,
+   "now": 0.5304,
+   "p recorded": 9.999000099990002e-05,
+   "p now": 9.999000099990002e-05,
+   "same": true
+  },
+  "first plan, made-up set 1, P4": {
+   "recorded": 16.69,
+   "now": 16.69,
+   "p recorded": 9.999000099990002e-05,
+   "p now": 9.999000099990002e-05,
+   "same": true
+  },
+  "second plan, power set 3, H1a": {
+   "recorded": 1.09000630934282,
+   "now": 1.09000630934282,
+   "p recorded": 0.0005999400059994001,
+   "p now": 0.0005999400059994001,
+   "same": true
+  },
+  "second plan, power set 3, H1b": {
+   "recorded": 0.376604735817885,
+   "now": 0.376604735817885,
+   "p recorded": 0.1619190404797601,
+   "p now": 0.1619190404797601,
+   "same": true
+  },
+  "second plan, power set 3, T2": {
+   "recorded": 0.5255102040816326,
+   "now": 0.5255102040816326,
+   "p recorded": 9.999000099990002e-05,
+   "p now": 9.999000099990002e-05,
+   "same": true
+  },
+  "second plan, power set 3, T3": {
+   "recorded": 0.00510204081632653,
+   "now": 0.00510204081632653,
+   "p recorded": 9.999000099990002e-05,
+   "p now": 9.999000099990002e-05,
+   "same": true
+  },
+  "second plan, power set 3, T4": {
+   "recorded": 1.3634949296848844,
+   "now": 1.3634949296848844,
+   "p recorded": 9.999000099990002e-05,
+   "p now": 9.999000099990002e-05,
+   "same": true
+  },
+  "second plan, power set 3, T5": {
+   "recorded": 0.3333333333333333,
+   "now": 0.3333333333333333,
+   "p recorded": 0.0013998600139986002,
+   "p now": 0.0013998600139986002,
+   "same": true
+  },
+  "second plan, power set 3, T7": {
+   "recorded": 0.1935483870967742,
+   "now": 0.1935483870967742,
+   "p recorded": 9.999000099990002e-05,
+   "p now": 9.999000099990002e-05,
+   "same": true
+  },
+  "second plan, power set 3, T8": {
+   "recorded": 0.27893534922793417,
+   "now": 0.27893534922793417,
+   "p recorded": 0.008658008658008658,
+   "p now": 0.008658008658008658,
+   "same": true
+  },
+  "second plan, null set 103, H1a": {
+   "recorded": -0.0733673935190273,
+   "now": -0.0733673935190273,
+   "p recorded": 0.5505449455054494,
+   "p now": 0.5505449455054494,
+   "same": true
+  },
+  "second plan, null set 103, H1b": {
+   "recorded": 0.08086404901763389,
+   "now": 0.08086404901763389,
+   "p recorded": 0.4367816091954023,
+   "p now": 0.4367816091954023,
+   "same": true
+  },
+  "second plan, null set 103, T2": {
+   "recorded": 0.2149122807017544,
+   "now": 0.2149122807017544,
+   "p recorded": 0.027497250274972504,
+   "p now": 0.027497250274972504,
+   "same": true
+  },
+  "second plan, null set 103, T3": {
+   "recorded": 0.17543859649122806,
+   "now": 0.17543859649122806,
+   "p recorded": 0.698030196980302,
+   "p now": 0.698030196980302,
+   "same": true
+  },
+  "second plan, null set 103, T4": {
+   "recorded": 1.8500694904095427,
+   "now": 1.8500694904095427,
+   "p recorded": 0.6077392260773923,
+   "p now": 0.6077392260773923,
+   "same": true
+  },
+  "second plan, null set 103, T5": {
+   "recorded": 0.13457556935817805,
+   "now": 0.13457556935817805,
+   "p recorded": 0.937006299370063,
+   "p now": 0.937006299370063,
+   "same": true
+  },
+  "second plan, null set 103, T7": {
+   "recorded": 0.09900990099009901,
+   "now": 0.09900990099009901,
+   "p recorded": 0.00019998000199980003,
+   "p now": 0.00019998000199980003,
+   "same": true
+  },
+  "second plan, null set 103, T8": {
+   "recorded": -0.11725355523917827,
+   "now": -0.11725355523917827,
+   "p recorded": 0.8263157894736842,
+   "p now": 0.8263157894736842,
+   "same": true
+  }
+ },
+ "2 known books against their records": {
+  "Latin, line starts, letters one by one, as in the record": {
+   "recorded": {
+    "line ends original": "no",
+    "lines": 2002,
+    "paragraphs": 387,
+    "way 1": {
+     "pairs": 1228,
+     "seen": 0.06758957654723127,
+     "expected": 0.0653788749202139,
+     "shortfall": -0.0022107016270173753,
+     "ratio": 1.0338136994513172,
+     "shortfall range": [
+      -0.014845932245860102,
+      0.01042452899182535
+     ],
+     "ratio range": [
+      0.839681415664439,
+      1.2279459832381954
+     ],
+     "seen range": [
+      0.052793481206625234,
+      0.08238567188783731
+     ],
+     "shuffled, middle 95 of 100": [
+      0.05537459283387622,
+      0.07573289902280131
+     ],
+     "shuffled mean": 0.06575244299674268,
+     "in spreads": 0.3540660564714973,
+     "chance of so few": 0.6806387225548902,
+     "chance of so many": 0.3972055888223553
+    },
+    "way 4": {
+     "pairs": 1228,
+     "seen": 0.06758957654723127,
+     "expected": 0.06085437024972855,
+     "shortfall": -0.006735206297502722,
+     "ratio": 1.110677446333984,
+     "shortfall range": [
+      -0.01742863828781916,
+      0.003958225692813716
+     ],
+     "ratio range": [
+      0.9329570333094493,
+      1.2883978593585186
+     ],
+     "seen range": [
+      0.052793481206625234,
+      0.08238567188783731
+     ]
+    },
+    "scores": {
+     "s1": 1.0338136994513172,
+     "s2": 0.71085002270966,
+     "s3": 1.0626617360622814,
+     "s4": 0.014290363353017421,
+     "s7": 0.003810418549099248,
+     "s5": null,
+     "s6": 1.056361414427906,
+     "pairs": 1228,
+     "seen": 0.06758957654723127,
+     "expected": 0.0653788749202139
+    }
+   },
+   "now": {
+    "value": 1.0338,
+    "pairs": 1228,
+    "seen share": 0.0676,
+    "expected share": 0.0654,
+    "95% range": [
+     0.8397,
+     1.2279
+    ],
+    "p": 0.6852314768523148
+   }
+  },
+  "Latin, line starts, ch and sh as one sign, as in the frozen check": {
+   "recorded": {
+    "line ends original": "no",
+    "lines": 2002,
+    "paragraphs": 387,
+    "way 1": {
+     "pairs": 1228,
+     "seen": 0.06758957654723127,
+     "expected": 0.0653788749202139,
+     "shortfall": -0.0022107016270173753,
+     "ratio": 1.0338136994513172,
+     "shortfall range": [
+      -0.014845932245860102,
+      0.01042452899182535
+     ],
+     "ratio range": [
+      0.839681415664439,
+      1.2279459832381954
+     ],
+     "seen range": [
+      0.052793481206625234,
+      0.08238567188783731
+     ],
+     "shuffled, middle 95 of 100": [
+      0.05537459283387622,
+      0.07573289902280131
+     ],
+     "shuffled mean": 0.06575244299674268,
+     "in spreads": 0.3540660564714973,
+     "chance of so few": 0.6806387225548902,
+     "chance of so many": 0.3972055888223553
+    },
+    "way 4": {
+     "pairs": 1228,
+     "seen": 0.06758957654723127,
+     "expected": 0.06085437024972855,
+     "shortfall": -0.006735206297502722,
+     "ratio": 1.110677446333984,
+     "shortfall range": [
+      -0.01742863828781916,
+      0.003958225692813716
+     ],
+     "ratio range": [
+      0.9329570333094493,
+      1.2883978593585186
+     ],
+     "seen range": [
+      0.052793481206625234,
+      0.08238567188783731
+     ]
+    },
+    "scores": {
+     "s1": 1.0338136994513172,
+     "s2": 0.71085002270966,
+     "s3": 1.0626617360622814,
+     "s4": 0.014290363353017421,
+     "s7": 0.003810418549099248,
+     "s5": null,
+     "s6": 1.056361414427906,
+     "pairs": 1228,
+     "seen": 0.06758957654723127,
+     "expected": 0.0653788749202139
+    }
+   },
+   "now": {
+    "value": 1.0414,
+    "pairs": 1228,
+    "seen share": 0.0676,
+    "expected share": 0.0649,
+    "95% range": [
+     0.8467,
+     1.236
+    ],
+    "p": 0.7171282871712829
+   }
+  },
+  "our line maker, the tie inside a line": {
+   "recorded, low to high": [
+    0.2663,
+    0.2735
+   ],
+   "now": [
+    0.2735,
+    0.27,
+    0.2663,
+    0.2689,
+    0.2725
+   ]
+  },
+  "our line maker, the tie across a line end": {
+   "recorded, low to high": [
+    -0.0997,
+    0.0173
+   ],
+   "now": [
+    -0.0847,
+    -0.0918,
+    0.0173,
+    -0.0833,
+    -0.0997
+   ]
+  }
+ },
+ "3 page shape": {
+  "line pairs": [
+   513,
+   513
+  ],
+  "Currier B paragraphs": [
+   88,
+   89
+  ],
+  "recipe words": [
+   828,
+   832
+  ],
+  "sheets": [
+   [
+    [
+     "f6",
+     "f3",
+     5
+    ],
+    [
+     "f18",
+     "f23",
+     6
+    ],
+    [
+     "f19",
+     "f22",
+     6
+    ],
+    [
+     "f32",
+     "f25",
+     5
+    ],
+    [
+     "f36",
+     "f37",
+     3
+    ],
+    [
+     "f80",
+     "f79",
+     7
+    ],
+    [
+     "f116",
+     "f103",
+     8
+    ]
+   ],
+   [
+    [
+     "f6",
+     "f3",
+     5
+    ],
+    [
+     "f18",
+     "f23",
+     6
+    ],
+    [
+     "f19",
+     "f22",
+     6
+    ],
+    [
+     "f32",
+     "f25",
+     5
+    ],
+    [
+     "f36",
+     "f37",
+     3
+    ],
+    [
+     "f80",
+     "f79",
+     7
+    ],
+    [
+     "f116",
+     "f103",
+     8
+    ]
+   ]
+  ],
+  "ordinary last lines, whole book, from line lengths": {
+   "paragraphs": 601,
+   "one word": 3
+  },
+  "ordinary last lines, record against Latin in our page shape (sealed leaves left out)": [
+   {
+    "paragraphs": 601,
+    "one_word": 3,
+    "full": 46
+   },
+   {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 68
+   }
+  ]
+ },
+ "3 scores of known books": {
+  "latin/1": {
+   "P3": "not there",
+   "H1a": "not there",
+   "T8": "not there"
+  },
+  "latin/1 values": {
+   "P3": {
+    "answer": "not there",
+    "value": 0.9774,
+    "p": 0.46635336466353366,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "cannot be asked",
+    "value": null,
+    "p": null
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": 0.35736265680260626,
+    "p": 0.15658434156584342,
+    "partner ranks": [
+     "f6+f3: 3 of 5",
+     "f18+f23: 3 of 6",
+     "f19+f22: 5 of 6",
+     "f32+f25: 2 of 5",
+     "f36+f37: 1 of 3",
+     "f80+f79: 1 of 7",
+     "f116+f103: 5 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.0,
+    "p": 1.0,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": 0.09841016134391611,
+    "p": 0.025362318840579712,
+    "size": 832
+   }
+  },
+  "linemaker2/1": {
+   "P3": {
+    "answer": "not there",
+    "value": 0.9612,
+    "p": 0.36146385361463856,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "there",
+    "value": 16.47,
+    "p": 9.999000099990002e-05,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": 0.23417654870982504,
+    "p": 0.18338166183381663,
+    "partner ranks": [
+     "f6+f3: 5 of 5",
+     "f18+f23: 2 of 6",
+     "f19+f22: 2 of 6",
+     "f32+f25: 3 of 5",
+     "f36+f37: 1 of 3",
+     "f80+f79: 3 of 7",
+     "f116+f103: 2 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.018837078651685393,
+    "p": 0.025297470252974703,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": 0.009986182706377564,
+    "p": 0.2971014492753623,
+    "size": 826
+   }
+  },
+  "linemaker2/1 last lines": {
+   "paragraphs": 580,
+   "one word": 2,
+   "full": 66
+  },
+  "linemaker2/2": {
+   "P3": {
+    "answer": "not there",
+    "value": 1.0524,
+    "p": 0.7673232676732327,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "there",
+    "value": 17.86,
+    "p": 9.999000099990002e-05,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": -0.12989819047088036,
+    "p": 0.6735326467353264,
+    "partner ranks": [
+     "f6+f3: 3 of 5",
+     "f18+f23: 3 of 6",
+     "f19+f22: 5 of 6",
+     "f32+f25: 2 of 5",
+     "f36+f37: 3 of 3",
+     "f80+f79: 6 of 7",
+     "f116+f103: 3 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.0216,
+    "p": 0.063993600639936,
+    "size": 88
+   },
+   "T8": {
+    "answer": "not there",
+    "value": 0.0013469332499040534,
+    "p": 0.4601449275362319,
+    "size": 830
+   }
+  },
+  "linemaker2/2 last lines": {
+   "paragraphs": 580,
+   "one word": 2,
+   "full": 75
+  },
+  "linemaker2/3": {
+   "P3": {
+    "answer": "not there",
+    "value": 1.0312,
+    "p": 0.6848315168483151,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "there",
+    "value": 14.29,
+    "p": 9.999000099990002e-05,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": 0.21447414774443888,
+    "p": 0.258974102589741,
+    "partner ranks": [
+     "f6+f3: 3 of 5",
+     "f18+f23: 4 of 6",
+     "f19+f22: 4 of 6",
+     "f32+f25: 3 of 5",
+     "f36+f37: 1 of 3",
+     "f80+f79: 6 of 7",
+     "f116+f103: 7 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.026458426966292133,
+    "p": 0.0117988201179882,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": -0.01307389086292765,
+    "p": 0.782608695652174,
+    "size": 824
+   }
+  },
+  "linemaker2/3 last lines": {
+   "paragraphs": 580,
+   "one word": 2,
+   "full": 65
+  },
+  "linemaker2/4": {
+   "P3": {
+    "answer": "not there",
+    "value": 1.1589,
+    "p": 0.9573042695730427,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "shown",
+    "value": 21.25,
+    "p": 9.999000099990002e-05,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": -0.011236009337689519,
+    "p": 0.5178482151784821,
+    "partner ranks": [
+     "f6+f3: 5 of 5",
+     "f18+f23: 4 of 6",
+     "f19+f22: 2 of 6",
+     "f32+f25: 4 of 5",
+     "f36+f37: 1 of 3",
+     "f80+f79: 1 of 7",
+     "f116+f103: 7 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "shown",
+    "value": 0.0417561797752809,
+    "p": 0.008099190080991902,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": -0.0007456050290135623,
+    "p": 0.5543478260869565,
+    "size": 827
+   }
+  },
+  "linemaker2/4 last lines": {
+   "paragraphs": 580,
+   "one word": 2,
+   "full": 57
+  },
+  "linemaker2/5": {
+   "P3": {
+    "answer": "not there",
+    "value": 0.9285,
+    "p": 0.25947405259474055,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "there",
+    "value": 17.11,
+    "p": 9.999000099990002e-05,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": -0.30645203020383976,
+    "p": 0.89001099890011,
+    "partner ranks": [
+     "f6+f3: 3 of 5",
+     "f18+f23: 4 of 6",
+     "f19+f22: 4 of 6",
+     "f32+f25: 2 of 5",
+     "f36+f37: 3 of 3",
+     "f80+f79: 7 of 7",
+     "f116+f103: 7 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.0016719101123595511,
+    "p": 0.6403359664033597,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": -0.002734039699945878,
+    "p": 0.5833333333333334,
+    "size": 825
+   }
+  },
+  "linemaker2/5 last lines": {
+   "paragraphs": 580,
+   "one word": 2,
+   "full": 70
+  }
+ },
+ "4 every word shuffled": {
+  "linemaker2": {
+   "P3": {
+    "answer": "not there",
+    "value": 0.9048,
+    "p": 0.20527947205279473,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "not there",
+    "value": -0.67,
+    "p": 0.7387261273872613,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": 0.3064566547884368,
+    "p": 0.1331866813318668,
+    "partner ranks": [
+     "f6+f3: 2 of 5",
+     "f18+f23: 5 of 6",
+     "f19+f22: 2 of 6",
+     "f32+f25: 2 of 5",
+     "f36+f37: 3 of 3",
+     "f80+f79: 5 of 7",
+     "f116+f103: 1 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": -0.0032258426966292135,
+    "p": 1.0,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": -0.0017135310280999225,
+    "p": 0.6014492753623188,
+    "size": 829
+   }
+  },
+  "latin": {
+   "P3": {
+    "answer": "not there",
+    "value": 0.9871,
+    "p": 0.5108489151084892,
+    "pairs": 513
+   },
+   "P4": {
+    "answer": "cannot be asked",
+    "value": null,
+    "p": null
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": -0.2621591957515146,
+    "p": 0.834016598340166,
+    "partner ranks": [
+     "f6+f3: 3 of 5",
+     "f18+f23: 4 of 6",
+     "f19+f22: 3 of 6",
+     "f32+f25: 5 of 5",
+     "f36+f37: 3 of 3",
+     "f80+f79: 6 of 7",
+     "f116+f103: 1 of 8"
+    ],
+    "size": 7
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.0,
+    "p": 1.0,
+    "size": 89
+   },
+   "T8": {
+    "answer": "not there",
+    "value": 0.005039537575193119,
+    "p": 0.40942028985507245,
+    "size": 832
+   }
+  }
+ },
+ "5 what can be asked of part of a book": {
+  "even leaves (skribe_odd)": {
+   "P3": {
+    "answer": "not there",
+    "value": 0.9879,
+    "p": 0.43675632436756323,
+    "pairs": 1228
+   },
+   "P4": {
+    "answer": "shown",
+    "value": 35.42,
+    "p": 9.999000099990002e-05,
+    "choices kept": 4
+   },
+   "H1a": {
+    "answer": "cannot be asked",
+    "value": null,
+    "p": 1.0,
+    "partner ranks": [],
+    "size": 0
+   },
+   "T7": {
+    "answer": "not there",
+    "value": 0.0,
+    "p": 1.0,
+    "size": 54
+   },
+   "T8": {
+    "answer": "not there",
+    "value": 0.013352541823709912,
+    "p": 0.29004329004329005,
+    "size": 521
+   }
+  },
+  "Currier A plant pages of scribe 1, without f1 and f8 (markelov)": {
+   "P3": {
+    "answer": "not there",
+    "value": 1.0183,
+    "p": 0.6216378362163784,
+    "pairs": 774
+   },
+   "P4": {
+    "answer": "cannot be asked",
+    "value": null,
+    "p": null
+   },
+   "H1a": {
+    "answer": "not there",
+    "value": 0.10461189564401926,
+    "p": 0.3545645435456454,
+    "partner ranks": [
+     "f6+f3: 5 of 5",
+     "f18+f23: 2 of 6",
+     "f19+f22: 2 of 6",
+     "f32+f25: 3 of 5",
+     "f36+f37: 1 of 3"
+    ],
+    "size": 5
+   },
+   "T7": {
+    "answer": "cannot be asked",
+    "value": null,
+    "p": 1.0,
+    "size": 0
+   },
+   "T8": {
+    "answer": "cannot be asked",
+    "value": null,
+    "p": 1.0,
+    "size": 0
+   }
+  }
+ },
+ "chance of passing the sheet rule by luck": {
+  "7 sheets": 0.0715,
+  "the 5 plant sheets": 0.1007
+ },
+ "the lock held for": [
+  "skribe_whole",
+  "skribe_odd",
+  "markelov",
+  "naibbe"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "run": "20261228T150619Z-fakebooks_proof-a191",
+ "state": "finished",
+ "started": "2026-12-28T15:06:19+00:00",
+ "ended": "2026-12-28T15:07:58+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 29 proof: remake the recorded made-up books of the held-back plans from open pages",
+ "script": "src/fakebooks_proof.py",
+ "script_fingerprint": "a191b67bc5ac3401ebc9cfbd46996adbc20597f3cf2c2f5244e1be5ab4e90f93",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/fakebooks_proof.py": "a191b67bc5ac3401ebc9cfbd46996adbc20597f3cf2c2f5244e1be5ab4e90f93",
+  "src/fakebooks_read.py": "4a73611a62c869d6313ecd73c8b6bc0525570b45b970010d1a1010d7486a7475",
+  "src/fakebooks_score.py": "a52959dac3cf3980a7a0b404f51ed6d27fde2b1b0b06d17ec6e61864d438a64b",
+  "src/heldback2_core.py": "702f7e70f5540882295e699123cedd704410a16fbf9d5b08c6583a6174484b77",
+  "src/heldback2_fake.py": "d4d05b16adb08dc72af6b065d2791a69a6f1c13d2a53e826e87c871505705938",
+  "src/heldback_fake.py": "db976032684d5b53d2fe53bb74262d197baa6119980840ac82d951318b295da8",
+  "src/heldback_run.py": "5a0065226abd64575e20d62fb128a68cb65a30cc35a864dc29c48b4e5607e703",
+  "src/line_make.py": "94e35dec04adbdc1561b5668b25fae4a732c8c9d0363b62c0441baec72bffdd2",
+  "src/line_make2.py": "045bc1c657d9989661ce691362f81063f7665aa79d0fe37418fa40bc89dcdb06",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/pagetail_run.py": "83ed7d2b4f6e9bb12adcd6bf96d1723051186953cf75c9c2ad4cc37908f0b4e1",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd",
+  "src/sheet_core.py": "205364888eb4e14f1832f4aeb626afb2755020e756b9f14fbb5be7f7d63249ef"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/fakebooks_proof.py"
+ ],
+ "seed": 20261229,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round29_proof.json",
+   "fingerprint": "431d7f39408035afd6ca6d42f499a1f27281b364c0de942bf9a5b9d6f8517981"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 262,
+  "chain": "5636388f0721004e779e2dad22288d3e"
+ }
+}

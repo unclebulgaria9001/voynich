@@ -1,0 +1,69 @@
+{
+ "run": "20261228T150128Z-fakebooks_read-4a73",
+ "state": "finished",
+ "started": "2026-12-28T15:01:28+00:00",
+ "ended": "2026-12-28T15:02:06+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 29: tables for our own line maker, version 2",
+ "script": "src/fakebooks_read.py",
+ "script_fingerprint": "4a73611a62c869d6313ecd73c8b6bc0525570b45b970010d1a1010d7486a7475",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/fakebooks_read.py": "4a73611a62c869d6313ecd73c8b6bc0525570b45b970010d1a1010d7486a7475",
+  "src/line_make.py": "94e35dec04adbdc1561b5668b25fae4a732c8c9d0363b62c0441baec72bffdd2",
+  "src/line_make2.py": "045bc1c657d9989661ce691362f81063f7665aa79d0fe37418fa40bc89dcdb06",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/pagetail_run.py": "83ed7d2b4f6e9bb12adcd6bf96d1723051186953cf75c9c2ad4cc37908f0b4e1",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/fakebooks_read.py",
+  "linemaker2"
+ ],
+ "seed": 290000,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "data/outside/fakebooks/linemaker2/seed_1.tsv",
+   "fingerprint": "bd159e852965f886e2ea405522c85c2ecdebfd4c64fe3360ce17432c20803b71"
+  },
+  {
+   "path": "data/outside/fakebooks/linemaker2/seed_2.tsv",
+   "fingerprint": "683fca12fb4c9ceb01baa4611e568ff6e9db88ccdbfb75bd78a12bca3f706061"
+  },
+  {
+   "path": "data/outside/fakebooks/linemaker2/seed_3.tsv",
+   "fingerprint": "e63a785f709da2020fff3f4be34f19875bd750a695092b84d7072748742bdb86"
+  },
+  {
+   "path": "data/outside/fakebooks/linemaker2/seed_4.tsv",
+   "fingerprint": "f9b278783b767ccebf454f5cd173668c5057a2833a95feeea5eae61886c2c564"
+  },
+  {
+   "path": "data/outside/fakebooks/linemaker2/seed_5.tsv",
+   "fingerprint": "441f220709584e65ec687a8d2fc9c7ef46f0a8a902ebb2b6581a80407f0f286f"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 258,
+  "chain": "cb078c0f93edfda97fbfc5ab38e5db04"
+ }
+}
