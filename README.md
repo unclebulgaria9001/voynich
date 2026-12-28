@@ -107,7 +107,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,638 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,649 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -437,8 +437,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SHEET-AUDIT.md](SHEET-AUDIT.md) | A reading audit: which earlier results the sheet finding touches. Most are safe; five tests to re-run with whole sheets kept together. Now re-run where that was fair ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
-| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,638), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (383 rows) |
+| [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,649), how often each set of pages was used, and the rules since 26 December 2026 |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (384 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -498,6 +498,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND35.md](ROUND35.md) | Round 35: the 13 models again, with the hard goal only. All chose "show there is no message", by way of a finder that works |
 | [ROUND33.md](ROUND33.md) | Round 33: 13 AI models on the definition and the best path, with every answer in full |
 | [ROUND34-PLAN.md](ROUND34-PLAN.md) | Round 34: do our habits hold on a second typed copy, by another typist? Plan, marks and a trial on 440 books |
+| [ROUND34-RESULT.md](ROUND34-RESULT.md) | Round 34, run once: all 11 habits hold on the second copy, at nearly the same size. They are not one typist's slips |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md) | A third outside review by a fresh instance of the same AI model, given the inputs, code and outputs: pictures as part of a lock, the last page, labels, the paragraph-end work, a code check, its odds and what to do next, with what we did about each fault |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |

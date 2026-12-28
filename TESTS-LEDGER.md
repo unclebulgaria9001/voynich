@@ -4,7 +4,7 @@
 
 ## The answer
 
-We have run at least about 5,638 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
+We have run at least about 5,649 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
 The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
@@ -63,6 +63,8 @@ When this page was first written, only two write-ups used a correction for runni
 Update, 28 December 2026: the count on real medieval scribes ([SCRIBES-RESULT.md](SCRIBES-RESULT.md)) read no Voynich text and adds no test on the book. Update, 28 December 2026: the paragraph-ends measurement adds 12 tests on the book (1 counted, 11 reported; [PARAEND-RESULT.md](PARAEND-RESULT.md)). Its main number had been seen once before the plan was written, by an outside reviewer, so it is graded as a re-measurement, not a confirmation. That reviewer's own unplanned counts (four small scripts) are not included in the total. Update, 28 December 2026: nine claims now hold the grade "confirmed on fresh held-back data", from the one-time run of 27 December 2026 on 21 held-back leaves ([HELDBACK-RESULT.md](HELDBACK-RESULT.md)): first-plan claims 3 and 4, and second-plan tests H1a, T2, T3, T4, T5, T7 and T8. That run adds 27 tests on the book (14 counted, 13 reported only). The 21 leaves are now used. The sentence that follows is how things stood before that run. No claim is graded "confirmed on fresh held-back data". The 25 held-back leaves have never been opened for analysis. Every "confirmed" claim rests on the second half of the open leaves, and that half has now been used 11 times as a confirming set (by 9 write-ups), and by about 22 more write-ups that used all open leaves without a split. So it is no longer fresh.
 
 Update, 28 December 2026: Round 30, far word pairs, adds 1 counted test on the book (one verdict from two scores; cannot tell) ([ROUND30-RESULT.md](ROUND30-RESULT.md)).
+
+Update, 28 December 2026: Round 34, a second typed copy, adds 11 counted tests on the book (11 leads about the typing) and 1 reported figure ([ROUND34-RESULT.md](ROUND34-RESULT.md)).
 
 I read most write-ups in full, but the long panel-round pages (ROUND3.md to ROUND12.md and BRAINSTORM.md) were only skimmed by heading and keyword. A test count hidden in them would be missed.
 

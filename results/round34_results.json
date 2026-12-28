@@ -1,0 +1,168 @@
+{
+ "plan": "ROUND34-PLAN.md",
+ "plan fingerprint": "d1a0d34799ad36e4ac096a16408b910238b193c16f50703541ff6a98dee9227e",
+ "verdicts": {
+  "P3": "lead",
+  "P4": "lead",
+  "H1a": "lead",
+  "T2": "lead",
+  "T3": "lead",
+  "T4": "lead",
+  "T5": "lead",
+  "T7": "lead",
+  "T8": "lead",
+  "LINK": "lead",
+  "END": "lead"
+ },
+ "judged": {
+  "P3": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 1.0143112701252235
+  },
+  "P4": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 1.0534531693472091
+  },
+  "H1a": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 1.0374616012680955
+  },
+  "T2": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 0.9457718068019595
+  },
+  "T3": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 0.9497062187362797
+  },
+  "T4": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 1.076032472044684
+  },
+  "T5": {
+   "verdict": "lead",
+   "corrected p": 0.0010998900109989002,
+   "share of the first copy's size": 1.0203860132213645
+  },
+  "T7": {
+   "verdict": "lead",
+   "corrected p": 0.0011998800119988001,
+   "share of the first copy's size": 0.9856727366653752
+  },
+  "T8": {
+   "verdict": "lead",
+   "corrected p": 0.0036231884057971015,
+   "share of the first copy's size": 0.9825782818803092
+  },
+  "LINK": {
+   "verdict": "lead",
+   "corrected p": 0.0014992503748125937,
+   "share of the first copy's size": 0.9336042021747214
+  },
+  "END": {
+   "verdict": "lead",
+   "corrected p": 0.0014992503748125937,
+   "share of the first copy's size": 1.000476384004942
+  }
+ },
+ "second copy": {
+  "P3": {
+   "size": 0.4536,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "pairs": 506
+  },
+  "P4": {
+   "size": 22.27,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "choices kept": 4
+  },
+  "H1a": {
+   "size": 1.3680659675702151,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "how many": 7
+  },
+  "T2": {
+   "size": 0.10069747899159667,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "how many": 357
+  },
+  "T3": {
+   "size": 0.06363473389355742,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "how many": 357
+  },
+  "T4": {
+   "size": 0.49725344487502726,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "how many": 357
+  },
+  "T5": {
+   "size": 0.10459445481750002,
+   "p": 9.999000099990002e-05,
+   "floor met": true,
+   "how many": 665
+  },
+  "T7": {
+   "size": 0.06090449438202248,
+   "p": 0.00029997000299970003,
+   "floor met": true,
+   "how many": 89
+  },
+  "T8": {
+   "size": 0.44312463902307675,
+   "p": 0.0036231884057971015,
+   "floor met": true,
+   "how many": 819
+  },
+  "LINK": {
+   "size": 0.23032015667650377,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "pairs": 3710
+  },
+  "END": {
+   "size": 0.8469937754285912,
+   "p": 0.0004997501249375312,
+   "floor met": true,
+   "paragraphs": 650,
+   "one-word share": 0.016923076923076923,
+   "expected share": 0.11060384615384605
+  }
+ },
+ "first copy's sizes": {
+  "P3": 0.44720000000000004,
+  "P4": 21.14,
+  "H1a": 1.3186666050078575,
+  "T2": 0.10647122093023258,
+  "T3": 0.0670046511627907,
+  "T4": 0.4621175083407501,
+  "T5": 0.10250479079705799,
+  "T7": 0.06178977272727273,
+  "T8": 0.45098151179882795,
+  "LINK": 0.2467,
+  "END": 0.84659047326839
+ },
+ "ordinary last lines only (reported, no verdict)": {
+  "size": 0.9672136522352094,
+  "p": 0.0004997501249375312,
+  "floor met": true,
+  "paragraphs": 614,
+  "one-word share": 0.003257328990228013,
+  "expected share": 0.09935016286644985
+ },
+ "shuffles": 10000,
+ "pours": 2000,
+ "seed": 20261229
+}

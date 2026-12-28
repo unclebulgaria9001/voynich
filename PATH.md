@@ -52,7 +52,7 @@ Hardest to find first. The list is fixed before the finder is built.
 
 ## What stands on the way, and only there
 
-- **Do the habits hold on a second typed copy?** (Round 34, being built.) Step 4 needs a true list of habits.
+- **Do the habits hold on a second typed copy?** Yes, all eleven we asked about ([Round 34](ROUND34-RESULT.md)). Step 4 can use them.
 - **Far word pairs, again.** We had put this aside because the figure was seen in [Round 30](ROUND30-RESULT.md). It comes back as one part of the finder, with a new count: loose pairs, after every copied run of words is taken out.
 
 ## What we stop doing

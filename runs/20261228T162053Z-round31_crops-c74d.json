@@ -1,0 +1,45 @@
+{
+ "run": "20261228T162053Z-round31_crops-c74d",
+ "state": "finished",
+ "started": "2026-12-28T16:20:53+00:00",
+ "ended": "2026-12-28T16:20:54+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 31: cover the writing in the sample crops, places only",
+ "script": "src/round31_crops.py",
+ "script_fingerprint": "c74daaf124be37b68438a12aa300772a3d3120b24234f5d34601c51184e79e12",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/round31_crops.py": "c74daaf124be37b68438a12aa300772a3d3120b24234f5d34601c51184e79e12",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round31_crops.py",
+  "sample"
+ ],
+ "seed": 31,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 436,
+  "chain": "d74695d6c987c2a61c9c76b2c6ef8928"
+ }
+}
