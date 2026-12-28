@@ -2,7 +2,9 @@
 
 *28 December 2026. Drawn from the answers of 13 AI models ([ROUND33.md](ROUND33.md)). The words "A", "B" and "C" are explained in [SOLVED.md](SOLVED.md).*
 
-**We aim at C first: how the text was made.** 11 of the 13 models said so. B needs everything in C and more, and A has no lead at all.
+**The goal is A or B: read it, or show there is no message of the kinds we searched for.** Working out how the text was made (C) is only a stop on the way.
+
+*This page is being redrawn. Our first question let the models pick C as a goal, and 11 of 13 did. That was the easy road, and the fault was in our question. We are asking again with C ruled out as an answer. Until then the steps below stand, with step 3, the message finder, as the one that matters most: both A and B need it.*
 
 ```
  1 check the ground  ->  2 seal new counts  ->  4 one hand method, frozen  ->  5 decide

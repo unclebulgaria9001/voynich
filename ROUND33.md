@@ -6,6 +6,8 @@
 
 **Aim first at how the text was made. 11 of 13 said so; 2 said "no message" first; none said "read it" first.**
 
+*Note, added the same day: our brief offered "how it was made" as one of three goals, and that is the easiest one. It is not what this project is for. The goal is to read the book or show there is no message. We are asking the 13 again with that made plain.*
+
 What we took from it is in two pages: [SOLVED.md](SOLVED.md) (the definition) and [PATH.md](PATH.md) (the steps).
 
 ## The odds they gave

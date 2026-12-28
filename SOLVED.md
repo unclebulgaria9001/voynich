@@ -1,14 +1,16 @@
 # What "solved" would mean
 
-*Version 2, 28 December 2026. We wrote a first draft, 13 AI models looked for holes in it ([ROUND33.md](ROUND33.md)), and this is the mended version. None of the three claims is met today.*
+*Version 3, 28 December 2026. We wrote a first draft and 13 AI models looked for holes in it ([ROUND33.md](ROUND33.md)). Version 3 makes the goal harder: working out how the text was made does not count as solving it. Nothing here is met today.*
 
-There are three different claims. Each needs its own proof.
+**Solved means one of two things: we can read it (A), or we can show there is no message of the kinds we searched for (B).**
 
-| Claim | In plain words |
-|---|---|
-| **A. Read** | We can say what it says |
-| **B. No message found** | A method with no message explains what we can measure, and a search that is known to work finds no message of the kinds we listed |
-| **C. How it was made** | We can say how the text was put on the page, but not whether it says anything |
+Working out how the text was made (C) is a stop on the way. It is only worth doing where it helps A or B.
+
+| Claim | In plain words | Solved? |
+|---|---|---|
+| **A. Read** | We can say what it says | Yes |
+| **B. No message found** | A method with no message explains what we can measure, and a search that is known to work finds no message of the kinds we listed | Yes |
+| **C. How it was made** | We can say how the text was put on the page, but not whether it says anything | **No.** A stop on the way |
 
 ## A. Read: all of these
 
