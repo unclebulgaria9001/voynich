@@ -49,6 +49,16 @@ singly and as a Latin+Italian+German blend and a Latin+Hebrew blend:
   fakes (should not read back), and a true verbose-cipher-of-Latin of the same length (should read back —
   the power check).
 
+## Added 27 December 2026, after the first half of the gate and before any manuscript run
+
+The gate ([ROUND22-GATE.md](ROUND22-GATE.md)) showed that a wrong grouping can score almost as well as a right one,
+because it has more signs to fit with. So one more mark is added to "reads back", for every manuscript run:
+
+- **Half-and-half check.** Fit the letter map on the first half of the text only, then read the second half with
+  that map and score it with a separate model of that language. To count, the second half must score closer to a
+  real text of that language than to a random map: at least halfway between the two. On the made-up ciphers a right
+  grouping reached the real-text score and a wrong one stayed well short of halfway.
+
 ## Verdict
 
 - **lead** — the manuscript reads back in some base language or blend, above all controls, and the hit
