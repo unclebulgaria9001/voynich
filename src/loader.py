@@ -29,6 +29,7 @@ SECTIONS = {"H": "herbal", "A": "astronomical", "C": "cosmological", "Z": "zodia
 HEADER = re.compile(r"^<(f\w+)>\s*(?:<!\s*(.*?)\s*>)?\s*$")
 LOCUS = re.compile(r"^<(f\w+)\.(\w+),(.)([A-Z][a-z0-9])(?:;\w)?>\s*(.*)$")
 RARE = re.compile(r"@(\d{3});")
+CHOICE = chr(0xF8FF)   # private sign, used only inside parse_extra
 
 # EVA letter groups that are usually one written sign.
 GLYPH = re.compile(r"cth|ckh|cph|cfh|ch|sh|.", re.S)
@@ -47,6 +48,11 @@ class Line:
     starts_paragraph: bool = False
     ends_paragraph: bool = False
     hands: list = field(default_factory=list)  # one per word; differs only on f115r
+    # Added 2026-12-28, kept out of comparing and printing so that nothing older changes:
+    tag: str = field(default="", compare=False, repr=False)       # the raw tag, e.g. "f1r.2,+P0"
+    row_mark: str = field(default="", compare=False, repr=False)  # how the line sits against the one before: @+*=&~/!
+    marks: list = field(default_factory=list, compare=False, repr=False)  # beside gaps: "-" for <->, "~" for <~>, else ""
+    other_readings: list = field(default_factory=list, compare=False, repr=False)  # one per word: True if [a:b] is in it
 
 
 @dataclass
@@ -117,6 +123,22 @@ def parse_text(raw, commas="split"):
     return words, gaps, tags
 
 
+def parse_extra(raw, commas, words, gaps):
+    """What parse_text drops: (drawing mark beside each gap, whether each word had other readings)."""
+    marks = ["-" if gap == "-" else "" for gap in gaps]
+    other = [False] * len(words)
+    text = re.sub(r"<!.*?>", "", raw)
+    if "<~>" in text:                      # read again with <-> as a plain space: only <~> still shows as "-"
+        again = parse_text(text.replace("<->", "."), commas)[1]
+        marks = ["~" if gap == "-" else mark for gap, mark in zip(again, marks, strict=True)]
+    if "[" in text:                        # read again with a private sign in front of each choice
+        again = parse_text(re.sub(r"\[(?=[^\]:]*:)", CHOICE + "[", text), commas)[0]
+        other = [CHOICE in w for w in again]
+        if [w.replace(CHOICE, "") for w in again] != words:
+            raise ValueError(f"other readings not understood in {raw!r}")
+    return marks, other
+
+
 def parse(text, commas="split"):
     """Whole file text -> list of Page, in file order, nothing left out."""
     pages, state = [], {}
@@ -134,7 +156,7 @@ def parse(text, commas="split"):
         locus = LOCUS.match(raw)
         if not locus:
             raise ValueError(f"line {n} not understood: {raw[:80]!r}")
-        page_name, number, _, kind, body = locus.groups()
+        page_name, number, row_mark, kind, body = locus.groups()
         page = pages[-1]
         if page.name != page_name:
             raise ValueError(f"line {n}: {page_name} found under header {page.name}")
@@ -148,9 +170,11 @@ def parse(text, commas="split"):
         for at, var, value in tags:            # tag after the last word
             if at >= len(words):
                 state[var] = value
+        marks, other = parse_extra(body, commas, words, gaps)
         page.lines.append(Line(page_name, number, kind, words, gaps, page.section, page.language,
                                hands[0] if hands else page.hand,
-                               "<%>" in body, "<$>" in body, hands))
+                               "<%>" in body, "<$>" in body, hands,
+                               raw[1:raw.index(">")], row_mark, marks, other))
     return pages
 
 

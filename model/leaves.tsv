@@ -1,0 +1,117 @@
+leaf	sheet	partner_leaf	position_in_quire	present_or_missing	foldout	loader_leaf	release_state	release_date
+f1	q01s1	f8	1	present	no	f1	open from the start	
+f2	q01s2	f7	2	present	no	f2	open from the start	
+f3	q01s3	f6	3	present	no	f3	open from the start	
+f4	q01s4	f5	4	present	no	f4	open from the start	
+f5	q01s4	f4	5	present	no	f5	open from the start	
+f6	q01s3	f3	6	present	no	f6	held back, then opened	2026-12-27
+f7	q01s2	f2	7	present	no	f7	open from the start	
+f8	q01s1	f1	8	present	no	f8	held back as reserve, then opened	2026-12-28
+f9	q02s1	f16	1	present	no	f9	open from the start	
+f10	q02s2	f15	2	present	no	f10	open from the start	
+f11	q02s3	f14	3	present	no	f11	open from the start	
+f12	q02s4	f13	4	missing	no			
+f13	q02s4	f12	5	present	no	f13	open from the start	
+f14	q02s3	f11	6	present	no	f14	open from the start	
+f15	q02s2	f10	7	present	no	f15	open from the start	
+f16	q02s1	f9	8	present	no	f16	open from the start	
+f17	q03s1	f24	1	present	no	f17	open from the start	
+f18	q03s2	f23	2	present	no	f18	held back, then opened	2026-12-27
+f19	q03s3	f22	3	present	no	f19	held back, then opened	2026-12-27
+f20	q03s4	f21	4	present	no	f20	open from the start	
+f21	q03s4	f20	5	present	no	f21	open from the start	
+f22	q03s3	f19	6	present	no	f22	open from the start	
+f23	q03s2	f18	7	present	no	f23	open from the start	
+f24	q03s1	f17	8	present	no	f24	open from the start	
+f25	q04s1	f32	1	present	no	f25	open from the start	
+f26	q04s2	f31	2	present	no	f26	open from the start	
+f27	q04s3	f30	3	present	no	f27	open from the start	
+f28	q04s4	f29	4	present	no	f28	open from the start	
+f29	q04s4	f28	5	present	no	f29	open from the start	
+f30	q04s3	f27	6	present	no	f30	open from the start	
+f31	q04s2	f26	7	present	no	f31	held back, then opened	2026-12-27
+f32	q04s1	f25	8	present	no	f32	held back, then opened	2026-12-27
+f33	q05s1	f40	1	present	no	f33	open from the start	
+f34	q05s2	f39	2	present	no	f34	open from the start	
+f35	q05s3	f38	3	present	no	f35	open from the start	
+f36	q05s4	f37	4	present	no	f36	held back, then opened	2026-12-27
+f37	q05s4	f36	5	present	no	f37	open from the start	
+f38	q05s3	f35	6	present	no	f38	open from the start	
+f39	q05s2	f34	7	present	no	f39	open from the start	
+f40	q05s1	f33	8	present	no	f40	open from the start	
+f41	q06s1	f48	1	present	no	f41	open from the start	
+f42	q06s2	f47	2	present	no	f42	held back, then opened	2026-12-27
+f43	q06s3	f46	3	present	no	f43	open from the start	
+f44	q06s4	f45	4	present	no	f44	held back, then opened	2026-12-27
+f45	q06s4	f44	5	present	no	f45	held back, then opened	2026-12-27
+f46	q06s3	f43	6	present	no	f46	held back, then opened	2026-12-27
+f47	q06s2	f42	7	present	no	f47	held back, then opened	2026-12-27
+f48	q06s1	f41	8	present	no	f48	held back as reserve, then opened	2026-12-28
+f49	q07s1	f56	1	present	no	f49	held back as reserve, then opened	2026-12-28
+f50	q07s2	f55	2	present	no	f50	held back, then opened	2026-12-27
+f51	q07s3	f54	3	present	no	f51	held back as reserve, then opened	2026-12-28
+f52	q07s4	f53	4	present	no	f52	open from the start	
+f53	q07s4	f52	5	present	no	f53	open from the start	
+f54	q07s3	f51	6	present	no	f54	open from the start	
+f55	q07s2	f50	7	present	no	f55	open from the start	
+f56	q07s1	f49	8	present	no	f56	open from the start	
+f57	q08s1	f66	1	present	no	f57	open from the start	
+f58	q08s2	f65	2	present	no	f58	open from the start	
+f59	q08s3	f64	3	missing	no			
+f60	q08s4	f63	4	missing	no			
+f61	q08s5	f62	5	missing	no			
+f62	q08s5	f61	6	missing	no			
+f63	q08s4	f60	7	missing	no			
+f64	q08s3	f59	8	missing	no			
+f65	q08s2	f58	9	present	no	f65	open from the start	
+f66	q08s1	f57	10	present	no	f66	open from the start	
+f67	q09s1	f68	1	present	yes	f67	open from the start	
+f68	q09s1	f67	2	present	yes	f68	open from the start	
+f69	q10s1	f70	1	present	yes	f69	held back, then opened	2026-12-27
+f70	q10s1	f69	2	present	yes	f70	open from the start	
+f71	q11s1	f72	1	present	no	f71	open from the start	
+f72	q11s1	f71	2	present	yes	f72	held back, then opened	2026-12-27
+f73	q12s1	f74	1	present	no	f73	open from the start	
+f74	q12s1	f73	2	missing	no			
+f75	q13s1	f84	1	present	no	f75	open from the start	
+f76	q13s2	f83	2	present	no	f76	open from the start	
+f77	q13s3	f82	3	present	no	f77	open from the start	
+f78	q13s4	f81	4	present	no	f78	open from the start	
+f79	q13s5	f80	5	present	no	f79	open from the start	
+f80	q13s5	f79	6	present	no	f80	held back, then opened	2026-12-27
+f81	q13s4	f78	7	present	no	f81	open from the start	
+f82	q13s3	f77	8	present	no	f82	open from the start	
+f83	q13s2	f76	9	present	no	f83	held back, then opened	2026-12-27
+f84	q13s1	f75	10	present	no	f84	open from the start	
+f85	q14s1	f86	1	present	yes	f85-86	open from the start	
+f86	q14s1	f85	2	present	yes	f85-86	open from the start	
+f87	q15s1	f90	1	present	no	f87	open from the start	
+f88	q15s2	f89	2	present	no	f88	open from the start	
+f89	q15s2	f88	3	present	yes	f89	open from the start	
+f90	q15s1	f87	4	present	yes	f90	open from the start	
+f91	q16s1	f92	1	missing	no			
+f92	q16s1	f91	2	missing	no			
+f93	q17s1	f96	1	present	no	f93	open from the start	
+f94	q17s2	f95	2	present	no	f94	open from the start	
+f95	q17s2	f94	3	present	yes	f95	open from the start	
+f96	q17s1	f93	4	present	no	f96	open from the start	
+f97	q18s1	f98	1	missing	no			
+f98	q18s1	f97	2	missing	no			
+f99	q19s1	f102	1	present	no	f99	held back, then opened	2026-12-27
+f100	q19s2	f101	2	present	no	f100	open from the start	
+f101	q19s2	f100	3	present	no	f101	open from the start	
+f102	q19s1	f99	4	present	yes	f102	held back, then opened	2026-12-27
+f103	q20s1	f116	1	present	no	f103	open from the start	
+f104	q20s2	f115	2	present	no	f104	open from the start	
+f105	q20s3	f114	3	present	no	f105	held back, then opened	2026-12-27
+f106	q20s4	f113	4	present	no	f106	open from the start	
+f107	q20s5	f112	5	present	no	f107	open from the start	
+f108	q20s6	f111	6	present	no	f108	open from the start	
+f109	q20s7	f110	7	missing	no			
+f110	q20s7	f109	8	missing	no			
+f111	q20s6	f108	9	present	no	f111	open from the start	
+f112	q20s5	f107	10	present	no	f112	open from the start	
+f113	q20s4	f106	11	present	no	f113	open from the start	
+f114	q20s3	f105	12	present	no	f114	held back, then opened	2026-12-27
+f115	q20s2	f104	13	present	no	f115	open from the start	
+f116	q20s1	f103	14	present	no	f116	held back, then opened	2026-12-27

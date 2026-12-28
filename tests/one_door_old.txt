@@ -1,0 +1,33 @@
+# Scripts that name a file holding the text and are not the door. Do not add new ones. script, tab, reason
+src/a_check_run.py	old, already run; must move to the door before any new use
+src/altlines_plan.py	old, already run; must move to the door before any new use
+src/checksums.py	old, already run; must move to the door before any new use
+src/flair_real.py	old, already run; must move to the door before any new use
+src/gaps.py	old, already run; must move to the door before any new use
+src/grid_robust_run.py	old, already run; must move to the door before any new use
+src/heldback2_real.py	old, already run; must move to the door before any new use
+src/heldback_review_guard.py	old, already run; must move to the door before any new use
+src/ink_run.py	old, already run; must move to the door before any new use
+src/linestarts_common.py	old, already run; must move to the door before any new use
+src/make_holdout.py	old, already run; must move to the door before any new use
+src/model_texts.py	only names the path in a note; never opens the file
+src/paraend_ink.py	old, already run; must move to the door before any new use
+src/paraend_ms.py	old, already run; must move to the door before any new use
+src/paraend_sim.py	old, already run; must move to the door before any new use
+src/relay_pass1_checks.py	old, already run; must move to the door before any new use
+src/relay_pass2_checks.py	old, already run; must move to the door before any new use
+src/relay_pass3_checks.py	old, already run; must move to the door before any new use
+src/relay_pass5_checks.py	old, already run; must move to the door before any new use
+src/relay_pass5_checks2.py	old, already run; must move to the door before any new use
+src/relay_pass6_checks.py	old, already run; must move to the door before any new use
+src/relay_pass6_checks2.py	old, already run; must move to the door before any new use
+src/resheet_plan.py	old, already run; must move to the door before any new use
+src/returns_texts.py	old, already run; must move to the door before any new use
+src/strokes_e.py	old, already run; must move to the door before any new use
+src/strokes_run.py	old, already run; must move to the door before any new use
+src/under2_repro.py	old, already run; must move to the door before any new use
+src/under2_run.py	old, already run; must move to the door before any new use
+src/under_run.py	old, already run; must move to the door before any new use
+src/width_run.py	old, already run; must move to the door before any new use
+src/word_index.py	old, already run; must move to the door before any new use
+tests/test_all.py	old, already run; must move to the door before any new use

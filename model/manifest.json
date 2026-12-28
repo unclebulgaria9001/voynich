@@ -1,0 +1,98 @@
+{
+ "build": 1,
+ "made": "2026-12-28T14:16:58+00:00",
+ "inputs": {
+  "typed copy": {
+   "name": "ZL3b-n.txt",
+   "version": "ZL3b",
+   "fingerprint": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "outside word-position map": {
+   "name": "Voynich glyph map, words.tsv (open leaves only)",
+   "version": "snapshot of 22 November 2026",
+   "fingerprint": "665b893688e6feaa43169b1e58fe6a199008941a98429a7295910d9b5935a9b1"
+  },
+  "sheet table": {
+   "name": "data/structure/bifolios.tsv",
+   "fingerprint": "8f336511dafbd9604e7838bb9f4a1c2a8f27505c412c1961bd18c4fc1adcbf30"
+  },
+  "held-back list": {
+   "name": "data/holdout.json",
+   "fingerprint": "315d8c4ec523a766a13b81f798f19c9cbaa346c71fe81301f3911f014ddbf40e"
+  },
+  "reserve leaves": {
+   "name": "results/heldback_reserve.json",
+   "fingerprint": "966e5bf3e6ef7311315f41db88163057dac27e7c2685cb1174cbd0337a316bfe"
+  },
+  "photograph list": {
+   "name": "data/images/index.json",
+   "fingerprint": "771a9c056819e4f669770c984066a804bb629debea2e1e991cf79d1ba7be3e6a"
+  }
+ },
+ "code": {
+  "src/model_build.py": "e45afc93d08509ba0a4b4be6adc9f1feccd6a32a6fa2af215c57e3ff877287b4",
+  "src/book.py": "4d26c7c4104c5fcdf633482a5f12566dd5a9c4e50d13dcba64e57c02ab7cc899",
+  "src/loader.py": "1ec3867919ca52708ff27f96a9bf9cd409e99878cea0bc5683cc8b9e983d9e7d"
+ },
+ "tables": {
+  "sheets": {
+   "rows": 58,
+   "fingerprint": "8a3558891a445683265669b5c6c876fb221706acc4db68e14ec301c21d90d0ce"
+  },
+  "leaves": {
+   "rows": 116,
+   "fingerprint": "756ce01ecf833ff3b57fad2ac6c553298a8ed76b7127c525fb7d0220293bd977"
+  },
+  "pages": {
+   "rows": 227,
+   "fingerprint": "f65f695e06db1d7ec016cba83665642a0f16cf6a1b47ec617ede5c852029e2cb"
+  },
+  "photos": {
+   "rows": 213,
+   "fingerprint": "722100be3e55e35158491d76a7c529fa8d9c19286e970c50e16fa4c9dd647434"
+  },
+  "lines": {
+   "rows": 5385,
+   "fingerprint": "bcbe00207941a79098c00c76127ca1cffbd5bfb3eabcffbc4ac2bdfc4ae2bf0a"
+  },
+  "blocks": {
+   "rows": 1997,
+   "fingerprint": "035d50b71e67e2cf71bfcb8d6914caadd895ae29e46e789553957434074d949d"
+  },
+  "scribe_spans": {
+   "rows": 2,
+   "fingerprint": "9719d3e2a5ea4e7481868eff69f84cb0d131e96a9787ec6aba145d6f3b7aff55"
+  },
+  "ink": {
+   "rows": 23029,
+   "fingerprint": "4bec057486003e3ed19da7dc086021d9ce5dfb14981381b1d7a263a03372f170"
+  }
+ },
+ "ink_match_by_trust": {
+  "owner-traced": {
+   "same": 230,
+   "differs": 46,
+   "none": 0
+  },
+  "owner-answered": {
+   "same": 82,
+   "differs": 27,
+   "none": 0
+  },
+  "auto-placed": {
+   "same": 11438,
+   "differs": 21,
+   "none": 0
+  },
+  "auto-checked": {
+   "same": 7309,
+   "differs": 19,
+   "none": 0
+  },
+  "auto": {
+   "same": 3852,
+   "differs": 5,
+   "none": 0
+  }
+ }
+}

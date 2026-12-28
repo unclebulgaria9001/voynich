@@ -28,7 +28,7 @@
 
 | Layer | Files | State on 28 December 2026 |
 |---|---|---|
-| 1 and 3, the book and the writing | `model/sheets`, `leaves`, `pages`, `photos`, `lines`, `blocks`, `scribe_spans` | being built |
+| 1 and 3, the book and the writing | [sheets](model/sheets.tsv) 58, [leaves](model/leaves.tsv) 116, [pages](model/pages.tsv) 227, [photos](model/photos.tsv) 213, [lines](model/lines.tsv) 5,385, [blocks](model/blocks.tsv) 1,997, [scribe changes](model/scribe_spans.tsv) 2, and [one card for each page](model/cards/INDEX.md) | first version, 24 checks pass. What each column means: [TABLES.md](model/TABLES.md) |
 | 2, the pictures | `model/pictures/` | not started; needs its own plan (plants drawn twice) |
 | 4, our tests | [findings.csv](model/findings.csv), [runs.csv](model/runs.csv), [run_files.csv](model/run_files.csv) | first version |
 | 4, comparison texts | [texts.csv](model/texts.csv) | first version |
@@ -56,7 +56,14 @@ An older map is in [graph/](graph/README.md). It stops at 24 December. The table
 | Tables of words on disk would be a second, unlogged door to the text | No words are stored; one door |
 | Do not trace every old run | Partly followed. A script made a first pass over all 379 tries in minutes, so it is kept, with a column that says how sure each link is. Nobody will dig through the uncertain ones unless a finding rests on them |
 | Do not make new idea and finding tables; one exists in `graph/` | Not followed. The old map stops at 24 December and does not know the later corrections. The new tables take its place |
-| Seven scripts read the outside word-position file directly, not two | They go on a written list and must use the door before any new use |
+| Seven scripts read the outside word-position file directly, not two | A search found 32 scripts that name a text file directly. They are on a [written list](tests/one_door_old.txt) and must use the door before any new use |
+
+## Weak spots we know about
+
+- The one-door check cannot yet see a script that calls the old loader itself instead of the door.
+- While the door was being built, the text files were read twice without a log line: once to count format marks in the two typed copies, and once to check the columns of the outside word-position file. No manuscript word was printed and nothing was measured.
+- The loader now keeps four more facts for each line. Every older field is unchanged (checked in 24 combinations), but its fingerprint is new, so an old frozen script that checks the fingerprint will refuse to run. The older loader is in this repository's history.
+- For 15 photographs we do not yet know which fold-out panel they show.
 
 ## After it is built
 
