@@ -64,7 +64,7 @@ TABLES = {
                "how_known": one_of(*SHOWN)},
     "lines": {"line": LINE, "page": PAGE, "raw_tag": rf"{LINE},[@+*=&~/!](?:{KIND})", "kind": KIND, "row_mark": r"[@+*=&~/!]",
               "shares_row_with": rf"(?:{LINE})?", "block": rf"(?:{PAGE})\.B\d+", "order_in_block": r"\d+",
-              "text_line_no": r"\d+|", "pieces": r"\d+", "words_if_joined": r"\d+", "drawing_breaks": r"\d+",
+              "text_line_no": r"\d+|", "drawing_breaks": r"\d+",
               "drawing_breaks_uneven": r"\d+", "is_ring": YES, "hand_kind": "main|outside", "in_default_load": YES},
     "blocks": {"block": rf"(?:{PAGE})\.B\d+", "page": PAGE, "kind": one_of(*BLOCKS), "first_line": LINE, "last_line": LINE,
                "last_ordinary_line": rf"(?:{LINE})?", "last_line_kind": KIND, "lines": r"\d+", "is_last_on_page": YES + "|",
@@ -206,8 +206,7 @@ def make_photos(pages):
 
 # ------------------------------------------------------------------ the writing
 
-def make_lines_and_blocks(pages, joined):
-    """pages: places with unsure spaces split; joined: {line name: words when they are joined}."""
+def make_lines_and_blocks(pages):
     lines, blocks = [], []
     for p in pages:
         block, open_, mine, last, text_no = None, False, [], None, 0
@@ -241,7 +240,6 @@ def make_lines_and_blocks(pages, joined):
             lines.append({"line": l.name, "page": p.name, "raw_tag": l.tag, "kind": l.kind, "row_mark": l.row_mark,
                           "shares_row_with": before.name if next_to else "", "block": b["name"],
                           "order_in_block": len(b["lines"]), "text_line_no": text_no if ordinary else "",
-                          "pieces": l.count, "words_if_joined": joined[l.name],
                           "drawing_breaks": sum(m != "" for m in l.marks), "drawing_breaks_uneven": l.marks.count("~"),
                           "is_ring": yes(group == "C"), "hand_kind": "outside" if l.kind == "Lx" else "main",
                           "in_default_load": yes(l.name in p.default)})
@@ -273,8 +271,8 @@ def make_spans(pages):
     return rows
 
 
-def make_ink(photos):
-    places = book.ink(purpose="build", why=WHY, pages="all", copy=COPY, line_kinds="all", loose_text=True, trust="all")
+def make_ink(photos, purpose):
+    places = book.ink(purpose=purpose, why=WHY, pages="all", copy=COPY, line_kinds="all", loose_text=True, trust="all")
     share = sum(p.match == "same" for p in places) / len(places)
     if share < INK_MARK:
         raise ValueError(f"only {share:.3f} of the outside map's words match: ink.tsv not made")
@@ -293,19 +291,18 @@ def make_ink(photos):
 
 # ------------------------------------------------------------------ putting it together
 
-def build(out):
-    """Make every table in the folder `out` and return the manifest."""
+def build(out, purpose="build"):
+    """Make every table in the folder `out` and return the manifest. Needs an open run of kind `purpose`."""
     def ask(**how):
-        return book.read(purpose="build", why=WHY, pages="all", copy=COPY, line_kinds="all", give="places", **how)
+        return book.read(purpose=purpose, why=WHY, pages="all", copy=COPY, line_kinds="all", give="places", **how)
     pages = ask(loose_text=True, spaces="split")
-    joined = {l.name: l.count for p in ask(loose_text=True, spaces="join") for l in p.lines}
     default = ask(loose_text=False, spaces="split")
     names = {p.name for p in default} | {l.name for p in default for l in p.lines}
     for p in pages:
         p.default = names
     photos = make_photos(pages)
-    lines, blocks = make_lines_and_blocks(pages, joined)
-    ink, by_trust = make_ink(photos)
+    lines, blocks = make_lines_and_blocks(pages)
+    ink, by_trust = make_ink(photos, purpose)
     rows = {"sheets": make_sheets(pages), "leaves": make_leaves(pages), "pages": make_pages(pages), "photos": photos,
             "lines": lines, "blocks": blocks, "scribe_spans": make_spans(pages), "ink": ink}
     texts = {name: render(name, r) for name, r in rows.items()}

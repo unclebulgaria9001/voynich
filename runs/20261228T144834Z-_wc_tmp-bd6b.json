@@ -1,0 +1,38 @@
+{
+ "run": "20261228T144834Z-_wc_tmp-bd6b",
+ "state": "finished",
+ "started": "2026-12-28T14:48:34+00:00",
+ "ended": "2026-12-28T14:48:35+00:00",
+ "error": null,
+ "kind": "build",
+ "real": false,
+ "reason": "design of the word check: which table cells hold a typed word",
+ "script": "src/_wc_tmp.py",
+ "script_fingerprint": "bd6b43cb0bdd73bf2f45068475a1a673578a08e70d6673205ee1c7f93d999f48",
+ "modules": {
+  "src/_wc_tmp.py": "bd6b43cb0bdd73bf2f45068475a1a673578a08e70d6673205ee1c7f93d999f48",
+  "src/book.py": "4d26c7c4104c5fcdf633482a5f12566dd5a9c4e50d13dcba64e57c02ab7cc899",
+  "src/loader.py": "1ec3867919ca52708ff27f96a9bf9cd409e99878cea0bc5683cc8b9e983d9e7d",
+  "src/runlog.py": "2f8583d951766a99516bf7ad3077f7326a720e1ce4142af4ecb6bc3023578475"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/_wc_tmp.py",
+  "<outside>/vpub"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {}
+}

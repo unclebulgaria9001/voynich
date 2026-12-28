@@ -3,38 +3,47 @@
     import book, runlog
     with runlog.start(kind="exploration", reason="why I am looking", seed=None):
         pages = book.read(purpose="exploration", why="why I am looking", pages="open", copy="ZL3b",
-                          line_kinds=["P0", "P1"], loose_text=False, spaces="split", give="words")
+                          line_kinds=["P0", "P1"], loose_text=False, spaces="split", give="places")
 
-Nothing has a default: every caller must choose. Each call adds one line to logs/reads.log.
+Nothing has a default: every caller must choose. Each call adds a line to logs/reads.log. Every read needs an open
+run of the same kind, started by a script that is a file in this repository.
 
-purpose     "test" (planned; needs its plan file and an open run for it), "exploration" (counted apart, never a finding),
-            "lookup" (named rows that a plan lists; needs the plan file), "build", "card"
+purpose     "test"         planned; its run must be real=True and hold these same settings. A proof on made-up books
+                           (real=False) gets nothing here
+            "lookup"       named lines only: `pages` is a list of line names (f1r.12) that a published plan lists
+            "exploration"  counted apart, never a finding
+            "build", "card"  places only; words go to src/model_build.py and src/cards.py alone
+            "self-check"   tests/test_model.py alone
 why         the plan file for a test or lookup; for the rest, a written reason
-pages       "open", "heldback", "all", or a list of page names
+pages       "open", "heldback", "all", or a list of page names (line names for a lookup)
 copy        "ZL3b" (Zandbergen-Landini) or "IT2a" (Takahashi)
 line_kinds  "all", or a list of kinds as in the typed copy: "P0", "Pt", "Cc" ... or "P*" for every P kind
 loose_text  True keeps writing that is not the manuscript's own (kind Lx and page f116v), False leaves it out
 spaces      "split" (an unsure space is a space) or "join" (it is not)
-give        "words" (the loader's own pages) or "places" (the same shape with no word in it)
+give        "words" (the loader's own pages) or "places" (the same shape with no word in it; `count` is the number of
+            words in the line under the `spaces` asked for, so ask twice to get both counts)
 
 ink(...) gives the places of words on the photographs, from Ryan Allen's Voynich glyph map (CC BY 4.0,
 ryanallen.com/voynich), without that map's own reading of the words.
+
+Names that start with an underscore are the inside of the door. No script may use them (tests/test_one_door.py).
 """
 import csv
 import hashlib
+import re
 from dataclasses import dataclass, field
 
-import loader
+import loader as _loader
 import runlog
-from loader import IT, ROOT, ZL
 
-LOG = ROOT / "logs/reads.log"
-LOG_COLUMNS = ("time", "run", "script", "script_fingerprint", "plan_or_reason", "purpose", "pages_asked", "copy",
-               "line_kinds", "loose_text", "spaces", "gives", "pages_returned")
-COPIES = {"ZL3b": ZL, "IT2a": IT}
-INK = ROOT.parent / "voynich-gaps/open/words.tsv"      # open leaves only; kept outside this repository
-INK_FINGERPRINT = "665b893688e6feaa43169b1e58fe6a199008941a98429a7295910d9b5935a9b1"                            # the map is remade by its owner: refuse any other copy
+COPIES = ("ZL3b", "IT2a")
 TRUST = ("owner-traced", "owner-answered", "auto-placed", "auto-checked", "auto")
+MAY_HAVE_WORDS = {"build": ("src/model_build.py", "src/cards.py"), "card": ("src/model_build.py", "src/cards.py"),
+                  "self-check": ("tests/test_model.py",)}
+# Typed words that are also plain English or a file ending: they may stand in a reason, a verdict or a table.
+PLAIN = frozenset("in on of or to an as are for so do all key sheet far old fold pair day say told tail chain org "
+                  "py rs cs lo das shea".split())
+_INK_FINGERPRINT = "665b893688e6feaa43169b1e58fe6a199008941a98429a7295910d9b5935a9b1"       # the map is remade by its owner: refuse any other copy
 
 
 @dataclass
@@ -67,38 +76,55 @@ class PlacePage:
     lines: list = field(default_factory=list)
 
 
-def _why(purpose, why):
-    """Check the purpose and return the text for the log."""
+def _file(copy):
+    return {"ZL3b": _loader.ZL, "IT2a": _loader.IT}[copy]
+
+
+def _ink_file():
+    return runlog.ROOT.parent / "voynich-gaps/open/words.tsv"      # open leaves only; kept outside this repository
+
+
+def _allowed(purpose, why, settings):
+    """Refuse the call, or return the text for the log."""
     if purpose not in runlog.KINDS:
         raise ValueError(f"purpose must be one of {runlog.KINDS}")
+    script, run = runlog.script()[0], runlog.current()
+    if script == "interactive" or script.startswith("<"):
+        raise PermissionError("only a script that is a file in this repository may read")
+    if not run or run.spare or run.record["kind"] != purpose:
+        raise PermissionError(f"open a run of kind {purpose!r} first: runlog.start(...)")
     if purpose in ("test", "lookup"):
-        path = runlog.relative(runlog._plan_path(why))
-        run = runlog.current()
-        if purpose == "test" and not (run and run.record["kind"] == "test" and run.record["plan"] == path):
-            raise PermissionError("open a run for this plan first: runlog.start(kind='test', plan=...)")
-        return path
-    why = runlog.clean(why or "")
-    if len(why) < 15:
+        plan = runlog.relative(runlog._plan_path(why))
+        if run.record["plan"] != plan:
+            raise PermissionError("the open run is for another plan")
+        if purpose == "test" and not run.record["real"]:
+            raise PermissionError("this run is real=False: it may use made-up books only, never the manuscript")
+        if run.record["reads"] != {k: list(v) if isinstance(v, (list, tuple)) else v for k, v in settings.items()}:
+            raise PermissionError("these are not the read settings declared when the run started")
+        return plan
+    if len(why or "") < 15:
         raise ValueError("give a written reason of 15 letters or more")
-    return why
+    may = MAY_HAVE_WORDS.get(purpose)
+    if may and script not in may and (settings["give"] == "words" or purpose == "self-check"):
+        raise PermissionError(f"purpose {purpose!r} gives this only to {may}")
+    return mask(runlog.clean(why))
 
 
 def _note(why, purpose, pages, copy, line_kinds, loose_text, spaces, gives, returned):
     run = runlog.current()
     name, print_ = runlog.script()
-    asked = pages if isinstance(pages, str) else ",".join(pages)
-    kinds = line_kinds if isinstance(line_kinds, str) else ",".join(line_kinds)
-    row = (runlog.now().isoformat(timespec="seconds"), run.name if run else "no run", name, print_, why, purpose,
-           asked, copy, kinds, "in" if loose_text else "out", spaces, gives, str(returned))
-    LOG.parent.mkdir(exist_ok=True)
-    new = not LOG.exists()
-    with LOG.open("a", encoding="utf-8", newline="\n") as log:
-        log.write(("\t".join(LOG_COLUMNS) + "\n" if new else "") + "\t".join(row) + "\n")
+
+    def say(x):
+        return x if isinstance(x, str) else ",".join(x)
+    runlog.add_to_log((runlog.now().isoformat(timespec="seconds"),
+                       "no run" if not run else "spare run" if run.spare else run.name, name, print_, why, purpose,
+                       say(pages), copy, say(line_kinds), "in" if loose_text else "out", spaces, gives, returned))
 
 
-def _load(purpose, why, pages, copy, line_kinds, loose_text, spaces):
+def _fetch(purpose, why, pages, copy, line_kinds, loose_text, spaces, gives):
+    """Load, log, and only then hand over. `why` has been through _allowed."""
     if copy not in COPIES:
-        raise ValueError(f"copy must be one of {tuple(COPIES)}")
+        raise ValueError(f"copy must be one of {COPIES}")
     if type(loose_text) is not bool:
         raise ValueError("loose_text must be True or False")
     if spaces not in ("split", "join"):
@@ -108,36 +134,50 @@ def _load(purpose, why, pages, copy, line_kinds, loose_text, spaces):
         raise ValueError("line_kinds must be 'all' or a list such as ['P0', 'P1'] or ['P*']")
     if not loose_text and "Lx" in line_kinds:
         raise ValueError("kind Lx is loose text: ask for loose_text=True")
-    if isinstance(pages, str):
-        if pages not in ("open", "heldback", "all"):
-            raise ValueError("pages must be 'open', 'heldback', 'all' or a list of page names")
-        which = pages
-    else:
-        pages = list(pages)
-        if not pages:
+    rows = wanted = None
+    if purpose == "lookup":
+        rows = check_rows(pages, (runlog.ROOT / why).read_text(encoding="utf-8"))
+        wanted = {r.split(".")[0] for r in rows}
+    elif not isinstance(pages, str):
+        wanted = set(pages)
+        if not wanted:
             raise ValueError("the list of pages is empty")
-        held = loader.held_back_leaves()
-        which = "all" if any(loader.leaf_of(p) in held for p in pages) else "open"
+    elif pages not in ("open", "heldback", "all"):
+        raise ValueError("pages must be 'open', 'heldback', 'all' or a list of page names")
+    held = _loader.held_back_leaves()
+    which = pages if wanted is None else "all" if any(_loader.leaf_of(p) in held for p in wanted) else "open"
     reason = None if which == "open" else f"book.py, {purpose}: {why}"
-    got = loader.load(path=COPIES[copy], commas=spaces, which=which, reason=reason, extras=loose_text)
-    if not isinstance(pages, str):
-        lost = set(pages) - {p.name for p in got}
+    got = _loader.load(path=_file(copy), commas=spaces, which=which, reason=reason, extras=loose_text)
+    _note(why, purpose, pages, copy, line_kinds, loose_text, spaces, gives,
+          len(got if wanted is None else [p for p in got if p.name in wanted]))
+    if wanted is not None:
+        lost = wanted - {p.name for p in got}
         if lost:
             raise ValueError(f"not in this copy, or left out as loose text: {sorted(lost)}")
-        got = [p for p in got if p.name in pages]
-    if line_kinds != "all":
-        for p in got:
-            p.lines = [l for l in p.lines if l.kind in line_kinds or l.kind[0] + "*" in line_kinds]
+        got = [p for p in got if p.name in wanted]
+    for p in got:
+        p.lines = [l for l in p.lines if (rows is None or f"{l.page}.{l.number}" in rows)
+                   and (line_kinds == "all" or l.kind in line_kinds or l.kind[0] + "*" in line_kinds)]
     return got
+
+
+def check_rows(rows, plan_text):
+    """The set of line names, if each one stands in the plan by itself. A range such as f1r.3-5 names no line."""
+    if isinstance(rows, str) or not rows or not all(re.fullmatch(r"f\w+\.\d+", r) for r in rows):
+        raise ValueError("a lookup names its lines: pages=['f1r.12', ...]")
+    missing = [r for r in rows if not re.search(rf"(?<![\w.]){re.escape(r)}(?!\w|\.\w|-\w)", plan_text)]
+    if missing:
+        raise PermissionError(f"the plan does not list {missing}")
+    return set(rows)
 
 
 def read(*, purpose, why, pages, copy, line_kinds, loose_text, spaces, give):
     """See the top of this file. Returns a list of pages."""
     if give not in ("words", "places"):
         raise ValueError("give must be 'words' or 'places'")
-    why = _why(purpose, why)
-    got = _load(purpose, why, pages, copy, line_kinds, loose_text, spaces)
-    _note(why, purpose, pages, copy, line_kinds, loose_text, spaces, give, len(got))
+    why = _allowed(purpose, why, dict(pages=pages, copy=copy, line_kinds=line_kinds, loose_text=loose_text,
+                                      spaces=spaces, give=give))
+    got = _fetch(purpose, why, pages, copy, line_kinds, loose_text, spaces, give)
     if give == "words":
         return got
     return [PlacePage(p.name, p.leaf, p.quire, p.bifolio, p.section, p.language, p.hand,
@@ -147,9 +187,35 @@ def read(*, purpose, why, pages, copy, line_kinds, loose_text, spaces, give):
             for p in got]
 
 
+def _make_mask():
+    typed = set()
+
+    def mask(text):
+        """The text with every typed word turned into <word>. Single letters are left alone.
+
+        The first call in a program reads both typed copies, logged as "word check". No word is given out.
+        """
+        if not typed:
+            for copy, spaces in (("ZL3b", "split"), ("ZL3b", "join"), ("IT2a", "split")):
+                for p in _fetch("word check", "is there a typed word in a reason, verdict, command line or table", "all",
+                                copy, "all", True, spaces, "nothing, only a check"):
+                    typed.update(w for l in p.lines for w in l.words)
+
+        def one(m):
+            t = m.group()
+            # Capitals of up to four letters are codes such as LM; longer ones are checked like any other word.
+            low = t if t.isupper() and len(t) < 5 else t.lower()
+            return "<word>" if len(t) > 1 and low in typed and low not in PLAIN else t
+        return re.sub(r"[^\W_]+(?:'[^\W_]+)*", one, text)
+    return mask
+
+
+mask = _make_mask()
+
+
 def source(copy):
-    """Name, version and fingerprint of a typed copy, for a list of inputs. Reads no text."""
-    return {"name": COPIES[copy].name, "version": copy, "fingerprint": runlog.fingerprint(COPIES[copy])}
+    """Name, version and fingerprint of a typed copy, for a list of inputs. Gives no text."""
+    return {"name": _file(copy).name, "version": copy, "fingerprint": runlog.fingerprint(_file(copy))}
 
 
 @dataclass
@@ -180,12 +246,14 @@ def ink(*, purpose, why, pages, copy, line_kinds, loose_text, trust):
         raise ValueError(f"trust must be 'all' or a list from {TRUST}")
     if copy != "ZL3b":
         raise ValueError("the map follows ZL3b only")
-    why = _why(purpose, why)
-    blob = INK.read_bytes()
-    if hashlib.sha256(blob).hexdigest() != INK_FINGERPRINT:
+    why = _allowed(purpose, why, dict(pages=pages, copy=copy, line_kinds=line_kinds, loose_text=loose_text,
+                                      trust=trust, give="ink"))
+    blob = _ink_file().read_bytes()
+    if hashlib.sha256(blob).hexdigest() != _INK_FINGERPRINT:
         raise ValueError("the outside map is not the copy this project fixed")
-    joined = _load(purpose, why, pages, copy, line_kinds, loose_text, "join")
-    pieces = _load(purpose, why, pages, copy, line_kinds, loose_text, "split")
+    gives = "ink places, trust " + (trust if isinstance(trust, str) else ",".join(trust))
+    joined = _fetch(purpose, why, pages, copy, line_kinds, loose_text, "join", gives)
+    pieces = _fetch(purpose, why, pages, copy, line_kinds, loose_text, "split", gives)
     place, lines, names = {}, set(), {p.name for p in joined}
     for a, b in zip(joined, pieces, strict=True):
         for l, s in zip(a.lines, b.lines, strict=True):
@@ -203,17 +271,16 @@ def ink(*, purpose, why, pages, copy, line_kinds, loose_text, trust):
     for row in csv.DictReader(blob.decode("utf-8").splitlines(), delimiter="\t"):
         if row["page"] not in names or (trust != "all" and row["trust"] not in trust):
             continue
-        if row["locus"] not in lines and (line_kinds != "all" or not loose_text):
-            continue                       # a line of a kind that was not asked for
+        if row["locus"] not in lines and (purpose == "lookup" or line_kinds != "all" or not loose_text):
+            continue                       # a line that was not asked for
         word, name = place.get((row["locus"], int(row["word"])), (None, ""))
-        theirs = loader.RARE.sub(lambda m: chr(0xE000 + int(m.group(1))), row["reading"].replace(" ", "").replace("+", ""))
+        theirs = _loader.RARE.sub(lambda m: chr(0xE000 + int(m.group(1))),
+                                  row["reading"].replace(" ", "").replace("+", ""))
         out.append(InkPlace(name, row["word_id"], "none" if word is None else "same" if word == theirs else "differs",
                             row["trust"], row["page"], row["image"], _box(row, "box"), _box(row, "ink"), row["held_out"]))
-    _note(why, purpose, pages, copy, line_kinds, loose_text, "join",
-          "ink places, trust " + (trust if isinstance(trust, str) else ",".join(trust)), len(names))
     return out
 
 
 def ink_source():
     return {"name": "Voynich glyph map, words.tsv (open leaves only)", "version": "snapshot of 22 November 2026",
-            "fingerprint": runlog.fingerprint(INK)}
+            "fingerprint": runlog.fingerprint(_ink_file())}

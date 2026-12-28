@@ -1,0 +1,52 @@
+{
+ "run": "20261228T145613Z-test_model-edde",
+ "state": "finished",
+ "started": "2026-12-28T14:56:13+00:00",
+ "ended": "2026-12-28T14:56:44+00:00",
+ "error": null,
+ "kind": "self-check",
+ "real": false,
+ "reason": "self-check of the model tables: totals and a search for words, nothing printed",
+ "script": "tests/test_model.py",
+ "script_fingerprint": "edde91d96d4ed2f8abc03e34d6915cf9da34d1d4114ac50f67b80d2ca9410b53",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/cards.py": "6b3fb50fb584745acb1ec133b21b091f4ede070bb05a193795ef711908d9f98f",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/model_build.py": "382d36737a63cf6b13fcc0fa42bbf5d5c673a6c87a319c6344fb64c160116b9d",
+  "src/runlog.py": "323eb5d13bf90c4830f4f795d8a7c5619c012cacd303d2f57c54d1695b67a90f",
+  "tests/test_model.py": "edde91d96d4ed2f8abc03e34d6915cf9da34d1d4114ac50f67b80d2ca9410b53",
+  "tests/test_one_door.py": "e698d5d8452abc094c8dfd16bed8f55ba745cd619bc57a5b3871ab7fd1f56913"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "tests/test_model.py",
+  "-q",
+  "-p",
+  "no:cacheprovider",
+  "tests/test_one_door.py",
+  "tests/test_model.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 159,
+  "chain": "9c963997be5a04075f0deaf6e1a902c8"
+ }
+}

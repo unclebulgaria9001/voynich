@@ -1,0 +1,43 @@
+{
+ "run": "20261228T141739Z-cards-6b3f",
+ "state": "finished",
+ "started": "2026-12-28T14:17:39+00:00",
+ "ended": "2026-12-28T14:17:39+00:00",
+ "error": null,
+ "kind": "card",
+ "real": false,
+ "reason": "page cards without words, from the model tables",
+ "script": "src/cards.py",
+ "script_fingerprint": "6b3fb50fb584745acb1ec133b21b091f4ede070bb05a193795ef711908d9f98f",
+ "modules": {
+  "src/book.py": "4d26c7c4104c5fcdf633482a5f12566dd5a9c4e50d13dcba64e57c02ab7cc899",
+  "src/cards.py": "6b3fb50fb584745acb1ec133b21b091f4ede070bb05a193795ef711908d9f98f",
+  "src/loader.py": "1ec3867919ca52708ff27f96a9bf9cd409e99878cea0bc5683cc8b9e983d9e7d",
+  "src/model_build.py": "e45afc93d08509ba0a4b4be6adc9f1feccd6a32a6fa2af215c57e3ff877287b4",
+  "src/runlog.py": "2f8583d951766a99516bf7ad3077f7326a720e1ce4142af4ecb6bc3023578475"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/cards.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "model/cards/INDEX.md",
+   "fingerprint": "2da22938d05e7054c82208cf5b61fc092dc18b8fb990f11600dfa627f1f6413d"
+  }
+ ],
+ "counted_tests": 0,
+ "reported_figures": 0,
+ "verdicts": {}
+}

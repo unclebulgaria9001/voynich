@@ -515,7 +515,7 @@ run-024,code,src/line5_make.py,ec58bd76b2,03d4c90de307,named in the write-up,,ht
 run-024,code,src/line5_run.py,ec58bd76b2,ff4fcdc7fa2d,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/src/line5_run.py
 run-024,code,src/line_make2.py,ec58bd76b2,c241eeece0bf,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/src/line_make2.py
 run-024,code,src/measures.py,ec58bd76b2,ecf6d47fe4e0,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/src/measures.py
-run-025,plan,PLANTS-AI.md,ec58bd76b2,77aba6ae5554,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/PLANTS-AI.md
+run-025,write-up,PLANTS-AI.md,ec58bd76b2,77aba6ae5554,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/PLANTS-AI.md
 run-025,input,data/plants/README.md,ec58bd76b2,d91b6df4c4e9,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/data/plants/README.md
 run-025,input,data/plants/ai/prompt.txt,ec58bd76b2,e1ef373448da,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/data/plants/ai/prompt.txt
 run-025,input,data/plants/ai/run.log,ec58bd76b2,a62371fb3ddf,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/data/plants/ai/run.log
@@ -546,8 +546,6 @@ run-027,code,src/wordcode_check.py,ec58bd76b2,1e5598bea89a,named in the write-up
 run-027,code,src/wordcode_run.py,ec58bd76b2,8cec6a5ff963,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/ec58bd76b206a2686b912eef1102b8ffc300457d/src/wordcode_run.py
 run-028,plan,CRIB-PLAN.md,a29d82c839,c79336d0a724,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/CRIB-PLAN.md
 run-028,write-up,CRIB-RESULT.md,a29d82c839,a5a53d3635c9,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/CRIB-RESULT.md
-run-028,plan,PLANTS-AI.md,a29d82c839,77aba6ae5554,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/PLANTS-AI.md
-run-028,plan,PLANTS-SOURCES.md,a29d82c839,d501042656a5,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/PLANTS-SOURCES.md
 run-028,input,data/plants/README.md,a29d82c839,d91b6df4c4e9,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/data/plants/README.md
 run-028,input,data/plants/names.tsv,a29d82c839,bff8490374bd,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/data/plants/names.tsv
 run-028,result,results/crib_planted.json,a29d82c839,3867112ce42f,named inside src/crib_planted_summary.py,,https://github.com/unclebulgaria9001/voynich/blob/a29d82c8390eae0173e56a36d8a1ec1433b25126/results/crib_planted.json
@@ -602,7 +600,7 @@ run-033,result,results/ciphers2_summary_explore.json,e79a69cb5a,143087cb69a7,nam
 run-033,result,results/music_A.json,e79a69cb5a,1dcee69fe223,named inside src/music_run.py,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/results/music_A.json
 run-033,result,results/music_B.json,e79a69cb5a,f848e449b10b,named inside src/music_keys.py,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/results/music_B.json
 run-033,result,results/music_B_best_explore.json,e79a69cb5a,f1c0692fa680,named inside src/music_keys.py,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/results/music_B_best_explore.json
-run-033,result,results/music_plan.json,e79a69cb5a,da25be34f251,named inside src/music_run.py,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/results/music_plan.json
+run-033,result,results/music_plan.json,e79a69cb5a,da25be34f251,named inside src/music_make.py,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/results/music_plan.json
 run-033,result,results/numbers_measures_explore.csv,e79a69cb5a,4668ebde2db8,named inside src/music_run.py,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/results/numbers_measures_explore.csv
 run-033,code,src/ciphers2_run.py,e79a69cb5a,ffb40c2565ed,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/src/ciphers2_run.py
 run-033,code,src/measures.py,e79a69cb5a,ecf6d47fe4e0,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/e79a69cb5adff0f5c1bec862ecfe19b5e415e8b6/src/measures.py
@@ -641,7 +639,7 @@ run-035,result,results/favourites_plan.json,53b78949d2,7a5d3c200fa9,named inside
 run-035,result,results/favourites_plant_explore.json,53b78949d2,4897dbde3b20,named inside src/favourites_run.py,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/results/favourites_plant_explore.json
 run-035,result,results/favourites_summary_explore.json,53b78949d2,a079be081fb2,named inside src/favourites_run.py,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/results/favourites_summary_explore.json
 run-035,result,results/neighrep_book.json,53b78949d2,7e38290d5af5,named inside src/neighrep_book.py,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/results/neighrep_book.json
-run-035,result,results/neighrep_plan.json,53b78949d2,0ba4300e10be,named inside src/neighrep_report.py,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/results/neighrep_plan.json
+run-035,result,results/neighrep_plan.json,53b78949d2,0ba4300e10be,named inside src/neighrep_common.py,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/results/neighrep_plan.json
 run-035,result,results/neighrep_summary.json,53b78949d2,62d6b93709b4,named inside src/neighrep_report.py,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/results/neighrep_summary.json
 run-035,code,src/controls.py,53b78949d2,0b531353120e,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/src/controls.py
 run-035,code,src/favourites_run.py,53b78949d2,e485f368ddc1,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/53b78949d26b507768edbbf12bcf167947165f12/src/favourites_run.py
@@ -865,7 +863,7 @@ run-043,result,results/salt_real.json,9df9e801fd,10a3090d89e7,named in the write
 run-043,result,results/salt_real.out,9df9e801fd,22bbed128bb2,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/results/salt_real.out
 run-043,result,results/salt_recount.json,9df9e801fd,a1ad597c9a21,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/results/salt_recount.json
 run-043,result,results/salt_seedcheck.json,9df9e801fd,f05314f0e2c8,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/results/salt_seedcheck.json
-run-043,result,results/sheet_structure.json,9df9e801fd,1046a4ab6c20,named inside src/sheet_structure.py,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/results/sheet_structure.json
+run-043,result,results/sheet_structure.json,9df9e801fd,1046a4ab6c20,named inside src/sheet_core.py,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/results/sheet_structure.json
 run-043,code,src/pagetail_run.py,9df9e801fd,e534023ed6a7,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/src/pagetail_run.py
 run-043,code,src/salt_choose.py,9df9e801fd,acecd7906deb,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/src/salt_choose.py
 run-043,code,src/salt_core.py,9df9e801fd,c6ee8739a624,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/9df9e801fdf71acff38beb9e283dfe053626eb7c/src/salt_core.py
@@ -893,7 +891,7 @@ run-044,result,results/wheel_plan_live.txt,f264d4f651,8e909339f9c6,named in the 
 run-044,result,results/wheel_planted.json,f264d4f651,40c34ad22734,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_planted.json
 run-044,result,results/wheel_real.json,f264d4f651,b429aff688ed,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_real.json
 run-044,result,results/wheel_recount.json,f264d4f651,17ebf94d42f8,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_recount.json
-run-044,result,results/wheel_structure.json,f264d4f651,f7ac25acbbdd,named inside src/wheel_structure.py,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_structure.json
+run-044,result,results/wheel_structure.json,f264d4f651,f7ac25acbbdd,named inside results/wheel_v1/wheel_plant.py,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_structure.json
 run-044,code,results/wheel_v1/wheel_core.py,f264d4f651,b4f16365353a,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_v1/wheel_core.py
 run-044,result,results/wheel_v1/wheel_diag_C_gibberish.json,f264d4f651,cb2f1575d841,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_v1/wheel_diag_C_gibberish.json
 run-044,result,results/wheel_v1/wheel_diag_C_page_run.json,f264d4f651,1041934cd3e2,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_v1/wheel_diag_C_page_run.json
@@ -955,7 +953,7 @@ run-044,result,results/wheel_v1/wheel_planted_C_unlisted_copy_10.json,f264d4f651
 run-044,result,results/wheel_v1/wheel_planted_C_week_ref_0.json,f264d4f651,80c6926902d5,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_v1/wheel_planted_C_week_ref_0.json
 run-044,result,results/wheel_v1/wheel_planted_C_week_ref_10.json,f264d4f651,4f147369de04,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_v1/wheel_planted_C_week_ref_10.json
 run-044,result,results/wheel_v1/wheel_proofnull_C.json,f264d4f651,f5179d62b84c,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/wheel_v1/wheel_proofnull_C.json
-run-044,result,results/zodiac_noise.json,f264d4f651,21c64c5b1518,named inside src/wheel_plant.py,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/zodiac_noise.json
+run-044,result,results/zodiac_noise.json,f264d4f651,21c64c5b1518,named inside results/wheel_v1/wheel_plant.py,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/results/zodiac_noise.json
 run-044,code,src/wheel_core.py,f264d4f651,085d7cba1dbc,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/src/wheel_core.py
 run-044,code,src/wheel_plan.py,f264d4f651,aecbeda35f04,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/src/wheel_plan.py
 run-044,code,src/wheel_plant.py,f264d4f651,45e4f1e3ceb0,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/f264d4f651a59916a644df82cafbef17acc9f5cc/src/wheel_plant.py
@@ -1070,9 +1068,7 @@ run-050,write-up,ROUND10.md,57c2a5b283,9dd76d8f51b4,is the write-up,,https://git
 run-051,write-up,ROUND11.md,3d8dcfc49a,d17ccc962f04,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3d8dcfc49af71e06771c2a071fbe996168ab96e9/ROUND11.md
 run-051,result,results/once.json,3d8dcfc49a,da875272d8f4,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3d8dcfc49af71e06771c2a071fbe996168ab96e9/results/once.json
 run-051,code,src/once_run.py,3d8dcfc49a,710a0aa8df6f,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3d8dcfc49af71e06771c2a071fbe996168ab96e9/src/once_run.py
-run-052,plan,PLANTS-SOURCES.md,75c548aec5,d501042656a5,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/75c548aec51f88397e399a724e66e6a36e4aa1ae/PLANTS-SOURCES.md
 run-052,write-up,ROUND12.md,75c548aec5,ad36ecce80b7,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/75c548aec51f88397e399a724e66e6a36e4aa1ae/ROUND12.md
-run-053,plan,PLANTS-AI.md,3d4dafb9ba,77aba6ae5554,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3d4dafb9ba41e479b2d69b906c0bc574293b1316/PLANTS-AI.md
 run-053,write-up,ROUND13.md,3d4dafb9ba,bf1c2334f68a,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3d4dafb9ba41e479b2d69b906c0bc574293b1316/ROUND13.md
 run-054,write-up,ROUND14.md,42a0b2c90b,50ec4debbdce,is the write-up,,https://github.com/unclebulgaria9001/voynich/blob/42a0b2c90b4c1e259be95d76fd9b7b45dab0e4ec/ROUND14.md
 run-054,result,results/stories/brief.txt,42a0b2c90b,0b9f1a21c5c3,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/42a0b2c90b4c1e259be95d76fd9b7b45dab0e4ec/results/stories/brief.txt
@@ -1252,7 +1248,7 @@ run-075,result,results/sheet_go.txt,427bf4a5ca,cd3cbc07a813,named inside src/she
 run-075,result,results/sheet_plan.json,427bf4a5ca,ddfd69704a02,named inside src/shape_plan.py,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/results/sheet_plan.json
 run-075,result,results/sheet_planted.json,427bf4a5ca,41cd782e3996,named inside src/sheet_real.py,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/results/sheet_planted.json
 run-075,result,results/sheet_real.json,427bf4a5ca,d39947e0e563,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/results/sheet_real.json
-run-075,result,results/sheet_structure.json,427bf4a5ca,1046a4ab6c20,named inside src/sheet_plant.py,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/results/sheet_structure.json
+run-075,result,results/sheet_structure.json,427bf4a5ca,1046a4ab6c20,named inside src/shape_plan.py,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/results/sheet_structure.json
 run-075,code,src/shape_core.py,427bf4a5ca,a98f5aee7e56,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/src/shape_core.py
 run-075,code,src/shape_plan.py,427bf4a5ca,d49b25bcc842,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/src/shape_plan.py
 run-075,code,src/shape_plant.py,427bf4a5ca,0adcc9c667b2,named in the plan,,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/src/shape_plant.py
@@ -1513,7 +1509,7 @@ run-086,result,results/flair_plan_structure.json,3b83cf1e07,78e608928aa3,named i
 run-086,result,results/flair_power2.json,3b83cf1e07,e51762b53fc0,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/results/flair_power2.json
 run-086,result,results/flair_proof.json,3b83cf1e07,ca604f7e7d21,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/results/flair_proof.json
 run-086,result,results/flair_real.json,427bf4a5ca,fde31624bf93,named inside src/flair_real.py,added to the repository after the result,https://github.com/unclebulgaria9001/voynich/blob/427bf4a5ca4f4a13d5e2da75b4084e173649fa17/results/flair_real.json
-run-086,result,results/sheet_structure.json,3b83cf1e07,1046a4ab6c20,named inside src/sheet_plant.py,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/results/sheet_structure.json
+run-086,result,results/sheet_structure.json,3b83cf1e07,1046a4ab6c20,named inside src/sheet_core.py,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/results/sheet_structure.json
 run-086,code,src/flair_core.py,3b83cf1e07,20a3c3465934,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/src/flair_core.py
 run-086,code,src/flair_merge.py,3b83cf1e07,940b4b9fea65,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/src/flair_merge.py
 run-086,code,src/flair_power.py,3b83cf1e07,0a3e9a50bf7a,named in the write-up,,https://github.com/unclebulgaria9001/voynich/blob/3b83cf1e07e95530caf4080b04ca206564365068/src/flair_power.py

@@ -1,6 +1,6 @@
 # One line per page
 
-Made from build 0001 of 2026-12-28. No word of the manuscript and no result of any test is in
+Made from build 0002 of 2026-12-28. No word of the manuscript and no result of any test is in
 this list or on the cards. Section, style and scribe are the typed copy's tags, so other people's judgement.
 
 | Page | Sheet | Section | Style | Scribe | Writing | In the default load |

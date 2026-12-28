@@ -13,7 +13,7 @@ run-011,2026-12-24,step follow-up 4,,91-109,19,-: 11; no: 6; yes: 2,b8089976bd,0
 run-012,2026-12-24,step follow-up 5,,110-125,16,-: 2; no: 7; yes: 7,688a5e315c,0,25,40,matched by save only
 run-013,2026-12-24,step follow-up 7,,126-151,26,-: 12; no: 4; yes: 10,688a5e315c,0,25,40,matched by save only
 run-014,2026-12-24,step follow-up 8,,152-164,13,-: 7; no: 5; yes: 1,688a5e315c,0,25,40,matched by save only
-run-015,2026-12-24,step follow-up 6,,165-196,24,-: 3; no: 13; yes: 8,688a5e315c,0,25,40,matched by save only
+run-015,2026-12-24,step follow-up 6,,165-180 189-196,24,-: 3; no: 13; yes: 8,688a5e315c,0,25,40,matched by save only
 run-016,2026-12-24,"step follow-up 8, second half",,181-188,8,no: 3; yes: 5,688a5e315c,0,25,40,matched by save only
 run-017,2026-12-24,step follow-up 9,,197-279,83,-: 31; no: 19; yes: 33,a33052f428,0,10,7,matched by save only
 run-018,2026-12-25,step follow-up 10,,280-306,27,no: 16; yes: 11,cdf1fa92f3,0,7,1,matched by save only
@@ -21,12 +21,12 @@ run-019,2026-12-25,step follow-up 11,,307-324,18,-: 5; no: 5; yes: 8,53dd4c67fb,
 run-020,2026-12-26,the whole workflow run blind on 24 texts with known answers (BENCH-SCORE.md),BENCH-SCORE.md,325,1,no: 1,ec58bd76b2,0,0,0,code or result not named
 run-021,2026-12-26,"the workflow, then a solving step written for the test, on the Copiale cipher (a real cipher with a known answer) (COPIALE.md)",COPIALE.md,326,1,no: 1,ec58bd76b2,0,5,8,code and result linked
 run-022,2026-12-26,"a count of 28, 29 or 30 days on the zodiac and bathing pages (CYCLES.md)",CYCLES.md,327,1,no: 1,ec58bd76b2,0,5,8,code and result linked
-run-023,2026-12-26,does the bathing-page word qokedy come back every second line? (ALTLINES.md),ALTLINES.md,328,1,no: 1,ec58bd76b2,0,6,8,code and result linked
+run-023,2026-12-26,does one bathing-page word come back every second line? (ALTLINES.md),ALTLINES.md,328,1,no: 1,ec58bd76b2,0,6,8,code and result linked
 run-024,2026-12-26,text-maker version 5 (version 2 with five additions) (LINEMAKER5.md),LINEMAKER5.md,329,1,no: 1,ec58bd76b2,0,4,8,code and result linked
-run-025,2026-12-26,three AI models suggest plant names from photographs of the plant pages (PLANTS-AI.md),PLANTS-AI.md,330,1,-: 1,ec58bd76b2,1,2,1,code and result linked
+run-025,2026-12-26,three AI models suggest plant names from photographs of the plant pages (PLANTS-AI.md),PLANTS-AI.md,330,1,-: 1,ec58bd76b2,0,2,1,code and result linked
 run-026,2026-12-26,"nine ciphers with a memory or that mix letters in pairs, plus a nomenclator (CIPHERS2.md)",CIPHERS2.md,331,1,no: 1,ec58bd76b2,0,4,7,code and result linked
 run-027,2026-12-26,could each Voynich word stand for one dictionary word (a one-to-one word code)? (WORDCODE.md),WORDCODE.md,332,1,-: 1,ec58bd76b2,0,2,3,code and result linked
-run-028,2026-12-26,plant-name test: do proposed plant names fit the herbal-page words better than names dealt to the wrong pages? (plan in CRIB-PLAN.md; result in CRIB-RESULT.md),CRIB-RESULT.md,333,1,no: 1,a29d82c839,3,7,3,code and result linked
+run-028,2026-12-26,plant-name test: do proposed plant names fit the herbal-page words better than names dealt to the wrong pages? (plan in CRIB-PLAN.md; result in CRIB-RESULT.md),CRIB-RESULT.md,333,1,no: 1,a29d82c839,1,7,3,code and result linked
 run-029,2026-12-26,do Voynich pages lean on their own favourite words more than real texts do? (FAVOURITES.md),FAVOURITES.md,334,1,-: 1,91eb2324de,0,2,8,code and result linked
 run-030,2026-12-26,"does a near copy sit directly under the word it copies? (settling UNDER.md against GEOMETRY.md, UNDER2.md)",UNDER2.md,335,1,-: 1,29a91c3558,0,3,4,code and result linked
 run-031,2026-12-26,"who sets a page's spelling habits, the scribe or the place in the book? (HANDS2.md)",HANDS2.md,336,1,-: 1,2c6524910a,1,3,4,code and result linked
@@ -50,8 +50,8 @@ run-048,2026-12-28,do real medieval copyists avoid ending a paragraph on one wor
 run-049,2026-12-27,FLAIR-RESULT.md,FLAIR-RESULT.md,,0,no row in TRIED.csv,427bf4a5ca,1,5,8,code and result linked
 run-050,2026-12-26,ROUND10.md,ROUND10.md,,0,no row in TRIED.csv,57c2a5b283,0,0,0,code or result not named
 run-051,2026-12-26,ROUND11.md,ROUND11.md,,0,no row in TRIED.csv,3d8dcfc49a,0,1,1,code and result linked
-run-052,2026-12-26,ROUND12.md,ROUND12.md,,0,no row in TRIED.csv,75c548aec5,1,0,0,code or result not named
-run-053,2026-12-26,ROUND13.md,ROUND13.md,,0,no row in TRIED.csv,3d4dafb9ba,1,0,0,code or result not named
+run-052,2026-12-26,ROUND12.md,ROUND12.md,,0,no row in TRIED.csv,75c548aec5,0,0,0,code or result not named
+run-053,2026-12-26,ROUND13.md,ROUND13.md,,0,no row in TRIED.csv,3d4dafb9ba,0,0,0,code or result not named
 run-054,2026-12-26,ROUND14.md,ROUND14.md,,0,no row in TRIED.csv,42a0b2c90b,0,0,15,code or result not named
 run-055,2026-12-26,ROUND15.md,ROUND15.md,,0,no row in TRIED.csv,42a0b2c90b,2,1,1,code and result linked
 run-056,2026-12-27,ROUND16-BLIND.md,ROUND16-BLIND.md,,0,no row in TRIED.csv,f320e79d41,0,1,12,code and result linked

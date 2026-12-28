@@ -1,0 +1,81 @@
+{
+ "run": "20261228T145801Z-model_build-382d",
+ "state": "finished",
+ "started": "2026-12-28T14:58:01+00:00",
+ "ended": "2026-12-28T14:58:04+00:00",
+ "error": null,
+ "kind": "build",
+ "real": false,
+ "reason": "first layer of the model: places only, no words",
+ "script": "src/model_build.py",
+ "script_fingerprint": "382d36737a63cf6b13fcc0fa42bbf5d5c673a6c87a319c6344fb64c160116b9d",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/model_build.py": "382d36737a63cf6b13fcc0fa42bbf5d5c673a6c87a319c6344fb64c160116b9d",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/model_build.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "model/sheets.tsv",
+   "fingerprint": "8a3558891a445683265669b5c6c876fb221706acc4db68e14ec301c21d90d0ce"
+  },
+  {
+   "path": "model/leaves.tsv",
+   "fingerprint": "756ce01ecf833ff3b57fad2ac6c553298a8ed76b7127c525fb7d0220293bd977"
+  },
+  {
+   "path": "model/pages.tsv",
+   "fingerprint": "f65f695e06db1d7ec016cba83665642a0f16cf6a1b47ec617ede5c852029e2cb"
+  },
+  {
+   "path": "model/photos.tsv",
+   "fingerprint": "722100be3e55e35158491d76a7c529fa8d9c19286e970c50e16fa4c9dd647434"
+  },
+  {
+   "path": "model/lines.tsv",
+   "fingerprint": "6d47286cde7faefd633ad65a3882146b18d9cb993262ca5e86a94cfa2b6e4646"
+  },
+  {
+   "path": "model/blocks.tsv",
+   "fingerprint": "035d50b71e67e2cf71bfcb8d6914caadd895ae29e46e789553957434074d949d"
+  },
+  {
+   "path": "model/scribe_spans.tsv",
+   "fingerprint": "9719d3e2a5ea4e7481868eff69f84cb0d131e96a9787ec6aba145d6f3b7aff55"
+  },
+  {
+   "path": "model/ink.tsv",
+   "fingerprint": "4bec057486003e3ed19da7dc086021d9ce5dfb14981381b1d7a263a03372f170"
+  },
+  {
+   "path": "model/manifest.json",
+   "fingerprint": "ea0391b728d0711d81f6edbd3adbd51d78c4a9f7e434468e60fff9c56306aa15"
+  }
+ ],
+ "counted_tests": 0,
+ "reported_figures": 0,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 208,
+  "chain": "498161b4070e5b40eb91b3e8e95e5ea0"
+ }
+}

@@ -1,12 +1,16 @@
 """Build model/runs.csv and model/run_files.csv: every recorded run, with links to its code and raw results.
 
-    python -I src/model_runs.py        # run from anywhere; needs git and the full history of this repository
+    python -I src/model_runs.py [--repo <copy with the full history>] [--out <folder>]
+
+--repo is only read. The defaults are this repository and its model/ folder.
 
 Reads only the written record (TRIED.csv, the write-ups, the git history). Never reads the manuscript.
 One run = the rows of TRIED.csv that share a step and a date, or a result page that has no row there.
 The version given for a run is the save (commit) that added its write-up or its rows. That is the code as saved
 with the result; it is not proof that exactly this code ran. `link_basis` says how each file was matched.
+No typed word may stand in the tables (tests/test_model.py checks), so a try whose name holds one gets a plain one here.
 """
+import argparse
 import collections
 import csv
 import re
@@ -16,6 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WEB = "https://github.com/unclebulgaria9001/voynich/blob"
 SHARED = {"src/loader.py", "src/model_runs.py"}
+PLAIN_NAME = {"328": "does one bathing-page word come back every second line? (ALTLINES.md)"}   # by TRIED.csv number
 FOLLOW = {"check": "RESULTS.md", "follow-ups": "RESULTS.md"}
 
 
@@ -47,7 +52,7 @@ def role(path):
         return "result"
     if path.startswith("data/"):
         return "input"
-    if "PLAN" in name:
+    if re.search(r"PLAN(?!TS)", name):              # PLANTS-AI.md is not a plan
         return "plan"
     return "write-up"
 
@@ -84,7 +89,26 @@ def written_by(script, now, cache={}):
     return cache[script]
 
 
+def spans(numbers):
+    """Row numbers as unbroken ranges: 165-180 189-196. Up to three rows are listed one by one."""
+    if len(numbers) < 4:
+        return " ".join(map(str, numbers))
+    out = []
+    for n in numbers:
+        if out and n == out[-1][1] + 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    return " ".join(str(a) if a == b else f"{a}-{b}" for a, b in out)
+
+
 def main():
+    global ROOT
+    ask = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ask.add_argument("--repo", type=Path, default=ROOT)
+    ask.add_argument("--out", type=Path, default=ROOT / "model")
+    ask = ask.parse_args()
+    ROOT = ask.repo.resolve()
     now = set(tree("HEAD"))
     rows = list(csv.DictReader((ROOT / "TRIED.csv").open(encoding="utf-8")))
     blame = [l.split()[0].lstrip("^") for l in git("blame", "-s", "TRIED.csv").splitlines()][1:]
@@ -98,17 +122,17 @@ def main():
     def add(rid, name, date, page, commit, tried, results, basis_rows):
         names = {}
         if page:
-            for p in named_in(page, now):
+            for p in sorted(named_in(page, now)):
                 names[p] = "named in the write-up"
             text = (ROOT / page).read_text(encoding="utf-8")
-            for plan in set(re.findall(r"[\w-]*PLAN[\w-]*\.md", text)) & now - {page}:
+            for plan in sorted(set(re.findall(r"[\w-]*PLAN[\w-]*\.md", text)) & now - {page}):
                 stem = page.rsplit(".", 1)[0].replace("-RESULT", "").replace("-SCORE", "")
                 if plan.startswith(stem) or stem in ("ROUND" + x for x in re.findall(r"\d+", plan)):
                     names.setdefault(plan, "the plan with the same name")
-                    for p in named_in(plan, now):
+                    for p in sorted(named_in(plan, now)):
                         names.setdefault(p, "named in the plan")
             for sc in [p for p in names if p.endswith(".py")]:
-                for p in written_by(sc, now):
+                for p in sorted(written_by(sc, now)):
                     names.setdefault(p, f"named inside {sc}")
             names[page] = "is the write-up"
         else:
@@ -134,11 +158,11 @@ def main():
         page = step if step in now else ""
         seen.add(page)
         nums = sorted(int(r["number"]) for r, _ in v)
-        tried = " ".join(str(n) for n in nums) if len(nums) < 4 else f"{nums[0]}-{nums[-1]}"
+        tried = spans(nums)
         commits = collections.Counter(c for _, c in v)
         commit = commits.most_common(1)[0][0]
         passed = collections.Counter(r["passed (yes/no)"].strip() or "blank" for r, _ in v)
-        name = v[0][0]["what was tried"] if len(v) == 1 else (page or f"step {step}")
+        name = PLAIN_NAME.get(v[0][0]["number"], v[0][0]["what was tried"]) if len(v) == 1 else (page or f"step {step}")
         if page:                               # the save that brought the write-up itself, when it is later
             commit = commit if page in tree(commit) else first_commit(page)
         add(f"run-{i:03d}", name, date, page, commit, tried,
@@ -153,7 +177,7 @@ def main():
         c = first_commit(p)
         add(f"run-{j:03d}", p, git("show", "-s", "--format=%ad", "--date=short", c).strip(), p, c, "",
             "no row matched; may repeat an early step above" if p in other else "no row in TRIED.csv", [])
-    out = ROOT / "model"
+    out = ask.out
     out.mkdir(exist_ok=True)
     for name, head, data in (
             ("runs.csv", ["run_id", "date", "what", "write_up", "tried_rows", "number_of_tries", "passed",

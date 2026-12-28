@@ -201,7 +201,7 @@ def load(path=ZL, commas="split", which="open", reason=None, extras=False):
     if not reason or len(reason) < 15:
         raise PermissionError("Held-back pages need a written reason. Read HANDOFF.md first.")
     ACCESS_LOG.parent.mkdir(exist_ok=True)
-    stamp = datetime.datetime.now().isoformat(timespec="seconds")
+    stamp = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")   # UTC since 2026-12-28
     with ACCESS_LOG.open("a", encoding="utf-8", newline="\n") as log:
         log.write(f"{stamp}\t{which}\t{Path(path).name}\t{reason}\n")
     if which == "all":

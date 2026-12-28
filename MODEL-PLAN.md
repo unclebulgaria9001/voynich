@@ -58,18 +58,34 @@ An older map is in [graph/](graph/README.md). It stops at 24 December. The table
 | Do not make new idea and finding tables; one exists in `graph/` | Not followed. The old map stops at 24 December and does not know the later corrections. The new tables take its place |
 | Seven scripts read the outside word-position file directly, not two | A search found 32 scripts that name a text file directly. They are on a [written list](tests/one_door_old.txt) and must use the door before any new use |
 
-## Weak spots we know about
+## The lock, after the outside review
 
-- The one-door check cannot yet see a script that calls the old loader itself instead of the door.
-- While the door was being built, the text files were read twice without a log line: once to count format marks in the two typed copies, and once to check the columns of the outside word-position file. No manuscript word was printed and nothing was measured.
-- The loader now keeps four more facts for each line. Every older field is unchanged (checked in 24 combinations), but its fingerprint is new, so an old frozen script that checks the fingerprint will refuse to run. The older loader is in this repository's history.
+The review found 16 faults in the door and the run recorder ([GRAPH-REVIEW-2026-12-28.md](GRAPH-REVIEW-2026-12-28.md), section 9). All 16 were real and were fixed the same day:
+
+- A test can read the real book only as a real run of a published plan with its own plan id, and only once.
+- [runs/old_runs.json](runs/old_runs.json) blocks 25 older plans from being run again. Only 41 of the 116 old runs could be matched to a plan. The other 75 are listed there.
+- Every read needs an open run started by a saved script. The [run records](runs/) and the [read log](logs/reads.log) are now public. Each log line is chained to the one before, so a removed line shows.
+- Words per line are no longer in `lines.tsv`. Any count made on `lines.tsv` or `blocks.tsv` is a test and needs a published plan.
+
+What can still be got round:
+
+- opening the text files by hand, or editing the door's own code;
+- an old script on the [written list](tests/one_door_old.txt) (164 entries) still uses the old loader;
+- a plan reworded under a new id only gives a warning;
+- somebody could rebuild the whole log chain.
+
+Other things to know:
+
+- While the door was being built, the text files were read twice without a log line, once to count format marks and once to check the columns of the outside word-position file. Nothing was measured.
+- The loader keeps four more facts for each line. Every older field is unchanged (checked in 24 combinations), but its fingerprint is new, so an old frozen script that checks it will refuse to run. The older loader is in this repository's history.
 - For 15 photographs we do not yet know which fold-out panel they show.
 
-## After it is built
+## The rounds after this one
 
-1. The panel of 13 AI models uses it: what did we miss, what contradicts what, which test next?
-2. Plants drawn twice: does the small plant's label turn up on the big plant's page?
-3. The same two words side by side, far apart: planned again as a one-sided test.
-4. A person checks paragraph ends against the photographs ([EYECHECK.md](EYECHECK.md)).
+1. **Round 29, the fake book test:** do other people's made-up Voynich books pass our own checks?
+2. **Round 30, far word pairs:** the same two words side by side, far apart, planned again as a one-sided test.
+3. **Round 31, plants drawn twice:** does the small plant's label turn up on the big plant's page? Others have tried this three times and found nothing.
+
+Beside these: the panel of 13 AI models uses the map, with the counts from [HUMAN-EYES.md](HUMAN-EYES.md), and a person checks paragraph ends against the photographs ([EYECHECK.md](EYECHECK.md)).
 
 AI wrote this plan, and no person has checked it.

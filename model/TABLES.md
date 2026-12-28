@@ -3,6 +3,9 @@
 These tables describe the book as an object: its sheets, leaves, pages, photographs, typed lines and blocks. They hold
 no word and no letter of the manuscript. They are a tool, not evidence, and building them tests nothing.
 
+**Any count made on `lines.tsv` or `blocks.tsv` is a test and needs a published plan.** They show how the text is laid
+out: which line ends a paragraph, how long a paragraph is, where a title stands. That is evidence, even without words.
+
 `src/model_build.py` makes them and `src/cards.py` makes the page cards. Do not edit them by hand. Building again from
 the same inputs gives the same files.
 
@@ -21,10 +24,18 @@ the same inputs gives the same files.
 | ink.tsv | the place of a word on a photograph. **This file stays on our machine** and is kept out of version control |
 | cards/ | one short card for each page, and `cards/INDEX.md` with one line per page |
 
-## To get the words
+## To get the words, or the number of words in a line
 
 Use `src/book.py`. It is the one door: it asks for everything, assumes nothing, and writes each read in
-`logs/reads.log`. A words table is left out on purpose, because a plain file can be read without a record.
+`logs/reads.log`. A words table is left out on purpose, because a plain file can be read without a record. The number of
+words in each line is left out for the same reason; the door gives it in "places" mode.
+
+- Every read needs an open run (`src/runlog.py`). Each run leaves one file in `runs/`.
+- A real test needs a plan that says `Status: published` and `Plan id: ...`. It can run once, with one set of settings.
+- Plans run before 28 December 2026 are listed in `runs/old_runs.json`, and the guard refuses them too.
+- Each line of `logs/reads.log` ends with a fingerprint of itself and the line before, so a missing line shows.
+- `logs/reads.log` is in world time (UTC). `logs/heldback_access.log` is in UTC where a time ends in `+00:00`. Its older
+  lines are in the local time of the machine, five hours behind.
 
 ## Names
 
@@ -66,7 +77,6 @@ A name is never used again for something else. The build stops if a name from th
 
 - **shares_row_with** is filled for `=`, `&` and `~`.
 - **text_line_no** counts rows of paragraph text on the page, not labels. A title on the same row gets the same number.
-- **pieces** and **words_if_joined** are the two word counts: unsure spaces read as spaces, or not.
 - **drawing_breaks** counts places where a drawing cuts the line. **drawing_breaks_uneven** counts those among them where
   the two halves also do not line up (`<~>` in the typed copy; the plain kind is `<->`).
 - **is_ring.** The first word of a ring is the typist's choice, so "first" and "last" mean nothing there.

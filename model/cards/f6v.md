@@ -1,5 +1,5 @@
 ```
-PAGE f6v      card without words, from build 0001 of 2026-12-28
+PAGE f6v      card without words, from build 0002 of 2026-12-28
 
 OBJECT
   leaf f6, not a fold-out; leaf status: held back, then opened, 2026-12-27

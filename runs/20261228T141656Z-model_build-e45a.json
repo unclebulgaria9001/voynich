@@ -1,0 +1,74 @@
+{
+ "run": "20261228T141656Z-model_build-e45a",
+ "state": "finished",
+ "started": "2026-12-28T14:16:56+00:00",
+ "ended": "2026-12-28T14:16:58+00:00",
+ "error": null,
+ "kind": "build",
+ "real": false,
+ "reason": "first layer of the model: places only, no words",
+ "script": "src/model_build.py",
+ "script_fingerprint": "e45afc93d08509ba0a4b4be6adc9f1feccd6a32a6fa2af215c57e3ff877287b4",
+ "modules": {
+  "src/book.py": "4d26c7c4104c5fcdf633482a5f12566dd5a9c4e50d13dcba64e57c02ab7cc899",
+  "src/loader.py": "1ec3867919ca52708ff27f96a9bf9cd409e99878cea0bc5683cc8b9e983d9e7d",
+  "src/model_build.py": "e45afc93d08509ba0a4b4be6adc9f1feccd6a32a6fa2af215c57e3ff877287b4",
+  "src/runlog.py": "2f8583d951766a99516bf7ad3077f7326a720e1ce4142af4ecb6bc3023578475"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/model_build.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "model/sheets.tsv",
+   "fingerprint": "8a3558891a445683265669b5c6c876fb221706acc4db68e14ec301c21d90d0ce"
+  },
+  {
+   "path": "model/leaves.tsv",
+   "fingerprint": "756ce01ecf833ff3b57fad2ac6c553298a8ed76b7127c525fb7d0220293bd977"
+  },
+  {
+   "path": "model/pages.tsv",
+   "fingerprint": "f65f695e06db1d7ec016cba83665642a0f16cf6a1b47ec617ede5c852029e2cb"
+  },
+  {
+   "path": "model/photos.tsv",
+   "fingerprint": "722100be3e55e35158491d76a7c529fa8d9c19286e970c50e16fa4c9dd647434"
+  },
+  {
+   "path": "model/lines.tsv",
+   "fingerprint": "bcbe00207941a79098c00c76127ca1cffbd5bfb3eabcffbc4ac2bdfc4ae2bf0a"
+  },
+  {
+   "path": "model/blocks.tsv",
+   "fingerprint": "035d50b71e67e2cf71bfcb8d6914caadd895ae29e46e789553957434074d949d"
+  },
+  {
+   "path": "model/scribe_spans.tsv",
+   "fingerprint": "9719d3e2a5ea4e7481868eff69f84cb0d131e96a9787ec6aba145d6f3b7aff55"
+  },
+  {
+   "path": "model/ink.tsv",
+   "fingerprint": "4bec057486003e3ed19da7dc086021d9ce5dfb14981381b1d7a263a03372f170"
+  },
+  {
+   "path": "model/manifest.json",
+   "fingerprint": "43c9023469b409d59a5e68537eb7281c0e688f2550bfdfc19108f123550b01e4"
+  }
+ ],
+ "counted_tests": 0,
+ "reported_figures": 0,
+ "verdicts": {}
+}
