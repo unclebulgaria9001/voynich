@@ -1,7 +1,7 @@
 {
  "about": {
   "title": "A map of what we know about the Voynich manuscript",
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "plain": [
    "Nobody has read this book. It is not solved.",
    "We cannot tell a cipher from nonsense, and we do not lean either way.",
@@ -19,7 +19,7 @@
    "TRIED.csv": "../TRIED.csv",
    "second look report": "../second-look/REPORT.md",
    "petal counting trial": "../counts/README.md",
-   "COMMUNITY.md": "../COMMUNITY.md"
+   "COMMUNITY.md": "../COMMUNITY.md", "BACKLOG.md": "../BACKLOG.md"
   }
  },
  "nodes": [
@@ -471,7 +471,8 @@
   {"id": "o-symbols", "kind": "task", "name": "Test words as symbols", "text": "Give each word of a real book its own group of signs, built by rules, and measure it. Then see if look-alike words in the Voynich keep to the same pages.", "where": ["COMMUNITY.md"]},
   {"id": "i-romance", "kind": "idea", "name": "Everyday Latin or an early Romance language", "text": "Several signs make one letter, and the text is a Romance language used by people who made medicines.", "stance": "Not tested by us", "where": ["COMMUNITY.md"], "status": "ok"},
   {"id": "s-allen", "kind": "source", "name": "Ryan Allen's Voynich research pages", "text": "A public list of tests on the book, including other people's proposed solutions. It keeps 40 pages aside for a last check.", "source_type": "code page", "date": "Read 24 December 2026", "read": "The opening of a few pages", "url": "https://ryanallen.com/voynich/candidates.html", "where": ["COMMUNITY.md"]},
-  {"id": "o-scramble", "kind": "task", "name": "Try readings on scrambled words", "text": "Give any proposed reading the same words in random order. If that reads just as well, the reading does not come from the book.", "where": ["COMMUNITY.md"]}
+  {"id": "o-scramble", "kind": "task", "name": "Try readings on scrambled words", "text": "Give any proposed reading the same words in random order. If that reads just as well, the reading does not come from the book.", "where": ["COMMUNITY.md"]},
+  {"id": "o-plantnames", "kind": "task", "name": "Try plant names on labels that come back", "text": "Some words written beside drawings also turn up in the running text. Take the names people have proposed for the plant drawn there, in many languages, and look for one key that turns several of these labels into their own plant's name. The same key must then make sense of the text on pages left out of the search. Names dealt to the wrong plants show what luck gives.", "where": ["BACKLOG.md"]}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -1314,5 +1315,11 @@
   {"from": "o-scramble", "type": "still open", "to": "i-romance", "why": "The simplest fair test of the app."},
   {"from": "o-scramble", "type": "still open", "to": "i-scots", "why": "The same test fits this reading."},
   {"from": "d-glyphmap", "type": "found by", "to": "s-allen", "why": "The glyph map is part of this project."}
+,
+  {"from": "o-plantnames", "type": "still open", "to": "i-cipher", "why": "Known names would be a way into a cipher, as royal names were for Egyptian writing."},
+  {"from": "o-plantnames", "type": "still open", "to": "i-pictures", "why": "It asks whether a drawing can say what its label says."},
+  {"from": "o-plantnames", "type": "still open", "to": "q-decode", "why": "If it worked, it would give a first set of words to match."},
+  {"from": "o-plantnames", "type": "uses", "to": "f-ownlabels", "why": "Labels are not special to their own page, so the uses must be found over the whole book."},
+  {"from": "o-plantnames", "type": "uses", "to": "f-nocrib", "why": "No look-alike book gives us words to match, so names are the next thing to try."}
  ]
 }
