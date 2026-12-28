@@ -19,6 +19,24 @@
 | **3b. If it finds nothing** | Say so, for the kinds it was proven on only | - |
 | **4. One no-message method** | Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It says beforehand what new counts will show | It misses its own predictions |
 
+## The second road: the pictures (Round 31)
+
+To read an unknown script, people have usually needed a place where the meaning was known from outside the text. In this book only the drawings could give that. So this runs beside the finder, and it aims straight at A.
+
+**What we tried before was guessing names.** We took a plant's or a star sign's likely name and looked for it under simple codes. That needs the right name, the right language and the right code all at once. Every try came out as "nothing", and that rules out only those guesses.
+
+**What we do now needs no names.** If the same thing is drawn twice, does the same writing come back beside it?
+
+```
+ plant page:   [ big drawing ] + its text          the same plant?
+ recipe page:  [ small drawing ] + its label       then do the words match more than for two different plants?
+```
+
+- People and AI models match the drawings with the writing covered up. The list of pairs is published before any word is looked at.
+- If the words match, that is a lead: writing tied to a thing, with no guess at what it says.
+- If they don't, it counts against labels being fixed names, but only if we have enough pairs to see it.
+- Others have tried to match these drawings and found nothing in the words. We must first show, on made-up books, how many good pairs are needed.
+
 ## The kinds of message to search for
 
 Hardest to find first. The list is fixed before the finder is built.
