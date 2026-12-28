@@ -50,9 +50,11 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
 - A long-range test gave a lead: words in the manuscript bunch together across the book the way topic words do in
   Latin and Italian, and unlike two made-up texts with no meaning ([ROUND21-RESULT.md](ROUND21-RESULT.md)). A second
   measure in the same test was too weak to use.
-- Next in this line is the idea that each letter is written as a group of signs (a "verbose" cipher). The tool is
-  being proved on made-up ciphers first, and nothing has been run on the manuscript yet
-  ([ROUND22-PLAN.md](ROUND22-PLAN.md)).
+- We then tested the idea that each letter is written as a fixed group of signs (a "verbose" cipher). The result is
+  "cannot tell": many manuscript runs reached the pass mark, but so did texts with no meaning, so the pass mark
+  does not work on text like this and nothing was learned about the manuscript
+  ([ROUND22-RESULT.md](ROUND22-RESULT.md)). Tools for groups of mixed length are being built and proved on
+  made-up ciphers next.
 - The hunt for a key found nothing so far. Undoing a changing key in 432 ways did not make the pages agree better
   ([SALT-RESULT.md](SALT-RESULT.md)). One of that test's two pass rules was close (p 0.011 against 0.010, and 0.0054 on a
   recount). The "nothing" rests on the other rule, which was added after seeing made-up books. The labels on two sky wheels fit no list of months, zodiac signs, numbers or
@@ -452,7 +454,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
 | [ROUND20.md](ROUND20.md) | Round 20: a tool check. Our solver read back a real cipher that was solved in 1969 (the Zodiac 408), 401 of 408 letters. Nothing was run on the manuscript |
 | [ROUND21-RESULT.md](ROUND21-RESULT.md) | Round 21, run once, a lead: words bunch together across the book like topic words in real languages, and unlike two meaningless made-up texts. The plan is [ROUND21-PLAN.md](ROUND21-PLAN.md) |
-| [ROUND22-PLAN.md](ROUND22-PLAN.md) | Round 22, plan only: test the idea that each letter is written as a group of signs, with the tool proved on made-up ciphers first |
+| [ROUND22-RESULT.md](ROUND22-RESULT.md) | Round 22, run once, cannot tell: is each letter written as a fixed group of signs? Texts with no meaning reached the pass mark too, so the mark failed. The plan is [ROUND22-PLAN.md](ROUND22-PLAN.md) and the proof on made-up ciphers is [ROUND22-GATE.md](ROUND22-GATE.md) |
 | [SALT-PLAN.md](SALT-PLAN.md) | The plan for round 19: 432 combinations, one counted test, proved on made-up books |
 | [SALT-RESULT.md](SALT-RESULT.md) | The result of round 19: nothing. No combination made the pages agree better. Says which rule was close and what the loop cannot see |
 | [RELAY-NOTES.md](RELAY-NOTES.md) | Round 15's full relay notes: what each of the six readers saw, page by page, its verdict on every lead, and the final ranking (leads and observations only) |
