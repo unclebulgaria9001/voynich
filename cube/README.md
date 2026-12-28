@@ -1,6 +1,6 @@
 # The word cube: every page a layer, every word a peak or a dip
 
-A picture you can turn, made on 28 December 2026. **It is a picture, not a test.** It gives no word a meaning and shows no word.
+A picture you can turn, made on 28 December 2026 from [Round 37](../ROUND37-RESULT.md) of our tests. **It is a picture, not a test.** It gives no word a meaning and shows no word.
 
 ![Four pages as layers in a cube, with peaks and dips and callouts](overview.png)
 

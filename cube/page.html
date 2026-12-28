@@ -29,11 +29,12 @@ input[type=range]{width:100%;height:44px;accent-color:var(--cyan)}input[type=che
 .key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:22px;border-top:1px solid var(--line)}
 .key svg{width:56px;height:46px}.key strong{display:block;font-size:30px;line-height:1.1}.key span{color:var(--dim);font-size:16px}
 .txt{padding-block:10px 40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px}h2{font-size:24px;line-height:1.2;margin:14px 0 6px}.txt p{margin:0 0 10px;max-width:62ch}
-.txt a{color:var(--cyan)}
+header a,.txt a{color:var(--cyan)}
 @media(max-width:760px){.a,.b,.c{grid-column:1/-1}.key,.txt{grid-template-columns:repeat(2,minmax(0,1fr))}.txt{grid-template-columns:minmax(0,1fr)}.tag{max-width:138px;font-size:13px}#stage{height:56vh;min-height:400px}}
 </style></head><body>
 <header><h1>Nearly a third of the text is made of words that also stand beside a drawing</h1>
-<p>Every page is a layer, and every word is a peak or a dip. Drag to turn the cube. Tap a peak to follow that word through the book. No word is shown or given a meaning.</p></header>
+<p>Every page is a layer, and every word is a peak or a dip. Drag to turn the cube. Tap a peak to follow that word through the book. No word is shown or given a meaning.</p>
+<p>Pictures from <a href="https://github.com/unclebulgaria9001/voynich/blob/main/ROUND37-RESULT.md">Round 37</a> of our tests. Everything is in <a href="https://github.com/unclebulgaria9001/voynich">github.com/unclebulgaria9001/voynich</a>.</p></header>
 <div id="stage" tabindex="0" role="img" aria-label="Cube of pages with a peak or a dip for each word. Arrow keys turn it, plus and minus zoom."><svg id="lines" aria-hidden="true"></svg><div id="wait">Loading the 3D picture</div></div>
 <div class="bar">
 <label class="a">First page: <span id="pname"></span><div class="row"><button id="prev" type="button">Back</button><input id="page" type="range" min="0" max="217" value="0"><button id="next" type="button">Next</button></div></label>
