@@ -1,5 +1,24 @@
 # The held-back leaves: what the one-time run found
 
+> **Corrections, 28 December 2026 (UTC), after a second outside review
+> ([REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md)) checked this page against the results files.** Every number
+> below matches the files. Three statements said more than the numbers do:
+>
+> 1. **T8 is not a fresh-page result.** The late plant sheets it scores are open pages we had already seen. Only
+>    the recipe text they are compared with (and 9 early plant leaves) was fresh, as the plan itself said. So read
+>    "9 confirmed on pages nobody had tested before" as 8, plus T8 confirmed against fresh reference text.
+> 2. **Claim 5's old figure did not hold.** On open pages Currier B repeated the word just before 1.45 times as
+>    often as a shuffle. On the fresh pages it was 0.81, range 0.51 to 1.23, and 1.45 is outside that range. By the
+>    plan's rule the verdict is still "cannot tell", but the 1.45 should not be leaned on.
+> 3. **Claim 4 mixes causes.** Its 15 fresh Currier B pages are 6 plant, 4 bathing and 5 star pages by two scribes,
+>    and sections and scribes are already known to spell differently. So "pages have spelling settings" is confirmed
+>    as a difference between pages, but it may be a section and scribe difference. The sheet test (H1a) holds
+>    section, style and scribe fixed and is the clean one.
+>
+> Also: the value 0.0007 shown for six tests is the smallest the method can give (10,000 shuffles, seven tests). It
+> means "beyond what the shuffles could measure", not a measured size.
+
+
 *Written 28 December 2026 (UTC). The run itself was on 27 December 2026, starting 20:08 UTC, after the 24-hour wait.
 Both plans, their programs and their pass marks were public and frozen first: [HELDBACK-PLAN.md](HELDBACK-PLAN.md),
 [HELDBACK2-PLAN.md](HELDBACK2-PLAN.md) and the note on how to read the results,

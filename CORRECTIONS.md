@@ -91,6 +91,9 @@ The quotes were nearly all exact. Two were credited to the wrong file. The mergi
 | 67 | Round 23 "closes that form of the idea" (STATUS against ROUND23-PLAN, Limits) | Real | Note at the top of ROUND23-RESULT; STATUS now says which codes it closes. |
 | 68 | "It works on real books and on made-up ciphers" (STATUS against WORDORDER, Honest limits) | Real | STATUS now says what was tested and what was not. |
 | 69 | Front-page list stale: tools "being built", held-back run "comes next", Rounds 23 and 24 missing (README) | Real | README list brought up to date. |
+| 70 | "9 confirmed on pages nobody had tested before": T8's late sheets are open pages (HELDBACK-RESULT against HELDBACK2-PLAN) | Real | Correction at the top of HELDBACK-RESULT; README and STATUS reworded. Found by the second outside review. |
+| 71 | Claim 5 "keeps its old grade" though the open-page 1.45 is outside the fresh range 0.51 to 1.23 (HELDBACK-RESULT, README, STATUS) | Real | Correction at the top of HELDBACK-RESULT; notes beside the 1.45 in README and STATUS. |
+| 72 | Claim 4 "page spelling settings" pools three sections and two scribes (HELDBACK-RESULT) | Real | Correction at the top of HELDBACK-RESULT. |
 
 ## Found along the way
 

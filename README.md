@@ -40,7 +40,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   test came from the six readers, who had seen the same leaves. The readers' own first sheet lead, about words with
   `e`, was contradicted by three of them. All of these are leads, not findings.
 - The one-time test on never-used pages has been run (27 December 2026, plans and pass marks public first). Of 14
-  counted claims, 9 were confirmed on fresh pages, 5 came out "cannot tell" and none "not confirmed". Confirmed: pages
+  counted claims, 9 were confirmed (8 on fresh pages, 1 on open pages against fresh reference text), 5 came out "cannot tell" and none "not confirmed". Confirmed: pages
   and folded sheets have their own spelling habits, a line avoids the first sign of the line above, and labels are a
   different kind of text from paragraphs. All of these are habits of the writing; none says whether there is a message
   ([HELDBACK-RESULT.md](HELDBACK-RESULT.md)).
@@ -202,7 +202,7 @@ Open:
   ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
 - Verbose ciphers (each letter written as a group of signs) of other designs: our workflow still cannot detect them
   ([BENCH2-SCORE.md](BENCH2-SCORE.md)).
-- Inside a line, Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real
+- (Note, 28 December 2026: on the fresh held-back pages this figure was 0.81, range 0.51 to 1.23, so the 1.45 below did not hold there; see [HELDBACK-RESULT.md](HELDBACK-RESULT.md).) Inside a line, Currier B repeats the word just before 1.45 times as often as a shuffle of the same page, which no real
   text tried does; no kind of text tried gives it either, first half only ([FAVOURITES.md](FAVOURITES.md),
   [NEIGHREP.md](NEIGHREP.md)). Its herbal and text-only pages do not show it (1.00 and 1.01). Counted across line ends
   too, the figure is 1.32 ([WORDCODE.md](WORDCODE.md)). Against a shuffle of each line, not of the page, an earlier count
@@ -468,6 +468,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND24-PLAN.md](ROUND24-PLAN.md) | The plan for Round 24, fixed before the run: a letter-group cipher that ignores the spaces. Is the stream of signs as hard to guess as a cipher of real text must be? |
 | [ROUND24-RESULT.md](ROUND24-RESULT.md) | Round 24 result: read as "cannot tell". With the spaces ignored, the letter-group idea is not ruled out; the rule we fixed was one-sided |
 | [HELDBACK-RESULT.md](HELDBACK-RESULT.md) | The one-time run on 21 never-used leaves: 9 of 14 counted claims confirmed, 5 cannot tell, none not confirmed; every number, and what went wrong |
+| [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
 | [PANEL-ROUND14.md](PANEL-ROUND14.md) | Twelve AI models asked how to tell a true decoding from a false one: the count of where they agree, and every answer in full |
