@@ -1,0 +1,52 @@
+{
+ "run": "20261228T211832Z-round37_ownpage-e64c",
+ "state": "finished",
+ "started": "2026-12-28T21:18:32+00:00",
+ "ended": "2026-12-28T21:18:33+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 37, a picture: label words that also stand in the running text of their own page",
+ "script": "src/round37_ownpage.py",
+ "script_fingerprint": "e64c811322bc9c92e43108f3e3d500722052e266897919d71f20539f3c6baadc",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/recipe_core.py": "15a6a17339850b182c6875622dc060933a7a9dc149186bc24f017983ff709cc0",
+  "src/round37_core.py": "448139a521aa875d18fcd21342f1776bc6db03773be66488741e54f8f17f6583",
+  "src/round37_ownpage.py": "e64c811322bc9c92e43108f3e3d500722052e266897919d71f20539f3c6baadc",
+  "src/round37_run.py": "7b01217957f7a46ea35790b3eb6ce74c203fa74d76ef2f3cc360b9ef21096145",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round37_ownpage.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round37/ownpage.json",
+   "fingerprint": "04bd27eb14a8069782a73fe4c08b4a8a877f970a9b5e7e1ce377b5e7d1ce3214"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": 4,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 1327,
+  "chain": "559342062417fd3badce42ad6a224de6"
+ }
+}

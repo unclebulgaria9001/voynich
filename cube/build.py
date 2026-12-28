@@ -16,6 +16,7 @@ for w in pl[:4]:
     jump.append(dict(page=t['pages'][c][0],i=c,n=len(w['uses']),at=[u[1:] for u in w['uses'] if u[0]==c]))
 ids=json.load(open(R+'threads.json'))['pages']; assert [[len(l) for l in a[1]] for a in ids]==[[len(l) for l in a[2]] for a in t['pages']]
 pat=json.load(open(R+'patterns.json'))['pages']; assert [[len(l) for l in a[2]] for a in t['pages']]==[[len(l[1])//2 for l in a[1]] for a in pat]
+own=json.load(open(R+'ownpage.json'))['pages']; assert [[len(l) for l in a[2]] for a in own]==[[len(l) for l in a[2]] for a in t['pages']]
 x=json.dumps; h=open(HERE/'page.html',encoding='utf-8').read(); s=(',',':')
-h=h.replace('/*DATA*/null',x({'pages':[[a[0],a[1],a[2]] for a in t['pages']]},separators=s)).replace('/*FOL*/null',x([w['uses'] for w in pl],separators=s)).replace('/*PAT*/null',x(pat,separators=s)).replace('/*IDS*/null',x([a[1] for a in ids],separators=s)).replace('/*JUMP*/null',x(jump,separators=s))
+h=h.replace('/*DATA*/null',x({'pages':[[a[0],a[1],a[2]] for a in t['pages']]},separators=s)).replace('/*FOL*/null',x([w['uses'] for w in pl],separators=s)).replace('/*PAT*/null',x(pat,separators=s)).replace('/*OWN*/null',x(own,separators=s)).replace('/*IDS*/null',x([a[1] for a in ids],separators=s)).replace('/*JUMP*/null',x(jump,separators=s))
 open(HERE/'index.html','w',encoding='utf-8',newline='\n').write(h); c=collections.Counter(''.join(''.join(a[2]) for a in t['pages'])); print(len(h),jump,sum(c[k] for k in 'pPlL'),sum(c[k] for k in '123'))

@@ -21,8 +21,9 @@ Or download `index.html` and open it in a browser. It still needs the internet, 
 
 | Height | What it is | Word places |
 |---|---|---|
-| Tallest peak | The word also stands on a jar | 139 |
-| High peak | The word also stands beside another drawing | 10,618 |
+| White, tallest | A label of this very page, also in the page's own text. Taller when more of the page's labels are there | 131 |
+| Pink, very high | The word also stands on a jar | 137 |
+| High peak | The word also stands beside another drawing | 10,489 |
 | Low peak | The word is used again, but is not a label | 18,590 |
 | Dip | The word is used once in the whole running text | 4,814 |
 
@@ -44,6 +45,7 @@ These are pictures. None was compared with luck here.
 ## What it shows
 
 - **Labels and text share many words.** Of 822 different label words, 373 also turn up in the running text. Many are simply common words.
+- **No page has all its labels in its own text.** The best has half: 2 of 4 on page 83v, and 1 of 2 on page 81v. Over 37 pages it is 59 of 669 labels, and 0 of 36 jar words. [Round 37](../ROUND37-RESULT.md) tested this: about what luck gives.
 - **Jar words hardly turn up.** 3 of 36 different jar words are in the text.
 - **The bunching of small-plant labels is most likely luck.** Round 37 noticed that 31 of them seemed to gather on few pages (size 0.76).
   - One word made nearly all of it. It has 3 uses, 2 of them on one page.
@@ -62,8 +64,8 @@ Not by itself. It does not read the book, and it does not show that there is no 
 
 ## How it was made
 
-- `src/round37_terrain.py`, `src/round37_picture.py` `src/round37_threads.py` and `src/round37_patterns.py` read the pages through the project's one door, as a logged look, not a test. The 4 sealed leaves are left out.
-- They save places and counts, never a word: `results/round37/terrain.json`, `places.json`, `threads.json` and `patterns.json`.
+- `src/round37_terrain.py`, `src/round37_picture.py` `src/round37_threads.py` `src/round37_patterns.py` and `src/round37_ownpage.py` read the pages through the project's one door, as a logged look, not a test. The 4 sealed leaves are left out.
+- They save places and counts, never a word: `results/round37/terrain.json`, `places.json`, `threads.json`, `patterns.json` and `ownpage.json`.
 - `cube/build.py` puts those into `cube/page.html` and writes `cube/index.html`.
 
 ## Sources

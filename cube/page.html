@@ -26,11 +26,11 @@ button{flex:none}button:focus-visible,select:focus-visible,input:focus-visible{o
 input[type=range]{width:100%;height:44px;accent-color:var(--cyan)}input[type=checkbox]{width:22px;height:22px;accent-color:var(--cyan)}
 .chk{display:flex!important;align-items:center;min-height:44px;gap:10px!important}
 #say{grid-column:1/-1;margin:0;min-height:1.5em}
-.key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:22px;border-top:1px solid var(--line)}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;padding-block:22px;border-top:1px solid var(--line)}
 .key svg{width:56px;height:46px}.key strong{display:block;font-size:30px;line-height:1.1}.key span{color:var(--dim);font-size:16px}
 .txt{padding-block:10px 40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px}h2{font-size:24px;line-height:1.2;margin:14px 0 6px}.txt p{margin:0 0 10px;max-width:62ch}
 header a,.txt a{color:var(--cyan)}
-@media(max-width:760px){.a,.b,.c{grid-column:1/-1}.key,.txt{grid-template-columns:repeat(2,minmax(0,1fr))}.txt{grid-template-columns:minmax(0,1fr)}.tag{max-width:138px;font-size:13px}#stage{height:56vh;min-height:400px}}
+@media(max-width:760px){.a,.b,.c{grid-column:1/-1}.key{grid-template-columns:repeat(2,minmax(0,1fr))}.txt{grid-template-columns:minmax(0,1fr)}.tag{max-width:138px;font-size:13px}#stage{height:56vh;min-height:400px}}
 </style></head><body>
 <header><h1>Nearly a third of the text is made of words that also stand beside a drawing</h1>
 <p>Every page is a layer, and every word is a peak or a dip. Drag to turn the cube. Tap a peak to follow that word through the book. No word is shown or given a meaning.</p>
@@ -49,6 +49,8 @@ header a,.txt a{color:var(--cyan)}
 <section class="txt"><div><h2>What it shows</h2>
 <p>Labels and running text share many words. Of 822 different label words, 373 also turn up in the running text. Many of those are simply common words.</p>
 <p>Jars are different. Only 3 of the 36 jar words turn up in the text at all, on this count of the pages we use.</p>
+<p><b>The white peaks are the tallest: a page's own label, also in that page's text.</b> They get taller when more of the page's labels are there. No page has them all. The best has half: 2 of 4, on page 83v. No jar word stands in its own page's text, 0 of 36. Round 37 tested this, and it is about what luck gives.</p>
+<p><b>Is a row of plants a recipe?</b> Then the passage beside it should name every plant and the jar. As they stand, it names none of them. Changed or shortened names are what Round 43 looks at next.</p>
 <p>The dips are words used once. They are spread over the whole book, not kept to a few pages.</p></div>
 <div><h2>What it does not show</h2>
 <p><b>The bunching is probably luck.</b> It came from four plant labels, each used twice on one page. One of them gave nearly all of the score, and it did so through a flaw in how we scored rare words. Of 17 rarer plant labels, 4 do this. Of 17 ordinary words used about as often, 6 do.</p>
@@ -60,9 +62,9 @@ header a,.txt a{color:var(--cyan)}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
-const DATA=/*DATA*/null, FOL=/*FOL*/null, JUMP=/*JUMP*/null, IDS=/*IDS*/null, PAT=/*PAT*/null;
+const DATA=/*DATA*/null, FOL=/*FOL*/null, JUMP=/*JUMP*/null, IDS=/*IDS*/null, PAT=/*PAT*/null, OWN=/*OWN*/null;
 const P=DATA.pages,$=i=>document.getElementById(i),stage=$('stage'),N=P.length,S=10;
-const COL={u:'#c9d6ff',r:'#35c4d8',l:'#ffd23f',j:'#ff6ad5'};
+const COL={u:'#c9d6ff',r:'#35c4d8',o:'#ffffff',l:'#ffd23f',j:'#ff6ad5'};
 const sizes=[1,4,10,40,N];let start=0,count=4,rare=false,follow=-1,link='some',tap=0,note=[];
 const USES={};IDS.forEach((p,i)=>p.forEach((l,r)=>l.forEach((w,c)=>{if(w)(USES[w]=USES[w]||[]).push([i,r,c])})));
 const uses=()=>tap?USES[tap]:follow<0?null:FOL[follow];
@@ -71,8 +73,8 @@ const bits=(i,r,c)=>PAT[i][1][r][1].charCodeAt(2*c+1)-48,len=(i,r,c)=>parseInt(P
 const STYLE=P.map(p=>p[1].endsWith(' A')?'A':p[1].endsWith(' B')?'B':'');
 // each pattern: what a word place is (u a dip, r low, l high, j tallest), and the words for each. [colour key, height, name, what it means]
 const MODES={
- labels:{name:'Labels, words used again, words used once',note:'',is:(i,r,c)=>{const ch=P[i][2][r][c],k=ch.toLowerCase();return ch==='0'?'u':k==='j'?'j':k==='p'||k==='l'?'l':'r'},
-  k:{j:[1,'Jar word','it also stands on a jar'],l:[.82,'Label word','it also stands beside a drawing'],r:[.17,'Used again','the word comes back'],u:[-.42,'Used once','nowhere else in the text']}},
+ labels:{name:'Labels, words used again, words used once',note:'',is:(i,r,c)=>{if(OWN[i][2][r][c]==='1')return'o';const ch=P[i][2][r][c],k=ch.toLowerCase();return ch==='0'?'u':k==='j'?'j':k==='p'||k==='l'?'l':'r'},
+  k:{o:[1.6,'On its own page','a label of this very page, and also in its text'],j:[1,'Jar word','it also stands on a jar'],l:[.82,'Label word','it also stands beside a drawing'],r:[.17,'Used again','the word comes back'],u:[-.42,'Used once','nowhere else in the text']}},
  tall:{name:'Tall signs: p or f, t, k',note:'Words whose first tall sign is a p or f stand mostly in the first line of a paragraph: 1,302 of 1,562. This habit is well known. Choosing between t and k could hide something, and that is one of the hidden channels we want to test.',is:(i,r,c)=>['r','l','u','j'][bits(i,r,c)>>2],
   k:{j:[1,'A p or f','mostly in first lines of paragraphs'],l:[.6,'A t first','its first tall sign is a t'],u:[-.42,'A k first','its first tall sign is a k'],r:[.08,'No tall sign','a word without one']}},
  near:{name:'Near copies and words twice in a row',note:'A near copy is one sign different from the word before it, or from a word close by in the line above. They are common, but our tests found that much of this is chance.',is:(i,r,c)=>{const b=bits(i,r,c);return b&1?'j':b&2?'l':'r'},
@@ -86,9 +88,9 @@ const MODES={
 for(const m of Object.values(MODES)){m.n={};P.forEach((p,i)=>p[2].forEach((l,r)=>{for(let c=0;c<l.length;c++){const t=m.is(i,r,c);m.n[t]=(m.n[t]||0)+1}}))}
 $('mode').innerHTML=Object.entries(MODES).map(([k,m])=>`<option value="${k}">${m.name}</option>`).join('');
 let mode='labels';
-const keys=()=>{$('key').innerHTML=Object.entries(MODES[mode].k).map(([t,k])=>`<div>${tri(COL[t],k[0]>0,Math.max(6,Math.abs(k[0])*38))}<strong>${(MODES[mode].n[t]||0).toLocaleString('en-US')}</strong><span>${k[1]}: ${k[2]}</span></div>`).join('')};keys();
+const keys=()=>{$('key').innerHTML=Object.entries(MODES[mode].k).map(([t,k])=>`<div>${tri(COL[t],k[0]>0,Math.min(38,Math.max(6,Math.abs(k[0])*30)))}<strong>${(MODES[mode].n[t]||0).toLocaleString('en-US')}</strong><span>${k[1]}: ${k[2]}</span></div>`).join('')};keys();
 $('many').innerHTML=sizes.map(n=>`<button type="button" data-n="${n}">${n==N?'All':n}</button>`).join('');
-$('jump').innerHTML=JUMP.map((j,i)=>`<button type="button" data-i="${i}">Page ${j.page.slice(1)}</button>`).join('');
+$('jump').innerHTML=OWN.map((o,i)=>[o[1][1]/(o[1][0]||1),i]).sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>`<button type="button" data-p="${x[1]}">Page ${P[x[1]][0].slice(1)}: ${OWN[x[1]][1][1]} of ${OWN[x[1]][1][0]} labels in its text</button>`).join('')+JUMP.map((j,i)=>`<button type="button" data-i="${i}">Page ${j.page.slice(1)}</button>`).join('');
 $('follow').innerHTML='<option value="-1">None</option>'+FOL.map((f,i)=>`<option value="${i}">Plant label ${i+1}: ${f.length} uses on ${new Set(f.map(u=>u[0])).size} pages</option>`).join('');
 const three=window.THREE;
 if(!three){$('wait').textContent='The 3D picture could not load. The figures below still hold.'}else{
@@ -100,13 +102,13 @@ const down=up.clone();down.rotateX(Math.PI);
 let group=null,az=.62,el=.42,dist=25,want=true;
 const look={};
 function info(i,r,c){const m=MODES[mode],t=m.is(i,r,c);if(mode!=='labels')return[t,m.high?m.high(i,r,c):m.k[t][0]];
- const ch=P[i][2][r][c],common=ch!==ch.toLowerCase();if(t==='u')return[t,-.42];if(t==='j')return[t,rare&&common?.2:common?.8:1];
+ const ch=P[i][2][r][c],common=ch!==ch.toLowerCase();if(t==='o')return[t,1.1+.5*Math.min(1,2*OWN[i][1][1]/OWN[i][1][0])];if(t==='u')return[t,-.42];if(t==='j')return[t,rare&&common?.2:common?.8:1];
  if(t==='l')return rare&&common?['r',.2]:[t,common?.55:.82];return[t,{1:.12,2:.17,3:.22}[ch]]}
 function build(){
  start=Math.min(start,N-count);if(group){scene.remove(group);group.traverse(o=>{if(o.geometry&&o.geometry!==up&&o.geometry!==down)o.geometry.dispose();if(o.material)o.material.dispose();if(o.dispose)o.dispose()})}
  group=new T.Group();scene.add(group);
  const v=P.slice(start,start+count),rows=Math.max(8,...v.map(p=>p[2].length)),cols=Math.max(8,...v.map(p=>Math.max(0,...p[2].map(l=>l.length))));
- const gap=S/count,h=Math.min(2.6,gap*(count===1?.3:.95)),cw=S/cols,rh=S/rows,y=k=>S/2-gap*(k+.55);
+ const gap=S/count,h=Math.min(2.6,gap*(count===1?.3:mode==='labels'?.6:.95)),cw=S/cols,rh=S/rows,y=k=>S/2-gap*(k+.55);
  look.at=(k,r,c,z=0)=>new T.Vector3(-S/2+(c+.5)*cw,y(k)+z*h,-S/2+(r+.5)*rh);look.y=y;look.h=h;
  const list=[[],[]],hot=new Set((uses()||[]).map(u=>u.join()));
  v.forEach((p,k)=>p[2].forEach((l,r)=>{for(let c=0;c<l.length;c++){let[t,z]=info(start+k,r,c);const on=hot.has([start+k,r,c].join());if(on)z=1;list[z<0?1:0].push([k,r,c,z,on?'#ffffff':COL[t],on])}}));
@@ -136,8 +138,8 @@ function callouts(v){
  else{
   if(mode==='labels')JUMP.forEach(j=>{const k=j.i-start;if(k>=0&&k<count&&count<41)add([k,j.at[0][0],j.at[0][1]],.8,COL.l,'Same label twice on page '+j.page.slice(1),`${j.at.length} of its ${j.n} uses`)});
   if(look.best){const b=look.best,k=b.u[0]-start;add([k,b.u[1],b.u[2]],.6,'#fff','Same word, joined','a thread: this word is on '+b.n+' of these '+count+' pages')}
-  const m=MODES[mode];for(const t of 'jlur')if(m.k[t]){const rareJar=mode==='labels'&&t==='j'&&find(v,(i,r,c)=>P[i][2][r][c]==='j'),x=rareJar||find(v,(i,r,c)=>m.is(i,r,c)===t);if(x)add(x,info(start+x[0],x[1],x[2])[1],COL[t],m.k[t][1],m.k[t][2]+', here on page '+v[x[0]][0].slice(1))}}
- if(innerWidth<760)note=note.slice(0,4);
+  const m=MODES[mode];for(const t of 'ojlur')if(m.k[t]){const rareJar=mode==='labels'&&t==='j'&&find(v,(i,r,c)=>P[i][2][r][c]==='j'),x=rareJar||find(v,(i,r,c)=>m.is(i,r,c)===t);if(x)add(x,info(start+x[0],x[1],x[2])[1],COL[t],m.k[t][1],t==='o'?OWN[start+x[0]][1][1]+' of the '+OWN[start+x[0]][1][0]+' labels of page '+v[x[0]][0].slice(1)+' are in its own text':m.k[t][2]+', here on page '+v[x[0]][0].slice(1))}}
+ if(innerWidth<760)note=note.slice(0,5);
  stage.querySelectorAll('.tag,.pg').forEach(e=>e.remove());
  note.forEach(n=>{const e=document.createElement('div'),b=document.createElement('b');e.className='tag';e.style.setProperty('--c',n.c);b.textContent=n.b;e.append(b,n.t);stage.append(e);n.e=e});
  const step=Math.max(1,Math.ceil(count/10));look.names=[];v.forEach((p,k)=>{if(k%step)return;const e=document.createElement('div');e.className='pg';e.textContent=(count<=10?'Page ':'')+p[0].slice(1);stage.append(e);look.names.push([e,k])})}
@@ -158,7 +160,7 @@ $('many').onclick=e=>{if(e.target.dataset.n)set({count:+e.target.dataset.n})};$(
 $('mode').onchange=e=>set({mode:e.target.value,tap:0,link:e.target.value==='labels'?'some':'none'});
 $('link').onchange=e=>set({link:e.target.value,tap:0});
 $('follow').onchange=e=>set({follow:+e.target.value,...(+e.target.value>=0?{start:0,count:N}:{count:4})});
-$('jump').onclick=e=>{const j=JUMP[e.target.dataset.i];if(j)set({follow:-1,start:Math.min(j.i,N-1),count:1})};
+$('jump').onclick=e=>{if(e.target.dataset.p)return set({mode:'labels',link:'none',tap:0,follow:-1,start:+e.target.dataset.p,count:1});const j=JUMP[e.target.dataset.i];if(j)set({follow:-1,start:Math.min(j.i,N-1),count:1})};
 const pts=new Map();let pinch=0,moved=0;
 const ray=new T.Raycaster();
 function pick(e){const b=stage.getBoundingClientRect();ray.setFromCamera(new T.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),cam);
