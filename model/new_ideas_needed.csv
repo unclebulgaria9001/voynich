@@ -1,0 +1,17 @@
+suggested_id,parent_id,name,what_it_predicts,from claim_id
+CI.KEY.LN.CP,CI.KEY.LN,"a new key for each line, plus padding by copying","The key restarts at each line and some words are copied filler, so links stop at line ends and near copies appear.",O232
+CI.VRB.LR,CI.VRB,"letters as groups of signs, with a table that remembers and restarts at each line","The last sign written picks the next table, so words are linked inside a line and the link stops at its end, yet the text can be read back.",O270
+CI.2KEY,CI,a cipher with two keys that mixes whole words and letters,"Some words are swapped whole and others letter by letter, so neither a word test nor a letter test alone would show it.",O297
+CI.KEY.VRT,CI.KEY.LN,"a key in the first signs of lines, down the margin","First signs of lines carry the key, so they would follow their own order and the rest of the line would depend on them.",O337
+CI.M2O,CI,several letters squeezed into one sign,"One sign stands for any of several letters, so there are few signs, letters are easy to guess and many words look the same.",O095
+LA.SND,LA,sound changes between spoken words,"The start of a word changes to suit the end of the word before, so the same word comes in two forms and the change stops at a pause.",O322
+LA.MIX,LA,a mix of two languages,"Some parts follow one language and some another, so the text would split into groups with different habits.",O021
+LA.ENG,LA.GER,English or Middle Scots,Letter and word habits match early English or Scots.,O358
+LA.NAH,LA,a New World language (such as Nahuatl),"Letter and word habits match Nahuatl or a neighbour, and the skin date would need explaining.",O377
+LA.GAME,LA,a spoken word game (such as pig Latin),"Each word is changed by one fixed trick, so undoing the trick gives back a language.",O006
+NM.PROP,NM,"a made-up script used as a prop, later than the skin","The writing is much later than the skin and copies the look of a sacred book, so dating the ink would show a gap.",O356
+OT.TRACE,OT,a traced or mirrored copy of another page,Strokes and margins would look mirrored or traced on the photographs.,O069
+OT.PUN,OT,some signs are punctuation or tone marks,"Some signs mark pauses, so taking them out makes the rest more like a language.",O066
+OT.HGT,OT,the height of signs carries information,Signs placed high or low would follow a pattern that the typed copies drop.,O352
+OT.PIC,OT,the pictures tell a story or count of their own,People who do not know the idea would list the same things or counts when shown the pictures.,O360
+OT.WHO,OT,a named maker or a source book,"The book would share details with one maker's other work or with one other book, more than with like books.",O353

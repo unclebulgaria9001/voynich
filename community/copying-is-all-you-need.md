@@ -1,6 +1,6 @@
 # Copying is all you need (a scribe-imitation procedure)
 
-**Credit:** Reddit user andrewmarcus on r/voynich, sharing a paper and Python code on Zenodo:
+**Credit:** Andrey Markelov (Reddit user andrewmarcus on r/voynich), sharing their own paper and Python code on Zenodo:
 https://zenodo.org/records/25258711 . It builds on Timm and Schinner's self-citation work.
 
 **What they report** (their summary, shortened): a procedure imitates a scribe copying words from an earlier page with

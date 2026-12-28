@@ -10,7 +10,7 @@ says how it relates to our work. An older, shorter list is in [../COMMUNITY.md](
 |---|---|---|
 | [copying-is-all-you-need.md](copying-is-all-you-need.md) | andrewmarcus (Zenodo) | A scribe-imitation procedure matches the book and fails on real texts — our open "self-copying" question. |
 | [vertical-alignment-of-glyphs.md](vertical-alignment-of-glyphs.md) | HonesTro11 (Reddit) | Does the height and up-down placing of glyphs carry information the transliteration drops? |
-| [f116v-charm.md](f116v-charm.md) | oladabas (Voynich Ninja) | The last-page "charm" line matches a known medieval charm against imprisonment. |
+| [f116v-charm.md](f116v-charm.md) | oladabas (Voynich Ninja) and others named on the page | The last-page "charm" line matches a known medieval charm against imprisonment. |
 | [hypnerotomachia-parallels.md](hypnerotomachia-parallels.md) | Worldmaster777 (Reddit) | Imagery parallels with the Hypnerotomachia Poliphili; an Alberti-author idea. |
 | [plant-identifications.md](plant-identifications.md) | Pitiful-Slice-8791 (Reddit) | Naming the plant drawings: knapweed, a fern, violas, bugloss. |
 | [evidence-ledger.md](evidence-ledger.md) | lit1337 (Reddit) | A large pre-registered statistical audit of the manuscript, ~190 rounds, shared as a public spreadsheet. |

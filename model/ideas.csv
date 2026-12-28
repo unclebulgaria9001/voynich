@@ -1,0 +1,52 @@
+idea_id,parent_id,name,what_it_predicts
+ROOT,,what the text is,Some account below explains how the manuscript's text was made.
+NM,ROOT,no message: text made by a method,"The text carries no hidden content, so no reading will ever hold up and a method can copy every measured habit."
+NM.CC,NM,copy-and-change from nearby words,"Words are copied from earlier on the page with small changes, so near copies sit close to their source and the stock of words drifts."
+NM.LM,NM,line-by-line habit maker with page settings,"Each line is built on its own from a word-shape grammar, with spelling settings that change page by page, so a maker built that way can match the book's measures."
+NM.TC,NM,table and card with holes,"Words are drawn from a table through a sliding card, so word shapes repeat in table-like patterns."
+NM.WR,NM,writer making text up on the page as they go,"Text is shaped while it is written, with the page in view, so line starts, line ends and paragraph ends follow the layout and not a fixed text."
+CI,ROOT,cipher of ordinary language,"A finished text in a known language was put through a cipher, so the right key gives a reading that holds up on pages not used to find it."
+CI.SUB,CI,one sign per letter,"Each letter is always the same sign, so the letters keep a real language's guessability and letter patterns."
+CI.HOM,CI,several signs per letter (many changing spellings),"A letter can be written by several different signs, so letters become harder to guess and a solver tuned to the language can find the key."
+CI.HOM.CP,CI.HOM,many changing spellings plus copying earlier words,"A homophonic cipher whose writer also copies earlier words, so it shows both cipher-like letters and near copies nearby."
+CI.VRB,CI,each letter written as a group of signs (verbose cipher),"A letter is written as a short group of signs, so words come out long and signs inside a group are very predictable."
+CI.VRB.FX,CI.VRB,groups of one fixed length,"Every letter is the same number of signs, so a fixed cut of the sign stream lines up with letters."
+CI.VRB.WB,CI.VRB,"groups of mixed length, spaces are real word breaks","Each written word holds about as many groups as a real word holds letters, about 4 to 6."
+CI.VRB.NS,CI.VRB,"groups of mixed length, spaces mean nothing","With spaces dropped, each group should be about as hard to guess from the last as letters of a real language."
+CI.SYL,CI,several letters per sign (syllable or letter-pair signs),"One sign stands for two or more letters, so signs are fewer and words shorter than in the plain text."
+CI.FIL,CI,filler signs with no meaning,"Some signs are padding, so taking them out leaves text that looks more like a language."
+CI.CB,CI,"code book, nomenclator or word code","Whole words are swapped for code words, so word-level counts that a swap cannot change still look like a language."
+CI.NUM,CI,number code written in signs,"Letters or words are first turned into numbers, which are then written in the signs."
+CI.ORD,CI,text in another order,"The plain text is written in a changed order (columns, backwards, mirror), so reading it in the right order shows more structure."
+CI.MEM,CI,cipher with a memory or letter-pair mixing,"Autokey, running key, cipher disc, Playfair, Bifid or Trifid, each with its own fingerprint on the text."
+CI.KEY.PER,CI,repeating key,"The key repeats every so many signs, words, lines or pages, so a period shows up in the text."
+CI.KEY.LN,CI,a new key for each line,"Each line starts a fresh key, so links between words stop at the line end."
+CI.KEY.PG,CI,"picture, page or sheet sets the key","A page feature picks a disc setting or table row, so undoing it should make pages agree better."
+SH,ROOT,shorthand or abbreviated notes,"A real language written in shortened forms, so letters and word ends follow abbreviation habits."
+SH.LAT,SH,shortened Latin by the scribes' own rules,Shortening Latin the medieval way should make letters easier to guess and give special word ends.
+SH.ABB,SH,untested: heavy abbreviation with spaces that are not word breaks,"Written words are pieces of longer real words, so word-length sums change."
+SH.LOG,SH,each word or syllable one symbol,"Each written word stands for one word or syllable, built from parts like a character script."
+LA,ROOT,a real language written plainly in an unknown script,"The text is ordinary writing, so its letters and words behave like those of some real language."
+LA.ROM,LA,"a Romance language (Latin, Italian, French, Occitan, Spanish, Catalan, Venetian)","Letter and word habits match one of these languages, and names like plant or zodiac names could show up."
+LA.GER,LA,a Germanic language (German),Letter and word habits match German.
+LA.SEM,LA,"a Semitic language (Hebrew, Arabic)",Letter habits of a language written with few vowels.
+LA.SLV,LA,a Slavic language (Czech),Letter and word habits match Czech.
+LA.GRK,LA,Greek,Letter and word habits match Greek.
+LA.URA,LA,a Uralic language (Finnish),Letter and word habits match Finnish.
+LA.VERSE,LA,real language set out one verse or entry to a line,"Links between words stop at each line end, as in verse written one line to a verse."
+LA.SHORT,LA,untested: a language with much shorter words than the seven we tried,Words of about four signs could then be whole words even with a few signs per letter.
+LA.FAR,LA,language families tested only by the letter measure,Some language outside those tried has letters as easy to guess as the manuscript's.
+TH,ROOT,"thin content (lists, numbers, formulas)","The text carries little language: entries, numbers or set formulas, so it repeats set parts and has little word order."
+TH.LST,TH,"list, glossary or inventory, one entry a line","Lines start alike in sorted order, headwords are used once, or a marker word heads each line."
+TH.LSTML,TH,list whose entries run over several lines,"A list where a line is not an entry, so line-level list tests miss it."
+TH.NUM,TH,"numbers, counts, tables or accounts","Values rise along a line like a count, or repeat like a table, and first signs follow the first-digit law."
+TH.REC,TH,recipes or remedies,Entries open and close with set words and reuse set phrases.
+TH.CAL,TH,a calendar count of days,"Labels or lines repeat in a 28, 29 or 30 step rhythm on the zodiac and bathing pages."
+TH.MUS,TH,music notation,The signs behave like chant written in a small set of step signs.
+TH.PAD,TH,thin content wrapped in rule-made padding,"A small real content (a list, scheme or numbers) is hidden among a lot of meaningless filler."
+TH.CLS,TH,untested: a made-up classifying scheme,"Short, rigid, much-repeated words act as codes in a scheme, like table entries."
+OT,ROOT,other,Accounts that are about how the text was set down rather than what it says.
+OT.SPACE,OT,"spaces put in by a pen habit, not real word breaks","The gaps fall by a writing habit, so measured gap widths do not split into clear word spaces."
+OT.SPLIT,OT,the signs are cut wrongly (pen strokes are the real units),Re-cutting the signs into strokes explains the link between neighbouring words better.
+OT.TRN,OT,"the patterns come from the typist, not the scribe",Page spelling habits and paragraph ends would change on a second typed copy or on the photographs.
+OT.LAB,OT,the labels name the things drawn,"A label word should come back in the text beside its drawing, or be shared by labels of the same kind."

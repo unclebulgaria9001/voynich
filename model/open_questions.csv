@@ -1,0 +1,31 @@
+question_id,idea_id,question,what_is_missing,source_page
+Q01,NM,Can a test separate message from no message at all?,"With about 37,000 words and no known language, no message can never be proven; the reviewer offers the nearer question of fixed text against text shaped on the page.",REVIEW2-2026-12-28.md
+Q02,NM.WR,"Do paragraphs end with few one-word and few full last lines together, in a way no real scribe shows?","A plan written before any count, tried on made-up texts first, then on real scribes.",SCRIBES-RESULT.md
+Q03,OT.TRN,Are the typed paragraph ends right?,A person checking a fixed random sample of paragraph ends against the photographs (the eye-check sheet is ready but not filled in).,EYECHECK.md
+Q04,OT.TRN,Do the page spelling settings and the confirmed habits hold on a second typed copy?,A rerun on the second transliteration; -ain against -aiin rests on counting short strokes.,STATUS.md
+Q05,CI.HOM.CP,Could a many-spellings cipher that also copies earlier words fit the book?,The one escape left; no build of it has been scored.,SUMMARY.md
+Q06,CI.CB,Could a code book or another design of the many-spellings cipher be behind the text?,Our workflow could not detect either kind in its known-answer test.,SUMMARY.md
+Q07,CI.VRB.WB,"Could a code of mostly one sign a letter, with spaces as word breaks, fit?",A grouping tool that counts correctly at low grouping; Currier B is near the edge.,ROUND23-RESULT.md
+Q08,CI.VRB.NS,Could letter groups with the spaces ignored fit?,A two-sided pass mark with meaningless texts run beside the manuscript.,ROUND24-RESULT.md
+Q09,CI.SYL,Could sign groups stand for syllables or whole words?,Not covered by the letter-group sums.,ROUND23-RESULT.md
+Q10,SH.ABB,"Could the text be heavy abbreviation, with spaces that are not word breaks?",Not covered by the letter-group sums.,ROUND23-RESULT.md
+Q11,LA.SHORT,Could it be a language with much shorter words than the seven tried?,Not covered by the letter-group sums.,ROUND23-RESULT.md
+Q12,LA,Is the not-a-plain-language claim backed by our own planted check?,Our own planted check is still owed; the strong support is outside work.,STATUS.md
+Q13,LA.SEM,Could a two-key code mixing whole words and letters hide Arabic or Hebrew?,An outside study left it possible; we have not tested it.,KNOWN.md
+Q14,TH.LSTML,"Could it be a list hidden by a cipher, or with entries longer than a line?",Our list tests are weak there.,LISTS.md
+Q15,CI.KEY.PG,Could a few spellings chosen sheet by sheet (the mild form of a changing key) explain the sheet habits?,Untested; a plan exists but has not run.,SALT-RESULT.md
+Q16,CI.KEY.PER,"Could a very weak repeating key, or one under a step that writes letters as varying sign counts, be there?",Keys changing under a few percent of signs could be missed by the period finder.,PERIOD.md
+Q17,OT.LAB,"Do wheel and zodiac labels fit names under codes where a letter becomes several signs, or names not on our lists?",Untested; the held-back zodiac panels were not used.,WHEEL-RESULT.md
+Q18,CI.HOM,"Do proposed plant names fit under verbose ciphers, word codes or other languages?","Only plain or homophonic letter-for-sign names in Latin, Italian or German were tried.",CRIB-RESULT.md
+Q19,TH.MUS,Does the original poster's own music key work?,"The forum posts could not be read, so the keys were not tested.",MUSIC.md
+Q20,NM.LM,"Can one maker have the book's heavy reuse, many once-only words and near copies at once, and work for Currier A too?",No version yet; Currier A has not been tried.,STATUS.md
+Q21,NM.CC,Can far-apart repeated word pairs separate real books from copying?,A shuffle that lets 10 of 10 real books clear the mark and still stops a copier of short runs.,PROOFS-NOT-RUN.md
+Q22,NM.CC,Would a better copy-and-change maker change the returns picture?,"The maker used drifts far from the book's word stock (15,871 different words against 6,053).",PROOFS-NOT-RUN.md
+Q23,NM.WR,"Do layout features (lines cut by stems, tall signs above blank tails, end pieces, writing size, lines shaped by drawings) follow the spelling habits?",Tests the first review proposed; none has been run.,REVIEW-2026-12-28.md
+Q24,OT.LAB,Does a planned test tie labels to nearby text?,None so far shows it; the reviewer names it as what would move the odds towards a message.,REVIEW2-2026-12-28.md
+Q25,CI.ORD,"Would orders our check could not find, such as every other line, show hidden structure?",The planted check missed some planted orders.,IDEAS.md
+Q26,ROOT,Can any later test earn confirmed on fresh held-back data?,"No: every held-back leaf was released on 28 December 2026, so no page is fresh any more.",STATUS.md
+Q27,ROOT,Does a fixed workflow pass a third sealed set of known-answer texts?,"A third sealed set, with no more tuning on sets whose answers are known.",STATUS.md
+Q28,LA,"Do words come back at a distance as topic words do, once sheet habits are allowed for?",The long-range test had no control for sheet habits and was cannot tell.,REVIEW-2026-12-28.md
+Q29,NM,"Is the link between neighbouring words a rule, a pen habit or picking?","A cleaner design using places where the neighbour is missing for a physical reason (line starts, drawings).",REVIEW2-2026-12-28.md
+Q30,TH.CLS,Could the text be a made-up classifying scheme?,Named by the reviews only; never tested.,REVIEW-2026-12-28.md

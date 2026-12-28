@@ -1,0 +1,117 @@
+run_id,date,what,write_up,tried_rows,number_of_tries,passed,version,plans,code_files,result_files,how_complete
+run-001,2026-12-24,step 1,,1-4,4,no: 1; yes: 3,b32be83a1f,0,3,0,matched by save only
+run-002,2026-12-24,step 2,,5-9,5,-: 1; no: 4,6c639d3bda,0,3,2,matched by save only
+run-003,2026-12-24,step 3,,10 11,2,-: 1; no: 1,cafd3cf9e7,0,1,4,matched by save only
+run-004,2026-12-24,step 4,,12-17,6,-: 1; no: 2; yes: 3,8d8ef4139f,0,5,1,matched by save only
+run-005,2026-12-24,step check,,18-25,8,-: 6; no: 1; yes: 1,ee4348c7fe,0,4,0,matched by save only
+run-006,2026-12-24,step 5,,26-48,23,-: 1; no: 22,b3d875e063,0,1,4,matched by save only
+run-007,2026-12-24,step follow-up 1,,49-56,8,no: 8,27d771948f,0,7,6,matched by save only
+run-008,2026-12-24,step follow-up 2,,57-86,30,no: 30,27d771948f,0,7,6,matched by save only
+run-009,2026-12-24,step follow-up 3,,87 88,2,no: 2,a33052f428,0,10,7,matched by save only
+run-010,2026-12-24,step follow-ups,,89 90,2,-: 2,27d771948f,0,7,6,matched by save only
+run-011,2026-12-24,step follow-up 4,,91-109,19,-: 11; no: 6; yes: 2,b8089976bd,0,5,12,matched by save only
+run-012,2026-12-24,step follow-up 5,,110-125,16,-: 2; no: 7; yes: 7,688a5e315c,0,25,40,matched by save only
+run-013,2026-12-24,step follow-up 7,,126-151,26,-: 12; no: 4; yes: 10,688a5e315c,0,25,40,matched by save only
+run-014,2026-12-24,step follow-up 8,,152-164,13,-: 7; no: 5; yes: 1,688a5e315c,0,25,40,matched by save only
+run-015,2026-12-24,step follow-up 6,,165-196,24,-: 3; no: 13; yes: 8,688a5e315c,0,25,40,matched by save only
+run-016,2026-12-24,"step follow-up 8, second half",,181-188,8,no: 3; yes: 5,688a5e315c,0,25,40,matched by save only
+run-017,2026-12-24,step follow-up 9,,197-279,83,-: 31; no: 19; yes: 33,a33052f428,0,10,7,matched by save only
+run-018,2026-12-25,step follow-up 10,,280-306,27,no: 16; yes: 11,cdf1fa92f3,0,7,1,matched by save only
+run-019,2026-12-25,step follow-up 11,,307-324,18,-: 5; no: 5; yes: 8,53dd4c67fb,0,4,1,matched by save only
+run-020,2026-12-26,the whole workflow run blind on 24 texts with known answers (BENCH-SCORE.md),BENCH-SCORE.md,325,1,no: 1,ec58bd76b2,0,0,0,code or result not named
+run-021,2026-12-26,"the workflow, then a solving step written for the test, on the Copiale cipher (a real cipher with a known answer) (COPIALE.md)",COPIALE.md,326,1,no: 1,ec58bd76b2,0,5,8,code and result linked
+run-022,2026-12-26,"a count of 28, 29 or 30 days on the zodiac and bathing pages (CYCLES.md)",CYCLES.md,327,1,no: 1,ec58bd76b2,0,5,8,code and result linked
+run-023,2026-12-26,does the bathing-page word qokedy come back every second line? (ALTLINES.md),ALTLINES.md,328,1,no: 1,ec58bd76b2,0,6,8,code and result linked
+run-024,2026-12-26,text-maker version 5 (version 2 with five additions) (LINEMAKER5.md),LINEMAKER5.md,329,1,no: 1,ec58bd76b2,0,4,8,code and result linked
+run-025,2026-12-26,three AI models suggest plant names from photographs of the plant pages (PLANTS-AI.md),PLANTS-AI.md,330,1,-: 1,ec58bd76b2,1,2,1,code and result linked
+run-026,2026-12-26,"nine ciphers with a memory or that mix letters in pairs, plus a nomenclator (CIPHERS2.md)",CIPHERS2.md,331,1,no: 1,ec58bd76b2,0,4,7,code and result linked
+run-027,2026-12-26,could each Voynich word stand for one dictionary word (a one-to-one word code)? (WORDCODE.md),WORDCODE.md,332,1,-: 1,ec58bd76b2,0,2,3,code and result linked
+run-028,2026-12-26,plant-name test: do proposed plant names fit the herbal-page words better than names dealt to the wrong pages? (plan in CRIB-PLAN.md; result in CRIB-RESULT.md),CRIB-RESULT.md,333,1,no: 1,a29d82c839,3,7,3,code and result linked
+run-029,2026-12-26,do Voynich pages lean on their own favourite words more than real texts do? (FAVOURITES.md),FAVOURITES.md,334,1,-: 1,91eb2324de,0,2,8,code and result linked
+run-030,2026-12-26,"does a near copy sit directly under the word it copies? (settling UNDER.md against GEOMETRY.md, UNDER2.md)",UNDER2.md,335,1,-: 1,29a91c3558,0,3,4,code and result linked
+run-031,2026-12-26,"who sets a page's spelling habits, the scribe or the place in the book? (HANDS2.md)",HANDS2.md,336,1,-: 1,2c6524910a,1,3,4,code and result linked
+run-032,2026-12-26,the fixed workflow run blind on 39 fresh texts with known answers (BENCH2-SCORE.md),BENCH2-SCORE.md,337,1,no: 1,7d19df849a,0,0,0,code or result not named
+run-033,2026-12-26,"is the Voynich text music notation? (MUSIC-PLAN.md, MUSIC.md)",MUSIC.md,338,1,no: 1,e79a69cb5a,2,5,9,code and result linked
+run-034,2026-12-26,"the one-time plan for opening the held-back leaves, frozen and published (HELDBACK-PLAN.md)",HELDBACK-PLAN.md,339,1,-: 1,78dc48a202,2,4,17,code and result linked
+run-035,2026-12-26,"which kinds of text repeat the word just before as the book does, both as often and as far above a page shuffle? (NEIGHREP-PLAN.md, NEIGHREP.md)",NEIGHREP.md,340,1,no: 1,53b78949d2,1,7,8,code and result linked
+run-036,2026-12-26,"zodiac-name test: do the names of the zodiac signs, their months or their ruling planets fit the six open zodiac pages under one shared letter-for-sign code? (plan in ZODIAC-PLAN.md; result in ZODIAC-RESULT.md)",ZODIAC-RESULT.md,341,1,no: 1,227779657f,2,8,8,code and result linked
+run-037,2026-12-27,"recipe-label test: do the one-word labels on the ten open recipe pages turn up in the paragraph beside their own row, are they rare words like names, do jar words look alike across pages, and do they turn up in the plant pages' first lines? (plan in RECIPE-PLAN.md; result in RECIPE-RESULT.md)",RECIPE-RESULT.md,342,1,-: 1,d9f6370e36,4,7,29,code and result linked
+run-038,2026-12-27,"row-label test: on the ten open recipe pages, do plant-part labels in the same row share a beginning, an ending or their spelling more than labels in other rows of the same page; are labels on one page more alike than on other pages; are next-door labels more alike than labels further apart? (plan in ROWLAB-PLAN.md; result in ROWLAB-RESULT.md)",ROWLAB-RESULT.md,343,1,no: 1,1d621146ae,4,6,8,code and result linked
+run-039,2026-12-27,"picture-count test: on the open recipe pages, does a row with more drawings (by two separate picture counts) get a longer passage beside it? which drawings get a label, and does the label change with the kind of drawing? (plan in PICREC-PLAN.md; result in PICREC-RESULT.md)",PICREC-RESULT.md,344,1,no: 1,34009c27bf,3,6,20,code and result linked
+run-040,2026-12-27,"plants-come-twice test: is the text of the late Currier A plant pages (folio 87 on) closer to the recipe pages' text than the early plant pages' text is, in word beginnings and endings? does it read differently from the early plant pages? (plan in TWICE-PLAN.md; result in TWICE-RESULT.md)",TWICE-RESULT.md,345,1,yes: 1,04490ca98a,1,6,7,code and result linked
+run-041,2026-12-27,"sheet test: are the two leaves of one folded sheet more alike in their mix of words than leaves on different sheets of the same gathering, with section, writing style and scribe held fixed? (plan in SHEET-PLAN.md; result in SHEET-RESULT.md)",SHEET-RESULT.md,346,1,yes: 1,04396c11f0,1,8,11,code and result linked
+run-042,2026-12-27,sheet re-checks: do five earlier page results hold when whole folded sheets are kept together in the chance test? (plan in RESHEET-PLAN.md; result in RESHEET-RESULT.md),RESHEET-RESULT.md,347,1,-: 1,1cd6fda3a0,2,6,16,code and result linked
+run-043,2026-12-27,"salt loop: if each page is turned back by a disc or a table row, set by a page feature that changes through the book, do the pages' spelling habits agree better? (plan in SALT-PLAN.md; result in SALT-RESULT.md)",SALT-RESULT.md,348,1,no: 1,9df9e801fd,1,14,35,code and result linked
+run-044,2026-12-27,"wheel search: do the labels on two open wheels fit a list of month, zodiac sign, number or weekday names under a simple code, at any start and either way round? (plan in WHEEL-PLAN.md; result in WHEEL-RESULT.md)",WHEEL-RESULT.md,349,1,no: 1,f264d4f651,4,10,68,code and result linked
+run-045,2026-12-27,correction of row 336: do one scribe's spelling habits change between sections?,HANDS2.md,350,1,no: 1,cff0d39332,1,3,4,code and result linked
+run-046,2026-12-27,HELDBACK-RESULT.md,HELDBACK-RESULT.md,351-377,27,no: 18; yes: 9,838f0c8b4f,4,9,25,code and result linked
+run-047,2026-12-28,do paragraphs avoid ending on a one-word line? (plan in PARAEND-PLAN.md),PARAEND-RESULT.md,378,1,yes: 1,21922f4c2d,1,7,10,code and result linked
+run-048,2026-12-28,do real medieval copyists avoid ending a paragraph on one word? (plan in SCRIBES-PLAN.md),SCRIBES-RESULT.md,379,1,yes: 1,c98bcda906,2,4,8,code and result linked
+run-049,2026-12-27,FLAIR-RESULT.md,FLAIR-RESULT.md,,0,no row in TRIED.csv,427bf4a5ca,1,5,8,code and result linked
+run-050,2026-12-26,ROUND10.md,ROUND10.md,,0,no row in TRIED.csv,57c2a5b283,0,0,0,code or result not named
+run-051,2026-12-26,ROUND11.md,ROUND11.md,,0,no row in TRIED.csv,3d8dcfc49a,0,1,1,code and result linked
+run-052,2026-12-26,ROUND12.md,ROUND12.md,,0,no row in TRIED.csv,75c548aec5,1,0,0,code or result not named
+run-053,2026-12-26,ROUND13.md,ROUND13.md,,0,no row in TRIED.csv,3d4dafb9ba,1,0,0,code or result not named
+run-054,2026-12-26,ROUND14.md,ROUND14.md,,0,no row in TRIED.csv,42a0b2c90b,0,0,15,code or result not named
+run-055,2026-12-26,ROUND15.md,ROUND15.md,,0,no row in TRIED.csv,42a0b2c90b,2,1,1,code and result linked
+run-056,2026-12-27,ROUND16-BLIND.md,ROUND16-BLIND.md,,0,no row in TRIED.csv,f320e79d41,0,1,12,code and result linked
+run-057,2026-12-27,ROUND16-SIGHTED.md,ROUND16-SIGHTED.md,,0,no row in TRIED.csv,f320e79d41,0,3,14,code and result linked
+run-058,2026-12-27,ROUND16.md,ROUND16.md,,0,no row in TRIED.csv,f320e79d41,0,4,26,code and result linked
+run-059,2026-12-27,ROUND17.md,ROUND17.md,,0,no row in TRIED.csv,bfdffc39a8,2,2,5,code and result linked
+run-060,2026-12-27,ROUND18.md,ROUND18.md,,0,no row in TRIED.csv,28b2b2daa6,1,0,24,code or result not named
+run-061,2026-12-27,ROUND19.md,ROUND19.md,,0,no row in TRIED.csv,468008641f,1,1,3,code and result linked
+run-062,2026-12-27,ROUND20.md,ROUND20.md,,0,no row in TRIED.csv,4ffa5944f0,1,0,0,code or result not named
+run-063,2026-12-27,ROUND21-RESULT.md,ROUND21-RESULT.md,,0,no row in TRIED.csv,4ffa5944f0,2,0,0,code or result not named
+run-064,2026-12-27,ROUND22-GATE.md,ROUND22-GATE.md,,0,no row in TRIED.csv,9c79ee7bb2,1,3,0,code or result not named
+run-065,2026-12-27,ROUND22-RESULT.md,ROUND22-RESULT.md,,0,no row in TRIED.csv,70f08354cf,1,2,1,code and result linked
+run-066,2026-12-27,ROUND23-RESULT.md,ROUND23-RESULT.md,,0,no row in TRIED.csv,1d86dd0339,1,4,2,code and result linked
+run-067,2026-12-28,ROUND24-RESULT.md,ROUND24-RESULT.md,,0,no row in TRIED.csv,8bc38a2184,1,3,2,code and result linked
+run-068,2026-12-25,ROUND3.md,ROUND3.md,,0,no row in TRIED.csv,4924028b56,0,0,0,code or result not named
+run-069,2026-12-25,ROUND4.md,ROUND4.md,,0,no row in TRIED.csv,4f9baf8e2c,0,0,0,code or result not named
+run-070,2026-12-25,ROUND5.md,ROUND5.md,,0,no row in TRIED.csv,c218b0223d,0,0,0,code or result not named
+run-071,2026-12-25,ROUND6.md,ROUND6.md,,0,no row in TRIED.csv,45ccf39f11,0,1,1,code and result linked
+run-072,2026-12-25,ROUND7.md,ROUND7.md,,0,no row in TRIED.csv,25a16f0076,0,0,0,code or result not named
+run-073,2026-12-25,ROUND8.md,ROUND8.md,,0,no row in TRIED.csv,ecd68c5d0e,0,0,0,code or result not named
+run-074,2026-12-26,ROUND9.md,ROUND9.md,,0,no row in TRIED.csv,eda36182e9,0,0,0,code or result not named
+run-075,2026-12-27,SHAPE-RESULT.md,SHAPE-RESULT.md,,0,no row in TRIED.csv,427bf4a5ca,2,10,10,code and result linked
+run-076,2026-12-28,PROOFS-NOT-RUN.md,PROOFS-NOT-RUN.md,,0,no row in TRIED.csv,cfb327b16d,0,1,41,code and result linked
+run-077,2026-12-26,BACKLOG.md,BACKLOG.md,,0,no row matched; may repeat an early step above,dd5e064acb,12,1,1,code and result linked
+run-078,2026-12-26,BENCH-RUN.md,BENCH-RUN.md,,0,no row matched; may repeat an early step above,cd42f3d324,1,12,1,code and result linked
+run-079,2026-12-26,BENCH2-RUN.md,BENCH2-RUN.md,,0,no row matched; may repeat an early step above,7d19df849a,0,8,42,code and result linked
+run-080,2026-12-26,BLIND2.md,BLIND2.md,,0,no row matched; may repeat an early step above,ea67025570,0,3,12,code and result linked
+run-081,2026-12-26,BLIND3.md,BLIND3.md,,0,no row matched; may repeat an early step above,41dae9c76c,0,1,12,code and result linked
+run-082,2026-12-26,BLIND4.md,BLIND4.md,,0,no row matched; may repeat an early step above,a0005e47e2,0,3,16,code and result linked
+run-083,2026-12-27,BLINDCOUNT.md,BLINDCOUNT.md,,0,no row matched; may repeat an early step above,ee0b6842fd,0,1,12,code and result linked
+run-084,2026-12-26,CURRIER-A.md,CURRIER-A.md,,0,no row matched; may repeat an early step above,bb89e54e7f,0,7,9,code and result linked
+run-085,2026-12-26,FINDINGS-2026-12-27.md,FINDINGS-2026-12-27.md,,0,no row matched; may repeat an early step above,d7133206b5,2,2,28,code and result linked
+run-086,2026-12-27,FLAIR-PROOF.md,FLAIR-PROOF.md,,0,no row matched; may repeat an early step above,3b83cf1e07,1,9,6,code and result linked
+run-087,2026-12-24,GAPS.md,GAPS.md,,0,no row matched; may repeat an early step above,688a5e315c,1,3,5,code and result linked
+run-088,2026-12-27,GERARD-PROOF.md,GERARD-PROOF.md,,0,no row matched; may repeat an early step above,3e1deb0383,0,8,5,code and result linked
+run-089,2026-12-25,GRID.md,GRID.md,,0,no row matched; may repeat an early step above,aea0adb812,0,3,4,code and result linked
+run-090,2026-12-27,GROUPING.md,GROUPING.md,,0,no row matched; may repeat an early step above,f3452c836e,0,13,7,code and result linked
+run-091,2026-12-26,HANDS.md,HANDS.md,,0,no row matched; may repeat an early step above,24218c0f58,0,3,3,code and result linked
+run-092,2026-12-24,IDEAS.md,IDEAS.md,,0,no row matched; may repeat an early step above,688a5e315c,1,11,2,code and result linked
+run-093,2026-12-26,INK.md,INK.md,,0,no row matched; may repeat an early step above,2c82a5652a,0,1,1,code and result linked
+run-094,2026-12-25,LABELREF.md,LABELREF.md,,0,no row matched; may repeat an early step above,d3bdb789a2,0,1,2,code and result linked
+run-095,2026-12-25,LINEBREAK.md,LINEBREAK.md,,0,no row matched; may repeat an early step above,b4c33313ba,0,2,2,code and result linked
+run-096,2026-12-26,LINEMAKER.md,LINEMAKER.md,,0,no row matched; may repeat an early step above,4470c3dab2,0,5,21,code and result linked
+run-097,2026-12-24,LINESTARTS.md,LINESTARTS.md,,0,no row matched; may repeat an early step above,a33052f428,1,9,8,code and result linked
+run-098,2026-12-26,LISTS.md,LISTS.md,,0,no row matched; may repeat an early step above,4b0e97a59a,0,4,3,code and result linked
+run-099,2026-12-24,NUMBERS.md,NUMBERS.md,,0,no row matched; may repeat an early step above,688a5e315c,1,5,1,code and result linked
+run-100,2026-12-25,OPENER.md,OPENER.md,,0,no row matched; may repeat an early step above,9ec751b95b,0,1,1,code and result linked
+run-101,2026-12-25,PAGETAIL.md,PAGETAIL.md,,0,no row matched; may repeat an early step above,327b1c66e9,0,1,1,code and result linked
+run-102,2026-12-25,PERIOD.md,PERIOD.md,,0,no row matched; may repeat an early step above,cdf1fa92f3,0,7,1,code and result linked
+run-103,2026-12-26,PLACE.md,PLACE.md,,0,no row matched; may repeat an early step above,93e0e085cc,0,5,9,code and result linked
+run-104,2026-12-25,POWER.md,POWER.md,,0,no row matched; may repeat an early step above,fe544ad0e8,0,1,2,code and result linked
+run-105,2026-12-24,RECIPES.md,RECIPES.md,,0,no row matched; may repeat an early step above,688a5e315c,1,6,1,code and result linked
+run-106,2026-12-27,RELAY-NOTES.md,RELAY-NOTES.md,,0,no row matched; may repeat an early step above,79cddd1c3e,0,13,13,code and result linked
+run-107,2026-12-24,RESULTS.md,RESULTS.md,,0,no row matched; may repeat an early step above,6c639d3bda,1,2,12,code and result linked
+run-108,2026-12-26,SHEETS.md,SHEETS.md,,0,no row matched; may repeat an early step above,62719d930a,0,2,1,code and result linked
+run-109,2026-12-25,STACK.md,STACK.md,,0,no row matched; may repeat an early step above,0a3252ba6a,0,2,2,code and result linked
+run-110,2026-12-25,SWAP.md,SWAP.md,,0,no row matched; may repeat an early step above,327b1c66e9,0,1,1,code and result linked
+run-111,2026-12-24,TIE.md,TIE.md,,0,no row matched; may repeat an early step above,b8089976bd,1,5,4,code and result linked
+run-112,2026-12-26,UNDER.md,UNDER.md,,0,no row matched; may repeat an early step above,4aaf019333,0,1,1,code and result linked
+run-113,2026-12-25,UNDRESS.md,UNDRESS.md,,0,no row matched; may repeat an early step above,327b1c66e9,0,1,1,code and result linked
+run-114,2026-12-25,VERBOSE.md,VERBOSE.md,,0,no row matched; may repeat an early step above,53dd4c67fb,0,4,1,code and result linked
+run-115,2026-12-27,WHOLE-LOOK.md,WHOLE-LOOK.md,,0,no row matched; may repeat an early step above,79cddd1c3e,0,1,1,code and result linked
+run-116,2026-12-26,WIDTH.md,WIDTH.md,,0,no row matched; may repeat an early step above,c925cfb8b3,0,1,1,code and result linked
