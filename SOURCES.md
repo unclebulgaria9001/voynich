@@ -423,3 +423,21 @@ dropped. Several are later than the Middle Ages because no older plain text with
 Looked for and not found as clean text with clear terms: the Salerno health poem (Regimen sanitatis Salernitanum),
 Hildegard's Physica, the Herbal of Pseudo-Apuleius, Circa instans, the Antidotarium Nicolai, Maestro Martino's
 cookbook, the Gart der Gesundheit, a French herbal, and any old Hebrew or Czech herbal.
+
+## Printed herbals in Italian, German and French (27 December 2026)
+
+Added because a check showed our Italian and German books named few of the plants suggested for the manuscript's
+drawings (38 of 280 in Italian, 11 of 281 in German). All four come from scans at the Internet Archive
+(https://archive.org), read off the page images by machine, so they hold reading errors: do not treat any single
+word as reliable. In the Italian and French files the old long "s" had been read as "f"; a script put it back
+(about 97 to 98 words in 100 right on a test). Indexes and website text are cut.
+
+| File in `data/compare/` | What it is | From | Terms, as the item states them | Words |
+|---|---|---|---|---|
+| `italian_1568_plants_mattioli.txt` | Pietro Andrea Mattioli, I discorsi on the six books of Dioscorides, Venice 1568 | https://archive.org/details/gri_33125014246561 | "NOT_IN_COPYRIGHT" | about 708,000 |
+| `german_1550_plants_roesslin.txt` | Eucharius Rösslin, Kreuterbuch, 1550 | https://archive.org/details/b12822978_0002 | Public Domain Mark | about 185,000 |
+| `german_1611_plants_mattioli.txt` | Mattioli's herbal in German, edited by Joachim Camerarius, 1611 | https://archive.org/details/krauterbuch-1611 | No rights field; printed in 1611 | about 271,000 |
+| `french_1557_plants_dodoens.txt` | Rembert Dodoens, Histoire des plantes, French translation, 1557 | https://archive.org/details/histoiredesplan00clusgoog | "NOT_IN_COPYRIGHT" | about 240,000 |
+
+With these, 159 of the 242 plants missing in Italian and 140 of the 270 missing in German are now named. The
+matching rule is loose (the start of a word), so the true figures are somewhat lower.
