@@ -1,0 +1,44 @@
+{
+ "source": "Copiale cipher, solvers' plaintext with the manuscript's own lines (see data/copiale/README.md)",
+ "lines": 1819,
+ "pages": 105,
+ "paragraphs_3plus_lines_found": 80,
+ "words_per_nonfinal_line_median": 8,
+ "observed": {
+  "n": 80,
+  "one": 0.125,
+  "two": 0.2,
+  "full": 0.1875,
+  "short": 0.15,
+  "fill_mean": 0.5440300841936507,
+  "fifths": [
+   0.15,
+   0.225,
+   0.1875,
+   0.1875,
+   0.1625,
+   0.0875
+  ],
+  "pen_log": -0.0014384949532937712,
+  "pen_over": 0.0875,
+  "reviewer_expect_one": 0.1371876473414785
+ },
+ "expected_free_pour": {
+  "one": 0.1353125,
+  "two": 0.1251875,
+  "full": 0.21825,
+  "fill_mean": 0.6159276379793631,
+  "pen_log": -0.0066429301369984204,
+  "pen_over": 0.1298125
+ },
+ "expected_spread": {
+  "one": 0.04146605351067304,
+  "two": 0.037322025584766966,
+  "full": 0.041530109559210174,
+  "pen_log": 0.011195865076914483
+ },
+ "one_word_count": 10,
+ "one_word_expected": 10.8,
+ "two_word_count": 16,
+ "two_word_expected": 10.0
+}

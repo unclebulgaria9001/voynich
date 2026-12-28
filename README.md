@@ -468,6 +468,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND24-PLAN.md](ROUND24-PLAN.md) | The plan for Round 24, fixed before the run: a letter-group cipher that ignores the spaces. Is the stream of signs as hard to guess as a cipher of real text must be? |
 | [ROUND24-RESULT.md](ROUND24-RESULT.md) | Round 24 result: read as "cannot tell". With the spaces ignored, the letter-group idea is not ruled out; the rule we fixed was one-sided |
 | [HELDBACK-RESULT.md](HELDBACK-RESULT.md) | The one-time run on 21 never-used leaves: 9 of 14 counted claims confirmed, 5 cannot tell, none not confirmed; every number, and what went wrong |
+| [PARAEND-PLAN.md](PARAEND-PLAN.md) | A plan, fixed before the measurement: do paragraphs avoid ending on a one-word line? What a text that simply runs out gives (about 1 in 9), one real scribe for comparison, fakes with a known answer, and the verdict rule |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |

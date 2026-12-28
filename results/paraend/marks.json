@@ -1,0 +1,806 @@
+{
+ "all 667": {
+  "train_balanced_accuracy": 0.851,
+  "test_balanced_accuracy": 0.854,
+  "marks": {
+   "squeeze_over": 0.015,
+   "avoid_one": 0.82,
+   "circular_full": 0.9
+  },
+  "free_one_share_lowest_of_300": 0.07646176911544228,
+  "free_one_share_1st_percentile": 0.07946026986506746,
+  "test": {
+   "manuscript_own_words": {
+    "free_0.0": {
+     "right": 0.91,
+     "called": {
+      "avoid": 4,
+      "circular": 5,
+      "free": 91
+     }
+    },
+    "avoid_stop_1.0": {
+     "right": 0.78,
+     "called": {
+      "avoid": 78,
+      "squeeze": 22
+     }
+    },
+    "avoid_add_1.0": {
+     "right": 0.98,
+     "called": {
+      "avoid": 98,
+      "squeeze": 2
+     }
+    },
+    "avoid_mixed_1.0": {
+     "right": 0.92,
+     "called": {
+      "avoid": 92,
+      "squeeze": 8
+     }
+    },
+    "squeeze_1.0": {
+     "right": 1,
+     "called": {
+      "squeeze": 100
+     }
+    },
+    "avoid_stop_0.25": {
+     "right": 0.72,
+     "called": {
+      "avoid": 72,
+      "circular": 2,
+      "free": 24,
+      "squeeze": 2
+     }
+    },
+    "avoid_add_0.25": {
+     "right": 0.85,
+     "called": {
+      "avoid": 85,
+      "circular": 5,
+      "free": 10
+     }
+    },
+    "avoid_mixed_0.25": {
+     "right": 0.72,
+     "called": {
+      "avoid": 72,
+      "circular": 1,
+      "free": 26,
+      "squeeze": 1
+     }
+    },
+    "squeeze_0.25": {
+     "right": 0.22,
+     "called": {
+      "avoid": 64,
+      "circular": 2,
+      "free": 12,
+      "squeeze": 22
+     }
+    },
+    "circular_0.25": {
+     "right": 0.77,
+     "called": {
+      "avoid": 5,
+      "circular": 77,
+      "free": 18
+     }
+    },
+    "avoid_stop_0.5": {
+     "right": 0.97,
+     "called": {
+      "avoid": 97,
+      "squeeze": 3
+     }
+    },
+    "avoid_add_0.5": {
+     "right": 0.97,
+     "called": {
+      "avoid": 97,
+      "squeeze": 3
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.99,
+     "called": {
+      "avoid": 99,
+      "squeeze": 1
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.74,
+     "called": {
+      "avoid": 26,
+      "squeeze": 74
+     }
+    },
+    "circular_0.5": {
+     "right": 0.99,
+     "called": {
+      "avoid": 1,
+      "circular": 99
+     }
+    },
+    "avoid_stop_0.75": {
+     "right": 0.85,
+     "called": {
+      "avoid": 85,
+      "squeeze": 15
+     }
+    },
+    "avoid_add_0.75": {
+     "right": 0.99,
+     "called": {
+      "avoid": 99,
+      "squeeze": 1
+     }
+    },
+    "avoid_mixed_0.75": {
+     "right": 1,
+     "called": {
+      "avoid": 100
+     }
+    },
+    "squeeze_0.75": {
+     "right": 0.97,
+     "called": {
+      "avoid": 3,
+      "squeeze": 97
+     }
+    }
+   },
+   "latin_herbal_check": {
+    "free_0.0": {
+     "right": 0.85,
+     "called": {
+      "avoid": 6,
+      "circular": 9,
+      "free": 85
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.99,
+     "called": {
+      "avoid": 99,
+      "squeeze": 1
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.9,
+     "called": {
+      "avoid": 10,
+      "squeeze": 90
+     }
+    },
+    "circular_0.5": {
+     "right": 0.99,
+     "called": {
+      "avoid": 1,
+      "circular": 99
+     }
+    }
+   }
+  }
+ },
+ "plant 243": {
+  "train_balanced_accuracy": 0.765,
+  "test_balanced_accuracy": 0.732,
+  "marks": {
+   "squeeze_over": 0.02,
+   "avoid_one": 0.72,
+   "circular_full": 0.88
+  },
+  "free_one_share_lowest_of_300": 0.07407407407407407,
+  "free_one_share_1st_percentile": 0.0823045267489712,
+  "test": {
+   "manuscript_own_words": {
+    "free_0.0": {
+     "right": 0.61,
+     "called": {
+      "avoid": 8,
+      "circular": 26,
+      "free": 61,
+      "squeeze": 5
+     }
+    },
+    "avoid_stop_1.0": {
+     "right": 0.71,
+     "called": {
+      "avoid": 71,
+      "squeeze": 29
+     }
+    },
+    "avoid_add_1.0": {
+     "right": 0.96,
+     "called": {
+      "avoid": 96,
+      "squeeze": 4
+     }
+    },
+    "avoid_mixed_1.0": {
+     "right": 0.86,
+     "called": {
+      "avoid": 86,
+      "squeeze": 14
+     }
+    },
+    "squeeze_1.0": {
+     "right": 1,
+     "called": {
+      "squeeze": 100
+     }
+    },
+    "avoid_stop_0.25": {
+     "right": 0.36,
+     "called": {
+      "avoid": 36,
+      "circular": 4,
+      "free": 52,
+      "squeeze": 8
+     }
+    },
+    "avoid_add_0.25": {
+     "right": 0.46,
+     "called": {
+      "avoid": 46,
+      "circular": 15,
+      "free": 37,
+      "squeeze": 2
+     }
+    },
+    "avoid_mixed_0.25": {
+     "right": 0.42,
+     "called": {
+      "avoid": 42,
+      "circular": 7,
+      "free": 49,
+      "squeeze": 2
+     }
+    },
+    "squeeze_0.25": {
+     "right": 0.3,
+     "called": {
+      "avoid": 37,
+      "circular": 3,
+      "free": 30,
+      "squeeze": 30
+     }
+    },
+    "circular_0.25": {
+     "right": 0.64,
+     "called": {
+      "avoid": 2,
+      "circular": 64,
+      "free": 28,
+      "squeeze": 6
+     }
+    },
+    "avoid_stop_0.5": {
+     "right": 0.9,
+     "called": {
+      "avoid": 90,
+      "free": 3,
+      "squeeze": 7
+     }
+    },
+    "avoid_add_0.5": {
+     "right": 0.96,
+     "called": {
+      "avoid": 96,
+      "squeeze": 4
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.96,
+     "called": {
+      "avoid": 96,
+      "circular": 1,
+      "free": 1,
+      "squeeze": 2
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.74,
+     "called": {
+      "avoid": 26,
+      "squeeze": 74
+     }
+    },
+    "circular_0.5": {
+     "right": 0.96,
+     "called": {
+      "circular": 96,
+      "free": 1,
+      "squeeze": 3
+     }
+    },
+    "avoid_stop_0.75": {
+     "right": 0.78,
+     "called": {
+      "avoid": 78,
+      "squeeze": 22
+     }
+    },
+    "avoid_add_0.75": {
+     "right": 1,
+     "called": {
+      "avoid": 100
+     }
+    },
+    "avoid_mixed_0.75": {
+     "right": 0.91,
+     "called": {
+      "avoid": 91,
+      "squeeze": 9
+     }
+    },
+    "squeeze_0.75": {
+     "right": 0.94,
+     "called": {
+      "avoid": 6,
+      "squeeze": 94
+     }
+    }
+   },
+   "latin_herbal_check": {
+    "free_0.0": {
+     "right": 0.74,
+     "called": {
+      "avoid": 9,
+      "circular": 15,
+      "free": 74,
+      "squeeze": 2
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.88,
+     "called": {
+      "avoid": 88,
+      "circular": 2,
+      "free": 1,
+      "squeeze": 9
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.83,
+     "called": {
+      "avoid": 15,
+      "free": 2,
+      "squeeze": 83
+     }
+    },
+    "circular_0.5": {
+     "right": 0.96,
+     "called": {
+      "avoid": 1,
+      "circular": 96,
+      "free": 1,
+      "squeeze": 2
+     }
+    }
+   }
+  }
+ },
+ "star 239": {
+  "train_balanced_accuracy": 0.721,
+  "test_balanced_accuracy": 0.73,
+  "marks": {
+   "squeeze_over": 0.0075,
+   "avoid_one": 0.6,
+   "circular_full": 0.88
+  },
+  "free_one_share_lowest_of_300": 0.03765690376569038,
+  "free_one_share_1st_percentile": 0.04184100418410042,
+  "test": {
+   "manuscript_own_words": {
+    "free_0.0": {
+     "right": 0.76,
+     "called": {
+      "avoid": 5,
+      "circular": 12,
+      "free": 76,
+      "squeeze": 7
+     }
+    },
+    "avoid_stop_1.0": {
+     "right": 0.89,
+     "called": {
+      "avoid": 89,
+      "squeeze": 11
+     }
+    },
+    "avoid_add_1.0": {
+     "right": 0.96,
+     "called": {
+      "avoid": 96,
+      "squeeze": 4
+     }
+    },
+    "avoid_mixed_1.0": {
+     "right": 0.92,
+     "called": {
+      "avoid": 92,
+      "squeeze": 8
+     }
+    },
+    "squeeze_1.0": {
+     "right": 0.93,
+     "called": {
+      "avoid": 7,
+      "squeeze": 93
+     }
+    },
+    "avoid_stop_0.25": {
+     "right": 0.21,
+     "called": {
+      "avoid": 21,
+      "circular": 8,
+      "free": 60,
+      "squeeze": 11
+     }
+    },
+    "avoid_add_0.25": {
+     "right": 0.29,
+     "called": {
+      "avoid": 29,
+      "circular": 8,
+      "free": 61,
+      "squeeze": 2
+     }
+    },
+    "avoid_mixed_0.25": {
+     "right": 0.28,
+     "called": {
+      "avoid": 28,
+      "circular": 7,
+      "free": 62,
+      "squeeze": 3
+     }
+    },
+    "squeeze_0.25": {
+     "right": 0.37,
+     "called": {
+      "avoid": 20,
+      "circular": 5,
+      "free": 38,
+      "squeeze": 37
+     }
+    },
+    "circular_0.25": {
+     "right": 0.61,
+     "called": {
+      "avoid": 1,
+      "circular": 61,
+      "free": 36,
+      "squeeze": 2
+     }
+    },
+    "avoid_stop_0.5": {
+     "right": 0.75,
+     "called": {
+      "avoid": 75,
+      "free": 17,
+      "squeeze": 8
+     }
+    },
+    "avoid_add_0.5": {
+     "right": 0.76,
+     "called": {
+      "avoid": 76,
+      "circular": 5,
+      "free": 14,
+      "squeeze": 5
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.76,
+     "called": {
+      "avoid": 76,
+      "circular": 1,
+      "free": 15,
+      "squeeze": 8
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.58,
+     "called": {
+      "avoid": 29,
+      "circular": 1,
+      "free": 12,
+      "squeeze": 58
+     }
+    },
+    "circular_0.5": {
+     "right": 0.94,
+     "called": {
+      "circular": 94,
+      "squeeze": 6
+     }
+    },
+    "avoid_stop_0.75": {
+     "right": 0.85,
+     "called": {
+      "avoid": 85,
+      "free": 1,
+      "squeeze": 14
+     }
+    },
+    "avoid_add_0.75": {
+     "right": 0.95,
+     "called": {
+      "avoid": 95,
+      "squeeze": 5
+     }
+    },
+    "avoid_mixed_0.75": {
+     "right": 0.92,
+     "called": {
+      "avoid": 92,
+      "squeeze": 8
+     }
+    },
+    "squeeze_0.75": {
+     "right": 0.82,
+     "called": {
+      "avoid": 18,
+      "squeeze": 82
+     }
+    }
+   },
+   "latin_herbal_check": {
+    "free_0.0": {
+     "right": 0.73,
+     "called": {
+      "avoid": 3,
+      "circular": 12,
+      "free": 73,
+      "squeeze": 12
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.73,
+     "called": {
+      "avoid": 73,
+      "circular": 2,
+      "free": 14,
+      "squeeze": 11
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.6,
+     "called": {
+      "avoid": 32,
+      "circular": 1,
+      "free": 7,
+      "squeeze": 60
+     }
+    },
+    "circular_0.5": {
+     "right": 0.95,
+     "called": {
+      "avoid": 1,
+      "circular": 95,
+      "free": 1,
+      "squeeze": 3
+     }
+    }
+   }
+  }
+ },
+ "bathing 83": {
+  "train_balanced_accuracy": 0.627,
+  "test_balanced_accuracy": 0.61,
+  "marks": {
+   "squeeze_over": 0.03,
+   "avoid_one": 0.56,
+   "circular_full": 0.86
+  },
+  "free_one_share_lowest_of_300": 0.024096385542168676,
+  "free_one_share_1st_percentile": 0.03614457831325301,
+  "test": {
+   "manuscript_own_words": {
+    "free_0.0": {
+     "right": 0.61,
+     "called": {
+      "avoid": 10,
+      "circular": 22,
+      "free": 61,
+      "squeeze": 7
+     }
+    },
+    "avoid_stop_1.0": {
+     "right": 0.6,
+     "called": {
+      "avoid": 60,
+      "squeeze": 40
+     }
+    },
+    "avoid_add_1.0": {
+     "right": 0.71,
+     "called": {
+      "avoid": 71,
+      "squeeze": 29
+     }
+    },
+    "avoid_mixed_1.0": {
+     "right": 0.75,
+     "called": {
+      "avoid": 75,
+      "squeeze": 25
+     }
+    },
+    "squeeze_1.0": {
+     "right": 0.85,
+     "called": {
+      "avoid": 15,
+      "squeeze": 85
+     }
+    },
+    "avoid_stop_0.25": {
+     "right": 0.17,
+     "called": {
+      "avoid": 17,
+      "circular": 11,
+      "free": 58,
+      "squeeze": 14
+     }
+    },
+    "avoid_add_0.25": {
+     "right": 0.33,
+     "called": {
+      "avoid": 33,
+      "circular": 16,
+      "free": 40,
+      "squeeze": 11
+     }
+    },
+    "avoid_mixed_0.25": {
+     "right": 0.22,
+     "called": {
+      "avoid": 22,
+      "circular": 10,
+      "free": 56,
+      "squeeze": 12
+     }
+    },
+    "squeeze_0.25": {
+     "right": 0.25,
+     "called": {
+      "avoid": 19,
+      "circular": 9,
+      "free": 47,
+      "squeeze": 25
+     }
+    },
+    "circular_0.25": {
+     "right": 0.55,
+     "called": {
+      "avoid": 4,
+      "circular": 55,
+      "free": 36,
+      "squeeze": 5
+     }
+    },
+    "avoid_stop_0.5": {
+     "right": 0.51,
+     "called": {
+      "avoid": 51,
+      "circular": 3,
+      "free": 25,
+      "squeeze": 21
+     }
+    },
+    "avoid_add_0.5": {
+     "right": 0.6,
+     "called": {
+      "avoid": 60,
+      "circular": 6,
+      "free": 11,
+      "squeeze": 23
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.59,
+     "called": {
+      "avoid": 59,
+      "circular": 1,
+      "free": 15,
+      "squeeze": 25
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.52,
+     "called": {
+      "avoid": 34,
+      "circular": 1,
+      "free": 13,
+      "squeeze": 52
+     }
+    },
+    "circular_0.5": {
+     "right": 0.83,
+     "called": {
+      "avoid": 5,
+      "circular": 83,
+      "free": 10,
+      "squeeze": 2
+     }
+    },
+    "avoid_stop_0.75": {
+     "right": 0.68,
+     "called": {
+      "avoid": 68,
+      "circular": 1,
+      "free": 3,
+      "squeeze": 28
+     }
+    },
+    "avoid_add_0.75": {
+     "right": 0.74,
+     "called": {
+      "avoid": 74,
+      "circular": 1,
+      "free": 1,
+      "squeeze": 24
+     }
+    },
+    "avoid_mixed_0.75": {
+     "right": 0.68,
+     "called": {
+      "avoid": 68,
+      "free": 5,
+      "squeeze": 27
+     }
+    },
+    "squeeze_0.75": {
+     "right": 0.75,
+     "called": {
+      "avoid": 25,
+      "squeeze": 75
+     }
+    }
+   },
+   "latin_herbal_check": {
+    "free_0.0": {
+     "right": 0.51,
+     "called": {
+      "avoid": 6,
+      "circular": 29,
+      "free": 51,
+      "squeeze": 14
+     }
+    },
+    "avoid_mixed_0.5": {
+     "right": 0.45,
+     "called": {
+      "avoid": 45,
+      "circular": 6,
+      "free": 29,
+      "squeeze": 20
+     }
+    },
+    "squeeze_0.5": {
+     "right": 0.67,
+     "called": {
+      "avoid": 20,
+      "circular": 1,
+      "free": 12,
+      "squeeze": 67
+     }
+    },
+    "circular_0.5": {
+     "right": 0.89,
+     "called": {
+      "avoid": 3,
+      "circular": 89,
+      "free": 7,
+      "squeeze": 1
+     }
+    }
+   }
+  }
+ }
+}
