@@ -329,5 +329,6 @@ Two more suggestions from this ledger are not rules yet: put one of the five gra
 ## Counted apart: tests on made-up books
 
 - Round 29, the fake book test (28 December 2026): 108 answers on 26 made-up books. No manuscript page was read, so the count of tests on the book does not go up ([ROUND29-RESULT.md](ROUND29-RESULT.md)).
+- Round 32, real ciphers and the line habit (28 December 2026): 50 answers on 40 made-up cipher books. No manuscript page was read ([ROUND32-RESULT.md](ROUND32-RESULT.md)).
 
 AI wrote and ran this, and no person has checked it.

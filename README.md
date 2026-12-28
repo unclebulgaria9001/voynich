@@ -438,7 +438,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,637), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (381 rows) |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (382 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -490,6 +490,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND29-PLAN.md](ROUND29-PLAN.md) | Round 29, the fake book test: do other people's made-up Voynich books, with no message in them, pass our own checks? Plan and pass marks |
 | [ROUND29-RESULT.md](ROUND29-RESULT.md) | Round 29, run once: no-message books pass four of the five habits we could ask, so those four cannot tell a message from no message |
 | [ROUND32-PLAN.md](ROUND32-PLAN.md) | Round 32, real ciphers: does a cipher that can be read back have the line habit too? Plan and pass marks |
+| [ROUND32-RESULT.md](ROUND32-RESULT.md) | Round 32, run once: no cipher has the line habit by itself, one has it with a rule added. Cannot tell |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md) | A third outside review by a fresh instance of the same AI model, given the inputs, code and outputs: pictures as part of a lock, the last page, labels, the paragraph-end work, a code check, its odds and what to do next, with what we did about each fault |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |

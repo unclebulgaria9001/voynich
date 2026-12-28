@@ -6,6 +6,8 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
 
+28 December 2026: Round 32, real ciphers, ran once ([ROUND32-RESULT.md](ROUND32-RESULT.md)). No cipher we tried avoids the first sign of the line above by itself. With a rule added, a cipher that can be read back does it in 5 of 5 books, just as a no-message book with a rule does. Verdict: "cannot tell". The habit points to someone who could see the line above, not to a message or to none.
+
 28 December 2026: Round 29, the fake book test, ran once ([ROUND29-RESULT.md](ROUND29-RESULT.md)). Books made by programs with no message in them pass four of the five confirmed habits we could ask: the line above, page spelling, folded sheets and paragraph openings. So those four cannot tell a message from no message. Three of the four were built in by makers who had seen the real book. The fifth habit is "cannot tell". Next is Round 30, far word pairs.
 
 28 December 2026: Round 28, the graph, has started ([MODEL-PLAN.md](MODEL-PLAN.md)). It is one map of the book, the pictures, every test with links to its code and raw results, the comparison texts, other people's claims, and the ideas each result counts for or against. The first tables are in [model/](model/README.md). An outside critique changed the design: no manuscript word is stored, and words come only through one logged door. It is a tool, not evidence.

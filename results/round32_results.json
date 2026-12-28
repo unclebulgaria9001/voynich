@@ -1,0 +1,2251 @@
+{
+ "plan": "d893d65f7fc04b1c339dcb6686c672077c8b2db7c1c892b0a3cf06e5a15de5c2",
+ "line habit": {
+  "verdict": "cannot tell",
+  "shown by": [],
+  "cannot be read back, so not counted": [
+   "coforfe_reset"
+  ],
+  "with the rule added": 5
+ },
+ "answers": {
+  "lexxx_reset": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "lexxx_noreset": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "coforfe_reset": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "P4": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "coforfe_noreset": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "P4": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "coforfe_nofill_reset": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "coforfe_nofill_noreset": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "naibbe_ordinary": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "coforfe_rule": {
+   "P3": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ]
+  }
+ },
+ "books": [
+  {
+   "kind": "lexxx_reset",
+   "book": 1,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9687,
+     "pairs": 1863,
+     "seen share": 0.1068,
+     "expected share": 0.1103,
+     "95% range": [
+      0.8578,
+      1.0797
+     ],
+     "null": {
+      "mean": 1.0004,
+      "sd": 0.0539,
+      "2.5%": 0.8957,
+      "97.5%": 1.1051,
+      "draws": 10000
+     },
+     "p": 0.2976702329767023,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2612,
+    "over the line break": -0.0129,
+    "line breaks": 2235
+   }
+  },
+  {
+   "kind": "lexxx_reset",
+   "book": 2,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0129,
+     "pairs": 1869,
+     "seen share": 0.1199,
+     "expected share": 0.1183,
+     "95% range": [
+      0.9094,
+      1.1163
+     ],
+     "null": {
+      "mean": 1.0007,
+      "sd": 0.0512,
+      "2.5%": 0.8998,
+      "97.5%": 1.1033,
+      "draws": 10000
+     },
+     "p": 0.6086391360863913,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2461,
+    "over the line break": -0.0085,
+    "line breaks": 2243
+   }
+  },
+  {
+   "kind": "lexxx_reset",
+   "book": 3,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9786,
+     "pairs": 1868,
+     "seen share": 0.114,
+     "expected share": 0.1165,
+     "95% range": [
+      0.8738,
+      1.0835
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0525,
+      "2.5%": 0.8959,
+      "97.5%": 1.1027,
+      "draws": 10000
+     },
+     "p": 0.35906409359064095,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2642,
+    "over the line break": -0.0064,
+    "line breaks": 2242
+   }
+  },
+  {
+   "kind": "lexxx_reset",
+   "book": 4,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9768,
+     "pairs": 1865,
+     "seen share": 0.1105,
+     "expected share": 0.1131,
+     "95% range": [
+      0.8857,
+      1.068
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0519,
+      "2.5%": 0.901,
+      "97.5%": 1.1049,
+      "draws": 10000
+     },
+     "p": 0.3504649535046495,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.235,
+    "over the line break": -0.0005,
+    "line breaks": 2238
+   }
+  },
+  {
+   "kind": "lexxx_reset",
+   "book": 5,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9892,
+     "pairs": 1873,
+     "seen share": 0.0972,
+     "expected share": 0.0982,
+     "95% range": [
+      0.8741,
+      1.1043
+     ],
+     "null": {
+      "mean": 0.9997,
+      "sd": 0.0579,
+      "2.5%": 0.886,
+      "97.5%": 1.1143,
+      "draws": 10000
+     },
+     "p": 0.44865513448655137,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2439,
+    "over the line break": -0.0014,
+    "line breaks": 2249
+   }
+  },
+  {
+   "kind": "lexxx_noreset",
+   "book": 1,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9431,
+     "pairs": 1872,
+     "seen share": 0.117,
+     "expected share": 0.124,
+     "95% range": [
+      0.8382,
+      1.048
+     ],
+     "null": {
+      "mean": 1.0013,
+      "sd": 0.049,
+      "2.5%": 0.9087,
+      "97.5%": 1.0981,
+      "draws": 10000
+     },
+     "p": 0.12738726127387262,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2634,
+    "over the line break": 0.2378,
+    "line breaks": 2247
+   }
+  },
+  {
+   "kind": "lexxx_noreset",
+   "book": 2,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9688,
+     "pairs": 1866,
+     "seen share": 0.1318,
+     "expected share": 0.1361,
+     "95% range": [
+      0.8718,
+      1.0657
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0465,
+      "2.5%": 0.9097,
+      "97.5%": 1.0908,
+      "draws": 10000
+     },
+     "p": 0.26207379262073793,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2575,
+    "over the line break": 0.2086,
+    "line breaks": 2240
+   }
+  },
+  {
+   "kind": "lexxx_noreset",
+   "book": 3,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9103,
+     "pairs": 1869,
+     "seen share": 0.1247,
+     "expected share": 0.137,
+     "95% range": [
+      0.8151,
+      1.0054
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0458,
+      "2.5%": 0.9103,
+      "97.5%": 1.09,
+      "draws": 10000
+     },
+     "p": 0.026097390260973904,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2626,
+    "over the line break": 0.2565,
+    "line breaks": 2244
+   }
+  },
+  {
+   "kind": "lexxx_noreset",
+   "book": 4,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0043,
+     "pairs": 1867,
+     "seen share": 0.1232,
+     "expected share": 0.1227,
+     "95% range": [
+      0.9082,
+      1.1004
+     ],
+     "null": {
+      "mean": 1.0005,
+      "sd": 0.0505,
+      "2.5%": 0.8995,
+      "97.5%": 1.1003,
+      "draws": 10000
+     },
+     "p": 0.5473452654734526,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2302,
+    "over the line break": 0.2335,
+    "line breaks": 2241
+   }
+  },
+  {
+   "kind": "lexxx_noreset",
+   "book": 5,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9744,
+     "pairs": 1869,
+     "seen share": 0.1134,
+     "expected share": 0.1164,
+     "95% range": [
+      0.8771,
+      1.0717
+     ],
+     "null": {
+      "mean": 0.9993,
+      "sd": 0.0515,
+      "2.5%": 0.8963,
+      "97.5%": 1.1031,
+      "draws": 10000
+     },
+     "p": 0.32986701329867013,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.2487,
+    "over the line break": 0.254,
+    "line breaks": 2243
+   }
+  },
+  {
+   "kind": "coforfe_reset",
+   "book": 1,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5238,
+     "pairs": 2508,
+     "seen share": 0.3876,
+     "expected share": 0.2543,
+     "95% range": [
+      1.442,
+      1.6056
+     ],
+     "null": {
+      "mean": 0.9998,
+      "sd": 0.0241,
+      "2.5%": 0.9531,
+      "97.5%": 1.0472,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 4.96,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 723,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.122,
+       "spread expected (sd)": 0.0776,
+       "spread z": 4.86,
+       "stems move together (r)": 0.085,
+       "cells": 77,
+       "together z": 0.65,
+       "together p (high)": 0.26617338266173385,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1097,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0806,
+       "spread expected (sd)": 0.0633,
+       "spread z": 2.07,
+       "stems move together (r)": 0.162,
+       "cells": 111,
+       "together z": 1.38,
+       "together p (high)": 0.07729227077292271,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1645,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.06,
+       "spread expected (sd)": 0.0497,
+       "spread z": 1.59,
+       "stems move together (r)": 0.016,
+       "cells": 159,
+       "together z": 0.29,
+       "together p (high)": 0.39786021397860216,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1642,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0543,
+       "spread expected (sd)": 0.0448,
+       "spread z": 1.41,
+       "stems move together (r)": 0.106,
+       "cells": 137,
+       "together z": 0.91,
+       "together p (high)": 0.18588141185881413,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 1.0018,
+      "2.5%": -1.8236,
+      "97.5%": 2.0967,
+      "draws": 10000
+     },
+     "p": 0.00019998000199980003,
+     "half size (z)": 10.36,
+     "95% range": [
+      3.0,
+      6.92
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1368,
+    "over the line break": -0.008,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_reset",
+   "book": 2,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5581,
+     "pairs": 2508,
+     "seen share": 0.3907,
+     "expected share": 0.2508,
+     "95% range": [
+      1.471,
+      1.6451
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.0243,
+      "2.5%": 0.9523,
+      "97.5%": 1.0477,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 1.75,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 701,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.084,
+       "spread expected (sd)": 0.072,
+       "spread z": 1.04,
+       "stems move together (r)": 0.151,
+       "cells": 74,
+       "together z": 1.07,
+       "together p (high)": 0.1434856514348565,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 906,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0839,
+       "spread expected (sd)": 0.0662,
+       "spread z": 2.0,
+       "stems move together (r)": 0.251,
+       "cells": 100,
+       "together z": 1.94,
+       "together p (high)": 0.019498050194980503,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1882,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0646,
+       "spread expected (sd)": 0.0667,
+       "spread z": -0.27,
+       "stems move together (r)": 0.005,
+       "cells": 185,
+       "together z": 0.23,
+       "together p (high)": 0.42045795420457954,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1425,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0808,
+       "spread expected (sd)": 0.0752,
+       "spread z": 0.73,
+       "stems move together (r)": 0.016,
+       "cells": 112,
+       "together z": 0.22,
+       "together p (high)": 0.43215678432156784,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9973,
+      "2.5%": -1.886,
+      "97.5%": 2.0647,
+      "draws": 10000
+     },
+     "p": 0.045995400459954004,
+     "half size (z)": 10.09,
+     "95% range": [
+      -0.21,
+      3.71
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1902,
+    "over the line break": -0.0013,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_reset",
+   "book": 3,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.53,
+     "pairs": 2508,
+     "seen share": 0.4055,
+     "expected share": 0.265,
+     "95% range": [
+      1.4506,
+      1.6095
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.023,
+      "2.5%": 0.9553,
+      "97.5%": 1.0456,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 3.51,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 694,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.1417,
+       "spread expected (sd)": 0.0775,
+       "spread z": 6.8,
+       "stems move together (r)": 0.377,
+       "cells": 74,
+       "together z": 2.47,
+       "together p (high)": 0.0027997200279972004,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1049,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0616,
+       "spread expected (sd)": 0.0619,
+       "spread z": -0.03,
+       "stems move together (r)": 0.159,
+       "cells": 113,
+       "together z": 1.36,
+       "together p (high)": 0.0806919308069193,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1994,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0455,
+       "spread expected (sd)": 0.0462,
+       "spread z": -0.11,
+       "stems move together (r)": 0.003,
+       "cells": 207,
+       "together z": 0.16,
+       "together p (high)": 0.44745525447455253,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1560,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.059,
+       "spread expected (sd)": 0.0565,
+       "spread z": 0.36,
+       "stems move together (r)": 0.029,
+       "cells": 134,
+       "together z": 0.34,
+       "together p (high)": 0.3822617738226177,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0016,
+      "2.5%": -1.8298,
+      "97.5%": 2.1084,
+      "draws": 10000
+     },
+     "p": 0.0014998500149985001,
+     "half size (z)": 10.34,
+     "95% range": [
+      1.55,
+      5.47
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1553,
+    "over the line break": -0.003,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_reset",
+   "book": 4,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.6301,
+     "pairs": 2508,
+     "seen share": 0.3927,
+     "expected share": 0.2409,
+     "95% range": [
+      1.5438,
+      1.7163
+     ],
+     "null": {
+      "mean": 0.9998,
+      "sd": 0.0248,
+      "2.5%": 0.9516,
+      "97.5%": 1.0476,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 3.2,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 600,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0773,
+       "spread expected (sd)": 0.0718,
+       "spread z": 0.48,
+       "stems move together (r)": 0.063,
+       "cells": 63,
+       "together z": 0.5,
+       "together p (high)": 0.31456854314568544,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 895,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1105,
+       "spread expected (sd)": 0.0844,
+       "spread z": 2.68,
+       "stems move together (r)": 0.213,
+       "cells": 91,
+       "together z": 1.65,
+       "together p (high)": 0.046495350464953504,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1562,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0808,
+       "spread expected (sd)": 0.065,
+       "spread z": 2.19,
+       "stems move together (r)": 0.06,
+       "cells": 156,
+       "together z": 0.71,
+       "together p (high)": 0.24377562243775622,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1452,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.067,
+       "spread expected (sd)": 0.0598,
+       "spread z": 1.06,
+       "stems move together (r)": 0.001,
+       "cells": 121,
+       "together z": 0.13,
+       "together p (high)": 0.45965403459654036,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9932,
+      "2.5%": -1.837,
+      "97.5%": 2.0171,
+      "draws": 10000
+     },
+     "p": 0.0015998400159984002,
+     "half size (z)": 9.63,
+     "95% range": [
+      1.24,
+      5.16
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1661,
+    "over the line break": -0.0065,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_reset",
+   "book": 5,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5063,
+     "pairs": 2508,
+     "seen share": 0.3979,
+     "expected share": 0.2642,
+     "95% range": [
+      1.4265,
+      1.5861
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0227,
+      "2.5%": 0.9569,
+      "97.5%": 1.0444,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 0.16,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 606,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.1042,
+       "spread expected (sd)": 0.0957,
+       "spread z": 0.66,
+       "stems move together (r)": 0.019,
+       "cells": 62,
+       "together z": 0.24,
+       "together p (high)": 0.41035896410358963,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 886,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0718,
+       "spread expected (sd)": 0.0824,
+       "spread z": -0.87,
+       "stems move together (r)": -0.208,
+       "cells": 94,
+       "together z": -1.31,
+       "together p (high)": 0.8997100289971003,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1217,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0516,
+       "spread expected (sd)": 0.0624,
+       "spread z": -1.42,
+       "stems move together (r)": -0.118,
+       "cells": 123,
+       "together z": -0.99,
+       "together p (high)": 0.8429157084291571,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1654,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0666,
+       "spread expected (sd)": 0.0541,
+       "spread z": 1.96,
+       "stems move together (r)": 0.114,
+       "cells": 153,
+       "together z": 1.11,
+       "together p (high)": 0.13288671132886712,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0003,
+      "2.5%": -1.8746,
+      "97.5%": 2.0389,
+      "draws": 10000
+     },
+     "p": 0.41945805419458054,
+     "half size (z)": 9.64,
+     "95% range": [
+      -1.8,
+      2.12
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.157,
+    "over the line break": -0.0008,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_noreset",
+   "book": 1,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5834,
+     "pairs": 2508,
+     "seen share": 0.3876,
+     "expected share": 0.2448,
+     "95% range": [
+      1.4972,
+      1.6696
+     ],
+     "null": {
+      "mean": 0.9997,
+      "sd": 0.0246,
+      "2.5%": 0.9513,
+      "97.5%": 1.0474,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 2.06,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 670,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.1101,
+       "spread expected (sd)": 0.0783,
+       "spread z": 3.07,
+       "stems move together (r)": 0.293,
+       "cells": 69,
+       "together z": 1.84,
+       "together p (high)": 0.026797320267973202,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 975,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0904,
+       "spread expected (sd)": 0.0813,
+       "spread z": 1.02,
+       "stems move together (r)": 0.022,
+       "cells": 108,
+       "together z": 0.29,
+       "together p (high)": 0.39606039396060394,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1651,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0519,
+       "spread expected (sd)": 0.044,
+       "spread z": 1.18,
+       "stems move together (r)": 0.142,
+       "cells": 156,
+       "together z": 1.38,
+       "together p (high)": 0.0771922807719228,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1599,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0375,
+       "spread expected (sd)": 0.0474,
+       "spread z": -1.14,
+       "stems move together (r)": -0.024,
+       "cells": 147,
+       "together z": -0.08,
+       "together p (high)": 0.5491450854914508,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9943,
+      "2.5%": -1.8441,
+      "97.5%": 2.0871,
+      "draws": 10000
+     },
+     "p": 0.025997400259974,
+     "half size (z)": 10.09,
+     "95% range": [
+      0.1,
+      4.02
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1332,
+    "over the line break": 0.1091,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_noreset",
+   "book": 2,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5598,
+     "pairs": 2508,
+     "seen share": 0.3884,
+     "expected share": 0.249,
+     "95% range": [
+      1.4599,
+      1.6597
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.0237,
+      "2.5%": 0.9545,
+      "97.5%": 1.0474,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 2.09,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 661,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.1139,
+       "spread expected (sd)": 0.0727,
+       "spread z": 4.02,
+       "stems move together (r)": 0.293,
+       "cells": 68,
+       "together z": 1.85,
+       "together p (high)": 0.026097390260973904,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1032,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0656,
+       "spread expected (sd)": 0.0814,
+       "spread z": -1.35,
+       "stems move together (r)": 0.055,
+       "cells": 108,
+       "together z": 0.55,
+       "together p (high)": 0.29627037296270375,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1921,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0571,
+       "spread expected (sd)": 0.0521,
+       "spread z": 0.72,
+       "stems move together (r)": -0.067,
+       "cells": 192,
+       "together z": -0.51,
+       "together p (high)": 0.7041295870412959,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1328,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0697,
+       "spread expected (sd)": 0.0638,
+       "spread z": 0.79,
+       "stems move together (r)": -0.058,
+       "cells": 104,
+       "together z": -0.28,
+       "together p (high)": 0.6171382861713829,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0003,
+      "2.5%": -1.8249,
+      "97.5%": 2.0882,
+      "draws": 10000
+     },
+     "p": 0.024897510248975102,
+     "half size (z)": 9.97,
+     "95% range": [
+      0.13,
+      4.05
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1876,
+    "over the line break": 0.1316,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_noreset",
+   "book": 3,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5495,
+     "pairs": 2508,
+     "seen share": 0.3764,
+     "expected share": 0.2429,
+     "95% range": [
+      1.4691,
+      1.6299
+     ],
+     "null": {
+      "mean": 0.9995,
+      "sd": 0.0246,
+      "2.5%": 0.9504,
+      "97.5%": 1.0472,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 0.38,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 684,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0674,
+       "spread expected (sd)": 0.0757,
+       "spread z": -0.6,
+       "stems move together (r)": -0.06,
+       "cells": 77,
+       "together z": -0.28,
+       "together p (high)": 0.625037496250375,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1039,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0794,
+       "spread expected (sd)": 0.0676,
+       "spread z": 1.27,
+       "stems move together (r)": 0.201,
+       "cells": 129,
+       "together z": 1.79,
+       "together p (high)": 0.027897210278972105,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1996,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0488,
+       "spread expected (sd)": 0.0506,
+       "spread z": -0.28,
+       "stems move together (r)": 0.15,
+       "cells": 199,
+       "together z": 1.7,
+       "together p (high)": 0.037896210378962104,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1575,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0671,
+       "spread expected (sd)": 0.0645,
+       "spread z": 0.37,
+       "stems move together (r)": 0.063,
+       "cells": 132,
+       "together z": 0.64,
+       "together p (high)": 0.2722727727227277,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9939,
+      "2.5%": -1.842,
+      "97.5%": 2.0843,
+      "draws": 10000
+     },
+     "p": 0.3418658134186581,
+     "half size (z)": 10.32,
+     "95% range": [
+      -1.58,
+      2.34
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1581,
+    "over the line break": 0.1312,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_noreset",
+   "book": 4,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.5819,
+     "pairs": 2508,
+     "seen share": 0.3716,
+     "expected share": 0.2349,
+     "95% range": [
+      1.4844,
+      1.6793
+     ],
+     "null": {
+      "mean": 1.0003,
+      "sd": 0.0251,
+      "2.5%": 0.9505,
+      "97.5%": 1.0489,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 3.06,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 683,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.0866,
+       "spread expected (sd)": 0.0636,
+       "spread z": 2.23,
+       "stems move together (r)": -0.035,
+       "cells": 72,
+       "together z": -0.09,
+       "together p (high)": 0.5547445255474452,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 936,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.0785,
+       "spread expected (sd)": 0.0706,
+       "spread z": 0.75,
+       "stems move together (r)": 0.047,
+       "cells": 98,
+       "together z": 0.47,
+       "together p (high)": 0.33126687331266874,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1826,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0671,
+       "spread expected (sd)": 0.0605,
+       "spread z": 0.96,
+       "stems move together (r)": 0.046,
+       "cells": 185,
+       "together z": 0.62,
+       "together p (high)": 0.27517248275172485,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1485,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0979,
+       "spread expected (sd)": 0.0839,
+       "spread z": 2.19,
+       "stems move together (r)": 0.055,
+       "cells": 113,
+       "together z": 0.5,
+       "together p (high)": 0.32226777322267774,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0053,
+      "2.5%": -1.8151,
+      "97.5%": 2.0922,
+      "draws": 10000
+     },
+     "p": 0.0034996500349965005,
+     "half size (z)": 10.09,
+     "95% range": [
+      1.1,
+      5.02
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1729,
+    "over the line break": 0.1447,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_noreset",
+   "book": 5,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.6398,
+     "pairs": 2508,
+     "seen share": 0.3768,
+     "expected share": 0.2298,
+     "95% range": [
+      1.5365,
+      1.743
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.0258,
+      "2.5%": 0.9508,
+      "97.5%": 1.0515,
+      "draws": 10000
+     },
+     "p": 1.0,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 1.12,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 560,
+       "pages used": 12,
+       "spread of page rates (sd)": 0.0559,
+       "spread expected (sd)": 0.0641,
+       "spread z": -0.58,
+       "stems move together (r)": -0.497,
+       "cells": 60,
+       "together z": -2.59,
+       "together p (high)": 0.9959004099590041,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 881,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0769,
+       "spread expected (sd)": 0.0691,
+       "spread z": 0.83,
+       "stems move together (r)": -0.135,
+       "cells": 98,
+       "together z": -0.8,
+       "together p (high)": 0.7898210178982101,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1037,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0834,
+       "spread expected (sd)": 0.0864,
+       "spread z": -0.43,
+       "stems move together (r)": -0.099,
+       "cells": 105,
+       "together z": -0.65,
+       "together p (high)": 0.7482251774822518,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1711,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0755,
+       "spread expected (sd)": 0.0602,
+       "spread z": 2.41,
+       "stems move together (r)": 0.079,
+       "cells": 178,
+       "together z": 0.86,
+       "together p (high)": 0.197980201979802,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 1.0035,
+      "2.5%": -1.8412,
+      "97.5%": 2.1021,
+      "draws": 10000
+     },
+     "p": 0.1357864213578642,
+     "half size (z)": 9.42,
+     "95% range": [
+      -0.84,
+      3.08
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    }
+   },
+   "link": {
+    "inside a line": 0.1516,
+    "over the line break": 0.1224,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_reset",
+   "book": 1,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0235,
+     "pairs": 2508,
+     "seen share": 0.1571,
+     "expected share": 0.1535,
+     "95% range": [
+      0.9587,
+      1.0882
+     ],
+     "null": {
+      "mean": 0.9991,
+      "sd": 0.0347,
+      "2.5%": 0.9299,
+      "97.5%": 1.0676,
+      "draws": 10000
+     },
+     "p": 0.7709229077092291,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.3609,
+    "over the line break": 0.004,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_reset",
+   "book": 2,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.975,
+     "pairs": 2508,
+     "seen share": 0.1507,
+     "expected share": 0.1546,
+     "95% range": [
+      0.9064,
+      1.0437
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0355,
+      "2.5%": 0.9312,
+      "97.5%": 1.0705,
+      "draws": 10000
+     },
+     "p": 0.2511748825117488,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4884,
+    "over the line break": -0.0007,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_reset",
+   "book": 3,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0334,
+     "pairs": 2508,
+     "seen share": 0.1547,
+     "expected share": 0.1497,
+     "95% range": [
+      0.9676,
+      1.0993
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.0363,
+      "2.5%": 0.9295,
+      "97.5%": 1.0707,
+      "draws": 10000
+     },
+     "p": 0.8349165083491651,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4196,
+    "over the line break": 0.0062,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_reset",
+   "book": 4,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9551,
+     "pairs": 2508,
+     "seen share": 0.1268,
+     "expected share": 0.1327,
+     "95% range": [
+      0.8756,
+      1.0347
+     ],
+     "null": {
+      "mean": 0.9993,
+      "sd": 0.0387,
+      "2.5%": 0.9251,
+      "97.5%": 1.0753,
+      "draws": 10000
+     },
+     "p": 0.13858614138586142,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4613,
+    "over the line break": 0.0019,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_reset",
+   "book": 5,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9581,
+     "pairs": 2508,
+     "seen share": 0.1324,
+     "expected share": 0.1382,
+     "95% range": [
+      0.8912,
+      1.025
+     ],
+     "null": {
+      "mean": 0.9996,
+      "sd": 0.0377,
+      "2.5%": 0.9264,
+      "97.5%": 1.0764,
+      "draws": 10000
+     },
+     "p": 0.1484851514848515,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.3521,
+    "over the line break": -0.0025,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_noreset",
+   "book": 1,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9604,
+     "pairs": 2508,
+     "seen share": 0.1264,
+     "expected share": 0.1316,
+     "95% range": [
+      0.8804,
+      1.0405
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.0396,
+      "2.5%": 0.9241,
+      "97.5%": 1.0786,
+      "draws": 10000
+     },
+     "p": 0.1695830416958304,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.3638,
+    "over the line break": 0.3568,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_noreset",
+   "book": 2,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0201,
+     "pairs": 2508,
+     "seen share": 0.138,
+     "expected share": 0.1352,
+     "95% range": [
+      0.9429,
+      1.0973
+     ],
+     "null": {
+      "mean": 1.0001,
+      "sd": 0.0383,
+      "2.5%": 0.9258,
+      "97.5%": 1.0761,
+      "draws": 10000
+     },
+     "p": 0.7127287271272873,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4965,
+    "over the line break": 0.4922,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_noreset",
+   "book": 3,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0137,
+     "pairs": 2508,
+     "seen share": 0.1463,
+     "expected share": 0.1443,
+     "95% range": [
+      0.948,
+      1.0795
+     ],
+     "null": {
+      "mean": 0.9997,
+      "sd": 0.0364,
+      "2.5%": 0.9281,
+      "97.5%": 1.069,
+      "draws": 10000
+     },
+     "p": 0.6634336566343366,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4103,
+    "over the line break": 0.4087,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_noreset",
+   "book": 4,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0977,
+     "pairs": 2508,
+     "seen share": 0.1364,
+     "expected share": 0.1242,
+     "95% range": [
+      1.0101,
+      1.1852
+     ],
+     "null": {
+      "mean": 1.0002,
+      "sd": 0.0405,
+      "2.5%": 0.9212,
+      "97.5%": 1.0784,
+      "draws": 10000
+     },
+     "p": 0.9931006899310069,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4728,
+    "over the line break": 0.4372,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_nofill_noreset",
+   "book": 5,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0086,
+     "pairs": 2508,
+     "seen share": 0.132,
+     "expected share": 0.1309,
+     "95% range": [
+      0.9338,
+      1.0834
+     ],
+     "null": {
+      "mean": 0.9998,
+      "sd": 0.0395,
+      "2.5%": 0.9233,
+      "97.5%": 1.0756,
+      "draws": 10000
+     },
+     "p": 0.6056394360563944,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.3563,
+    "over the line break": 0.355,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "naibbe_ordinary",
+   "book": 1,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0739,
+     "pairs": 2490,
+     "seen share": 0.1386,
+     "expected share": 0.129,
+     "95% range": [
+      0.9935,
+      1.1543
+     ],
+     "null": {
+      "mean": 1.0003,
+      "sd": 0.0392,
+      "2.5%": 0.9245,
+      "97.5%": 1.0801,
+      "draws": 10000
+     },
+     "p": 0.9699030096990301,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.0024,
+    "over the line break": null,
+    "line breaks": 3185
+   }
+  },
+  {
+   "kind": "naibbe_ordinary",
+   "book": 2,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9651,
+     "pairs": 2492,
+     "seen share": 0.1272,
+     "expected share": 0.1318,
+     "95% range": [
+      0.8953,
+      1.0348
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.038,
+      "2.5%": 0.9255,
+      "97.5%": 1.0747,
+      "draws": 10000
+     },
+     "p": 0.1924807519248075,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.0037,
+    "over the line break": null,
+    "line breaks": 3187
+   }
+  },
+  {
+   "kind": "naibbe_ordinary",
+   "book": 3,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.021,
+     "pairs": 2482,
+     "seen share": 0.1394,
+     "expected share": 0.1365,
+     "95% range": [
+      0.9437,
+      1.0983
+     ],
+     "null": {
+      "mean": 1.0005,
+      "sd": 0.0383,
+      "2.5%": 0.9266,
+      "97.5%": 1.0741,
+      "draws": 10000
+     },
+     "p": 0.7131286871312869,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.0037,
+    "over the line break": null,
+    "line breaks": 3177
+   }
+  },
+  {
+   "kind": "naibbe_ordinary",
+   "book": 4,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0294,
+     "pairs": 2492,
+     "seen share": 0.1168,
+     "expected share": 0.1134,
+     "95% range": [
+      0.9322,
+      1.1267
+     ],
+     "null": {
+      "mean": 1.0001,
+      "sd": 0.0444,
+      "2.5%": 0.9162,
+      "97.5%": 1.086,
+      "draws": 10000
+     },
+     "p": 0.7562243775622438,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.0039,
+    "over the line break": null,
+    "line breaks": 3187
+   }
+  },
+  {
+   "kind": "naibbe_ordinary",
+   "book": 5,
+   "answers": {
+    "P3": "not there"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9978,
+     "pairs": 2502,
+     "seen share": 0.1199,
+     "expected share": 0.1202,
+     "95% range": [
+      0.9209,
+      1.0746
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0416,
+      "2.5%": 0.9213,
+      "97.5%": 1.0842,
+      "draws": 10000
+     },
+     "p": 0.49745025497450257,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.0041,
+    "over the line break": null,
+    "line breaks": 3198
+   }
+  },
+  {
+   "kind": "coforfe_rule",
+   "book": 1,
+   "answers": {
+    "P3": "shown"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6771,
+     "pairs": 2508,
+     "seen share": 0.0805,
+     "expected share": 0.119,
+     "95% range": [
+      0.601,
+      0.7532
+     ],
+     "null": {
+      "mean": 0.9996,
+      "sd": 0.0434,
+      "2.5%": 0.9151,
+      "97.5%": 1.086,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.356,
+    "over the line break": 0.0029,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_rule",
+   "book": 2,
+   "answers": {
+    "P3": "shown"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.5683,
+     "pairs": 2508,
+     "seen share": 0.0698,
+     "expected share": 0.1228,
+     "95% range": [
+      0.5002,
+      0.6364
+     ],
+     "null": {
+      "mean": 0.999,
+      "sd": 0.0433,
+      "2.5%": 0.9158,
+      "97.5%": 1.0846,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4795,
+    "over the line break": 0.0106,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_rule",
+   "book": 3,
+   "answers": {
+    "P3": "shown"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6757,
+     "pairs": 2508,
+     "seen share": 0.0821,
+     "expected share": 0.1216,
+     "95% range": [
+      0.6036,
+      0.7478
+     ],
+     "null": {
+      "mean": 1.0008,
+      "sd": 0.0431,
+      "2.5%": 0.9151,
+      "97.5%": 1.0857,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4102,
+    "over the line break": 0.0065,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_rule",
+   "book": 4,
+   "answers": {
+    "P3": "shown"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6994,
+     "pairs": 2508,
+     "seen share": 0.0778,
+     "expected share": 0.1112,
+     "95% range": [
+      0.625,
+      0.7738
+     ],
+     "null": {
+      "mean": 1.0005,
+      "sd": 0.0452,
+      "2.5%": 0.9146,
+      "97.5%": 1.0904,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.4533,
+    "over the line break": 0.0105,
+    "line breaks": 3205
+   }
+  },
+  {
+   "kind": "coforfe_rule",
+   "book": 5,
+   "answers": {
+    "P3": "shown"
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6789,
+     "pairs": 2508,
+     "seen share": 0.069,
+     "expected share": 0.1016,
+     "95% range": [
+      0.6026,
+      0.7552
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0482,
+      "2.5%": 0.9066,
+      "97.5%": 1.0949,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    }
+   },
+   "link": {
+    "inside a line": 0.3404,
+    "over the line break": 0.0107,
+    "line breaks": 3205
+   }
+  }
+ ]
+}
