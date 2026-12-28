@@ -1,0 +1,1888 @@
+{
+ "what": "middle, lowest and highest of the books looked at",
+ "set": "training",
+ "books": 136,
+ "table": {
+  "different words": {
+   "manuscript (published)": 7915,
+   "where": "skribe table",
+   "word code": [
+    8275.5,
+    7849.0,
+    8816.0
+   ],
+   "message": [
+    8247.0,
+    7457.0,
+    8881.0
+   ],
+   "message in filler": [
+    8283.0,
+    7638.0,
+    8638.0
+   ],
+   "many signs, copying clerk": [
+    8213.0,
+    7638.0,
+    8685.0
+   ],
+   "spelling choice": [
+    8236.0,
+    7457.0,
+    8660.0
+   ],
+   "set places or odd order": [
+    8484.0,
+    7765.0,
+    8881.0
+   ],
+   "sign groups, spaces real": [
+    8072.0,
+    7850.0,
+    8544.0
+   ],
+   "sign groups, spaces ignored": [
+    7837.5,
+    7631.0,
+    8666.0
+   ],
+   "shortened or syllables": [
+    8303.5,
+    7692.0,
+    8679.0
+   ],
+   "list over lines": [
+    8485.5,
+    7819.0,
+    8834.0
+   ],
+   "line maker": [
+    8166.0,
+    7638.0,
+    8495.0
+   ],
+   "no message": [
+    8282.0,
+    7614.0,
+    8899.0
+   ],
+   "skribe": [
+    8263.0,
+    7655.0,
+    8754.0
+   ],
+   "copy and change": [
+    8169.5,
+    7814.0,
+    8818.0
+   ],
+   "far-run copier": [
+    8167.5,
+    7664.0,
+    8745.0
+   ],
+   "fitting writer": [
+    8310.5,
+    8052.0,
+    8656.0
+   ],
+   "topic writer": [
+    8321.0,
+    7976.0,
+    8899.0
+   ],
+   "shuffled real book": [
+    8501.5,
+    8114.0,
+    8859.0
+   ],
+   "table writer": [
+    8204.0,
+    7614.0,
+    8592.0
+   ]
+  },
+  "words seen once, % of different words": {
+   "manuscript (published)": 71.3,
+   "where": "skribe table; RESULTS.md has 69",
+   "word code": [
+    69.674,
+    65.301,
+    71.403
+   ],
+   "message": [
+    69.625,
+    60.474,
+    72.607
+   ],
+   "message in filler": [
+    67.712,
+    60.474,
+    70.299
+   ],
+   "many signs, copying clerk": [
+    65.65,
+    63.858,
+    68.978
+   ],
+   "spelling choice": [
+    70.087,
+    66.582,
+    72.151
+   ],
+   "set places or odd order": [
+    70.117,
+    65.605,
+    72.041
+   ],
+   "sign groups, spaces real": [
+    70.145,
+    67.591,
+    72.134
+   ],
+   "sign groups, spaces ignored": [
+    70.861,
+    68.192,
+    72.607
+   ],
+   "shortened or syllables": [
+    69.929,
+    67.109,
+    72.364
+   ],
+   "list over lines": [
+    70.227,
+    66.236,
+    72.076
+   ],
+   "line maker": [
+    70.418,
+    66.126,
+    72.76
+   ],
+   "no message": [
+    68.467,
+    63.553,
+    72.766
+   ],
+   "skribe": [
+    66.736,
+    65.91,
+    71.558
+   ],
+   "copy and change": [
+    68.303,
+    63.553,
+    71.333
+   ],
+   "far-run copier": [
+    67.802,
+    64.387,
+    71.53
+   ],
+   "fitting writer": [
+    70.935,
+    66.339,
+    71.921
+   ],
+   "topic writer": [
+    67.669,
+    66.349,
+    71.272
+   ],
+   "shuffled real book": [
+    70.324,
+    66.204,
+    72.766
+   ],
+   "table writer": [
+    68.767,
+    66.391,
+    71.075
+   ]
+  },
+  "mean word length, signs": {
+   "manuscript (published)": 4.8,
+   "where": "skribe table",
+   "word code": [
+    4.53,
+    4.468,
+    4.707
+   ],
+   "message": [
+    4.641,
+    4.159,
+    5.588
+   ],
+   "message in filler": [
+    4.896,
+    4.535,
+    5.27
+   ],
+   "many signs, copying clerk": [
+    5.145,
+    4.76,
+    5.337
+   ],
+   "spelling choice": [
+    4.528,
+    4.219,
+    4.629
+   ],
+   "set places or odd order": [
+    4.562,
+    4.393,
+    5.024
+   ],
+   "sign groups, spaces real": [
+    4.884,
+    4.465,
+    5.104
+   ],
+   "sign groups, spaces ignored": [
+    4.429,
+    4.159,
+    4.93
+   ],
+   "shortened or syllables": [
+    5.056,
+    4.73,
+    5.588
+   ],
+   "list over lines": [
+    4.561,
+    4.456,
+    4.627
+   ],
+   "line maker": [
+    4.564,
+    4.513,
+    4.929
+   ],
+   "no message": [
+    4.634,
+    4.17,
+    5.829
+   ],
+   "skribe": [
+    4.734,
+    4.537,
+    5.236
+   ],
+   "copy and change": [
+    4.596,
+    4.216,
+    4.701
+   ],
+   "far-run copier": [
+    4.683,
+    4.376,
+    5.254
+   ],
+   "fitting writer": [
+    4.623,
+    4.293,
+    5.802
+   ],
+   "topic writer": [
+    4.861,
+    4.783,
+    5.268
+   ],
+   "shuffled real book": [
+    4.68,
+    4.382,
+    5.829
+   ],
+   "table writer": [
+    4.348,
+    4.17,
+    4.683
+   ]
+  },
+  "spread of word length": {
+   "manuscript (published)": 1.71,
+   "where": "skribe table",
+   "word code": [
+    1.795,
+    1.75,
+    1.847
+   ],
+   "message": [
+    1.783,
+    1.431,
+    2.114
+   ],
+   "message in filler": [
+    1.777,
+    1.727,
+    1.812
+   ],
+   "many signs, copying clerk": [
+    2.033,
+    1.924,
+    2.114
+   ],
+   "spelling choice": [
+    1.735,
+    1.663,
+    1.786
+   ],
+   "set places or odd order": [
+    1.788,
+    1.725,
+    1.803
+   ],
+   "sign groups, spaces real": [
+    1.889,
+    1.764,
+    2.046
+   ],
+   "sign groups, spaces ignored": [
+    1.86,
+    1.718,
+    1.991
+   ],
+   "shortened or syllables": [
+    1.537,
+    1.431,
+    1.786
+   ],
+   "list over lines": [
+    1.749,
+    1.736,
+    1.78
+   ],
+   "line maker": [
+    1.841,
+    1.788,
+    1.912
+   ],
+   "no message": [
+    1.792,
+    1.639,
+    2.249
+   ],
+   "skribe": [
+    1.83,
+    1.776,
+    2.249
+   ],
+   "copy and change": [
+    1.769,
+    1.751,
+    1.816
+   ],
+   "far-run copier": [
+    1.772,
+    1.695,
+    2.081
+   ],
+   "fitting writer": [
+    1.788,
+    1.639,
+    1.825
+   ],
+   "topic writer": [
+    1.774,
+    1.699,
+    1.871
+   ],
+   "shuffled real book": [
+    1.768,
+    1.677,
+    2.051
+   ],
+   "table writer": [
+    1.848,
+    1.713,
+    1.993
+   ]
+  },
+  "how hard the next letter is to guess (M1)": {
+   "manuscript (published)": 2.11,
+   "where": "RESULTS.md",
+   "word code": [
+    2.374,
+    2.359,
+    2.412
+   ],
+   "message": [
+    2.377,
+    2.216,
+    2.546
+   ],
+   "message in filler": [
+    2.439,
+    2.365,
+    2.546
+   ],
+   "many signs, copying clerk": [
+    2.426,
+    2.407,
+    2.443
+   ],
+   "spelling choice": [
+    2.371,
+    2.351,
+    2.498
+   ],
+   "set places or odd order": [
+    2.38,
+    2.352,
+    2.488
+   ],
+   "sign groups, spaces real": [
+    2.386,
+    2.34,
+    2.468
+   ],
+   "sign groups, spaces ignored": [
+    2.367,
+    2.343,
+    2.436
+   ],
+   "shortened or syllables": [
+    2.349,
+    2.216,
+    2.456
+   ],
+   "list over lines": [
+    2.366,
+    2.336,
+    2.405
+   ],
+   "line maker": [
+    2.357,
+    2.224,
+    2.413
+   ],
+   "no message": [
+    2.38,
+    2.148,
+    2.492
+   ],
+   "skribe": [
+    2.369,
+    2.148,
+    2.492
+   ],
+   "copy and change": [
+    2.384,
+    2.353,
+    2.432
+   ],
+   "far-run copier": [
+    2.405,
+    2.347,
+    2.436
+   ],
+   "fitting writer": [
+    2.381,
+    2.308,
+    2.399
+   ],
+   "topic writer": [
+    2.429,
+    2.334,
+    2.491
+   ],
+   "shuffled real book": [
+    2.376,
+    2.35,
+    2.401
+   ],
+   "table writer": [
+    2.374,
+    2.356,
+    2.418
+   ]
+  },
+  "tie between neighbours (M3)": {
+   "manuscript (published)": 0.199,
+   "where": "RESULTS.md",
+   "word code": [
+    0.19,
+    0.112,
+    0.258
+   ],
+   "message": [
+    0.168,
+    0.038,
+    0.337
+   ],
+   "message in filler": [
+    0.084,
+    0.038,
+    0.199
+   ],
+   "many signs, copying clerk": [
+    0.075,
+    0.054,
+    0.086
+   ],
+   "spelling choice": [
+    0.162,
+    0.106,
+    0.246
+   ],
+   "set places or odd order": [
+    0.198,
+    0.042,
+    0.289
+   ],
+   "sign groups, spaces real": [
+    0.179,
+    0.112,
+    0.331
+   ],
+   "sign groups, spaces ignored": [
+    0.201,
+    0.11,
+    0.337
+   ],
+   "shortened or syllables": [
+    0.147,
+    0.099,
+    0.192
+   ],
+   "list over lines": [
+    0.235,
+    0.18,
+    0.274
+   ],
+   "line maker": [
+    0.184,
+    0.136,
+    0.472
+   ],
+   "no message": [
+    0.162,
+    0.028,
+    0.472
+   ],
+   "skribe": [
+    0.188,
+    0.028,
+    0.364
+   ],
+   "copy and change": [
+    0.175,
+    0.117,
+    0.233
+   ],
+   "far-run copier": [
+    0.148,
+    0.069,
+    0.33
+   ],
+   "fitting writer": [
+    0.177,
+    0.088,
+    0.223
+   ],
+   "topic writer": [
+    0.095,
+    0.079,
+    0.16
+   ],
+   "shuffled real book": [
+    0.129,
+    0.073,
+    0.225
+   ],
+   "table writer": [
+    0.149,
+    0.111,
+    0.23
+   ]
+  },
+  "tie over the line end, share of M3 (M4)": {
+   "manuscript (published)": -0.07,
+   "where": "RESULTS.md",
+   "word code": [
+    -0.028,
+    -0.047,
+    0.011
+   ],
+   "message": [
+    -0.029,
+    -0.305,
+    0.141
+   ],
+   "message in filler": [
+    -0.101,
+    -0.264,
+    -0.035
+   ],
+   "many signs, copying clerk": [
+    -0.029,
+    -0.074,
+    0.054
+   ],
+   "spelling choice": [
+    -0.043,
+    -0.08,
+    0.141
+   ],
+   "set places or odd order": [
+    -0.055,
+    -0.305,
+    -0.018
+   ],
+   "sign groups, spaces real": [
+    0.045,
+    -0.047,
+    0.101
+   ],
+   "sign groups, spaces ignored": [
+    0.016,
+    -0.033,
+    0.094
+   ],
+   "shortened or syllables": [
+    -0.032,
+    -0.109,
+    0.017
+   ],
+   "list over lines": [
+    -0.019,
+    -0.03,
+    -0.007
+   ],
+   "line maker": [
+    -0.03,
+    -0.075,
+    0.059
+   ],
+   "no message": [
+    -0.044,
+    -0.165,
+    0.069
+   ],
+   "skribe": [
+    -0.051,
+    -0.158,
+    0.069
+   ],
+   "copy and change": [
+    -0.025,
+    -0.064,
+    0.025
+   ],
+   "far-run copier": [
+    -0.059,
+    -0.165,
+    -0.02
+   ],
+   "fitting writer": [
+    -0.031,
+    -0.091,
+    0.052
+   ],
+   "topic writer": [
+    -0.072,
+    -0.152,
+    -0.005
+   ],
+   "shuffled real book": [
+    -0.056,
+    -0.086,
+    -0.027
+   ],
+   "table writer": [
+    -0.033,
+    -0.072,
+    -0.01
+   ]
+  },
+  "space rule (M5)": {
+   "manuscript (published)": 0.74,
+   "where": "RESULTS.md",
+   "word code": [
+    0.645,
+    0.628,
+    0.658
+   ],
+   "message": [
+    0.649,
+    0.581,
+    0.711
+   ],
+   "message in filler": [
+    0.615,
+    0.587,
+    0.65
+   ],
+   "many signs, copying clerk": [
+    0.661,
+    0.649,
+    0.683
+   ],
+   "spelling choice": [
+    0.65,
+    0.581,
+    0.654
+   ],
+   "set places or odd order": [
+    0.64,
+    0.609,
+    0.658
+   ],
+   "sign groups, spaces real": [
+    0.671,
+    0.614,
+    0.711
+   ],
+   "sign groups, spaces ignored": [
+    0.655,
+    0.615,
+    0.68
+   ],
+   "shortened or syllables": [
+    0.646,
+    0.604,
+    0.708
+   ],
+   "list over lines": [
+    0.644,
+    0.628,
+    0.65
+   ],
+   "line maker": [
+    0.649,
+    0.631,
+    0.691
+   ],
+   "no message": [
+    0.646,
+    0.608,
+    0.71
+   ],
+   "skribe": [
+    0.65,
+    0.63,
+    0.71
+   ],
+   "copy and change": [
+    0.641,
+    0.628,
+    0.662
+   ],
+   "far-run copier": [
+    0.639,
+    0.622,
+    0.669
+   ],
+   "fitting writer": [
+    0.646,
+    0.623,
+    0.68
+   ],
+   "topic writer": [
+    0.622,
+    0.608,
+    0.695
+   ],
+   "shuffled real book": [
+    0.656,
+    0.634,
+    0.705
+   ],
+   "table writer": [
+    0.657,
+    0.632,
+    0.699
+   ]
+  },
+  "endings of neighbours (M7)": {
+   "manuscript (published)": 0.014,
+   "where": "RESULTS.md",
+   "word code": [
+    0.005,
+    0.001,
+    0.007
+   ],
+   "message": [
+    0.004,
+    -0.002,
+    0.033
+   ],
+   "message in filler": [
+    0.001,
+    -0.0,
+    0.006
+   ],
+   "many signs, copying clerk": [
+    0.001,
+    0.001,
+    0.004
+   ],
+   "spelling choice": [
+    0.0,
+    -0.001,
+    0.006
+   ],
+   "set places or odd order": [
+    -0.0,
+    -0.002,
+    0.005
+   ],
+   "sign groups, spaces real": [
+    0.011,
+    0.003,
+    0.033
+   ],
+   "sign groups, spaces ignored": [
+    0.006,
+    0.002,
+    0.021
+   ],
+   "shortened or syllables": [
+    0.008,
+    0.002,
+    0.027
+   ],
+   "list over lines": [
+    0.004,
+    0.003,
+    0.006
+   ],
+   "line maker": [
+    0.0,
+    -0.0,
+    0.002
+   ],
+   "no message": [
+    0.0,
+    -0.001,
+    0.005
+   ],
+   "skribe": [
+    -0.0,
+    -0.001,
+    0.002
+   ],
+   "copy and change": [
+    -0.0,
+    -0.001,
+    0.001
+   ],
+   "far-run copier": [
+    -0.0,
+    -0.001,
+    0.0
+   ],
+   "fitting writer": [
+    0.001,
+    0.0,
+    0.005
+   ],
+   "topic writer": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "shuffled real book": [
+    0.0,
+    -0.0,
+    0.001
+   ],
+   "table writer": [
+    0.0,
+    -0.001,
+    0.001
+   ]
+  },
+  "near copies of the last ten words (M10)": {
+   "manuscript (published)": 0.089,
+   "where": "RESULTS.md",
+   "word code": [
+    0.013,
+    0.005,
+    0.024
+   ],
+   "message": [
+    0.007,
+    -0.003,
+    0.059
+   ],
+   "message in filler": [
+    0.002,
+    0.001,
+    0.018
+   ],
+   "many signs, copying clerk": [
+    0.013,
+    0.011,
+    0.015
+   ],
+   "spelling choice": [
+    0.008,
+    0.004,
+    0.059
+   ],
+   "set places or odd order": [
+    0.009,
+    -0.001,
+    0.03
+   ],
+   "sign groups, spaces real": [
+    0.003,
+    -0.001,
+    0.009
+   ],
+   "sign groups, spaces ignored": [
+    0.008,
+    0.005,
+    0.011
+   ],
+   "shortened or syllables": [
+    0.01,
+    0.004,
+    0.03
+   ],
+   "list over lines": [
+    0.001,
+    -0.003,
+    0.004
+   ],
+   "line maker": [
+    0.007,
+    0.004,
+    0.032
+   ],
+   "no message": [
+    0.009,
+    0.0,
+    0.063
+   ],
+   "skribe": [
+    0.021,
+    0.016,
+    0.063
+   ],
+   "copy and change": [
+    0.03,
+    0.015,
+    0.044
+   ],
+   "far-run copier": [
+    0.034,
+    0.021,
+    0.04
+   ],
+   "fitting writer": [
+    0.004,
+    0.002,
+    0.011
+   ],
+   "topic writer": [
+    0.007,
+    0.004,
+    0.012
+   ],
+   "shuffled real book": [
+    0.004,
+    0.0,
+    0.009
+   ],
+   "table writer": [
+    0.007,
+    0.004,
+    0.012
+   ]
+  },
+  "same word twice running, %": {
+   "manuscript (published)": 0.9,
+   "where": "skribe table",
+   "word code": [
+    0.706,
+    0.588,
+    0.799
+   ],
+   "message": [
+    0.673,
+    0.389,
+    0.937
+   ],
+   "message in filler": [
+    0.673,
+    0.515,
+    0.749
+   ],
+   "many signs, copying clerk": [
+    0.714,
+    0.626,
+    0.784
+   ],
+   "spelling choice": [
+    0.537,
+    0.389,
+    0.583
+   ],
+   "set places or odd order": [
+    0.623,
+    0.41,
+    0.726
+   ],
+   "sign groups, spaces real": [
+    0.666,
+    0.571,
+    0.843
+   ],
+   "sign groups, spaces ignored": [
+    0.669,
+    0.55,
+    0.937
+   ],
+   "shortened or syllables": [
+    0.748,
+    0.603,
+    0.84
+   ],
+   "list over lines": [
+    0.688,
+    0.641,
+    0.826
+   ],
+   "line maker": [
+    0.717,
+    0.571,
+    0.834
+   ],
+   "no message": [
+    0.683,
+    0.512,
+    0.834
+   ],
+   "skribe": [
+    0.647,
+    0.524,
+    0.676
+   ],
+   "copy and change": [
+    0.694,
+    0.588,
+    0.799
+   ],
+   "far-run copier": [
+    0.622,
+    0.562,
+    0.782
+   ],
+   "fitting writer": [
+    0.729,
+    0.603,
+    0.828
+   ],
+   "topic writer": [
+    0.64,
+    0.512,
+    0.802
+   ],
+   "shuffled real book": [
+    0.783,
+    0.577,
+    0.82
+   ],
+   "table writer": [
+    0.745,
+    0.577,
+    0.787
+   ]
+  },
+  "a look-alike earlier on the page, %": {
+   "manuscript (published)": 64.5,
+   "where": "skribe table",
+   "word code": [
+    51.83,
+    49.109,
+    55.069
+   ],
+   "message": [
+    49.596,
+    27.789,
+    58.801
+   ],
+   "message in filler": [
+    42.529,
+    27.789,
+    52.22
+   ],
+   "many signs, copying clerk": [
+    41.196,
+    37.203,
+    48.371
+   ],
+   "spelling choice": [
+    51.931,
+    47.39,
+    58.801
+   ],
+   "set places or odd order": [
+    52.356,
+    36.489,
+    55.994
+   ],
+   "sign groups, spaces real": [
+    43.526,
+    39.405,
+    51.796
+   ],
+   "sign groups, spaces ignored": [
+    52.488,
+    44.317,
+    55.35
+   ],
+   "shortened or syllables": [
+    44.321,
+    33.272,
+    51.79
+   ],
+   "list over lines": [
+    51.796,
+    50.49,
+    53.863
+   ],
+   "line maker": [
+    51.549,
+    43.579,
+    60.036
+   ],
+   "no message": [
+    49.65,
+    28.442,
+    63.546
+   ],
+   "skribe": [
+    52.935,
+    40.154,
+    63.546
+   ],
+   "copy and change": [
+    52.676,
+    46.471,
+    54.369
+   ],
+   "far-run copier": [
+    50.424,
+    39.788,
+    56.108
+   ],
+   "fitting writer": [
+    48.904,
+    30.183,
+    54.735
+   ],
+   "topic writer": [
+    42.961,
+    38.512,
+    44.814
+   ],
+   "shuffled real book": [
+    47.272,
+    28.442,
+    54.009
+   ],
+   "table writer": [
+    51.376,
+    44.58,
+    56.471
+   ]
+  },
+  "line avoids the first sign above (1 = no habit)": {
+   "manuscript (published)": 0.55,
+   "where": "HELDBACK-RESULT.md, claim 3",
+   "word code": [
+    0.491,
+    0.433,
+    0.617
+   ],
+   "message": [
+    0.492,
+    0.241,
+    0.693
+   ],
+   "message in filler": [
+    0.549,
+    0.382,
+    0.621
+   ],
+   "many signs, copying clerk": [
+    0.474,
+    0.374,
+    0.552
+   ],
+   "spelling choice": [
+    0.548,
+    0.431,
+    0.628
+   ],
+   "set places or odd order": [
+    0.573,
+    0.386,
+    0.636
+   ],
+   "sign groups, spaces real": [
+    0.478,
+    0.364,
+    0.535
+   ],
+   "sign groups, spaces ignored": [
+    0.46,
+    0.4,
+    0.632
+   ],
+   "shortened or syllables": [
+    0.328,
+    0.241,
+    0.562
+   ],
+   "list over lines": [
+    0.565,
+    0.389,
+    0.693
+   ],
+   "line maker": [
+    0.444,
+    0.315,
+    0.658
+   ],
+   "no message": [
+    0.478,
+    0.275,
+    0.759
+   ],
+   "skribe": [
+    0.556,
+    0.289,
+    0.728
+   ],
+   "copy and change": [
+    0.588,
+    0.362,
+    0.759
+   ],
+   "far-run copier": [
+    0.542,
+    0.37,
+    0.562
+   ],
+   "fitting writer": [
+    0.437,
+    0.332,
+    0.587
+   ],
+   "topic writer": [
+    0.437,
+    0.275,
+    0.567
+   ],
+   "shuffled real book": [
+    0.452,
+    0.403,
+    0.594
+   ],
+   "table writer": [
+    0.537,
+    0.426,
+    0.681
+   ]
+  },
+  "page spelling score": {
+   "manuscript (published)": 21.1,
+   "where": "HELDBACK-RESULT.md, claim 4",
+   "word code": [
+    10.615,
+    7.96,
+    13.46
+   ],
+   "message": [
+    11.135,
+    2.01,
+    19.71
+   ],
+   "message in filler": [
+    7.205,
+    2.01,
+    13.1
+   ],
+   "many signs, copying clerk": [
+    7.07,
+    2.35,
+    9.53
+   ],
+   "spelling choice": [
+    14.77,
+    6.27,
+    18.51
+   ],
+   "set places or odd order": [
+    13.07,
+    2.23,
+    15.72
+   ],
+   "sign groups, spaces real": [
+    11.415,
+    9.1,
+    19.71
+   ],
+   "sign groups, spaces ignored": [
+    13.175,
+    9.91,
+    19.58
+   ],
+   "shortened or syllables": [
+    12.93,
+    6.92,
+    17.51
+   ],
+   "list over lines": [
+    10.42,
+    6.56,
+    16.33
+   ],
+   "line maker": [
+    12.865,
+    7.5,
+    23.7
+   ],
+   "no message": [
+    10.805,
+    3.03,
+    25.25
+   ],
+   "skribe": [
+    13.73,
+    4.21,
+    18.93
+   ],
+   "copy and change": [
+    12.0,
+    5.88,
+    16.03
+   ],
+   "far-run copier": [
+    11.125,
+    7.17,
+    25.25
+   ],
+   "fitting writer": [
+    11.05,
+    8.2,
+    18.32
+   ],
+   "topic writer": [
+    7.175,
+    5.71,
+    12.76
+   ],
+   "shuffled real book": [
+    9.54,
+    3.03,
+    15.83
+   ],
+   "table writer": [
+    10.255,
+    4.7,
+    18.88
+   ]
+  },
+  "sheet partners alike": {
+   "manuscript (published)": 1.32,
+   "where": "HELDBACK-RESULT.md, H1a",
+   "word code": [
+    0.287,
+    -0.225,
+    0.746
+   ],
+   "message": [
+    0.475,
+    -0.225,
+    0.972
+   ],
+   "message in filler": [
+    0.262,
+    0.132,
+    0.785
+   ],
+   "many signs, copying clerk": [
+    0.386,
+    0.121,
+    0.575
+   ],
+   "spelling choice": [
+    0.498,
+    -0.061,
+    0.933
+   ],
+   "set places or odd order": [
+    0.602,
+    0.051,
+    0.917
+   ],
+   "sign groups, spaces real": [
+    0.706,
+    0.043,
+    0.972
+   ],
+   "sign groups, spaces ignored": [
+    0.547,
+    -0.2,
+    0.887
+   ],
+   "shortened or syllables": [
+    0.483,
+    -0.07,
+    0.587
+   ],
+   "list over lines": [
+    0.608,
+    0.246,
+    0.825
+   ],
+   "line maker": [
+    0.454,
+    0.122,
+    1.203
+   ],
+   "no message": [
+    0.489,
+    -0.099,
+    1.203
+   ],
+   "skribe": [
+    0.632,
+    0.5,
+    1.114
+   ],
+   "copy and change": [
+    0.485,
+    0.072,
+    1.099
+   ],
+   "far-run copier": [
+    0.377,
+    0.057,
+    0.767
+   ],
+   "fitting writer": [
+    0.399,
+    0.217,
+    0.854
+   ],
+   "topic writer": [
+    0.521,
+    -0.015,
+    0.721
+   ],
+   "shuffled real book": [
+    0.23,
+    -0.099,
+    0.989
+   ],
+   "table writer": [
+    0.583,
+    0.101,
+    1.089
+   ]
+  },
+  "pol opens paragraphs, over chance": {
+   "manuscript (published)": 0.062,
+   "where": "ROUND29-RESULT.md",
+   "word code": [
+    0.044,
+    0.016,
+    0.067
+   ],
+   "message": [
+    0.057,
+    0.01,
+    0.144
+   ],
+   "message in filler": [
+    0.063,
+    0.042,
+    0.078
+   ],
+   "many signs, copying clerk": [
+    0.049,
+    0.018,
+    0.077
+   ],
+   "spelling choice": [
+    0.055,
+    0.045,
+    0.072
+   ],
+   "set places or odd order": [
+    0.062,
+    0.016,
+    0.104
+   ],
+   "sign groups, spaces real": [
+    0.06,
+    0.027,
+    0.144
+   ],
+   "sign groups, spaces ignored": [
+    0.065,
+    0.042,
+    0.108
+   ],
+   "shortened or syllables": [
+    0.06,
+    0.018,
+    0.092
+   ],
+   "list over lines": [
+    0.058,
+    0.01,
+    0.089
+   ],
+   "line maker": [
+    0.054,
+    0.045,
+    0.094
+   ],
+   "no message": [
+    0.053,
+    0.0,
+    0.094
+   ],
+   "skribe": [
+    0.045,
+    0.027,
+    0.075
+   ],
+   "copy and change": [
+    0.049,
+    0.017,
+    0.068
+   ],
+   "far-run copier": [
+    0.059,
+    0.026,
+    0.079
+   ],
+   "fitting writer": [
+    0.062,
+    0.034,
+    0.088
+   ],
+   "topic writer": [
+    0.049,
+    0.016,
+    0.062
+   ],
+   "shuffled real book": [
+    0.066,
+    0.035,
+    0.08
+   ],
+   "table writer": [
+    0.048,
+    0.0,
+    0.082
+   ]
+  },
+  "line's last word ends in m, %": {
+   "manuscript (published)": 15.9,
+   "where": "skribe table",
+   "word code": [
+    3.788,
+    3.398,
+    5.084
+   ],
+   "message": [
+    5.047,
+    2.165,
+    13.944
+   ],
+   "message in filler": [
+    5.613,
+    3.071,
+    11.855
+   ],
+   "many signs, copying clerk": [
+    11.201,
+    7.601,
+    13.516
+   ],
+   "spelling choice": [
+    3.713,
+    2.165,
+    6.745
+   ],
+   "set places or odd order": [
+    3.524,
+    2.492,
+    6.897
+   ],
+   "sign groups, spaces real": [
+    6.897,
+    4.052,
+    10.445
+   ],
+   "sign groups, spaces ignored": [
+    6.67,
+    4.027,
+    13.944
+   ],
+   "shortened or syllables": [
+    8.18,
+    3.222,
+    12.308
+   ],
+   "list over lines": [
+    2.681,
+    2.291,
+    3.499
+   ],
+   "line maker": [
+    3.889,
+    2.341,
+    9.791
+   ],
+   "no message": [
+    4.656,
+    1.107,
+    14.573
+   ],
+   "skribe": [
+    3.7,
+    2.718,
+    8.079
+   ],
+   "copy and change": [
+    3.524,
+    2.316,
+    7.727
+   ],
+   "far-run copier": [
+    5.676,
+    3.02,
+    11.377
+   ],
+   "fitting writer": [
+    4.468,
+    2.668,
+    13.214
+   ],
+   "topic writer": [
+    6.62,
+    4.858,
+    13.038
+   ],
+   "shuffled real book": [
+    4.795,
+    2.995,
+    14.573
+   ],
+   "table writer": [
+    5.374,
+    1.107,
+    8.583
+   ]
+  },
+  "line's first word starts d, s or y, %": {
+   "manuscript (published)": 48.0,
+   "where": "skribe table",
+   "word code": [
+    45.021,
+    41.981,
+    48.912
+   ],
+   "message": [
+    47.235,
+    41.981,
+    53.64
+   ],
+   "message in filler": [
+    45.522,
+    43.808,
+    50.688
+   ],
+   "many signs, copying clerk": [
+    50.25,
+    46.01,
+    53.64
+   ],
+   "spelling choice": [
+    45.096,
+    44.158,
+    49.712
+   ],
+   "set places or odd order": [
+    46.022,
+    43.032,
+    48.411
+   ],
+   "sign groups, spaces real": [
+    48.949,
+    44.083,
+    50.563
+   ],
+   "sign groups, spaces ignored": [
+    47.235,
+    43.758,
+    53.29
+   ],
+   "shortened or syllables": [
+    47.848,
+    43.333,
+    49.862
+   ],
+   "list over lines": [
+    47.811,
+    42.557,
+    51.138
+   ],
+   "line maker": [
+    43.895,
+    39.38,
+    49.887
+   ],
+   "no message": [
+    46.272,
+    39.38,
+    52.915
+   ],
+   "skribe": [
+    44.859,
+    41.456,
+    51.113
+   ],
+   "copy and change": [
+    44.633,
+    43.533,
+    52.214
+   ],
+   "far-run copier": [
+    48.049,
+    44.283,
+    49.462
+   ],
+   "fitting writer": [
+    45.221,
+    43.483,
+    49.737
+   ],
+   "topic writer": [
+    47.285,
+    43.032,
+    52.915
+   ],
+   "shuffled real book": [
+    48.349,
+    40.155,
+    50.963
+   ],
+   "table writer": [
+    47.873,
+    43.958,
+    51.439
+   ]
+  },
+  "paragraph starts with a tall sign, %": {
+   "manuscript (published)": 93.2,
+   "where": "skribe table",
+   "word code": [
+    92.68,
+    88.812,
+    95.58
+   ],
+   "message": [
+    90.677,
+    66.16,
+    96.133
+   ],
+   "message in filler": [
+    92.956,
+    90.746,
+    94.889
+   ],
+   "many signs, copying clerk": [
+    89.227,
+    85.912,
+    91.022
+   ],
+   "spelling choice": [
+    91.367,
+    66.16,
+    94.061
+   ],
+   "set places or odd order": [
+    92.472,
+    83.564,
+    96.133
+   ],
+   "sign groups, spaces real": [
+    88.536,
+    68.508,
+    91.575
+   ],
+   "sign groups, spaces ignored": [
+    82.942,
+    66.16,
+    91.022
+   ],
+   "shortened or syllables": [
+    91.436,
+    85.635,
+    94.475
+   ],
+   "list over lines": [
+    88.743,
+    86.326,
+    91.989
+   ],
+   "line maker": [
+    94.199,
+    88.398,
+    95.58
+   ],
+   "no message": [
+    91.851,
+    64.917,
+    95.58
+   ],
+   "skribe": [
+    92.334,
+    73.481,
+    94.889
+   ],
+   "copy and change": [
+    91.298,
+    71.409,
+    93.784
+   ],
+   "far-run copier": [
+    89.641,
+    76.934,
+    93.784
+   ],
+   "fitting writer": [
+    91.782,
+    76.381,
+    95.304
+   ],
+   "topic writer": [
+    93.232,
+    87.707,
+    95.58
+   ],
+   "shuffled real book": [
+    93.508,
+    91.298,
+    94.199
+   ],
+   "table writer": [
+    82.804,
+    64.917,
+    89.503
+   ]
+  }
+ }
+}

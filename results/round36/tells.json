@@ -1,0 +1,189 @@
+{
+ "what": "0.5 is chance, 1 is perfect. Scored on books the program was not trained on.",
+ "set": "training",
+ "books": 400,
+ "all books": {
+  "straight line": 0.655,
+  "trees": 0.703
+ },
+ "strongest single counts": [
+  [
+   0.392,
+   "used again within 10"
+  ],
+  [
+   0.602,
+   "length 6"
+  ],
+  [
+   0.596,
+   "sign t"
+  ],
+  [
+   0.417,
+   "seen twice"
+  ],
+  [
+   0.581,
+   "sign m"
+  ],
+  [
+   0.421,
+   "top 10"
+  ],
+  [
+   0.423,
+   "top 50"
+  ],
+  [
+   0.431,
+   "top word"
+  ],
+  [
+   0.569,
+   "sign cth"
+  ],
+  [
+   0.432,
+   "top 300"
+  ],
+  [
+   0.433,
+   "length 3"
+  ],
+  [
+   0.563,
+   "length 7"
+  ]
+ ],
+ "one kind against all no-message books": {
+  "word code": {
+   "straight line": 0.835,
+   "trees": 0.812
+  },
+  "message in filler": {
+   "straight line": 0.923,
+   "trees": 0.882
+  },
+  "many signs, copying clerk": {
+   "straight line": 0.942,
+   "trees": 0.946
+  },
+  "spelling choice": {
+   "straight line": 0.871,
+   "trees": 0.807
+  },
+  "set places or odd order": {
+   "straight line": 0.769,
+   "trees": 0.737
+  },
+  "sign groups, spaces real": {
+   "straight line": 0.926,
+   "trees": 0.932
+  },
+  "sign groups, spaces ignored": {
+   "straight line": 0.952,
+   "trees": 0.895
+  },
+  "shortened or syllables": {
+   "straight line": 0.911,
+   "trees": 0.931
+  },
+  "list over lines": {
+   "straight line": 0.96,
+   "trees": 0.957
+  }
+ },
+ "one no-message writer against all message books": {
+  "line maker": {
+   "straight line": 0.951,
+   "trees": 0.95
+  },
+  "skribe": {
+   "straight line": 0.988,
+   "trees": 0.974
+  },
+  "copy and change": {
+   "straight line": 0.767,
+   "trees": 0.788
+  },
+  "far-run copier": {
+   "straight line": 0.819,
+   "trees": 0.81
+  },
+  "fitting writer": {
+   "straight line": 0.615,
+   "trees": 0.585
+  },
+  "topic writer": {
+   "straight line": 0.832,
+   "trees": 0.877
+  },
+  "shuffled real book": {
+   "straight line": 0.618,
+   "trees": 0.591
+  },
+  "table writer": {
+   "straight line": 0.983,
+   "trees": 0.912
+  }
+ },
+ "one kind against no-message books with the same kind of words": {
+  "word code": {
+   "straight line": 0.673,
+   "trees": 0.718,
+   "books": [
+    20,
+    85
+   ]
+  },
+  "list over lines": {
+   "straight line": 0.792,
+   "trees": 0.851,
+   "books": [
+    20,
+    23
+   ]
+  },
+  "many signs, copying clerk": {
+   "straight line": 0.688,
+   "trees": 0.684,
+   "books": [
+    20,
+    23
+   ]
+  },
+  "sign groups, spaces real": {
+   "straight line": 0.552,
+   "trees": 0.559,
+   "books": [
+    20,
+    21
+   ]
+  },
+  "sign groups, spaces ignored": {
+   "straight line": 0.727,
+   "trees": 0.542,
+   "books": [
+    20,
+    24
+   ]
+  },
+  "shortened": {
+   "straight line": 0.439,
+   "trees": 0.583,
+   "books": [
+    10,
+    6
+   ]
+  },
+  "syllables": {
+   "straight line": 0.429,
+   "trees": 0.438,
+   "books": [
+    10,
+    8
+   ]
+  }
+ }
+}
