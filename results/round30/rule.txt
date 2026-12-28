@@ -1,0 +1,36 @@
+Round 30, far word pairs. Rule for the pass marks. Written 28 December 2026, BEFORE the wider proof was run.
+What was already known then: results/pairs/ (the first proof, 28 December 2026), and nothing else. No Round 29 book had been
+scored with this measure. Nothing was measured on the manuscript.
+
+Measure: "every use" (tokens) of src/pairs_core.py, unchanged. Whole book, open pages, paragraph lines. 200 shuffles, not 20.
+
+Marks to test: 5.3 or less = nothing; 12.4 or more = lead; between = cannot tell (proposed by the outside review).
+
+FAIR no-message kinds, 20 books each where possible: skribe (whole), our line maker, our line maker taught by made-up books, the
+fixed copier with no far copying, the Timm-Schinner-like copier, words drawn by how common they are, two outside made-up texts,
+word-shuffled real books.
+NOT fair, reported apart as in results/pairs/selection_rule.txt: makers that copy runs of words from far back; a maker with pet
+phrases.
+Books that fill only part of the pages (skribe odd, markelov, the published copying sample) are reported, but do not set marks.
+
+Books are split in two halves: odd seeds or places set the marks, even ones check them.
+
+KEEP 12.4 if, in EACH half: no fair kind reaches it in more than 1 in 20 books, and at least 19 in 20 real books (plain, and with
+sheet habits) reach it. If a fair kind fails, the mark goes up to the smallest whole number that no more than 1 in 20 of every
+fair kind reaches in the set half. If real books then fail, no lead is possible.
+KEEP 5.3 if, in EACH half: at least 19 in 20 books of every fair kind are at or below it, and no more than 1 in 20 real books
+(plain, with sheet habits, or in a word-for-word code) are. If a fair kind sits above it, the mark goes up to the smallest whole
+number that holds 19 in 20 of every fair kind, as long as the second half of this rule still holds.
+Whatever kind with a message lands at or below the lower mark in more than 1 in 20 books is NOT ruled out by "nothing", and the
+plan must name it.
+
+ADDED LATER THE SAME DAY, after the first scoring of the proof books (everything but the skribe books), still before any run.
+Two kinds were added to look for a no-message book that gives a lead without copying: a writer who fits each word to the last
+two letters of the word before, picking the best of 2 or of 4 words. The best-of-4 writer reached 12.4 in 19 of 20 books. That
+breaks the rule above, and lifting the mark does not help: a stronger habit scores higher still.
+So a second score is asked for as well: the same count against a harder shuffle, where a word may move only to a place whose old
+word had the same first two and last two letters.
+LEAD now needs both: 12.4 or more on the first score, AND the second score at or above a second mark. The second mark is the
+smallest whole number that no more than 1 in 20 books of every fair kind, and of the two-letter fitting writers, reaches in the set
+half. It is checked on the check half. NOTHING stays as it was, on the first score alone.
+A writer who fits whole words to whole words (best of 4) is also scored, and is reported apart: no shuffle of this sort can stop it.

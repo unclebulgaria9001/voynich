@@ -1,0 +1,22 @@
+{
+ "real book": {
+  "same count as pairs_core, of 4": 4,
+  "shuffle keeps ends": true,
+  "shuffle keeps pages": true
+ },
+ "skribe whole": {
+  "same count as pairs_core, of 4": 4,
+  "shuffle keeps ends": true,
+  "shuffle keeps pages": true
+ },
+ "fixed copier": {
+  "same count as pairs_core, of 4": 4,
+  "shuffle keeps ends": true,
+  "shuffle keeps pages": true
+ },
+ "the first proof's real books": {
+  "books": 29,
+  "same count": 29,
+  "shuffled count differs by at most": 0.0134
+ }
+}
