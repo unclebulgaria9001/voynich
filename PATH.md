@@ -37,6 +37,7 @@ To read an unknown script, people have usually needed a place where the meaning 
 - People and AI models match the drawings with the writing covered up. The list of pairs is published before any word is looked at.
 - If the words match, that is a lead: writing tied to a thing, with no guess at what it says.
 - If they don't, it counts against labels being fixed names, but only if we have enough pairs to see it.
+- Labels have already failed one road: [Round 37](ROUND37-RESULT.md) found no tie between them and the running text. The plants drawn twice are a separate test, because there the drawing makes the link.
 - Others have tried to match these drawings and found nothing in the words. We must first show, on made-up books, how many good pairs are needed.
 
 ## The kinds of message to search for
@@ -51,6 +52,22 @@ Hardest to find first. The list is fixed before the finder is built.
 6. Letters written as groups of signs, with the spaces real or ignored.
 7. Heavy shortening, or signs for syllables.
 8. A list or a scheme that runs over several lines.
+
+## Hidden channels get extra weight
+
+A hidden channel is a message that sits only in some places or choices, while the rest of the words are cover (kinds 4 and 5 above). It would fit what we see: text that looks mostly mechanical, weak word order, and labels with no tie to the text ([Round 37](ROUND37-RESULT.md)). That does not make it likely. Text with no message would look the same.
+
+| Where a message could sit | Example |
+|---|---|
+| Edges | The first or last sign, or word, of each line or paragraph |
+| Steps | Every 2nd, 3rd, up to every 10th word |
+| Choices | Which of two spellings is used, read as a stream of yes and no |
+| Shape of words | Odd or even length, or only words of one kind |
+| Direction | Bottom to top, right to left, down the columns |
+
+The list is fixed before any search. A channel that stands out must pass four quick checks: scrambled text searched just as hard, the other half of the book, the other typed copy, and books with no message. Passing does not prove a message. It must still turn into text that can be read, on pages not used to find it.
+
+A hidden message would be short. In our made-up books, a choice between two spellings held about 1,100 to 4,200 letters in the whole book ([ROUND36-BOOKS.md](ROUND36-BOOKS.md)).
 
 ## What stands on the way, and only there
 

@@ -7,6 +7,15 @@ ruled out and what is still open. For the one-page progress note, see [STATUS.md
 **The short of it:** it does not look like a plain language; we cannot tell a code from nonsense; nothing we built matches
 the manuscript on everything. AI did all of this, and no person has checked it. It is not solved.
 
+28 December 2026: the rounds of this day, in short.
+
+- Round 29: books made with no message in them pass four of our five habits, so those four cannot tell a message from none ([ROUND29-RESULT.md](ROUND29-RESULT.md)).
+- Round 30: the same two words come back together far away more than in fair fakes and less than in full-length real books. Cannot tell ([ROUND30-RESULT.md](ROUND30-RESULT.md)).
+- Round 32: no cipher has the line-start habit by itself. Cannot tell ([ROUND32-RESULT.md](ROUND32-RESULT.md)).
+- Round 34: eleven habits hold on a copy typed by a second person ([ROUND34-RESULT.md](ROUND34-RESULT.md)).
+- Round 37: nothing. No tie was found between labels and the running text ([ROUND37-RESULT.md](ROUND37-RESULT.md)).
+- What comes next is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
 26 December 2026: after fixes trained on that test's answers, the workflow failed a second, fresh blind test of 39 texts too: 14 right, 21 of 78 points, no meaningless text called a message, three real texts called meaningless ([BENCH2-SCORE.md](BENCH2-SCORE.md)).

@@ -89,6 +89,9 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   jar words are not alike, and labels do not turn up in the plant pages' first lines. Labels are rarer words than
   running text (96 of 143 never occur in it), which was close to what was already known and could mean many things
   besides names ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
+- Round 37 found nothing: labels that come back in the running text do not behave like names there, the same label does
+  not stand by the same kind of drawing, and labels are not hidden in the text near them, whether shortened, split or
+  inside longer words (5 tests; [ROUND37-RESULT.md](ROUND37-RESULT.md)).
 - The row-label test found nothing: labels in the same row of a recipe page do not share beginnings, endings or
   spelling more than chance; none of 9 tests met its pass mark ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)).
 - The picture-count test found nothing: on the recipe pages, a row with more drawings does not get a longer passage,
@@ -185,6 +188,9 @@ Looked for and not found:
 - On the ten open recipe pages, labels in the paragraph beside their own row, jar words alike across pages, or recipe
   labels in the plant pages' first lines: nothing. This rules out only a strong or medium exact-word link; labels
   with changed endings, weak links and a wrong row pairing stay open ([RECIPE-RESULT.md](RECIPE-RESULT.md)).
+- Labels tied to the running text on most pages, as names written plainly, as code words, shortened, split or inside longer
+  words: nothing. A cipher with several spellings for each sign, and a tie on a few pages only, stay open
+  ([ROUND37-RESULT.md](ROUND37-RESULT.md)).
 - On the same pages, labels in one row sharing a beginning, an ending or their spelling, more than labels in other rows:
   nothing. This rules out only a shared two-sign part carried by about half of a row's labels or more; weak ones and
   rows grouped differently from typing order stay open ([ROWLAB-RESULT.md](ROWLAB-RESULT.md)).
@@ -317,7 +323,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 653 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 654 questions, ideas, findings, tests and sources, linked both ways |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
 

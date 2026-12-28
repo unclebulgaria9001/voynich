@@ -736,6 +736,7 @@
   {"id": "o-rowsum", "kind": "task", "name": "Round 43: do the plants in a row make the jar?", "text": "Each jar has a row of plant parts beside it. If a row is a recipe, the jar's word may be built from the words of its own plants. Is it closer to them than to the plants of other rows?", "where": ["BACKLOG.md", "NEXT-ROUNDS.md"]},
   {"id": "o-round39", "kind": "task", "name": "Round 39: the key search on the book", "text": "Run the fast key search on the book, with keys built like real ones of the 1400s. It starts only when the program finds hidden keys in made-up books. Scrambled text gets the same number of tries.", "where": ["NEXT-ROUNDS.md"]},
   {"id": "o-round40", "kind": "task", "name": "Round 40: names on their own pages", "text": "Look for one key that puts the name of the thing drawn, such as a plant or a star sign, on its own page, for many pages at once. Names dealt to the wrong pages show what luck gives.", "where": ["NEXT-ROUNDS.md"]},
+  {"id": "i-channel", "kind": "idea", "name": "A message hidden in only some places", "text": "Most of the words are cover. The message sits at the edges of lines, in every so many words, or in which of two spellings is used.", "stance": "Open. It would fit weak word order, but so would text with no message. A search of a fixed list of places is being built", "where": ["PATH.md"], "status": "ok"},
   {"id": "o-round44", "kind": "task", "name": "Round 44: ask again if this is the best path", "text": "Give a strong AI model this map, the search program and its results, and the lists of names and old keys. Ask what the best path is now, and the odds of each answer.", "where": ["NEXT-ROUNDS.md"]},
   {"id": "o-path1", "kind": "task", "name": "Step 1: a message finder that works", "text": "Hide real old texts in made-up books of each kind of message, and give all the books this book's habits. Make books with no message and the same habits. One builder seals the answers, and another builds the finder without seeing them. It fails if it misses planted messages or finds them in empty books. A kind it cannot find is taken off our claim.", "where": ["PATH.md", "BACKLOG.md", "NEXT-ROUNDS.md"]},
   {"id": "o-path2", "kind": "task", "name": "Round 38: one run of the finder on the book", "text": "Run the finder once on both typed copies. It fails if the two copies disagree.", "where": ["PATH.md", "BACKLOG.md", "NEXT-ROUNDS.md"]},
@@ -2042,6 +2043,10 @@
   {"from": "o-round39", "type": "still open", "to": "i-cipher", "why": "The widest search for a key we have planned."},
   {"from": "o-round40", "type": "still open", "to": "i-pictures", "why": "It asks whether the drawings tell us which words are on the page."},
   {"from": "o-round44", "type": "still open", "to": "q-main", "why": "It asks if this is still the best path to an answer."},
-  {"from": "f-labeltext", "type": "argues against", "to": "i-labels", "why": "Names used plainly or shortened in the text, on most pages, would have been seen."}
+  {"from": "f-labeltext", "type": "argues against", "to": "i-labels", "why": "Names used plainly or shortened in the text, on most pages, would have been seen."},
+  {"from": "i-channel", "type": "explains", "to": "q-main", "why": "A real message, with most of the text as cover."},
+  {"from": "o-round36", "type": "still open", "to": "i-channel", "why": "The finder also searches a fixed list of hidden places."},
+  {"from": "o-round39", "type": "still open", "to": "i-channel", "why": "If a place stands out, the key search looks there alone."},
+  {"from": "t-hidden", "type": "tests", "to": "i-channel", "why": "It asked how much message could go unseen."}
  ]
 }
