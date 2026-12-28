@@ -1,0 +1,479 @@
+{
+ "scribes": {
+  "fake_alto_avoid_all": {
+   "paragraphs": 150,
+   "one_word_observed": 0,
+   "one_word_expected": 20.11,
+   "share_observed": 0.0,
+   "share_expected": 0.134,
+   "ratio_observed_to_expected": 0.0,
+   "pours_as_low_or_lower": 0.0,
+   "middle_95_of_pours": [
+    13.0,
+    28.0
+   ],
+   "verdict": "avoids strongly",
+   "observed": {
+    "n": 150,
+    "one": 0.0,
+    "two": 0.2733333333333333,
+    "full": 0.19333333333333333,
+    "over": 0.04,
+    "short": 0.04,
+    "fill_mean": 0.6137320349015628,
+    "fifths": [
+     0.04,
+     0.25333333333333335,
+     0.2,
+     0.18,
+     0.2,
+     0.12666666666666668
+    ],
+    "pen_log": -0.013244680784320739,
+    "pen_over": 0.12666666666666668,
+    "reviewer_expect_one": 0.1413477219947807
+   },
+   "expected_free_pour": {
+    "one": 0.13403666666666667,
+    "two": 0.13438666666666665,
+    "full": 0.21099333333333334,
+    "over": 0.03699666666666667,
+    "short": 0.10297666666666667,
+    "fill_mean": 0.6100674889412534,
+    "pen_log": -0.010160284020335713
+   },
+   "expected_spread": {
+    "one": 0.02679997491706952,
+    "two": 0.02741373216311692,
+    "full": 0.03334053188937853,
+    "over": 0.015318180556304836,
+    "short": 0.024997011154669405,
+    "fill_mean": 0.02396441874940549,
+    "pen_log": 0.008128555607116044
+   },
+   "pixel_version": {
+    "n": 150,
+    "short_under_0.2": 0.04,
+    "full_0.9_or_more": 0.19333333333333333,
+    "over_1.1": 0.04
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 14,
+   "observed_without_those": {
+    "n": 136,
+    "one": 0.0,
+    "two": 0.2647058823529412,
+    "full": 0.19852941176470587,
+    "over": 0.04411764705882353,
+    "short": 0.03676470588235294,
+    "fill_mean": 0.6211699830234539,
+    "fifths": [
+     0.03676470588235294,
+     0.2426470588235294,
+     0.20588235294117646,
+     0.17647058823529413,
+     0.20588235294117646,
+     0.1323529411764706
+    ],
+    "pen_log": -0.01285190698986995,
+    "pen_over": 0.125,
+    "reviewer_expect_one": 0.1408592320789552
+   }
+  },
+  "fake_alto_free": {
+   "paragraphs": 150,
+   "one_word_observed": 22,
+   "one_word_expected": 20.54,
+   "share_observed": 0.1467,
+   "share_expected": 0.137,
+   "ratio_observed_to_expected": 1.071,
+   "pours_as_low_or_lower": 0.6835,
+   "middle_95_of_pours": [
+    13.0,
+    29.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 150,
+    "one": 0.14666666666666667,
+    "two": 0.10666666666666667,
+    "full": 0.2,
+    "over": 0.04,
+    "short": 0.1,
+    "fill_mean": 0.6147847842809017,
+    "fifths": [
+     0.1,
+     0.16666666666666666,
+     0.23333333333333334,
+     0.19333333333333333,
+     0.19333333333333333,
+     0.11333333333333333
+    ],
+    "pen_log": -0.0376792707364577,
+    "pen_over": 0.08,
+    "reviewer_expect_one": 0.14071524009759287
+   },
+   "expected_free_pour": {
+    "one": 0.13695,
+    "two": 0.13845333333333334,
+    "full": 0.20080333333333333,
+    "over": 0.031406666666666666,
+    "short": 0.10689333333333334,
+    "fill_mean": 0.5996094945757359,
+    "pen_log": -0.03443634395570846
+   },
+   "expected_spread": {
+    "one": 0.028036637736282777,
+    "two": 0.027785828522228134,
+    "full": 0.03221799341982676,
+    "over": 0.013821849048195799,
+    "short": 0.025107629650499997,
+    "fill_mean": 0.023642304055941584,
+    "pen_log": 0.008003459508192298
+   },
+   "pixel_version": {
+    "n": 150,
+    "short_under_0.2": 0.1,
+    "full_0.9_or_more": 0.2,
+    "over_1.1": 0.04
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 13,
+   "observed_without_those": {
+    "n": 137,
+    "one": 0.145985401459854,
+    "two": 0.10218978102189781,
+    "full": 0.2116788321167883,
+    "over": 0.043795620437956206,
+    "short": 0.10218978102189781,
+    "fill_mean": 0.6149418435324835,
+    "fifths": [
+     0.10218978102189781,
+     0.1678832116788321,
+     0.22627737226277372,
+     0.19708029197080293,
+     0.1897810218978102,
+     0.11678832116788321
+    ],
+    "pen_log": -0.036618694752536166,
+    "pen_over": 0.08029197080291971,
+    "reviewer_expect_one": 0.14044432024251674
+   }
+  },
+  "fake_tei_avoid_half": {
+   "paragraphs": 150,
+   "one_word_observed": 9,
+   "one_word_expected": 20.16,
+   "share_observed": 0.06,
+   "share_expected": 0.1344,
+   "ratio_observed_to_expected": 0.446,
+   "pours_as_low_or_lower": 0.0015,
+   "middle_95_of_pours": [
+    13.0,
+    29.0
+   ],
+   "verdict": "avoids",
+   "observed": {
+    "n": 150,
+    "one": 0.06,
+    "two": 0.20666666666666667,
+    "full": 0.22666666666666666,
+    "over": 0.03333333333333333,
+    "short": 0.05333333333333334,
+    "fill_mean": 0.6172744839643648,
+    "fifths": [
+     0.05333333333333334,
+     0.25333333333333335,
+     0.18,
+     0.2,
+     0.20666666666666667,
+     0.10666666666666667
+    ],
+    "pen_log": -0.02124564050367354,
+    "pen_over": 0.11333333333333333,
+    "reviewer_expect_one": 0.14328031010383935
+   },
+   "expected_free_pour": {
+    "one": 0.13438666666666665,
+    "two": 0.13761666666666666,
+    "full": 0.20852,
+    "over": 0.03506666666666667,
+    "short": 0.10324666666666667,
+    "fill_mean": 0.6082750766073797,
+    "pen_log": -0.02038982807619434
+   },
+   "expected_spread": {
+    "one": 0.02746394484895909,
+    "two": 0.028105115192790082,
+    "full": 0.03259701145129037,
+    "over": 0.014103427479398994,
+    "short": 0.0247250039883156,
+    "fill_mean": 0.024354076253541246,
+    "pen_log": 0.00815399457428507
+   },
+   "pixel_version": {
+    "n": 0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 0,
+   "observed_without_those": {
+    "n": 150,
+    "one": 0.06,
+    "two": 0.20666666666666667,
+    "full": 0.22666666666666666,
+    "over": 0.03333333333333333,
+    "short": 0.05333333333333334,
+    "fill_mean": 0.6172744839643648,
+    "fifths": [
+     0.05333333333333334,
+     0.25333333333333335,
+     0.18,
+     0.2,
+     0.20666666666666667,
+     0.10666666666666667
+    ],
+    "pen_log": -0.02124564050367354,
+    "pen_over": 0.11333333333333333,
+    "reviewer_expect_one": 0.14328031010383935
+   }
+  },
+  "fake_tei_free": {
+   "paragraphs": 150,
+   "one_word_observed": 20,
+   "one_word_expected": 20.63,
+   "share_observed": 0.1333,
+   "share_expected": 0.1375,
+   "ratio_observed_to_expected": 0.97,
+   "pours_as_low_or_lower": 0.498,
+   "middle_95_of_pours": [
+    13.0,
+    29.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 150,
+    "one": 0.13333333333333333,
+    "two": 0.12666666666666668,
+    "full": 0.18666666666666668,
+    "over": 0.04666666666666667,
+    "short": 0.09333333333333334,
+    "fill_mean": 0.5996999168400189,
+    "fifths": [
+     0.09333333333333334,
+     0.25333333333333335,
+     0.17333333333333334,
+     0.16,
+     0.21333333333333335,
+     0.10666666666666667
+    ],
+    "pen_log": -0.037756742912968516,
+    "pen_over": 0.08,
+    "reviewer_expect_one": 0.14233143653731875
+   },
+   "expected_free_pour": {
+    "one": 0.13750666666666667,
+    "two": 0.14003,
+    "full": 0.19589,
+    "over": 0.02929,
+    "short": 0.10418666666666666,
+    "fill_mean": 0.6004207205121314,
+    "pen_log": -0.03729975860449239
+   },
+   "expected_spread": {
+    "one": 0.028291438830697724,
+    "two": 0.029136826449624804,
+    "full": 0.03224863666368963,
+    "over": 0.013658790820078719,
+    "short": 0.024775091433848546,
+    "fill_mean": 0.023651400632512014,
+    "pen_log": 0.008345561608643304
+   },
+   "pixel_version": {
+    "n": 0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 0,
+   "observed_without_those": {
+    "n": 150,
+    "one": 0.13333333333333333,
+    "two": 0.12666666666666668,
+    "full": 0.18666666666666668,
+    "over": 0.04666666666666667,
+    "short": 0.09333333333333334,
+    "fill_mean": 0.5996999168400189,
+    "fifths": [
+     0.09333333333333334,
+     0.25333333333333335,
+     0.17333333333333334,
+     0.16,
+     0.21333333333333335,
+     0.10666666666666667
+    ],
+    "pen_log": -0.037756742912968516,
+    "pen_over": 0.08,
+    "reviewer_expect_one": 0.14233143653731875
+   }
+  },
+  "fake_tei_free_small": {
+   "paragraphs": 70,
+   "one_word_observed": 8,
+   "one_word_expected": 9.11,
+   "share_observed": 0.1143,
+   "share_expected": 0.1301,
+   "ratio_observed_to_expected": 0.879,
+   "pours_as_low_or_lower": 0.4205,
+   "middle_95_of_pours": [
+    4.0,
+    15.0
+   ],
+   "verdict": "does not avoid",
+   "observed": {
+    "n": 70,
+    "one": 0.11428571428571428,
+    "two": 0.14285714285714285,
+    "full": 0.17142857142857143,
+    "over": 0.014285714285714285,
+    "short": 0.12857142857142856,
+    "fill_mean": 0.5919664672157118,
+    "fifths": [
+     0.12857142857142856,
+     0.14285714285714285,
+     0.24285714285714285,
+     0.2,
+     0.17142857142857143,
+     0.11428571428571428
+    ],
+    "pen_log": -0.012121906409664039,
+    "pen_over": 0.11428571428571428,
+    "reviewer_expect_one": 0.1412457337247253
+   },
+   "expected_free_pour": {
+    "one": 0.13007142857142856,
+    "two": 0.13712857142857143,
+    "full": 0.21080714285714286,
+    "over": 0.03709285714285714,
+    "short": 0.10158571428571428,
+    "fill_mean": 0.610260863227912,
+    "pen_log": -0.009070582325437952
+   },
+   "expected_spread": {
+    "one": 0.03949418712072108,
+    "two": 0.04127359930997053,
+    "full": 0.04596628700271892,
+    "over": 0.021916761594166008,
+    "short": 0.035693362442462316,
+    "fill_mean": 0.03438780761010817,
+    "pen_log": 0.012416136665171693
+   },
+   "pixel_version": {
+    "n": 0
+   },
+   "paragraphs_whose_last_row_holds_a_heading": 0,
+   "observed_without_those": {
+    "n": 70,
+    "one": 0.11428571428571428,
+    "two": 0.14285714285714285,
+    "full": 0.17142857142857143,
+    "over": 0.014285714285714285,
+    "short": 0.12857142857142856,
+    "fill_mean": 0.5919664672157118,
+    "fifths": [
+     0.12857142857142856,
+     0.14285714285714285,
+     0.24285714285714285,
+     0.2,
+     0.17142857142857143,
+     0.11428571428571428
+    ],
+    "pen_log": -0.012121906409664039,
+    "pen_over": 0.11428571428571428,
+    "reviewer_expect_one": 0.1412457337247253
+   }
+  }
+ },
+ "units": {
+  "fake_alto_avoid_all": {
+   "members": [
+    "fake_alto_avoid_all"
+   ],
+   "paragraphs": 150,
+   "one_word_observed": 0,
+   "one_word_expected": 20.11,
+   "share_observed": 0.0,
+   "share_expected": 0.134,
+   "ratio_observed_to_expected": 0.0,
+   "pours_as_low_or_lower": 0.0,
+   "middle_95_of_pours": [
+    13.0,
+    28.0
+   ],
+   "verdict": "avoids strongly"
+  },
+  "fake_alto_free": {
+   "members": [
+    "fake_alto_free"
+   ],
+   "paragraphs": 150,
+   "one_word_observed": 22,
+   "one_word_expected": 20.54,
+   "share_observed": 0.1467,
+   "share_expected": 0.137,
+   "ratio_observed_to_expected": 1.071,
+   "pours_as_low_or_lower": 0.6835,
+   "middle_95_of_pours": [
+    13.0,
+    29.0
+   ],
+   "verdict": "does not avoid"
+  },
+  "fake_tei_avoid_half": {
+   "members": [
+    "fake_tei_avoid_half"
+   ],
+   "paragraphs": 150,
+   "one_word_observed": 9,
+   "one_word_expected": 20.16,
+   "share_observed": 0.06,
+   "share_expected": 0.1344,
+   "ratio_observed_to_expected": 0.446,
+   "pours_as_low_or_lower": 0.0015,
+   "middle_95_of_pours": [
+    13.0,
+    29.0
+   ],
+   "verdict": "avoids"
+  },
+  "fake_tei_free": {
+   "members": [
+    "fake_tei_free"
+   ],
+   "paragraphs": 150,
+   "one_word_observed": 20,
+   "one_word_expected": 20.63,
+   "share_observed": 0.1333,
+   "share_expected": 0.1375,
+   "ratio_observed_to_expected": 0.97,
+   "pours_as_low_or_lower": 0.498,
+   "middle_95_of_pours": [
+    13.0,
+    29.0
+   ],
+   "verdict": "does not avoid"
+  },
+  "fake_tei_free_small": {
+   "members": [
+    "fake_tei_free_small"
+   ],
+   "paragraphs": 70,
+   "one_word_observed": 8,
+   "one_word_expected": 9.11,
+   "share_observed": 0.1143,
+   "share_expected": 0.1301,
+   "ratio_observed_to_expected": 0.879,
+   "pours_as_low_or_lower": 0.4205,
+   "middle_95_of_pours": [
+    4.0,
+    15.0
+   ],
+   "verdict": "does not avoid"
+  }
+ },
+ "overall": "lead",
+ "note": "MADE-UP DATA ONLY"
+}

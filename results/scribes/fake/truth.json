@@ -1,0 +1,32 @@
+{
+ "fake_alto_free": {
+  "planted_avoid_chance": 0.0,
+  "paragraphs_3plus": 150,
+  "one_word_endings": 22,
+  "lines": 956
+ },
+ "fake_alto_avoid_all": {
+  "planted_avoid_chance": 1.0,
+  "paragraphs_3plus": 150,
+  "one_word_endings": 0,
+  "lines": 838
+ },
+ "fake_tei_free": {
+  "planted_avoid_chance": 0.0,
+  "paragraphs_3plus": 150,
+  "one_word_endings": 20,
+  "lines": 892
+ },
+ "fake_tei_avoid_half": {
+  "planted_avoid_chance": 0.5,
+  "paragraphs_3plus": 150,
+  "one_word_endings": 9,
+  "lines": 905
+ },
+ "fake_tei_free_small": {
+  "planted_avoid_chance": 0.0,
+  "paragraphs_3plus": 70,
+  "one_word_endings": 8,
+  "lines": 380
+ }
+}

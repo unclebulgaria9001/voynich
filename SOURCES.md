@@ -466,3 +466,11 @@ Wikisource's general terms are Creative Commons Attribution-ShareAlike, and the 
 Not found as free, clean text: the Venetian cookbook (Libro per cuoco), Sanudo's diaries, any Occitan recipe or
 medical text, the Catalan cookbook Sent Soví. Not yet searched: Lombard, Emilian, Piedmontese, Friulian, Ladin,
 Slovene, Judeo-Italian, Yiddish.
+
+## Line-by-line transcriptions of real medieval manuscripts (for the real scribes plan)
+
+Used only for counts of how paragraphs end ([SCRIBES-PLAN.md](SCRIBES-PLAN.md)). The files themselves are not copied into this repository.
+
+- CREMMA Medieval collection (BnF fr. 412, the *Sept Sages* pages, KBR 9232), https://github.com/HTR-United/cremma-medieval, licence CC BY 4.0. Transcribed by Ariane Pinche, Prunelle Deleville, Camille Carnaille, Sophie Lecomte, Aminoel Meylan and Simone Ventura.
+- "Towards a general open dataset and model for late medieval Castilian text recognition", by Matthias Gille Levenson, https://doi.org/10.5281/zenodo.7386489, licence CC BY-NC-SA 4.0.
+- "Diplomatic HTR ground truth dataset for an Early New High German transcription model (15th century), Version 2", by Adam Piotr Juszczak and Frederik Skidzun, https://zenodo.org/records/21257167, licence CC BY 4.0.
