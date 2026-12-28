@@ -502,3 +502,5 @@ The files themselves are not copied here. The fingerprint of every book we made 
 | [DECODE, a collection of old ciphers and keys](https://de-crypt.org) | the DECRYPT project | terms for reuse not stated | Looked at only; nothing copied |
 
 Page photographs: on 28 December 2026 we downloaded the last 37 pictures we were missing (leaves 6, 8, 18, 19, 31, 32, 36, 42, 44 to 51, 99 and 102) from [Yale University Library](https://collections.library.yale.edu/catalog/2002046), Beinecke Rare Book and Manuscript Library, MS 408. They are for the picture matching cards and are not kept in this repository.
+
+Celsus, On Medicine (Latin), used in some made-up books: we kept no record of where our copy came from. The [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0141) holds a text that opens with the same words.
