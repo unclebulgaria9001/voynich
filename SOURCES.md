@@ -387,3 +387,14 @@ removed, so each file holds a little that is not the author's Latin.
 | `latin_1521_medicine.txt` | Galen, On Temperaments, in Thomas Linacre's Latin translation printed in 1521. The English introduction is cut off | https://www.gutenberg.org/ebooks/58978 | about 30,200 |
 | `latin_0400_cookery.txt` | Apicius, On Cookery: recipes, late Roman | https://www.gutenberg.org/ebooks/16439 | about 25,900 |
 | `latin_0050bc_war.txt` | Julius Caesar, The Gallic War, books 1 to 4 | https://www.gutenberg.org/ebooks/218 | about 20,100 |
+
+## Latin plant books (27 December 2026)
+
+Both are from Latin Wikisource (https://la.wikisource.org). The works are ancient and medieval and in the public
+domain; Wikisource's own transcription and layout are offered under the Creative Commons Attribution-ShareAlike
+licence. Wiki markup is removed, letters are lower-cased and punctuation dropped.
+
+| File in `data/compare/` | What it is | From | Words |
+|---|---|---|---|
+| `latin_0077_plants_pliny.txt` | Pliny the Elder, Natural History, books 12 to 27: trees, crops, garden plants and remedies made from plants, about the year 77 | https://la.wikisource.org/wiki/Naturalis_Historia | about 159,900 |
+| `latin_1070_herbal_verse.txt` | "Macer Floridus", On the Powers of Herbs, by Odo of Meung, 1000s: the most copied medieval herbal. It is in verse | https://la.wikisource.org/wiki/De_viribus_herbarum | about 13,900 |

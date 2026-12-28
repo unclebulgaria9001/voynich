@@ -6,6 +6,14 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a fairly sharp picture of how the text was put on the page.
 
+27 December 2026: a tool check on a real solved cipher. Our fast solver read back 401 of the 408 letters of the Zodiac 408, solved by hand in 1969 ([ROUND20.md](ROUND20.md)). It shows the tool works on a code of a known language; it does not show the manuscript is one, and the tool was tuned with the answer in view.
+
+27 December 2026: a lead from a long-range test: words in the manuscript bunch together across the book like topic words in Latin and Italian, and unlike two made-up texts with no meaning ([ROUND21-RESULT.md](ROUND21-RESULT.md)).
+
+27 December 2026: is each letter written as a fixed group of signs? "Cannot tell". The tool passed its proof on made-up ciphers in eight of nine languages ([ROUND22-GATE.md](ROUND22-GATE.md)), but on the book 57 of 90 runs reached the pass mark and so did 9 of 45 runs on texts with no meaning, so the pass mark was at fault and nothing was learned about the manuscript ([ROUND22-RESULT.md](ROUND22-RESULT.md)).
+
+27 December 2026: a better pass mark is being built: does a reading lose score when its words are shuffled? It works on real books and on made-up ciphers, and it needs a language model made from the right kind of book ([WORDORDER.md](WORDORDER.md)). Not yet used on the manuscript.
+
 26 December 2026: our mystery-text workflow was tested blind on 24 texts with known answers and did not reach its pass mark (10 of 24 right, 4 partly right, 18 of 48 points); see [BENCH-SCORE.md](BENCH-SCORE.md).
 
 26 December 2026: the fixed workflow failed a second, fresh blind test too: 14 of 39 right, 21 of 78 points (pass mark 33 right, fixed in advance), no meaningless text called a message, three real texts called meaningless; see [BENCH2-SCORE.md](BENCH2-SCORE.md).
@@ -177,6 +185,17 @@ The results of 26 December:
 | First-line p is a swap for the page's t or k (most models) | Half right: Currier A yes, Currier B mostly no |
 
 ## What is next
+
+**Next in the cipher line (added 27 December 2026):**
+
+1. Finish the proofs of three tools that look for sign groups of mixed length (merge the commonest neighbours; learn
+   a dictionary of groups; search for the cuts and the letters together). Each must find a planted answer first.
+2. Prove the word-order pass mark with its sharper settings, on ciphers with mixed-length groups and on made-up
+   texts that have word shapes and no meaning ([WORDORDER.md](WORDORDER.md)).
+3. Collect herbals, medical books and recipe books in each candidate language, so the language model matches the
+   kind of text the pictures suggest ([SOURCES.md](SOURCES.md)).
+4. Only then write the plan and pass marks for the next manuscript run, publish them, and run it once.
+5. Still owed from Round 20: re-break the Zodiac 408 with every setting frozen beforehand on made-up ciphers.
 
 *Tidied 26 December 2026: done items are moved to the first list, and the open ones are numbered in the order we would
 take them. No finding was changed.*

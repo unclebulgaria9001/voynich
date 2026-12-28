@@ -454,6 +454,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND19.md](ROUND19.md) | Round 19, run once, found nothing: a loop over kinds of key and kinds of "salt" (a setting that changes through the book), scored by whether undoing it makes pages agree, with no language needed |
 | [ROUND20.md](ROUND20.md) | Round 20: a tool check. Our solver read back a real cipher that was solved in 1969 (the Zodiac 408), 401 of 408 letters. Nothing was run on the manuscript |
 | [ROUND21-RESULT.md](ROUND21-RESULT.md) | Round 21, run once, a lead: words bunch together across the book like topic words in real languages, and unlike two meaningless made-up texts. The plan is [ROUND21-PLAN.md](ROUND21-PLAN.md) |
+| [WORDORDER.md](WORDORDER.md) | Tool-building after Round 22: a pass mark that regular word shapes cannot fool (does a reading lose score when its words are shuffled?), measured on real books and made-up ciphers |
 | [ROUND22-RESULT.md](ROUND22-RESULT.md) | Round 22, run once, cannot tell: is each letter written as a fixed group of signs? Texts with no meaning reached the pass mark too, so the mark failed. The plan is [ROUND22-PLAN.md](ROUND22-PLAN.md) and the proof on made-up ciphers is [ROUND22-GATE.md](ROUND22-GATE.md) |
 | [SALT-PLAN.md](SALT-PLAN.md) | The plan for round 19: 432 combinations, one counted test, proved on made-up books |
 | [SALT-RESULT.md](SALT-RESULT.md) | The result of round 19: nothing. No combination made the pages agree better. Says which rule was close and what the loop cannot see |
