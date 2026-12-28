@@ -486,6 +486,7 @@ Used only for counts of how paragraphs end ([SCRIBES-PLAN.md](SCRIBES-PLAN.md)).
 | [The skribe](https://github.com/quimqu/voynich-scribe), a program that writes a whole made-up book | Quim Quadrada | MIT |
 | [Copying is all you need](https://doi.org/10.5281/zenodo.25258711), the paper, and [its program](https://doi.org/10.5281/zenodo.25258611) | Andrey Markelov | paper CC BY 4.0, program MIT |
 | [Naibbe cipher](https://github.com/greshko/naibbe-cipher), its published cipher text as packed with the program above | Michael A. Greshko | free licence, credit needed |
+| [Table file of the Naibbe cipher](https://github.com/greshko/naibbe-cipher/blob/main/references/naibbe_tables.csv), for Round 32 | Michael A. Greshko | MIT |
 | [voynich-boundary-analysis](https://github.com/Lexxx-Pro/voynich-boundary-analysis), read but not run (needs a table we do not have) | Lexxx-Pro | MIT |
 | [voynich-decipherment-tests](https://github.com/coforfe/voynich-decipherment-tests), read but not run (needs the same table) | coforfe | code MIT, text CC BY 4.0 |
 

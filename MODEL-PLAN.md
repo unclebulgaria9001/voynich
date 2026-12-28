@@ -82,9 +82,10 @@ Other things to know:
 
 ## The rounds after this one
 
-1. **Round 29, the fake book test:** do other people's made-up Voynich books pass our own checks?
+1. **Round 29, the fake book test:** do other people's made-up Voynich books pass our own checks? Done: four of five habits, yes ([ROUND29-RESULT.md](ROUND29-RESULT.md)).
 2. **Round 30, far word pairs:** the same two words side by side, far apart, planned again as a one-sided test.
 3. **Round 31, plants drawn twice:** does the small plant's label turn up on the big plant's page? Others have tried this three times and found nothing.
+4. **Round 32, real ciphers:** does a cipher that can be read back have the line habit too? This is the half Round 29 could not ask.
 
 Beside these: the panel of 13 AI models uses the map, with the counts from [HUMAN-EYES.md](HUMAN-EYES.md), and a person checks paragraph ends against the photographs ([EYECHECK.md](EYECHECK.md)).
 
