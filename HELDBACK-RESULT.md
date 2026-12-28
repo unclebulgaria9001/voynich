@@ -29,7 +29,7 @@ patterns in the writing only. No word was given a meaning, nothing was decoded, 
 
 ## The answer
 
-**Of 14 counted claims, 9 were confirmed on pages nobody had tested before, 5 came out "cannot tell", and none came
+**Of 14 counted claims, 9 were confirmed (8 on pages nobody had tested before, and 1, T8, on pages already seen), 5 came out "cannot tell", and none came
 out "not confirmed".**
 
 "Held-back leaves" are 25 leaves of the manuscript we set aside at the start and never used, so that claims found on

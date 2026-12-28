@@ -10,17 +10,17 @@ Answer in the comments on TikTok, or open an issue on this repository.
 
 ## 1. Which stars are red?
 
-Is it all the same red? Page f103r. [Open the whole page](https://www.jasondavies.com/voynich/f103r/)
+Give the numbers in the yellow circles (we added the circles). Page f103r. [Open the whole page](https://www.jasondavies.com/voynich/f103r/)
 
 ![Question 1: part of page f103r](docs/human-eyes/q01.jpg)
 
-## 2. One green, or two?
+## 2. Same green, or different?
 
-Compare the top pool and the bottom pool. The same green, or different? "I can't tell" is fine. Page f78r. [Open the whole page](https://www.jasondavies.com/voynich/f78r/)
+Compare the top pool and the bottom pool. "I can't tell" is fine. Page f78r. [Open the whole page](https://www.jasondavies.com/voynich/f78r/)
 
 ![Question 2: part of page f78r](docs/human-eyes/q02.jpg)
 
-## 3. What flower is this?
+## 3. Do you know this flower?
 
 A real one, or a made-up one? Page f9v. [Open the whole page](https://www.jasondavies.com/voynich/f9v/)
 
@@ -32,33 +32,33 @@ First thing you think of. Page f25v. [Open the whole page](https://www.jasondavi
 
 ![Question 4: part of page f25v](docs/human-eyes/q04.jpg)
 
-## 5. Can you read the small words?
+## 5. What do the small words say?
 
-Ordinary letters. which language? Page f66r. [Open the whole page](https://www.jasondavies.com/voynich/f66r/)
+The ones on the left. Page f66r. [Open the whole page](https://www.jasondavies.com/voynich/f66r/)
 
 ![Question 5: part of page f66r](docs/human-eyes/q05.jpg)
 
-## 6. What are they holding?
+## 6. What are their hands doing?
 
-Four people in the middle of a round drawing. Look at their hands. Page f57v. [Open the whole page](https://www.jasondavies.com/voynich/f57v/)
+Look at all four people. Page f57v. [Open the whole page](https://www.jasondavies.com/voynich/f57v/)
 
 ![Question 6: part of page f57v](docs/human-eyes/q06.jpg)
 
-## 7. What real object is this?
+## 7. Seen anything like this?
 
-Or is it not a real one? Page f88r. [Open the whole page](https://www.jasondavies.com/voynich/f88r/)
+A real thing, or made up? Page f88r. [Open the whole page](https://www.jasondavies.com/voynich/f88r/)
 
 ![Question 7: part of page f88r](docs/human-eyes/q07.jpg)
 
-## 8. Where are walls like this?
+## 8. What does this look like?
 
-Look at the shape along the top. Page f86r, the big fold-out. [Open the whole page](https://collections.library.yale.edu/catalog/2002046)
+First thing you think of. Page f86r, the big fold-out. [Open the whole page](https://collections.library.yale.edu/catalog/2002046)
 
 ![Question 8: part of page f86r, the big fold-out](docs/human-eyes/q08.jpg)
 
-## 9. What is the dark word?
+## 9. What does the dark word say?
 
-Which language is it? Page f71r. [Open the whole page](https://www.jasondavies.com/voynich/f71r/)
+The one under the animal. Page f71r. [Open the whole page](https://www.jasondavies.com/voynich/f71r/)
 
 ![Question 9: part of page f71r](docs/human-eyes/q09.jpg)
 
@@ -79,7 +79,7 @@ At the ends of the roots. Page f33v. [Open the whole page](https://www.jasondavi
 ### How we count (fixed on 28 December 2026, before we read any answer)
 
 - The answer groups for each question are fixed first. Every question has "not a real one", "can't tell" and "joke or off topic".
-- One answer for each account: its first one. Replies to other comments are not counted, and likes do not count.
+- One answer for each account and each part: its first one. Replies to other comments are not counted, and likes do not count.
 - Two counters work alone. If they agree on fewer than 8 in 10 answers, that question is dropped.
 - We show the counts for the first 20 answers apart from the rest, because later people can copy.
 - Fewer than 30 usable answers means "too few", and that question is not passed on.
@@ -107,7 +107,11 @@ At the ends of the roots. Page f33v. [Open the whole page](https://www.jasondavi
 9. It looks like a month name, added in another hand. Its spelling can point to a place.
 10. Nobody agrees. We want fresh first looks.
 
-Some wording in the video leads people a little. It says question 5 is in ordinary letters, and question 8 tells people to look at the wall tops. An outside AI review pointed this out on the same day. We changed this page and will say so with the counts.
+## Two versions of the questions
+
+Part 1 of the video used an earlier wording. An outside AI review the same day found that some of it pushed people to an answer. For example, question 5 said the words were in ordinary letters, and question 8 told people to look at the wall tops. Part 2 and this page use fairer words for seven questions, and the stars in question 1 now have numbers.
+
+Answers to part 1 and part 2 are counted apart. Part 1 answers to questions 2, 3, 5, 6, 7, 8 and 9 are marked "leading words".
 
 Photographs: [Beinecke Rare Book and Manuscript Library, Yale University, MS 408](https://collections.library.yale.edu/catalog/2002046). The page links for nine of the questions go to [Jason Davies' viewer](https://www.jasondavies.com/voynich/).
 
