@@ -7,8 +7,8 @@
 ```
  ROAD 1: is there a message?          ROAD 2: can labels and pictures give us a way in?
 
- 36 build the finder                  37 labels that come back,        31 same plant drawn twice
-          |                              hidden labels                    (needs people)
+ 36 build the finder                  37 labels: NOTHING               31 same plant drawn twice
+          |                                                               (needs people)
  38 finder on the book, once                   |                               |
           |                           43 plants make a jar?                    |
           |                                    |                               |
@@ -31,15 +31,15 @@
 | Round | What we ask | Leads to | Waits for | We stop if |
 |---|---|---|---|---|
 | **36** (being built) | Can a program tell books with a hidden message from books without? | A and B | Nothing. The [880 test books](ROUND36-BOOKS.md) are ready | It does no better than simple counts, about 0.7 |
-| **37** (being built) | Do labels that come back in the text act like names? Are labels hidden in the text in a changed form? | A | Nothing | Too few labels to tell |
+| **37** (done: [nothing](ROUND37-RESULT.md)) | Do labels that come back in the text act like names? Are labels hidden in the text in a changed form? | A | - | - |
 | **38** | Run the finder once on the book, on both typed copies | A and B | 36 works on the sealed books | The two copies disagree |
 | **39** | Run the key-search engine on the book, with keys built like real ones of the 1400s | A | The engine finds hidden keys in made-up books | It finds as good a "key" in scrambled text |
 | **40** | Is there one key that puts the name of the thing drawn on its own page, for many pages? | A | The engine, and a proof of how many right names it needs | Names dealt to the wrong pages do as well |
-| **41** | The same with plant names and the labels that come back | A | 37 and 40 | The same check |
+| **41** (moved to the end of the list) | The same with plant names and the labels that come back | A | A lead in 40. Round 37 found no tie between labels and text | The same check |
 | **42** | Is a jar's word the key for the passage beside it? | A | The engine | Another jar's word does as well |
-| **43** | Is a jar's word built from the plant words in its row? | A | 37, which gives the tools | Too few jars, or other rows do as well |
+| **43** | Is a jar's word built from the plant words in its row? | A | Nothing. Round 37 left the tools | Too few jars, or other rows do as well |
 | **31** | If the same plant is drawn twice, does the same writing come back? | A | A list of pairs made by people with the writing covered. The word test starts only with enough good pairs | Fewer than 20 good pairs with labels |
-| **44** | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | 36, 37 and the engine report | - |
+| **44** | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | 36 and the engine report | - |
 | **45** | Try to read what was found. Fix the method on one half, try it on the other | A | 38 to 42 find something | It reads no better than the same work on an empty book |
 | **46** | One no-message method, for both writing styles, that says beforehand what new counts will show | B | 38 finds nothing | It misses its own predictions |
 
@@ -47,7 +47,7 @@
 
 - **If the finder fails (36), we cannot claim B.** Then road 2 and the engine carry on, and we say plainly that B is closed for now.
 - **If the engine cannot find a kind of key in made-up books, that kind stays untested.** A search that finds nothing says nothing about kinds it cannot see.
-- **If labels show no tie to their drawings (37), round 41 drops down the list.** The names would have nothing firm to hold on to.
+- **Round 37 found no tie between labels and text, so round 41 has dropped to the end of the list.** The names have nothing firm to hold on to.
 - **A "lead" in any round is tried a second time, a different way, before anyone tries to read it.**
 
 ## Every run on the book follows the same rules
