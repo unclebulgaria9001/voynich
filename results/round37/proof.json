@@ -1,0 +1,998 @@
+{
+ "least_size": {
+  "GATHER": 0.31,
+  "ALIKE": 0.12,
+  "KIND": 0.17,
+  "BESIDE": 0.11,
+  "PAGE": 0.12
+ },
+ "strict_mark": 0.01,
+ "false_leads": {
+  "none": {
+   "books": 100,
+   "any_lead": 3,
+   "by_test": {
+    "GATHER": 1,
+    "ALIKE": 0,
+    "KIND": 0,
+    "BESIDE": 0,
+    "PAGE": 2
+   }
+  },
+  "skribe": {
+   "books": 100,
+   "any_lead": 2,
+   "by_test": {
+    "GATHER": 0,
+    "ALIKE": 0,
+    "KIND": 1,
+    "BESIDE": 1,
+    "PAGE": 0
+   }
+  },
+  "page": {
+   "books": 100,
+   "any_lead": 2,
+   "by_test": {
+    "GATHER": 0,
+    "ALIKE": 1,
+    "KIND": 0,
+    "BESIDE": 1,
+    "PAGE": 0
+   }
+  },
+  "neighbours": {
+   "books": 100,
+   "any_lead": 2,
+   "by_test": {
+    "GATHER": 0,
+    "ALIKE": 0,
+    "KIND": 2,
+    "BESIDE": 0,
+    "PAGE": 0
+   }
+  },
+  "page and neighbours": {
+   "books": 100,
+   "any_lead": 2,
+   "by_test": {
+    "GATHER": 0,
+    "ALIKE": 0,
+    "KIND": 1,
+    "BESIDE": 1,
+    "PAGE": 0
+   }
+  }
+ },
+ "seen": {
+  "hidden | plain | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | plain | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.8,
+   "PAGE": 0.9
+  },
+  "hidden | plain | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.375,
+   "PAGE": 0.125
+  },
+  "hidden | one sign changed | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | one sign changed | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.8,
+   "PAGE": 0.825
+  },
+  "hidden | one sign changed | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.275,
+   "PAGE": 0.15
+  },
+  "hidden | first three signs | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | first three signs | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.8,
+   "PAGE": 0.8
+  },
+  "hidden | first three signs | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.4,
+   "PAGE": 0.15
+  },
+  "hidden | first and last sign | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | first and last sign | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.725,
+   "PAGE": 0.75
+  },
+  "hidden | first and last sign | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.175,
+   "PAGE": 0.075
+  },
+  "hidden | inside | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | inside | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.75,
+   "PAGE": 0.825
+  },
+  "hidden | inside | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.35,
+   "PAGE": 0.2
+  },
+  "hidden | split | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | split | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.7,
+   "PAGE": 0.8
+  },
+  "hidden | split | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.25,
+   "PAGE": 0.075
+  },
+  "hidden | front off | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | front off | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.55,
+   "PAGE": 0.65
+  },
+  "hidden | front off | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.15,
+   "PAGE": 0.05
+  },
+  "hidden | back off | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | back off | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.725,
+   "PAGE": 0.85
+  },
+  "hidden | back off | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.3,
+   "PAGE": 0.125
+  },
+  "hidden | word code | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 1.0,
+   "PAGE": 1.0
+  },
+  "hidden | word code | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.775,
+   "PAGE": 0.875
+  },
+  "hidden | word code | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.375,
+   "PAGE": 0.2
+  },
+  "hidden | cipher, 3 spellings | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "hidden | cipher, 3 spellings | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.025,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "hidden | cipher, 3 spellings | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "hidden | cipher, 5 spellings | 0.8": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "hidden | cipher, 5 spellings | 0.4": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "hidden | cipher, 5 spellings | 0.2": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, False] | 1.0": {
+   "GATHER": 1.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.4 | [True, False] | 1.0": {
+   "GATHER": 1.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.2 | [True, False] | 1.0": {
+   "GATHER": 0.75,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [False, True] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 1.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.4 | [False, True] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.725,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.2 | [False, True] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.175,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, True] | 1.0": {
+   "GATHER": 1.0,
+   "ALIKE": 1.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.4 | [True, True] | 1.0": {
+   "GATHER": 1.0,
+   "ALIKE": 0.75,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.2 | [True, True] | 1.0": {
+   "GATHER": 0.65,
+   "ALIKE": 0.475,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, True, 3] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.4 | [True, True, 3] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.2 | [True, True, 3] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, True, 5] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.4 | [True, True, 5] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.2 | [True, True, 5] | 1.0": {
+   "GATHER": 0.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, False] | 0.5": {
+   "GATHER": 1.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, False] | 0.25": {
+   "GATHER": 1.0,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, False] | 0.12": {
+   "GATHER": 0.975,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [True, False] | 0.05": {
+   "GATHER": 0.5,
+   "ALIKE": 0.0,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [False, True] | 0.5": {
+   "GATHER": 0.0,
+   "ALIKE": 0.875,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [False, True] | 0.25": {
+   "GATHER": 0.0,
+   "ALIKE": 0.65,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [False, True] | 0.12": {
+   "GATHER": 0.0,
+   "ALIKE": 0.175,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "come back | 0.8 | [False, True] | 0.05": {
+   "GATHER": 0.0,
+   "ALIKE": 0.05,
+   "KIND": 0.0,
+   "BESIDE": 0.0,
+   "PAGE": 0.0
+  },
+  "drawn again | 5 | 0.0": {
+   "KIND": 0.0
+  },
+  "drawn again | 10 | 0.0": {
+   "KIND": 0.0
+  },
+  "drawn again | 15 | 0.0": {
+   "KIND": 0.0
+  },
+  "drawn again | 20 | 0.0": {
+   "KIND": 0.0
+  },
+  "drawn again | 30 | 0.0": {
+   "KIND": 0.0
+  },
+  "drawn again | 40 | 0.0": {
+   "KIND": 0.0
+  },
+  "drawn again | 5 | 0.4": {
+   "KIND": 0.0
+  },
+  "drawn again | 10 | 0.4": {
+   "KIND": 0.01
+  },
+  "drawn again | 15 | 0.4": {
+   "KIND": 0.05
+  },
+  "drawn again | 20 | 0.4": {
+   "KIND": 0.18
+  },
+  "drawn again | 30 | 0.4": {
+   "KIND": 0.2
+  },
+  "drawn again | 40 | 0.4": {
+   "KIND": 0.21
+  },
+  "drawn again | 5 | 0.8": {
+   "KIND": 0.0
+  },
+  "drawn again | 10 | 0.8": {
+   "KIND": 0.15
+  },
+  "drawn again | 15 | 0.8": {
+   "KIND": 0.66
+  },
+  "drawn again | 20 | 0.8": {
+   "KIND": 0.87
+  },
+  "drawn again | 30 | 0.8": {
+   "KIND": 0.99
+  },
+  "drawn again | 40 | 0.8": {
+   "KIND": 1.0
+  }
+ },
+ "middle_cases": {
+  "no tie | none": {
+   "GATHER": 137.0,
+   "ALIKE": 137.0,
+   "KIND": 14.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "no tie | skribe": {
+   "GATHER": 144.0,
+   "ALIKE": 144.0,
+   "KIND": 14.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "no tie | page": {
+   "GATHER": 190.0,
+   "ALIKE": 190.0,
+   "KIND": 13.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "no tie | neighbours": {
+   "GATHER": 174.0,
+   "ALIKE": 174.0,
+   "KIND": 15.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "no tie | page and neighbours": {
+   "GATHER": 203.0,
+   "ALIKE": 203.0,
+   "KIND": 14.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | plain | 0.8": {
+   "GATHER": 34.5,
+   "ALIKE": 34.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | plain | 0.4": {
+   "GATHER": 93.0,
+   "ALIKE": 93.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | plain | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | one sign changed | 0.8": {
+   "GATHER": 33.5,
+   "ALIKE": 33.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | one sign changed | 0.4": {
+   "GATHER": 92.5,
+   "ALIKE": 92.5,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | one sign changed | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | first three signs | 0.8": {
+   "GATHER": 35.5,
+   "ALIKE": 35.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | first three signs | 0.4": {
+   "GATHER": 93.0,
+   "ALIKE": 93.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | first three signs | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | first and last sign | 0.8": {
+   "GATHER": 34.5,
+   "ALIKE": 34.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | first and last sign | 0.4": {
+   "GATHER": 94.5,
+   "ALIKE": 94.5,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | first and last sign | 0.2": {
+   "GATHER": 119.0,
+   "ALIKE": 119.0,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | inside | 0.8": {
+   "GATHER": 34.0,
+   "ALIKE": 34.0,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | inside | 0.4": {
+   "GATHER": 93.0,
+   "ALIKE": 93.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | inside | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | split | 0.8": {
+   "GATHER": 35.0,
+   "ALIKE": 35.0,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | split | 0.4": {
+   "GATHER": 93.0,
+   "ALIKE": 93.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | split | 0.2": {
+   "GATHER": 119.0,
+   "ALIKE": 119.0,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | front off | 0.8": {
+   "GATHER": 34.5,
+   "ALIKE": 34.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | front off | 0.4": {
+   "GATHER": 94.0,
+   "ALIKE": 94.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | front off | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | back off | 0.8": {
+   "GATHER": 34.5,
+   "ALIKE": 34.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | back off | 0.4": {
+   "GATHER": 93.0,
+   "ALIKE": 93.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | back off | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | word code | 0.8": {
+   "GATHER": 35.0,
+   "ALIKE": 35.0,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | word code | 0.4": {
+   "GATHER": 94.0,
+   "ALIKE": 94.0,
+   "KIND": 6.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | word code | 0.2": {
+   "GATHER": 118.5,
+   "ALIKE": 118.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | cipher, 3 spellings | 0.8": {
+   "GATHER": 42.5,
+   "ALIKE": 42.5,
+   "KIND": 4.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | cipher, 3 spellings | 0.4": {
+   "GATHER": 95.5,
+   "ALIKE": 95.5,
+   "KIND": 8.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | cipher, 3 spellings | 0.2": {
+   "GATHER": 120.0,
+   "ALIKE": 120.0,
+   "KIND": 11.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | cipher, 5 spellings | 0.8": {
+   "GATHER": 43.0,
+   "ALIKE": 43.0,
+   "KIND": 3.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | cipher, 5 spellings | 0.4": {
+   "GATHER": 97.5,
+   "ALIKE": 97.5,
+   "KIND": 8.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "hidden | cipher, 5 spellings | 0.2": {
+   "GATHER": 121.0,
+   "ALIKE": 121.0,
+   "KIND": 11.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, False] | 1.0": {
+   "GATHER": 312.5,
+   "ALIKE": 312.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.4 | [True, False] | 1.0": {
+   "GATHER": 232.0,
+   "ALIKE": 232.0,
+   "KIND": 12.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.2 | [True, False] | 1.0": {
+   "GATHER": 187.0,
+   "ALIKE": 187.0,
+   "KIND": 14.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [False, True] | 1.0": {
+   "GATHER": 286.5,
+   "ALIKE": 286.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.4 | [False, True] | 1.0": {
+   "GATHER": 218.0,
+   "ALIKE": 218.0,
+   "KIND": 13.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.2 | [False, True] | 1.0": {
+   "GATHER": 182.5,
+   "ALIKE": 182.5,
+   "KIND": 13.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, True] | 1.0": {
+   "GATHER": 305.5,
+   "ALIKE": 305.5,
+   "KIND": 10.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.4 | [True, True] | 1.0": {
+   "GATHER": 229.5,
+   "ALIKE": 229.5,
+   "KIND": 12.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.2 | [True, True] | 1.0": {
+   "GATHER": 189.0,
+   "ALIKE": 189.0,
+   "KIND": 13.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, True, 3] | 1.0": {
+   "GATHER": 124.0,
+   "ALIKE": 124.0,
+   "KIND": 10.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.4 | [True, True, 3] | 1.0": {
+   "GATHER": 132.0,
+   "ALIKE": 132.0,
+   "KIND": 12.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.2 | [True, True, 3] | 1.0": {
+   "GATHER": 136.5,
+   "ALIKE": 136.5,
+   "KIND": 13.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, True, 5] | 1.0": {
+   "GATHER": 122.0,
+   "ALIKE": 122.0,
+   "KIND": 11.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.4 | [True, True, 5] | 1.0": {
+   "GATHER": 131.0,
+   "ALIKE": 131.0,
+   "KIND": 12.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.2 | [True, True, 5] | 1.0": {
+   "GATHER": 134.5,
+   "ALIKE": 134.5,
+   "KIND": 13.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, False] | 0.5": {
+   "GATHER": 169.5,
+   "ALIKE": 169.5,
+   "KIND": 4.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, False] | 0.25": {
+   "GATHER": 92.0,
+   "ALIKE": 92.0,
+   "KIND": 2.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, False] | 0.12": {
+   "GATHER": 46.5,
+   "ALIKE": 46.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [True, False] | 0.05": {
+   "GATHER": 19.5,
+   "ALIKE": 19.5,
+   "KIND": 0.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [False, True] | 0.5": {
+   "GATHER": 163.0,
+   "ALIKE": 163.0,
+   "KIND": 4.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [False, True] | 0.25": {
+   "GATHER": 88.5,
+   "ALIKE": 88.5,
+   "KIND": 2.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [False, True] | 0.12": {
+   "GATHER": 45.5,
+   "ALIKE": 45.5,
+   "KIND": 1.0,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "come back | 0.8 | [False, True] | 0.05": {
+   "GATHER": 18.0,
+   "ALIKE": 18.0,
+   "KIND": 0.5,
+   "BESIDE": 186.0,
+   "PAGE": 47.0
+  },
+  "drawn again | 5 | 0.0": {
+   "KIND": 5.0
+  },
+  "drawn again | 10 | 0.0": {
+   "KIND": 10.0
+  },
+  "drawn again | 15 | 0.0": {
+   "KIND": 15.0
+  },
+  "drawn again | 20 | 0.0": {
+   "KIND": 20.0
+  },
+  "drawn again | 30 | 0.0": {
+   "KIND": 30.0
+  },
+  "drawn again | 40 | 0.0": {
+   "KIND": 40.0
+  },
+  "drawn again | 5 | 0.4": {
+   "KIND": 5.0
+  },
+  "drawn again | 10 | 0.4": {
+   "KIND": 10.0
+  },
+  "drawn again | 15 | 0.4": {
+   "KIND": 15.0
+  },
+  "drawn again | 20 | 0.4": {
+   "KIND": 20.0
+  },
+  "drawn again | 30 | 0.4": {
+   "KIND": 30.0
+  },
+  "drawn again | 40 | 0.4": {
+   "KIND": 40.0
+  },
+  "drawn again | 5 | 0.8": {
+   "KIND": 5.0
+  },
+  "drawn again | 10 | 0.8": {
+   "KIND": 10.0
+  },
+  "drawn again | 15 | 0.8": {
+   "KIND": 15.0
+  },
+  "drawn again | 20 | 0.8": {
+   "KIND": 20.0
+  },
+  "drawn again | 30 | 0.8": {
+   "KIND": 30.0
+  },
+  "drawn again | 40 | 0.8": {
+   "KIND": 40.0
+  }
+ }
+}

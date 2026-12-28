@@ -498,6 +498,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [NEXT-ROUNDS.md](NEXT-ROUNDS.md) | The next rounds in order: what each asks, what it waits for and what stops it |
 | [ROUND35.md](ROUND35.md) | Round 35: the 13 models again, with the hard goal only. All chose "show there is no message", by way of a finder that works |
 | [ROUND36-BOOKS.md](ROUND36-BOOKS.md) | Round 36: 880 made-up books, half with a hidden message, to train and test a message finder. No manuscript page is read |
+| [ROUND37-PLAN.md](ROUND37-PLAN.md) | Round 37: can the words beside the drawings be tied to the text? Five tests, with marks from 5,040 made-up books |
 | [ROUND33.md](ROUND33.md) | Round 33: 13 AI models on the definition and the best path, with every answer in full |
 | [ROUND34-PLAN.md](ROUND34-PLAN.md) | Round 34: do our habits hold on a second typed copy, by another typist? Plan, marks and a trial on 440 books |
 | [ROUND34-RESULT.md](ROUND34-RESULT.md) | Round 34, run once: all 11 habits hold on the second copy, at nearly the same size. They are not one typist's slips |
