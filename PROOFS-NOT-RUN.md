@@ -62,16 +62,23 @@ The measure asks whether how tightly a paragraph is packed, against its neighbou
 | Copyist repacking, with 6% or 10% room in each line | 16 of 20 |
 | Copyist repacking the last lines only | 18 of 20 |
 | Copyist who only rescues a lone last word (the best fit to the manuscript's known shares) | 5 to 7 of 20 |
-| Copyist who adds or drops a small word at the end | 2 of 20 |
+| Copyist who stretches a short last line until it is full, as the real scribes do | 2 of 20 |
+| Copyist repacking, with only 3% room in each line | 8 of 20 |
 
 Why it stopped:
 
-- A copyist who adds or drops a small word at the end cannot be told from a writer shaping the text by any count of words, lines or widths. So the test could at most say "lines were repacked", never "fixed" or "shaped".
+- A copyist who adds or drops a small word at the end is, for this test, the same thing as a writer shaping the text (the "writer shaping" row above). No count of words, lines or widths can tell them apart. So the test could at most say "lines were repacked", never "fixed" or "shaped".
 - The copyist that fits the manuscript best is caught only about a quarter to a third of the time.
 - A plain layout effect cancels the signal: if a last line has the page's usual room instead of the room of the line above (as below a drawing), the measure drops by 0.12, as much as a repacking copyist raises it. So "nothing" would not clear a copyist.
 - Two side ideas also failed: paragraph length only helps when the copyist has too little room to match the manuscript, and "the typist missed breaks after full lines" leaves the same sign as that layout effect. Only the photographs can settle the second.
 
+The made-up writers were tuned to the manuscript's own known shares of one-word and full last lines, and the marks follow from them. That does no harm while the test stays stopped.
+
 One check on real text, not the manuscript: the French scribe who fills last lines (98 paragraphs) shows no repacking (-0.045), matching the made-up copyist who fills.
+
+## Where the code and numbers are
+
+In this repository: `src/tie2_*.py`, `src/tie3_*.py`, `src/returns_*.py`, `src/pairs_*.py`, `src/endshape_*.py`; results in `results/tie2_proof.json`, `results/tie3_proof.json`, `results/returns/`, `results/pairs/`, `results/endshape/`; the draft plans in `drafts/`. An outside review ([REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md)) found that test 4 was stopped against a rule written before its trial (`results/pairs/selection_rule.txt`), which set the far run-copier apart as not a fair opponent. Test 4 will be planned again as a one-sided test.
 
 ## What this means
 

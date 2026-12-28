@@ -1,0 +1,33 @@
+PAIRS test: rule for choosing the figure, and the verdict rules. Written 2026-12-28 BEFORE the proof was run
+(only the Spanish diagnosis on four real books had been run: results/pairs/spanish_diagnosis.json).
+
+Candidate figures (src/pairs_core.py): types, tokens, rare, skip, order. Each is scored as spreads above the
+same-page shuffle that keeps first and last signs.
+
+"Fair no-message texts": fixed copier (run rate 0), Timm-Schinner-like maker, published copy-and-change sample
+(Currier A and plant pages only, too short otherwise), line maker, both outside fakes, word-count text, tie2
+"picked" texts. NOT counted as fair: the old project maker (controls.self_copy, word stock drifts away) and the
+run-copying sweep (reported apart, as the honest worst case).
+
+Halves: real books alternate by sorted file name (even place = fix half); makers by seed (odd = fix half);
+thinned books follow their book; the published sample is in both halves.
+
+CHOICE (fix half only, the check half is not looked at for this):
+ 1. For each figure and each of the four samples (all, Currier A, Currier B, plant pages), find the highest
+    score of any fair no-message text, and the share of real plain books scoring above it.
+ 2. Keep the figure whose SMALLEST share over the four samples is largest.
+ 3. Ties (within 0.02): the larger smallest gap (lowest real plain book minus highest fair no-message text,
+    over the four samples). Still tied: the first in the order types, tokens, rare, skip, order.
+
+MARKS (per sample, chosen figure, fix half): top = highest fair no-message score; low = lowest fair
+no-message score; real_lo / real_hi = lowest / highest real plain book.
+ - lead: score above top and at or below real_hi (the top end is widened to real_hi x 1.5, because a real
+   book above every book we hold is still a book).
+ - nothing: score between low and top, and only if thinned books (half the words replaced) were called lead
+   at least 8 times in 10 in the fix half. Otherwise "nothing" is not allowed.
+ - cannot tell: anything else.
+
+RUN OR DO NOT RUN (per sample, check half): run only if no fair no-message text is called lead AND at least
+9 in 10 real plain books are called lead. Otherwise DO NOT RUN for that sample.
+
+RUN COPIER: a setting (rate, from where) "passes for a book" when at least half of its texts are called lead.

@@ -1,0 +1,4235 @@
+{
+ "layout": {
+  "lines": 2002,
+  "words": 18714,
+  "sure spaces": 15163,
+  "sure spaces with a measured width": 12135,
+  "pages": 66
+ },
+ "settings": {
+  "none": {},
+  "P": {
+   "K": 5.605712890625
+  },
+  "R": {
+   "rate": 0.5,
+   "m": 0.48186035156249996
+  },
+  "Hc": {
+   "hc": [
+    1.71484375,
+    1.951171875,
+    1.0
+   ]
+  },
+  "Hx": {
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    1.0
+   ],
+   "m": 0.48186035156249996
+  },
+  "revR": {
+   "rate": 0.5,
+   "m": 0.48186035156249996,
+   "delta": 0.330078125
+  },
+  "revP": {
+   "K": 5.605712890625,
+   "delta": 0.849609375
+  },
+  "R+Hc 25": {
+   "rate": 0.2060546875,
+   "hc": [
+    1.71484375,
+    1.951171875,
+    0.9228515625
+   ]
+  },
+  "R+Hc 50": {
+   "rate": 0.4619140625,
+   "hc": [
+    1.71484375,
+    1.951171875,
+    0.7939453125
+   ]
+  },
+  "R+Hc 75": {
+   "rate": 0.8291015625,
+   "hc": [
+    1.71484375,
+    1.951171875,
+    0.6005859375
+   ]
+  },
+  "R+Hx 25": {
+   "rate": 0.125,
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    0.75
+   ],
+   "m": 0.48186035156249996
+  },
+  "R+Hx 50": {
+   "rate": 0.25,
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    0.5
+   ],
+   "m": 0.48186035156249996
+  },
+  "R+Hx 75": {
+   "rate": 0.375,
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    0.25
+   ],
+   "m": 0.48186035156249996
+  },
+  "R+P 25": {
+   "rate": 0.2060546875,
+   "K": 4.9033203125
+  },
+  "R+P 50": {
+   "rate": 0.4619140625,
+   "K": 4.0693359375
+  },
+  "R+P 75": {
+   "rate": 0.8291015625,
+   "K": 2.8388671875
+  },
+  "Hc+P 25": {
+   "hc": [
+    1.71484375,
+    1.951171875,
+    0.17431640625
+   ],
+   "K": 4.1650390625
+  },
+  "Hc+P 50": {
+   "hc": [
+    1.71484375,
+    1.951171875,
+    0.36181640625
+   ],
+   "K": 3.0029296875
+  },
+  "Hc+P 75": {
+   "hc": [
+    1.71484375,
+    1.951171875,
+    0.61083984375
+   ],
+   "K": 1.9091796875
+  },
+  "Hx+P 25": {
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    0.25
+   ],
+   "m": 0.12046508789062499,
+   "K": 4.5068359375
+  },
+  "Hx+P 50": {
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    0.5
+   ],
+   "m": 0.24093017578124998,
+   "K": 3.3173828125
+  },
+  "Hx+P 75": {
+   "hx": [
+    0.5205078125,
+    0.5009765625,
+    0.75
+   ],
+   "m": 0.36139526367187497,
+   "K": 2.1962890625
+  }
+ },
+ "no-pull link": 1.1970308292638048,
+ "targets": {
+  "link": 1.6813793103448276,
+  "narrow half": 1.72,
+  "wide half": 1.52
+ },
+ "sizes": {
+  "full": {
+   "pairs": 15163.0,
+   "pairs with a neighbour": 14791.0,
+   "tests": {
+    "1 fade (does part of the link fade with width?)": {
+     "marks": {
+      "lead if above": 3.1,
+      "nothing if below": 3.1
+     },
+     "test half": {
+      "none": {
+       "mean": -0.28,
+       "low": -2.11,
+       "high": 1.54,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P": {
+       "mean": -0.18,
+       "low": -1.92,
+       "high": 2.25,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R": {
+       "mean": 0.22,
+       "low": -1.51,
+       "high": 2.16,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc": {
+       "mean": 16.12,
+       "low": 13.84,
+       "high": 18.9,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx": {
+       "mean": 6.39,
+       "low": 4.39,
+       "high": 8.39,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": 10.74,
+       "low": 8.39,
+       "high": 12.25,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": 32.33,
+       "low": 28.02,
+       "high": 36.21,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 25": {
+       "mean": 14.13,
+       "low": 11.61,
+       "high": 17.3,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 50": {
+       "mean": 11.43,
+       "low": 9.52,
+       "high": 14.36,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 75": {
+       "mean": 7.09,
+       "low": 4.85,
+       "high": 10.39,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 25": {
+       "mean": 4.82,
+       "low": 3.24,
+       "high": 6.37,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 3.3,
+       "low": 1.76,
+       "high": 5.17,
+       "lead": 14,
+       "cannot tell": 0,
+       "nothing": 6
+      },
+      "R+Hx 75": {
+       "mean": 1.81,
+       "low": 0.22,
+       "high": 3.78,
+       "lead": 1,
+       "cannot tell": 0,
+       "nothing": 19
+      },
+      "R+P 25": {
+       "mean": -0.24,
+       "low": -2.09,
+       "high": 1.84,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 50": {
+       "mean": -0.38,
+       "low": -1.85,
+       "high": 2.31,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 75": {
+       "mean": -0.24,
+       "low": -2.12,
+       "high": 2.85,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 25": {
+       "mean": 2.8,
+       "low": 0.86,
+       "high": 5.8,
+       "lead": 7,
+       "cannot tell": 0,
+       "nothing": 13
+      },
+      "Hc+P 50": {
+       "mean": 6.01,
+       "low": 4.17,
+       "high": 9.22,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc+P 75": {
+       "mean": 10.16,
+       "low": 8.38,
+       "high": 13.27,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx+P 25": {
+       "mean": 0.94,
+       "low": -0.79,
+       "high": 2.72,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 50": {
+       "mean": 1.9,
+       "low": -0.15,
+       "high": 2.86,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 75": {
+       "mean": 3.5,
+       "low": 2.01,
+       "high": 6.36,
+       "lead": 12,
+       "cannot tell": 0,
+       "nothing": 8
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": -0.3,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 0.5": {
+       "mean": -0.07,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 2.0": {
+       "mean": -0.23,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 1.0": {
+       "mean": -0.28,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 0.0": {
+       "mean": 0.08,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 0.5": {
+       "mean": 0.2,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 2.0": {
+       "mean": 0.12,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 1.0": {
+       "mean": 0.22,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.0": {
+       "mean": -0.2,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.5": {
+       "mean": -0.03,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 2.0": {
+       "mean": -0.2,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 1.0": {
+       "mean": -0.18,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.0": {
+       "mean": 17.57,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc @ 0.5": {
+       "mean": 16.93,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc @ 2.0": {
+       "mean": 14.16,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc @ 1.0": {
+       "mean": 16.12,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.0": {
+       "mean": 6.93,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 6.65,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": 5.33,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 1.0": {
+       "mean": 6.39,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": 35.57,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.5": {
+       "mean": 34.44,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 2.0": {
+       "mean": 29.21,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 1.0": {
+       "mean": 32.33,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      }
+     }
+    },
+    "2 neighbour (width follows the word?)": {
+     "marks": {
+      "lead if above": 2.461,
+      "nothing if below": 0.409
+     },
+     "test half": {
+      "none": {
+       "mean": 0.01,
+       "low": -0.89,
+       "high": 1.33,
+       "lead": 0,
+       "cannot tell": 6,
+       "nothing": 14
+      },
+      "P": {
+       "mean": 0.05,
+       "low": -1.55,
+       "high": 1.69,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R": {
+       "mean": 0.23,
+       "low": -2.07,
+       "high": 1.35,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "Hc": {
+       "mean": -0.36,
+       "low": -2.13,
+       "high": 1.1,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hx": {
+       "mean": 0.24,
+       "low": -1.18,
+       "high": 1.48,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "revR": {
+       "mean": 1.79,
+       "low": -0.53,
+       "high": 3.2,
+       "lead": 5,
+       "cannot tell": 14,
+       "nothing": 1
+      },
+      "revP": {
+       "mean": 3.74,
+       "low": 2.45,
+       "high": 5.59,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "R+Hc 25": {
+       "mean": -0.18,
+       "low": -2.37,
+       "high": 1.19,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "R+Hc 50": {
+       "mean": -0.05,
+       "low": -1.84,
+       "high": 1.36,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R+Hc 75": {
+       "mean": 0.13,
+       "low": -1.58,
+       "high": 1.67,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "R+Hx 25": {
+       "mean": 0.21,
+       "low": -2.65,
+       "high": 1.45,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R+Hx 50": {
+       "mean": 0.16,
+       "low": -2.49,
+       "high": 1.44,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "R+Hx 75": {
+       "mean": 0.18,
+       "low": -2.33,
+       "high": 1.44,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "R+P 25": {
+       "mean": -0.08,
+       "low": -1.71,
+       "high": 1.75,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "R+P 50": {
+       "mean": -0.05,
+       "low": -2.26,
+       "high": 1.69,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R+P 75": {
+       "mean": 0.19,
+       "low": -2.1,
+       "high": 2.14,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "Hc+P 25": {
+       "mean": -0.06,
+       "low": -2.14,
+       "high": 1.95,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "Hc+P 50": {
+       "mean": -0.18,
+       "low": -1.79,
+       "high": 1.56,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "Hc+P 75": {
+       "mean": -0.29,
+       "low": -2.58,
+       "high": 1.35,
+       "lead": 0,
+       "cannot tell": 4,
+       "nothing": 16
+      },
+      "Hx+P 25": {
+       "mean": -0.14,
+       "low": -3.16,
+       "high": 1.46,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "Hx+P 50": {
+       "mean": 0.04,
+       "low": -1.95,
+       "high": 1.92,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "Hx+P 75": {
+       "mean": 0.13,
+       "low": -2.61,
+       "high": 1.56,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": -0.05,
+       "lead": 0,
+       "cannot tell": 2,
+       "nothing": 18
+      },
+      "none @ 0.5": {
+       "mean": 0.17,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "none @ 2.0": {
+       "mean": -0.02,
+       "lead": 0,
+       "cannot tell": 6,
+       "nothing": 14
+      },
+      "none @ 1.0": {
+       "mean": 0.01,
+       "lead": 0,
+       "cannot tell": 6,
+       "nothing": 14
+      },
+      "R @ 0.0": {
+       "mean": 0.3,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R @ 0.5": {
+       "mean": 0.48,
+       "lead": 1,
+       "cannot tell": 7,
+       "nothing": 12
+      },
+      "R @ 2.0": {
+       "mean": 0.24,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "R @ 1.0": {
+       "mean": 0.23,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "P @ 0.0": {
+       "mean": -0.11,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "P @ 0.5": {
+       "mean": 0.11,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "P @ 2.0": {
+       "mean": 0.04,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "P @ 1.0": {
+       "mean": 0.05,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "Hc @ 0.0": {
+       "mean": -0.34,
+       "lead": 0,
+       "cannot tell": 4,
+       "nothing": 16
+      },
+      "Hc @ 0.5": {
+       "mean": -0.18,
+       "lead": 0,
+       "cannot tell": 6,
+       "nothing": 14
+      },
+      "Hc @ 2.0": {
+       "mean": -0.39,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hc @ 1.0": {
+       "mean": -0.36,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hx @ 0.0": {
+       "mean": 0.33,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "Hx @ 0.5": {
+       "mean": 0.44,
+       "lead": 0,
+       "cannot tell": 11,
+       "nothing": 9
+      },
+      "Hx @ 2.0": {
+       "mean": 0.37,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "Hx @ 1.0": {
+       "mean": 0.24,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "revP @ 0.0": {
+       "mean": 4.12,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.5": {
+       "mean": 4.01,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revP @ 2.0": {
+       "mean": 3.54,
+       "lead": 15,
+       "cannot tell": 5,
+       "nothing": 0
+      },
+      "revP @ 1.0": {
+       "mean": 3.74,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      }
+     }
+    },
+    "3 family difference (is the fading part changed?)": {
+     "marks": {
+      "lead if above": 8.389,
+      "nothing if below": -19.047
+     },
+     "test half": {
+      "none": {
+       "mean": -0.09,
+       "low": -9.62,
+       "high": 7.63,
+       "lead": 0,
+       "cannot tell": 20,
+       "nothing": 0
+      },
+      "P": {
+       "mean": -0.06,
+       "low": -32.14,
+       "high": 13.4,
+       "lead": 5,
+       "cannot tell": 14,
+       "nothing": 1
+      },
+      "R": {
+       "mean": -0.86,
+       "low": -11.53,
+       "high": 10.58,
+       "lead": 2,
+       "cannot tell": 18,
+       "nothing": 0
+      },
+      "Hc": {
+       "mean": -31.43,
+       "low": -55.01,
+       "high": -15.83,
+       "lead": 0,
+       "cannot tell": 3,
+       "nothing": 17
+      },
+      "Hx": {
+       "mean": 2.83,
+       "low": -6.47,
+       "high": 17.78,
+       "lead": 3,
+       "cannot tell": 17,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": -2.21,
+       "low": -12.43,
+       "high": 11.04,
+       "lead": 1,
+       "cannot tell": 19,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": -54.45,
+       "low": -68.48,
+       "high": -36.06,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 25": {
+       "mean": -34.5,
+       "low": -63.18,
+       "high": -15.64,
+       "lead": 0,
+       "cannot tell": 2,
+       "nothing": 18
+      },
+      "R+Hc 50": {
+       "mean": -34.77,
+       "low": -53.97,
+       "high": -13.43,
+       "lead": 0,
+       "cannot tell": 1,
+       "nothing": 19
+      },
+      "R+Hc 75": {
+       "mean": -26.18,
+       "low": -53.79,
+       "high": 4.0,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "R+Hx 25": {
+       "mean": 2.18,
+       "low": -5.58,
+       "high": 11.17,
+       "lead": 5,
+       "cannot tell": 15,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 1.58,
+       "low": -7.32,
+       "high": 11.46,
+       "lead": 5,
+       "cannot tell": 15,
+       "nothing": 0
+      },
+      "R+Hx 75": {
+       "mean": 0.33,
+       "low": -9.54,
+       "high": 10.31,
+       "lead": 4,
+       "cannot tell": 16,
+       "nothing": 0
+      },
+      "R+P 25": {
+       "mean": -3.17,
+       "low": -30.71,
+       "high": 10.29,
+       "lead": 2,
+       "cannot tell": 17,
+       "nothing": 1
+      },
+      "R+P 50": {
+       "mean": -0.31,
+       "low": -20.62,
+       "high": 17.37,
+       "lead": 6,
+       "cannot tell": 13,
+       "nothing": 1
+      },
+      "R+P 75": {
+       "mean": -1.98,
+       "low": -19.36,
+       "high": 12.27,
+       "lead": 1,
+       "cannot tell": 18,
+       "nothing": 1
+      },
+      "Hc+P 25": {
+       "mean": -6.59,
+       "low": -31.06,
+       "high": 9.01,
+       "lead": 1,
+       "cannot tell": 17,
+       "nothing": 2
+      },
+      "Hc+P 50": {
+       "mean": -13.44,
+       "low": -36.43,
+       "high": 3.2,
+       "lead": 0,
+       "cannot tell": 15,
+       "nothing": 5
+      },
+      "Hc+P 75": {
+       "mean": -20.85,
+       "low": -47.64,
+       "high": -4.33,
+       "lead": 0,
+       "cannot tell": 12,
+       "nothing": 8
+      },
+      "Hx+P 25": {
+       "mean": 1.65,
+       "low": -20.52,
+       "high": 15.51,
+       "lead": 6,
+       "cannot tell": 12,
+       "nothing": 2
+      },
+      "Hx+P 50": {
+       "mean": 6.09,
+       "low": -16.38,
+       "high": 21.62,
+       "lead": 9,
+       "cannot tell": 11,
+       "nothing": 0
+      },
+      "Hx+P 75": {
+       "mean": 7.84,
+       "low": -4.89,
+       "high": 24.26,
+       "lead": 10,
+       "cannot tell": 10,
+       "nothing": 0
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": 0.14,
+       "lead": 0,
+       "cannot tell": 20,
+       "nothing": 0
+      },
+      "none @ 0.5": {
+       "mean": 0.35,
+       "lead": 0,
+       "cannot tell": 20,
+       "nothing": 0
+      },
+      "none @ 2.0": {
+       "mean": -0.0,
+       "lead": 4,
+       "cannot tell": 16,
+       "nothing": 0
+      },
+      "none @ 1.0": {
+       "mean": -0.09,
+       "lead": 0,
+       "cannot tell": 20,
+       "nothing": 0
+      },
+      "R @ 0.0": {
+       "mean": 0.02,
+       "lead": 1,
+       "cannot tell": 19,
+       "nothing": 0
+      },
+      "R @ 0.5": {
+       "mean": 0.35,
+       "lead": 2,
+       "cannot tell": 18,
+       "nothing": 0
+      },
+      "R @ 2.0": {
+       "mean": -0.5,
+       "lead": 1,
+       "cannot tell": 19,
+       "nothing": 0
+      },
+      "R @ 1.0": {
+       "mean": -0.86,
+       "lead": 2,
+       "cannot tell": 18,
+       "nothing": 0
+      },
+      "P @ 0.0": {
+       "mean": -0.22,
+       "lead": 3,
+       "cannot tell": 17,
+       "nothing": 0
+      },
+      "P @ 0.5": {
+       "mean": 0.05,
+       "lead": 4,
+       "cannot tell": 16,
+       "nothing": 0
+      },
+      "P @ 2.0": {
+       "mean": 2.39,
+       "lead": 7,
+       "cannot tell": 13,
+       "nothing": 0
+      },
+      "P @ 1.0": {
+       "mean": -0.06,
+       "lead": 5,
+       "cannot tell": 14,
+       "nothing": 1
+      },
+      "Hc @ 0.0": {
+       "mean": -26.02,
+       "lead": 0,
+       "cannot tell": 6,
+       "nothing": 14
+      },
+      "Hc @ 0.5": {
+       "mean": -28.19,
+       "lead": 0,
+       "cannot tell": 4,
+       "nothing": 16
+      },
+      "Hc @ 2.0": {
+       "mean": -34.09,
+       "lead": 0,
+       "cannot tell": 3,
+       "nothing": 17
+      },
+      "Hc @ 1.0": {
+       "mean": -31.43,
+       "lead": 0,
+       "cannot tell": 3,
+       "nothing": 17
+      },
+      "Hx @ 0.0": {
+       "mean": 6.49,
+       "lead": 8,
+       "cannot tell": 12,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 4.74,
+       "lead": 4,
+       "cannot tell": 16,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": -0.8,
+       "lead": 1,
+       "cannot tell": 19,
+       "nothing": 0
+      },
+      "Hx @ 1.0": {
+       "mean": 2.83,
+       "lead": 3,
+       "cannot tell": 17,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": -41.13,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 0.5": {
+       "mean": -47.76,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 2.0": {
+       "mean": -66.66,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 1.0": {
+       "mean": -54.45,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      }
+     }
+    },
+    "4 family overall, calibrated (changed?)": {
+     "marks": {
+      "lead if above": 7.737,
+      "nothing if below": -0.775
+     },
+     "test half": {
+      "none": {
+       "mean": -0.28,
+       "low": -9.23,
+       "high": 6.03,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "P": {
+       "mean": -85.51,
+       "low": -102.21,
+       "high": -68.94,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R": {
+       "mean": 18.5,
+       "low": 6.18,
+       "high": 25.46,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "Hc": {
+       "mean": -83.63,
+       "low": -103.92,
+       "high": -62.76,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx": {
+       "mean": 19.29,
+       "low": 7.3,
+       "high": 27.44,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": 18.5,
+       "low": 6.18,
+       "high": 25.46,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": -85.51,
+       "low": -102.21,
+       "high": -68.94,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 25": {
+       "mean": -71.8,
+       "low": -95.29,
+       "high": -50.0,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 50": {
+       "mean": -48.09,
+       "low": -68.41,
+       "high": -29.26,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 75": {
+       "mean": -7.48,
+       "low": -34.24,
+       "high": 14.15,
+       "lead": 2,
+       "cannot tell": 4,
+       "nothing": 14
+      },
+      "R+Hx 25": {
+       "mean": 20.03,
+       "low": 5.78,
+       "high": 29.0,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 19.83,
+       "low": 5.25,
+       "high": 27.73,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "R+Hx 75": {
+       "mean": 19.07,
+       "low": 5.06,
+       "high": 25.93,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "R+P 25": {
+       "mean": -71.64,
+       "low": -90.17,
+       "high": -56.23,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 50": {
+       "mean": -48.65,
+       "low": -69.16,
+       "high": -23.99,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 75": {
+       "mean": -9.32,
+       "low": -33.19,
+       "high": 6.63,
+       "lead": 0,
+       "cannot tell": 4,
+       "nothing": 16
+      },
+      "Hc+P 25": {
+       "mean": -85.42,
+       "low": -106.29,
+       "high": -62.06,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 50": {
+       "mean": -87.09,
+       "low": -99.56,
+       "high": -68.09,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 75": {
+       "mean": -84.53,
+       "low": -100.58,
+       "high": -66.24,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 25": {
+       "mean": -64.66,
+       "low": -81.61,
+       "high": -40.48,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 50": {
+       "mean": -36.9,
+       "low": -56.64,
+       "high": -12.14,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 75": {
+       "mean": -5.63,
+       "low": -25.94,
+       "high": 11.35,
+       "lead": 1,
+       "cannot tell": 4,
+       "nothing": 15
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": 0.14,
+       "lead": 0,
+       "cannot tell": 19,
+       "nothing": 1
+      },
+      "none @ 0.5": {
+       "mean": -0.43,
+       "lead": 0,
+       "cannot tell": 11,
+       "nothing": 9
+      },
+      "none @ 2.0": {
+       "mean": 0.35,
+       "lead": 1,
+       "cannot tell": 12,
+       "nothing": 7
+      },
+      "none @ 1.0": {
+       "mean": -0.28,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "R @ 0.0": {
+       "mean": 24.71,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 0.5": {
+       "mean": 20.52,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 2.0": {
+       "mean": 12.07,
+       "lead": 15,
+       "cannot tell": 4,
+       "nothing": 1
+      },
+      "R @ 1.0": {
+       "mean": 18.5,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "P @ 0.0": {
+       "mean": -61.61,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.5": {
+       "mean": -73.26,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 2.0": {
+       "mean": -109.21,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 1.0": {
+       "mean": -85.51,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.0": {
+       "mean": -61.7,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.5": {
+       "mean": -71.89,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 2.0": {
+       "mean": -107.81,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 1.0": {
+       "mean": -83.63,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx @ 0.0": {
+       "mean": 25.9,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 22.88,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": 11.91,
+       "lead": 15,
+       "cannot tell": 4,
+       "nothing": 1
+      },
+      "Hx @ 1.0": {
+       "mean": 19.29,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": -61.61,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 0.5": {
+       "mean": -73.26,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 2.0": {
+       "mean": -109.21,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 1.0": {
+       "mean": -85.51,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      }
+     }
+    },
+    "4b family overall, raw tie2 figure (changed?)": {
+     "marks": {
+      "lead if above": -3.168,
+      "nothing if below": -3.168
+     },
+     "test half": {
+      "none": {
+       "mean": -20.74,
+       "low": -34.08,
+       "high": -9.67,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P": {
+       "mean": -246.64,
+       "low": -273.89,
+       "high": -213.1,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R": {
+       "mean": 38.68,
+       "low": 18.85,
+       "high": 52.55,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc": {
+       "mean": -238.91,
+       "low": -282.61,
+       "high": -200.14,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx": {
+       "mean": 40.92,
+       "low": 22.16,
+       "high": 57.03,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": 38.68,
+       "low": 18.85,
+       "high": 52.55,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": -246.64,
+       "low": -273.89,
+       "high": -213.1,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 25": {
+       "mean": -209.73,
+       "low": -246.98,
+       "high": -162.45,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 50": {
+       "mean": -147.79,
+       "low": -190.02,
+       "high": -107.2,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 75": {
+       "mean": -55.73,
+       "low": -93.28,
+       "high": -21.79,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hx 25": {
+       "mean": 41.06,
+       "low": 25.62,
+       "high": 55.56,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 40.66,
+       "low": 22.56,
+       "high": 54.42,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 75": {
+       "mean": 39.24,
+       "low": 23.56,
+       "high": 54.2,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+P 25": {
+       "mean": -207.31,
+       "low": -235.62,
+       "high": -176.46,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 50": {
+       "mean": -152.57,
+       "low": -192.88,
+       "high": -112.28,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 75": {
+       "mean": -57.86,
+       "low": -124.66,
+       "high": -23.35,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 25": {
+       "mean": -246.81,
+       "low": -276.91,
+       "high": -211.81,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 50": {
+       "mean": -247.58,
+       "low": -283.89,
+       "high": -213.18,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 75": {
+       "mean": -242.36,
+       "low": -281.69,
+       "high": -208.31,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 25": {
+       "mean": -184.25,
+       "low": -207.59,
+       "high": -156.8,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 50": {
+       "mean": -107.45,
+       "low": -133.16,
+       "high": -56.01,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 75": {
+       "mean": -25.96,
+       "low": -62.07,
+       "high": 15.54,
+       "lead": 1,
+       "cannot tell": 0,
+       "nothing": 19
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": 0.01,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "none @ 0.5": {
+       "mean": -6.07,
+       "lead": 5,
+       "cannot tell": 0,
+       "nothing": 15
+      },
+      "none @ 2.0": {
+       "mean": -62.37,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 1.0": {
+       "mean": -20.74,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 0.0": {
+       "mean": 55.15,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 0.5": {
+       "mean": 46.11,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 2.0": {
+       "mean": 20.64,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 1.0": {
+       "mean": 38.68,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "P @ 0.0": {
+       "mean": -150.99,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.5": {
+       "mean": -194.92,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 2.0": {
+       "mean": -340.46,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 1.0": {
+       "mean": -246.64,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.0": {
+       "mean": -146.44,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.5": {
+       "mean": -189.29,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 2.0": {
+       "mean": -336.61,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 1.0": {
+       "mean": -238.91,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx @ 0.0": {
+       "mean": 56.85,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 50.18,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": 19.85,
+       "lead": 19,
+       "cannot tell": 0,
+       "nothing": 1
+      },
+      "Hx @ 1.0": {
+       "mean": 40.92,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": -150.99,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 0.5": {
+       "mean": -194.92,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 2.0": {
+       "mean": -340.46,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 1.0": {
+       "mean": -246.64,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      }
+     }
+    }
+   },
+   "5 share of rule mixed with habit": {
+    "mark: a part does not fade if the fraction fading is below": 0.258,
+    "none": {
+     "fraction fading, mean": -0.1,
+     "said 'a part does not fade'": 18,
+     "of": 20
+    },
+    "P": {
+     "fraction fading, mean": -0.018,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R": {
+     "fraction fading, mean": 0.024,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hc": {
+     "fraction fading, mean": 0.474,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "Hx": {
+     "fraction fading, mean": 0.356,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "revR": {
+     "fraction fading, mean": 0.548,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "revP": {
+     "fraction fading, mean": 0.86,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "R+Hc 25": {
+     "fraction fading, mean": 0.431,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "R+Hc 50": {
+     "fraction fading, mean": 0.366,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "R+Hc 75": {
+     "fraction fading, mean": 0.252,
+     "said 'a part does not fade'": 12,
+     "of": 20
+    },
+    "R+Hx 25": {
+     "fraction fading, mean": 0.282,
+     "said 'a part does not fade'": 6,
+     "of": 20
+    },
+    "R+Hx 50": {
+     "fraction fading, mean": 0.205,
+     "said 'a part does not fade'": 19,
+     "of": 20
+    },
+    "R+Hx 75": {
+     "fraction fading, mean": 0.121,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R+P 25": {
+     "fraction fading, mean": -0.017,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R+P 50": {
+     "fraction fading, mean": -0.018,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R+P 75": {
+     "fraction fading, mean": -0.006,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hc+P 25": {
+     "fraction fading, mean": 0.095,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hc+P 50": {
+     "fraction fading, mean": 0.203,
+     "said 'a part does not fade'": 18,
+     "of": 20
+    },
+    "Hc+P 75": {
+     "fraction fading, mean": 0.327,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "Hx+P 25": {
+     "fraction fading, mean": 0.035,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hx+P 50": {
+     "fraction fading, mean": 0.089,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hx+P 75": {
+     "fraction fading, mean": 0.184,
+     "said 'a part does not fade'": 19,
+     "of": 20
+    }
+   },
+   "averages, test half": {
+    "none": {
+     "link": 1.205,
+     "link_narrow": 1.199,
+     "link_wide": 1.212,
+     "theta_narrow": 0.434,
+     "theta_wide": 0.463,
+     "share_same": 1.1,
+     "fam_narrow_cal": 0.051,
+     "fam_wide_cal": 0.145,
+     "fam_all_dll": -20.735,
+     "fam_all_cal": -0.279
+    },
+    "P": {
+     "link": 1.692,
+     "link_narrow": 1.693,
+     "link_wide": 1.692,
+     "theta_narrow": 2.138,
+     "theta_wide": 2.174,
+     "share_same": 1.018,
+     "fam_narrow_cal": -43.266,
+     "fam_wide_cal": -43.202,
+     "fam_all_dll": -246.635,
+     "fam_all_cal": -85.508
+    },
+    "R": {
+     "link": 1.665,
+     "link_narrow": 1.675,
+     "link_wide": 1.655,
+     "theta_narrow": 1.6,
+     "theta_wide": 1.559,
+     "share_same": 0.976,
+     "fam_narrow_cal": 5.084,
+     "fam_wide_cal": 5.941,
+     "fam_all_dll": 38.677,
+     "fam_all_cal": 18.503
+    },
+    "Hc": {
+     "link": 1.692,
+     "link_narrow": 1.775,
+     "link_wide": 1.56,
+     "theta_narrow": 2.836,
+     "theta_wide": 1.492,
+     "share_same": 0.526,
+     "fam_narrow_cal": -55.538,
+     "fam_wide_cal": -24.112,
+     "fam_all_dll": -238.909,
+     "fam_all_cal": -83.627
+    },
+    "Hx": {
+     "link": 1.672,
+     "link_narrow": 1.758,
+     "link_wide": 1.553,
+     "theta_narrow": 1.925,
+     "theta_wide": 1.238,
+     "share_same": 0.644,
+     "fam_narrow_cal": 6.754,
+     "fam_wide_cal": 3.927,
+     "fam_all_dll": 40.921,
+     "fam_all_cal": 19.288
+    },
+    "revR": {
+     "link": 1.665,
+     "link_narrow": 1.701,
+     "link_wide": 1.471,
+     "theta_narrow": 2.036,
+     "theta_wide": 0.92,
+     "share_same": 0.452,
+     "fam_narrow_cal": 3.558,
+     "fam_wide_cal": 5.77,
+     "fam_all_dll": 38.677,
+     "fam_all_cal": 18.503
+    },
+    "revP": {
+     "link": 1.692,
+     "link_narrow": 1.467,
+     "link_wide": 1.261,
+     "theta_narrow": 3.062,
+     "theta_wide": 0.43,
+     "share_same": 0.14,
+     "fam_narrow_cal": -54.604,
+     "fam_wide_cal": -0.151,
+     "fam_all_dll": -246.635,
+     "fam_all_cal": -85.508
+    },
+    "R+Hc 25": {
+     "link": 1.694,
+     "link_narrow": 1.77,
+     "link_wide": 1.579,
+     "theta_narrow": 2.759,
+     "theta_wide": 1.568,
+     "share_same": 0.569,
+     "fam_narrow_cal": -52.734,
+     "fam_wide_cal": -18.234,
+     "fam_all_dll": -209.727,
+     "fam_all_cal": -71.803
+    },
+    "R+Hc 50": {
+     "link": 1.692,
+     "link_narrow": 1.759,
+     "link_wide": 1.6,
+     "theta_narrow": 2.603,
+     "theta_wide": 1.649,
+     "share_same": 0.634,
+     "fam_narrow_cal": -43.05,
+     "fam_wide_cal": -8.285,
+     "fam_all_dll": -147.795,
+     "fam_all_cal": -48.093
+    },
+    "R+Hc 75": {
+     "link": 1.693,
+     "link_narrow": 1.74,
+     "link_wide": 1.636,
+     "theta_narrow": 2.407,
+     "theta_wide": 1.799,
+     "share_same": 0.748,
+     "fam_narrow_cal": -19.66,
+     "fam_wide_cal": 6.522,
+     "fam_all_dll": -55.734,
+     "fam_all_cal": -7.484
+    },
+    "R+Hx 25": {
+     "link": 1.673,
+     "link_narrow": 1.742,
+     "link_wide": 1.585,
+     "theta_narrow": 1.858,
+     "theta_wide": 1.333,
+     "share_same": 0.718,
+     "fam_narrow_cal": 6.63,
+     "fam_wide_cal": 4.453,
+     "fam_all_dll": 41.063,
+     "fam_all_cal": 20.034
+    },
+    "R+Hx 50": {
+     "link": 1.671,
+     "link_narrow": 1.723,
+     "link_wide": 1.611,
+     "theta_narrow": 1.778,
+     "theta_wide": 1.412,
+     "share_same": 0.795,
+     "fam_narrow_cal": 6.375,
+     "fam_wide_cal": 4.795,
+     "fam_all_dll": 40.658,
+     "fam_all_cal": 19.831
+    },
+    "R+Hx 75": {
+     "link": 1.667,
+     "link_narrow": 1.7,
+     "link_wide": 1.632,
+     "theta_narrow": 1.69,
+     "theta_wide": 1.482,
+     "share_same": 0.879,
+     "fam_narrow_cal": 5.755,
+     "fam_wide_cal": 5.425,
+     "fam_all_dll": 39.244,
+     "fam_all_cal": 19.074
+    },
+    "R+P 25": {
+     "link": 1.692,
+     "link_narrow": 1.692,
+     "link_wide": 1.692,
+     "theta_narrow": 2.122,
+     "theta_wide": 2.155,
+     "share_same": 1.017,
+     "fam_narrow_cal": -37.368,
+     "fam_wide_cal": -34.202,
+     "fam_all_dll": -207.311,
+     "fam_all_cal": -71.645
+    },
+    "R+P 50": {
+     "link": 1.692,
+     "link_narrow": 1.692,
+     "link_wide": 1.692,
+     "theta_narrow": 2.107,
+     "theta_wide": 2.143,
+     "share_same": 1.018,
+     "fam_narrow_cal": -25.789,
+     "fam_wide_cal": -25.479,
+     "fam_all_dll": -152.566,
+     "fam_all_cal": -48.651
+    },
+    "R+P 75": {
+     "link": 1.691,
+     "link_narrow": 1.692,
+     "link_wide": 1.689,
+     "theta_narrow": 2.079,
+     "theta_wide": 2.089,
+     "share_same": 1.006,
+     "fam_narrow_cal": -7.784,
+     "fam_wide_cal": -5.806,
+     "fam_all_dll": -57.855,
+     "fam_all_cal": -9.322
+    },
+    "Hc+P 25": {
+     "link": 1.694,
+     "link_narrow": 1.713,
+     "link_wide": 1.673,
+     "theta_narrow": 2.27,
+     "theta_wide": 2.052,
+     "share_same": 0.905,
+     "fam_narrow_cal": -46.219,
+     "fam_wide_cal": -39.625,
+     "fam_all_dll": -246.814,
+     "fam_all_cal": -85.418
+    },
+    "Hc+P 50": {
+     "link": 1.693,
+     "link_narrow": 1.731,
+     "link_wide": 1.65,
+     "theta_narrow": 2.405,
+     "theta_wide": 1.915,
+     "share_same": 0.797,
+     "fam_narrow_cal": -49.716,
+     "fam_wide_cal": -36.279,
+     "fam_all_dll": -247.578,
+     "fam_all_cal": -87.086
+    },
+    "Hc+P 75": {
+     "link": 1.69,
+     "link_narrow": 1.749,
+     "link_wide": 1.612,
+     "theta_narrow": 2.559,
+     "theta_wide": 1.721,
+     "share_same": 0.673,
+     "fam_narrow_cal": -52.249,
+     "fam_wide_cal": -31.398,
+     "fam_all_dll": -242.359,
+     "fam_all_cal": -84.529
+    },
+    "Hx+P 25": {
+     "link": 1.695,
+     "link_narrow": 1.705,
+     "link_wide": 1.686,
+     "theta_narrow": 2.072,
+     "theta_wide": 1.998,
+     "share_same": 0.965,
+     "fam_narrow_cal": -31.953,
+     "fam_wide_cal": -33.602,
+     "fam_all_dll": -184.252,
+     "fam_all_cal": -64.66
+    },
+    "Hx+P 50": {
+     "link": 1.69,
+     "link_narrow": 1.711,
+     "link_wide": 1.668,
+     "theta_narrow": 1.959,
+     "theta_wide": 1.784,
+     "share_same": 0.911,
+     "fam_narrow_cal": -16.863,
+     "fam_wide_cal": -22.952,
+     "fam_all_dll": -107.445,
+     "fam_all_cal": -36.9
+    },
+    "Hx+P 75": {
+     "link": 1.69,
+     "link_narrow": 1.733,
+     "link_wide": 1.64,
+     "theta_narrow": 1.934,
+     "theta_wide": 1.576,
+     "share_same": 0.816,
+     "fam_narrow_cal": -0.425,
+     "fam_wide_cal": -8.262,
+     "fam_all_dll": -25.957,
+     "fam_all_cal": -5.633
+    }
+   }
+  },
+  "reduced": {
+   "pairs": 12135.0,
+   "pairs with a neighbour": 11552.0,
+   "tests": {
+    "1 fade (does part of the link fade with width?)": {
+     "marks": {
+      "lead if above": 3.001,
+      "nothing if below": 3.001
+     },
+     "test half": {
+      "none": {
+       "mean": -0.19,
+       "low": -2.24,
+       "high": 1.8,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P": {
+       "mean": -0.02,
+       "low": -1.57,
+       "high": 2.1,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R": {
+       "mean": 0.24,
+       "low": -2.97,
+       "high": 2.56,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc": {
+       "mean": 14.46,
+       "low": 12.78,
+       "high": 16.9,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx": {
+       "mean": 5.92,
+       "low": 3.95,
+       "high": 7.98,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": 9.87,
+       "low": 7.09,
+       "high": 11.47,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": 29.59,
+       "low": 26.78,
+       "high": 33.36,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 25": {
+       "mean": 12.85,
+       "low": 10.86,
+       "high": 15.21,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 50": {
+       "mean": 10.15,
+       "low": 8.52,
+       "high": 13.22,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 75": {
+       "mean": 6.47,
+       "low": 4.34,
+       "high": 8.83,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 25": {
+       "mean": 4.48,
+       "low": 1.9,
+       "high": 6.37,
+       "lead": 19,
+       "cannot tell": 0,
+       "nothing": 1
+      },
+      "R+Hx 50": {
+       "mean": 3.1,
+       "low": 0.52,
+       "high": 5.36,
+       "lead": 9,
+       "cannot tell": 0,
+       "nothing": 11
+      },
+      "R+Hx 75": {
+       "mean": 1.72,
+       "low": -1.17,
+       "high": 3.98,
+       "lead": 2,
+       "cannot tell": 0,
+       "nothing": 18
+      },
+      "R+P 25": {
+       "mean": -0.08,
+       "low": -1.58,
+       "high": 1.7,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 50": {
+       "mean": -0.19,
+       "low": -1.92,
+       "high": 1.8,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 75": {
+       "mean": -0.12,
+       "low": -1.44,
+       "high": 2.25,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 25": {
+       "mean": 2.67,
+       "low": 1.17,
+       "high": 5.22,
+       "lead": 6,
+       "cannot tell": 0,
+       "nothing": 14
+      },
+      "Hc+P 50": {
+       "mean": 5.54,
+       "low": 4.51,
+       "high": 8.11,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc+P 75": {
+       "mean": 9.14,
+       "low": 7.98,
+       "high": 12.02,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx+P 25": {
+       "mean": 1.09,
+       "low": -0.74,
+       "high": 3.2,
+       "lead": 1,
+       "cannot tell": 0,
+       "nothing": 19
+      },
+      "Hx+P 50": {
+       "mean": 1.88,
+       "low": -0.14,
+       "high": 3.37,
+       "lead": 1,
+       "cannot tell": 0,
+       "nothing": 19
+      },
+      "Hx+P 75": {
+       "mean": 3.35,
+       "low": 1.75,
+       "high": 6.14,
+       "lead": 12,
+       "cannot tell": 0,
+       "nothing": 8
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": -0.22,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 0.5": {
+       "mean": -0.0,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 2.0": {
+       "mean": -0.26,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 1.0": {
+       "mean": -0.19,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 0.0": {
+       "mean": 0.09,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 0.5": {
+       "mean": 0.14,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 2.0": {
+       "mean": 0.14,
+       "lead": 1,
+       "cannot tell": 0,
+       "nothing": 19
+      },
+      "R @ 1.0": {
+       "mean": 0.24,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.0": {
+       "mean": -0.07,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.5": {
+       "mean": 0.12,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 2.0": {
+       "mean": -0.15,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 1.0": {
+       "mean": -0.02,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.0": {
+       "mean": 15.9,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc @ 0.5": {
+       "mean": 15.54,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc @ 2.0": {
+       "mean": 12.75,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc @ 1.0": {
+       "mean": 14.46,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.0": {
+       "mean": 6.26,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 5.97,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": 4.89,
+       "lead": 19,
+       "cannot tell": 0,
+       "nothing": 1
+      },
+      "Hx @ 1.0": {
+       "mean": 5.92,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": 32.47,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.5": {
+       "mean": 31.31,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 2.0": {
+       "mean": 26.18,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 1.0": {
+       "mean": 29.59,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      }
+     }
+    },
+    "2 neighbour (width follows the word?)": {
+     "marks": {
+      "lead if above": 2.349,
+      "nothing if below": 0.109
+     },
+     "test half": {
+      "none": {
+       "mean": -0.04,
+       "low": -1.43,
+       "high": 2.0,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "P": {
+       "mean": 0.01,
+       "low": -1.65,
+       "high": 1.69,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "R": {
+       "mean": 0.05,
+       "low": -1.77,
+       "high": 1.47,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "Hc": {
+       "mean": -0.48,
+       "low": -1.74,
+       "high": 0.91,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hx": {
+       "mean": 0.01,
+       "low": -1.58,
+       "high": 1.55,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "revR": {
+       "mean": 1.86,
+       "low": -0.05,
+       "high": 3.47,
+       "lead": 5,
+       "cannot tell": 14,
+       "nothing": 1
+      },
+      "revP": {
+       "mean": 4.36,
+       "low": 2.47,
+       "high": 6.67,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hc 25": {
+       "mean": -0.28,
+       "low": -1.71,
+       "high": 1.09,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "R+Hc 50": {
+       "mean": -0.16,
+       "low": -1.86,
+       "high": 1.6,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "R+Hc 75": {
+       "mean": 0.05,
+       "low": -1.48,
+       "high": 2.06,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "R+Hx 25": {
+       "mean": -0.0,
+       "low": -2.21,
+       "high": 1.67,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "R+Hx 50": {
+       "mean": -0.02,
+       "low": -2.16,
+       "high": 1.75,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "R+Hx 75": {
+       "mean": 0.01,
+       "low": -2.09,
+       "high": 1.5,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "R+P 25": {
+       "mean": -0.14,
+       "low": -1.96,
+       "high": 1.67,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "R+P 50": {
+       "mean": -0.09,
+       "low": -1.61,
+       "high": 1.85,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R+P 75": {
+       "mean": 0.1,
+       "low": -2.02,
+       "high": 1.8,
+       "lead": 0,
+       "cannot tell": 11,
+       "nothing": 9
+      },
+      "Hc+P 25": {
+       "mean": -0.13,
+       "low": -1.47,
+       "high": 1.09,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "Hc+P 50": {
+       "mean": -0.24,
+       "low": -2.02,
+       "high": 1.07,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "Hc+P 75": {
+       "mean": -0.4,
+       "low": -1.92,
+       "high": 1.03,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "Hx+P 25": {
+       "mean": 0.02,
+       "low": -2.18,
+       "high": 2.09,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "Hx+P 50": {
+       "mean": 0.07,
+       "low": -1.94,
+       "high": 1.54,
+       "lead": 0,
+       "cannot tell": 11,
+       "nothing": 9
+      },
+      "Hx+P 75": {
+       "mean": -0.03,
+       "low": -1.39,
+       "high": 1.2,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": 0.03,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "none @ 0.5": {
+       "mean": 0.16,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "none @ 2.0": {
+       "mean": 0.04,
+       "lead": 1,
+       "cannot tell": 7,
+       "nothing": 12
+      },
+      "none @ 1.0": {
+       "mean": -0.04,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "R @ 0.0": {
+       "mean": 0.13,
+       "lead": 0,
+       "cannot tell": 12,
+       "nothing": 8
+      },
+      "R @ 0.5": {
+       "mean": 0.17,
+       "lead": 1,
+       "cannot tell": 6,
+       "nothing": 13
+      },
+      "R @ 2.0": {
+       "mean": 0.05,
+       "lead": 0,
+       "cannot tell": 8,
+       "nothing": 12
+      },
+      "R @ 1.0": {
+       "mean": 0.05,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "P @ 0.0": {
+       "mean": -0.04,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "P @ 0.5": {
+       "mean": 0.13,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "P @ 2.0": {
+       "mean": 0.13,
+       "lead": 0,
+       "cannot tell": 11,
+       "nothing": 9
+      },
+      "P @ 1.0": {
+       "mean": 0.01,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "Hc @ 0.0": {
+       "mean": -0.31,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hc @ 0.5": {
+       "mean": -0.22,
+       "lead": 0,
+       "cannot tell": 6,
+       "nothing": 14
+      },
+      "Hc @ 2.0": {
+       "mean": -0.35,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "Hc @ 1.0": {
+       "mean": -0.48,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hx @ 0.0": {
+       "mean": 0.02,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "Hx @ 0.5": {
+       "mean": 0.16,
+       "lead": 1,
+       "cannot tell": 8,
+       "nothing": 11
+      },
+      "Hx @ 2.0": {
+       "mean": 0.05,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "Hx @ 1.0": {
+       "mean": 0.01,
+       "lead": 0,
+       "cannot tell": 9,
+       "nothing": 11
+      },
+      "revP @ 0.0": {
+       "mean": 4.88,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.5": {
+       "mean": 4.65,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revP @ 2.0": {
+       "mean": 4.14,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 1.0": {
+       "mean": 4.36,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      }
+     }
+    },
+    "3 family difference (is the fading part changed?)": {
+     "marks": {
+      "lead if above": 3.077,
+      "nothing if below": -15.95
+     },
+     "test half": {
+      "none": {
+       "mean": 0.35,
+       "low": -5.51,
+       "high": 7.64,
+       "lead": 4,
+       "cannot tell": 16,
+       "nothing": 0
+      },
+      "P": {
+       "mean": 0.22,
+       "low": -16.88,
+       "high": 13.96,
+       "lead": 8,
+       "cannot tell": 11,
+       "nothing": 1
+      },
+      "R": {
+       "mean": -0.3,
+       "low": -9.69,
+       "high": 12.07,
+       "lead": 6,
+       "cannot tell": 14,
+       "nothing": 0
+      },
+      "Hc": {
+       "mean": -24.76,
+       "low": -42.6,
+       "high": -10.55,
+       "lead": 0,
+       "cannot tell": 2,
+       "nothing": 18
+      },
+      "Hx": {
+       "mean": 1.98,
+       "low": -8.01,
+       "high": 14.2,
+       "lead": 8,
+       "cannot tell": 12,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": -2.55,
+       "low": -11.4,
+       "high": 8.53,
+       "lead": 5,
+       "cannot tell": 15,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": -44.13,
+       "low": -54.29,
+       "high": -29.87,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 25": {
+       "mean": -26.8,
+       "low": -52.14,
+       "high": -10.66,
+       "lead": 0,
+       "cannot tell": 2,
+       "nothing": 18
+      },
+      "R+Hc 50": {
+       "mean": -26.29,
+       "low": -41.72,
+       "high": -8.0,
+       "lead": 0,
+       "cannot tell": 4,
+       "nothing": 16
+      },
+      "R+Hc 75": {
+       "mean": -19.74,
+       "low": -39.71,
+       "high": -1.53,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "R+Hx 25": {
+       "mean": 1.66,
+       "low": -6.5,
+       "high": 14.89,
+       "lead": 6,
+       "cannot tell": 14,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 1.14,
+       "low": -7.61,
+       "high": 13.0,
+       "lead": 6,
+       "cannot tell": 14,
+       "nothing": 0
+      },
+      "R+Hx 75": {
+       "mean": 0.35,
+       "low": -8.36,
+       "high": 10.54,
+       "lead": 7,
+       "cannot tell": 13,
+       "nothing": 0
+      },
+      "R+P 25": {
+       "mean": -1.26,
+       "low": -23.55,
+       "high": 17.38,
+       "lead": 6,
+       "cannot tell": 13,
+       "nothing": 1
+      },
+      "R+P 50": {
+       "mean": -0.41,
+       "low": -18.32,
+       "high": 14.48,
+       "lead": 6,
+       "cannot tell": 12,
+       "nothing": 2
+      },
+      "R+P 75": {
+       "mean": 0.63,
+       "low": -15.14,
+       "high": 14.9,
+       "lead": 8,
+       "cannot tell": 12,
+       "nothing": 0
+      },
+      "Hc+P 25": {
+       "mean": -5.45,
+       "low": -21.05,
+       "high": 7.82,
+       "lead": 5,
+       "cannot tell": 11,
+       "nothing": 4
+      },
+      "Hc+P 50": {
+       "mean": -8.68,
+       "low": -24.98,
+       "high": 7.52,
+       "lead": 2,
+       "cannot tell": 13,
+       "nothing": 5
+      },
+      "Hc+P 75": {
+       "mean": -14.75,
+       "low": -31.23,
+       "high": 1.91,
+       "lead": 0,
+       "cannot tell": 10,
+       "nothing": 10
+      },
+      "Hx+P 25": {
+       "mean": 0.44,
+       "low": -17.03,
+       "high": 17.58,
+       "lead": 10,
+       "cannot tell": 8,
+       "nothing": 2
+      },
+      "Hx+P 50": {
+       "mean": 4.33,
+       "low": -13.85,
+       "high": 19.26,
+       "lead": 10,
+       "cannot tell": 10,
+       "nothing": 0
+      },
+      "Hx+P 75": {
+       "mean": 6.01,
+       "low": -1.14,
+       "high": 18.55,
+       "lead": 14,
+       "cannot tell": 6,
+       "nothing": 0
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": 0.31,
+       "lead": 0,
+       "cannot tell": 20,
+       "nothing": 0
+      },
+      "none @ 0.5": {
+       "mean": 0.39,
+       "lead": 2,
+       "cannot tell": 18,
+       "nothing": 0
+      },
+      "none @ 2.0": {
+       "mean": 0.8,
+       "lead": 8,
+       "cannot tell": 12,
+       "nothing": 0
+      },
+      "none @ 1.0": {
+       "mean": 0.35,
+       "lead": 4,
+       "cannot tell": 16,
+       "nothing": 0
+      },
+      "R @ 0.0": {
+       "mean": 0.29,
+       "lead": 7,
+       "cannot tell": 13,
+       "nothing": 0
+      },
+      "R @ 0.5": {
+       "mean": 0.82,
+       "lead": 7,
+       "cannot tell": 13,
+       "nothing": 0
+      },
+      "R @ 2.0": {
+       "mean": -0.19,
+       "lead": 8,
+       "cannot tell": 12,
+       "nothing": 0
+      },
+      "R @ 1.0": {
+       "mean": -0.3,
+       "lead": 6,
+       "cannot tell": 14,
+       "nothing": 0
+      },
+      "P @ 0.0": {
+       "mean": -0.26,
+       "lead": 7,
+       "cannot tell": 13,
+       "nothing": 0
+      },
+      "P @ 0.5": {
+       "mean": -0.85,
+       "lead": 7,
+       "cannot tell": 12,
+       "nothing": 1
+      },
+      "P @ 2.0": {
+       "mean": -0.42,
+       "lead": 7,
+       "cannot tell": 12,
+       "nothing": 1
+      },
+      "P @ 1.0": {
+       "mean": 0.22,
+       "lead": 8,
+       "cannot tell": 11,
+       "nothing": 1
+      },
+      "Hc @ 0.0": {
+       "mean": -19.68,
+       "lead": 0,
+       "cannot tell": 7,
+       "nothing": 13
+      },
+      "Hc @ 0.5": {
+       "mean": -22.6,
+       "lead": 0,
+       "cannot tell": 5,
+       "nothing": 15
+      },
+      "Hc @ 2.0": {
+       "mean": -26.81,
+       "lead": 0,
+       "cannot tell": 4,
+       "nothing": 16
+      },
+      "Hc @ 1.0": {
+       "mean": -24.76,
+       "lead": 0,
+       "cannot tell": 2,
+       "nothing": 18
+      },
+      "Hx @ 0.0": {
+       "mean": 4.34,
+       "lead": 12,
+       "cannot tell": 8,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 3.95,
+       "lead": 12,
+       "cannot tell": 8,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": -0.57,
+       "lead": 7,
+       "cannot tell": 12,
+       "nothing": 1
+      },
+      "Hx @ 1.0": {
+       "mean": 1.98,
+       "lead": 8,
+       "cannot tell": 12,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": -32.77,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 0.5": {
+       "mean": -39.26,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 2.0": {
+       "mean": -54.93,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 1.0": {
+       "mean": -44.13,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      }
+     }
+    },
+    "4 family overall, calibrated (changed?)": {
+     "marks": {
+      "lead if above": 6.045,
+      "nothing if below": -4.209
+     },
+     "test half": {
+      "none": {
+       "mean": 0.26,
+       "low": -6.61,
+       "high": 7.34,
+       "lead": 1,
+       "cannot tell": 18,
+       "nothing": 1
+      },
+      "P": {
+       "mean": -68.47,
+       "low": -83.41,
+       "high": -56.5,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R": {
+       "mean": 13.4,
+       "low": 6.31,
+       "high": 21.47,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc": {
+       "mean": -65.75,
+       "low": -82.51,
+       "high": -52.09,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx": {
+       "mean": 13.39,
+       "low": 4.43,
+       "high": 19.37,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": 13.4,
+       "low": 6.31,
+       "high": 21.47,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": -68.47,
+       "low": -83.41,
+       "high": -56.5,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 25": {
+       "mean": -57.54,
+       "low": -82.59,
+       "high": -40.44,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 50": {
+       "mean": -39.01,
+       "low": -63.2,
+       "high": -21.3,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 75": {
+       "mean": -8.24,
+       "low": -25.04,
+       "high": 7.55,
+       "lead": 1,
+       "cannot tell": 5,
+       "nothing": 14
+      },
+      "R+Hx 25": {
+       "mean": 13.54,
+       "low": 1.91,
+       "high": 21.31,
+       "lead": 18,
+       "cannot tell": 2,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 13.49,
+       "low": 4.11,
+       "high": 21.66,
+       "lead": 18,
+       "cannot tell": 2,
+       "nothing": 0
+      },
+      "R+Hx 75": {
+       "mean": 13.28,
+       "low": 5.51,
+       "high": 21.54,
+       "lead": 18,
+       "cannot tell": 2,
+       "nothing": 0
+      },
+      "R+P 25": {
+       "mean": -58.02,
+       "low": -71.35,
+       "high": -44.35,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 50": {
+       "mean": -39.63,
+       "low": -54.59,
+       "high": -24.17,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 75": {
+       "mean": -8.56,
+       "low": -24.71,
+       "high": 7.1,
+       "lead": 1,
+       "cannot tell": 4,
+       "nothing": 15
+      },
+      "Hc+P 25": {
+       "mean": -67.9,
+       "low": -84.58,
+       "high": -55.54,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 50": {
+       "mean": -70.12,
+       "low": -93.19,
+       "high": -56.08,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 75": {
+       "mean": -66.63,
+       "low": -87.8,
+       "high": -55.45,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 25": {
+       "mean": -52.61,
+       "low": -67.12,
+       "high": -37.91,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 50": {
+       "mean": -29.99,
+       "low": -47.35,
+       "high": -13.88,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 75": {
+       "mean": -4.39,
+       "low": -23.46,
+       "high": 6.83,
+       "lead": 1,
+       "cannot tell": 11,
+       "nothing": 8
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": 0.2,
+       "lead": 0,
+       "cannot tell": 20,
+       "nothing": 0
+      },
+      "none @ 0.5": {
+       "mean": -0.24,
+       "lead": 0,
+       "cannot tell": 19,
+       "nothing": 1
+      },
+      "none @ 2.0": {
+       "mean": 0.55,
+       "lead": 5,
+       "cannot tell": 10,
+       "nothing": 5
+      },
+      "none @ 1.0": {
+       "mean": 0.26,
+       "lead": 1,
+       "cannot tell": 18,
+       "nothing": 1
+      },
+      "R @ 0.0": {
+       "mean": 18.38,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 0.5": {
+       "mean": 14.39,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 2.0": {
+       "mean": 6.69,
+       "lead": 9,
+       "cannot tell": 11,
+       "nothing": 0
+      },
+      "R @ 1.0": {
+       "mean": 13.4,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "P @ 0.0": {
+       "mean": -51.19,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.5": {
+       "mean": -59.4,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 2.0": {
+       "mean": -85.86,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 1.0": {
+       "mean": -68.47,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.0": {
+       "mean": -48.7,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.5": {
+       "mean": -58.27,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 2.0": {
+       "mean": -85.21,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 1.0": {
+       "mean": -65.75,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx @ 0.0": {
+       "mean": 18.68,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 15.94,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": 6.63,
+       "lead": 12,
+       "cannot tell": 7,
+       "nothing": 1
+      },
+      "Hx @ 1.0": {
+       "mean": 13.39,
+       "lead": 19,
+       "cannot tell": 1,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": -51.19,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 0.5": {
+       "mean": -59.4,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 2.0": {
+       "mean": -85.86,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 1.0": {
+       "mean": -68.47,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      }
+     }
+    },
+    "4b family overall, raw tie2 figure (changed?)": {
+     "marks": {
+      "lead if above": -4.131,
+      "nothing if below": -7.135
+     },
+     "test half": {
+      "none": {
+       "mean": -17.09,
+       "low": -25.91,
+       "high": -7.88,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P": {
+       "mean": -198.34,
+       "low": -234.41,
+       "high": -165.49,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R": {
+       "mean": 25.33,
+       "low": 19.6,
+       "high": 35.58,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hc": {
+       "mean": -190.61,
+       "low": -227.49,
+       "high": -154.17,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx": {
+       "mean": 24.64,
+       "low": 13.68,
+       "high": 38.68,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revR": {
+       "mean": 25.33,
+       "low": 19.6,
+       "high": 35.58,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP": {
+       "mean": -198.34,
+       "low": -234.41,
+       "high": -165.49,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 25": {
+       "mean": -167.22,
+       "low": -225.03,
+       "high": -134.06,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 50": {
+       "mean": -119.42,
+       "low": -170.2,
+       "high": -80.01,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hc 75": {
+       "mean": -46.16,
+       "low": -91.97,
+       "high": -16.53,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+Hx 25": {
+       "mean": 25.43,
+       "low": 14.37,
+       "high": 37.49,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 50": {
+       "mean": 25.94,
+       "low": 12.71,
+       "high": 37.63,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+Hx 75": {
+       "mean": 25.02,
+       "low": 12.92,
+       "high": 36.62,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R+P 25": {
+       "mean": -168.72,
+       "low": -198.68,
+       "high": -131.8,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 50": {
+       "mean": -124.91,
+       "low": -160.75,
+       "high": -88.22,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R+P 75": {
+       "mean": -49.17,
+       "low": -94.37,
+       "high": -18.71,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 25": {
+       "mean": -198.7,
+       "low": -237.4,
+       "high": -160.7,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 50": {
+       "mean": -199.01,
+       "low": -247.46,
+       "high": -160.83,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc+P 75": {
+       "mean": -194.24,
+       "low": -233.94,
+       "high": -162.35,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 25": {
+       "mean": -151.0,
+       "low": -171.73,
+       "high": -110.31,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 50": {
+       "mean": -89.97,
+       "low": -118.11,
+       "high": -54.19,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx+P 75": {
+       "mean": -21.77,
+       "low": -53.01,
+       "high": 4.21,
+       "lead": 2,
+       "cannot tell": 1,
+       "nothing": 17
+      }
+     },
+     "background strength (test seeds)": {
+      "none @ 0.0": {
+       "mean": -0.03,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "none @ 0.5": {
+       "mean": -5.24,
+       "lead": 6,
+       "cannot tell": 10,
+       "nothing": 4
+      },
+      "none @ 2.0": {
+       "mean": -51.53,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "none @ 1.0": {
+       "mean": -17.09,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "R @ 0.0": {
+       "mean": 38.42,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 0.5": {
+       "mean": 31.13,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "R @ 2.0": {
+       "mean": 9.55,
+       "lead": 19,
+       "cannot tell": 0,
+       "nothing": 1
+      },
+      "R @ 1.0": {
+       "mean": 25.33,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "P @ 0.0": {
+       "mean": -124.42,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 0.5": {
+       "mean": -159.24,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 2.0": {
+       "mean": -274.23,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "P @ 1.0": {
+       "mean": -198.34,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.0": {
+       "mean": -118.42,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 0.5": {
+       "mean": -152.68,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 2.0": {
+       "mean": -269.86,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hc @ 1.0": {
+       "mean": -190.61,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "Hx @ 0.0": {
+       "mean": 39.34,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 0.5": {
+       "mean": 32.56,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "Hx @ 2.0": {
+       "mean": 7.37,
+       "lead": 15,
+       "cannot tell": 2,
+       "nothing": 3
+      },
+      "Hx @ 1.0": {
+       "mean": 24.64,
+       "lead": 20,
+       "cannot tell": 0,
+       "nothing": 0
+      },
+      "revP @ 0.0": {
+       "mean": -124.42,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 0.5": {
+       "mean": -159.24,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 2.0": {
+       "mean": -274.23,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      },
+      "revP @ 1.0": {
+       "mean": -198.34,
+       "lead": 0,
+       "cannot tell": 0,
+       "nothing": 20
+      }
+     }
+    }
+   },
+   "5 share of rule mixed with habit": {
+    "mark: a part does not fade if the fraction fading is below": 0.281,
+    "none": {
+     "fraction fading, mean": -0.098,
+     "said 'a part does not fade'": 18,
+     "of": 20
+    },
+    "P": {
+     "fraction fading, mean": -0.012,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R": {
+     "fraction fading, mean": 0.025,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hc": {
+     "fraction fading, mean": 0.477,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "Hx": {
+     "fraction fading, mean": 0.362,
+     "said 'a part does not fade'": 1,
+     "of": 20
+    },
+    "revR": {
+     "fraction fading, mean": 0.551,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "revP": {
+     "fraction fading, mean": 0.87,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "R+Hc 25": {
+     "fraction fading, mean": 0.434,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "R+Hc 50": {
+     "fraction fading, mean": 0.367,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "R+Hc 75": {
+     "fraction fading, mean": 0.255,
+     "said 'a part does not fade'": 14,
+     "of": 20
+    },
+    "R+Hx 25": {
+     "fraction fading, mean": 0.285,
+     "said 'a part does not fade'": 8,
+     "of": 20
+    },
+    "R+Hx 50": {
+     "fraction fading, mean": 0.208,
+     "said 'a part does not fade'": 19,
+     "of": 20
+    },
+    "R+Hx 75": {
+     "fraction fading, mean": 0.124,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R+P 25": {
+     "fraction fading, mean": -0.012,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R+P 50": {
+     "fraction fading, mean": -0.012,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "R+P 75": {
+     "fraction fading, mean": -0.002,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hc+P 25": {
+     "fraction fading, mean": 0.1,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hc+P 50": {
+     "fraction fading, mean": 0.208,
+     "said 'a part does not fade'": 19,
+     "of": 20
+    },
+    "Hc+P 75": {
+     "fraction fading, mean": 0.33,
+     "said 'a part does not fade'": 0,
+     "of": 20
+    },
+    "Hx+P 25": {
+     "fraction fading, mean": 0.044,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hx+P 50": {
+     "fraction fading, mean": 0.095,
+     "said 'a part does not fade'": 20,
+     "of": 20
+    },
+    "Hx+P 75": {
+     "fraction fading, mean": 0.187,
+     "said 'a part does not fade'": 19,
+     "of": 20
+    }
+   },
+   "averages, test half": {
+    "none": {
+     "link": 1.202,
+     "link_narrow": 1.196,
+     "link_wide": 1.208,
+     "theta_narrow": 0.429,
+     "theta_wide": 0.457,
+     "share_same": 1.098,
+     "fam_narrow_cal": 0.231,
+     "fam_wide_cal": -0.118,
+     "fam_all_dll": -17.086,
+     "fam_all_cal": 0.255
+    },
+    "P": {
+     "link": 1.688,
+     "link_narrow": 1.691,
+     "link_wide": 1.686,
+     "theta_narrow": 2.138,
+     "theta_wide": 2.162,
+     "share_same": 1.012,
+     "fam_narrow_cal": -33.774,
+     "fam_wide_cal": -33.992,
+     "fam_all_dll": -198.341,
+     "fam_all_cal": -68.474
+    },
+    "R": {
+     "link": 1.661,
+     "link_narrow": 1.67,
+     "link_wide": 1.652,
+     "theta_narrow": 1.595,
+     "theta_wide": 1.55,
+     "share_same": 0.975,
+     "fam_narrow_cal": 3.021,
+     "fam_wide_cal": 3.317,
+     "fam_all_dll": 25.333,
+     "fam_all_cal": 13.401
+    },
+    "Hc": {
+     "link": 1.687,
+     "link_narrow": 1.771,
+     "link_wide": 1.554,
+     "theta_narrow": 2.823,
+     "theta_wide": 1.477,
+     "share_same": 0.523,
+     "fam_narrow_cal": -43.27,
+     "fam_wide_cal": -18.507,
+     "fam_all_dll": -190.606,
+     "fam_all_cal": -65.748
+    },
+    "Hx": {
+     "link": 1.666,
+     "link_narrow": 1.752,
+     "link_wide": 1.546,
+     "theta_narrow": 1.916,
+     "theta_wide": 1.221,
+     "share_same": 0.638,
+     "fam_narrow_cal": 4.288,
+     "fam_wide_cal": 2.306,
+     "fam_all_dll": 24.636,
+     "fam_all_cal": 13.387
+    },
+    "revR": {
+     "link": 1.661,
+     "link_narrow": 1.695,
+     "link_wide": 1.466,
+     "theta_narrow": 2.03,
+     "theta_wide": 0.91,
+     "share_same": 0.449,
+     "fam_narrow_cal": 1.855,
+     "fam_wide_cal": 4.403,
+     "fam_all_dll": 25.333,
+     "fam_all_cal": 13.401
+    },
+    "revP": {
+     "link": 1.688,
+     "link_narrow": 1.463,
+     "link_wide": 1.242,
+     "theta_narrow": 3.066,
+     "theta_wide": 0.399,
+     "share_same": 0.13,
+     "fam_narrow_cal": -43.573,
+     "fam_wide_cal": 0.562,
+     "fam_all_dll": -198.341,
+     "fam_all_cal": -68.474
+    },
+    "R+Hc 25": {
+     "link": 1.69,
+     "link_narrow": 1.766,
+     "link_wide": 1.575,
+     "theta_narrow": 2.748,
+     "theta_wide": 1.556,
+     "share_same": 0.566,
+     "fam_narrow_cal": -40.064,
+     "fam_wide_cal": -13.261,
+     "fam_all_dll": -167.224,
+     "fam_all_cal": -57.539
+    },
+    "R+Hc 50": {
+     "link": 1.689,
+     "link_narrow": 1.755,
+     "link_wide": 1.597,
+     "theta_narrow": 2.593,
+     "theta_wide": 1.642,
+     "share_same": 0.634,
+     "fam_narrow_cal": -31.951,
+     "fam_wide_cal": -5.665,
+     "fam_all_dll": -119.422,
+     "fam_all_cal": -39.009
+    },
+    "R+Hc 75": {
+     "link": 1.69,
+     "link_narrow": 1.737,
+     "link_wide": 1.632,
+     "theta_narrow": 2.401,
+     "theta_wide": 1.786,
+     "share_same": 0.745,
+     "fam_narrow_cal": -14.633,
+     "fam_wide_cal": 5.106,
+     "fam_all_dll": -46.163,
+     "fam_all_cal": -8.244
+    },
+    "R+Hx 25": {
+     "link": 1.668,
+     "link_narrow": 1.737,
+     "link_wide": 1.58,
+     "theta_narrow": 1.849,
+     "theta_wide": 1.321,
+     "share_same": 0.716,
+     "fam_narrow_cal": 3.898,
+     "fam_wide_cal": 2.238,
+     "fam_all_dll": 25.43,
+     "fam_all_cal": 13.539
+    },
+    "R+Hx 50": {
+     "link": 1.666,
+     "link_narrow": 1.717,
+     "link_wide": 1.606,
+     "theta_narrow": 1.771,
+     "theta_wide": 1.399,
+     "share_same": 0.792,
+     "fam_narrow_cal": 3.795,
+     "fam_wide_cal": 2.657,
+     "fam_all_dll": 25.94,
+     "fam_all_cal": 13.493
+    },
+    "R+Hx 75": {
+     "link": 1.663,
+     "link_narrow": 1.695,
+     "link_wide": 1.629,
+     "theta_narrow": 1.686,
+     "theta_wide": 1.472,
+     "share_same": 0.876,
+     "fam_narrow_cal": 3.367,
+     "fam_wide_cal": 3.014,
+     "fam_all_dll": 25.022,
+     "fam_all_cal": 13.278
+    },
+    "R+P 25": {
+     "link": 1.688,
+     "link_narrow": 1.689,
+     "link_wide": 1.687,
+     "theta_narrow": 2.12,
+     "theta_wide": 2.143,
+     "share_same": 1.012,
+     "fam_narrow_cal": -29.321,
+     "fam_wide_cal": -28.063,
+     "fam_all_dll": -168.717,
+     "fam_all_cal": -58.024
+    },
+    "R+P 50": {
+     "link": 1.688,
+     "link_narrow": 1.689,
+     "link_wide": 1.687,
+     "theta_narrow": 2.106,
+     "theta_wide": 2.13,
+     "share_same": 1.012,
+     "fam_narrow_cal": -20.38,
+     "fam_wide_cal": -19.975,
+     "fam_all_dll": -124.915,
+     "fam_all_cal": -39.634
+    },
+    "R+P 75": {
+     "link": 1.687,
+     "link_narrow": 1.689,
+     "link_wide": 1.685,
+     "theta_narrow": 2.076,
+     "theta_wide": 2.079,
+     "share_same": 1.002,
+     "fam_narrow_cal": -5.082,
+     "fam_wide_cal": -5.713,
+     "fam_all_dll": -49.171,
+     "fam_all_cal": -8.557
+    },
+    "Hc+P 25": {
+     "link": 1.69,
+     "link_narrow": 1.711,
+     "link_wide": 1.668,
+     "theta_narrow": 2.268,
+     "theta_wide": 2.039,
+     "share_same": 0.9,
+     "fam_narrow_cal": -36.743,
+     "fam_wide_cal": -31.292,
+     "fam_all_dll": -198.699,
+     "fam_all_cal": -67.9
+    },
+    "Hc+P 50": {
+     "link": 1.689,
+     "link_narrow": 1.728,
+     "link_wide": 1.644,
+     "theta_narrow": 2.4,
+     "theta_wide": 1.899,
+     "share_same": 0.792,
+     "fam_narrow_cal": -37.817,
+     "fam_wide_cal": -29.138,
+     "fam_all_dll": -199.008,
+     "fam_all_cal": -70.119
+    },
+    "Hc+P 75": {
+     "link": 1.686,
+     "link_narrow": 1.745,
+     "link_wide": 1.608,
+     "theta_narrow": 2.551,
+     "theta_wide": 1.709,
+     "share_same": 0.67,
+     "fam_narrow_cal": -39.169,
+     "fam_wide_cal": -24.417,
+     "fam_all_dll": -194.24,
+     "fam_all_cal": -66.634
+    },
+    "Hx+P 25": {
+     "link": 1.692,
+     "link_narrow": 1.705,
+     "link_wide": 1.68,
+     "theta_narrow": 2.076,
+     "theta_wide": 1.983,
+     "share_same": 0.956,
+     "fam_narrow_cal": -26.777,
+     "fam_wide_cal": -27.215,
+     "fam_all_dll": -151.002,
+     "fam_all_cal": -52.606
+    },
+    "Hx+P 50": {
+     "link": 1.684,
+     "link_narrow": 1.708,
+     "link_wide": 1.659,
+     "theta_narrow": 1.949,
+     "theta_wide": 1.762,
+     "share_same": 0.905,
+     "fam_narrow_cal": -13.589,
+     "fam_wide_cal": -17.915,
+     "fam_all_dll": -89.973,
+     "fam_all_cal": -29.986
+    },
+    "Hx+P 75": {
+     "link": 1.685,
+     "link_narrow": 1.728,
+     "link_wide": 1.635,
+     "theta_narrow": 1.926,
+     "theta_wide": 1.564,
+     "share_same": 0.813,
+     "fam_narrow_cal": -0.225,
+     "fam_wide_cal": -6.237,
+     "fam_all_dll": -21.767,
+     "fam_all_cal": -4.391
+    }
+   }
+  }
+ }
+}

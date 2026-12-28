@@ -1,0 +1,203 @@
+{
+ "all": {
+  "target": {
+   "words": 27455,
+   "different words": 6053,
+   "one-off share of different words": 0.686,
+   "one-off share of all words": 0.151,
+   "top word share": 0.0221
+  },
+  "setting": {
+   "new": 0.03,
+   "exact": 0.35,
+   "mut": 0.05
+  },
+  "distance": 0.697,
+  "tuning seed 999": {
+   "words": 27455,
+   "different words": 7117,
+   "one-off share of different words": 0.593,
+   "one-off share of all words": 0.154,
+   "top word share": 0.0254
+  },
+  "proof seeds 1 and 2": [
+   {
+    "words": 27455,
+    "different words": 6657,
+    "one-off share of different words": 0.598,
+    "one-off share of all words": 0.145,
+    "top word share": 0.0217
+   },
+   {
+    "words": 27455,
+    "different words": 7782,
+    "one-off share of different words": 0.598,
+    "one-off share of all words": 0.17,
+    "top word share": 0.0208
+   }
+  ],
+  "old project maker (controls.self_copy), seed 1": {
+   "words": 27455,
+   "different words": 15871,
+   "one-off share of different words": 0.692,
+   "one-off share of all words": 0.4,
+   "top word share": 0.0013
+  },
+  "Timm-Schinner-like maker, seed 1": {
+   "words": 27455,
+   "different words": 7840,
+   "one-off share of different words": 0.751,
+   "one-off share of all words": 0.214,
+   "top word share": 0.035
+  }
+ },
+ "Currier A": {
+  "target": {
+   "words": 8227,
+   "different words": 2690,
+   "one-off share of different words": 0.711,
+   "one-off share of all words": 0.232,
+   "top word share": 0.0442
+  },
+  "setting": {
+   "new": 0.06,
+   "exact": 0.35,
+   "mut": 0.15
+  },
+  "distance": 0.623,
+  "tuning seed 999": {
+   "words": 8227,
+   "different words": 2967,
+   "one-off share of different words": 0.616,
+   "one-off share of all words": 0.222,
+   "top word share": 0.04
+  },
+  "proof seeds 1 and 2": [
+   {
+    "words": 8227,
+    "different words": 2862,
+    "one-off share of different words": 0.592,
+    "one-off share of all words": 0.206,
+    "top word share": 0.023
+   },
+   {
+    "words": 8227,
+    "different words": 3176,
+    "one-off share of different words": 0.602,
+    "one-off share of all words": 0.232,
+    "top word share": 0.025
+   }
+  ],
+  "old project maker (controls.self_copy), seed 1": {
+   "words": 8227,
+   "different words": 5027,
+   "one-off share of different words": 0.697,
+   "one-off share of all words": 0.426,
+   "top word share": 0.0024
+  },
+  "Timm-Schinner-like maker, seed 1": {
+   "words": 8227,
+   "different words": 3056,
+   "one-off share of different words": 0.766,
+   "one-off share of all words": 0.285,
+   "top word share": 0.0316
+  }
+ },
+ "Currier B": {
+  "target": {
+   "words": 18714,
+   "different words": 4158,
+   "one-off share of different words": 0.682,
+   "one-off share of all words": 0.152,
+   "top word share": 0.0213
+  },
+  "setting": {
+   "new": 0.06,
+   "exact": 0.35,
+   "mut": 0.05
+  },
+  "distance": 0.76,
+  "tuning seed 999": {
+   "words": 18714,
+   "different words": 4039,
+   "one-off share of different words": 0.578,
+   "one-off share of all words": 0.125,
+   "top word share": 0.0325
+  },
+  "proof seeds 1 and 2": [
+   {
+    "words": 18714,
+    "different words": 3416,
+    "one-off share of different words": 0.561,
+    "one-off share of all words": 0.102,
+    "top word share": 0.0418
+   },
+   {
+    "words": 18714,
+    "different words": 3865,
+    "one-off share of different words": 0.567,
+    "one-off share of all words": 0.117,
+    "top word share": 0.0364
+   }
+  ],
+  "old project maker (controls.self_copy), seed 1": {
+   "words": 18714,
+   "different words": 11297,
+   "one-off share of different words": 0.707,
+   "one-off share of all words": 0.427,
+   "top word share": 0.0015
+  },
+  "Timm-Schinner-like maker, seed 1": {
+   "words": 18714,
+   "different words": 6449,
+   "one-off share of different words": 0.768,
+   "one-off share of all words": 0.265,
+   "top word share": 0.0333
+  }
+ },
+ "herbal": {
+  "setting": {
+   "new": 0.06,
+   "exact": 0.35,
+   "mut": 0.15
+  },
+  "target": "Currier A list (no herbal list kept)",
+  "proof seeds 1 and 2": [
+   {
+    "words": 8376,
+    "different words": 3040,
+    "one-off share of different words": 0.603,
+    "one-off share of all words": 0.219,
+    "top word share": 0.0244
+   },
+   {
+    "words": 8376,
+    "different words": 2787,
+    "one-off share of different words": 0.576,
+    "one-off share of all words": 0.192,
+    "top word share": 0.027
+   }
+  ],
+  "old project maker (controls.self_copy), seed 1": {
+   "words": 8376,
+   "different words": 5137,
+   "one-off share of different words": 0.694,
+   "one-off share of all words": 0.425,
+   "top word share": 0.0021
+  },
+  "Timm-Schinner-like maker, seed 1": {
+   "words": 8376,
+   "different words": 3202,
+   "one-off share of different words": 0.761,
+   "one-off share of all words": 0.291,
+   "top word share": 0.0313
+  }
+ },
+ "published copy sample (first 10,800 words)": {
+  "words": 10800,
+  "different words": 2225,
+  "one-off share of different words": 0.54,
+  "one-off share of all words": 0.111,
+  "top word share": 0.0352
+ }
+}

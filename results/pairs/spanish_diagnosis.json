@@ -1,0 +1,706 @@
+{
+ "spanish_1545_medicine_sevillana-medicina.txt": {
+  "class": {
+   "words": 27455,
+   "types_of_words": 3182,
+   "types": 2161,
+   "types shuffle mean": 2172.5,
+   "types score": -0.469,
+   "tokens": 15039,
+   "tokens shuffle mean": 12897.65,
+   "tokens score": 34.201,
+   "rare": 177,
+   "rare shuffle mean": 80.2,
+   "rare score": 18.412,
+   "skip": 1955,
+   "skip shuffle mean": 1868.05,
+   "skip score": 3.994,
+   "order": 0.9432395016151361,
+   "order shuffle mean": 0.89,
+   "order score": 8.144,
+   "meet": 2167,
+   "meet shuffle mean": 2166.65,
+   "meet score": 0.017
+  },
+  "plain": {
+   "words": 27455,
+   "types_of_words": 3182,
+   "types": 2161,
+   "types shuffle mean": 1933.55,
+   "types score": 9.559,
+   "tokens": 15039,
+   "tokens shuffle mean": 9706.3,
+   "tokens score": 75.796,
+   "rare": 177,
+   "rare shuffle mean": 15.35,
+   "rare score": 31.063,
+   "skip": 1955,
+   "skip shuffle mean": 1937.5,
+   "skip score": 0.654,
+   "order": 0.9432395016151361,
+   "order shuffle mean": 0.7579,
+   "order score": 28.549,
+   "meet": 2167,
+   "meet shuffle mean": 1965.35,
+   "meet score": 7.668
+  },
+  "frozen share (class shuffle)": 0.496,
+  "far pairs only in the real text": {
+   "pairs": 754,
+   "with a top-50 word": 639,
+   "uses": 2252
+  },
+  "far pairs only in one class shuffle": {
+   "pairs": 780,
+   "with a top-50 word": 763,
+   "uses": 2389
+  },
+  "far pairs in both": {
+   "pairs": 1407,
+   "with a top-50 word": 1345,
+   "uses": 12874
+  },
+  "uses per far pair, real": 7.0,
+  "uses per far pair, class shuffle": 5.94,
+  "top 12 words with share": [
+   [
+    "y",
+    0.095
+   ],
+   [
+    "de",
+    0.051
+   ],
+   [
+    "que",
+    0.04
+   ],
+   [
+    "la",
+    0.04
+   ],
+   [
+    "en",
+    0.035
+   ],
+   [
+    "el",
+    0.032
+   ],
+   [
+    "es",
+    0.027
+   ],
+   [
+    "los",
+    0.019
+   ],
+   [
+    "son",
+    0.019
+   ],
+   [
+    "las",
+    0.016
+   ],
+   [
+    "por",
+    0.014
+   ],
+   [
+    "del",
+    0.013
+   ]
+  ],
+  "real far pairs used most (uses real / uses in shuffle)": [
+   [
+    "de la",
+    189,
+    166
+   ],
+   [
+    "y de",
+    171,
+    182
+   ],
+   [
+    "y el",
+    135,
+    135
+   ],
+   [
+    "que es",
+    131,
+    119
+   ],
+   [
+    "que non",
+    120,
+    116
+   ],
+   [
+    "grado y",
+    112,
+    103
+   ],
+   [
+    "de los",
+    102,
+    97
+   ],
+   [
+    "que son",
+    102,
+    84
+   ],
+   [
+    "de moler",
+    94,
+    66
+   ],
+   [
+    "y la",
+    93,
+    98
+   ],
+   [
+    "en la",
+    87,
+    84
+   ],
+   [
+    "de las",
+    87,
+    70
+   ]
+  ]
+ },
+ "latin_0030_medicine_celsus.txt": {
+  "class": {
+   "words": 27455,
+   "types_of_words": 6388,
+   "types": 1583,
+   "types shuffle mean": 1205.05,
+   "types score": 14.682,
+   "tokens": 5554,
+   "tokens shuffle mean": 3872.8,
+   "tokens score": 36.183,
+   "rare": 291,
+   "rare shuffle mean": 96.9,
+   "rare score": 25.916,
+   "skip": 1137,
+   "skip shuffle mean": 1026.7,
+   "skip score": 6.113,
+   "order": 0.8833718244803695,
+   "order shuffle mean": 0.7914,
+   "order score": 8.594,
+   "meet": 1732,
+   "meet shuffle mean": 1419.9,
+   "meet score": 11.457
+  },
+  "plain": {
+   "words": 27455,
+   "types_of_words": 6388,
+   "types": 1583,
+   "types shuffle mean": 987.25,
+   "types score": 21.319,
+   "tokens": 5554,
+   "tokens shuffle mean": 2943.5,
+   "tokens score": 42.187,
+   "rare": 291,
+   "rare shuffle mean": 25.05,
+   "rare score": 46.298,
+   "skip": 1137,
+   "skip shuffle mean": 981.2,
+   "skip score": 6.999,
+   "order": 0.8833718244803695,
+   "order shuffle mean": 0.6791,
+   "order score": 15.897,
+   "meet": 1732,
+   "meet shuffle mean": 1222.55,
+   "meet score": 22.297
+  },
+  "frozen share (class shuffle)": 0.356,
+  "far pairs only in the real text": {
+   "pairs": 885,
+   "with a top-50 word": 665,
+   "uses": 2198
+  },
+  "far pairs only in one class shuffle": {
+   "pairs": 530,
+   "with a top-50 word": 502,
+   "uses": 1277
+  },
+  "far pairs in both": {
+   "pairs": 698,
+   "with a top-50 word": 627,
+   "uses": 3392
+  },
+  "uses per far pair, real": 3.53,
+  "uses per far pair, class shuffle": 3.21,
+  "top 12 words with share": [
+   [
+    "est",
+    0.035
+   ],
+   [
+    "et",
+    0.025
+   ],
+   [
+    "si",
+    0.022
+   ],
+   [
+    "in",
+    0.021
+   ],
+   [
+    "vel",
+    0.011
+   ],
+   [
+    "ex",
+    0.011
+   ],
+   [
+    "non",
+    0.01
+   ],
+   [
+    "aut",
+    0.01
+   ],
+   [
+    "sunt",
+    0.008
+   ],
+   [
+    "quae",
+    0.008
+   ],
+   [
+    "neque",
+    0.008
+   ],
+   [
+    "ut",
+    0.007
+   ]
+  ],
+  "real far pairs used most (uses real / uses in shuffle)": [
+   [
+    "est si",
+    69,
+    47
+   ],
+   [
+    "est sed",
+    28,
+    21
+   ],
+   [
+    "at si",
+    28,
+    14
+   ],
+   [
+    "est in",
+    28,
+    25
+   ],
+   [
+    "caput de",
+    28,
+    10
+   ],
+   [
+    "ex toto",
+    27,
+    20
+   ],
+   [
+    "non est",
+    24,
+    18
+   ],
+   [
+    "aut si",
+    24,
+    22
+   ],
+   [
+    "et in",
+    21,
+    19
+   ],
+   [
+    "ex his",
+    21,
+    14
+   ],
+   [
+    "est ut",
+    20,
+    15
+   ],
+   [
+    "si in",
+    20,
+    18
+   ]
+  ]
+ },
+ "german_1350_plants_megenberg-bavarian.txt": {
+  "class": {
+   "words": 27455,
+   "types_of_words": 4334,
+   "types": 1915,
+   "types shuffle mean": 1827.85,
+   "types score": 4.182,
+   "tokens": 10702,
+   "tokens shuffle mean": 9158.05,
+   "tokens score": 26.934,
+   "rare": 176,
+   "rare shuffle mean": 78.75,
+   "rare score": 11.74,
+   "skip": 1845,
+   "skip shuffle mean": 1786.9,
+   "skip score": 3.173,
+   "order": 0.9110539845758355,
+   "order shuffle mean": 0.8421,
+   "order score": 8.383,
+   "meet": 1945,
+   "meet shuffle mean": 1914.5,
+   "meet score": 1.494
+  },
+  "plain": {
+   "words": 27455,
+   "types_of_words": 4334,
+   "types": 1915,
+   "types shuffle mean": 1783.6,
+   "types score": 5.9,
+   "tokens": 10702,
+   "tokens shuffle mean": 7410.25,
+   "tokens score": 64.189,
+   "rare": 176,
+   "rare shuffle mean": 17.85,
+   "rare score": 40.582,
+   "skip": 1845,
+   "skip shuffle mean": 1764.4,
+   "skip score": 2.941,
+   "order": 0.9110539845758355,
+   "order shuffle mean": 0.747,
+   "order score": 18.001,
+   "meet": 1945,
+   "meet shuffle mean": 1847.55,
+   "meet score": 4.529
+  },
+  "frozen share (class shuffle)": 0.539,
+  "far pairs only in the real text": {
+   "pairs": 650,
+   "with a top-50 word": 534,
+   "uses": 1772
+  },
+  "far pairs only in one class shuffle": {
+   "pairs": 569,
+   "with a top-50 word": 553,
+   "uses": 1733
+  },
+  "far pairs in both": {
+   "pairs": 1265,
+   "with a top-50 word": 1205,
+   "uses": 9034
+  },
+  "uses per far pair, real": 5.64,
+  "uses per far pair, class shuffle": 5.07,
+  "top 12 words with share": [
+   [
+    "daz",
+    0.048
+   ],
+   [
+    "und",
+    0.047
+   ],
+   [
+    "der",
+    0.041
+   ],
+   [
+    "ist",
+    0.028
+   ],
+   [
+    "in",
+    0.021
+   ],
+   [
+    "von",
+    0.019
+   ],
+   [
+    "dem",
+    0.018
+   ],
+   [
+    "die",
+    0.018
+   ],
+   [
+    "den",
+    0.016
+   ],
+   [
+    "ain",
+    0.014
+   ],
+   [
+    "diu",
+    0.014
+   ],
+   [
+    "dar",
+    0.012
+   ]
+  ],
+  "real far pairs used most (uses real / uses in shuffle)": [
+   [
+    "dar umb",
+    207,
+    62
+   ],
+   [
+    "ist daz",
+    135,
+    136
+   ],
+   [
+    "in dem",
+    124,
+    117
+   ],
+   [
+    "umb daz",
+    106,
+    106
+   ],
+   [
+    "von dem",
+    103,
+    90
+   ],
+   [
+    "daz ist",
+    100,
+    100
+   ],
+   [
+    "daz der",
+    98,
+    77
+   ],
+   [
+    "daz er",
+    88,
+    86
+   ],
+   [
+    "der ist",
+    76,
+    79
+   ],
+   [
+    "in den",
+    75,
+    61
+   ],
+   [
+    "von der",
+    72,
+    56
+   ],
+   [
+    "und daz",
+    71,
+    72
+   ]
+  ]
+ },
+ "italian_1568_plants_mattioli.txt": {
+  "class": {
+   "words": 27455,
+   "types_of_words": 7049,
+   "types": 1801,
+   "types shuffle mean": 1407.6,
+   "types score": 18.499,
+   "tokens": 7362,
+   "tokens shuffle mean": 4877.35,
+   "tokens score": 45.413,
+   "rare": 265,
+   "rare shuffle mean": 68.3,
+   "rare score": 28.357,
+   "skip": 1380,
+   "skip shuffle mean": 1180.25,
+   "skip score": 10.727,
+   "order": 0.9331896551724138,
+   "order shuffle mean": 0.8131,
+   "order score": 12.876,
+   "meet": 1856,
+   "meet shuffle mean": 1568.55,
+   "meet score": 14.498
+  },
+  "plain": {
+   "words": 27455,
+   "types_of_words": 7049,
+   "types": 1801,
+   "types shuffle mean": 1157.05,
+   "types score": 20.333,
+   "tokens": 7362,
+   "tokens shuffle mean": 3798.15,
+   "tokens score": 45.426,
+   "rare": 265,
+   "rare shuffle mean": 17.75,
+   "rare score": 51.162,
+   "skip": 1380,
+   "skip shuffle mean": 1150.6,
+   "skip score": 8.839,
+   "order": 0.9331896551724138,
+   "order shuffle mean": 0.7021,
+   "order score": 14.361,
+   "meet": 1856,
+   "meet shuffle mean": 1342.7,
+   "meet score": 22.736
+  },
+  "frozen share (class shuffle)": 0.301,
+  "far pairs only in the real text": {
+   "pairs": 1045,
+   "with a top-50 word": 817,
+   "uses": 2958
+  },
+  "far pairs only in one class shuffle": {
+   "pairs": 628,
+   "with a top-50 word": 593,
+   "uses": 1590
+  },
+  "far pairs in both": {
+   "pairs": 756,
+   "with a top-50 word": 719,
+   "uses": 4426
+  },
+  "uses per far pair, real": 4.1,
+  "uses per far pair, class shuffle": 3.44,
+  "top 12 words with share": [
+   [
+    "che",
+    0.038
+   ],
+   [
+    "di",
+    0.031
+   ],
+   [
+    "il",
+    0.024
+   ],
+   [
+    "si",
+    0.016
+   ],
+   [
+    "non",
+    0.016
+   ],
+   [
+    "e",
+    0.015
+   ],
+   [
+    "i",
+    0.014
+   ],
+   [
+    "in",
+    0.013
+   ],
+   [
+    "la",
+    0.013
+   ],
+   [
+    "per",
+    0.011
+   ],
+   [
+    "del",
+    0.011
+   ],
+   [
+    "a",
+    0.011
+   ]
+  ],
+  "real far pairs used most (uses real / uses in shuffle)": [
+   [
+    "che si",
+    76,
+    47
+   ],
+   [
+    "quello che",
+    67,
+    33
+   ],
+   [
+    "che non",
+    63,
+    39
+   ],
+   [
+    "che il",
+    61,
+    47
+   ],
+   [
+    "il quale",
+    46,
+    31
+   ],
+   [
+    "non si",
+    44,
+    31
+   ],
+   [
+    "il che",
+    33,
+    35
+   ],
+   [
+    "non e",
+    32,
+    26
+   ],
+   [
+    "la quale",
+    30,
+    16
+   ],
+   [
+    "oltre a",
+    29,
+    10
+   ],
+   [
+    "che la",
+    29,
+    21
+   ],
+   [
+    "il cinnamomo",
+    29,
+    17
+   ]
+  ]
+ }
+}

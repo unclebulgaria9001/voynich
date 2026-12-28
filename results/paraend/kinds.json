@@ -1,0 +1,77 @@
+{
+ "note": "unplanned, exploratory, not a finding; 'full' here uses letter counts, not the run's widths",
+ "paragraphs_of_3_or_more_lines_by_kind_of_last_line": {
+  "P0 (ordinary)": {
+   "paragraphs": 601,
+   "one_word": 3,
+   "full": 46
+  },
+  "P1 (other paragraph text)": {
+   "paragraphs": 7,
+   "one_word": 0,
+   "full": 0
+  },
+  "Pb (free-floating)": {
+   "paragraphs": 22,
+   "one_word": 4,
+   "full": 4
+  },
+  "Pc (centred)": {
+   "paragraphs": 17,
+   "one_word": 1,
+   "full": 0
+  },
+  "Pr (right-hand)": {
+   "paragraphs": 11,
+   "one_word": 0,
+   "full": 0
+  },
+  "Pt (title)": {
+   "paragraphs": 9,
+   "one_word": 3,
+   "full": 0
+  },
+  "all": {
+   "paragraphs": 667,
+   "one_word": 11,
+   "full": 50
+  }
+ },
+ "the_last_paragraph_on_each_page": {
+  "P0 (ordinary)": {
+   "paragraphs": 170,
+   "one_word": 0,
+   "full": 12
+  },
+  "P1 (other paragraph text)": {
+   "paragraphs": 5,
+   "one_word": 0,
+   "full": 0
+  },
+  "Pb (free-floating)": {
+   "paragraphs": 6,
+   "one_word": 1,
+   "full": 0
+  },
+  "Pc (centred)": {
+   "paragraphs": 14,
+   "one_word": 1,
+   "full": 0
+  },
+  "Pr (right-hand)": {
+   "paragraphs": 5,
+   "one_word": 0,
+   "full": 0
+  },
+  "Pt (title)": {
+   "paragraphs": 4,
+   "one_word": 1,
+   "full": 0
+  },
+  "all": {
+   "paragraphs": 204,
+   "one_word": 3,
+   "full": 12
+  }
+ }
+}

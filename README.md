@@ -67,8 +67,8 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   mean the text was shaped while it was written, but we have measured only one real scribe for comparison, so it says
   nothing yet about a message ([PARAEND-RESULT.md](PARAEND-RESULT.md)).
 - Real medieval scribes, counted the same way: some avoid a lone last word and some do not, so that habit alone
-  proves little. Those who avoid it fill the last line; the Voynich manuscript has few full last lines as well, which
-  none of nine real scribes shows. That last point was seen after the run and is not yet tested
+  proves little. Those who avoid it fill the last line; the Voynich manuscript has few full last lines as well. The
+  real scribes were formal hands ending chapters, so this is not a like-for-like comparison and is not a finding
   ([SCRIBES-RESULT.md](SCRIBES-RESULT.md)).
 - An outside review by one AI model of the whole record, 28 December 2026, found the two Round 21 faults above and
   judged several of our verdict words too strong. Its answers are in [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md).
@@ -481,8 +481,9 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [SCRIBES-PLAN.md](SCRIBES-PLAN.md) | The plan, published first: do real medieval copyists avoid ending a paragraph on one word? |
 | [SCRIBES-RESULT.md](SCRIBES-RESULT.md) | The result: a weak lead. Two of three groups of real scribes do not avoid it, but the one large scribe does. Real scribes fill their last lines; the Voynich manuscript rarely does |
 | [PROOFS-NOT-RUN.md](PROOFS-NOT-RUN.md) | Five tests we built, tried on made-up texts and stopped before the manuscript (chosen or changed by word pairs and by spacing, returns, far pairs, fixed or shaped), and why each stopped |
-| [EYECHECK.md](EYECHECK.md) | A sheet for a person: 70 places to check paragraph ends against the photographs. Not yet filled in |
+| [EYECHECK.md](EYECHECK.md) | A sheet for a person: 15 pages and 11 one-word lines to check against the photographs. Not yet filled in |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
+| [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md) | A third outside review by a fresh instance of the same AI model, given the inputs, code and outputs: pictures as part of a lock, the last page, labels, the paragraph-end work, a code check, its odds and what to do next, with what we did about each fault |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
 | [PANEL-ROUND14.md](PANEL-ROUND14.md) | Twelve AI models asked how to tell a true decoding from a false one: the count of where they agree, and every answer in full |

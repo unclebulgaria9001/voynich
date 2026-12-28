@@ -1,5 +1,7 @@
 # Paragraph ends: the result
 
+*Correction, 28 December 2026 (third outside review, [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md)): the count below treats every kind of last line alike. The typed copy marks some last lines as a title, a centred line, a right-hand line or a free-floating line, and 8 of the 11 one-word endings are of those kinds. Among ordinary last lines it is 3 of 601 (`src/paraend_kinds.py`, `results/paraend/kinds.json`; an unplanned re-count, not a new test). So the habit is stronger than the page says, and reading 3 below was wrong to say titles would drop out of the count: they are in it. Also, the ink check reads a word-position file kept outside this repository and outside the loader (open pages only, ink columns only); it cannot be repeated by others, and it does not check where paragraphs end.*
+
 *Follow-up, 28 December 2026: real medieval scribes have now been counted the same way ([SCRIBES-RESULT.md](SCRIBES-RESULT.md)). Some avoid a lone last word and some do not, so the lone-word figure alone proves little; the scarce full last lines look like the more unusual part.*
 
 *Measured once on 28 December 2026, 06:38 UTC, by the plan published first ([PARAEND-PLAN.md](PARAEND-PLAN.md); the

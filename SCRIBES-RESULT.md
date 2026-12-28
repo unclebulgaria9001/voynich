@@ -8,7 +8,7 @@ The rule fixed in advance gives the word **lead**: 2 of the 3 groups of real scr
 
 It is a weak lead, and here is why, in plain words:
 
-- The one scribe big enough to stand alone does avoid them, almost as strongly as the Voynich manuscript.
+- The one scribe big enough to stand alone does avoid them, about half as strongly as the Voynich manuscript (0.31 of expected against 0.15).
 - So a real copyist of a real text can have this habit. The habit alone cannot tell a message from no message.
 - What still sets the Voynich manuscript apart is something else: its last lines are rarely full. Real scribes who avoid a lone last word do it by filling the last line.
 
@@ -57,7 +57,7 @@ Share of paragraphs whose last line is full, or nearly (at least 0.9 of a normal
 
 Seven of the nine real scribes have more full last lines than a text that just runs out, most of them far more. They filled the last line, by stretching, by adding line fillers, or by letting the heading follow on the same row. The scribe who avoids lone words (group 1) does it this way.
 
-The Voynich manuscript goes the other way: fewer full last lines than expected, and fewer one-word ones too. Its last lines bunch in the middle of the line. None of the nine real scribes shows that pair of habits.
+The Voynich manuscript goes the other way: fewer full last lines than expected, and fewer one-word ones too. Its last lines bunch in the middle of the line. None of the nine real scribes shows that pair of habits. But this sets unlike beside unlike: these are formal book hands ending chapters, most with a red heading, and the Voynich paragraphs are short ones in what looks like a working book. An outside review ([REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md)) says not to carry the comparison forward until like is set beside like, and we agree.
 
 This comparison was **not** in the plan's rule. It is a thing seen after the run, so it is an idea to test, not a finding.
 

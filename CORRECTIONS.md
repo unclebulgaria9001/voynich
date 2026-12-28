@@ -100,5 +100,12 @@ The quotes were nearly all exact. Two were credited to the wrong file. The mergi
 - STATUS.md and SUMMARY.md said verbose-cipher and code-book texts "have not been tried yet". NEIGHREP.md tried them the same day, and none gave the 1.45. Both pages now say so.
 - README.md said the page spelling leans are in the ink. STROKES.md checked two of the four. README.md now says two.
 - TRIED.csv row 336 says scribe 2's habits change between sections. HANDS2.md now says we cannot tell. The old row stays as it was, and a new row 350 corrects it.
+- PARAEND-RESULT.md counted title, centred, right-hand and free-floating lines as ordinary last lines (the plan never mentioned line kinds). 8 of the 11 one-word endings are such lines; among ordinary last lines it is 3 of 601. It also said titles "would drop out of the count"; they are in it. Found by the third outside review, confirmed with `src/paraend_kinds.py`. A note is at the top of the page.
+- The ink check in `src/paraend_ms.py` and `src/paraend_ink.py` reads a word-position file kept outside this repository, not through the loader. It holds open pages only and only its ink columns are used, but the read is not logged and others cannot repeat it. STATUS.md also said the ink widths "agree"; they use the same paragraph marks, so they do not check where paragraphs end.
+- The run-once guards of `paraend_ms.py`, `pairs_ms.py`, `returns_ms.py` and `tie3_ms.py` only check that a result file is absent, so a crash after reading would allow a second run. None was run twice. Three of them were never run at all.
+- PROOFS-NOT-RUN.md, test 5: the row "copyist who adds or drops a small word: 2 of 20" was the maker that stretches lines to full. Relabelled. Test 4 was stopped against its own rule written first; to be planned again.
+- SCRIBES-RESULT.md said the large scribe avoids lone last words "almost as strongly" as the manuscript; it is about half as strongly. README.md and SCRIBES-RESULT.md set formal chapter ends beside short working paragraphs; both now say that is not like for like.
+- EYECHECK.md gave line numbers that counted labels (off by up to 134 on 12 rows) and drew from paragraphs of 2 or more lines. Redrawn.
+- The loader leaves out the last page (f116v) and loose text unless asked, so "whole book" counts do not include them.
 
 AI wrote and ran this, and no person has checked it.
