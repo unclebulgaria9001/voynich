@@ -1,0 +1,245 @@
+{
+ "finder, same words": 0.948,
+ "95 in 100 range": [
+  0.925,
+  0.969
+ ],
+ "simple counts, same words": 0.7,
+ "passed": {
+  "tells message from no message": true,
+  "false alarms": true,
+  "wrong 'no message'": true
+ },
+ "kinds it sees well": [
+  "list over lines",
+  "many signs, copying clerk",
+  "message in filler, 100%",
+  "message in filler, 50%",
+  "odd order",
+  "set places, a word for a word",
+  "shortened",
+  "sign groups, spaces ignored",
+  "sign groups, spaces real",
+  "spelling choice, every 1",
+  "spelling choice, every 2",
+  "syllables",
+  "word code"
+ ],
+ "table": {
+  "message": {
+   "list over lines": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.726,
+    "finder, all": 1.0
+   },
+   "many signs, copying clerk": {
+    "books": 20,
+    "said message": 18,
+    "said cannot tell": 2,
+    "said no message": 0,
+    "finder, same words": 0.998,
+    "simple counts, same words": 0.741,
+    "finder, all": 0.993
+   },
+   "message in filler, 10%": {
+    "books": 20,
+    "said message": 7,
+    "said cannot tell": 9,
+    "said no message": 4,
+    "finder, same words": 0.74,
+    "simple counts, same words": 0.79,
+    "finder, all": 0.746
+   },
+   "message in filler, 100%": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.623,
+    "finder, all": 1.0
+   },
+   "message in filler, 25%": {
+    "books": 20,
+    "said message": 7,
+    "said cannot tell": 12,
+    "said no message": 1,
+    "finder, same words": 0.869,
+    "simple counts, same words": 0.881,
+    "finder, all": 0.872
+   },
+   "message in filler, 50%": {
+    "books": 20,
+    "said message": 19,
+    "said cannot tell": 1,
+    "said no message": 0,
+    "finder, same words": 0.995,
+    "simple counts, same words": 0.826,
+    "finder, all": 0.997
+   },
+   "odd order": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.629,
+    "finder, all": 1.0
+   },
+   "set places, a word for a letter": {
+    "books": 4,
+    "said message": 2,
+    "said cannot tell": 1,
+    "said no message": 1,
+    "finder, same words": 0.683,
+    "simple counts, same words": 0.601,
+    "finder, all": 0.693
+   },
+   "set places, a word for a word": {
+    "books": 6,
+    "said message": 6,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.943,
+    "finder, all": 1.0
+   },
+   "shortened": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.671,
+    "finder, all": 0.998
+   },
+   "sign groups, spaces ignored": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 0.998,
+    "simple counts, same words": 0.609,
+    "finder, all": 0.997
+   },
+   "sign groups, spaces real": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.571,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 1": {
+    "books": 5,
+    "said message": 5,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.573,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 2": {
+    "books": 5,
+    "said message": 5,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.488,
+    "finder, all": 1.0
+   },
+   "spelling choice, every 4": {
+    "books": 10,
+    "said message": 4,
+    "said cannot tell": 4,
+    "said no message": 2,
+    "finder, same words": 0.683,
+    "simple counts, same words": 0.668,
+    "finder, all": 0.681
+   },
+   "syllables": {
+    "books": 10,
+    "said message": 10,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.745,
+    "finder, all": 1.0
+   },
+   "word code": {
+    "books": 20,
+    "said message": 20,
+    "said cannot tell": 0,
+    "said no message": 0,
+    "finder, same words": 1.0,
+    "simple counts, same words": 0.606,
+    "finder, all": 1.0
+   }
+  },
+  "no message": {
+   "copy and change": {
+    "books": 30,
+    "said message": 0,
+    "said cannot tell": 13,
+    "said no message": 17
+   },
+   "far-run copier": {
+    "books": 30,
+    "said message": 5,
+    "said cannot tell": 17,
+    "said no message": 8
+   },
+   "fitting writer": {
+    "books": 30,
+    "said message": 3,
+    "said cannot tell": 11,
+    "said no message": 16
+   },
+   "line maker": {
+    "books": 30,
+    "said message": 2,
+    "said cannot tell": 17,
+    "said no message": 11
+   },
+   "shuffled real book": {
+    "books": 30,
+    "said message": 0,
+    "said cannot tell": 10,
+    "said no message": 20
+   },
+   "skribe": {
+    "books": 30,
+    "said message": 0,
+    "said cannot tell": 16,
+    "said no message": 14
+   },
+   "table writer": {
+    "books": 30,
+    "said message": 1,
+    "said cannot tell": 8,
+    "said no message": 21
+   },
+   "topic writer": {
+    "books": 30,
+    "said message": 1,
+    "said cannot tell": 11,
+    "said no message": 18
+   }
+  },
+  "all": {
+   "finder": 0.949,
+   "simple counts": 0.702,
+   "message books": 240,
+   "called message": 203,
+   "called no message": 8,
+   "no-message books": 240,
+   "false alarms": 12,
+   "rightly called no message": 125
+  }
+ }
+}

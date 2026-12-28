@@ -2,7 +2,45 @@
 
 *28 December 2026. AI wrote this, and no person has checked it. The finder was built and tested on made-up books and old printed books only. No page of the manuscript was read, and no word is given a meaning.*
 
-## The answer
+## The grade on the sealed books
+
+**The finder passed all three marks.** It was graded once, after its answers and the marks were public.
+
+| Question | Mark | Result |
+|---|---|---|
+| Does it tell a message from no message, among books with the same kind of words? | 0.80 or more, low end above 0.70 | **0.95** (0.93 to 0.97). Simple counts: 0.70 |
+| False alarms, 240 books with no message | at most 12 | **12, right at the limit** |
+| Message books called "no message", of 240 | at most 12 | 8 |
+
+It called 203 of the 240 message books "message".
+
+| Kind of message | Sealed books | Found | Wrongly "no message" |
+|---|---|---|---|
+| List over lines | 20 | 20 | 0 |
+| Message in filler, 100% | 20 | 20 | 0 |
+| Odd order | 10 | 10 | 0 |
+| Set places, a word for a word | 6 | 6 | 0 |
+| Shortened | 10 | 10 | 0 |
+| Sign groups, spaces ignored | 20 | 20 | 0 |
+| Sign groups, spaces real | 20 | 20 | 0 |
+| Spelling choice, every 1 | 5 | 5 | 0 |
+| Spelling choice, every 2 | 5 | 5 | 0 |
+| Syllables | 10 | 10 | 0 |
+| Word code | 20 | 20 | 0 |
+| Message in filler, 50% | 20 | 19 | 0 |
+| Many signs, copying clerk | 20 | 18 | 0 |
+| Set places, a word for a letter | 4 | 2 | 1 |
+| Spelling choice, every 4 | 10 | 4 | 2 |
+| Message in filler, 10% | 20 | 7 | 4 |
+| Message in filler, 25% | 20 | 7 | 1 |
+
+- **It is blind to thin messages.** When a quarter or less of the book is message, or only every fourth choice of spelling carries it, about 2 in 3 are missed.
+- The false alarms come from writers who copy short runs from far back (5 of 30), writers who fit each word to the last (3), our line maker (2), and one each from the table and topic writers.
+- So it may be run once on the manuscript (Round 38). "No message" there would only speak about the kinds found in 8 books of 10 or more. "Message" would be a lead, and not proof.
+
+Figures: `results/round36_finder/grade.json`.
+
+## The answer from the training books
 
 The finder sees most hidden messages, and it does so far better than simple counts. On training books it had not learned from, it found 172 of 200 message books and raised 5 false alarms in 200 books with no message.
 
@@ -219,7 +257,7 @@ The manuscript is known to differ from our books in five habits, so we expect it
 
 ## The sealed books
 
-**Status: the finder is frozen. The sealed answers have not been opened yet.** This page, the finder's answers and the marks below are published first.
+**Status: graded.** This page, the finder's answers and the marks below were published first, in commit 89fcfd8.
 
 ### The marks, fixed now
 

@@ -7,7 +7,7 @@
 ```
  ROAD 1: is there a message?          ROAD 2: can labels and pictures give us a way in?
 
- 36 build the finder                  37 labels: NOTHING               31 same plant drawn twice
+ 36 finder: PASSED                    37 labels: NOTHING               31 same plant drawn twice
           |                                                               (needs people)
  38 finder on the book, once                   |                               |
           |                           43 plants make a jar?                    |
