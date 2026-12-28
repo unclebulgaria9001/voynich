@@ -485,6 +485,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [EYECHECK.md](EYECHECK.md) | A sheet for a person: 15 pages and 11 one-word lines to check against the photographs. Not yet filled in |
 | [MODEL-PLAN.md](MODEL-PLAN.md) | Round 28, the graph: one map of the book, the pictures, every test with its code and results, and what it might be. What is built so far is in [model/](model/README.md) |
 | [MODEL-CRITIQUE.md](MODEL-CRITIQUE.md) | An outside AI's critique of the graph's first design, in full |
+| [GRAPH-REVIEW-2026-12-28.md](GRAPH-REVIEW-2026-12-28.md) | An outside AI used the graph and listed its faults: contradictions, wrong links, holes, new odds and the next three tests |
 | [REVIEW2-2026-12-28.md](REVIEW2-2026-12-28.md) | A second outside review by a fresh instance of the same AI model, given the inputs, code and outputs: eight questions, its answers in full, and what we changed |
 | [REVIEW3-2026-12-28.md](REVIEW3-2026-12-28.md) | A third outside review by a fresh instance of the same AI model, given the inputs, code and outputs: pictures as part of a lock, the last page, labels, the paragraph-end work, a code check, its odds and what to do next, with what we did about each fault |
 | [REVIEW-2026-12-28.md](REVIEW-2026-12-28.md) | An outside review of the whole record by one AI model (Claude Fable 5.2), with all 27 picture sheets: seven questions, its answers in full, and what we changed |
