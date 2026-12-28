@@ -326,4 +326,8 @@ Two more suggestions from this ledger are not rules yet: put one of the five gra
 - The Bonferroni correction is named in CRIB-PLAN.md; it is a standard method and I did not use any source for it.
 - Every other number comes from the project's own public write-ups and result files named in brackets above.
 
+## Counted apart: tests on made-up books
+
+- Round 29, the fake book test (28 December 2026): 108 answers on 26 made-up books. No manuscript page was read, so the count of tests on the book does not go up ([ROUND29-RESULT.md](ROUND29-RESULT.md)).
+
 AI wrote and ran this, and no person has checked it.

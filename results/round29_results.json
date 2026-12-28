@@ -1,0 +1,5701 @@
+{
+ "plan": "6952861a869589de4942a2253ff00f4b6d8637b86e43e904507a4fe0c5a86cb3",
+ "verdicts": {
+  "P3": {
+   "verdict": "nothing",
+   "shown by": [
+    "skribe_odd"
+   ]
+  },
+  "P4": {
+   "verdict": "nothing",
+   "shown by": [
+    "skribe_odd"
+   ]
+  },
+  "H1a": {
+   "verdict": "nothing",
+   "shown by": [
+    "markelov"
+   ]
+  },
+  "T7": {
+   "verdict": "nothing",
+   "shown by": [
+    "skribe_odd"
+   ]
+  },
+  "T8": {
+   "verdict": "cannot tell",
+   "shown by": []
+  }
+ },
+ "answers": {
+  "latin": {
+   "P3": [
+    "not there"
+   ],
+   "H1a": [
+    "not there"
+   ],
+   "T8": [
+    "not there"
+   ]
+  },
+  "linemaker2": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "P4": [
+    "there",
+    "there",
+    "there",
+    "shown",
+    "there"
+   ],
+   "H1a": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "T7": [
+    "not there",
+    "not there",
+    "not there",
+    "shown",
+    "not there"
+   ],
+   "T8": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "markelov": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "H1a": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ]
+  },
+  "naibbe": {
+   "P3": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "P4": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "H1a": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "T7": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ],
+   "T8": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "skribe_odd": {
+   "P3": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ],
+   "P4": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ],
+   "T7": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ],
+   "T8": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  },
+  "skribe_whole": {
+   "P3": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ],
+   "P4": [
+    "there",
+    "there",
+    "there",
+    "not there",
+    "not there"
+   ],
+   "H1a": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "not there"
+   ],
+   "T7": [
+    "shown",
+    "shown",
+    "shown",
+    "shown",
+    "shown"
+   ],
+   "T8": [
+    "not there",
+    "not there",
+    "not there",
+    "not there",
+    "not there"
+   ]
+  }
+ },
+ "books": [
+  {
+   "maker": "latin",
+   "seed": 1,
+   "answers": {
+    "P3": "not there",
+    "H1a": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 68
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9774,
+     "pairs": 513,
+     "seen share": 0.078,
+     "expected share": 0.0798,
+     "95% range": [
+      0.7671,
+      1.1876
+     ],
+     "null": {
+      "mean": 1.0003,
+      "sd": 0.1128,
+      "2.5%": 0.7819,
+      "97.5%": 1.2217,
+      "draws": 10000
+     },
+     "p": 0.46635336466353366,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -0.17311444293229478,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 0.03937596895555915,
+       "partner rank": 3,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": -0.23752658252805464,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.5978709316305286,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 1.662144498387796,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 1.1180333757078316,
+       "partner rank": 1,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": -0.5052451516031222,
+       "partner rank": 5,
+       "k": 8
+      }
+     ],
+     "statistic": 0.35736265680260626,
+     "effect": 0.35736265680260626,
+     "null mean": -0.0014203064177515403,
+     "null sd": 0.35370206411982796,
+     "p": 0.15658434156584342,
+     "floor met": true,
+     "size": 7
+    },
+    "T8": {
+     "statistic": 0.09841016134391611,
+     "effect": 0.09841016134391611,
+     "p": 0.025362318840579712,
+     "floor met": true,
+     "size": 832,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 7,
+     "late sheet leans": {
+      "q17s1": 0.01692812880028939,
+      "q15s1": 0.06143666757361662
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "linemaker2",
+   "seed": 1,
+   "answers": {
+    "P3": "not there",
+    "P4": "there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 580,
+    "one word": 2,
+    "full": 66
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9612,
+     "pairs": 513,
+     "seen share": 0.1267,
+     "expected share": 0.1318,
+     "95% range": [
+      0.8064,
+      1.116
+     ],
+     "null": {
+      "mean": 0.9995,
+      "sd": 0.0846,
+      "2.5%": 0.8281,
+      "97.5%": 1.1682,
+      "draws": 10000
+     },
+     "p": 0.36146385361463856,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 16.47,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 605,
+       "pages used": 12,
+       "spread of page rates (sd)": 0.2192,
+       "spread expected (sd)": 0.0989,
+       "spread z": 12.35,
+       "stems move together (r)": 0.733,
+       "cells": 51,
+       "together z": 4.19,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1076,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1111,
+       "spread expected (sd)": 0.0607,
+       "spread z": 6.8,
+       "stems move together (r)": 0.347,
+       "cells": 93,
+       "together z": 2.71,
+       "together p (high)": 0.0016998300169983002,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1807,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0928,
+       "spread expected (sd)": 0.0585,
+       "spread z": 5.93,
+       "stems move together (r)": 0.048,
+       "cells": 108,
+       "together z": 0.54,
+       "together p (high)": 0.30396960303969606,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1600,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1171,
+       "spread expected (sd)": 0.0717,
+       "spread z": 7.86,
+       "stems move together (r)": 0.427,
+       "cells": 71,
+       "together z": 3.06,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9919,
+      "2.5%": -1.826,
+      "97.5%": 2.0217,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.03,
+     "95% range": [
+      14.51,
+      18.43
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -0.6583745698004295,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 0.3532205827990221,
+       "partner rank": 2,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.4890395210119533,
+       "partner rank": 2,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.12154884021093249,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 0.21762510399861806,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 0.4297314737800369,
+       "partner rank": 3,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.6864448889686422,
+       "partner rank": 2,
+       "k": 8
+      }
+     ],
+     "statistic": 0.23417654870982504,
+     "effect": 0.23417654870982504,
+     "null mean": 0.001122183605662351,
+     "null sd": 0.2525538167832872,
+     "p": 0.18338166183381663,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.02247191011235955,
+     "chance mean": 0.0036348314606741575,
+     "effect": 0.018837078651685393,
+     "p": 0.025297470252974703,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 2
+    },
+    "T8": {
+     "statistic": 0.009986182706377564,
+     "effect": 0.009986182706377564,
+     "p": 0.2971014492753623,
+     "floor met": true,
+     "size": 826,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 82,
+     "late sheet leans": {
+      "q17s1": -0.009241093150912939,
+      "q15s1": 0.016125577967885815
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "linemaker2",
+   "seed": 2,
+   "answers": {
+    "P3": "not there",
+    "P4": "there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 580,
+    "one word": 2,
+    "full": 75
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0524,
+     "pairs": 513,
+     "seen share": 0.1326,
+     "expected share": 0.126,
+     "95% range": [
+      0.9147,
+      1.1901
+     ],
+     "null": {
+      "mean": 0.9982,
+      "sd": 0.0851,
+      "2.5%": 0.8357,
+      "97.5%": 1.1608,
+      "draws": 10000
+     },
+     "p": 0.7673232676732327,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 17.86,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 634,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.1911,
+       "spread expected (sd)": 0.0829,
+       "spread z": 12.13,
+       "stems move together (r)": 0.722,
+       "cells": 44,
+       "together z": 3.87,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1090,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1192,
+       "spread expected (sd)": 0.0572,
+       "spread z": 9.58,
+       "stems move together (r)": 0.497,
+       "cells": 80,
+       "together z": 3.52,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1729,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0999,
+       "spread expected (sd)": 0.0651,
+       "spread z": 5.69,
+       "stems move together (r)": 0.139,
+       "cells": 101,
+       "together z": 1.29,
+       "together p (high)": 0.09379062093790622,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1636,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1206,
+       "spread expected (sd)": 0.0706,
+       "spread z": 8.31,
+       "stems move together (r)": 0.265,
+       "cells": 73,
+       "together z": 1.96,
+       "together p (high)": 0.021897810218978103,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9918,
+      "2.5%": -1.7969,
+      "97.5%": 2.0551,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.13,
+     "95% range": [
+      15.9,
+      19.82
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 0.13612517141374705,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 0.1550935958433565,
+       "partner rank": 3,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": -0.17808955426777953,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.19998666465330522,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": -0.6234515089811752,
+       "partner rank": 3,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": -1.1758545751879452,
+       "partner rank": 6,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.5769028732303286,
+       "partner rank": 3,
+       "k": 8
+      }
+     ],
+     "statistic": -0.12989819047088036,
+     "effect": -0.12989819047088036,
+     "null mean": -0.0035295490327487003,
+     "null sd": 0.27592487316715975,
+     "p": 0.6735326467353264,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.03409090909090909,
+     "chance mean": 0.01249090909090909,
+     "effect": 0.0216,
+     "p": 0.063993600639936,
+     "floor met": true,
+     "size": 88,
+     "pol openers": 3
+    },
+    "T8": {
+     "statistic": 0.0013469332499040534,
+     "effect": 0.0013469332499040534,
+     "p": 0.4601449275362319,
+     "floor met": true,
+     "size": 830,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 127,
+     "late sheet leans": {
+      "q17s1": -0.017711014251276424,
+      "q15s1": 0.025732301736645175
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "linemaker2",
+   "seed": 3,
+   "answers": {
+    "P3": "not there",
+    "P4": "there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 580,
+    "one word": 2,
+    "full": 65
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0312,
+     "pairs": 513,
+     "seen share": 0.1365,
+     "expected share": 0.1323,
+     "95% range": [
+      0.889,
+      1.1733
+     ],
+     "null": {
+      "mean": 0.9996,
+      "sd": 0.0832,
+      "2.5%": 0.8397,
+      "97.5%": 1.1637,
+      "draws": 10000
+     },
+     "p": 0.6848315168483151,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 14.29,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 597,
+       "pages used": 10,
+       "spread of page rates (sd)": 0.1711,
+       "spread expected (sd)": 0.0844,
+       "spread z": 9.05,
+       "stems move together (r)": 0.645,
+       "cells": 51,
+       "together z": 3.67,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1096,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1044,
+       "spread expected (sd)": 0.0591,
+       "spread z": 6.21,
+       "stems move together (r)": 0.442,
+       "cells": 88,
+       "together z": 3.37,
+       "together p (high)": 0.00019998000199980003,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1924,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0751,
+       "spread expected (sd)": 0.0457,
+       "spread z": 5.31,
+       "stems move together (r)": 0.182,
+       "cells": 119,
+       "together z": 1.73,
+       "together p (high)": 0.0377962203779622,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1557,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1095,
+       "spread expected (sd)": 0.0637,
+       "spread z": 8.02,
+       "stems move together (r)": 0.395,
+       "cells": 53,
+       "together z": 2.54,
+       "together p (high)": 0.0035996400359964,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0006,
+      "2.5%": -1.8343,
+      "97.5%": 2.0939,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.03,
+     "95% range": [
+      12.33,
+      16.25
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -0.1336434646951552,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 0.13350517061597944,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": -0.10288787251285583,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.3643417614368373,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 1.8778609260881347,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": -0.2756045907366364,
+       "partner rank": 6,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": -0.36225289598523175,
+       "partner rank": 7,
+       "k": 8
+      }
+     ],
+     "statistic": 0.21447414774443888,
+     "effect": 0.21447414774443888,
+     "null mean": 0.0049841901681580095,
+     "null sd": 0.3229044887803096,
+     "p": 0.258974102589741,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.033707865168539325,
+     "chance mean": 0.007249438202247191,
+     "effect": 0.026458426966292133,
+     "p": 0.0117988201179882,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 3
+    },
+    "T8": {
+     "statistic": -0.01307389086292765,
+     "effect": -0.01307389086292765,
+     "p": 0.782608695652174,
+     "floor met": true,
+     "size": 824,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 216,
+     "late sheet leans": {
+      "q17s1": -0.03130914932261323,
+      "q15s1": -0.019855677384199705
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "linemaker2",
+   "seed": 4,
+   "answers": {
+    "P3": "not there",
+    "P4": "shown",
+    "H1a": "not there",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 580,
+    "one word": 2,
+    "full": 57
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.1589,
+     "pairs": 513,
+     "seen share": 0.1345,
+     "expected share": 0.1161,
+     "95% range": [
+      0.9426,
+      1.3752
+     ],
+     "null": {
+      "mean": 1.0007,
+      "sd": 0.0946,
+      "2.5%": 0.823,
+      "97.5%": 1.1925,
+      "draws": 10000
+     },
+     "p": 0.9573042695730427,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 21.25,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 641,
+       "pages used": 12,
+       "spread of page rates (sd)": 0.2701,
+       "spread expected (sd)": 0.1088,
+       "spread z": 18.01,
+       "stems move together (r)": 0.744,
+       "cells": 54,
+       "together z": 4.29,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1051,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1263,
+       "spread expected (sd)": 0.0649,
+       "spread z": 8.38,
+       "stems move together (r)": 0.348,
+       "cells": 79,
+       "together z": 2.55,
+       "together p (high)": 0.0030996900309969004,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1808,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1079,
+       "spread expected (sd)": 0.063,
+       "spread z": 8.09,
+       "stems move together (r)": 0.217,
+       "cells": 99,
+       "together z": 1.87,
+       "together p (high)": 0.0254974502549745,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1604,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1038,
+       "spread expected (sd)": 0.0577,
+       "spread z": 8.01,
+       "stems move together (r)": 0.485,
+       "cells": 61,
+       "together z": 3.19,
+       "together p (high)": 0.00019998000199980003,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 1.0089,
+      "2.5%": -1.847,
+      "97.5%": 2.135,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.13,
+     "95% range": [
+      19.29,
+      23.21
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -1.2026818074382366,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": -0.531129300489514,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.7140873502470323,
+       "partner rank": 2,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": -0.32803272764576874,
+       "partner rank": 4,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 0.9549616744705671,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 1.2197369428191236,
+       "partner rank": 1,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": -0.9055941973270304,
+       "partner rank": 7,
+       "k": 8
+      }
+     ],
+     "statistic": -0.011236009337689519,
+     "effect": -0.011236009337689519,
+     "null mean": 0.0024162484999487054,
+     "null sd": 0.3130625609417952,
+     "p": 0.5178482151784821,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.06741573033707865,
+     "chance mean": 0.025659550561797754,
+     "effect": 0.0417561797752809,
+     "p": 0.008099190080991902,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 6
+    },
+    "T8": {
+     "statistic": -0.0007456050290135623,
+     "effect": -0.0007456050290135623,
+     "p": 0.5543478260869565,
+     "floor met": true,
+     "size": 827,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 153,
+     "late sheet leans": {
+      "q17s1": -0.007218632819997077,
+      "q15s1": -0.0028063412335034444
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "linemaker2",
+   "seed": 5,
+   "answers": {
+    "P3": "not there",
+    "P4": "there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 580,
+    "one word": 2,
+    "full": 70
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9285,
+     "pairs": 513,
+     "seen share": 0.1053,
+     "expected share": 0.1134,
+     "95% range": [
+      0.7231,
+      1.1339
+     ],
+     "null": {
+      "mean": 0.9986,
+      "sd": 0.0943,
+      "2.5%": 0.8253,
+      "97.5%": 1.1864,
+      "draws": 10000
+     },
+     "p": 0.25947405259474055,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 17.11,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 645,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.2153,
+       "spread expected (sd)": 0.085,
+       "spread z": 16.04,
+       "stems move together (r)": 0.754,
+       "cells": 56,
+       "together z": 4.56,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1087,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1078,
+       "spread expected (sd)": 0.0643,
+       "spread z": 5.5,
+       "stems move together (r)": 0.288,
+       "cells": 94,
+       "together z": 2.27,
+       "together p (high)": 0.008899110088991101,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1875,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1008,
+       "spread expected (sd)": 0.0611,
+       "spread z": 6.86,
+       "stems move together (r)": 0.148,
+       "cells": 112,
+       "together z": 1.38,
+       "together p (high)": 0.07849215078492151,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1589,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1112,
+       "spread expected (sd)": 0.0736,
+       "spread z": 5.81,
+       "stems move together (r)": 0.21,
+       "cells": 65,
+       "together z": 1.54,
+       "together p (high)": 0.060493950604939506,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9983,
+      "2.5%": -1.8196,
+      "97.5%": 2.0608,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.19,
+     "95% range": [
+      15.15,
+      19.07
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -0.2939508214620684,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": -0.3320626503387957,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": -0.2988946408475115,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.46367063999828145,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": -0.36866430451492,
+       "partner rank": 3,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": -0.6193335466900732,
+       "partner rank": 7,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": -0.695928887571791,
+       "partner rank": 7,
+       "k": 8
+      }
+     ],
+     "statistic": -0.30645203020383976,
+     "effect": -0.30645203020383976,
+     "null mean": 5.913771539280503e-05,
+     "null sd": 0.24844658422578844,
+     "p": 0.89001099890011,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.011235955056179775,
+     "chance mean": 0.009564044943820224,
+     "effect": 0.0016719101123595511,
+     "p": 0.6403359664033597,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 1
+    },
+    "T8": {
+     "statistic": -0.002734039699945878,
+     "effect": -0.002734039699945878,
+     "p": 0.5833333333333334,
+     "floor met": true,
+     "size": 825,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 161,
+     "late sheet leans": {
+      "q17s1": -0.002360852127529412,
+      "q15s1": -0.023278210970400354
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "markelov",
+   "seed": 1,
+   "answers": {
+    "P3": "not there",
+    "H1a": "shown"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 148,
+    "one word": 1,
+    "full": 14
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.989,
+     "pairs": 774,
+     "seen share": 0.1822,
+     "expected share": 0.1842,
+     "95% range": [
+      0.864,
+      1.1141
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.0578,
+      "2.5%": 0.8908,
+      "97.5%": 1.1153,
+      "draws": 10000
+     },
+     "p": 0.4527547245275472,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 0.4060747469573005,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 1.408977128947557,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.5571872371840201,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.3079242946133411,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 1.855540286813724,
+       "partner rank": 1,
+       "k": 3
+      }
+     ],
+     "statistic": 0.9071407389031885,
+     "effect": 0.9071407389031885,
+     "null mean": -0.0031567320939550228,
+     "null sd": 0.4142149378355008,
+     "p": 0.007099290070992901,
+     "floor met": true,
+     "size": 5
+    }
+   }
+  },
+  {
+   "maker": "markelov",
+   "seed": 2,
+   "answers": {
+    "P3": "not there",
+    "H1a": "shown"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 148,
+    "one word": 1,
+    "full": 17
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0341,
+     "pairs": 774,
+     "seen share": 0.1848,
+     "expected share": 0.1787,
+     "95% range": [
+      0.9164,
+      1.1518
+     ],
+     "null": {
+      "mean": 0.9988,
+      "sd": 0.0587,
+      "2.5%": 0.8823,
+      "97.5%": 1.1137,
+      "draws": 10000
+     },
+     "p": 0.7515248475152485,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 1.3334192888938212,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 1.1379072827267354,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.9707999699255763,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 1.2362538326677184,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 1.156719544233067,
+       "partner rank": 1,
+       "k": 3
+      }
+     ],
+     "statistic": 1.1670199836893838,
+     "effect": 1.1670199836893838,
+     "null mean": 0.003919087309081616,
+     "null sd": 0.3859507039583429,
+     "p": 0.0007999200079992001,
+     "floor met": true,
+     "size": 5
+    }
+   }
+  },
+  {
+   "maker": "markelov",
+   "seed": 3,
+   "answers": {
+    "P3": "not there",
+    "H1a": "shown"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 148,
+    "one word": 1,
+    "full": 15
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0556,
+     "pairs": 774,
+     "seen share": 0.2028,
+     "expected share": 0.1922,
+     "95% range": [
+      0.9467,
+      1.1646
+     ],
+     "null": {
+      "mean": 0.9992,
+      "sd": 0.0577,
+      "2.5%": 0.8875,
+      "97.5%": 1.1161,
+      "draws": 10000
+     },
+     "p": 0.8525147485251475,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 0.2379501006835355,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 1.6521188728924137,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 1.6465731770234238,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 1.0626376804236248,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 1.7988070531229032,
+       "partner rank": 1,
+       "k": 3
+      }
+     ],
+     "statistic": 1.27961737682918,
+     "effect": 1.27961737682918,
+     "null mean": -0.0009354739159922915,
+     "null sd": 0.4085216053004157,
+     "p": 0.0007999200079992001,
+     "floor met": true,
+     "size": 5
+    }
+   }
+  },
+  {
+   "maker": "markelov",
+   "seed": 4,
+   "answers": {
+    "P3": "not there",
+    "H1a": "shown"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 148,
+    "one word": 1,
+    "full": 17
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9078,
+     "pairs": 774,
+     "seen share": 0.1693,
+     "expected share": 0.1864,
+     "95% range": [
+      0.7909,
+      1.0247
+     ],
+     "null": {
+      "mean": 1.0004,
+      "sd": 0.0565,
+      "2.5%": 0.894,
+      "97.5%": 1.1088,
+      "draws": 10000
+     },
+     "p": 0.0570942905709429,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 1.1215689635304813,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 1.187790897142313,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 1.544453600999005,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.7637582429240086,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 0.6536820554865593,
+       "partner rank": 1,
+       "k": 3
+      }
+     ],
+     "statistic": 1.0542507520164732,
+     "effect": 1.0542507520164732,
+     "null mean": -0.004088395744179694,
+     "null sd": 0.3310981822000631,
+     "p": 0.0007999200079992001,
+     "floor met": true,
+     "size": 5
+    }
+   }
+  },
+  {
+   "maker": "markelov",
+   "seed": 5,
+   "answers": {
+    "P3": "not there",
+    "H1a": "shown"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 148,
+    "one word": 1,
+    "full": 20
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0218,
+     "pairs": 774,
+     "seen share": 0.1964,
+     "expected share": 0.1922,
+     "95% range": [
+      0.8893,
+      1.1544
+     ],
+     "null": {
+      "mean": 0.9996,
+      "sd": 0.0566,
+      "2.5%": 0.8874,
+      "97.5%": 1.1092,
+      "draws": 10000
+     },
+     "p": 0.6731326867313269,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 1.0408192547387862,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 1.191497227117506,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 1.506966620584776,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.9990937344337556,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 1.2058700122815478,
+       "partner rank": 1,
+       "k": 3
+      }
+     ],
+     "statistic": 1.1888493698312743,
+     "effect": 1.1888493698312743,
+     "null mean": 0.0027759581915406755,
+     "null sd": 0.483208755884251,
+     "p": 0.0007999200079992001,
+     "floor met": true,
+     "size": 5
+    }
+   }
+  },
+  {
+   "maker": "naibbe",
+   "seed": 1,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 68
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9562,
+     "pairs": 513,
+     "seen share": 0.1228,
+     "expected share": 0.1284,
+     "95% range": [
+      0.811,
+      1.1014
+     ],
+     "null": {
+      "mean": 1.0006,
+      "sd": 0.0867,
+      "2.5%": 0.8348,
+      "97.5%": 1.1687,
+      "draws": 10000
+     },
+     "p": 0.3377662233776622,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": -1.64,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 719,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0598,
+       "spread expected (sd)": 0.0673,
+       "spread z": -0.58,
+       "stems move together (r)": -0.098,
+       "cells": 64,
+       "together z": -0.42,
+       "together p (high)": 0.6712328767123288,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1014,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.046,
+       "spread expected (sd)": 0.0601,
+       "spread z": -1.18,
+       "stems move together (r)": -0.131,
+       "cells": 104,
+       "together z": -0.87,
+       "together p (high)": 0.8078192180781922,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1646,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0261,
+       "spread expected (sd)": 0.0374,
+       "spread z": -1.41,
+       "stems move together (r)": -0.136,
+       "cells": 145,
+       "together z": -1.15,
+       "together p (high)": 0.8749125087491251,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1523,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0517,
+       "spread expected (sd)": 0.0526,
+       "spread z": -0.11,
+       "stems move together (r)": -0.153,
+       "cells": 74,
+       "together z": -0.87,
+       "together p (high)": 0.8017198280171983,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0031,
+      "2.5%": -1.8084,
+      "97.5%": 2.0996,
+      "draws": 10000
+     },
+     "p": 0.9602039796020398,
+     "half size (z)": 10.19,
+     "95% range": [
+      -3.6,
+      0.32
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 0.15261733961713542,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": -1.4381282152346704,
+       "partner rank": 6,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.258012424338726,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": -0.2769257457057846,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": -0.7840246718200338,
+       "partner rank": 3,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 0.050024921939721044,
+       "partner rank": 4,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.4287320028799189,
+       "partner rank": 3,
+       "k": 8
+      }
+     ],
+     "statistic": -0.2299559919978553,
+     "effect": -0.2299559919978553,
+     "null mean": -0.003119696668517248,
+     "null sd": 0.2842029077095403,
+     "p": 0.788021197880212,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.0,
+     "chance mean": 0.0,
+     "effect": 0.0,
+     "p": 1.0,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 0
+    },
+    "T8": {
+     "statistic": 0.004468559725283044,
+     "effect": 0.004468559725283044,
+     "p": 0.29347826086956524,
+     "floor met": true,
+     "size": 832,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 81,
+     "late sheet leans": {
+      "q17s1": -0.006566817420373638,
+      "q15s1": 0.007210068200837536
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "naibbe",
+   "seed": 2,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 70
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.8733,
+     "pairs": 513,
+     "seen share": 0.1053,
+     "expected share": 0.1205,
+     "95% range": [
+      0.7178,
+      1.0288
+     ],
+     "null": {
+      "mean": 0.9996,
+      "sd": 0.088,
+      "2.5%": 0.8248,
+      "97.5%": 1.1806,
+      "draws": 10000
+     },
+     "p": 0.0888911108889111,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": -0.27,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 738,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0367,
+       "spread expected (sd)": 0.0648,
+       "spread z": -1.81,
+       "stems move together (r)": -0.038,
+       "cells": 69,
+       "together z": -0.1,
+       "together p (high)": 0.5501449855014499,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 991,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0575,
+       "spread expected (sd)": 0.0527,
+       "spread z": 0.51,
+       "stems move together (r)": -0.038,
+       "cells": 96,
+       "together z": -0.16,
+       "together p (high)": 0.5771422857714229,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1715,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0564,
+       "spread expected (sd)": 0.0469,
+       "spread z": 1.42,
+       "stems move together (r)": 0.003,
+       "cells": 145,
+       "together z": 0.2,
+       "together p (high)": 0.42985701429857015,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1541,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0412,
+       "spread expected (sd)": 0.0461,
+       "spread z": -0.64,
+       "stems move together (r)": -0.181,
+       "cells": 72,
+       "together z": -1.08,
+       "together p (high)": 0.8555144485551445,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9964,
+      "2.5%": -1.8138,
+      "97.5%": 2.0983,
+      "draws": 10000
+     },
+     "p": 0.5901409859014098,
+     "half size (z)": 10.28,
+     "95% range": [
+      -2.23,
+      1.69
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -0.7022820987370033,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": -0.2803505507627997,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": -1.2136795816755133,
+       "partner rank": 6,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": -1.0741487152542015,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": -0.5218377847688749,
+       "partner rank": 3,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": -0.40323857758305054,
+       "partner rank": 6,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": -0.07286394172655128,
+       "partner rank": 5,
+       "k": 8
+      }
+     ],
+     "statistic": -0.6097716072154277,
+     "effect": -0.6097716072154277,
+     "null mean": 0.003709784379980371,
+     "null sd": 0.2612437675098815,
+     "p": 0.9931006899310069,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.0,
+     "chance mean": 0.0,
+     "effect": 0.0,
+     "p": 1.0,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 0
+    },
+    "T8": {
+     "statistic": -0.008697117696412461,
+     "effect": -0.008697117696412461,
+     "p": 0.7971014492753623,
+     "floor met": true,
+     "size": 832,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 220,
+     "late sheet leans": {
+      "q17s1": 0.0014457663749241796,
+      "q15s1": 0.0006050579829080285
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "naibbe",
+   "seed": 3,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 66
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.1253,
+     "pairs": 513,
+     "seen share": 0.154,
+     "expected share": 0.1368,
+     "95% range": [
+      0.9716,
+      1.279
+     ],
+     "null": {
+      "mean": 1.0003,
+      "sd": 0.0802,
+      "2.5%": 0.8404,
+      "97.5%": 1.1538,
+      "draws": 10000
+     },
+     "p": 0.9467053294670533,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 0.43,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 754,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0641,
+       "spread expected (sd)": 0.0697,
+       "spread z": -0.43,
+       "stems move together (r)": -0.184,
+       "cells": 72,
+       "together z": -1.05,
+       "together p (high)": 0.8461153884611539,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 971,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0675,
+       "spread expected (sd)": 0.0592,
+       "spread z": 0.87,
+       "stems move together (r)": -0.032,
+       "cells": 96,
+       "together z": -0.07,
+       "together p (high)": 0.5453454654534546,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1703,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0508,
+       "spread expected (sd)": 0.0423,
+       "spread z": 1.32,
+       "stems move together (r)": 0.146,
+       "cells": 133,
+       "together z": 1.43,
+       "together p (high)": 0.07179282071792821,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1487,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.03,
+       "spread expected (sd)": 0.0367,
+       "spread z": -0.89,
+       "stems move together (r)": -0.246,
+       "cells": 75,
+       "together z": -1.52,
+       "together p (high)": 0.9342065793420657,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0005,
+      "2.5%": -1.7956,
+      "97.5%": 2.1302,
+      "draws": 10000
+     },
+     "p": 0.31856814318568144,
+     "half size (z)": 10.26,
+     "95% range": [
+      -1.53,
+      2.39
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -0.5405481357671263,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": -0.005147709074797088,
+       "partner rank": 4,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.8995437433305081,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.4338309064753736,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": -1.2004609807720779,
+       "partner rank": 3,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 0.37164643495660166,
+       "partner rank": 3,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.2390587281540377,
+       "partner rank": 4,
+       "k": 8
+      }
+     ],
+     "statistic": 0.028274712471788536,
+     "effect": 0.028274712471788536,
+     "null mean": -9.489359688962331e-05,
+     "null sd": 0.26631900487679605,
+     "p": 0.47335266473352666,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.0,
+     "chance mean": 0.0,
+     "effect": 0.0,
+     "p": 1.0,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 0
+    },
+    "T8": {
+     "statistic": 0.024994981261863135,
+     "effect": 0.024994981261863135,
+     "p": 0.021739130434782608,
+     "floor met": true,
+     "size": 832,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 6,
+     "late sheet leans": {
+      "q17s1": 0.04835970914226421,
+      "q15s1": 0.023594425648234114
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "naibbe",
+   "seed": 4,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 72
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.9913,
+     "pairs": 513,
+     "seen share": 0.1481,
+     "expected share": 0.1495,
+     "95% range": [
+      0.8602,
+      1.1223
+     ],
+     "null": {
+      "mean": 1.0008,
+      "sd": 0.0776,
+      "2.5%": 0.8478,
+      "97.5%": 1.1608,
+      "draws": 10000
+     },
+     "p": 0.48855114488551143,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": -0.53,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 725,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.0772,
+       "spread expected (sd)": 0.0711,
+       "spread z": 0.5,
+       "stems move together (r)": 0.058,
+       "cells": 71,
+       "together z": 0.47,
+       "together p (high)": 0.32926707329267074,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1042,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.037,
+       "spread expected (sd)": 0.0519,
+       "spread z": -1.33,
+       "stems move together (r)": -0.027,
+       "cells": 106,
+       "together z": -0.07,
+       "together p (high)": 0.5414458554144586,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1702,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0462,
+       "spread expected (sd)": 0.0417,
+       "spread z": 0.65,
+       "stems move together (r)": -0.007,
+       "cells": 137,
+       "together z": 0.08,
+       "together p (high)": 0.4801519848015198,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1466,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0373,
+       "spread expected (sd)": 0.0446,
+       "spread z": -0.88,
+       "stems move together (r)": -0.141,
+       "cells": 75,
+       "together z": -0.8,
+       "together p (high)": 0.7902209779022098,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 1.0096,
+      "2.5%": -1.8271,
+      "97.5%": 2.1159,
+      "draws": 10000
+     },
+     "p": 0.6844315568443156,
+     "half size (z)": 10.2,
+     "95% range": [
+      -2.49,
+      1.43
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": -1.0169527377236394,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": 0.12924321793289645,
+       "partner rank": 3,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": 0.7063748657429771,
+       "partner rank": 2,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.03718409998864765,
+       "partner rank": 4,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 0.5507280842915707,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": -0.7271608686245644,
+       "partner rank": 6,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.7476209163090081,
+       "partner rank": 1,
+       "k": 8
+      }
+     ],
+     "statistic": 0.06100536827384231,
+     "effect": 0.06100536827384231,
+     "null mean": -0.002035594683050935,
+     "null sd": 0.23027069941188322,
+     "p": 0.39246075392460755,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.0,
+     "chance mean": 0.0,
+     "effect": 0.0,
+     "p": 1.0,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 0
+    },
+    "T8": {
+     "statistic": -0.00011837625890696347,
+     "effect": -0.00011837625890696347,
+     "p": 0.4891304347826087,
+     "floor met": true,
+     "size": 832,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 135,
+     "late sheet leans": {
+      "q17s1": -0.007688612717366213,
+      "q15s1": -0.0027305300057206216
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "naibbe",
+   "seed": 5,
+   "answers": {
+    "P3": "not there",
+    "P4": "not there",
+    "H1a": "not there",
+    "T7": "not there",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 2,
+    "full": 66
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 1.0448,
+     "pairs": 513,
+     "seen share": 0.1384,
+     "expected share": 0.1325,
+     "95% range": [
+      0.8537,
+      1.2358
+     ],
+     "null": {
+      "mean": 0.9994,
+      "sd": 0.08,
+      "2.5%": 0.8388,
+      "97.5%": 1.1625,
+      "draws": 10000
+     },
+     "p": 0.7517248275172482,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": -0.87,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 695,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.0695,
+       "spread expected (sd)": 0.0722,
+       "spread z": -0.2,
+       "stems move together (r)": -0.135,
+       "cells": 65,
+       "together z": -0.71,
+       "together p (high)": 0.7659234076592341,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1067,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.039,
+       "spread expected (sd)": 0.0483,
+       "spread z": -0.93,
+       "stems move together (r)": -0.123,
+       "cells": 110,
+       "together z": -0.78,
+       "together p (high)": 0.791920807919208,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1662,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0521,
+       "spread expected (sd)": 0.0451,
+       "spread z": 1.04,
+       "stems move together (r)": -0.0,
+       "cells": 131,
+       "together z": 0.16,
+       "together p (high)": 0.45095490450954906,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1532,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0355,
+       "spread expected (sd)": 0.0495,
+       "spread z": -1.63,
+       "stems move together (r)": -0.144,
+       "cells": 72,
+       "together z": -0.79,
+       "together p (high)": 0.7845215478452154,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 0.9851,
+      "2.5%": -1.7808,
+      "97.5%": 2.0751,
+      "draws": 10000
+     },
+     "p": 0.8057194280571943,
+     "half size (z)": 10.17,
+     "95% range": [
+      -2.83,
+      1.09
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 102,
+       "value": 0.21726404741351057,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 153,
+       "value": -0.39037138902771606,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 156,
+       "value": -0.6061250174083804,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 107,
+       "value": 0.9914343558566893,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 112,
+       "value": 0.3554671674433245,
+       "partner rank": 2,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 0.5736248069413078,
+       "partner rank": 2,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.48300329214124516,
+       "partner rank": 3,
+       "k": 8
+      }
+     ],
+     "statistic": 0.23204246619428298,
+     "effect": 0.23204246619428298,
+     "null mean": -0.0030914848281111437,
+     "null sd": 0.2662590550708007,
+     "p": 0.197980201979802,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.0,
+     "chance mean": 0.0,
+     "effect": 0.0,
+     "p": 1.0,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 0
+    },
+    "T8": {
+     "statistic": 0.003911821129803598,
+     "effect": 0.003911821129803598,
+     "p": 0.4057971014492754,
+     "floor met": true,
+     "size": 832,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 112,
+     "late sheet leans": {
+      "q17s1": -0.0033512523549617166,
+      "q15s1": -0.024306272224737187
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_odd",
+   "seed": 1,
+   "answers": {
+    "P3": "shown",
+    "P4": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 288,
+    "one word": 1,
+    "full": 42
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.5753,
+     "pairs": 1323,
+     "seen share": 0.0748,
+     "expected share": 0.1301,
+     "95% range": [
+      0.4672,
+      0.6835
+     ],
+     "null": {
+      "mean": 1.0013,
+      "sd": 0.0591,
+      "2.5%": 0.8833,
+      "97.5%": 1.1158,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 25.24,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 1755,
+       "pages used": 35,
+       "spread of page rates (sd)": 0.1125,
+       "spread expected (sd)": 0.0766,
+       "spread z": 5.3,
+       "stems move together (r)": 0.16,
+       "cells": 171,
+       "together z": 1.71,
+       "together p (high)": 0.0405959404059594,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 3497,
+       "pages used": 37,
+       "spread of page rates (sd)": 0.1346,
+       "spread expected (sd)": 0.0844,
+       "spread z": 11.84,
+       "stems move together (r)": 0.278,
+       "cells": 295,
+       "together z": 3.84,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 5029,
+       "pages used": 39,
+       "spread of page rates (sd)": 0.0825,
+       "spread expected (sd)": 0.0552,
+       "spread z": 7.24,
+       "stems move together (r)": 0.287,
+       "cells": 401,
+       "together z": 4.69,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 4467,
+       "pages used": 39,
+       "spread of page rates (sd)": 0.1677,
+       "spread expected (sd)": 0.0801,
+       "spread z": 26.09,
+       "stems move together (r)": 0.548,
+       "cells": 265,
+       "together z": 7.11,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9943,
+      "2.5%": -1.8804,
+      "97.5%": 2.0446,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 17.05,
+     "95% range": [
+      23.28,
+      27.2
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "T7": {
+     "statistic": 0.12962962962962962,
+     "chance mean": 0.03526666666666667,
+     "effect": 0.09436296296296297,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 54,
+     "pol openers": 7
+    },
+    "T8": {
+     "statistic": -0.0698257558773219,
+     "effect": -0.0698257558773219,
+     "p": 0.9047619047619048,
+     "floor met": true,
+     "size": 476,
+     "sheets": 22,
+     "choices": 231,
+     "rank of late pair": 209,
+     "late sheet leans": {
+      "q17s1": -0.19967822335541272,
+      "q15s1": -0.19271004066242595
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_odd",
+   "seed": 2,
+   "answers": {
+    "P3": "shown",
+    "P4": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 288,
+    "one word": 1,
+    "full": 47
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.5806,
+     "pairs": 1323,
+     "seen share": 0.0824,
+     "expected share": 0.1419,
+     "95% range": [
+      0.5003,
+      0.6608
+     ],
+     "null": {
+      "mean": 0.9991,
+      "sd": 0.0553,
+      "2.5%": 0.8895,
+      "97.5%": 1.1078,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 20.37,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 1971,
+       "pages used": 33,
+       "spread of page rates (sd)": 0.1124,
+       "spread expected (sd)": 0.0696,
+       "spread z": 7.26,
+       "stems move together (r)": 0.255,
+       "cells": 173,
+       "together z": 2.68,
+       "together p (high)": 0.001999800019998,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 2977,
+       "pages used": 32,
+       "spread of page rates (sd)": 0.1033,
+       "spread expected (sd)": 0.0725,
+       "spread z": 6.03,
+       "stems move together (r)": 0.128,
+       "cells": 240,
+       "together z": 1.62,
+       "together p (high)": 0.045795420457954206,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 4812,
+       "pages used": 39,
+       "spread of page rates (sd)": 0.1215,
+       "spread expected (sd)": 0.0698,
+       "spread z": 15.16,
+       "stems move together (r)": 0.391,
+       "cells": 374,
+       "together z": 6.05,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 4703,
+       "pages used": 40,
+       "spread of page rates (sd)": 0.104,
+       "spread expected (sd)": 0.0616,
+       "spread z": 12.29,
+       "stems move together (r)": 0.306,
+       "cells": 265,
+       "together z": 4.03,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.996,
+      "2.5%": -1.869,
+      "97.5%": 2.0103,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 17.33,
+     "95% range": [
+      18.41,
+      22.33
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "T7": {
+     "statistic": 0.1111111111111111,
+     "chance mean": 0.019250000000000003,
+     "effect": 0.0918611111111111,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 54,
+     "pol openers": 6
+    },
+    "T8": {
+     "statistic": -0.09618717656686943,
+     "effect": -0.09618717656686943,
+     "p": 0.9134199134199135,
+     "floor met": true,
+     "size": 476,
+     "sheets": 22,
+     "choices": 231,
+     "rank of late pair": 211,
+     "late sheet leans": {
+      "q17s1": -0.3224174210468799,
+      "q15s1": -0.24599239322080366
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_odd",
+   "seed": 3,
+   "answers": {
+    "P3": "shown",
+    "P4": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 288,
+    "one word": 1,
+    "full": 39
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.5314,
+     "pairs": 1323,
+     "seen share": 0.0642,
+     "expected share": 0.1209,
+     "95% range": [
+      0.4279,
+      0.6349
+     ],
+     "null": {
+      "mean": 1.0,
+      "sd": 0.0635,
+      "2.5%": 0.8753,
+      "97.5%": 1.1253,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 21.97,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 1787,
+       "pages used": 34,
+       "spread of page rates (sd)": 0.1112,
+       "spread expected (sd)": 0.0742,
+       "spread z": 5.69,
+       "stems move together (r)": 0.155,
+       "cells": 165,
+       "together z": 1.64,
+       "together p (high)": 0.048095190480951906,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 3797,
+       "pages used": 31,
+       "spread of page rates (sd)": 0.0885,
+       "spread expected (sd)": 0.0643,
+       "spread z": 5.02,
+       "stems move together (r)": 0.217,
+       "cells": 308,
+       "together z": 3.0,
+       "together p (high)": 0.000999900009999,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 5249,
+       "pages used": 39,
+       "spread of page rates (sd)": 0.1459,
+       "spread expected (sd)": 0.0744,
+       "spread z": 21.85,
+       "stems move together (r)": 0.474,
+       "cells": 394,
+       "together z": 7.42,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 4053,
+       "pages used": 38,
+       "spread of page rates (sd)": 0.1144,
+       "spread expected (sd)": 0.0698,
+       "spread z": 11.39,
+       "stems move together (r)": 0.444,
+       "cells": 215,
+       "together z": 5.05,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9855,
+      "2.5%": -1.8265,
+      "97.5%": 1.9937,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 17.04,
+     "95% range": [
+      20.01,
+      23.93
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "T7": {
+     "statistic": 0.2037037037037037,
+     "chance mean": 0.03730370370370371,
+     "effect": 0.1664,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 54,
+     "pol openers": 11
+    },
+    "T8": {
+     "statistic": -0.09640660965024067,
+     "effect": -0.09640660965024067,
+     "p": 0.9264069264069265,
+     "floor met": true,
+     "size": 476,
+     "sheets": 22,
+     "choices": 231,
+     "rank of late pair": 214,
+     "late sheet leans": {
+      "q17s1": -0.3600391497372781,
+      "q15s1": -0.29194539571702977
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_odd",
+   "seed": 4,
+   "answers": {
+    "P3": "shown",
+    "P4": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 288,
+    "one word": 1,
+    "full": 38
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6655,
+     "pairs": 1323,
+     "seen share": 0.0945,
+     "expected share": 0.142,
+     "95% range": [
+      0.558,
+      0.7731
+     ],
+     "null": {
+      "mean": 0.9999,
+      "sd": 0.055,
+      "2.5%": 0.8945,
+      "97.5%": 1.1075,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 23.33,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 1836,
+       "pages used": 32,
+       "spread of page rates (sd)": 0.1001,
+       "spread expected (sd)": 0.0751,
+       "spread z": 3.53,
+       "stems move together (r)": 0.06,
+       "cells": 154,
+       "together z": 0.65,
+       "together p (high)": 0.25877412258774124,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 3077,
+       "pages used": 32,
+       "spread of page rates (sd)": 0.1204,
+       "spread expected (sd)": 0.0855,
+       "spread z": 7.12,
+       "stems move together (r)": 0.171,
+       "cells": 258,
+       "together z": 2.25,
+       "together p (high)": 0.009499050094990502,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 4947,
+       "pages used": 39,
+       "spread of page rates (sd)": 0.1194,
+       "spread expected (sd)": 0.0716,
+       "spread z": 13.04,
+       "stems move together (r)": 0.227,
+       "cells": 372,
+       "together z": 3.54,
+       "together p (high)": 0.00019998000199980003,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 4603,
+       "pages used": 38,
+       "spread of page rates (sd)": 0.1576,
+       "spread expected (sd)": 0.0804,
+       "spread z": 22.98,
+       "stems move together (r)": 0.442,
+       "cells": 275,
+       "together z": 5.68,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 0.9995,
+      "2.5%": -1.8949,
+      "97.5%": 2.0533,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 17.11,
+     "95% range": [
+      21.37,
+      25.29
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "T7": {
+     "statistic": 0.14814814814814814,
+     "chance mean": 0.030125925925925928,
+     "effect": 0.11802222222222222,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 54,
+     "pol openers": 8
+    },
+    "T8": {
+     "statistic": 0.14716159228336512,
+     "effect": 0.14716159228336512,
+     "p": 0.05627705627705628,
+     "floor met": true,
+     "size": 476,
+     "sheets": 22,
+     "choices": 231,
+     "rank of late pair": 13,
+     "late sheet leans": {
+      "q17s1": -0.0008999933718021767,
+      "q15s1": -0.2199249771438399
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_odd",
+   "seed": 5,
+   "answers": {
+    "P3": "shown",
+    "P4": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 288,
+    "one word": 1,
+    "full": 42
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.516,
+     "pairs": 1323,
+     "seen share": 0.0718,
+     "expected share": 0.1392,
+     "95% range": [
+      0.4352,
+      0.5968
+     ],
+     "null": {
+      "mean": 0.9997,
+      "sd": 0.0548,
+      "2.5%": 0.8962,
+      "97.5%": 1.108,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 24.41,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 1826,
+       "pages used": 35,
+       "spread of page rates (sd)": 0.1537,
+       "spread expected (sd)": 0.0754,
+       "spread z": 14.23,
+       "stems move together (r)": 0.387,
+       "cells": 168,
+       "together z": 3.94,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 3468,
+       "pages used": 35,
+       "spread of page rates (sd)": 0.09,
+       "spread expected (sd)": 0.059,
+       "spread z": 6.76,
+       "stems move together (r)": 0.236,
+       "cells": 280,
+       "together z": 3.07,
+       "together p (high)": 0.0005999400059994001,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 5041,
+       "pages used": 38,
+       "spread of page rates (sd)": 0.0949,
+       "spread expected (sd)": 0.0664,
+       "spread z": 7.65,
+       "stems move together (r)": 0.234,
+       "cells": 377,
+       "together z": 3.74,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 4372,
+       "pages used": 39,
+       "spread of page rates (sd)": 0.1528,
+       "spread expected (sd)": 0.0804,
+       "spread z": 20.18,
+       "stems move together (r)": 0.532,
+       "cells": 240,
+       "together z": 6.44,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9966,
+      "2.5%": -1.8764,
+      "97.5%": 2.0121,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 17.13,
+     "95% range": [
+      22.45,
+      26.37
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "T7": {
+     "statistic": 0.24074074074074073,
+     "chance mean": 0.06115925925925926,
+     "effect": 0.17958148148148148,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 54,
+     "pol openers": 13
+    },
+    "T8": {
+     "statistic": -0.02037962177190178,
+     "effect": -0.02037962177190178,
+     "p": 0.5021645021645021,
+     "floor met": true,
+     "size": 476,
+     "sheets": 22,
+     "choices": 231,
+     "rank of late pair": 116,
+     "late sheet leans": {
+      "q17s1": -0.15842636622239034,
+      "q15s1": -0.22155411156580795
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_whole",
+   "seed": 1,
+   "answers": {
+    "P3": "shown",
+    "P4": "there",
+    "H1a": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 3,
+    "full": 89
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.7427,
+     "pairs": 513,
+     "seen share": 0.1053,
+     "expected share": 0.1417,
+     "95% range": [
+      0.5539,
+      0.9316
+     ],
+     "null": {
+      "mean": 1.0014,
+      "sd": 0.0845,
+      "2.5%": 0.839,
+      "97.5%": 1.1691,
+      "draws": 10000
+     },
+     "p": 0.0016998300169983002,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 14.22,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 624,
+       "pages used": 10,
+       "spread of page rates (sd)": 0.114,
+       "spread expected (sd)": 0.0806,
+       "spread z": 2.71,
+       "stems move together (r)": 0.12,
+       "cells": 54,
+       "together z": 0.79,
+       "together p (high)": 0.2201779822017798,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1132,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.0866,
+       "spread expected (sd)": 0.0635,
+       "spread z": 2.74,
+       "stems move together (r)": -0.066,
+       "cells": 94,
+       "together z": -0.29,
+       "together p (high)": 0.6262373762623737,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1815,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1351,
+       "spread expected (sd)": 0.0866,
+       "spread z": 8.37,
+       "stems move together (r)": 0.211,
+       "cells": 123,
+       "together z": 1.95,
+       "together p (high)": 0.0197980201979802,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1725,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1502,
+       "spread expected (sd)": 0.0742,
+       "spread z": 14.63,
+       "stems move together (r)": 0.59,
+       "cells": 85,
+       "together z": 4.33,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0077,
+      "2.5%": -1.8691,
+      "97.5%": 2.08,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.24,
+     "95% range": [
+      12.26,
+      16.18
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 88,
+       "value": 1.745177801455363,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 146,
+       "value": 0.9758074417306173,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 144,
+       "value": 1.5786378364264397,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 98,
+       "value": -0.3103451024755708,
+       "partner rank": 4,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 103,
+       "value": 1.4258750868087047,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 1.4400572749850915,
+       "partner rank": 1,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.9789268533549196,
+       "partner rank": 1,
+       "k": 8
+      }
+     ],
+     "statistic": 1.119162456040795,
+     "effect": 1.119162456040795,
+     "null mean": 0.0007461807074609864,
+     "null sd": 0.3388211994916567,
+     "p": 0.00019998000199980003,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.14606741573033707,
+     "chance mean": 0.02888539325842697,
+     "effect": 0.1171820224719101,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 13
+    },
+    "T8": {
+     "statistic": 0.008228594318305651,
+     "effect": 0.008228594318305651,
+     "p": 0.40942028985507245,
+     "floor met": true,
+     "size": 761,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 113,
+     "late sheet leans": {
+      "q17s1": -0.1603427537357325,
+      "q15s1": -0.07318689692574791
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_whole",
+   "seed": 2,
+   "answers": {
+    "P3": "shown",
+    "P4": "there",
+    "H1a": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 3,
+    "full": 83
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.5186,
+     "pairs": 513,
+     "seen share": 0.0624,
+     "expected share": 0.1203,
+     "95% range": [
+      0.3979,
+      0.6394
+     ],
+     "null": {
+      "mean": 0.9997,
+      "sd": 0.0965,
+      "2.5%": 0.8103,
+      "97.5%": 1.1993,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 16.62,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 704,
+       "pages used": 10,
+       "spread of page rates (sd)": 0.0981,
+       "spread expected (sd)": 0.0699,
+       "spread z": 2.58,
+       "stems move together (r)": -0.037,
+       "cells": 66,
+       "together z": -0.05,
+       "together p (high)": 0.5264473552644735,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1106,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0657,
+       "spread expected (sd)": 0.0637,
+       "spread z": 0.23,
+       "stems move together (r)": 0.211,
+       "cells": 99,
+       "together z": 1.78,
+       "together p (high)": 0.032996700329967,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1875,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1394,
+       "spread expected (sd)": 0.0792,
+       "spread z": 11.65,
+       "stems move together (r)": 0.428,
+       "cells": 152,
+       "together z": 4.21,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1635,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1962,
+       "spread expected (sd)": 0.0949,
+       "spread z": 18.8,
+       "stems move together (r)": 0.718,
+       "cells": 84,
+       "together z": 5.24,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": -0.0,
+      "sd": 0.9933,
+      "2.5%": -1.8386,
+      "97.5%": 2.0673,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.42,
+     "95% range": [
+      14.66,
+      18.58
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 88,
+       "value": 0.44675829720006505,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 146,
+       "value": 0.044562840303402206,
+       "partner rank": 3,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 144,
+       "value": -0.17910342338125104,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 98,
+       "value": 1.918499615754193,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 103,
+       "value": 1.3426524023407305,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 1.272972116638352,
+       "partner rank": 1,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 1.3274157042916244,
+       "partner rank": 1,
+       "k": 8
+      }
+     ],
+     "statistic": 0.8819653647353023,
+     "effect": 0.8819653647353023,
+     "null mean": 0.00757527966313596,
+     "null sd": 0.34115826496055657,
+     "p": 0.0036996300369963003,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.1348314606741573,
+     "chance mean": 0.031524719101123595,
+     "effect": 0.10330674157303371,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 12
+    },
+    "T8": {
+     "statistic": 0.052067106941076524,
+     "effect": 0.052067106941076524,
+     "p": 0.17753623188405798,
+     "floor met": true,
+     "size": 761,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 49,
+     "late sheet leans": {
+      "q17s1": -0.21034937561636258,
+      "q15s1": -0.019344771463839273
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_whole",
+   "seed": 3,
+   "answers": {
+    "P3": "shown",
+    "P4": "there",
+    "H1a": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 3,
+    "full": 100
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6152,
+     "pairs": 513,
+     "seen share": 0.0838,
+     "expected share": 0.1362,
+     "95% range": [
+      0.4122,
+      0.8182
+     ],
+     "null": {
+      "mean": 0.9989,
+      "sd": 0.0911,
+      "2.5%": 0.8155,
+      "97.5%": 1.1732,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 11.15,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 623,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.1552,
+       "spread expected (sd)": 0.0932,
+       "spread z": 6.39,
+       "stems move together (r)": 0.135,
+       "cells": 52,
+       "together z": 0.84,
+       "together p (high)": 0.2064793520647935,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1276,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0997,
+       "spread expected (sd)": 0.0741,
+       "spread z": 3.4,
+       "stems move together (r)": 0.246,
+       "cells": 106,
+       "together z": 2.07,
+       "together p (high)": 0.011898810118988102,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1678,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0809,
+       "spread expected (sd)": 0.0533,
+       "spread z": 4.81,
+       "stems move together (r)": 0.224,
+       "cells": 124,
+       "together z": 2.04,
+       "together p (high)": 0.016998300169983,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1745,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1085,
+       "spread expected (sd)": 0.0633,
+       "spread z": 7.69,
+       "stems move together (r)": 0.371,
+       "cells": 102,
+       "together z": 2.93,
+       "together p (high)": 0.0004999500049995,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9938,
+      "2.5%": -1.8321,
+      "97.5%": 2.0487,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.27,
+     "95% range": [
+      9.19,
+      13.11
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 88,
+       "value": 0.39229188085143346,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 146,
+       "value": 0.3882694584564371,
+       "partner rank": 2,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 144,
+       "value": 1.4750462843620107,
+       "partner rank": 1,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 98,
+       "value": -0.24917802859523502,
+       "partner rank": 3,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 103,
+       "value": 0.5561575586382902,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 1.148650243549756,
+       "partner rank": 1,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.09603802276970731,
+       "partner rank": 4,
+       "k": 8
+      }
+     ],
+     "statistic": 0.5438964885760572,
+     "effect": 0.5438964885760572,
+     "null mean": 0.00030185302519604955,
+     "null sd": 0.26890070004407113,
+     "p": 0.018698130186981302,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.15730337078651685,
+     "chance mean": 0.037860674157303376,
+     "effect": 0.11944269662921349,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 14
+    },
+    "T8": {
+     "statistic": -0.08184269241762204,
+     "effect": -0.08184269241762204,
+     "p": 0.8405797101449275,
+     "floor met": true,
+     "size": 761,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 232,
+     "late sheet leans": {
+      "q17s1": -0.29487132391542253,
+      "q15s1": -0.2857282626026018
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_whole",
+   "seed": 4,
+   "answers": {
+    "P3": "shown",
+    "P4": "not there",
+    "H1a": "shown",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 3,
+    "full": 74
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6348,
+     "pairs": 513,
+     "seen share": 0.0741,
+     "expected share": 0.1167,
+     "95% range": [
+      0.5129,
+      0.7568
+     ],
+     "null": {
+      "mean": 1.0003,
+      "sd": 0.0959,
+      "2.5%": 0.8186,
+      "97.5%": 1.1861,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 8.71,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 633,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.1232,
+       "spread expected (sd)": 0.0872,
+       "spread z": 3.18,
+       "stems move together (r)": 0.085,
+       "cells": 52,
+       "together z": 0.59,
+       "together p (high)": 0.28417158284171584,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1221,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0657,
+       "spread expected (sd)": 0.0601,
+       "spread z": 0.66,
+       "stems move together (r)": 0.142,
+       "cells": 98,
+       "together z": 1.19,
+       "together p (high)": 0.1156884311568843,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1802,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0815,
+       "spread expected (sd)": 0.0548,
+       "spread z": 4.35,
+       "stems move together (r)": 0.344,
+       "cells": 134,
+       "together z": 3.12,
+       "together p (high)": 0.00029997000299970003,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1732,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1232,
+       "spread expected (sd)": 0.0709,
+       "spread z": 9.24,
+       "stems move together (r)": 0.46,
+       "cells": 97,
+       "together z": 3.57,
+       "together p (high)": 9.999000099990002e-05,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 0.9966,
+      "2.5%": -1.8282,
+      "97.5%": 2.0529,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.32,
+     "95% range": [
+      6.75,
+      10.67
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 88,
+       "value": 1.6687539029485219,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 146,
+       "value": 0.2932181600558003,
+       "partner rank": 3,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 144,
+       "value": 0.6250480661737128,
+       "partner rank": 2,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 98,
+       "value": -1.144883473095566,
+       "partner rank": 5,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 103,
+       "value": 0.5594999012803048,
+       "partner rank": 1,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 1.0437849787964155,
+       "partner rank": 1,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 1.4166350210361762,
+       "partner rank": 1,
+       "k": 8
+      }
+     ],
+     "statistic": 0.6374366510279094,
+     "effect": 0.6374366510279094,
+     "null mean": -0.0025191782115358686,
+     "null sd": 0.31223743021196904,
+     "p": 0.019498050194980503,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.10112359550561797,
+     "chance mean": 0.02113370786516854,
+     "effect": 0.07998988764044944,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 9
+    },
+    "T8": {
+     "statistic": 0.050553091988835716,
+     "effect": 0.050553091988835716,
+     "p": 0.18478260869565216,
+     "floor met": true,
+     "size": 761,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 51,
+     "late sheet leans": {
+      "q17s1": -0.04950195129529066,
+      "q15s1": -0.08177012614770762
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  },
+  {
+   "maker": "skribe_whole",
+   "seed": 5,
+   "answers": {
+    "P3": "shown",
+    "P4": "not there",
+    "H1a": "not there",
+    "T7": "shown",
+    "T8": "not there"
+   },
+   "last lines (copied with the page shape, no pass possible)": {
+    "paragraphs": 589,
+    "one word": 3,
+    "full": 93
+   },
+   "checks": {
+    "P3": {
+     "statistic": "first-sign matches between neighbouring lines / expected with lines shuffled in the paragraph",
+     "value": 0.6591,
+     "pairs": 513,
+     "seen share": 0.0877,
+     "expected share": 0.1331,
+     "95% range": [
+      0.4859,
+      0.8324
+     ],
+     "null": {
+      "mean": 1.0003,
+      "sd": 0.0908,
+      "2.5%": 0.8203,
+      "97.5%": 1.1718,
+      "draws": 10000
+     },
+     "p": 0.00019998000199980003,
+     "floor met": true,
+     "floor": "300 line pairs"
+    },
+    "P4": {
+     "statistic": "sum of spread z over the kept choices / sqrt(number kept)",
+     "value": 8.41,
+     "parts": [
+      {
+       "switch": "-ain / -aiin",
+       "tokens": 692,
+       "pages used": 13,
+       "spread of page rates (sd)": 0.1256,
+       "spread expected (sd)": 0.0727,
+       "spread z": 5.54,
+       "stems move together (r)": 0.416,
+       "cells": 61,
+       "together z": 2.52,
+       "together p (high)": 0.0031996800319968005,
+       "kept": true
+      },
+      {
+       "switch": "one e / two e",
+       "tokens": 1096,
+       "pages used": 14,
+       "spread of page rates (sd)": 0.1005,
+       "spread expected (sd)": 0.0799,
+       "spread z": 2.56,
+       "stems move together (r)": 0.121,
+       "cells": 85,
+       "together z": 0.99,
+       "together p (high)": 0.16108389161083891,
+       "kept": true
+      },
+      {
+       "switch": "k / t",
+       "tokens": 1846,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.1149,
+       "spread expected (sd)": 0.0748,
+       "spread z": 6.88,
+       "stems move together (r)": 0.267,
+       "cells": 128,
+       "together z": 2.42,
+       "together p (high)": 0.0037996200379962005,
+       "kept": true
+      },
+      {
+       "switch": "ch / sh",
+       "tokens": 1578,
+       "pages used": 15,
+       "spread of page rates (sd)": 0.0671,
+       "spread expected (sd)": 0.0558,
+       "spread z": 1.83,
+       "stems move together (r)": 0.296,
+       "cells": 80,
+       "together z": 2.1,
+       "together p (high)": 0.015198480151984802,
+       "kept": true
+      }
+     ],
+     "choices kept": 4,
+     "null": {
+      "mean": 0.0,
+      "sd": 1.0003,
+      "2.5%": -1.8546,
+      "97.5%": 2.0512,
+      "draws": 10000
+     },
+     "p": 9.999000099990002e-05,
+     "half size (z)": 10.31,
+     "95% range": [
+      6.45,
+      10.37
+     ],
+     "floor met": true,
+     "floor": "a choice needs 8 pages with 15+ cases; at least 2 choices"
+    },
+    "H1a": {
+     "sheets": [
+      {
+       "fresh": "f6",
+       "partner": "f3",
+       "open leaves in block": [
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7"
+       ],
+       "n words per sample": 88,
+       "value": 0.42735398705881544,
+       "partner rank": 2,
+       "k": 5
+      },
+      {
+       "fresh": "f18",
+       "partner": "f23",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 146,
+       "value": 0.38892309475059195,
+       "partner rank": 3,
+       "k": 6
+      },
+      {
+       "fresh": "f19",
+       "partner": "f22",
+       "open leaves in block": [
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24"
+       ],
+       "n words per sample": 144,
+       "value": -0.1442312234105307,
+       "partner rank": 5,
+       "k": 6
+      },
+      {
+       "fresh": "f32",
+       "partner": "f25",
+       "open leaves in block": [
+        "f25",
+        "f27",
+        "f28",
+        "f29",
+        "f30"
+       ],
+       "n words per sample": 98,
+       "value": 1.4082999159417269,
+       "partner rank": 1,
+       "k": 5
+      },
+      {
+       "fresh": "f36",
+       "partner": "f37",
+       "open leaves in block": [
+        "f35",
+        "f37",
+        "f38"
+       ],
+       "n words per sample": 103,
+       "value": -0.7429196606885705,
+       "partner rank": 3,
+       "k": 3
+      },
+      {
+       "fresh": "f80",
+       "partner": "f79",
+       "open leaves in block": [
+        "f75",
+        "f77",
+        "f78",
+        "f79",
+        "f81",
+        "f82",
+        "f84"
+       ],
+       "n words per sample": 400,
+       "value": 0.8461950428008059,
+       "partner rank": 2,
+       "k": 7
+      },
+      {
+       "fresh": "f116",
+       "partner": "f103",
+       "open leaves in block": [
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f111",
+        "f112",
+        "f113"
+       ],
+       "n words per sample": 400,
+       "value": 0.7794812320767021,
+       "partner rank": 1,
+       "k": 8
+      }
+     ],
+     "statistic": 0.4233003412185058,
+     "effect": 0.4233003412185058,
+     "null mean": 0.003751714458799816,
+     "null sd": 0.28515240178339885,
+     "p": 0.0704929507049295,
+     "floor met": true,
+     "size": 7
+    },
+    "T7": {
+     "statistic": 0.14606741573033707,
+     "chance mean": 0.03148876404494382,
+     "effect": 0.11457865168539326,
+     "p": 9.999000099990002e-05,
+     "floor met": true,
+     "size": 89,
+     "pol openers": 13
+    },
+    "T8": {
+     "statistic": 0.009379523279078816,
+     "effect": 0.009379523279078816,
+     "p": 0.43478260869565216,
+     "floor met": true,
+     "size": 761,
+     "sheets": 24,
+     "choices": 276,
+     "rank of late pair": 120,
+     "late sheet leans": {
+      "q17s1": -0.11070333241300707,
+      "q15s1": -0.26764992461808146
+     },
+     "sheets with fresh pages": [
+      "q01s3",
+      "q03s2",
+      "q03s3",
+      "q04s1",
+      "q05s4",
+      "q06s2",
+      "q06s4"
+     ]
+    }
+   }
+  }
+ ]
+}
