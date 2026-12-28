@@ -12,6 +12,10 @@ that we now have a list of habits in how the text was put on the page. Most were
 
 28 December 2026: Round 37, labels and body text, ran once ([ROUND37-RESULT.md](ROUND37-RESULT.md)). Labels that come back in the text do not behave like names there, the same label does not stand by the same kind of drawing, and labels are not hidden in the text beside them in any of nine forms. A cipher with several spellings for each sign would escape this test. Verdict: "nothing", five times.
 
+28 December 2026: Round 43, plants and jars, ran once ([ROUND43-RESULT.md](ROUND43-RESULT.md)). A jar's word is not built from its plants' words by the rules we tried, and passages do not name their whole row: "nothing", five times. A pattern like "3 roots, 2 leaves" is "cannot tell" (chance value 0.012, 0.073 after correction).
+
+28 December 2026: Round 36, the message finder passed on 480 sealed made-up books, 0.95 against 0.70 for simple counts ([ROUND36-FINDER.md](ROUND36-FINDER.md)). It misses thin messages. It has not been run on the manuscript.
+
 28 December 2026: Round 34, a second typed copy, ran once ([ROUND34-RESULT.md](ROUND34-RESULT.md)). All eleven habits we asked about are there in a copy typed by a second person too, at nearly the same size. So they are not one typist's slips. Both copies share the same pictures and alphabet, and this says nothing about a message. Verdict: "lead" for each habit.
 
 28 December 2026: Round 30, far word pairs, ran once ([ROUND30-RESULT.md](ROUND30-RESULT.md)). The same two words come back together far away more than chance, with a score of 7.8. That is above all 215 fair no-message books and below all 29 full-length real books in the trial, and between our pass marks. Verdict: "cannot tell".

@@ -4,7 +4,7 @@
 
 ## The answer
 
-We have run at least about 5,654 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
+We have run at least about 5,660 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
 The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
@@ -67,6 +67,8 @@ Update, 28 December 2026: Round 30, far word pairs, adds 1 counted test on the b
 Update, 28 December 2026: Round 34, a second typed copy, adds 11 counted tests on the book (11 leads about the typing) and 1 reported figure ([ROUND34-RESULT.md](ROUND34-RESULT.md)).
 
 Update, 28 December 2026: Round 37, labels and body text, adds 5 counted tests on the book (5 times nothing) and 18 reported figures ([ROUND37-RESULT.md](ROUND37-RESULT.md)).
+
+Update, 28 December 2026: Round 43, plants and jars, adds 6 counted tests on the book (5 times nothing, 1 cannot tell) and 5 reported figures ([ROUND43-RESULT.md](ROUND43-RESULT.md)). The floor rises to at least about 5,660.
 
 I read most write-ups in full, but the long panel-round pages (ROUND3.md to ROUND12.md and BRAINSTORM.md) were only skimmed by heading and keyword. A test count hidden in them would be missed.
 

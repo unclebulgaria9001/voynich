@@ -1,0 +1,130 @@
+{
+ "plan": "ROUND43-PLAN.md",
+ "plan fingerprint": "a5916831dfba49e7d117e1c21999458d60026c65b441a631f0ddde764e36550c",
+ "verdicts": {
+  "SHARE": "nothing",
+  "BUILD": "nothing",
+  "COUNT": "nothing",
+  "RECIPE": "nothing",
+  "JOIN": "nothing",
+  "AMOUNT": "cannot tell"
+ },
+ "judged": {
+  "SHARE": {
+   "verdict": "nothing",
+   "p_after_correction": 1.0,
+   "p": 0.83636,
+   "size": -0.0252,
+   "cases": 27
+  },
+  "BUILD": {
+   "verdict": "nothing",
+   "p_after_correction": 1.0,
+   "p": 0.50937,
+   "size": -0.0032,
+   "cases": 27
+  },
+  "COUNT": {
+   "verdict": "nothing",
+   "p_after_correction": 1.0,
+   "p": 0.78801,
+   "size": -0.1038,
+   "cases": 27
+  },
+  "RECIPE": {
+   "verdict": "nothing",
+   "p_after_correction": 1.0,
+   "p": 0.41983,
+   "size": 0.0071,
+   "cases": 33
+  },
+  "JOIN": {
+   "verdict": "nothing",
+   "p_after_correction": 1.0,
+   "p": 0.92015,
+   "size": -0.132,
+   "cases": 30
+  },
+  "AMOUNT": {
+   "verdict": "cannot tell",
+   "p_after_correction": 0.0729,
+   "p": 0.01215,
+   "size": 0.5045,
+   "cases": 30
+  }
+ },
+ "measured": {
+  "SHARE": {
+   "cases": 27,
+   "size": -0.0252,
+   "p": 0.8363581820908954
+  },
+  "BUILD": {
+   "cases": 27,
+   "size": -0.0032,
+   "p": 0.5093745312734363,
+   "ways": {
+    "first signs in order": 0.151,
+    "last signs in order": -0.159,
+    "first two signs in order": 0.033,
+    "front of one, back of another": -0.168
+   }
+  },
+  "COUNT": {
+   "cases": 27,
+   "size": -0.1038,
+   "p": 0.7880105994700265
+  },
+  "RECIPE": {
+   "cases": 33,
+   "size": 0.0071,
+   "p": 0.4198290085495725
+  },
+  "JOIN": {
+   "cases": 30,
+   "size": -0.132,
+   "p": 0.920153992300385,
+   "kind": "first two",
+   "tried": 59
+  },
+  "AMOUNT": {
+   "cases": 30,
+   "size": 0.5045,
+   "p": 0.012149392530373481
+  }
+ },
+ "marks": {
+  "SHARE": {
+   "cases": 20,
+   "size": 0.16,
+   "nothing": true
+  },
+  "BUILD": {
+   "cases": 20,
+   "size": 0.71,
+   "nothing": true
+  },
+  "COUNT": {
+   "cases": 20,
+   "size": 0.35,
+   "nothing": true
+  },
+  "RECIPE": {
+   "cases": 20,
+   "size": 0.49,
+   "nothing": true
+  },
+  "JOIN": {
+   "cases": 20,
+   "size": 0.26,
+   "nothing": true
+  },
+  "AMOUNT": {
+   "cases": 20,
+   "size": 0.48,
+   "nothing": true
+  }
+ },
+ "shuffles": 20000,
+ "seed": 20261243
+}

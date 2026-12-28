@@ -14,6 +14,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 32: no cipher has the line-start habit by itself. Cannot tell ([ROUND32-RESULT.md](ROUND32-RESULT.md)).
 - Round 34: eleven habits hold on a copy typed by a second person ([ROUND34-RESULT.md](ROUND34-RESULT.md)).
 - Round 37: nothing. No tie was found between labels and the running text ([ROUND37-RESULT.md](ROUND37-RESULT.md)).
+- Round 36: the message finder works on sealed made-up books, but misses thin messages ([ROUND36-FINDER.md](ROUND36-FINDER.md)).
+- Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - What comes next is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).

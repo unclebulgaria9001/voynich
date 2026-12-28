@@ -1,0 +1,46 @@
+{
+ "run": "20261228T215323Z-round43_draw-cda0",
+ "state": "finished",
+ "started": "2026-12-28T21:53:23+00:00",
+ "ended": "2026-12-28T21:53:25+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 43, a picture of page 88r: where its words stand on the photograph",
+ "script": "src/round43_draw.py",
+ "script_fingerprint": "cda0492bbd6db8fcf5e167189dcc00b8bc5b91ef584daac8c30518db2cfcf790",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/round43_draw.py": "cda0492bbd6db8fcf5e167189dcc00b8bc5b91ef584daac8c30518db2cfcf790",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round43_draw.py",
+  "data/images/160_88r.jpg",
+  "work/page88r/page2.png"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 1554,
+  "chain": "b34ca660de26a86d75f3db4a8fcc5577"
+ }
+}

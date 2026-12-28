@@ -1,0 +1,53 @@
+{
+ "run": "20261228T214624Z-round43_page-e7a4",
+ "state": "finished",
+ "started": "2026-12-28T21:46:24+00:00",
+ "ended": "2026-12-28T21:46:24+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 43, a picture of page 88r: where words come back and which common words stand before rare ones",
+ "script": "src/round43_page.py",
+ "script_fingerprint": "e7a46d9d4e3571659190fefc86043565bf9b80cae2a71bd99204c9107a81fc5a",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/recipe_core.py": "15a6a17339850b182c6875622dc060933a7a9dc149186bc24f017983ff709cc0",
+  "src/round37_core.py": "448139a521aa875d18fcd21342f1776bc6db03773be66488741e54f8f17f6583",
+  "src/round43_core.py": "14aa854b773ebdd5585507d16f63be53b696714106e38cca12f47f50a85f1b81",
+  "src/round43_page.py": "e7a46d9d4e3571659190fefc86043565bf9b80cae2a71bd99204c9107a81fc5a",
+  "src/round43_run.py": "fef282a0424c9e8a103ea473d3e5cf7f502f966b91383c1e7c93d1bbd83eaef1",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round43_page.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round43/page88r.json",
+   "fingerprint": "b3469d291e32a3fc9956d3cc69307c591e59d8b102d08bdbf1ec4f44e74ca326"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": 4,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 1507,
+  "chain": "5d6443640e6da06121081f9ae4beb568"
+ }
+}
