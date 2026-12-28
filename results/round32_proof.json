@@ -1,0 +1,744 @@
+{
+ "Round 29 values again": {
+  "skribe_odd/1": {
+   "P3": {
+    "recorded": 0.5753,
+    "now": 0.5753
+   },
+   "P4": {
+    "recorded": 25.24,
+    "now": 25.24
+   },
+   "link": {
+    "inside a line": 0.1766,
+    "over the line break": -0.0193,
+    "line breaks": 1698
+   }
+  },
+  "skribe_odd/2": {
+   "P3": {
+    "recorded": 0.5806,
+    "now": 0.5806
+   },
+   "P4": {
+    "recorded": 20.37,
+    "now": 20.37
+   },
+   "link": {
+    "inside a line": 0.1588,
+    "over the line break": -0.0117,
+    "line breaks": 1698
+   }
+  },
+  "linemaker2/1": {
+   "P3": {
+    "recorded": 0.9612,
+    "now": 0.9612
+   },
+   "P4": {
+    "recorded": 16.47,
+    "now": 16.47
+   },
+   "link": {
+    "inside a line": 0.2037,
+    "over the line break": -0.0145,
+    "line breaks": 3205
+   }
+  },
+  "linemaker2/2": {
+   "P3": {
+    "recorded": 1.0524,
+    "now": 1.0524
+   },
+   "P4": {
+    "recorded": 17.86,
+    "now": 17.86
+   },
+   "link": {
+    "inside a line": 0.2075,
+    "over the line break": -0.0106,
+    "line breaks": 3205
+   }
+  }
+ },
+ "Latin in its own lines of 7 to 11 words, 5 books": {
+  "as it is": [
+   {
+    "answer": "not there",
+    "line habit": 1.1088,
+    "range": [
+     0.991,
+     1.2265
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.018,
+    "over the line break": 0.007,
+    "line breaks": 3205
+   },
+   {
+    "answer": "not there",
+    "line habit": 0.9644,
+    "range": [
+     0.8598,
+     1.069
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0169,
+    "over the line break": 0.0137,
+    "line breaks": 3205
+   },
+   {
+    "answer": "not there",
+    "line habit": 0.962,
+    "range": [
+     0.8674,
+     1.0565
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0173,
+    "over the line break": 0.022,
+    "line breaks": 3205
+   },
+   {
+    "answer": "not there",
+    "line habit": 1.0053,
+    "range": [
+     0.888,
+     1.1227
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0179,
+    "over the line break": 0.0115,
+    "line breaks": 3205
+   },
+   {
+    "answer": "not there",
+    "line habit": 1.0759,
+    "range": [
+     0.9735,
+     1.1783
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0186,
+    "over the line break": 0.0096,
+    "line breaks": 3205
+   }
+  ],
+  "half of the repeats avoided": [
+   {
+    "answer": "shown",
+    "line habit": 0.6798,
+    "range": [
+     0.5706,
+     0.7889
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0174,
+    "over the line break": 0.0043,
+    "line breaks": 3205
+   },
+   {
+    "answer": "shown",
+    "line habit": 0.5617,
+    "range": [
+     0.4605,
+     0.663
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.017,
+    "over the line break": 0.0119,
+    "line breaks": 3205
+   },
+   {
+    "answer": "shown",
+    "line habit": 0.6584,
+    "range": [
+     0.5557,
+     0.7612
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0168,
+    "over the line break": 0.0261,
+    "line breaks": 3205
+   },
+   {
+    "answer": "shown",
+    "line habit": 0.6055,
+    "range": [
+     0.4811,
+     0.73
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0174,
+    "over the line break": 0.0116,
+    "line breaks": 3205
+   },
+   {
+    "answer": "shown",
+    "line habit": 0.6732,
+    "range": [
+     0.5657,
+     0.7807
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0175,
+    "over the line break": 0.0117,
+    "line breaks": 3205
+   }
+  ],
+  "all repeats avoided": [
+   {
+    "answer": "there",
+    "line habit": 0.0,
+    "range": [
+     0.0,
+     0.0
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0167,
+    "over the line break": 0.0092,
+    "line breaks": 3205
+   },
+   {
+    "answer": "there",
+    "line habit": 0.0,
+    "range": [
+     0.0,
+     0.0
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.016,
+    "over the line break": 0.012,
+    "line breaks": 3205
+   },
+   {
+    "answer": "there",
+    "line habit": 0.0,
+    "range": [
+     0.0,
+     0.0
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0163,
+    "over the line break": 0.0157,
+    "line breaks": 3205
+   },
+   {
+    "answer": "there",
+    "line habit": 0.0,
+    "range": [
+     0.0,
+     0.0
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0168,
+    "over the line break": 0.0141,
+    "line breaks": 3205
+   },
+   {
+    "answer": "there",
+    "line habit": 0.0,
+    "range": [
+     0.0,
+     0.0
+    ],
+    "line pairs": 2508,
+    "inside a line": 0.0174,
+    "over the line break": 0.0125,
+    "line breaks": 3205
+   }
+  ]
+ },
+ "our line maker, every word shuffled": {
+  "answer": "not there",
+  "line habit": 1.0148,
+  "range": [
+   0.9286,
+   1.1009
+  ],
+  "line pairs": 2508,
+  "inside a line": 0.0,
+  "over the line break": null,
+  "line breaks": 3205
+ },
+ "read back": {
+  "bar": 0.95,
+  "readable": {
+   "lexxx_reset": true,
+   "lexxx_noreset": true,
+   "coforfe_reset": false,
+   "coforfe_noreset": false,
+   "coforfe_nofill_reset": true,
+   "coforfe_nofill_noreset": true,
+   "naibbe_ordinary": true,
+   "coforfe_rule": true
+  },
+  "coforfe_nofill_noreset": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 56000,
+    "letters right": 0.9964,
+    "letters right if told which words are filler": 0.9964,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36924
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 56000,
+    "letters right": 0.9972,
+    "letters right if told which words are filler": 0.9972,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36779
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 56000,
+    "letters right": 0.9957,
+    "letters right if told which words are filler": 0.9957,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36885
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 56000,
+    "letters right": 0.9969,
+    "letters right if told which words are filler": 0.9969,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36872
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 56000,
+    "letters right": 0.9982,
+    "letters right if told which words are filler": 0.9982,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36737
+    ]
+   }
+  ],
+  "coforfe_nofill_reset": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 56000,
+    "letters right": 0.9957,
+    "letters right if told which words are filler": 0.9957,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36924
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 56000,
+    "letters right": 0.9973,
+    "letters right if told which words are filler": 0.9973,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36779
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 56000,
+    "letters right": 0.9953,
+    "letters right if told which words are filler": 0.9953,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36885
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 56000,
+    "letters right": 0.9966,
+    "letters right if told which words are filler": 0.9966,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36872
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 56000,
+    "letters right": 0.9977,
+    "letters right if told which words are filler": 0.9977,
+    "share of words that are filler": 0.0,
+    "lines and words": [
+     3902,
+     36737
+    ]
+   }
+  ],
+  "coforfe_noreset": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 30000,
+    "letters right": 0.704,
+    "letters right if told which words are filler": 0.9921,
+    "share of words that are filler": 0.4762,
+    "lines and words": [
+     3902,
+     36924
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 30000,
+    "letters right": 0.7887,
+    "letters right if told which words are filler": 0.9932,
+    "share of words that are filler": 0.4754,
+    "lines and words": [
+     3902,
+     36779
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 30000,
+    "letters right": 0.7853,
+    "letters right if told which words are filler": 0.9927,
+    "share of words that are filler": 0.47,
+    "lines and words": [
+     3902,
+     36885
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 30000,
+    "letters right": 0.7739,
+    "letters right if told which words are filler": 0.9933,
+    "share of words that are filler": 0.4719,
+    "lines and words": [
+     3902,
+     36872
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 30000,
+    "letters right": 0.7431,
+    "letters right if told which words are filler": 0.9953,
+    "share of words that are filler": 0.4767,
+    "lines and words": [
+     3902,
+     36737
+    ]
+   }
+  ],
+  "coforfe_reset": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 30000,
+    "letters right": 0.6707,
+    "letters right if told which words are filler": 0.9903,
+    "share of words that are filler": 0.4722,
+    "lines and words": [
+     3902,
+     36924
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 30000,
+    "letters right": 0.7496,
+    "letters right if told which words are filler": 0.9941,
+    "share of words that are filler": 0.4768,
+    "lines and words": [
+     3902,
+     36779
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 30000,
+    "letters right": 0.7474,
+    "letters right if told which words are filler": 0.9922,
+    "share of words that are filler": 0.4725,
+    "lines and words": [
+     3902,
+     36885
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 30000,
+    "letters right": 0.7314,
+    "letters right if told which words are filler": 0.9919,
+    "share of words that are filler": 0.4771,
+    "lines and words": [
+     3902,
+     36872
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 30000,
+    "letters right": 0.7207,
+    "letters right if told which words are filler": 0.9945,
+    "share of words that are filler": 0.4759,
+    "lines and words": [
+     3902,
+     36737
+    ]
+   }
+  ],
+  "coforfe_rule": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 56000,
+    "letters right": 0.9938,
+    "letters right if told which words are filler": 0.9962,
+    "share of words that are filler": 0.0081,
+    "lines and words": [
+     3902,
+     36924
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 56000,
+    "letters right": 0.9951,
+    "letters right if told which words are filler": 0.9965,
+    "share of words that are filler": 0.0092,
+    "lines and words": [
+     3902,
+     36779
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 56000,
+    "letters right": 0.9942,
+    "letters right if told which words are filler": 0.9958,
+    "share of words that are filler": 0.0085,
+    "lines and words": [
+     3902,
+     36885
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 56000,
+    "letters right": 0.996,
+    "letters right if told which words are filler": 0.9971,
+    "share of words that are filler": 0.0083,
+    "lines and words": [
+     3902,
+     36872
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 56000,
+    "letters right": 0.9966,
+    "letters right if told which words are filler": 0.9975,
+    "share of words that are filler": 0.0071,
+    "lines and words": [
+     3902,
+     36737
+    ]
+   }
+  ],
+  "lexxx_noreset": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 33631,
+    "letters right": 0.9893,
+    "lines and words": [
+     2623,
+     23507
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 33518,
+    "letters right": 0.9881,
+    "lines and words": [
+     2614,
+     23506
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 33528,
+    "letters right": 0.9887,
+    "lines and words": [
+     2619,
+     23504
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 33600,
+    "letters right": 0.9899,
+    "lines and words": [
+     2615,
+     23502
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 33698,
+    "letters right": 0.9906,
+    "lines and words": [
+     2617,
+     23507
+    ]
+   }
+  ],
+  "lexxx_reset": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 34009,
+    "letters right": 0.99,
+    "lines and words": [
+     2607,
+     23500
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 33862,
+    "letters right": 0.9887,
+    "lines and words": [
+     2617,
+     23502
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 33770,
+    "letters right": 0.9908,
+    "lines and words": [
+     2616,
+     23508
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 33821,
+    "letters right": 0.9899,
+    "lines and words": [
+     2611,
+     23504
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 34042,
+    "letters right": 0.9897,
+    "lines and words": [
+     2625,
+     23503
+    ]
+   }
+  ],
+  "naibbe_ordinary": [
+   {
+    "book": 1,
+    "text": "latin_1484_travel",
+    "letters": 56000,
+    "letters right": 0.9927,
+    "lines and words": [
+     3880,
+     36705
+    ]
+   },
+   {
+    "book": 2,
+    "text": "latin_0077_plants_pliny",
+    "letters": 56000,
+    "letters right": 0.992,
+    "lines and words": [
+     3882,
+     36582
+    ]
+   },
+   {
+    "book": 3,
+    "text": "latin_0030_medicine_celsus",
+    "letters": 56000,
+    "letters right": 0.9913,
+    "lines and words": [
+     3872,
+     36605
+    ]
+   },
+   {
+    "book": 4,
+    "text": "italian_1350s_chronicle",
+    "letters": 56000,
+    "letters right": 0.9928,
+    "lines and words": [
+     3883,
+     36673
+    ]
+   },
+   {
+    "book": 5,
+    "text": "italian_1568_plants_mattioli",
+    "letters": 56000,
+    "letters right": 0.9932,
+    "lines and words": [
+     3894,
+     36658
+    ]
+   }
+  ]
+ },
+ "the lock held": true
+}

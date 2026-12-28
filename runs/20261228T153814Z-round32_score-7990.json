@@ -1,0 +1,56 @@
+{
+ "run": "20261228T153814Z-round32_score-7990",
+ "state": "finished",
+ "started": "2026-12-28T15:38:14+00:00",
+ "ended": "2026-12-28T15:39:39+00:00",
+ "error": null,
+ "kind": "build",
+ "real": false,
+ "reason": "Round 32 proof on known books, no manuscript text is read",
+ "script": "src/round32_score.py",
+ "script_fingerprint": "7990c0aba5d06eaaceda764a159517d546aa57c7b69cc5788d567ab24965e506",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/fakebooks_read.py": "4a73611a62c869d6313ecd73c8b6bc0525570b45b970010d1a1010d7486a7475",
+  "src/fakebooks_score.py": "ae251341979f9f8d95fc7b2520a7dec5fc36f99ef0dcb6bcb6f4d6afc5712a9e",
+  "src/heldback2_core.py": "702f7e70f5540882295e699123cedd704410a16fbf9d5b08c6583a6174484b77",
+  "src/heldback_run.py": "5a0065226abd64575e20d62fb128a68cb65a30cc35a864dc29c48b4e5607e703",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/round32_make.py": "7a701ca45ceea61a9c06f0ef0332d8f2e079418d245850e31c4145442cafa990",
+  "src/round32_score.py": "7990c0aba5d06eaaceda764a159517d546aa57c7b69cc5788d567ab24965e506",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd",
+  "src/sheet_core.py": "205364888eb4e14f1832f4aeb626afb2755020e756b9f14fbb5be7f7d63249ef"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round32_score.py",
+  "proof"
+ ],
+ "seed": 3200,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round32_proof.json",
+   "fingerprint": "5556db17917d42333001b358731f81f50788ddff82d8c5826721a54be2948dac"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 288,
+  "chain": "5257f19492b5b288ab1ee184bfbfacea"
+ }
+}
