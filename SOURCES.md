@@ -491,3 +491,12 @@ Used only for counts of how paragraphs end ([SCRIBES-PLAN.md](SCRIBES-PLAN.md)).
 | [voynich-decipherment-tests](https://github.com/coforfe/voynich-decipherment-tests), read but not run (needs the same table) | coforfe | code MIT, text CC BY 4.0 |
 
 The files themselves are not copied here. The fingerprint of every book we made with them is in [list.json](data/outside/fakebooks/list.json).
+
+## Real ciphers and shortenings of the 1400s, for the key search in Round 36 (28 December 2026)
+
+| What | Maker | Terms | Used? |
+|---|---|---|---|
+| [The rules of Cicco Simonetta for breaking secret writing](https://www.gutenberg.org/ebooks/28227), Pavia, 1474 | Cicco Simonetta; edited by P.-M. Perret; typed by the Online Distributed Proofreading Team from images of the Bibliothèque nationale de France | Project Gutenberg licence | Downloaded |
+| [Latin and Italian shortenings, typed from the Lexicon Abbreviaturarum (1928)](https://www.adfontes.uzh.ch/en/ressourcen/abkuerzungen/cappelli-daten-zum-download) | Adriano Cappelli; typed by volunteers for Ad fontes, University of Zurich | [open use](https://opendata.swiss/en/dataset/latin-abbreviations-contained-in-adriano-cappellis-lexicon-abbreviaturarum) | Not yet: their site could not be reached |
+| [Description of keys from 1379 to about 1475](https://ciphermysteries.com/2016/07/06/fifteenth-century-cryptography) | Nick Pelling, Cipher Mysteries | read only, not copied | For the usual shape of a key: how many signs each letter had |
+| [DECODE, a collection of old ciphers and keys](https://de-crypt.org) | the DECRYPT project | terms for reuse not stated | Looked at only; nothing copied |
