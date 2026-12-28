@@ -19,6 +19,8 @@
 | **3b. If it finds nothing** | Say so, for the kinds it was proven on only | - |
 | **4. One no-message method** | Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It says beforehand what new counts will show | It misses its own predictions |
 
+The rounds, in order, are in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+
 ## The second road: the pictures (Round 31)
 
 To read an unknown script, people have usually needed a place where the meaning was known from outside the text. In this book only the drawings could give that. So this runs beside the finder, and it aims straight at A.

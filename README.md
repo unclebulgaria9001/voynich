@@ -317,7 +317,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 649 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 652 questions, ideas, findings, tests and sources, linked both ways |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
 
@@ -495,6 +495,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND32-RESULT.md](ROUND32-RESULT.md) | Round 32, run once: no cipher has the line habit by itself, one has it with a rule added. Cannot tell |
 | [SOLVED.md](SOLVED.md) | What "solved" would mean: three claims and the proof each one needs |
 | [PATH.md](PATH.md) | The path from here, in four steps, and what we stop doing |
+| [NEXT-ROUNDS.md](NEXT-ROUNDS.md) | The next rounds in order: what each asks, what it waits for and what stops it |
 | [ROUND35.md](ROUND35.md) | Round 35: the 13 models again, with the hard goal only. All chose "show there is no message", by way of a finder that works |
 | [ROUND36-BOOKS.md](ROUND36-BOOKS.md) | Round 36: 880 made-up books, half with a hidden message, to train and test a message finder. No manuscript page is read |
 | [ROUND33.md](ROUND33.md) | Round 33: 13 AI models on the definition and the best path, with every answer in full |

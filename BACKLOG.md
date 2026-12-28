@@ -1,5 +1,7 @@
 # Backlog: tests waiting their turn
 
+**The order of the next rounds is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).**
+
 These are ideas we have not tested. Each is marked "backlog" until it has a plan with a pass mark, a proof on fake
 pages, and one run. Being here does not mean we expect it to work. The panel's middle guess that any picture-and-text
 test finds a real link is 15% (range 5% to 25%, [ROUND13.md](ROUND13.md)).
