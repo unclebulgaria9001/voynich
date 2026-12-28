@@ -323,7 +323,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 654 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 661 questions, ideas, findings, tests and sources, linked both ways |
+| [cube/](cube/README.md) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
 | [community/](community/README.md) | More ideas and findings people sent us, one to a file, with credit |
 

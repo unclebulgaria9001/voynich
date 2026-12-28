@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Voynich word cube</title>
+<meta name="claude:search" content="A 3D cube of the Voynich manuscript's running text. Each page is a layer and each word is a peak or a dip: high for words that also stand beside drawings, low for words used again, a dip for words used once. Drag to turn it, move through the pages, follow one label word. A dark interactive 3D data picture with callouts.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#05090c;--ink:#f1f5f6;--dim:#a9b8bd;--line:#2b3a41;--cyan:#35c4d8;--yellow:#ffd23f;--mag:#ff6ad5;--ice:#c9d6ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+header,section,.bar{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{padding-top:22px}h1{font-size:clamp(28px,4.4vw,46px);line-height:1.08;margin:0 0 8px;max-width:24ch}
+header p{margin:0 0 12px;color:var(--dim);max-width:68ch}
+#stage{position:relative;height:min(74vh,760px);min-height:460px;overflow:hidden;touch-action:pan-y;cursor:grab;border-block:1px solid var(--line)}
+#stage:active{cursor:grabbing}canvas{display:block;width:100%;height:100%}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tag{position:absolute;max-width:210px;padding:5px 9px;border:1px solid var(--c);border-radius:8px;background:#05090ce6;font-size:14px;line-height:1.3;pointer-events:none}
+.tag b{display:block;color:var(--c)}.pg{position:absolute;font-size:13px;color:var(--ink);background:#05090cb0;padding:0 5px;border-radius:4px;pointer-events:none;transform:translate(-100%,-50%);white-space:nowrap}
+#wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);padding:20px;text-align:center}
+.bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;padding-block:16px;align-items:end}
+.bar label,.bar fieldset{display:grid;gap:4px;font-size:15px;color:var(--dim)}fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:4px}
+.a{grid-column:span 5}.b{grid-column:span 4}.c{grid-column:span 3}
+.row{display:flex;gap:6px}button,select{min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:#101a1f;border:1px solid var(--line);border-radius:8px;padding:0 12px;cursor:pointer}
+select{width:100%}button[aria-pressed=true]{border:2px solid var(--cyan);font-weight:700;color:var(--cyan)}
+button{flex:none}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+input[type=range]{width:100%;height:44px;accent-color:var(--cyan)}input[type=checkbox]{width:22px;height:22px;accent-color:var(--cyan)}
+.chk{display:flex!important;align-items:center;min-height:44px;gap:10px!important}
+#say{grid-column:1/-1;margin:0;min-height:1.5em}
+.key{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:22px;border-top:1px solid var(--line)}
+.key svg{width:56px;height:46px}.key strong{display:block;font-size:30px;line-height:1.1}.key span{color:var(--dim);font-size:16px}
+.txt{padding-block:10px 40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px}h2{font-size:24px;line-height:1.2;margin:14px 0 6px}.txt p{margin:0 0 10px;max-width:62ch}
+.txt a{color:var(--cyan)}
+@media(max-width:760px){.a,.b,.c{grid-column:1/-1}.key,.txt{grid-template-columns:repeat(2,minmax(0,1fr))}.txt{grid-template-columns:minmax(0,1fr)}.tag{max-width:138px;font-size:13px}#stage{height:56vh;min-height:400px}}
+</style></head><body>
+<header><h1>Nearly a third of the text is made of words that also stand beside a drawing</h1>
+<p>Every page is a layer, and every word is a peak or a dip. Drag to turn the cube. No word is shown or given a meaning.</p></header>
+<div id="stage" tabindex="0" role="img" aria-label="Cube of pages with a peak or a dip for each word. Arrow keys turn it, plus and minus zoom."><svg id="lines" aria-hidden="true"></svg><div id="wait">Loading the 3D picture</div></div>
+<div class="bar">
+<label class="a">First page: <span id="pname"></span><div class="row"><button id="prev" type="button">Back</button><input id="page" type="range" min="0" max="217" value="0"><button id="next" type="button">Next</button></div></label>
+<fieldset class="b"><legend>Pages in the cube</legend><div class="row" id="many"></div></fieldset>
+<label class="c chk"><input id="rare" type="checkbox"> Only rarer label words high (15 uses or fewer)</label>
+<label class="a">Follow one plant label through the book<select id="follow"></select></label>
+<fieldset class="b"><legend>Jump to</legend><div class="row" id="jump" style="flex-wrap:wrap"></div></fieldset>
+<p id="say" class="b" aria-live="polite"></p></div>
+<section class="key" id="key"></section>
+<section class="txt"><div><h2>What it shows</h2>
+<p>Labels and running text share many words. Of 822 different label words, 373 also turn up in the running text. Many of those are simply common words.</p>
+<p>Jars are different. Only 3 of the 36 jar words turn up in the text at all, on this count of the pages we use.</p>
+<p>The dips are words used once. They are spread over the whole book, not kept to a few pages.</p></div>
+<div><h2>What it does not show</h2>
+<p><b>The bunching is probably luck.</b> It came from four plant labels, each used twice on one page. One of them gave nearly all of the score, and it did so through a flaw in how we scored rare words. Of 17 rarer plant labels, 4 do this. Of 17 ordinary words used about as often, 6 do.</p>
+<p>So the text does not gather round these labels. It also does not tell us whether there is a message.</p>
+<p>Places come from the typed copy by <a href="https://www.voynich.nu/transcr.html">Zandbergen and Landini</a>. Four sealed leaves are left out. The test behind this is <a href="https://github.com/unclebulgaria9001/voynich/blob/main/ROUND37-RESULT.md">Round 37</a>. AI made this, and no person has checked it.</p></div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const DATA=/*DATA*/null, FOL=/*FOL*/null, JUMP=/*JUMP*/null;
+const P=DATA.pages,$=i=>document.getElementById(i),stage=$('stage'),N=P.length,S=10;
+const COL={u:'#c9d6ff',r:'#35c4d8',l:'#ffd23f',j:'#ff6ad5'};
+const sizes=[1,4,10,40,N];let start=0,count=4,rare=false,follow=-1,note=[];
+const tri=(c,up,h)=>`<svg viewBox="0 0 56 46" aria-hidden="true"><path d="M2 ${up?40:8}H54" stroke="#5b6d75" stroke-width="2"/><path d="${up?`M14 40L28 ${40-h}L42 40Z`:`M14 8L28 ${8+h}L42 8Z`}" fill="${c}"/></svg>`;
+$('key').innerHTML=[[COL.j,1,38,'3 of 36','jar words are in the text: tallest peaks'],[COL.l,1,28,'10,618','places hold another label word: high peaks'],[COL.r,1,11,'18,590','places hold a word used again: low peaks'],[COL.u,0,24,'4,814','places hold a word used once: dips']].map(k=>`<div>${tri(k[0],k[1],k[2])}<strong>${k[3]}</strong><span>${k[4]}</span></div>`).join('');
+$('many').innerHTML=sizes.map(n=>`<button type="button" data-n="${n}">${n==N?'All':n}</button>`).join('');
+$('jump').innerHTML=JUMP.map((j,i)=>`<button type="button" data-i="${i}">Page ${j.page.slice(1)}</button>`).join('');
+$('follow').innerHTML='<option value="-1">None</option>'+FOL.map((f,i)=>`<option value="${i}">Plant label ${i+1}: ${f.length} uses on ${new Set(f.map(u=>u[0])).size} pages</option>`).join('');
+const three=window.THREE;
+if(!three){$('wait').textContent='The 3D picture could not load. The figures below still hold.'}else{
+const T=three,R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});stage.prepend(R.domElement);$('wait').remove();
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(36,1,.1,200);
+scene.add(new T.AmbientLight(0xffffff,.62));const sun=new T.DirectionalLight(0xffffff,.75);sun.position.set(-6,14,9);scene.add(sun);
+const up=new T.ConeGeometry(.5,1,4,1);up.rotateY(Math.PI/4);up.translate(0,.5,0);
+const down=up.clone();down.rotateX(Math.PI);
+let group=null,az=.62,el=.42,dist=25,want=true;
+const look={};
+function info(ch){const c=ch.toLowerCase(),common=ch!==c;
+ if(ch==='0')return['u',-.42];if(c==='j')return['j',rare&&common?.2:common?.8:1];
+ if(c==='p'||c==='l')return rare&&common?['r',.2]:['l',common?.55:.82];return['r',{1:.12,2:.17,3:.22}[ch]]}
+function build(){
+ start=Math.min(start,N-count);if(group){scene.remove(group);group.traverse(o=>{if(o.geometry&&o.geometry!==up&&o.geometry!==down)o.geometry.dispose();if(o.material)o.material.dispose();if(o.dispose)o.dispose()})}
+ group=new T.Group();scene.add(group);
+ const v=P.slice(start,start+count),rows=Math.max(8,...v.map(p=>p[2].length)),cols=Math.max(8,...v.map(p=>Math.max(0,...p[2].map(l=>l.length))));
+ const gap=S/count,h=Math.min(2.6,gap*(count===1?.3:.95)),cw=S/cols,rh=S/rows,y=k=>S/2-gap*(k+.55);
+ look.at=(k,r,c,z=0)=>new T.Vector3(-S/2+(c+.5)*cw,y(k)+z*h,-S/2+(r+.5)*rh);look.y=y;look.h=h;
+ const list=[[],[]],hot=new Set(follow<0?[]:FOL[follow].map(u=>u.join()));
+ v.forEach((p,k)=>p[2].forEach((l,r)=>{for(let c=0;c<l.length;c++){let[t,z]=info(l[c]);const on=hot.has([start+k,r,c].join());if(on)z=1;list[z<0?1:0].push([k,r,c,z,on?'#ffffff':COL[t],on])}}));
+ const m=new T.Matrix4(),q=new T.Quaternion(),col=new T.Color(),bg=new T.Color('#0d171c');
+ list.forEach((a,d)=>{const im=new T.InstancedMesh(d?down:up,new T.MeshLambertMaterial(),Math.max(1,a.length));im.count=a.length;
+  a.forEach((x,i)=>{const w=x[5]?(count>40?4:1.9):.92;m.compose(look.at(x[0],x[1],x[2]),q,new T.Vector3(cw*w,Math.abs(x[3])*h,rh*w));im.setMatrixAt(i,m);col.set(x[4]);if(follow>=0&&!x[5])col.lerp(bg,.8);im.setColorAt(i,col)});group.add(im)});
+ const plate=new T.PlaneGeometry(S,S);plate.rotateX(-Math.PI/2);
+ const every=count>60?0:1;v.forEach((p,k)=>{if(!every&&k%6)return;const a=new T.Mesh(plate,new T.MeshBasicMaterial({color:0x1b4450,transparent:true,opacity:count>12?.05:.26,side:T.DoubleSide,depthWrite:false}));a.position.y=y(k);group.add(a);
+  const e=new T.LineSegments(new T.EdgesGeometry(plate),new T.LineBasicMaterial({color:0x4b7a88,transparent:true,opacity:count>12?.25:.8}));e.position.y=y(k);group.add(e)});
+ group.add(new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(S,S,S)),new T.LineBasicMaterial({color:0x5b6d75})));
+ if(follow>=0){const pts=FOL[follow].filter(u=>u[0]>=start&&u[0]<start+count).map(u=>look.at(u[0]-start,u[1],u[2],1));if(pts.length>1&&pts.length<60)group.add(new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.75})))}
+ callouts(v);sync();want=true}
+function find(v,set,skip){for(let k=0;k<v.length;k++)for(let r=v[k][2].length>4?2:0;r<v[k][2].length;r++){const l=v[k][2][r];for(let c=0;c<l.length;c++)if(set.includes(l[c])&&!skip.has(k+','+r+','+c)){skip.add(k+','+r+','+c);return[k,r,c]}}}
+function callouts(v){
+ note=[];const add=(pos,z,c,b,t)=>note.push({p:look.at(...pos,z),c,b,t}),skip=new Set();
+ if(follow>=0){const seen={};FOL[follow].forEach(u=>(seen[u[0]]=seen[u[0]]||[]).push(u));Object.values(seen).filter(a=>a[0][0]>=start&&a[0][0]<start+count).sort((a,b)=>b.length-a.length).slice(0,6).forEach(a=>add([a[0][0]-start,a[0][1],a[0][2]],1,'#fff','Page '+P[a[0][0]][0].slice(1),a.length+(a.length>1?' uses':' use')+' on this page'))}
+ else{
+  JUMP.forEach(j=>{const k=j.i-start;if(k>=0&&k<count&&count<41)add([k,j.at[0][0],j.at[0][1]],.8,COL.l,'Same label twice on page '+j.page.slice(1),`${j.at.length} of its ${j.n} uses`)});
+  let x=find(v,'j',skip);if(x)add(x,1,COL.j,'Jar word','a rare one, on page '+v[x[0]][0].slice(1));
+  else if(x=find(v,'J',skip))add(x,.8,COL.j,'Jar word','a common word, on page '+v[x[0]][0].slice(1));
+  if(x=find(v,'pl',skip))add(x,.82,COL.l,'Label word','high peak: also beside a drawing');
+  if(x=find(v,'0',skip))add(x,-.42,COL.u,'Used once','a dip: nowhere else in the text');
+  if(x=find(v,'12',skip))add(x,.15,COL.r,'Used again','low peak: the word comes back')}
+ if(innerWidth<760)note=note.slice(0,3);
+ stage.querySelectorAll('.tag,.pg').forEach(e=>e.remove());
+ note.forEach(n=>{const e=document.createElement('div'),b=document.createElement('b');e.className='tag';e.style.setProperty('--c',n.c);b.textContent=n.b;e.append(b,n.t);stage.append(e);n.e=e});
+ const step=Math.max(1,Math.ceil(count/10));look.names=[];v.forEach((p,k)=>{if(k%step)return;const e=document.createElement('div');e.className='pg';e.textContent=(count<=10?'Page ':'')+p[0].slice(1);stage.append(e);look.names.push([e,k])})}
+function draw(){
+ const w=stage.clientWidth,h=stage.clientHeight;if(R.domElement.width!==Math.round(w*R.getPixelRatio())||cam.w!==w||cam.h!==h){R.setPixelRatio(Math.min(2,devicePixelRatio));R.setSize(w,h,false);cam.w=w;cam.h=h;cam.aspect=w/h;cam.updateProjectionMatrix()}
+ const d=dist*Math.max(1,1.15/cam.aspect);cam.position.set(Math.sin(az)*Math.cos(el)*d,Math.sin(el)*d,Math.cos(az)*Math.cos(el)*d);cam.lookAt(0,0,0);R.render(scene,cam);
+ const pr=p=>{const q=p.clone().project(cam);return[(q.x+1)/2*w,(1-q.y)/2*h]};
+ look.names.forEach(([e,k])=>{const c=[[-1,-1],[-1,1],[1,-1],[1,1]].map(a=>pr(new T.Vector3(a[0]*S/2,look.y(k),a[1]*S/2))).sort((a,b)=>a[0]-b[0])[0];e.style.left=Math.max(e.offsetWidth+2,c[0]-6)+'px';e.style.top=c[1]+'px'});
+ const all=note.map(n=>({n,s:pr(n.p)})).sort((a,b)=>a.s[0]-b.s[0]),half=Math.floor(all.length/2);let svg='';
+ [all.slice(0,half),all.slice(half)].forEach((side,right)=>{side.sort((a,b)=>a.s[1]-b.s[1]);let low=10;side.forEach((x,i)=>{const e=x.n.e,H=e.offsetHeight,W=e.offsetWidth;let y=Math.max(low,Math.min(x.s[1]-H/2,h-10-side.slice(i).reduce((a,b)=>a+b.n.e.offsetHeight+10,0)+10));low=y+H+10;const X=right?w-W-10:10;e.style.left=X+'px';e.style.top=y+'px';svg+=`<path d="M${right?X:X+W} ${y+H/2}L${x.s[0]} ${x.s[1]}" stroke="${x.n.c}" stroke-width="1.6" fill="none"/><circle cx="${x.s[0]}" cy="${x.s[1]}" r="4.5" fill="none" stroke="${x.n.c}" stroke-width="2"/>`})});
+ $('lines').innerHTML=svg}
+function sync(){$('page').max=N-count;$('page').value=start;const a=P[start][0].slice(1),b=P[start+count-1][0].slice(1);$('pname').textContent=count>1?a+' to '+b:a;
+ document.querySelectorAll('#many button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===count));$('follow').value=follow;
+ $('say').textContent=follow>=0?'White peaks are the one label you follow.':count===N?'All '+N+' pages, first page on top.':'The first page is on top.'}
+const set=o=>{if('start'in o)start=Math.max(0,o.start);if('count'in o)count=o.count;if('follow'in o)follow=o.follow;if('rare'in o)rare=o.rare;build()};
+$('page').oninput=e=>set({start:+e.target.value});$('prev').onclick=()=>set({start:start-1});$('next').onclick=()=>set({start:start+1});
+$('many').onclick=e=>{if(e.target.dataset.n)set({count:+e.target.dataset.n})};$('rare').onchange=e=>set({rare:e.target.checked});
+$('follow').onchange=e=>set({follow:+e.target.value,...(+e.target.value>=0?{start:0,count:N}:{count:4})});
+$('jump').onclick=e=>{const j=JUMP[e.target.dataset.i];if(j)set({follow:-1,start:Math.min(j.i,N-1),count:1})};
+const pts=new Map();let pinch=0;
+stage.onpointerdown=e=>{pts.set(e.pointerId,[e.clientX,e.clientY]);stage.setPointerCapture(e.pointerId)};
+stage.onpointermove=e=>{const o=pts.get(e.pointerId);if(!o)return;if(pts.size===1){az-=(e.clientX-o[0])*.007;el=Math.max(-.3,Math.min(1.45,el+(e.clientY-o[1])*.006))}pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2){const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)dist=Math.max(8,Math.min(50,dist*pinch/d));pinch=d}want=true};
+stage.onpointerup=stage.onpointercancel=e=>{pts.delete(e.pointerId);pinch=0};
+stage.addEventListener('wheel',e=>{if(!e.ctrlKey&&document.activeElement!==stage)return;e.preventDefault();dist=Math.max(8,Math.min(50,dist*(1+e.deltaY*.001)));want=true},{passive:false});
+stage.onkeydown=e=>{const k={ArrowLeft:()=>az-=.1,ArrowRight:()=>az+=.1,ArrowUp:()=>el=Math.min(1.45,el+.08),ArrowDown:()=>el=Math.max(-.3,el-.08),'+':()=>dist=Math.max(8,dist*.9),'=':()=>dist=Math.max(8,dist*.9),'-':()=>dist=Math.min(50,dist*1.1)}[e.key];if(k){k();e.preventDefault();want=true}};
+const ro=new ResizeObserver(()=>want=true);ro.observe(stage);
+window.cube={set,view:(a,b,c)=>{az=a;el=b;dist=c;want=true;draw()},P,FOL,JUMP};
+build();(function loop(){if(want){want=false;draw()}requestAnimationFrame(loop)})()}
+}
+</script></body></html>

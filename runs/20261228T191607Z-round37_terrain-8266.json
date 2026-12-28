@@ -1,0 +1,52 @@
+{
+ "run": "20261228T191607Z-round37_terrain-8266",
+ "state": "finished",
+ "started": "2026-12-28T19:16:07+00:00",
+ "ended": "2026-12-28T19:16:09+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 37, a picture: each word place as label word, reused word or word used once",
+ "script": "src/round37_terrain.py",
+ "script_fingerprint": "826617dede17eed9e231361b1155a6e7dca7346d16eb217cb93b07dd76c15549",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/recipe_core.py": "15a6a17339850b182c6875622dc060933a7a9dc149186bc24f017983ff709cc0",
+  "src/round37_core.py": "448139a521aa875d18fcd21342f1776bc6db03773be66488741e54f8f17f6583",
+  "src/round37_run.py": "7b01217957f7a46ea35790b3eb6ce74c203fa74d76ef2f3cc360b9ef21096145",
+  "src/round37_terrain.py": "826617dede17eed9e231361b1155a6e7dca7346d16eb217cb93b07dd76c15549",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round37_terrain.py"
+ ],
+ "seed": 20261237,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round37/terrain.json",
+   "fingerprint": "a1e5ccfee7835ab70e4f10fa90d6cfef2df1fadd7baa8b66db3c55dcba246da4"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": 6,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 1063,
+  "chain": "2905789656db25f186434dfee4029619"
+ }
+}

@@ -46,6 +46,8 @@ These are figures, not tests. Lines within 25 words of the label were left out, 
 We did not plan these, so they count for nothing until a new plan tests them.
 
 - The 31 small-plant labels that come back did gather on few pages (size 0.76). All 240 labels together did not.
+  *Added later the same day: this is most likely luck. One word made nearly all of it, because our score is unfair to
+  rare words. Without it the other 30 give 0.12. See [the word cube](cube/README.md). The answers above do not change.*
 - No label stood as it is in its own row's passage, where other rows gave 5.
 
 No jar word came back in the text often enough to be counted in question A.
