@@ -33,6 +33,7 @@ SCRIPTS = {".py", ".pyw", ".pyx", ".ipynb", ".sh", ".bash", ".ps1", ".psm1", ".b
            ".ts", ".tsx", ".java", ".kt", ".rs", ".go", ".c", ".cc", ".cpp", ".h", ".cs", ".r", ".jl", ".pl", ".rb", ".lua",
            ".php", ".sql", ".awk", ".swift", ".scala", ".m", ".mk"}
 SKIP = {".git", "__pycache__", ".pytest_cache"}          # holds no scripts of anybody
+LOCKS = {".cargo-lock", ".cargo-build-lock", ".cargo-artifact-lock"}          # empty files the Rust builder holds shut while it works
 
 PATHS = {
     "typed copy": r"ZL3b-n|IT2a-n|data[/\\]+transliteration|[\"']transliteration[\"']|\b(?:ZL|IT)\s*\.\s*(?:read_|open)|open\(\s*(?:loader\.)?(?:ZL|IT)\b",
@@ -50,7 +51,7 @@ def scripts(root):
     """(name, text) of every script: by its ending, or by a first line that starts with #!."""
     for path in sorted(root.rglob("*")):
         inside = path.relative_to(root)
-        if SKIP & set(inside.parts) or not path.is_file():
+        if SKIP & set(inside.parts) or path.name in LOCKS or not path.is_file():
             continue
         if path.suffix.lower() not in SCRIPTS:
             if path.suffix:
