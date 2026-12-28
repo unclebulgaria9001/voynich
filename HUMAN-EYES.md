@@ -10,7 +10,7 @@ Answer in the comments on TikTok, or open an issue on this repository.
 
 ## 1. Which stars are red?
 
-Is it all the same red?. Page f103r. [Open the whole page](https://www.jasondavies.com/voynich/f103r/)
+Is it all the same red? Page f103r. [Open the whole page](https://www.jasondavies.com/voynich/f103r/)
 
 ![Question 1: part of page f103r](docs/human-eyes/q01.jpg)
 
@@ -42,7 +42,7 @@ Why we ask: Many people guessing alone shows whether the drawing is clear, or wh
 
 ## 5. Can you read the small words?
 
-Ordinary letters. which language?. Page f66r. [Open the whole page](https://www.jasondavies.com/voynich/f66r/)
+Ordinary letters. which language? Page f66r. [Open the whole page](https://www.jasondavies.com/voynich/f66r/)
 
 ![Question 5: part of page f66r](docs/human-eyes/q05.jpg)
 
@@ -58,7 +58,7 @@ Why we ask: What the hands hold may say what the ring is for.
 
 ## 7. What real object is this?
 
-Seen one in a museum?. Page f88r. [Open the whole page](https://www.jasondavies.com/voynich/f88r/)
+Seen one in a museum? Page f88r. [Open the whole page](https://www.jasondavies.com/voynich/f88r/)
 
 ![Question 7: part of page f88r](docs/human-eyes/q07.jpg)
 
@@ -74,7 +74,7 @@ Why we ask: The shape of a wall top can point to a region.
 
 ## 9. What is the dark word?
 
-Which language is it?. Page f71r. [Open the whole page](https://www.jasondavies.com/voynich/f71r/)
+Which language is it? Page f71r. [Open the whole page](https://www.jasondavies.com/voynich/f71r/)
 
 ![Question 9: part of page f71r](docs/human-eyes/q09.jpg)
 
