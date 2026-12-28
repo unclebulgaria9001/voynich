@@ -456,6 +456,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND21-RESULT.md](ROUND21-RESULT.md) | Round 21, run once, a lead: words bunch together across the book like topic words in real languages, and unlike two meaningless made-up texts. The plan is [ROUND21-PLAN.md](ROUND21-PLAN.md) |
 | [ROUND23-PLAN.md](ROUND23-PLAN.md) | The plan for Round 23, fixed before the run: if each group of signs were a letter, do the manuscript's words hold enough groups to be words? |
 | [ROUND23-RESULT.md](ROUND23-RESULT.md) | Round 23 result: nothing. The manuscript's words hold too few sign groups for each group to be a letter of a word in seven languages |
+| [ROUND24-PLAN.md](ROUND24-PLAN.md) | The plan for Round 24, fixed before the run: a letter-group cipher that ignores the spaces. Is the stream of signs as hard to guess as a cipher of real text must be? |
 | [GROUPING.md](GROUPING.md) | Three tools for finding sign groups of mixed length, each proved on made-up ciphers, and where each one fails |
 | [PANEL-ROUND14.md](PANEL-ROUND14.md) | Twelve AI models asked how to tell a true decoding from a false one: the count of where they agree, and every answer in full |
 | [WORDORDER.md](WORDORDER.md) | Tool-building after Round 22: a pass mark that regular word shapes cannot fool (does a reading lose score when its words are shuffled?), measured on real books and made-up ciphers |
