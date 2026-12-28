@@ -361,3 +361,12 @@ openly licensed; each is labelled in its file name with its own era, which is no
 
 Each has a matching `.train.txt` (the first 85% of its words). These are comparison corpora only; no word in
 any of them is given a Voynich meaning.
+
+## One more candidate base language: French of the late 1300s (27 December 2026)
+
+- `french_1370s_chronicle.txt` — French as written in the late 1300s (the end of Old French and the start of
+  Middle French), from Jean Froissart's Chronicles, volume 3 of 13 (the years 1342 to 1346), edited by Siméon
+  Luce. Project Gutenberg ebook 72385, https://www.gutenberg.org/ebooks/72385 (public domain in the USA). Only
+  the main text is used; the editor's modern-French summary, the list of variant readings and the table of
+  contents are left out. Letters are lower-cased, accents removed and punctuation dropped, as for the other
+  texts. About 55,300 words. Its `.train.txt` is the first 85% of its words.
