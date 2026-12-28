@@ -38,11 +38,32 @@ refitting, and score it with a separate four-letter model (mean log10 chance per
 Right and wrong groupings do not overlap: the smallest gap between them is 0.37 per letter. This half-and-half
 check is added to the manuscript pass marks in [ROUND22-PLAN.md](ROUND22-PLAN.md) before any manuscript run.
 
-## What is still to do before the manuscript run
+## The language half of the gate (added later on 27 December 2026)
 
-- The same proof in the candidate languages, not only English, with the solver that will be used on the manuscript.
-- The power check (a made-up verbose cipher of Latin must read back) and the false-alarm check (the two
-  meaningless made-up texts must not).
+The same proof in each candidate language, at the size the manuscript run uses: a made-up verbose cipher of 3,000
+letters the language model never saw (three possible pairs per letter), fitted on the first half and checked on
+the second. The scale is 0 = a random map, 1 = real text of that language; the pass mark is 0.5.
+
+| Language | Right grouping | Wrong grouping | Gate |
+|---|---|---|---|
+| Latin | 0.97 | 0.24 | passes |
+| Italian | 1.00 | 0.13 | passes |
+| German | 0.97 | 0.30 | passes |
+| French, late 1300s | 0.94 | 0.39 | passes |
+| Hebrew | 0.93 | 0.27 | passes |
+| Greek | 0.97 | 0.22 | passes |
+| Czech | 1.06 | 0.14 | passes |
+| Finnish | 0.99 | 0.35 | passes |
+| Arabic | 0.61 | 0.52 | **fails**: the wrong grouping also passes |
+
+Eight languages pass. In Arabic the tool cannot tell a right grouping from a wrong one, so by the plan any
+manuscript run in Arabic is reported as "cannot tell". The Arabic text is the Quran, which repeats itself a great
+deal; that may be why, but we did not test it.
+
+Two things were changed on the way, both before any manuscript run. A first try fitted on only 500 letters, and
+Hebrew, Czech and Arabic failed it; the gate was then run at the manuscript run's own size. And accents and marks
+are now folded onto their base letters (and Hebrew final forms onto the plain letter), because the solver only
+knows 26 letters.
 
 ## Honest limits
 

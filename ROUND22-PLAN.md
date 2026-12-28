@@ -59,6 +59,35 @@ because it has more signs to fit with. So one more mark is added to "reads back"
   real text of that language than to a random map: at least halfway between the two. On the made-up ciphers a right
   grouping reached the real-text score and a wrong one stayed well short of halfway.
 
+## The manuscript run: exact settings, fixed 27 December 2026 before the run
+
+These replace the looser wording above where they differ. The code is
+[src/attacks/verbose_ms.py](src/attacks/verbose_ms.py) and [src/attacks/verbose_lang.py](src/attacks/verbose_lang.py).
+
+- **Text.** Running text of the open pages only, in book order, split by writing style: Currier A and Currier B.
+  The first 3,000 super-signs of each: 1,500 to fit on and 1,500 to check on. The held-back leaves are not loaded.
+- **Five ways to group the signs** (signs are the usual EVA units, with ch, sh, cth, ckh, cph and cfh each one sign):
+  pairs counted from the start of each word; pairs counted from the end of each word; pairs across the whole
+  stream ignoring word gaps, starting at sign 0; the same starting at sign 1; threes from the start of each word.
+- **Nine languages:** Latin, Italian, German, French of the late 1300s, Hebrew, Greek, Czech, Arabic, Finnish.
+  The two blends in the earlier wording are dropped for this run; they wait for a result that calls for them.
+- **So 90 counted runs on the book** (2 texts x 5 groupings x 9 languages).
+- **The score** is the half-and-half score on a scale where 0 is a random map and 1 is real text of that language.
+  **Pass mark: 0.5.** The fit score, the word-list mark and the 30-point mark above are not used, because the gate
+  showed the fit score cannot tell a right grouping from a wrong one.
+- **Controls, same settings, in Latin, Italian and German:** a meaningless text made by a published
+  copy-and-change method (Timm and Schinner), a chain mimic of Currier A (each sign drawn from the two before it),
+  and Currier A with its words in random order. 45 runs. None should pass.
+- **Verdict.** "nothing" if no manuscript run reaches 0.5. "cannot tell" if a manuscript run reaches 0.5 but so
+  does any control, or if the gate's language half fails for that language. "lead" only if a manuscript run
+  reaches 0.5, no control does, and the same grouping and language reach 0.5 again in a repeat with a different
+  solver seed and with the halves swapped (fit on the second half, check on the first).
+- **Arabic failed the gate** ([ROUND22-GATE.md](ROUND22-GATE.md)): a wrong grouping passed there too. Its 10 runs are still done and
+  shown, but they are reported as "cannot tell" whatever they score. The other eight languages passed.
+- **No decoded text is printed or kept**, whatever the score. A lead here would mean "this grouping and language
+  deserve a proper look", not a reading.
+- With 90 runs and a fixed threshold, the false-alarm rate is judged from the 45 control runs, not from a p-value.
+
 ## Verdict
 
 - **lead** — the manuscript reads back in some base language or blend, above all controls, and the hit
