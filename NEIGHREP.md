@@ -6,6 +6,8 @@ held-back leaves were not used. No decoding was tried and no word was given a me
 
 ## The answer
 
+*Note, 28 December 2026: the 1.45 below did not hold on fresh pages (0.81, range 0.51 to 1.23; [HELDBACK-RESULT.md](HELDBACK-RESULT.md)). So this result no longer counts for or against any idea.*
+
 Verdict: **nothing** (first half only). None of the 64 kinds of text tried (each kind in each language counts once)
 gives both of the book's numbers at once.
 

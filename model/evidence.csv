@@ -1,117 +1,121 @@
-finding_id,idea_id,bearing,strength,why,who_says
-F01,LA,says nothing either way,weak,The measures place the book but do not by themselves choose between ideas.,your own reading
-F02,LA,counts against,weak,Real prose has clearer word order than the book shows.,our write-up
-F02,TH.LST,fits,weak,"Lists read the same in any order, so little word order is what a list gives.",your own reading
-F03,ROOT,says nothing either way,weak,Tool checks only; the sorter could not even place real languages.,our write-up
-F04,OT.SPACE,counts against,medium,"No pen-habit maker matched the book's spacing, in two tries.",our write-up
-F04,CI.VRB.FX,counts against,weak,Many-signs cipher streams missed the spacing measures.,our write-up
-F04,NM.CC,counts against,weak,Our self-copying makers missed the spacing measures too.,our write-up
-F05,NM.CC,counts against,weak,The published copy-and-change sample missed 6 of 8 measures.,our write-up
-F06,LA,counts against,medium,In prose wrapped into lines the link carries across line ends; in the book it is mostly cut.,our write-up
-F06,LA.VERSE,fits,medium,Verse written one verse to a line stops the link at the line end too.,our write-up
-F06,CI.KEY.LN,fits,weak,A key that starts again on each line would cut the link at line ends.,our write-up
-F06,NM.LM,fits,weak,A maker that builds each line on its own cuts the link at line ends.,our write-up
-F07,NM.CC,counts against,weak,A copy-and-change maker tuned to copy the tie still missed 8 of 12 other measures.,our write-up
-F07,CI.VRB,counts against,weak,A many-signs cipher tuned to copy the tie still missed 8 of 12 other measures.,our write-up
-F08,TH.NUM,counts against,strong,Number texts missed most measures and neighbours do not rise like a count.,our write-up
-F08,CI.NUM,says nothing either way,weak,A number code was not one of the texts in this test; see the later number-code search.,your own reading
-F09,OT.SPACE,counts against,strong,"Sure spaces are real gaps in the ink, clearly wider than gaps inside words.",our write-up
-F09,NM,fits,weak,A link between words that weakens as the pen gap widens follows the pen more than the text.,first review
-F09,LA,fits,weak,In real manuscripts small joining words are written close to the next word and tightly linked to it.,second review
-F10,TH.REC,counts against,medium,"The book has no set openings, closings or phrases, which recipes have in plenty.",our write-up
-F10,CI.CB,says nothing either way,weak,"A cipher with two groups a letter also wipes out set phrases, so recipes in such a code are not touched.",our write-up
-F11,SH.LAT,counts against,medium,"Shortened Latin gets harder letters, not the book's easy ones.",our write-up
-F12,SH.LOG,counts against,weak,Word-for-symbol texts we built came no nearer and lack the tie.,our write-up
-F14,CI.FIL,rules out a narrow form,medium,Taking out the named candidate fillers does not move the text towards a language.,our write-up
-F15,OT.SPLIT,rules out a narrow form,weak,Two stroke mappings do not explain the tie better than whole signs.,our write-up
-F16,CI.ORD,rules out a narrow form,weak,Six other reading orders showed no hidden order beyond the known line-start habit.,our write-up
-F17,NM.WR,fits,weak,"Lines are built with the line above in view, which suits text shaped on the page.",second review
-F17,CI.SUB,counts against,weak,A finished text put through a fixed cipher and copied out cannot choose its next word to avoid the line above without adding or dropping signs.,second review
-F17,CI.HOM,counts against,weak,Same reason as for a one-sign code: a fixed cipher of a finished text cannot pick its line starts.,second review
-F18,NM.CC,counts against,medium,The published copy sample and our copy maker do not avoid the line above's first sign.,our write-up
-F18,LA.VERSE,counts against,weak,Verse in its own lines leans the other way (1.27).,our write-up
-F18,TH.REC,counts against,weak,Recipes one step a line do not avoid it.,our write-up
-F19,NM.WR,fits,weak,A writer who avoids repeats was the closest made-up cause.,our write-up
-F19,CI.KEY.LN,counts against,weak,A key for each line fitted worse than a writer who avoids.,our write-up
-F19,NM.CC,counts against,medium,Copying from the line above fitted far worse than any other cause.,our write-up
-F20,CI.KEY.PER,rules out a narrow form,medium,No repeating key of the lengths searched; very weak keys could be missed.,our write-up
-F21,CI.HOM,rules out a narrow form,medium,Our many-spellings design is dead as built and the search could find a planted one; other designs stay open.,our write-up
-F21,CI.NUM,counts against,weak,The number code got closest only with numbers that cannot be read back.,our write-up
-F21,NM.LM,fits,weak,The line maker got further than any cipher we built on the same hard measures.,our write-up
-F22,NM,says nothing either way,medium,"The workflow called real messages meaningless, so its no-message lean is untested.",our write-up
-F22,CI.CB,says nothing either way,weak,The workflow could not detect code-book texts in its known-answer test.,our write-up
-F23,CI.HOM,counts against,weak,One real homophonic cipher shows none of the book's extra order.,our write-up
-F24,TH.CAL,counts against,weak,"No day-count rhythm, though the bathing tests were weak.",our write-up
-F26,NM.LM,fits,medium,A maker with no message hit 6 of 7 hard measures on pages it was not fitted on.,our write-up
-F27,NM.LM,says nothing either way,weak,Extra rules did not bring the maker closer; the idea is neither helped nor hurt.,your own reading
-F28,ROOT,says nothing either way,weak,Consistent drawings say nothing about whether the text names them.,our write-up
-F29,CI.MEM,rules out a narrow form,medium,None of the memory or pair-mixing ciphers as built fits.,our write-up
-F29,CI.SYL,rules out a narrow form,weak,"Letter-pair ciphers (Playfair, Bifid) as built do not fit.",your own reading
-F29,CI.CB,rules out a narrow form,weak,The one nomenclator built did not fit.,your own reading
-F30,CI.CB,says nothing either way,medium,"Counts a word code cannot change look like real text, but so does a copy-and-change sample.",our write-up
-F31,CI.SUB,rules out a narrow form,medium,Plant names in a plain letter-for-sign code are not the first words of the herbal pages.,our write-up
-F31,CI.HOM,rules out a narrow form,weak,Homophonic letter-for-sign plant names did not fit either.,our write-up
-F31,LA.ROM,rules out a narrow form,weak,Latin and Italian plant names written plainly did not fit.,our write-up
-F31,LA.GER,rules out a narrow form,weak,German plant names written plainly did not fit.,our write-up
-F31,OT.LAB,says nothing either way,weak,Only first words of herbal pages under simple codes were tried.,your own reading
-F32,NM.CC,says nothing either way,weak,"Favourite-word lean is ordinary, so it neither helps nor hurts copying.",your own reading
-F33,NM.CC,says nothing either way,weak,The open-page repeat figure that hinted at copying nearby words did not hold on fresh pages.,our write-up
-F34,LA,counts against,weak,"Text made from real prose does not repeat like the book, but the target figure itself did not hold up.",first review
-F34,CI,counts against,weak,"Ciphers and code books tried do not repeat like the book, with the same doubt about the target figure.",first review
-F34,TH.PAD,fits,weak,"No maker was found either, which keeps thin content with padding alive.",first review
-F35,NM.CC,counts against,medium,Glancing up and copying from the line above does not explain the near copies.,our write-up
-F35,CI.HOM.CP,counts against,weak,The copying layer this escape route needs is tiny at most.,our write-up
-F37,TH.MUS,says nothing either way,medium,"The test was blind even to real chant, so its no is worth nothing.",our write-up
-F38,CI.SUB,rules out a narrow form,weak,"Zodiac sign, month or planet names in one plain code are not on nearly every zodiac page.",our write-up
-F38,OT.LAB,rules out a narrow form,weak,Zodiac names are not written as plain-coded labels on those pages.,your own reading
-F39,OT.LAB,counts against,weak,Labels do not come back in the paragraph beside their own row.,our write-up
-F40,OT.LAB,fits,weak,"Rare label words fit names, but also lists, numbers or abbreviations.",our write-up
-F40,TH.LST,fits,weak,Rare one-off label words also fit word lists.,our write-up
-F41,OT.LAB,counts against,weak,Labels of one row do not form a set.,our write-up
-F42,TH.REC,says nothing either way,weak,Only a strong link between drawings and passage length is ruled out.,our write-up
-F43,NM.WR,says nothing either way,weak,"Pages written at the same time is the plain explanation, which says nothing about a message.",our write-up
-F44,NM,says nothing either way,weak,Written sheet by sheet at one sitting says nothing about meaning.,our write-up
-F45,OT.TRN,says nothing either way,weak,"Section habits stand with sheets kept together, but on the same typed copy.",your own reading
-F46,CI.KEY.PG,rules out a narrow form,medium,432 forms of a page-set disc or table key were undone and none helped.,our write-up
-F47,CI.SUB,rules out a narrow form,weak,"Wheel labels are not month, sign, number or weekday names under a simple code.",our write-up
-F48,NM.LM,counts against,weak,None of our text makers (versions 1 to 4) has the sh and t drift along the line.,our write-up
-F49,NM.LM,fits,weak,Spelling settings that change page by page are built into the line maker.,our write-up
-F49,CI,fits,weak,"Unrelated words making the same spelling choice look like a rule, such as a key or a spelling convention.",second review
-F49,NM,fits,weak,Page habits fit how it was written that day better than what it says.,first review
-F49,OT.TRN,says nothing either way,weak,"Confirmed on fresh pages, but on one typed copy only.",our write-up
-F51,OT.LAB,counts against,weak,Labels did not behave like names of their section on open pages; fresh pages could not tell.,our write-up
-F53,NM,says nothing either way,weak,Sheet habits fit a scribe copying real text and a scribe making text equally.,our write-up
-F53,CI.KEY.PG,says nothing either way,weak,A per-sheet key and a per-sheet habit would both make sheet partners alike.,your own reading
-F54,OT.LAB,says nothing either way,weak,Labels are a different kind of text from paragraphs; that alone does not say they are names.,your own reading
-F55,OT.LAB,fits,weak,Rare label words with no q look like names without a joining word.,second review
-F56,OT.LAB,fits,weak,"Names are rare words, but so are list entries and numbers.",our write-up
-F58,NM,says nothing either way,weak,A paragraph mark added to the first word fits a copyist or a maker equally.,second review
-F61,NM.WR,fits,weak,Paragraphs ending part-way along a line fit text shaped while writing.,our write-up
-F61,CI.SUB,counts against,weak,A copyist of fixed text cannot choose where a paragraph runs out.,second review
-F61,OT.TRN,says nothing either way,weak,"The paragraph marks are the typist's reading of the page, not yet checked on the photographs.",our write-up
-F62,NM.WR,says nothing either way,weak,"Real copyists of fixed text can also avoid lone last words, so that habit alone cannot separate writing from copying.",our write-up
-F63,LA,counts against,strong,No language of 311 has letters as easy to guess as the book's.,our write-up
-F63,LA.FAR,counts against,medium,The 311 languages go well beyond the families we tested in other ways.,your own reading
-F63,OT.SPLIT,says nothing either way,weak,The figure holds for signs as the typed copy cuts them.,our write-up
-F64,CI.SUB,counts against,strong,"A one-sign-per-letter code keeps the plain text's letter guessability, which the book lacks.",our write-up
-F65,LA,counts against,medium,In prose wrapped into lines the word link carries across the break; in the book it does not.,our write-up
-F65,LA.VERSE,fits,weak,"Text made line by line, such as verse or entries, would look like this.",our write-up
-F65,CI.KEY.LN,fits,weak,A cipher that starts again on each line would look like this.,our write-up
-F66,NM,says nothing either way,weak,A tall sign added in front of a paragraph's first word fits a copyist and a maker alike.,second review
-F67,OT.TRN,counts against,medium,"The -ain or -aiin and one e or two page leans are in the ink, not only in the typing.",our write-up
-F68,LA,counts against,weak,Grammar works on whole words; here most of the tie is a two-sign boundary rule.,our write-up
-F68,NM.LM,fits,weak,A boundary rule is what a slot grammar or stateful process gives.,our write-up
-F69,TH.LST,counts against,medium,"Line starts, headwords and marker words do not behave like a list's.",our write-up
-F71,CI.HOM,says nothing either way,weak,The tool can break a homophonic code of a known language; that says nothing about the manuscript.,our write-up
-F72,LA,says nothing either way,weak,"Cannot tell by its own rule; the fakes had no sheet habits, which alone make words bunch.",first review
-F73,CI.VRB.FX,says nothing either way,medium,"Texts with no meaning passed the same mark, so the run learned nothing.",our write-up
-F74,CI.VRB.WB,rules out a narrow form,strong,Words of about four signs cannot hold 4 to 6 letters at about two signs a letter.,our write-up
-F74,LA.SHORT,says nothing either way,weak,A language with much shorter words was not covered.,our write-up
-F74,SH.ABB,says nothing either way,weak,Heavy abbreviation was not covered.,our write-up
-F74,CI.SYL,says nothing either way,weak,Groups standing for syllables or whole words were not covered.,our write-up
-F75,CI.VRB.NS,says nothing either way,medium,A floor with no ceiling and no meaningless text beside it cannot separate anything.,first review
-F77,CI.KEY.PG,counts against,medium,A plain per-sheet swap key cannot explain the sheet likeness.,our write-up
-F77,NM,fits,weak,A shared writing habit or one sitting fits the sheet likeness.,our write-up
-F79,OT.LAB,counts against,weak,Leads tying words to what is drawn were mostly contradicted.,our write-up
-F82,NM.CC,says nothing either way,weak,"A copier of short runs from far back passes the test, so it cannot judge copying.",our write-up
-F86,NM.TC,counts against,weak,Our table-and-card build scored a little worse than our copying text.,our write-up
+finding_id,idea_id,bearing,strength,why,who_says,changed
+F01,LA,says nothing either way,weak,The measures place the book but do not by themselves choose between ideas.,your own reading,
+F02,LA,counts against,weak,Real prose has clearer word order than the book shows.,our write-up,
+F02,TH.LST,fits,weak,"Lists read the same in any order, so little word order is what a list gives.",your own reading,
+F03,ROOT,says nothing either way,weak,Tool checks only; the sorter could not even place real languages.,our write-up,
+F04,OT.SPACE,counts against,medium,"No pen-habit maker matched the book's spacing, in two tries.",our write-up,
+F04,CI.VRB.FX,counts against,weak,Many-signs cipher streams missed the spacing measures.,our write-up,
+F04,NM.CC,counts against,weak,Our self-copying makers missed the spacing measures too.,our write-up,
+F05,NM.CC,counts against,weak,The published copy-and-change sample missed 6 of 8 measures.,our write-up,
+F06,LA,counts against,medium,In prose wrapped into lines the link carries across line ends; in the book it is mostly cut.,our write-up,
+F06,LA.VERSE,fits,medium,Verse written one verse to a line stops the link at the line end too.,our write-up,
+F06,CI.KEY.LN,fits,weak,A key that starts again on each line would cut the link at line ends.,our write-up,
+F06,NM.LM,fits,weak,A maker that builds each line on its own cuts the link at line ends.,our write-up,
+F07,NM.CC,counts against,weak,A copy-and-change maker tuned to copy the tie still missed 8 of 12 other measures.,our write-up,
+F07,CI.VRB,counts against,weak,A many-signs cipher tuned to copy the tie still missed 8 of 12 other measures.,our write-up,
+F08,TH.NUM,counts against,strong,Number texts missed most measures and neighbours do not rise like a count.,our write-up,
+F08,CI.NUM,says nothing either way,weak,A number code was not one of the texts in this test; see the later number-code search.,your own reading,
+F08,TH.CLS,fits,weak,"Signs inside words keep a fixed order more strongly than in the languages tried, as a scheme of slots would give; rule-made nonsense shows it too.",outside work (O328; O330; O342; O350) and our write-up,"2026-12-28: added; four outside claims name this finding as the match, and the idea had no row"
+F09,OT.SPACE,counts against,strong,"Sure spaces are real gaps in the ink, clearly wider than gaps inside words.",our write-up,
+F09,NM,fits,weak,A link between words that weakens as the pen gap widens follows the pen more than the text.,first review,
+F09,LA,fits,weak,In real manuscripts small joining words are written close to the next word and tightly linked to it.,second review,
+F10,TH.REC,counts against,medium,"The book has no set openings, closings or phrases, which recipes have in plenty.",our write-up,
+F10,CI.CB,says nothing either way,weak,"A cipher with two groups a letter also wipes out set phrases, so recipes in such a code are not touched.",our write-up,
+F11,SH.LAT,counts against,medium,"Shortened Latin gets harder letters, not the book's easy ones.",our write-up,
+F12,SH.LOG,counts against,weak,Word-for-symbol texts we built came no nearer and lack the tie.,our write-up,
+F14,CI.FIL,rules out a narrow form,medium,Taking out the named candidate fillers does not move the text towards a language.,our write-up,
+F15,OT.SPLIT,rules out a narrow form,weak,Two stroke mappings do not explain the tie better than whole signs.,our write-up,
+F16,CI.ORD,rules out a narrow form,weak,"Of 12 other reading orders, those our check could find showed no hidden order beyond the line-start habit, apart from a small right-to-left tie in half of Currier B.",our write-up,"2026-12-28: it said six orders; the page says 12, and one small exception"
+F17,NM.WR,fits,weak,"Lines are built with the line above in view, which suits text shaped on the page; a cipher clerk with a free choice could do the same (LINESTARTS.md).",second review and our write-up,2026-12-28: the why now says a cipher clerk could do it too
+F17,CI.SUB,says nothing either way,weak,"A one-sign code has no second spelling to pick, but its writer could still choose where to break a line, so the habit does not decide.",our write-up,"2026-12-28: was ""counts against""; LINESTARTS.md says the habit is not for or against a code"
+F17,CI.HOM,says nothing either way,weak,"A code with several signs a letter leaves a free choice. One we built, with a clerk who avoids repeats, came close to the habit.",our write-up,"2026-12-28: was ""counts against""; row 277 built a cipher of this kind that avoids the sign above"
+F18,NM.CC,counts against,medium,The published copy sample and our copy maker do not avoid the line above's first sign.,our write-up,
+F18,LA.VERSE,counts against,weak,Verse in its own lines leans the other way (1.27).,our write-up,
+F18,TH.REC,counts against,weak,Recipes one step a line do not avoid it.,our write-up,
+F19,NM.WR,says nothing either way,weak,"A writer who avoids repeats was closest, but the trial was exploratory and a cipher clerk who avoids repeats came next.",our write-up,"2026-12-28: was counted from a finding graded ""cannot tell"""
+F19,CI.KEY.LN,says nothing either way,weak,"A key for each line fitted worse than a writer who avoids, in an exploratory trial of 20 simple ciphers.",our write-up,"2026-12-28: was counted from a finding graded ""cannot tell"""
+F19,NM.CC,says nothing either way,weak,"Copying from the line above fitted far worse than any other cause, but the trial was exploratory.",our write-up,"2026-12-28: was counted from a finding graded ""cannot tell""; F18 carries the point about copying"
+F20,CI.KEY.PER,rules out a narrow form,medium,No repeating key of the lengths searched; very weak keys could be missed.,our write-up,
+F21,CI.HOM,rules out a narrow form,medium,Our many-spellings design is dead as built and the search could find a planted one; other designs stay open.,our write-up,
+F21,CI.NUM,counts against,weak,The number code got closest only with numbers that cannot be read back.,our write-up,
+F21,NM.LM,fits,weak,The line maker got further than any cipher we built on the same hard measures.,our write-up,
+F22,NM,says nothing either way,medium,"The workflow called real messages meaningless, so its no-message lean is untested.",our write-up,
+F22,CI.CB,says nothing either way,weak,The workflow could not detect code-book texts in its known-answer test.,our write-up,
+F23,CI.HOM,says nothing either way,weak,"One real homophonic cipher shows none of the book's extra order, but one cipher in a tool check decides nothing.",our write-up,2026-12-28: was counted from a tool check that was never run on the manuscript
+F24,TH.CAL,counts against,weak,"No day-count rhythm, though the bathing tests were weak.",our write-up,
+F26,NM.LM,fits,medium,A maker with no message hit 6 of 7 hard measures on pages it was not fitted on.,our write-up,
+F27,NM.LM,says nothing either way,weak,Extra rules did not bring the maker closer; the idea is neither helped nor hurt.,your own reading,
+F28,ROOT,says nothing either way,weak,Consistent drawings say nothing about whether the text names them.,our write-up,
+F29,CI.MEM,rules out a narrow form,medium,None of the memory or pair-mixing ciphers as built fits.,our write-up,
+F29,CI.SYL,rules out a narrow form,weak,"Letter-pair ciphers (Playfair, Bifid) as built do not fit.",your own reading,
+F29,CI.CB,rules out a narrow form,weak,The one nomenclator built did not fit.,your own reading,
+F30,CI.CB,says nothing either way,medium,"Counts a word code cannot change look like real text, but so does a copy-and-change sample.",our write-up,
+F31,CI.SUB,rules out a narrow form,medium,Plant names in a plain letter-for-sign code are not the first words of the herbal pages.,our write-up,
+F31,CI.HOM,rules out a narrow form,weak,Homophonic letter-for-sign plant names did not fit either.,our write-up,
+F31,LA.ROM,rules out a narrow form,weak,Latin and Italian plant names written plainly did not fit.,our write-up,
+F31,LA.GER,rules out a narrow form,weak,German plant names written plainly did not fit.,our write-up,
+F31,OT.LAB,says nothing either way,weak,Only first words of herbal pages under simple codes were tried.,your own reading,
+F32,NM.CC,says nothing either way,weak,"Favourite-word lean is ordinary, so it neither helps nor hurts copying.",your own reading,
+F33,NM.CC,says nothing either way,weak,The open-page repeat figure that hinted at copying nearby words did not hold on fresh pages.,our write-up,
+F34,LA,says nothing either way,weak,The repeat figure that real prose failed to match did not hold on fresh pages.,first review,"2026-12-28: was ""counts against""; the target figure behind F34 did not hold on fresh pages (F33)"
+F34,CI,says nothing either way,weak,The repeat figure that ciphers and code books failed to match did not hold on fresh pages.,first review,"2026-12-28: was ""counts against""; the target figure behind F34 did not hold on fresh pages (F33)"
+F34,TH.PAD,says nothing either way,weak,"That no maker reached the figure no longer helps this idea, because the figure did not hold on fresh pages.",first review,"2026-12-28: was ""fits""; the target figure behind F34 did not hold on fresh pages (F33)"
+F35,NM.CC,counts against,medium,Glancing up and copying from the line above does not explain the near copies.,our write-up,
+F35,CI.HOM.CP,counts against,weak,The copying layer this escape route needs is tiny at most.,our write-up,
+F37,TH.MUS,says nothing either way,medium,"The test was blind even to real chant, so its no is worth nothing.",our write-up,
+F38,CI.SUB,rules out a narrow form,weak,"Zodiac sign, month or planet names in one plain code are not on nearly every zodiac page.",our write-up,
+F38,OT.LAB,rules out a narrow form,weak,Zodiac names are not written as plain-coded labels on those pages.,your own reading,
+F39,OT.LAB,counts against,weak,Labels do not come back in the paragraph beside their own row.,our write-up,
+F40,OT.LAB,fits,weak,"Rare label words fit names, but also lists, numbers or abbreviations.",our write-up,
+F40,TH.LST,fits,weak,Rare one-off label words also fit word lists.,our write-up,
+F41,OT.LAB,counts against,weak,Labels of one row do not form a set.,our write-up,
+F42,TH.REC,says nothing either way,weak,Only a strong link between drawings and passage length is ruled out.,our write-up,
+F43,NM.WR,says nothing either way,weak,"Pages written at the same time is the plain explanation, which says nothing about a message.",our write-up,
+F44,NM,says nothing either way,weak,Written sheet by sheet at one sitting says nothing about meaning.,our write-up,
+F45,OT.TRN,says nothing either way,weak,"Section habits stand with sheets kept together, but on the same typed copy.",your own reading,
+F46,CI.KEY.PG,rules out a narrow form,medium,432 forms of a page-set disc or table key were undone and none helped.,our write-up,
+F47,CI.SUB,rules out a narrow form,weak,"Wheel labels are not month, sign, number or weekday names under a simple code.",our write-up,
+F48,NM.LM,says nothing either way,weak,"None of our text makers (versions 1 to 4) has the two drifts along the line, but fresh pages could not tell if both drifts are real.",our write-up,"2026-12-28: was counted from a finding graded ""cannot tell""; signs replaced"
+F49,NM.LM,fits,weak,Spelling that differs from page to page is built into the line maker.,our write-up,2026-12-28: the why now matches what was confirmed
+F49,CI,fits,weak,"Unrelated words making the same spelling choice look like a rule, such as a key or a spelling convention.",second review,
+F49,NM,fits,weak,"Page habits may fit how it was written that day better than what it says, but a section and scribe difference is not ruled out.",first review,2026-12-28: the why now gives the other cause
+F49,OT.TRN,says nothing either way,weak,"Confirmed on fresh pages, but on one typed copy only.",our write-up,
+F51,OT.LAB,says nothing either way,weak,"Labels did not behave like names of their section on open pages, but fresh pages could not tell.",our write-up,"2026-12-28: was counted from a finding graded ""cannot tell"""
+F53,NM,says nothing either way,weak,Sheet habits fit a scribe copying real text and a scribe making text equally.,our write-up,
+F53,CI.KEY.PG,says nothing either way,weak,A per-sheet key and a per-sheet habit would both make sheet partners alike.,your own reading,
+F54,OT.LAB,says nothing either way,weak,Labels are a different kind of text from paragraphs; that alone does not say they are names.,your own reading,
+F55,OT.LAB,fits,weak,Rare label words that never take one common paragraph opener look like names without a joining word.,second review,2026-12-28: signs named in the text were replaced with plain descriptions
+F56,OT.LAB,fits,weak,"Names are rare words, but so are list entries and numbers.",our write-up,
+F57,OT.LAB,says nothing either way,weak,Ring text starts like labels. That is a habit of the writing and does not say labels are names.,our write-up,2026-12-28: added; a confirmed finding had no row
+F58,NM,says nothing either way,weak,A paragraph mark added to the first word fits a copyist or a maker equally.,second review,
+F59,NM.WR,says nothing either way,weak,"Like F43: pages written at the same time is the plain explanation, which says nothing about a message.",our write-up,2026-12-28: added; a lead had no row
+F61,NM.WR,fits,weak,"Paragraphs ending part-way along a line fit text shaped while writing, but some real copyists also avoid a lone last word (F62).",our write-up,2026-12-28: the why now says real copyists can do it too
+F61,CI.SUB,says nothing either way,weak,"One real scribe of a fixed text also avoids lone last words (F62), and a copyist who adds or drops a small word cannot be told from a writer (F83).",our write-up,"2026-12-28: was ""counts against""; F62 and F83 show a copyist can do it"
+F61,OT.TRN,says nothing either way,weak,"The paragraph marks are the typist's reading of the page, not yet checked on the photographs.",our write-up,
+F62,NM.WR,says nothing either way,weak,"Real copyists of fixed text can also avoid lone last words, so that habit alone cannot separate writing from copying.",our write-up,
+F63,LA,counts against,strong,No language of 311 has letters as easy to guess as the book's; the 311 were measured by others.,outside work (O312) and our write-up,2026-12-28: the figure is outside work
+F63,LA.FAR,counts against,medium,"The 311 languages, measured by others, go well beyond the families we tested in other ways.",outside work (O312) and your own reading,2026-12-28: the figure is outside work
+F63,OT.SPLIT,says nothing either way,weak,The figure holds for signs as the typed copy cuts them.,our write-up,
+F64,CI.SUB,counts against,strong,"A one-sign-per-letter code keeps the plain text's letter guessability, which the book lacks. This is a deduction from F63, not a second fact.",outside work (O312) and our write-up,2026-12-28: the why now says it is the same fact as F63
+F65,LA,counts against,medium,In prose wrapped into lines the word link carries across the break; in the book it does not.,our write-up,
+F65,LA.VERSE,fits,weak,"Text made line by line, such as verse or entries, would look like this.",our write-up,
+F65,CI.KEY.LN,fits,weak,A cipher that starts again on each line would look like this.,our write-up,
+F66,NM,says nothing either way,weak,A tall sign added in front of a paragraph's first word fits a copyist and a maker alike.,second review,
+F67,OT.TRN,counts against,medium,"Two of the page spelling choices are in the ink, not only in the typing.",our write-up,2026-12-28: signs named in the text were replaced with plain descriptions
+F68,LA,counts against,weak,Grammar works on whole words; here most of the tie is a two-sign boundary rule.,our write-up,
+F68,NM.LM,fits,weak,A boundary rule is what a slot grammar or stateful process gives.,our write-up,
+F69,TH.LST,counts against,medium,"Line-first words come back too often to be headwords, and no marker word heads the lines. The third sign, that lines avoid the first sign above, is F17 again.",our write-up,2026-12-28: the why now parts the repeated fact from the separate ones
+F70,NM.CC,counts against,weak,Currier A shows no extra near copies from the lines above.,our write-up,2026-12-28: added; a lead had no row
+F71,CI.HOM,says nothing either way,weak,The tool can break a homophonic code of a known language; that says nothing about the manuscript.,our write-up,
+F72,LA,says nothing either way,weak,"Cannot tell by its own rule; the fakes had no sheet habits, which alone make words bunch.",first review,
+F73,CI.VRB.FX,says nothing either way,medium,"Texts with no meaning passed the same mark, so the run learned nothing.",our write-up,
+F74,CI.VRB.WB,rules out a narrow form,medium,Words of about four signs cannot hold 4 to 6 letters at about two signs a letter. Codes of mostly one sign a letter stay open.,our write-up,"2026-12-28: was ""strong""; with the tool's 13% under-count one Currier B sample falls inside the range"
+F74,LA.SHORT,says nothing either way,weak,A language with much shorter words was not covered.,our write-up,
+F74,SH.ABB,says nothing either way,weak,Heavy abbreviation was not covered.,our write-up,
+F74,CI.SYL,says nothing either way,weak,Groups standing for syllables or whole words were not covered.,our write-up,
+F75,CI.VRB.NS,says nothing either way,medium,A floor with no ceiling and no meaningless text beside it cannot separate anything.,first review,
+F77,CI.KEY.PG,counts against,medium,A plain per-sheet swap key cannot explain the sheet likeness.,our write-up,
+F77,NM,fits,weak,A shared writing habit or one sitting fits the sheet likeness.,our write-up,
+F79,OT.LAB,counts against,weak,Leads tying words to what is drawn were mostly contradicted.,our write-up,
+F82,NM.CC,says nothing either way,weak,"A copier of short runs from far back passes the test, so it cannot judge copying.",our write-up,
+F86,NM.TC,counts against,weak,Our table-and-card build scored a little worse than our copying text.,our write-up,

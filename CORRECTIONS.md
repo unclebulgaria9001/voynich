@@ -108,4 +108,16 @@ The quotes were nearly all exact. Two were credited to the wrong file. The mergi
 - EYECHECK.md gave line numbers that counted labels (off by up to 134 on 12 rows) and drew from paragraphs of 2 or more lines. Redrawn.
 - The loader leaves out the last page (f116v) and loose text unless asked, so "whole book" counts do not include them.
 
+## After the outside review of the graph (28 December 2026)
+
+The review is [GRAPH-REVIEW-2026-12-28.md](GRAPH-REVIEW-2026-12-28.md). We checked each fault before changing anything.
+
+- 27 rows of [findings.csv](model/findings.csv) and 24 of [evidence.csv](model/evidence.csv) were corrected, and 4 evidence rows were added. Each has a date and a reason in the `changed` column.
+- Two rows said a cipher clerk could not make the line-start habit or the paragraph-end habit. Our own record does not support that, so they no longer count against ciphers.
+- The figure for 311 languages is Lindemann and Bowern's, not ours. The finding now says so.
+- Findings that are really one thing seen several times now carry a group name, so they are not counted twice.
+- "No message" has no row against it because no test so far could count against it. Its first place is a leftover, not a score.
+- The count of claims confirmed on fresh pages is 8. Pages that still said 9 with no limit were corrected.
+- The reviewer was wrong on some points: one cipher row it used is about a different kind of cipher, two findings it listed as sharing the label words do not, and 25 findings lack a row in TRIED.csv, not 27.
+
 AI wrote and ran this, and no person has checked it.

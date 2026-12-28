@@ -13,8 +13,8 @@ lead means "look closer". No word was given a meaning, and this is not a solutio
 
 ## The answer
 
-**Lead, by the rule fixed beforehand. Paragraphs in the manuscript almost never end on a one-word line: 11 of 667,
-where a text that simply runs out gives about 72. None of 2,000 "runs out" trials came out that low.**
+**Lead, by the rule fixed beforehand. Paragraphs in the manuscript almost never end on a one-word line: 11 of 667
+(3 of 601 among ordinary last lines), where a text that simply runs out gives about 72 of 667. None of 2,000 "runs out" trials came out that low.**
 
 But the numbers also show something the plan's simple "avoiding" picture did not predict, and it matters for how
 to read the lead. See "What does not fit" below.

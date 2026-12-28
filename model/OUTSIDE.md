@@ -59,7 +59,7 @@ Many of these projects use the same typed copy of the book, and many use AI mode
 | Line starts | Neighbouring lines avoid starting with the same sign (tavie first, then many) | Confirmed on fresh pages (F17) |
 | Paragraph openers | The first word is far more often a once-only word (lit1337) | The same, on two typed copies |
 | First lines | Two tall signs are about 15 times commoner there (lit1337; first seen by Tiltman and Currier) | About 14 times (F66) |
-| Labels | Many start with o, hardly any with q | Confirmed on fresh pages (F54, F55) |
+| Labels | Many share one opener, and hardly any take a common paragraph opener | Confirmed on fresh pages (F54, F55) |
 | Folded sheets | The two leaves of one sheet are alike (coforfe, Lexxx-Pro) | Confirmed on fresh pages (F53) |
 | Spaces | Word spaces are real gaps in the ink (lit1337, Zhang and Sheng) | The same (F09) |
 | Shortened Latin | Shortening makes letters harder to guess, not easier (lit1337, AlaskaBoomJudge) | The same (F11) |
@@ -73,7 +73,7 @@ Many of these projects use the same typed copy of the book, and many use AI mode
 | Line breaks | Nothing crosses (O064) | Mostly lost, not fully gone (F06) |
 | Copying nearby words | This is how the text was made (Markelov; Timm and Schinner) | Copying from nearby lines is small at most (F35). Denis Reiss also finds this |
 | Unsure spaces | As narrow as gaps inside a word (Czech project, O343) | A middle size of their own (F09) |
-| Two tall signs, p and f | They replace t and k (O170) | True in Currier A; mostly added on top in Currier B |
+| Two of the tall signs | They replace the other two (O170) | True in Currier A; mostly added on top in Currier B |
 | Codes that swap whole words | Ruled out (Denis Reiss, O244) | Cannot tell (F30) |
 
 ## Claims most worth checking

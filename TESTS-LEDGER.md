@@ -120,7 +120,7 @@ For context, the outside audit the project reads (community\evidence-ledger-find
 
 Each write-up gets one of five grades. A few rules I kept to:
 
-- "Confirmed on fresh held-back data" needs leaves nobody had looked at. The only such leaves were the 25 held back. Until 27 December 2026 they had never been opened, so no claim had this grade; nine claims earned it in the one-time run of that day (see the update above).
+- "Confirmed on fresh held-back data" needs leaves nobody had looked at. The only such leaves were the 25 held back. Until 27 December 2026 they had never been opened, so no claim had this grade; eight claims earned it in the one-time run of that day (a ninth, T8, met its mark on pages already seen) (see the update above).
 - "Confirmed on reused data" means a pass mark was written first and the second half agreed, but that half, or the quantity, had been seen before.
 - "Exploratory only" means no confirming set, or both halves used without a split, or the write-up says so.
 - "Null result" means the write-up looked for something and did not find it. A null from a weak test is still graded null, with the weakness noted.

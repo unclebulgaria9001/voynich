@@ -5,8 +5,9 @@
 > below matches the files. Three statements said more than the numbers do:
 >
 > 1. **T8 is not a fresh-page result.** The late plant sheets it scores are open pages we had already seen. Only
->    the recipe text they are compared with (and 9 early plant leaves) was fresh, as the plan itself said. So read
->    "9 confirmed on pages nobody had tested before" as 8, plus T8 confirmed against fresh reference text.
+>    the recipe text they are compared with (and 9 early plant leaves) was fresh, as the plan itself said. This
+>    page first said "9 confirmed on pages nobody had tested before". The right count is 8, plus T8 confirmed
+>    against fresh reference text.
 > 2. **Claim 5's old figure did not hold.** On open pages Currier B repeated the word just before 1.45 times as
 >    often as a shuffle. On the fresh pages it was 0.81, range 0.51 to 1.23, and 1.45 is outside that range. By the
 >    plan's rule the verdict is still "cannot tell", but the 1.45 should not be leaned on.
@@ -29,7 +30,7 @@ patterns in the writing only. No word was given a meaning, nothing was decoded, 
 
 ## The answer
 
-**Of 14 counted claims, 9 were confirmed (8 on pages nobody had tested before, and 1, T8, on pages already seen), 5 came out "cannot tell", and none came
+**Of 14 counted claims, 9 were confirmed (8 on pages nobody had tested before, and 1, T8, on pages already seen, scored against fresh recipe text), 5 came out "cannot tell", and none came
 out "not confirmed".**
 
 "Held-back leaves" are 25 leaves of the manuscript we set aside at the start and never used, so that claims found on
@@ -45,7 +46,7 @@ None of them tells us whether the text has a message.
    |-- 21 opened once, 27 December 2026
    |      |
    |      |-- [1] first plan:  7 older claims   -> 2 confirmed, 5 cannot tell
-   |      |-- [2] second plan: 7 newer leads    -> 7 confirmed
+   |      |-- [2] second plan: 7 newer leads    -> 7 confirmed (6 on fresh pages; T8 on pages already seen)
    |
    |-- 4 kept in reserve (f8, f48, f49, f51)    -> not used by this run (but see "What went wrong")
 ```
@@ -90,7 +91,7 @@ small sample.
 | T4 | Label words are rare words | Commonness 1.43 against 1.89 by chance | gap 0.56 | 0.0007 | **Confirmed** |
 | T5 | Text written in rings starts like labels | 39% of ring words start with `o`, against 29% by chance (21% in paragraphs) | gap 0.07 | 0.0007 | **Confirmed** |
 | T7 | `pol` opens paragraphs in Currier B | 7 of 88 paragraph openers, against 1.6 by chance | gap 0.15 | 0.0007 | **Confirmed** (smaller than on open pages) |
-| T8 | Late plant pages lean towards the recipe pages' spelling | Lean 0.45; the two late sheets ranked 2nd of 276 choices | 0.30 | 0.007 | **Confirmed** |
+| T8 | Late plant pages lean towards the recipe pages' spelling | Lean 0.45; the two late sheets ranked 2nd of 276 choices | 0.30 | 0.007 | **Confirmed** by the plan's rule, but not a fresh-page result: the late sheets are open pages |
 | H1b | Sheet test where both leaves are fresh (3 sheets) | 0.96, chance value 0.12 | - | not counted | Cannot tell (set aside before the run as too small) |
 
 Notes the pre-run note promised:
@@ -129,8 +130,9 @@ for looking, not for claiming.
 
 ## 4. What this does and does not tell us
 
-1. **The page and sheet habits are real.** Spelling settings by page (claim 4), by folded sheet (H1a) and the lean of
-   late plant pages towards recipe spelling (T8) all held on fresh pages. This is the firmest result of the project.
+1. **The page and sheet habits are real.** Spelling differs by page (claim 4) and by folded sheet (H1a), and both
+   held on fresh pages. This is the firmest result of the project. Claim 4 may be a section and scribe difference. The
+   lean of late plant pages towards recipe spelling (T8) held against fresh recipe text, on pages already seen.
 2. **Labels are a different kind of text from paragraphs** (T2, T3, T4), and ring text is in between (T5).
 3. **Lines are built with the line above in view** (claim 3).
 4. **None of this separates a message from no message.** A scribe copying real text and a scribe making text by a
