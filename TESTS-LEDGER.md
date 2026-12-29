@@ -76,6 +76,8 @@ Update, 28 December 2026: Round 47, the first signs of the lines, adds 1 counted
 
 Update, 28 December 2026: Round 48, the finder's score for the running text, adds 1 counted test on the book (nothing for four kinds of message, cannot tell for the others) and 2 reported figures ([ROUND48-RESULT.md](ROUND48-RESULT.md)). The floor rises to at least about 5,663.
 
+Update, 29 December 2026: Round 51, the word maps of the two halves, adds 1 counted test on the book (cannot tell) and 10 reported figures ([ROUND51-RESULT.md](ROUND51-RESULT.md)). The floor rises to at least about 5,664.
+
 I read most write-ups in full, but the long panel-round pages (ROUND3.md to ROUND12.md and BRAINSTORM.md) were only skimmed by heading and keyword. A test count hidden in them would be missed.
 
 The project's own running list, `TRIED.csv`, had 324 rows and stopped on 25 December 2026, with no row for any of the 26 December work. Nine rows were added on 26 December, one for each write-up of that day (see "Rules from 26 December 2026").

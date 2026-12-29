@@ -19,6 +19,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 47: the first signs of the lines hold no message of the kinds covered, and the habit alone can set off the finder ([ROUND47-RESULT.md](ROUND47-RESULT.md)).
 - Round 44: an outside review of the road ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
 - Round 48: the running text holds no message of the four plainest kinds. For thinner kinds, cannot tell ([ROUND48-RESULT.md](ROUND48-RESULT.md)).
+- Round 51: the two halves of the book have word maps that are a little alike. More than nearly all our nonsense, less than any strict word code. Cannot tell ([ROUND51-RESULT.md](ROUND51-RESULT.md)).
 - Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - What comes next is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
