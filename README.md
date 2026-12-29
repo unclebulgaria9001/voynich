@@ -96,6 +96,8 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   inside longer words (5 tests; [ROUND37-RESULT.md](ROUND37-RESULT.md)).
 - Round 38 ran our message finder once on the book. The answer is "cannot tell". It rang on both typed copies, but only
   at the first sign of each line, where a writing habit was already known ([ROUND38-RESULT.md](ROUND38-RESULT.md)).
+- Round 47 asked if those signs hold a message. "Nothing", for the kinds it covers. The habit alone is enough to set
+  off the finder ([ROUND47-RESULT.md](ROUND47-RESULT.md)).
 - Round 43 asked if a row of plants is a recipe for its jar. Five of six tests found nothing. The sixth, a common word
   just before a rare one more often where there are more plants, is "cannot tell" ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - The row-label test found nothing: labels in the same row of a recipe page do not share beginnings, endings or
@@ -116,7 +118,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,661 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,662 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -329,7 +331,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 666 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 668 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -452,7 +454,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,654), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (387 rows) |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (388 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |
@@ -520,6 +522,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND38-RESULT.md](ROUND38-RESULT.md) | Round 38: cannot tell. The finder rang on both copies, only at the first sign of each line |
 | [ROUND43-PLAN.md](ROUND43-PLAN.md) | Round 43: is a row of plants a recipe for its jar? Six tests, with marks from 5,200 made-up books |
 | [ROUND43-RESULT.md](ROUND43-RESULT.md) | Round 43, run once: nothing on five questions, cannot tell on the sixth. With a page of the book where every jar, plant and repeated word is marked |
+| [ROUND47-PLAN.md](ROUND47-PLAN.md) | Round 47: do the first signs of the lines hold a message, or only a habit? One test, with marks from 5,680 made-up books |
+| [ROUND47-RESULT.md](ROUND47-RESULT.md) | Round 47, run once: nothing. It also shows why the finder rang in Round 38 |
 | [ROUND33.md](ROUND33.md) | Round 33: 13 AI models on the definition and the best path, with every answer in full |
 | [ROUND34-PLAN.md](ROUND34-PLAN.md) | Round 34: do our habits hold on a second typed copy, by another typist? Plan, marks and a trial on 440 books |
 | [ROUND34-RESULT.md](ROUND34-RESULT.md) | Round 34, run once: all 11 habits hold on the second copy, at nearly the same size. They are not one typist's slips |

@@ -1,0 +1,39 @@
+{
+ "plan": "ROUND47-PLAN.md",
+ "plan fingerprint": "a43fe8f9cfd8d45af4e0c760cef134879e22248bfb672793e8ab16a7b7e54311",
+ "verdict": "nothing",
+ "spreads above a writer with only the habit": {
+  "PAIR+": 1.387,
+  "TWO": 2.295,
+  "THREE": 0.153,
+  "OVER": 0.278,
+  "PAIR": -0.781,
+  "ALL": 1.574
+ },
+ "marks": {
+  "lead": {
+   "OVER": 3.69,
+   "ALL": 5.46,
+   "PAIR": 3.34,
+   "PAIR+": 3.49
+  },
+  "low": {
+   "OVER": 3.69,
+   "ALL": 5.46,
+   "PAIR": 3.34,
+   "PAIR+": 3.49
+  },
+  "covered": [
+   "message: one sign a letter",
+   "message: letters share signs",
+   "message: one sign a letter, clerk avoids the sign above",
+   "message: two lines a letter",
+   "message: two lines a letter, 3 ways each",
+   "message: two lines a letter, through paragraph starts",
+   "message: two lines a letter, 3 ways each, through paragraph starts"
+  ]
+ },
+ "lines": 3983,
+ "lines read": 3259,
+ "gaps between paragraphs": 722
+}

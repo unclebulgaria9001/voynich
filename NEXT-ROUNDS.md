@@ -10,7 +10,7 @@
  36 finder: PASSED                    37 labels: NOTHING               31 same plant drawn twice
           |                                                               (needs people)
  38 finder on the book: CANNOT TELL            |                               |
- 47 line starts: message or habit? (next)      |                               |
+ 47 line starts hold a message: NOTHING        |                               |
           |                           43 plants make a jar: NO                 |
           |                                    |                               |
           |        key-search engine ----------+-------------------------------+
@@ -34,14 +34,14 @@
 | **36** (done: [it works](ROUND36-FINDER.md)) | Can a program tell books with a hidden message from books without? It also searches a fixed list of hidden channels ([PATH.md](PATH.md)) | A and B | Nothing. The [880 test books](ROUND36-BOOKS.md) are ready | It does no better than simple counts, about 0.7 |
 | **37** (done: [nothing](ROUND37-RESULT.md)) | Do labels that come back in the text act like names? Are labels hidden in the text in a changed form? | A | - | - |
 | **38** (done: [cannot tell](ROUND38-RESULT.md)) | Run the finder once on the book, on both typed copies. It rang only at the first sign of each line | A and B | - | - |
-| **47** (next) | Do the first signs of the lines, read down the page, hold a message or only a writing habit? If a message is possible there, the key search looks at that stream alone | A and B | Made-up books of both kinds: a message down the line starts, and a writer with only the habit | The two kinds cannot be told apart in made-up books |
+| **47** (done: [nothing](ROUND47-RESULT.md)) | Do the first signs of the lines, read down the page, hold a message or only a writing habit? | A and B | - | - |
 | **39** | Run the key-search engine on the book, with keys built like real ones of the 1400s | A | The engine finds hidden keys in made-up books | It finds as good a "key" in scrambled text |
 | **40** | Is there one key that puts the name of the thing drawn on its own page, for many pages? | A | The engine, and a proof of how many right names it needs | Names dealt to the wrong pages do as well |
 | **41** (moved to the end of the list) | The same with plant names and the labels that come back | A | A lead in 40. Round 37 found no tie between labels and text | The same check |
 | **42** | Is a jar's word the key for the passage beside it? | A | The engine | Another jar's word does as well |
 | **43** (done: [five times nothing, one cannot tell](ROUND43-RESULT.md)) | Is a jar's word built from the plant words in its row? Is the passage a list of them? | A | - | - |
 | **31** | If the same plant is drawn twice, does the same writing come back? | A | A list of pairs made by people with the writing covered. The word test starts only with enough good pairs | Fewer than 20 good pairs with labels |
-| **44** | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | 36 and the engine report | - |
+| **44** (next) | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | Nothing: 36, 38, 47 and the engine have reported | - |
 | **45** | Try to read what was found. Fix the method on one half, try it on the other | A | 38 to 42 find something | It reads no better than the same work on an empty book |
 | **46** | One no-message method, for both writing styles, that says beforehand what new counts will show | B | 38 finds nothing | It misses its own predictions |
 

@@ -16,6 +16,8 @@
 | Unlike the books it learned from? | yes | yes |
 | Words read | 34,063 | 33,510 |
 
+> **Added later on 28 December 2026:** [Round 47](ROUND47-RESULT.md) found no message in the first signs of the lines, of the kinds it covers. It also showed that the known habit alone makes this finder ring. The verdict here stays "cannot tell".
+
 ## Why this is not a lead
 
 The rule was fixed before the run. A "message" that rests only on a hidden channel does not count when the book is unlike the books the finder learned from. This book is unlike them in three habits: near copies of the last ten words, look-alikes earlier on the page, and **lines that avoid the first sign of the line above**.

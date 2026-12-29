@@ -29,8 +29,8 @@ All four are plain comma-separated values (CSV) files in UTF-8, with one header 
 | File | One row is | Rows |
 |---|---|---|
 | ideas.csv | one idea of what the text is, placed in a tree | 51 |
-| findings.csv | one result on record, with its grade and its rows in TRIED.csv | 93 |
-| evidence.csv | one link: how one finding bears on one idea | 125 |
+| findings.csv | one result on record, with its grade and its rows in TRIED.csv | 94 |
+| evidence.csv | one link: how one finding bears on one idea | 126 |
 | open_questions.csv | one thing the record says is not yet tested, or cannot be tested with what we have | 31 |
 
 ## How they link
