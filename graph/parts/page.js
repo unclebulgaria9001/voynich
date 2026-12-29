@@ -133,6 +133,7 @@ function drawStart() {
     '<p class="lede">It is a book from the early 1400s in a script nobody can read. This map shows the questions, the ideas, and what counts for and against each one.</p>' +
     '<div class="sg-note"><b>Please note</b><ul>' + DATA.about.plain.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></div>" +
     '<button type="button" class="mainq" data-go="q-main"><b>' + mark(BY["q-main"]) + "<span>" + esc(BY["q-main"].name) + "</span></b><span>" + esc(BY["q-main"].answer) + "</span></button>" +
+    '<p><a class="sg-btn main wordmodel" href="../weights/index.html">Open the word model</a></p><p class="dim small">A second graph: how each common word behaves, and which words stand beside it.</p>' +
     '<ul class="ideas" aria-label="Ideas">' + ideas.map(function (n) {
       var a = counted(n.id, "supports"), b = counted(n.id, "argues against");
       return "<li>" + card(n, '<span class="meta">' + labels(n) + "<span>" + esc(n.stance) + "</span></span>" +

@@ -10,6 +10,8 @@ not lean either way. AI did this work, and no person has checked it.
 
 ## Open it
 
+Online: https://unclebulgaria9001.github.io/voynich/graph/ . Its start page links to a second graph, [the word model](../weights/README.md), which shows how the book's common words behave.
+
 Open `index.html` in a browser. It is one file, needs no internet and sends nothing anywhere. It works on a phone.
 
 - **Start** shows the main question and ten ideas. Press one to open it.
@@ -46,20 +48,20 @@ line end, and whether words are picked or changed to fit.
 |---|---|
 | Questions | 17 |
 | Ideas | 50 |
-| Findings | 276 |
-| Tests of ours | 99 |
+| Findings | 277 |
+| Tests of ours | 100 |
 | Text makers and ciphers | 28 |
 | Sources | 117 |
 | Pages and drawings | 149 |
 | Look-alike books | 19 |
-| Data | 27 |
+| Data | 28 |
 | Open tasks | 43 |
-| **All things** | **825** |
-| **All links** | **1685** |
+| **All things** | **828** |
+| **All links** | **1690** |
 
-Findings: 42 well supported, 160 fair, 62 weak, 12 withdrawn. Failed ideas, tests and text makers: 59.
+Findings: 42 well supported, 160 fair, 63 weak, 12 withdrawn. Failed ideas, tests and text makers: 59.
 
-Links: 557 "found by", 469 "uses", 175 "tests", 149 "explains", 128 "argues against", 72 "supports", 62 "still open", 32 "repeats", 22 "looks like", 19 "corrects".
+Links: 559 "found by", 472 "uses", 176 "tests", 149 "explains", 128 "argues against", 73 "supports", 60 "still open", 32 "repeats", 22 "looks like", 19 "corrects".
 <!-- end counts -->
 
 Pages kept back for the last test: the map names the drawing on them, and never their words.

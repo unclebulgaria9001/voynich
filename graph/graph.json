@@ -123,7 +123,9 @@
    "ROUND52-PLAN.md": "../ROUND52-PLAN.md",
    "ROUND52-RESULT.md": "../ROUND52-RESULT.md",
    "ROUND53-PLAN.md": "../ROUND53-PLAN.md",
-   "ROUND53-RESULT.md": "../ROUND53-RESULT.md"
+   "ROUND53-RESULT.md": "../ROUND53-RESULT.md",
+   "The word model": "../weights/index.html",
+   "weights/README.md": "../weights/README.md"
   }
  },
  "nodes": [
@@ -10840,21 +10842,15 @@
    "id": "i-wordgraph",
    "kind": "idea",
    "name": "The whole book as one graph of words",
-   "text": "A reader's idea. Every word has weights, and a line to every word that stands beside it. Books are compared by their graphs, with no language or code needed.",
-   "stance": "Being tested on made-up books. It has not been run on the manuscript.",
+   "text": "A reader's idea. Every word has weights, and a line to every word that stands beside it. Books are compared by their graphs, with no language or code needed. You can walk through it in the word model.",
+   "stance": "Run on the manuscript in Rounds 51 to 53. There is a lead that many of its links are loose spaces. It has not shown a message or ruled one out.",
    "where": [
-    "WORD-GRAPH.md"
+    "The word model",
+    "WORD-GRAPH.md",
+    "ROUND53-RESULT.md"
    ],
-   "status": "ok"
-  },
-  {
-   "id": "o-round51",
-   "kind": "task",
-   "name": "Next: finish the proof of Round 51, then run it once",
-   "text": "Try the other kinds of empty book. Take out the known habit between neighbouring words. Choose the mark, check it, publish the plan, and only then run it on the manuscript.",
-   "where": [
-    "WORD-GRAPH.md"
-   ]
+   "status": "ok",
+   "url": "https://unclebulgaria9001.github.io/voynich/weights/"
   },
   {
    "id": "o-round31sheet",
@@ -10971,6 +10967,55 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "d-wordmodel",
+   "kind": "dataset",
+   "name": "The word model",
+   "text": "How the 828 commonest words of the open pages behave, on twelve sides, and which of the 150 commonest stand side by side. Words are numbers. No word has a meaning here.",
+   "where": [
+    "The word model",
+    "weights/README.md"
+   ],
+   "status": "ok",
+   "url": "https://unclebulgaria9001.github.io/voynich/weights/"
+  },
+  {
+   "id": "t-wordmodel",
+   "kind": "test",
+   "name": "Which common words stand side by side?",
+   "text": "A count, not a test with a mark. Chance was worked out inside each page, and the words of each page were shuffled 20 times to see what luck gives.",
+   "result": "73 pairs stand together clearly more than chance. Luck gives about 3.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "weights/README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-wordlinks",
+   "kind": "finding",
+   "name": "Most pairs of common words that go together are also written as one word",
+   "text": "Of 73 pairs that stand side by side more than chance, 45 also stand joined as one word somewhere. That fits loose spaces. We did not work out how many would be joined by accident.",
+   "number": "45 of 73 pairs",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "weights/README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-round54",
+   "kind": "task",
+   "name": "Next: are the gaps inside joined pairs narrower?",
+   "text": "Round 54. If loose spaces split words, the gap inside such a pair should be narrower on the page than its signs, page and place explain. The method is being tried on made-up books first.",
+   "where": [
+    "ROUND53-RESULT.md",
+    "GAPS.md"
+   ]
   }
  ],
  "links": [
@@ -20953,30 +20998,6 @@
    "why": "It works on the books tried so far."
   },
   {
-   "from": "o-round51",
-   "type": "still open",
-   "to": "i-wordgraph",
-   "why": "The proof is not finished."
-  },
-  {
-   "from": "o-round51",
-   "type": "still open",
-   "to": "q-main",
-   "why": "It could show whether the words follow a steady pattern."
-  },
-  {
-   "from": "o-round51",
-   "type": "still open",
-   "to": "i-twins",
-   "why": "It is the first tool that can see such a language."
-  },
-  {
-   "from": "o-round51",
-   "type": "still open",
-   "to": "i-loosecode",
-   "why": "It can see loose codes too."
-  },
-  {
    "from": "o-round31sheet",
    "type": "still open",
    "to": "q-main",
@@ -21083,6 +21104,60 @@
    "type": "tests",
    "to": "i-wordgraph",
    "why": "It asks what the last links in the word graph are made of."
+  },
+  {
+   "from": "i-wordgraph",
+   "type": "uses",
+   "to": "d-wordmodel",
+   "why": "The word model is this idea, drawn for the book itself."
+  },
+  {
+   "from": "t-wordmodel",
+   "type": "uses",
+   "to": "d-zl",
+   "why": "The main typed copy."
+  },
+  {
+   "from": "t-wordmodel",
+   "type": "uses",
+   "to": "d-open",
+   "why": "Only the open pages were counted."
+  },
+  {
+   "from": "t-wordmodel",
+   "type": "tests",
+   "to": "i-wordgraph",
+   "why": "It draws the word graph of the book."
+  },
+  {
+   "from": "d-wordmodel",
+   "type": "found by",
+   "to": "t-wordmodel",
+   "why": "The page shows this count."
+  },
+  {
+   "from": "f-wordlinks",
+   "type": "found by",
+   "to": "t-wordmodel",
+   "why": "Counted there."
+  },
+  {
+   "from": "f-wordlinks",
+   "type": "supports",
+   "to": "f-spaces53",
+   "why": "The same pattern among the commonest words, seen pair by pair. It is the same book, so it is not fresh evidence."
+  },
+  {
+   "from": "o-round54",
+   "type": "still open",
+   "to": "f-spaces53",
+   "why": "The gaps on the page would be a separate kind of evidence."
+  },
+  {
+   "from": "o-round54",
+   "type": "still open",
+   "to": "i-wordgraph",
+   "why": "It would say what the links in the graph are."
   }
  ]
 }

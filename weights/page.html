@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-size="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>The word model of the Voynich manuscript</title>
+<meta name="description" content="How each common word of the Voynich manuscript behaves, and which words stand beside it. No meanings. Not solved.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='teal'/%3E%3C/svg%3E">
+<style>
+/*{{FONTS}}*/
+/*{{STYLEGUIDE}}*/
+html { font-size: var(--sg-text); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-wrap: break-word; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 16px 16px 48px; box-sizing: border-box; }
+h1 { font-size: calc(var(--sg-scale-xl) * 1rem); line-height: 1.25; margin: 16px 0 8px; }
+h2 { font-size: calc(var(--sg-scale-lg) * 1rem); line-height: 1.25; margin: 28px 0 8px; }
+h3 { font-size: 1rem; margin: 16px 0 6px; }
+a { color: var(--cyan-ink); }
+a.sg-btn { text-decoration: none; }
+p { margin: 8px 0; max-width: 70ch; }
+.dim { color: var(--dim-on); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (min-width: 900px) { .two { grid-template-columns: minmax(0, 3fr) minmax(320px, 2fr); } }
+.box { border: 1px solid var(--plain-line); border-radius: var(--sg-radius-card); background: var(--panel); padding: 12px 14px; box-sizing: border-box; }
+#map { overflow-x: auto; } svg.map { display: block; width: 100%; min-width: 680px; height: auto; }
+svg.map text { font: 700 13px var(--sg-font); text-anchor: middle; dominant-baseline: central; fill: var(--ink); pointer-events: none; }
+.n { cursor: pointer; }
+.n .s { fill: var(--night); stroke-width: 2.5; }
+.n.A .s { stroke: var(--cyan); } .n.B .s { stroke: var(--magenta); } .n.both .s { stroke: var(--yellow); }
+.n.on .s { fill: rgba(var(--cyan-rgb), .35); stroke-width: 5; }
+.n:focus { outline: none; } .n:focus-visible .s { stroke-width: 6; }
+.e { stroke: var(--dim); stroke-width: 2; fill: none; } .e.joined { stroke-dasharray: 5 5; }
+.e.on { stroke: var(--ink); stroke-width: 4; }
+.faded { opacity: .22; }
+.head { fill: var(--dim); } .head.on { fill: var(--ink); }
+.key { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.key svg { width: 26px; height: 18px; vertical-align: -4px; }
+.side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; margin: 9px 0; }
+.bar { position: relative; height: 12px; background: var(--night); border: 1px solid var(--plain-line); }
+.bar i { position: absolute; top: 0; bottom: 0; background: var(--cyan); }
+.bar i.less { background: repeating-linear-gradient(45deg, var(--magenta) 0 4px, transparent 4px 7px); }
+.bar b { position: absolute; left: 50%; top: -3px; bottom: -3px; border-left: 2px solid var(--ink); }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.pick .sg-field { margin: 0; flex: 1 1 130px; }
+.rows { display: flex; flex-wrap: wrap; gap: 6px; }
+.rows button { min-height: var(--sg-press); }
+</style>
+</head>
+<body class="sg-page">
+<main class="wrap">
+  <p><a class="sg-btn second" href="../graph/index.html#/item/i-wordgraph">Back to the big map</a></p>
+  <h1>The word model</h1>
+  <p>How each common word of the Voynich manuscript behaves, and which words stand beside it.</p>
+  <div class="sg-note"><b>Please note</b>
+    <p>Nobody can read this book, and this page gives no word a meaning. Words are numbers here: word 1 is the commonest. AI made this, and no person has checked it.</p></div>
+  <noscript><p>This page needs JavaScript. The same figures are in word_weights.csv and links.json.</p></noscript>
+  <h2>Which words stand side by side</h2>
+  <p id="says"></p>
+  <div class="two">
+    <div class="box">
+      <div id="map"></div>
+      <p><button type="button" class="sg-btn" id="all">Show every link</button></p>
+      <ul class="key">
+        <li><svg viewBox="0 0 26 18"><rect x="5" y="2" width="14" height="14" fill="none" stroke="var(--cyan)" stroke-width="2.5"/></svg> Square: leans to writing style A</li>
+        <li><svg viewBox="0 0 26 18"><path d="M12 1 20 9 12 17 4 9Z" fill="none" stroke="var(--magenta)" stroke-width="2.5"/></svg> Diamond: leans to style B</li>
+        <li><svg viewBox="0 0 26 18"><circle cx="12" cy="9" r="7" fill="none" stroke="var(--yellow)" stroke-width="2.5"/></svg> Circle: in both</li>
+        <li><svg viewBox="0 0 26 18"><path d="M1 9H25" class="e joined"/></svg> Dashed: the two are also written as one word, so this may be one word split by a loose space</li>
+      </ul>
+      <p class="dim">An arrow goes from the first word to the next one. Bigger shapes are commoner words. Where a shape sits on the picture means nothing.</p>
+    </div>
+    <div class="box" id="word" aria-live="polite"></div>
+  </div>
+  <h2>Which words stand out</h2>
+  <div class="pick"><div class="sg-field"><label for="side">Choose a side</label><select id="side"></select></div></div>
+  <p class="dim" id="means"></p>
+  <h3>Most</h3><div class="rows" id="most"></div>
+  <h3>Least</h3><div class="rows" id="least"></div>
+  <h2>How it was made</h2>
+  <p id="made"></p>
+  <p>Chance is worked out by comparing with the same pages, and rare words are pulled towards the middle so they can't look special by luck. Lines and paragraphs stand in for sentences, because nobody knows where a sentence ends.</p>
+  <p>The typed copy is by <a href="https://www.voynich.nu/transcr.html">Zandbergen and Landini</a>. The program is <a href="https://github.com/unclebulgaria9001/voynich/blob/main/src/word_weights.py">src/word_weights.py</a>. What we found with maps like this one is in <a href="https://github.com/unclebulgaria9001/voynich/blob/main/WORD-GRAPH.md">WORD-GRAPH.md</a>.</p>
+</main>
+<script type="application/json" id="data">/*{{DATA}}*/</script>
+<script>
+var D = JSON.parse(document.getElementById("data").textContent), $ = function (i) { return document.getElementById(i); };
+var W = D.words, S = D.sides, now = 0, FIRST = 4, PLACE = {};
+D.places.forEach(function (p) { PLACE[p[0]] = p; });
+var styleAt = S.findIndex(function (s) { return s[0] === "style A"; }) + FIRST;
+function word(n) { return W[n - 1]; }
+function lean(n) { var v = word(n)[styleAt]; return v >= 1 ? "A" : v <= -1 ? "B" : "both"; }
+function size(n) { return 13 + Math.sqrt(word(n)[1]) * .55; }
+function shape(k, r) { return k === "A" ? '<rect class="s" x="' + -r + '" y="' + -r + '" width="' + 2 * r + '" height="' + 2 * r + '"/>' : k === "B" ? '<path class="s" d="M0 ' + -1.3 * r + "L" + 1.3 * r + " 0L0 " + 1.3 * r + "L" + -1.3 * r + ' 0Z"/>' : '<circle class="s" r="' + r * 1.1 + '"/>'; }
+function drawMap() {
+  var h = '<svg class="map" viewBox="0 0 ' + D.wide + " " + D.high + '" role="group" aria-label="Words that stand side by side more than chance">';
+  D.links.forEach(function (l, i) {
+    var a = PLACE[l[0]], b = PLACE[l[1]], c = l[4] ? " joined" : "";
+    if (l[0] === l[1]) { var r = size(l[0]); h += '<path class="e' + c + '" data-l="' + i + '" d="M' + (a[1] - r * .6) + " " + (a[2] - r) + "C" + (a[1] - 30) + " " + (a[2] - r - 38) + " " + (a[1] + 30) + " " + (a[2] - r - 38) + " " + (a[1] + r * .6) + " " + (a[2] - r) + '"/>'; return; }
+    var dx = b[1] - a[1], dy = b[2] - a[2], d = Math.sqrt(dx * dx + dy * dy) || 1, ux = dx / d, uy = dy / d, ra = size(l[0]) * 1.25, rb = size(l[1]) * 1.25 + 3;
+    var x = b[1] - ux * rb, y = b[2] - uy * rb, bx = x - ux * 10, by = y - uy * 10;
+    h += '<path class="e' + c + '" data-l="' + i + '" d="M' + (a[1] + ux * ra) + " " + (a[2] + uy * ra) + "L" + bx + " " + by + '"/><path class="head" data-l="' + i + '" d="M' + x + " " + y + "L" + (bx - uy * 5) + " " + (by + ux * 5) + "L" + (bx + uy * 5) + " " + (by - ux * 5) + 'Z"/>';
+  });
+  D.places.forEach(function (p) { h += '<g class="n ' + lean(p[0]) + '" data-w="' + p[0] + '" tabindex="0" role="button" aria-label="Word ' + p[0] + '" transform="translate(' + p[1] + " " + p[2] + ')">' + shape(lean(p[0]), size(p[0])) + "<text>" + p[0] + "</text></g>"; });
+  $("map").innerHTML = h + "</svg>";
+}
+function times(v) { var t = Math.pow(2, Math.abs(v)); return Math.abs(v) < .15 ? "about as chance" : (t < 10 ? t.toFixed(1) : Math.round(t)) + (v > 0 ? " times more than chance" : " times less than chance"); }
+function tell(s, v, w) {
+  if (s[0] === "common") return (Math.pow(2, v)).toFixed(1) + " in every 1,000 words";
+  if (s[0] === "family") return Math.round(Math.pow(2, v) - 1) + " look-alike words";
+  if (s[0] === "style A") return v >= 1 ? "leans to A" : v <= -1 ? "leans to B" : "in both";
+  if (s[0] === "section") return "most in the " + w[3] + " part: " + times(v);
+  if (s[0] === "clumped") return v > .15 ? "yes, on fewer pages than chance" : v < -.15 ? "no, on more pages than chance" : "about as chance";
+  return times(v);
+}
+function links(n, end) { return D.links.filter(function (l) { return l[end] === n; }).sort(function (a, b) { return b[2] - a[2]; }); }
+function buttons(list) { return list.map(function (x) { return '<button type="button" class="sg-btn" data-w="' + x[0] + '">Word ' + x[0] + (x[1] ? " &nbsp;" + x[1] : "") + "</button>"; }).join(""); }
+function like(n) {
+  var a = word(n);
+  return W.filter(function (b) { return b[0] !== n; }).map(function (b) { var d = 0; for (var i = FIRST; i < a.length; i++) d += Math.pow((a[i] - b[i]) / D.spread[i - FIRST], 2); return [b[0], d]; }).sort(function (x, y) { return x[1] - y[1]; }).slice(0, 5).map(function (x) { return [x[0], ""]; });
+}
+function choose(n) {
+  now = n;
+  var w = word(n), before = links(n, 1), after = links(n, 0);
+  var h = '<h2 style="margin-top:0">Word ' + n + "</h2><p>Used " + w[1] + " times. It is in about " + (w[2] < 1 ? "1 or fewer" : Math.round(w[2])) + " of every 100 lines.</p>" +
+    '<div class="pick"><div class="sg-field"><label for="number">Go to word (1 to ' + W.length + ')</label><input id="number" type="number" inputmode="numeric" min="1" max="' + W.length + '" value="' + n + '"></div><button type="button" class="sg-btn main" id="show">Show</button></div>' +
+    "<h3>Often comes after it</h3>" + (after.length ? '<div class="rows">' + buttons(after.map(function (l) { return [l[1], l[2] + " times, chance " + l[3] + (l[4] ? ", also one word" : "")]; })) + "</div>" : '<p class="dim">' + none(n) + "</p>") +
+    "<h3>Often comes before it</h3>" + (before.length ? '<div class="rows">' + buttons(before.map(function (l) { return [l[0], l[2] + " times, chance " + l[3] + (l[4] ? ", also one word" : "")]; })) + "</div>" : '<p class="dim">' + none(n) + "</p>") +
+    "<h3>Behaves most like</h3><div class=\"rows\">" + buttons(like(n)) + "</div><h3>Its twelve sides</h3>";
+  S.forEach(function (s, i) {
+    var v = w[FIRST + i], p = Math.min(50, Math.abs(v) / 6 * 50);
+    h += '<div class="side"><span><b>' + s[1] + ":</b> " + tell(s, v, w) + '</span><div class="bar" aria-hidden="true"><i class="' + (v < 0 ? "less" : "more") + '" style="width:' + p + "%;left:" + (v < 0 ? 50 - p : 50) + '%"></i><b></b></div></div>';
+  });
+  $("word").innerHTML = h;
+  var near = {}; near[n] = 1;
+  D.links.forEach(function (l) { if (l[0] === n) near[l[1]] = 1; if (l[1] === n) near[l[0]] = 1; });
+  document.querySelectorAll("#map .n").forEach(function (g) { var k = +g.getAttribute("data-w"); g.classList.toggle("on", k === n); g.classList.toggle("faded", !!PLACE[n] && !near[k]); });
+  document.querySelectorAll("#map [data-l]").forEach(function (e) { var l = D.links[+e.getAttribute("data-l")], on = l[0] === n || l[1] === n; e.classList.toggle("on", on); e.classList.toggle("faded", !!PLACE[n] && !on); });
+}
+function every() { document.querySelectorAll("#map .faded").forEach(function (e) { e.classList.remove("faded"); }); }
+function none(n) { return n > D.mapped ? "Only the " + D.mapped + " commonest words were checked for this." : "No word does so clearly more than chance."; }
+function stand() {
+  var i = $("side").selectedIndex, s = S[i], o = W.slice().sort(function (a, b) { return b[FIRST + i] - a[FIRST + i] || a[0] - b[0]; });
+  $("means").textContent = "Measured as: " + s[2] + ".";
+  $("most").innerHTML = buttons(o.slice(0, 12).map(function (w) { return [w[0], ""]; }));
+  $("least").innerHTML = buttons(o.slice(-12).reverse().map(function (w) { return [w[0], ""]; }));
+}
+function typed() { var n = Math.round(+$("number").value); if (n >= 1 && n <= W.length) go(n); }
+function go(n) { choose(n); if ($("word").getBoundingClientRect().top < 0 || $("word").getBoundingClientRect().top > innerHeight * .8) $("word").scrollIntoView({ block: "start" }); }
+document.addEventListener("click", function (e) { var t = e.target.closest("[data-w]"); if (t) go(+t.getAttribute("data-w")); else if (e.target.id === "show") typed(); else if (e.target.id === "all") every(); });
+document.addEventListener("keydown", function (e) { if (e.target.id === "number" && e.key === "Enter") typed(); else if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("n")) { e.preventDefault(); choose(+e.target.getAttribute("data-w")); } });
+$("side").innerHTML = S.map(function (s) { return "<option>" + s[1] + "</option>"; }).join("");
+$("side").addEventListener("change", stand);
+var J = D.links.filter(function (l) { return l[4]; }).length;
+$("says").textContent = "Among the " + D.mapped + " commonest words, " + D.links.length + " pairs stand side by side clearly more than chance. Shuffling the words inside each page gives about " + Math.round(D.luck) + ". " + J + " of the " + D.links.length + " are also written as one word somewhere in the book. Tap a word to see how it behaves.";
+$("made").textContent = "We counted " + D.total.toLocaleString("en") + " words on " + D.pages + " open pages. Of " + D.different.toLocaleString("en") + " different words, the " + W.length + " used 5 times or more are listed. The pages kept back for a last test are left out.";
+drawMap(); stand(); choose(1); every();
+</script>
+</body>
+</html>

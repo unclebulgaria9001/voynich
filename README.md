@@ -342,7 +342,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 825 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 828 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -426,7 +426,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND53-PLAN.md](ROUND53-PLAN.md), [second copy](ROUND53-SECOND-COPY-PLAN.md) | Round 53: is the rest made by words that stand now as one, now as two? Plans, published before the run |
 | [ROUND53-RESULT.md](ROUND53-RESULT.md) | Round 53, run once: a lead, unsteady spaces make most of the rest |
 | [replica/](replica/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/replica/)) | A made-up copy of the whole book, with a thesaurus and levers. Not a reading |
-| [WORD-GRAPH.md](WORD-GRAPH.md) | Which words stand beside which, as one graph. A method in testing, not yet run on the book |
+| [WORD-GRAPH.md](WORD-GRAPH.md) | Which words stand beside which, as one graph. Run on the book in Rounds 51 to 53 |
+| [weights/](weights/README.md) | The word model: how each common word behaves and which words stand beside it. [Open it](https://unclebulgaria9001.github.io/voynich/weights/) |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

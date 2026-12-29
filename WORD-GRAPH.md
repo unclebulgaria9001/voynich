@@ -1,6 +1,8 @@
 # Which words stand beside which: a graph of the whole book
 
-**It has now been run once on the manuscript: cannot tell ([ROUND51-RESULT.md](ROUND51-RESULT.md)).** The rest of this page is about books we can read or made up. 29 December 2026. AI wrote and ran this, and no person has checked it.
+**See the book's own graph: [the word model](https://unclebulgaria9001.github.io/voynich/weights/)** ([how it was made](weights/README.md)).
+
+**It has been run on the manuscript in [Round 51](ROUND51-RESULT.md), [Round 52](ROUND52-RESULT.md) and [Round 53](ROUND53-RESULT.md).** There is a lead that many of its links are loose spaces. It has not shown a message or ruled one out. The rest of this page is about books we can read or made up. 29 December 2026. AI wrote and ran this, and no person has checked it.
 
 ## The idea
 
