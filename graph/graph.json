@@ -141,7 +141,8 @@
    "the second graph": "../weights/model.json holds the word model: neighbours of common words, with one-word and two-word branches for doubtful spaces.",
    "limits": "Nobody has read this book. AI did this work and no person has checked it. Counts of findings for and against do not weigh them.",
    "what is done and what is next": "'about.rounds' lists the rounds in order, with their state. A task's 'state' says if it is next, done, dropped, on hold, or waiting for people.",
-   "what each test can see": "tests_can_see.json, beside this file: how many made-up books of each kind each count of Round 50 catches. about.ways_of_hiding lists 25 families of known techniques with their next round."
+   "what each test can see": "tests_can_see.json, beside this file: how many made-up books of each kind each count of Round 50 catches. about.ways_of_hiding lists 25 families of known techniques with their next round.",
+   "latin rule": "Every trial reports Latin books by themselves, in full and shortened. Of 11 ways of writing Latin, only two signs together for each letter comes near the manuscript's second letter figure (2.11): results/latin_bench/letters.json"
   },
   "rounds": [
    {

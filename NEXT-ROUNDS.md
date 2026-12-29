@@ -80,6 +80,36 @@ We keep a bank of 246 ways to hide a message, sorted into 25 families. Each fami
 
 "Covered" means that a test of the plain form is run. It never means that every form is ruled out.
 
+## Latin has to pass by itself
+
+Latin is the likeliest hidden language for a book of plants and medicine from the 1420s. It is also the hardest for our tests: it has many different words, and few that come back. So from now on:
+
+1. **Latin gets its own row in every trial.** A kind is ruled out for Latin only if the Latin books show it. A good average over many languages does not count.
+2. **Latin is tried as a clerk wrote it**, in full and shortened. Clerks of that time shortened their words heavily, and we had not tried that.
+3. **No Latin book is dropped quietly.** If a book is too thin for a test, it is counted as "cannot tell".
+
+| Idea still open | What Latin does to it | Round |
+|---|---|---|
+| Letter cipher, signs cut another way | In full, shortened, without vowels, with spare and empty signs. First table below | 59 |
+| A word, or one sign of it, for each letter | Shortened Latin has fewer vowels, so "vowels and consonants take turns" gets weaker | 60 |
+| Mostly decoy | A tenth of the book in Latin gives only about a dozen word pairs above chance. The smallest message we can see must be given for Latin | 61 |
+| Word codes | Few words come back, so a loose code leaves little to find | 62 |
+| A group of signs for each letter | The best fit so far, see below | 63 |
+| Set places and uneven steps | Smallest message seen, in Latin letters | 64 |
+
+**First table: 11 Latin books, 11 ways of writing** ([results](results/latin_bench/letters.json), program `src/latin_letters.py`). The second letter figure says how hard a sign is to guess from the sign before it. The manuscript has 2.11.
+
+| Way of writing Latin | Second letter figure |
+|---|---|
+| In full | 3.1 to 3.2 |
+| Shortened | 3.2 to 3.5 |
+| Vowels left out | 3.0 to 3.2 |
+| Three signs for each letter | 4.7 to 4.8 |
+| One empty sign in five | 3.8 to 3.9 |
+| **Two signs together for each letter** | **1.9 to 2.3** |
+
+Only the last one comes near the manuscript. But then the words come out about twice as long as the manuscript's (10 to 13 signs against about 5), unless the spaces cut them up. That is the kind Round 63 is about. The shortening is a simple version made by us, not taken from one real clerk.
+
 ## Better graphs, to prove our tests
 
 | What we add | How it helps |
