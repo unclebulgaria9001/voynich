@@ -421,6 +421,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND51-RESULT.md](ROUND51-RESULT.md), [review](ROUND51-REVIEW.md) | Round 51, run once: cannot tell. The halves are a little alike, and the two writing styles alone could cause it |
 | [ROUND52-PLAN.md](ROUND52-PLAN.md), [second copy](ROUND52-SECOND-COPY-PLAN.md) | Round 52: are the two halves still alike once the known habits are taken out? Plans, published before the run |
 | [ROUND52-RESULT.md](ROUND52-RESULT.md) | Round 52, run once: nothing for word codes, sign groups and lists. Close to the mark for the loosest codes |
+| [ROUND53-PLAN.md](ROUND53-PLAN.md), [second copy](ROUND53-SECOND-COPY-PLAN.md) | Round 53: is the rest made by words that stand now as one, now as two? Plans, published before the run |
 | [replica/](replica/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/replica/)) | A made-up copy of the whole book, with a thesaurus and levers. Not a reading |
 | [WORD-GRAPH.md](WORD-GRAPH.md) | Which words stand beside which, as one graph. A method in testing, not yet run on the book |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
