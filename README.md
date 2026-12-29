@@ -342,7 +342,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 834 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 836 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -430,6 +430,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [weights/](weights/README.md) | The word model: how each common word behaves and which words stand beside it. [Open it](https://unclebulgaria9001.github.io/voynich/weights/) |
 | [llms.txt](llms.txt) | For AI readers: what to read first |
 | [ROUND54-STOPPED.md](ROUND54-STOPPED.md) | Can gap widths show split words? The method failed on made-up books, so it was not run on the book |
+| [ROUND55-RESULT.md](ROUND55-RESULT.md) | Which kinds of message could still hide? Made-up books: twelve kinds would show, thin and scattered ones could hide |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

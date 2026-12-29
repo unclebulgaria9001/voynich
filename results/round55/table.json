@@ -1,0 +1,573 @@
+{
+ "no message": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 2,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0093,
+    0.0133,
+    0.0373
+   ],
+   "different words, middle": 7152
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 5,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0088,
+    0.0132,
+    0.0386
+   ],
+   "different words, middle": 7094
+  },
+  "says": "the check fails"
+ },
+ "word code, one code word each": {
+  "batch 1": {
+   "books": 40,
+   "counted": 38,
+   "show": 38,
+   "without joined pairs, lowest, middle, highest": [
+    0.1737,
+    0.2806,
+    0.4382
+   ],
+   "different words, middle": 7416
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 38,
+   "show": 38,
+   "without joined pairs, lowest, middle, highest": [
+    0.2133,
+    0.2725,
+    0.3535
+   ],
+   "different words, middle": 4593
+  },
+  "says": "would show"
+ },
+ "word code, two code words each": {
+  "batch 1": {
+   "books": 40,
+   "counted": 29,
+   "show": 29,
+   "without joined pairs, lowest, middle, highest": [
+    0.1414,
+    0.2427,
+    0.3698
+   ],
+   "different words, middle": 8645
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 36,
+   "show": 36,
+   "without joined pairs, lowest, middle, highest": [
+    0.1113,
+    0.2416,
+    0.3913
+   ],
+   "different words, middle": 6038
+  },
+  "says": "not tested"
+ },
+ "word code, four code words each": {
+  "batch 1": {
+   "books": 40,
+   "counted": 15,
+   "show": 15,
+   "without joined pairs, lowest, middle, highest": [
+    0.1354,
+    0.202,
+    0.3513
+   ],
+   "different words, middle": 10171
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 24,
+   "show": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.1434,
+    0.2095,
+    0.3086
+   ],
+   "different words, middle": 7544
+  },
+  "says": "not tested"
+ },
+ "word code, eight code words each": {
+  "batch 1": {
+   "books": 40,
+   "counted": 6,
+   "show": 6,
+   "without joined pairs, lowest, middle, highest": [
+    0.1296,
+    0.1549,
+    0.1926
+   ],
+   "different words, middle": 11712
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 9,
+   "show": 9,
+   "without joined pairs, lowest, middle, highest": [
+    0.1382,
+    0.1572,
+    0.1703
+   ],
+   "different words, middle": 8925
+  },
+  "says": "not tested"
+ },
+ "word code, a new code word 1 time in 4": {
+  "batch 1": {
+   "books": 40,
+   "counted": 34,
+   "show": 34,
+   "without joined pairs, lowest, middle, highest": [
+    0.1088,
+    0.2145,
+    0.3777
+   ],
+   "different words, middle": 11169
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 38,
+   "show": 38,
+   "without joined pairs, lowest, middle, highest": [
+    0.1315,
+    0.221,
+    0.3306
+   ],
+   "different words, middle": 9012
+  },
+  "says": "would show"
+ },
+ "word code, a new code word half of the time": {
+  "batch 1": {
+   "books": 40,
+   "counted": 15,
+   "show": 15,
+   "without joined pairs, lowest, middle, highest": [
+    0.1134,
+    0.1557,
+    0.2486
+   ],
+   "different words, middle": 14321
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 24,
+   "show": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.0681,
+    0.1613,
+    0.214
+   ],
+   "different words, middle": 12495
+  },
+  "says": "not tested"
+ },
+ "word code, a new code word 3 times in 4": {
+  "batch 1": {
+   "books": 40,
+   "counted": 2,
+   "show": 2,
+   "without joined pairs, lowest, middle, highest": [
+    0.058,
+    0.0684,
+    0.0684
+   ],
+   "different words, middle": 17183
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 1,
+   "show": 1,
+   "without joined pairs, lowest, middle, highest": [
+    0.0465,
+    0.0465,
+    0.0465
+   ],
+   "different words, middle": 15539
+  },
+  "says": "not tested"
+ },
+ "small language, 1,000 words, 1 in 4 misspelt": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1876,
+    0.2592,
+    0.3227
+   ],
+   "different words, middle": 5512
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1763,
+    0.2547,
+    0.3524
+   ],
+   "different words, middle": 5498
+  },
+  "says": "would show"
+ },
+ "small language, 300 words, four names, half misspelt": {
+  "batch 1": {
+   "books": 40,
+   "counted": 20,
+   "show": 20,
+   "without joined pairs, lowest, middle, highest": [
+    0.0458,
+    0.0922,
+    0.1564
+   ],
+   "different words, middle": 10203
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 10,
+   "show": 9,
+   "without joined pairs, lowest, middle, highest": [
+    0.0053,
+    0.0596,
+    0.1189
+   ],
+   "different words, middle": 10209
+  },
+  "says": "not tested"
+ },
+ "small language, 300 words, twelve names, half misspelt": {
+  "batch 1": {
+   "books": 40,
+   "counted": 0,
+   "show": 0,
+   "without joined pairs, lowest, middle, highest": null,
+   "different words, middle": 12924
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 2,
+   "show": 2,
+   "without joined pairs, lowest, middle, highest": [
+    0.0055,
+    0.0186,
+    0.0186
+   ],
+   "different words, middle": 12897
+  },
+  "says": "not tested"
+ },
+ "list over several lines": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.3203,
+    0.3722,
+    0.4325
+   ],
+   "different words, middle": 6083
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.3099,
+    0.3654,
+    0.4255
+   ],
+   "different words, middle": 4149
+  },
+  "says": "would show"
+ },
+ "two-letter pieces, one code word each": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1909,
+    0.2428,
+    0.3239
+   ],
+   "different words, middle": 367
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1929,
+    0.2556,
+    0.3166
+   ],
+   "different words, middle": 292
+  },
+  "says": "would show"
+ },
+ "two-letter pieces, as many code words as the book has": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1528,
+    0.2211,
+    0.331
+   ],
+   "different words, middle": 5460
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1373,
+    0.2085,
+    0.3076
+   ],
+   "different words, middle": 5448
+  },
+  "says": "would show"
+ },
+ "two-letter pieces, word ends ignored, as many as the book has": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1163,
+    0.1742,
+    0.2757
+   ],
+   "different words, middle": 5545
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.1143,
+    0.1922,
+    0.27
+   ],
+   "different words, middle": 5507
+  },
+  "says": "would show"
+ },
+ "a word for each letter, as many as the book has": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 36,
+   "without joined pairs, lowest, middle, highest": [
+    0.0133,
+    0.0589,
+    0.1208
+   ],
+   "different words, middle": 5371
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 36,
+   "without joined pairs, lowest, middle, highest": [
+    0.0231,
+    0.0645,
+    0.1168
+   ],
+   "different words, middle": 5376
+  },
+  "says": "would show"
+ },
+ "word code, read down the columns": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 8,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0103,
+    0.0096,
+    0.0329
+   ],
+   "different words, middle": 7398
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 38,
+   "show": 2,
+   "without joined pairs, lowest, middle, highest": [
+    -0.013,
+    0.0066,
+    0.0296
+   ],
+   "different words, middle": 4559
+  },
+  "says": "could hide"
+ },
+ "word code in every other word": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 3,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0231,
+    0.0067,
+    0.039
+   ],
+   "different words, middle": 6005
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 39,
+   "show": 3,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0066,
+    0.0098,
+    0.0362
+   ],
+   "different words, middle": 5044
+  },
+  "says": "could hide"
+ },
+ "word code in the first word of each line": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 3,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0097,
+    0.0126,
+    0.0286
+   ],
+   "different words, middle": 6049
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 3,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0006,
+    0.0121,
+    0.0296
+   ],
+   "different words, middle": 5988
+  },
+  "says": "could hide"
+ },
+ "word code in runs, half of the book": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.0448,
+    0.1323,
+    0.2643
+   ],
+   "different words, middle": 6029
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "without joined pairs, lowest, middle, highest": [
+    0.0573,
+    0.1681,
+    0.2624
+   ],
+   "different words, middle": 5064
+  },
+  "says": "would show"
+ },
+ "word code in runs, a quarter of the book": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 34,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0028,
+    0.0544,
+    0.1871
+   ],
+   "different words, middle": 6089
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 35,
+   "without joined pairs, lowest, middle, highest": [
+    0.0143,
+    0.0804,
+    0.1584
+   ],
+   "different words, middle": 5935
+  },
+  "says": "could hide"
+ },
+ "word code in runs, a tenth of the book": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 16,
+   "without joined pairs, lowest, middle, highest": [
+    0.0017,
+    0.0252,
+    0.0743
+   ],
+   "different words, middle": 6620
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 14,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0042,
+    0.0336,
+    0.0928
+   ],
+   "different words, middle": 6618
+  },
+  "says": "could hide"
+ },
+ "spelling choice, k or t": {
+  "batch 1": {
+   "books": 40,
+   "counted": 40,
+   "show": 3,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0088,
+    0.0137,
+    0.039
+   ],
+   "different words, middle": 7101
+  },
+  "batch 2": {
+   "books": 40,
+   "counted": 40,
+   "show": 4,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0104,
+    0.0124,
+    0.0316
+   ],
+   "different words, middle": 7089
+  },
+  "says": "could hide"
+ }
+}

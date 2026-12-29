@@ -24,7 +24,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 53: most of what was left comes from pairs of words that also stand joined as one word. A lead for unsteady spaces, not for or against a message ([ROUND53-RESULT.md](ROUND53-RESULT.md)).
 - Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - Round 54 was stopped: gap widths cannot tell a split word from a favourite pair, on made-up books ([ROUND54-STOPPED.md](ROUND54-STOPPED.md)).
-- Next, Round 55: which kinds of message could still hide? The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+- Round 55: on made-up books, a message that fills the text would show for twelve of the kinds we tried. Thin and scattered ones could still hide ([ROUND55-RESULT.md](ROUND55-RESULT.md)).
+- Next, Round 56: a strong AI model looks for our mistakes. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 

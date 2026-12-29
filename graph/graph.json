@@ -127,7 +127,8 @@
    "The word model": "../weights/index.html",
    "weights/README.md": "../weights/README.md",
    "weights/model.json": "../weights/model.json",
-   "ROUND54-STOPPED.md": "../ROUND54-STOPPED.md"
+   "ROUND54-STOPPED.md": "../ROUND54-STOPPED.md",
+   "ROUND55-RESULT.md": "../ROUND55-RESULT.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -227,21 +228,18 @@
    },
    {
     "round": "55",
-    "state": "next",
-    "order": 1,
+    "state": "done",
     "asked": "Which kinds of message could still hide in a book that scores like this one?",
-    "needs first": "Nothing. Made-up books only",
-    "done when": "Every kind on the list is marked: would show, could hide, or not tested",
-    "stop if": "Books with a message and books without cannot be told apart for any kind",
-    "node": "o-round55",
-    "document": "NEXT-ROUNDS.md"
+    "came out": "word codes and lists would show; thin and scattered messages could still hide",
+    "node": "t-round55",
+    "document": "ROUND55-RESULT.md"
    },
    {
     "round": "56",
     "state": "next",
-    "order": 2,
+    "order": 1,
     "asked": "Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55",
-    "needs first": "Round 55",
+    "needs first": "Nothing",
     "done when": "Every fault it finds is checked, and mended or answered in writing",
     "stop if": "-",
     "node": "o-round56",
@@ -250,7 +248,7 @@
    {
     "round": "49",
     "state": "next",
-    "order": 3,
+    "order": 2,
     "asked": "Do the 30 commonest words act like small words (\"and\", \"the\"), or like the fields of a list?",
     "needs first": "A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines",
     "done when": "One run on each typed copy, or a write-up of why the proof failed",
@@ -261,7 +259,7 @@
    {
     "round": "46",
     "state": "next",
-    "order": 4,
+    "order": 3,
     "asked": "Does one no-message method say beforehand what new counts will show?",
     "needs first": "The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code",
     "done when": "One run of five new counts, plan published first",
@@ -272,7 +270,7 @@
    {
     "round": "50",
     "state": "next",
-    "order": 5,
+    "order": 4,
     "asked": "A second finder, only for the kinds that Round 55 says could still hide",
     "needs first": "Rounds 55 and 46: the open kinds, and the better made-up books",
     "done when": "It passes on sealed made-up books, and then runs once on the book",
@@ -283,7 +281,7 @@
    {
     "round": "57",
     "state": "next",
-    "order": 6,
+    "order": 5,
     "asked": "What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open",
     "needs first": "Rounds 49, 46 and 50",
     "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test",
@@ -10887,7 +10885,7 @@
    "kind": "idea",
    "name": "A word code used loosely",
    "text": "A reader's idea. Every real word gets a made-up word of any length, with no letter matching a letter. The writer has several for one word, or forgets and makes up a new one.",
-   "stance": "Open. Our finder can miss it. It makes more different words than the manuscript has, unless the plain text used few words.",
+   "stance": "Weaker since Round 55: with up to four code words each it would show. The loosest codes are untested, and make too many different words.",
    "where": [
     "LOOSE-CODE.md",
     "BACKLOG.md"
@@ -10899,7 +10897,7 @@
    "kind": "idea",
    "name": "A small private language, learned by heart",
    "text": "A reader's idea. Some twins make up a language of their own. It would have few words, no written key, and spelling that wanders.",
-   "stance": "Open. In natural sentences it can hide from our first finder. Round 51 can see it in made-up books.",
+   "stance": "Weaker since Round 55: languages of 300 to 1,000 words would mostly show. The loosest is untested.",
    "where": [
     "LOOSE-CODE.md",
     "BACKLOG.md"
@@ -11296,16 +11294,6 @@
    "person_checked": "no"
   },
   {
-   "id": "o-round55",
-   "kind": "task",
-   "name": "Round 55: which kinds of message could still hide?",
-   "text": "Hide real texts in made-up books by many methods, give the books the manuscript's habits and loose spaces, and measure the word order left. Kinds that leave clearly more than the manuscript would have shown. The manuscript's scores are known already, so this is not blind.",
-   "where": [
-    "NEXT-ROUNDS.md"
-   ],
-   "state": "next"
-  },
-  {
    "id": "o-round56",
    "kind": "task",
    "name": "Round 56: a strong AI model looks for our mistakes",
@@ -11335,6 +11323,47 @@
     "the goal page"
    ],
    "state": "next"
+  },
+  {
+   "id": "t-round55",
+   "kind": "test",
+   "name": "Round 55: which kinds of message could still hide?",
+   "text": "Real old texts were hidden in made-up books in 22 ways, and the word order left was measured as in Round 53. It read nothing from the manuscript. It was not blind, because the manuscript's figures were known.",
+   "result": "12 kinds would show, 7 could hide and 3 could not be tested. The first rule failed its check. A mended rule held on fresh books: 0 of 40 false alarms.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "ROUND55-RESULT.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-show55",
+   "kind": "finding",
+   "name": "A message that fills the text would show, for the kinds we tried",
+   "text": "On made-up books, word codes with up to four code words each, codes with a new word made up half the time, small private languages, lists, two-letter pieces, and a word code in half of the book nearly always leave more word order than the manuscript has.",
+   "number": "0.045 or more in 9 of 10 books; the manuscript has 0.029 and 0.034",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND55-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-hide55",
+   "kind": "finding",
+   "name": "Thin and scattered messages could still hide",
+   "text": "On made-up books, a message in every other word, in the first word of each line, down the columns or in the choice of k or t leaves no more word order than a book with no message. A word code in a quarter or a tenth of the book, and a word for each letter, often do too.",
+   "number": "0 of 160 books show for the first four kinds",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND55-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -21503,12 +21532,6 @@
    "why": "It is why the pairs are still open."
   },
   {
-   "from": "o-round55",
-   "type": "still open",
-   "to": "q-main",
-   "why": "It would turn 'no message found' into a list of kinds."
-  },
-  {
    "from": "o-round50",
    "type": "still open",
    "to": "q-main",
@@ -21521,31 +21544,19 @@
    "why": "It is the answer itself, as far as it goes."
   },
   {
-   "from": "o-round55",
+   "from": "t-round55",
    "type": "uses",
    "to": "t-round52",
    "why": "Its measure, unchanged."
   },
   {
-   "from": "o-round55",
+   "from": "t-round55",
    "type": "uses",
    "to": "t-round53",
    "why": "Its measure, unchanged."
   },
   {
-   "from": "o-round55",
-   "type": "still open",
-   "to": "i-loosecode",
-   "why": "Loose codes are the closest to the mark."
-  },
-  {
-   "from": "o-round55",
-   "type": "still open",
-   "to": "i-twins",
-   "why": "Small private languages are on its list."
-  },
-  {
-   "from": "o-round55",
+   "from": "t-round55",
    "type": "uses",
    "to": "o-twinbooks",
    "why": "Those made-up books go in."
@@ -21553,7 +21564,7 @@
   {
    "from": "o-round56",
    "type": "uses",
-   "to": "o-round55",
+   "to": "t-round55",
    "why": "It reads that result."
   },
   {
@@ -21565,7 +21576,7 @@
   {
    "from": "o-round50",
    "type": "uses",
-   "to": "o-round55",
+   "to": "f-hide55",
    "why": "It takes the kinds left open."
   },
   {
@@ -21597,6 +21608,36 @@
    "type": "uses",
    "to": "o-path4",
    "why": "Its result goes into the answer."
+  },
+  {
+   "from": "f-show55",
+   "type": "found by",
+   "to": "t-round55",
+   "why": "It came out of the made-up books."
+  },
+  {
+   "from": "f-hide55",
+   "type": "found by",
+   "to": "t-round55",
+   "why": "It came out of the made-up books."
+  },
+  {
+   "from": "f-show55",
+   "type": "argues against",
+   "to": "i-loosecode",
+   "why": "Codes with up to four code words each would show. Looser ones are untested."
+  },
+  {
+   "from": "f-show55",
+   "type": "argues against",
+   "to": "i-twins",
+   "why": "The two smaller languages we could count would show."
+  },
+  {
+   "from": "f-hide55",
+   "type": "explains",
+   "to": "i-channel",
+   "why": "It is why this idea stays open."
   }
  ]
 }

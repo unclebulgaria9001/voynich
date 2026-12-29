@@ -1,0 +1,577 @@
+{
+ "no message": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0093,
+    0.0132,
+    0.0386
+   ],
+   "different words, middle": 7120
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0023,
+    0.0145,
+    0.0299
+   ],
+   "different words, middle": 7116
+  },
+  "says": "the check stands"
+ },
+ "word code, one code word each": {
+  "old": {
+   "books": 80,
+   "counted": 76,
+   "show": 76,
+   "lowest, middle, highest": [
+    0.1737,
+    0.2762,
+    0.4382
+   ],
+   "different words, middle": 6484
+  },
+  "fresh": {
+   "books": 42,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.1919,
+    0.2696,
+    0.4537
+   ],
+   "different words, middle": 6714
+  },
+  "says": "would show"
+ },
+ "word code, two code words each": {
+  "old": {
+   "books": 80,
+   "counted": 65,
+   "show": 65,
+   "lowest, middle, highest": [
+    0.1113,
+    0.2416,
+    0.3913
+   ],
+   "different words, middle": 7570
+  },
+  "fresh": {
+   "books": 49,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.1257,
+    0.2516,
+    0.3821
+   ],
+   "different words, middle": 7628
+  },
+  "says": "would show"
+ },
+ "word code, four code words each": {
+  "old": {
+   "books": 80,
+   "counted": 39,
+   "show": 39,
+   "lowest, middle, highest": [
+    0.1354,
+    0.2066,
+    0.3513
+   ],
+   "different words, middle": 9017
+  },
+  "fresh": {
+   "books": 85,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.1314,
+    0.2077,
+    0.3562
+   ],
+   "different words, middle": 9003
+  },
+  "says": "would show"
+ },
+ "word code, eight code words each": {
+  "old": {
+   "books": 80,
+   "counted": 15,
+   "show": 15,
+   "lowest, middle, highest": [
+    0.1296,
+    0.1558,
+    0.1926
+   ],
+   "different words, middle": 10471
+  },
+  "fresh": {
+   "books": 120,
+   "counted": 19,
+   "show": 19,
+   "lowest, middle, highest": [
+    0.0927,
+    0.1612,
+    0.2301
+   ],
+   "different words, middle": 10583
+  },
+  "says": "not tested"
+ },
+ "word code, a new code word 1 time in 4": {
+  "old": {
+   "books": 80,
+   "counted": 72,
+   "show": 72,
+   "lowest, middle, highest": [
+    0.1088,
+    0.2165,
+    0.3777
+   ],
+   "different words, middle": 10132
+  },
+  "fresh": {
+   "books": 44,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.0895,
+    0.2149,
+    0.3524
+   ],
+   "different words, middle": 10512
+  },
+  "says": "would show"
+ },
+ "word code, a new code word half of the time": {
+  "old": {
+   "books": 80,
+   "counted": 39,
+   "show": 39,
+   "lowest, middle, highest": [
+    0.0681,
+    0.1609,
+    0.2486
+   ],
+   "different words, middle": 13444
+  },
+  "fresh": {
+   "books": 76,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.0668,
+    0.1561,
+    0.2812
+   ],
+   "different words, middle": 13365
+  },
+  "says": "would show"
+ },
+ "word code, a new code word 3 times in 4": {
+  "old": {
+   "books": 80,
+   "counted": 3,
+   "show": 3,
+   "lowest, middle, highest": [
+    0.0465,
+    0.058,
+    0.0684
+   ],
+   "different words, middle": 16352
+  },
+  "fresh": {
+   "books": 120,
+   "counted": 2,
+   "show": 1,
+   "lowest, middle, highest": [
+    0.0349,
+    0.0491,
+    0.0491
+   ],
+   "different words, middle": 16353
+  },
+  "says": "not tested"
+ },
+ "small language, 1,000 words, 1 in 4 misspelt": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 80,
+   "lowest, middle, highest": [
+    0.1763,
+    0.2547,
+    0.3524
+   ],
+   "different words, middle": 5498
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.2036,
+    0.2652,
+    0.3833
+   ],
+   "different words, middle": 5598
+  },
+  "says": "would show"
+ },
+ "small language, 300 words, four names, half misspelt": {
+  "old": {
+   "books": 80,
+   "counted": 30,
+   "show": 27,
+   "lowest, middle, highest": [
+    0.0053,
+    0.0725,
+    0.1564
+   ],
+   "different words, middle": 10203
+  },
+  "fresh": {
+   "books": 108,
+   "counted": 40,
+   "show": 37,
+   "lowest, middle, highest": [
+    0.0135,
+    0.082,
+    0.1503
+   ],
+   "different words, middle": 10214
+  },
+  "says": "would show"
+ },
+ "small language, 300 words, twelve names, half misspelt": {
+  "old": {
+   "books": 80,
+   "counted": 2,
+   "show": 0,
+   "lowest, middle, highest": [
+    0.0055,
+    0.0186,
+    0.0186
+   ],
+   "different words, middle": 12915
+  },
+  "fresh": {
+   "books": 120,
+   "counted": 4,
+   "show": 1,
+   "lowest, middle, highest": [
+    0.0166,
+    0.0294,
+    0.0638
+   ],
+   "different words, middle": 12880
+  },
+  "says": "not tested"
+ },
+ "list over several lines": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 80,
+   "lowest, middle, highest": [
+    0.3099,
+    0.3677,
+    0.4325
+   ],
+   "different words, middle": 5346
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.3232,
+    0.3662,
+    0.4236
+   ],
+   "different words, middle": 5565
+  },
+  "says": "would show"
+ },
+ "two-letter pieces, one code word each": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 80,
+   "lowest, middle, highest": [
+    0.1909,
+    0.2488,
+    0.3239
+   ],
+   "different words, middle": 320
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.1831,
+    0.241,
+    0.3042
+   ],
+   "different words, middle": 331
+  },
+  "says": "would show"
+ },
+ "two-letter pieces, as many code words as the book has": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 80,
+   "lowest, middle, highest": [
+    0.1373,
+    0.217,
+    0.331
+   ],
+   "different words, middle": 5452
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.1423,
+    0.2201,
+    0.3376
+   ],
+   "different words, middle": 5475
+  },
+  "says": "would show"
+ },
+ "two-letter pieces, word ends ignored, as many as the book has": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 80,
+   "lowest, middle, highest": [
+    0.1143,
+    0.1855,
+    0.2757
+   ],
+   "different words, middle": 5515
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 40,
+   "lowest, middle, highest": [
+    0.1115,
+    0.1927,
+    0.2746
+   ],
+   "different words, middle": 5558
+  },
+  "says": "would show"
+ },
+ "a word for each letter, as many as the book has": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 64,
+   "lowest, middle, highest": [
+    0.0133,
+    0.0595,
+    0.1208
+   ],
+   "different words, middle": 5371
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 32,
+   "lowest, middle, highest": [
+    0.0208,
+    0.0582,
+    0.1143
+   ],
+   "different words, middle": 5384
+  },
+  "says": "could hide"
+ },
+ "word code, read down the columns": {
+  "old": {
+   "books": 80,
+   "counted": 78,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.013,
+    0.0072,
+    0.0329
+   ],
+   "different words, middle": 6441
+  },
+  "fresh": {
+   "books": 41,
+   "counted": 40,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0188,
+    0.0096,
+    0.0312
+   ],
+   "different words, middle": 6699
+  },
+  "says": "could hide"
+ },
+ "word code in every other word": {
+  "old": {
+   "books": 80,
+   "counted": 79,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0231,
+    0.0083,
+    0.039
+   ],
+   "different words, middle": 5653
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0136,
+    0.0095,
+    0.0355
+   ],
+   "different words, middle": 5607
+  },
+  "says": "could hide"
+ },
+ "word code in the first word of each line": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0097,
+    0.0122,
+    0.0296
+   ],
+   "different words, middle": 6007
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0137,
+    0.0135,
+    0.0318
+   ],
+   "different words, middle": 6022
+  },
+  "says": "could hide"
+ },
+ "word code in runs, half of the book": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 79,
+   "lowest, middle, highest": [
+    0.0448,
+    0.1534,
+    0.2643
+   ],
+   "different words, middle": 5636
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 38,
+   "lowest, middle, highest": [
+    0.0272,
+    0.1395,
+    0.2609
+   ],
+   "different words, middle": 5677
+  },
+  "says": "would show"
+ },
+ "word code in runs, a quarter of the book": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 63,
+   "lowest, middle, highest": [
+    -0.0028,
+    0.0762,
+    0.1871
+   ],
+   "different words, middle": 6002
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 30,
+   "lowest, middle, highest": [
+    0.0099,
+    0.0692,
+    0.1927
+   ],
+   "different words, middle": 6021
+  },
+  "says": "could hide"
+ },
+ "word code in runs, a tenth of the book": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 17,
+   "lowest, middle, highest": [
+    -0.0042,
+    0.0298,
+    0.0928
+   ],
+   "different words, middle": 6619
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 10,
+   "lowest, middle, highest": [
+    -0.0038,
+    0.0281,
+    0.086
+   ],
+   "different words, middle": 6606
+  },
+  "says": "could hide"
+ },
+ "spelling choice, k or t": {
+  "old": {
+   "books": 80,
+   "counted": 80,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0104,
+    0.0128,
+    0.039
+   ],
+   "different words, middle": 7096
+  },
+  "fresh": {
+   "books": 40,
+   "counted": 40,
+   "show": 0,
+   "lowest, middle, highest": [
+    -0.0034,
+    0.0186,
+    0.0358
+   ],
+   "different words, middle": 7084
+  },
+  "says": "could hide"
+ }
+}

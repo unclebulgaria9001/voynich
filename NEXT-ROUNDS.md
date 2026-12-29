@@ -5,12 +5,10 @@
 ## The picture
 
 ```
- DONE: 36  37  38  43  44  47  48  51  52  53  54(stopped)
+ DONE: 36  37  38  43  44  47  48  51  52  53  54(stopped)  55
 
  NEXT, in this order. None of these needs other people.
 
- 55  which kinds of message could still hide?      made-up books only
-  |
  56  a strong AI model looks for our mistakes
   |
   +-- 49  do common words act like "and" and "the"?
@@ -27,24 +25,11 @@
 
 | Round | What we ask | What it needs first | Done when | We stop if |
 |---|---|---|---|---|
-| **55** | Which kinds of message could still hide in a book that scores like this one? | Nothing. Made-up books only | Every kind on the list is marked: would show, could hide, or not tested | Books with a message and books without cannot be told apart for any kind |
-| **56** | Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55 | Round 55 | Every fault it finds is checked, and mended or answered in writing | - |
+| **56** | Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55 | Nothing | Every fault it finds is checked, and mended or answered in writing | - |
 | **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | One run on each typed copy, or a write-up of why the proof failed | Word codes and those writers cannot be told apart |
 | **46** | Does one no-message method say beforehand what new counts will show? | The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code | One run of five new counts, plan published first | Its own books fail the check too often. Now 46 of 100 pass on both typings, so the check must be mended first |
-| **50** | A second finder, only for the kinds that Round 55 says could still hide | Rounds 55 and 46: the open kinds, and the better made-up books | It passes on sealed made-up books, and then runs once on the book | More than 1 false alarm in 10 on empty books made by others |
+| **50** | A second finder, only for the kinds that [Round 55](ROUND55-RESULT.md) says could still hide: every other word, first word of the line, columns, choice of `k` or `t`, and a word code in a small part of the book | Round 46: the better made-up books | It passes on sealed made-up books, and then runs once on the book | More than 1 false alarm in 10 on empty books made by others |
 | **57** | What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open | Rounds 49, 46 and 50 | The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test | - |
-
-### Round 55 in more detail
-
-Most of the word order that was left in the book went away when pairs that also stand joined were left out ([Round 53](ROUND53-RESULT.md)). Real sentences normally leave much more. So we ask what kinds of message could leave so little.
-
-1. **Hide real old texts in made-up books, one kind at a time:** strict word codes; loose word codes with several code words and bad spelling; a code that makes up new words as it goes; a small private language; syllables; sign groups with real spaces and with false ones; several signs for each letter; a list over several lines; a message in the choice of spelling; and a message in a lot of filler, at several strengths.
-2. **Give the books the manuscript's habits:** two writing styles, copying, the tie between neighbours, and loose spaces.
-3. **Score them** with the frozen measures of Rounds 52 and 53.
-4. **Set the marks on one batch** and check them on a fresh batch, with no-message books beside them.
-5. **Sort the kinds:** would show, could hide, or not tested. A kind goes under "would show" only if nearly all its fresh books score clearly above the manuscript.
-
-**Its weak point:** we already know the manuscript's scores, so this is not a blind test. The write-up must say so. It reads nothing new from the book and adds no test on it.
 
 ## Done
 
@@ -61,6 +46,7 @@ Most of the word order that was left in the book went away when pairs that also 
 | **52** | Are the halves still alike once the known habits are taken out? | [nothing for word codes; close for the loosest](ROUND52-RESULT.md) |
 | **53** | Is the rest made by words that stand now as one, now as two? | [lead: unsteady spaces make most of what was left](ROUND53-RESULT.md) |
 | **54** | Can the width of a gap show that a word was split? | [stopped: the method failed on made-up books](ROUND54-STOPPED.md) |
+| **55** | Which kinds of message could still hide in a book that scores like this one? | [twelve kinds would show; thin and scattered messages could still hide](ROUND55-RESULT.md) |
 
 Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its [880 test books](ROUND36-BOOKS.md) are still used.
 
