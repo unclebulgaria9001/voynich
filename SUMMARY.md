@@ -21,6 +21,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 48: the running text holds no message of the four plainest kinds. For thinner kinds, cannot tell ([ROUND48-RESULT.md](ROUND48-RESULT.md)).
 - Round 51: the two halves of the book have word maps that are a little alike. More than nearly all our nonsense, less than any strict word code. Cannot tell ([ROUND51-RESULT.md](ROUND51-RESULT.md)). Corrected the same day: the two writing styles alone can give this score, with no word order at all.
 - Round 52: with styles, topics and other known habits taken out, the halves are hardly alike. Nothing for word codes: firm for strict ones, weak for very loose ones ([ROUND52-RESULT.md](ROUND52-RESULT.md)).
+- Round 53: most of what was left comes from pairs of words that also stand joined as one word. A lead for unsteady spaces, not for or against a message ([ROUND53-RESULT.md](ROUND53-RESULT.md)).
 - Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - What comes next is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 

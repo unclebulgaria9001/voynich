@@ -107,6 +107,8 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   Corrected the same day: the two writing styles alone can give this score, with no word order at all.
 - Round 52 took those styles and other known habits out. The halves are then hardly alike. "Nothing" for word codes, also one that lists every word:
   firm for strict ones, weak for very loose ones ([ROUND52-RESULT.md](ROUND52-RESULT.md)).
+- Round 53 found where most of the last bit comes from: pairs of words that also stand joined, as one word. That is a lead for unsteady spaces. It says
+  nothing for or against a message ([ROUND53-RESULT.md](ROUND53-RESULT.md)).
 - Round 43 asked if a row of plants is a recipe for its jar. Five of six tests found nothing. The sixth, a common word
   just before a rare one more often where there are more plants, is "cannot tell" ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - The row-label test found nothing: labels in the same row of a recipe page do not share beginnings, endings or
@@ -340,7 +342,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 823 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 825 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -422,6 +424,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND52-PLAN.md](ROUND52-PLAN.md), [second copy](ROUND52-SECOND-COPY-PLAN.md) | Round 52: are the two halves still alike once the known habits are taken out? Plans, published before the run |
 | [ROUND52-RESULT.md](ROUND52-RESULT.md) | Round 52, run once: nothing for word codes, sign groups and lists. Close to the mark for the loosest codes |
 | [ROUND53-PLAN.md](ROUND53-PLAN.md), [second copy](ROUND53-SECOND-COPY-PLAN.md) | Round 53: is the rest made by words that stand now as one, now as two? Plans, published before the run |
+| [ROUND53-RESULT.md](ROUND53-RESULT.md) | Round 53, run once: a lead, unsteady spaces make most of the rest |
 | [replica/](replica/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/replica/)) | A made-up copy of the whole book, with a thesaurus and levers. Not a reading |
 | [WORD-GRAPH.md](WORD-GRAPH.md) | Which words stand beside which, as one graph. A method in testing, not yet run on the book |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |

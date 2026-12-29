@@ -121,7 +121,9 @@
    "ROUND51-RESULT.md": "../ROUND51-RESULT.md",
    "ROUND51-REVIEW.md": "../ROUND51-REVIEW.md",
    "ROUND52-PLAN.md": "../ROUND52-PLAN.md",
-   "ROUND52-RESULT.md": "../ROUND52-RESULT.md"
+   "ROUND52-RESULT.md": "../ROUND52-RESULT.md",
+   "ROUND53-PLAN.md": "../ROUND53-PLAN.md",
+   "ROUND53-RESULT.md": "../ROUND53-RESULT.md"
   }
  },
  "nodes": [
@@ -10928,12 +10930,44 @@
    "id": "f-stripped",
    "kind": "finding",
    "name": "Little word order is left once habits are taken out",
-   "text": "Nearly half of the likeness of the halves came from writing styles, sections and topics. What is left is at the top edge of made-up books with no message. All 43 word codes that list every word score 0.27 or more.",
+   "text": "Nearly half of the likeness of the halves came from writing styles, sections and topics. What is left is at the top edge of made-up books with no message. All 43 word codes that list every word score 0.27 or more. Round 53 found that most of the rest comes from unsteady spaces.",
    "number": "0.07 and 0.06",
    "sure": "fair",
    "status": "ok",
    "where": [
-    "ROUND52-RESULT.md"
+    "ROUND52-RESULT.md",
+    "ROUND53-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "t-round53",
+   "kind": "test",
+   "name": "Round 53: do unsteady spaces make the rest?",
+   "text": "The last score of Round 52 again, without pairs of words that also stand joined as one word. As many other pairs, picked by chance, were left out as a check. Marks held on fresh made-up books. Run once on each typed copy.",
+   "result": "Lead: the rest falls to 0.029 and 0.034, under the mark of 0.035. The second copy is close to it.",
+   "tries": 1,
+   "rows": [
+    392
+   ],
+   "where": [
+    "ROUND53-RESULT.md",
+    "ROUND53-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-spaces53",
+   "kind": "finding",
+   "name": "Pairs that also stand joined make most of the rest",
+   "text": "Pairs of common words whose joined form is also a word stand side by side about a tenth more often than chance expects. Leaving them out halves the last bit of likeness between the halves. It says nothing for or against a message.",
+   "number": "1.10 and 1.12 times",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND53-RESULT.md"
    ],
    "found_by": "us",
    "person_checked": "no"
@@ -21019,6 +21053,36 @@
    "type": "tests",
    "to": "i-wordgraph",
    "why": "The word graph of each half, compared."
+  },
+  {
+   "from": "t-round53",
+   "type": "uses",
+   "to": "d-zl",
+   "why": "The main typed copy."
+  },
+  {
+   "from": "t-round53",
+   "type": "uses",
+   "to": "d-it",
+   "why": "The second typed copy."
+  },
+  {
+   "from": "t-round53",
+   "type": "uses",
+   "to": "t-round52",
+   "why": "The same score, with joined pairs left out."
+  },
+  {
+   "from": "f-spaces53",
+   "type": "found by",
+   "to": "t-round53",
+   "why": "Measured in this test of ours."
+  },
+  {
+   "from": "t-round53",
+   "type": "tests",
+   "to": "i-wordgraph",
+   "why": "It asks what the last links in the word graph are made of."
   }
  ]
 }

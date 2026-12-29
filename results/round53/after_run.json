@@ -1,0 +1,919 @@
+{
+"what": "made after the run, on made-up books: other habits of shape with no split words, and the luck of the draw on 8 split-word books (spread of all, without)",
+"luck": [
+[
+0.0030295214143491386,
+0.004488318170540052
+],
+[
+0.0028014282071829005,
+0.0023101947969814147
+],
+[
+0.0024296090220444913,
+0.0027689348132449764
+],
+[
+0.0028588459209967923,
+0.006439099315898148
+],
+[
+0.004189033301371569,
+0.004493884733724264
+],
+[
+0.005077696328060592,
+0.006454610755111418
+],
+[
+0.004398522479196849,
+0.005059150126256385
+],
+[
+0.005219482732991842,
+0.006751148050517038
+]
+],
+"books": [
+{
+"kind": "rhythm",
+"pairs": 2518,
+"all": 0.0382,
+"without": 0.0335,
+"deal": 0.0391,
+"share": 0.1369,
+"more": 1.0188,
+"more, deal": 0.9892,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2895,
+"all": 0.0257,
+"without": 0.0299,
+"deal": 0.0224,
+"share": 0.132,
+"more": 0.9949,
+"more, deal": 0.9873,
+"deals at or over": 7
+},
+{
+"kind": "rhythm",
+"pairs": 2062,
+"all": 0.0441,
+"without": 0.0399,
+"deal": 0.0435,
+"share": 0.12,
+"more": 0.9114,
+"more, deal": 0.9911,
+"deals at or over": 15
+},
+{
+"kind": "echo",
+"pairs": 2375,
+"all": 0.0511,
+"without": 0.0466,
+"deal": 0.0547,
+"share": 0.1102,
+"more": 0.9654,
+"more, deal": 0.9557,
+"deals at or over": 6
+},
+{
+"kind": "rhythm",
+"pairs": 3131,
+"all": 0.0323,
+"without": 0.0333,
+"deal": 0.0336,
+"share": 0.2006,
+"more": 0.9996,
+"more, deal": 1.0062,
+"deals at or over": 10
+},
+{
+"kind": "echo",
+"pairs": 3200,
+"all": 0.0974,
+"without": 0.0656,
+"deal": 0.0784,
+"share": 0.1999,
+"more": 1.0591,
+"more, deal": 0.958,
+"deals at or over": 0
+},
+{
+"kind": "rhythm",
+"pairs": 2470,
+"all": 0.0435,
+"without": 0.0452,
+"deal": 0.0401,
+"share": 0.1259,
+"more": 0.9951,
+"more, deal": 0.973,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2470,
+"all": 0.0444,
+"without": 0.0421,
+"deal": 0.0416,
+"share": 0.1055,
+"more": 1.0742,
+"more, deal": 0.9644,
+"deals at or over": 1
+},
+{
+"kind": "rhythm",
+"pairs": 2421,
+"all": 0.04,
+"without": 0.0305,
+"deal": 0.0401,
+"share": 0.17,
+"more": 1.0278,
+"more, deal": 0.9879,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2585,
+"all": 0.0555,
+"without": 0.0357,
+"deal": 0.0427,
+"share": 0.1248,
+"more": 1.0067,
+"more, deal": 1.0027,
+"deals at or over": 7
+},
+{
+"kind": "rhythm",
+"pairs": 2265,
+"all": 0.0291,
+"without": 0.0258,
+"deal": 0.0271,
+"share": 0.113,
+"more": 0.9817,
+"more, deal": 0.9892,
+"deals at or over": 8
+},
+{
+"kind": "echo",
+"pairs": 2093,
+"all": 0.0518,
+"without": 0.0503,
+"deal": 0.0497,
+"share": 0.0885,
+"more": 0.994,
+"more, deal": 0.9528,
+"deals at or over": 5
+},
+{
+"kind": "rhythm",
+"pairs": 2831,
+"all": 0.0397,
+"without": 0.0373,
+"deal": 0.0423,
+"share": 0.1697,
+"more": 1.0015,
+"more, deal": 1.0185,
+"deals at or over": 10
+},
+{
+"kind": "echo",
+"pairs": 3333,
+"all": 0.0169,
+"without": 0.0115,
+"deal": 0.0183,
+"share": 0.2262,
+"more": 1.054,
+"more, deal": 1.0137,
+"deals at or over": 0
+},
+{
+"kind": "rhythm",
+"pairs": 2349,
+"all": 0.0705,
+"without": 0.0653,
+"deal": 0.0621,
+"share": 0.1485,
+"more": 1.0181,
+"more, deal": 0.9576,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2891,
+"all": 0.0572,
+"without": 0.0415,
+"deal": 0.0475,
+"share": 0.1727,
+"more": 1.0312,
+"more, deal": 0.9985,
+"deals at or over": 1
+},
+{
+"kind": "rhythm",
+"pairs": 2440,
+"all": 0.0249,
+"without": 0.0227,
+"deal": 0.0262,
+"share": 0.1021,
+"more": 1.0168,
+"more, deal": 0.965,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2499,
+"all": 0.0214,
+"without": 0.0229,
+"deal": 0.0221,
+"share": 0.0992,
+"more": 0.9906,
+"more, deal": 1.0022,
+"deals at or over": 11
+},
+{
+"kind": "rhythm",
+"pairs": 2331,
+"all": 0.0608,
+"without": 0.0615,
+"deal": 0.0566,
+"share": 0.1273,
+"more": 0.9549,
+"more, deal": 0.9701,
+"deals at or over": 11
+},
+{
+"kind": "echo",
+"pairs": 2545,
+"all": 0.0418,
+"without": 0.0362,
+"deal": 0.0427,
+"share": 0.1071,
+"more": 1.0502,
+"more, deal": 1.0001,
+"deals at or over": 1
+},
+{
+"kind": "rhythm",
+"pairs": 2389,
+"all": 0.0421,
+"without": 0.0374,
+"deal": 0.0387,
+"share": 0.1302,
+"more": 1.0693,
+"more, deal": 1.0248,
+"deals at or over": 1
+},
+{
+"kind": "echo",
+"pairs": 2506,
+"all": 0.0233,
+"without": 0.0213,
+"deal": 0.0231,
+"share": 0.1076,
+"more": 0.9855,
+"more, deal": 0.9935,
+"deals at or over": 9
+},
+{
+"kind": "rhythm",
+"pairs": 2619,
+"all": 0.0502,
+"without": 0.0427,
+"deal": 0.0489,
+"share": 0.1192,
+"more": 1.0513,
+"more, deal": 0.9971,
+"deals at or over": 1
+},
+{
+"kind": "echo",
+"pairs": 2328,
+"all": 0.0034,
+"without": 0.005,
+"deal": -0.0001,
+"share": 0.0934,
+"more": 1.0589,
+"more, deal": 1.003,
+"deals at or over": 3
+},
+{
+"kind": "rhythm",
+"pairs": 2669,
+"all": 0.0447,
+"without": 0.0398,
+"deal": 0.0384,
+"share": 0.1629,
+"more": 1.0201,
+"more, deal": 0.9853,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2823,
+"all": 0.0499,
+"without": 0.0384,
+"deal": 0.044,
+"share": 0.164,
+"more": 1.0297,
+"more, deal": 0.9833,
+"deals at or over": 2
+},
+{
+"kind": "rhythm",
+"pairs": 2465,
+"all": 0.0745,
+"without": 0.0654,
+"deal": 0.0723,
+"share": 0.1488,
+"more": 1.1334,
+"more, deal": 0.9668,
+"deals at or over": 0
+},
+{
+"kind": "echo",
+"pairs": 2720,
+"all": 0.0351,
+"without": 0.0302,
+"deal": 0.0295,
+"share": 0.1081,
+"more": 1.1111,
+"more, deal": 1.0015,
+"deals at or over": 0
+},
+{
+"kind": "rhythm",
+"pairs": 2273,
+"all": 0.0483,
+"without": 0.0421,
+"deal": 0.0427,
+"share": 0.1362,
+"more": 1.004,
+"more, deal": 0.9789,
+"deals at or over": 1
+},
+{
+"kind": "echo",
+"pairs": 2448,
+"all": -0.0011,
+"without": 0.0008,
+"deal": -0.0024,
+"share": 0.104,
+"more": 1.0249,
+"more, deal": 0.9755,
+"deals at or over": 2
+},
+{
+"kind": "rhythm",
+"pairs": 2447,
+"all": 0.042,
+"without": 0.0408,
+"deal": 0.042,
+"share": 0.1432,
+"more": 0.98,
+"more, deal": 1.0153,
+"deals at or over": 13
+},
+{
+"kind": "echo",
+"pairs": 2288,
+"all": 0.0367,
+"without": 0.0357,
+"deal": 0.0332,
+"share": 0.0958,
+"more": 1.0498,
+"more, deal": 1.0019,
+"deals at or over": 2
+},
+{
+"kind": "rhythm",
+"pairs": 2424,
+"all": 0.0233,
+"without": 0.0206,
+"deal": 0.0224,
+"share": 0.1135,
+"more": 1.0274,
+"more, deal": 1.0153,
+"deals at or over": 6
+},
+{
+"kind": "echo",
+"pairs": 2596,
+"all": 0.026,
+"without": 0.0223,
+"deal": 0.0271,
+"share": 0.0929,
+"more": 1.0246,
+"more, deal": 0.9952,
+"deals at or over": 3
+},
+{
+"kind": "rhythm",
+"pairs": 2989,
+"all": 0.0356,
+"without": 0.0242,
+"deal": 0.0241,
+"share": 0.2415,
+"more": 1.0154,
+"more, deal": 0.9823,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 3754,
+"all": 0.0259,
+"without": 0.0229,
+"deal": 0.0309,
+"share": 0.2647,
+"more": 0.9914,
+"more, deal": 0.9854,
+"deals at or over": 5
+},
+{
+"kind": "rhythm",
+"pairs": 2849,
+"all": 0.0317,
+"without": 0.0238,
+"deal": 0.0272,
+"share": 0.1463,
+"more": 0.9697,
+"more, deal": 0.9834,
+"deals at or over": 10
+},
+{
+"kind": "echo",
+"pairs": 3283,
+"all": 0.0495,
+"without": 0.0368,
+"deal": 0.0464,
+"share": 0.2178,
+"more": 1.045,
+"more, deal": 1.0139,
+"deals at or over": 3
+},
+{
+"kind": "rhythm",
+"pairs": 2595,
+"all": 0.0598,
+"without": 0.0427,
+"deal": 0.0566,
+"share": 0.138,
+"more": 1.0546,
+"more, deal": 1.0041,
+"deals at or over": 2
+},
+{
+"kind": "echo",
+"pairs": 2472,
+"all": 0.0284,
+"without": 0.02,
+"deal": 0.0254,
+"share": 0.1093,
+"more": 1.0507,
+"more, deal": 0.9864,
+"deals at or over": 1
+},
+{
+"kind": "front",
+"pairs": 1989,
+"all": 0.0432,
+"without": 0.0371,
+"deal": 0.0392,
+"share": 0.1357,
+"more": 1.0006,
+"more, deal": 0.9992,
+"deals at or over": 7
+},
+{
+"kind": "phrase",
+"pairs": 2050,
+"all": 0.0284,
+"without": 0.0293,
+"deal": 0.0269,
+"share": 0.1115,
+"more": 1.021,
+"more, deal": 0.9505,
+"deals at or over": 1
+},
+{
+"kind": "front",
+"pairs": 1824,
+"all": 0.0189,
+"without": 0.0254,
+"deal": 0.0187,
+"share": 0.0893,
+"more": 1.0138,
+"more, deal": 0.9694,
+"deals at or over": 5
+},
+{
+"kind": "phrase",
+"pairs": 2262,
+"all": 0.0512,
+"without": 0.0534,
+"deal": 0.0494,
+"share": 0.1068,
+"more": 1.008,
+"more, deal": 0.981,
+"deals at or over": 2
+},
+{
+"kind": "front",
+"pairs": 2522,
+"all": 0.0466,
+"without": 0.045,
+"deal": 0.0421,
+"share": 0.195,
+"more": 1.0002,
+"more, deal": 0.9906,
+"deals at or over": 5
+},
+{
+"kind": "phrase",
+"pairs": 2926,
+"all": 0.0523,
+"without": 0.0478,
+"deal": 0.0467,
+"share": 0.1991,
+"more": 1.0023,
+"more, deal": 0.9772,
+"deals at or over": 2
+},
+{
+"kind": "front",
+"pairs": 2066,
+"all": 0.0351,
+"without": 0.0299,
+"deal": 0.0339,
+"share": 0.0982,
+"more": 1.0177,
+"more, deal": 0.9828,
+"deals at or over": 4
+},
+{
+"kind": "phrase",
+"pairs": 2328,
+"all": 0.039,
+"without": 0.0417,
+"deal": 0.0367,
+"share": 0.1113,
+"more": 0.9989,
+"more, deal": 0.9966,
+"deals at or over": 7
+},
+{
+"kind": "front",
+"pairs": 2158,
+"all": 0.0206,
+"without": 0.0181,
+"deal": 0.0174,
+"share": 0.1441,
+"more": 1.0674,
+"more, deal": 0.9882,
+"deals at or over": 0
+},
+{
+"kind": "phrase",
+"pairs": 2375,
+"all": 0.0292,
+"without": 0.0186,
+"deal": 0.0223,
+"share": 0.1753,
+"more": 0.9887,
+"more, deal": 0.9696,
+"deals at or over": 5
+},
+{
+"kind": "front",
+"pairs": 1863,
+"all": 0.0279,
+"without": 0.028,
+"deal": 0.0258,
+"share": 0.0879,
+"more": 1.0251,
+"more, deal": 1.0132,
+"deals at or over": 6
+},
+{
+"kind": "phrase",
+"pairs": 2158,
+"all": 0.0369,
+"without": 0.0378,
+"deal": 0.0371,
+"share": 0.1028,
+"more": 1.0396,
+"more, deal": 1.0037,
+"deals at or over": 3
+},
+{
+"kind": "front",
+"pairs": 2496,
+"all": 0.0181,
+"without": 0.0146,
+"deal": 0.0153,
+"share": 0.1499,
+"more": 1.0416,
+"more, deal": 0.9889,
+"deals at or over": 0
+},
+{
+"kind": "phrase",
+"pairs": 2704,
+"all": 0.0346,
+"without": 0.0405,
+"deal": 0.0334,
+"share": 0.1277,
+"more": 1.0172,
+"more, deal": 0.9807,
+"deals at or over": 3
+},
+{
+"kind": "front",
+"pairs": 2129,
+"all": 0.0398,
+"without": 0.0376,
+"deal": 0.0382,
+"share": 0.1274,
+"more": 1.0713,
+"more, deal": 1.0118,
+"deals at or over": 3
+},
+{
+"kind": "phrase",
+"pairs": 2308,
+"all": 0.0444,
+"without": 0.0478,
+"deal": 0.0395,
+"share": 0.1397,
+"more": 1.0433,
+"more, deal": 0.9848,
+"deals at or over": 0
+},
+{
+"kind": "front",
+"pairs": 1964,
+"all": 0.0595,
+"without": 0.0514,
+"deal": 0.052,
+"share": 0.0893,
+"more": 1.1118,
+"more, deal": 1.0096,
+"deals at or over": 1
+},
+{
+"kind": "phrase",
+"pairs": 2235,
+"all": 0.0468,
+"without": 0.0481,
+"deal": 0.0474,
+"share": 0.1033,
+"more": 1.0351,
+"more, deal": 0.9705,
+"deals at or over": 2
+},
+{
+"kind": "front",
+"pairs": 1893,
+"all": 0.0645,
+"without": 0.0615,
+"deal": 0.0625,
+"share": 0.0932,
+"more": 1.085,
+"more, deal": 0.9198,
+"deals at or over": 0
+},
+{
+"kind": "phrase",
+"pairs": 2298,
+"all": 0.0565,
+"without": 0.062,
+"deal": 0.0564,
+"share": 0.1279,
+"more": 0.9719,
+"more, deal": 0.9708,
+"deals at or over": 7
+},
+{
+"kind": "front",
+"pairs": 2239,
+"all": 0.0207,
+"without": 0.0128,
+"deal": 0.0173,
+"share": 0.1235,
+"more": 0.956,
+"more, deal": 0.9819,
+"deals at or over": 11
+},
+{
+"kind": "phrase",
+"pairs": 2380,
+"all": 0.0398,
+"without": 0.0274,
+"deal": 0.0404,
+"share": 0.1096,
+"more": 1.0194,
+"more, deal": 0.9738,
+"deals at or over": 4
+},
+{
+"kind": "front",
+"pairs": 1996,
+"all": 0.0558,
+"without": 0.0555,
+"deal": 0.0564,
+"share": 0.1001,
+"more": 1.0126,
+"more, deal": 1.0215,
+"deals at or over": 8
+},
+{
+"kind": "phrase",
+"pairs": 2266,
+"all": 0.0221,
+"without": 0.0136,
+"deal": 0.0212,
+"share": 0.1014,
+"more": 1.022,
+"more, deal": 1.0127,
+"deals at or over": 6
+},
+{
+"kind": "front",
+"pairs": 2270,
+"all": 0.0557,
+"without": 0.0482,
+"deal": 0.0509,
+"share": 0.121,
+"more": 1.0303,
+"more, deal": 0.9957,
+"deals at or over": 6
+},
+{
+"kind": "phrase",
+"pairs": 2330,
+"all": 0.0246,
+"without": 0.0149,
+"deal": 0.0217,
+"share": 0.1601,
+"more": 0.9977,
+"more, deal": 0.9788,
+"deals at or over": 5
+},
+{
+"kind": "front",
+"pairs": 1964,
+"all": 0.0572,
+"without": 0.0513,
+"deal": 0.0553,
+"share": 0.1182,
+"more": 1.0081,
+"more, deal": 0.9897,
+"deals at or over": 5
+},
+{
+"kind": "phrase",
+"pairs": 2201,
+"all": 0.0547,
+"without": 0.0562,
+"deal": 0.0574,
+"share": 0.109,
+"more": 1.0183,
+"more, deal": 1.007,
+"deals at or over": 5
+},
+{
+"kind": "front",
+"pairs": 1825,
+"all": 0.0306,
+"without": 0.0296,
+"deal": 0.0279,
+"share": 0.1047,
+"more": 1.0317,
+"more, deal": 1.0018,
+"deals at or over": 4
+},
+{
+"kind": "phrase",
+"pairs": 2257,
+"all": 0.0381,
+"without": 0.037,
+"deal": 0.0338,
+"share": 0.1139,
+"more": 1.1664,
+"more, deal": 0.9496,
+"deals at or over": 0
+},
+{
+"kind": "front",
+"pairs": 2030,
+"all": 0.0522,
+"without": 0.0434,
+"deal": 0.0477,
+"share": 0.1123,
+"more": 0.9876,
+"more, deal": 0.9729,
+"deals at or over": 6
+},
+{
+"kind": "phrase",
+"pairs": 2424,
+"all": 0.0305,
+"without": 0.0341,
+"deal": 0.0268,
+"share": 0.1271,
+"more": 1.0473,
+"more, deal": 0.989,
+"deals at or over": 1
+},
+{
+"kind": "front",
+"pairs": 1969,
+"all": 0.0511,
+"without": 0.0529,
+"deal": 0.0505,
+"share": 0.0875,
+"more": 1.047,
+"more, deal": 1.0022,
+"deals at or over": 1
+},
+{
+"kind": "phrase",
+"pairs": 2454,
+"all": 0.0167,
+"without": 0.0158,
+"deal": 0.0189,
+"share": 0.1104,
+"more": 1.0573,
+"more, deal": 0.9947,
+"deals at or over": 1
+},
+{
+"kind": "front",
+"pairs": 2722,
+"all": 0.048,
+"without": 0.0404,
+"deal": 0.0445,
+"share": 0.1745,
+"more": 1.0454,
+"more, deal": 1.0016,
+"deals at or over": 4
+},
+{
+"kind": "phrase",
+"pairs": 2898,
+"all": 0.0163,
+"without": 0.0093,
+"deal": 0.0111,
+"share": 0.1869,
+"more": 1.0227,
+"more, deal": 0.9833,
+"deals at or over": 2
+},
+{
+"kind": "front",
+"pairs": 2379,
+"all": 0.0471,
+"without": 0.0446,
+"deal": 0.0437,
+"share": 0.1992,
+"more": 1.0536,
+"more, deal": 0.9958,
+"deals at or over": 0
+},
+{
+"kind": "phrase",
+"pairs": 2703,
+"all": 0.0281,
+"without": 0.0168,
+"deal": 0.0249,
+"share": 0.1626,
+"more": 0.9602,
+"more, deal": 1.0023,
+"deals at or over": 13
+},
+{
+"kind": "front",
+"pairs": 1910,
+"all": 0.0384,
+"without": 0.0317,
+"deal": 0.0373,
+"share": 0.1,
+"more": 1.0554,
+"more, deal": 0.9887,
+"deals at or over": 0
+},
+{
+"kind": "phrase",
+"pairs": 2305,
+"all": 0.0363,
+"without": 0.0334,
+"deal": 0.035,
+"share": 0.1059,
+"more": 1.0275,
+"more, deal": 0.9832,
+"deals at or over": 4
+}
+]
+}
