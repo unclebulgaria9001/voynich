@@ -1,0 +1,377 @@
+{
+ "set 0, the rule was chosen here": {
+  "books": 167,
+  "with a message": {
+   "cannot tell": 33,
+   "lead": 50,
+   "nothing": 4
+  },
+  "with no message": {
+   "nothing": 40,
+   "cannot tell": 40
+  },
+  "both copies get the same answer": 105,
+  "one clean copy, same books": {
+   "True": {
+    "cannot tell": 13,
+    "message": 71,
+    "no message": 3
+   },
+   "False": {
+    "cannot tell": 41,
+    "no message": 36,
+    "message": 3
+   }
+  },
+  "kinds": {
+   "message: list over lines": {
+    "lead": 4,
+    "cannot tell": 3
+   },
+   "message: many signs, copying clerk": {
+    "cannot tell": 3,
+    "lead": 4
+   },
+   "message: message in filler, 10%": {
+    "cannot tell": 6,
+    "nothing": 1
+   },
+   "message: message in filler, 100%": {
+    "lead": 7
+   },
+   "message: message in filler, 25%": {
+    "cannot tell": 6,
+    "lead": 1
+   },
+   "message: message in filler, 50%": {
+    "lead": 6,
+    "cannot tell": 1
+   },
+   "message: odd order": {
+    "lead": 3,
+    "cannot tell": 1
+   },
+   "message: set places, a word for a letter": {
+    "cannot tell": 1,
+    "nothing": 1
+   },
+   "message: set places, a word for a word": {
+    "cannot tell": 2
+   },
+   "message: shortened": {
+    "lead": 3,
+    "cannot tell": 1
+   },
+   "message: sign groups, spaces ignored": {
+    "cannot tell": 3,
+    "lead": 4
+   },
+   "message: sign groups, spaces real": {
+    "lead": 7
+   },
+   "message: spelling choice, every 1": {
+    "cannot tell": 2
+   },
+   "message: spelling choice, every 2": {
+    "nothing": 1,
+    "cannot tell": 1
+   },
+   "message: spelling choice, every 4": {
+    "nothing": 1,
+    "cannot tell": 3
+   },
+   "message: syllables": {
+    "lead": 4
+   },
+   "message: word code": {
+    "lead": 7
+   },
+   "no message: copy and change": {
+    "nothing": 8,
+    "cannot tell": 2
+   },
+   "no message: far-run copier": {
+    "cannot tell": 6,
+    "nothing": 4
+   },
+   "no message: fitting writer": {
+    "nothing": 7,
+    "cannot tell": 3
+   },
+   "no message: line maker": {
+    "cannot tell": 8,
+    "nothing": 2
+   },
+   "no message: shuffled real book": {
+    "cannot tell": 5,
+    "nothing": 5
+   },
+   "no message: skribe": {
+    "nothing": 4,
+    "cannot tell": 6
+   },
+   "no message: table writer": {
+    "nothing": 5,
+    "cannot tell": 5
+   },
+   "no message: topic writer": {
+    "nothing": 5,
+    "cannot tell": 5
+   }
+  },
+  "wrong": [
+   [
+    "spelling choice, every 4",
+    "nothing",
+    [
+     "running text",
+     -0.353,
+     "y or dy, every 1"
+    ],
+    [
+     "hidden channels",
+     0.48,
+     "second sign of each line"
+    ]
+   ],
+   [
+    "spelling choice, every 2",
+    "nothing",
+    [
+     "running text",
+     -0.514,
+     "every 10 words, from word 10"
+    ],
+    [
+     "running text",
+     0.97,
+     "words of 2 signs"
+    ]
+   ],
+   [
+    "message in filler, 10%",
+    "nothing",
+    [
+     "running text",
+     -0.283,
+     "down the columns"
+    ],
+    [
+     "hidden channels",
+     0.359,
+     "word with or without a tall sign, every 1"
+    ]
+   ],
+   [
+    "set places, a word for a letter",
+    "nothing",
+    [
+     "hidden channels",
+     0.532,
+     "words of 6 signs"
+    ],
+    [
+     "hidden channels",
+     -0.628,
+     "every 2 words, from word 1"
+    ]
+   ]
+  ],
+  "flagged as unlike the training books": 163,
+  "area, first copy": 0.897
+ },
+ "set 1, checked here": {
+  "books": 162,
+  "with a message": {
+   "lead": 51,
+   "cannot tell": 26,
+   "nothing": 5
+  },
+  "with no message": {
+   "nothing": 34,
+   "cannot tell": 46
+  },
+  "both copies get the same answer": 109,
+  "one clean copy, same books": {
+   "True": {
+    "message": 71,
+    "cannot tell": 9,
+    "no message": 2
+   },
+   "False": {
+    "no message": 44,
+    "cannot tell": 31,
+    "message": 5
+   }
+  },
+  "kinds": {
+   "message: list over lines": {
+    "lead": 4,
+    "cannot tell": 3
+   },
+   "message: many signs, copying clerk": {
+    "lead": 5,
+    "cannot tell": 2
+   },
+   "message: message in filler, 10%": {
+    "cannot tell": 4,
+    "lead": 1,
+    "nothing": 2
+   },
+   "message: message in filler, 100%": {
+    "lead": 7
+   },
+   "message: message in filler, 25%": {
+    "lead": 3,
+    "cannot tell": 4
+   },
+   "message: message in filler, 50%": {
+    "lead": 6,
+    "cannot tell": 1
+   },
+   "message: odd order": {
+    "cannot tell": 3
+   },
+   "message: set places, a word for a letter": {
+    "nothing": 1
+   },
+   "message: set places, a word for a word": {
+    "cannot tell": 2
+   },
+   "message: shortened": {
+    "lead": 2,
+    "cannot tell": 1
+   },
+   "message: sign groups, spaces ignored": {
+    "lead": 6,
+    "cannot tell": 1
+   },
+   "message: sign groups, spaces real": {
+    "lead": 7
+   },
+   "message: spelling choice, every 1": {
+    "cannot tell": 2
+   },
+   "message: spelling choice, every 2": {
+    "cannot tell": 1,
+    "nothing": 1
+   },
+   "message: spelling choice, every 4": {
+    "nothing": 1,
+    "cannot tell": 2
+   },
+   "message: syllables": {
+    "lead": 3
+   },
+   "message: word code": {
+    "lead": 7
+   },
+   "no message: copy and change": {
+    "cannot tell": 7,
+    "nothing": 3
+   },
+   "no message: far-run copier": {
+    "nothing": 3,
+    "cannot tell": 7
+   },
+   "no message: fitting writer": {
+    "cannot tell": 5,
+    "nothing": 5
+   },
+   "no message: line maker": {
+    "cannot tell": 7,
+    "nothing": 3
+   },
+   "no message: shuffled real book": {
+    "cannot tell": 5,
+    "nothing": 5
+   },
+   "no message: skribe": {
+    "cannot tell": 8,
+    "nothing": 2
+   },
+   "no message: table writer": {
+    "nothing": 7,
+    "cannot tell": 3
+   },
+   "no message: topic writer": {
+    "nothing": 6,
+    "cannot tell": 4
+   }
+  },
+  "wrong": [
+   [
+    "spelling choice, every 4",
+    "nothing",
+    [
+     "hidden channels",
+     1.725,
+     "word length odd or even, every 1"
+    ],
+    [
+     "hidden channels",
+     -1.148,
+     "word with or without a tall sign, every 1"
+    ]
+   ],
+   [
+    "spelling choice, every 2",
+    "nothing",
+    [
+     "hidden channels",
+     0.036,
+     "number of words in the line odd or even"
+    ],
+    [
+     "hidden channels",
+     -0.741,
+     "every 10 words, from word 2"
+    ]
+   ],
+   [
+    "message in filler, 10%",
+    "nothing",
+    [
+     "running text",
+     -0.851,
+     "words of 6 signs"
+    ],
+    [
+     "hidden channels",
+     0.699,
+     "every 9 words, from word 7"
+    ]
+   ],
+   [
+    "message in filler, 10%",
+    "nothing",
+    [
+     "running text",
+     -0.103,
+     "k or t, every 1"
+    ],
+    [
+     "running text",
+     0.644,
+     "word long or short (5 signs or more), every 1"
+    ]
+   ],
+   [
+    "set places, a word for a letter",
+    "nothing",
+    [
+     "running text",
+     1.335,
+     "words that start with a tall sign"
+    ],
+    [
+     "hidden channels",
+     -0.71,
+     "every 4 words, from word 3"
+    ]
+   ]
+  ],
+  "flagged as unlike the training books": 158,
+  "area, first copy": 0.927
+ }
+}

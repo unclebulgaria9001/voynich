@@ -45,10 +45,53 @@ fn signs_for(m: &Model, u: usize) -> usize {
     }
 }
 
-/// `m` gives the pieces and how common they are. `filler`: share of all words that carry no message; half of them
-/// are copies of a word written up to 40 words earlier (one in three with one sign changed), half are made from the
-/// book's own sign pairs.
+/// Give a share `change` of the message words one or two writing habits, like a real scribe: a repeated stroke added
+/// at the start, inside or end of a word (an added sign), or one sign written as a fixed look-alike (a contextual
+/// swap). Only some occurrences are changed, so a swap cannot simply be folded into the key. Filler words (those with
+/// no message marks) are left alone. Message marks are moved to follow any inserted sign, so the answer stays right.
+fn dress(out: &mut [(Vec<String>, Vec<(usize, String)>)], change: f64, rng: &mut Rng) {
+    let mut seen: Vec<String> = out.iter().flat_map(|x| x.0.iter().cloned()).collect();
+    seen.sort();
+    seen.dedup();
+    let partner: HashMap<String, String> = seen.chunks(2).filter(|c| c.len() == 2).flat_map(|c| [(c[0].clone(), c[1].clone()), (c[1].clone(), c[0].clone())]).collect();
+    for (w, marks) in out.iter_mut() {
+        if marks.is_empty() || w.is_empty() || rng.unit() >= change {
+            continue;
+        }
+        for _ in 0..1 + rng.below(2) {
+            match rng.below(4) {
+                0 => {
+                    let s = w[0].clone();
+                    w.insert(0, s);
+                    marks.iter_mut().for_each(|m| m.0 += 1);
+                }
+                1 => {
+                    let i = rng.below(w.len() as u32) as usize;
+                    let s = w[i].clone();
+                    w.insert(i + 1, s);
+                    marks.iter_mut().for_each(|m| if m.0 > i { m.0 += 1 });
+                }
+                2 => w.push(w[w.len() - 1].clone()),
+                _ => {
+                    let i = rng.below(w.len() as u32) as usize;
+                    if let Some(p) = partner.get(&w[i]) {
+                        w[i] = p.clone();
+                    }
+                }
+            }
+        }
+    }
+}
+
 pub fn make(lines: &[Vec<String>], fam: &Family, m: &Model, signs: usize, filler: f64, seed: u64) -> Made {
+    make_dressed(lines, fam, m, signs, filler, 0.0, seed)
+}
+
+/// As `make`, but `change` is the share of message words given one or two writing habits (see `dress`). `m` gives the
+/// pieces and how common they are. `filler`: share of all words that carry no message; half of them are copies of a
+/// word written up to 40 words earlier (one in three with one sign changed), half are made from the book's own sign
+/// pairs.
+pub fn make_dressed(lines: &[Vec<String>], fam: &Family, m: &Model, signs: usize, filler: f64, change: f64, seed: u64) -> Made {
     let mut rng = Rng::new(seed);
     let words: Vec<&String> = lines.iter().flatten().collect();
     // start somewhere in the book, so that seeds give different texts
@@ -90,7 +133,7 @@ pub fn make(lines: &[Vec<String>], fam: &Family, m: &Model, signs: usize, filler
         }
     }
     if fam.kind == Kind::Parts {
-        return make_parts(&words, from, m, signs, filler, &mut rng);
+        return make_parts(&words, from, m, signs, filler, change, &mut rng);
     }
     let empty = uid.get(EMPTY).copied();
     // the message: words of (signs, piece)
@@ -167,6 +210,7 @@ pub fn make(lines: &[Vec<String>], fam: &Family, m: &Model, signs: usize, filler
         }
         out.push((c, t));
     }
+    dress(&mut out, change, &mut rng);
     // lines of ten words; when spaces mean nothing they are put in afresh, every 2 to 7 signs
     let (mut raw, mut truth) = (vec![], vec![]);
     for l in out.chunks(10) {
@@ -194,7 +238,7 @@ pub fn make(lines: &[Vec<String>], fam: &Family, m: &Model, signs: usize, filler
 
 /// Words of one or two letters: whole-word spellings, or a front and a back. Two or three spellings for each letter in
 /// each part. Fronts end and backs start in signs the other never has, so that the cut can be found.
-fn make_parts(words: &[&String], from: usize, m: &Model, signs: usize, filler: f64, rng: &mut Rng) -> Made {
+fn make_parts(words: &[&String], from: usize, m: &Model, signs: usize, filler: f64, change: f64, rng: &mut Rng) -> Made {
     let mut spell = |first: &[usize], rest: &[usize]| -> Vec<Vec<Vec<String>>> {
         let mut used: Vec<Vec<usize>> = vec![];
         (0..m.k)
@@ -246,6 +290,7 @@ fn make_parts(words: &[&String], from: usize, m: &Model, signs: usize, filler: f
         n += w.len();
         out.push((w, t));
     }
+    dress(&mut out, change, rng);
     let (mut raw, mut truth) = (vec![], vec![]);
     for l in out.chunks(10) {
         let (mut t, mut at) = (vec![], 0);

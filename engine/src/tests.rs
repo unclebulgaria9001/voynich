@@ -89,6 +89,25 @@ fn planted_messages_come_back_and_beat_the_scrambles() {
 }
 
 #[test]
+fn a_dressed_message_still_comes_back() {
+    // About a third of the message words are given scribe's habits (added strokes, look-alike swaps). The answer
+    // bookkeeping must stay right and the message must still be read.
+    for n in ["one", "groups"] {
+        let f = family(n).unwrap();
+        let ms = [model(&f, 4)];
+        let plain = make::make(&lines(6, 2000), &f, &ms[0], 6000, 0.0, 3);
+        let made = make::make_dressed(&lines(6, 2000), &f, &ms[0], 6000, 0.0, 0.35, 3);
+        let dressed: usize = made.book.lines.iter().flatten().map(|w| w.len()).sum();
+        let bare: usize = plain.book.lines.iter().flatten().map(|w| w.len()).sum();
+        assert!(dressed > bare, "{n}: dressing should add signs ({dressed} vs {bare})");
+        let v = ring(&made.book, &f, &ms, &opts());
+        let right = make::right(&made.truth, &v.reading, &made.book.halves(12));
+        assert!(right > 0.6, "{n}: dressed reading only {right}");
+        assert!(margins::reads(&v), "{n}: {}", v.lead_gain());
+    }
+}
+
+#[test]
 fn a_book_of_habit_only_gives_no_reading() {
     let f = family("several").unwrap();
     let ms = [model(&f, 4)];

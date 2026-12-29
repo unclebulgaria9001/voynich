@@ -83,6 +83,9 @@ Run `finder` with no words after it to see every setting. Some useful ones:
 - `pins=file` takes some word meanings as given.
 - `stream=yes` reads a plain run of signs with spaces between them; `cut=5` reads one run of characters, five to a sign.
 - `gpu=yes` uses an NVIDIA graphics card. Without one the program carries on with the processor.
+- `change=0,0.35` (with the `proof` command) dresses a share of the message words with scribe's habits before the
+  search, to test how much word-change a code survives. The share applies to the message words only; the scrambles
+  get the same freedom.
 
 ### Names of drawn things as hints
 
@@ -130,6 +133,43 @@ on its own kind of book only; a real search has to try them all.
 | `parts`, processor | fails in 31 of 32 tests | |
 | `parts`, graphics card | 93 to 96% with no filler, from 20,000 signs (Latin) | **fails with only 10% filler** |
 
+### Front-and-back words with filler
+
+The `parts` search reads front-and-back words well with no filler (93 to 96% from 20,000 signs, graphics card), but
+breaks as soon as filler is added, even 10%. This was looked into properly this round, and it still cannot be done:
+
+- The filler words here are a clerk's copies of words written a little earlier. The search finds a key that fits the
+  many copied words and scores better on the language test than the true key, yet reads nothing. The copies make a
+  trap.
+- The cut of the words into fronts and backs survives the filler (two thirds of the words were still cut in two at
+  50% filler), so the fault is in the key search, not the cut.
+- Three fixes were tried: leaving out words that copy a recent word, breaking the running text at them, and scoring
+  each different word once instead of every time it appears. Each either made no difference or broke the no-filler
+  case as well, because a clerk's copy cannot be told from an honest repeat of a common word without the key, and the
+  search needs the unbroken run of words for its letter-run score.
+
+So `parts` with filler is left unsolved.
+
+### How much word-change a code survives
+
+Real writing changes the coded words. To test this, a share of the message words were given one or two scribe's
+habits with the `change=` setting: a repeated stroke added at the start, inside or end of a word, or one sign written
+as a fixed look-alike. The share was raised from none to 65%. On Latin books of 20,000 signs, with five scrambles and
+no filler, every code kind tested was still read at every share up to 65%, the kept-back reading only a little less
+right (share of pieces read right):
+
+| Code kind | none changed | 35% changed | 65% changed |
+|---|---|---|---|
+| one sign a letter | 1.00 | 0.98 | 0.97 |
+| several signs a letter | 1.00 | 0.98 | 0.97 |
+| groups of signs | 0.99 | 0.95 | 0.93 |
+| no vowels written | 1.00 | 0.96 | 0.91 |
+| syllables | 1.00 | 0.97 | 0.95 |
+
+So no breaking share was reached between none and 65% for these kinds; the pass mark was always cleared. One caution:
+these are mild changes (added strokes and one fixed swap). The training books are dressed far harder, with the shapes
+of whole words changed, so this curve is not a promise about them.
+
 ### A plain stream of signs
 
 With `stream=yes` or `cut=5` the input can be a run of signs, such as the first sign of every line.
@@ -171,6 +211,14 @@ The likely reason is the dressing: about two thirds of the words are changed aft
 changes were undone with the help of the answer, so that 95% of the words were right, and `parts` still did not read it.
 So undoing the habits better is not enough alone. **A "no reading" from this program does not show that a book is empty.**
 
+The marks were then frozen and run once on the held-back even-numbered training books: fourteen that hide a message
+(one for most kinds and levels) and eight with none. Two of the fourteen crossed the reading line, a set-places book
+and a shortened book, both by a small lead (0.07 to 0.11) and with a search that does not match the book's real code,
+so neither is a true reading. One of the eight empty books, a table-writer, was wrongly called a reading, by `groups`
+at a lead of 0.085. That is above the long-book `groups` mark of 0.03, so this mark is a little too low for long books
+and should be raised using more planted empty books, not these held-back ones. Honesty note: a few even-numbered books
+were already used when the marks were first set, so the even set is not perfectly clean.
+
 ### Names of drawn things
 
 In Latin herbals of 20,000 signs, right names stood out from wrongly dealt ones when 25% of the pages had a right name,
@@ -194,7 +242,11 @@ ways. The tests used Latin passages of 30 to 80 words with 25% filler, two to si
 | to pick one of three tables | 20 to see the link, with 61 to 100% of the letters right. With 6, there was a **false link**, so a much higher mark is used below 20 |
 
 So 20 to 45 passages are enough for a plain code of this kind. If the text were also changed by habits, it would need
-more, and that was not tried. The marks were set on these same books, so they still need a check on new ones.
+more, and that was not tried.
+
+The marks were then checked on fresh books (new seeds, passages of 6, 10, 20 and 45, 25% filler). No empty book was
+ever given a link: zero false links in 32 trials. Real links came back as expected: the repeated word at 6 passages
+and up, the alphabet start from 10, and the table pick, the hardest way, only at 45. So the marks hold on new books.
 
 ### Speed
 

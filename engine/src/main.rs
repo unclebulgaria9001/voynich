@@ -54,6 +54,7 @@ settings (name=value):
                         (columns page, thing), and pages in a part of the book when names are dealt to wrong pages
   least=5                      shortest name used, in letters
   rights=1,0.5,0.25,0.1        share of pages with a right name  (names-proof)
+  change=0,0.1,0.35          share of message words given a writing habit  (proof)
   passages=20,30,45            (beside-proof)
   sizes=2000,10000 fillers=0,0.5 seeds=1,2      (proof)";
 
@@ -77,6 +78,7 @@ struct Args {
     least: usize,
     rights: Vec<f64>,
     passages: Vec<usize>,
+    changes: Vec<f64>,
 }
 
 fn num<T: std::str::FromStr>(v: &str) -> T {
@@ -104,6 +106,7 @@ fn read_args(a: &[String]) -> Args {
         bank: None,
         things: None,
         passages: vec![20, 30, 45],
+        changes: vec![0.0],
         part: 20,
         least: 5,
         rights: vec![1.0, 0.5, 0.25, 0.1, 0.0],
@@ -126,6 +129,7 @@ fn read_args(a: &[String]) -> Args {
             "stream" => r.stream = v == "yes",
             "cut" => (r.stream, r.cut) = (true, num(v)),
             "passages" => r.passages = many(v),
+            "change" => r.changes = many(v),
             "restarts" => r.o.restarts = num(v),
             "iters" => r.o.iters = num(v),
             "starts" => r.o.em_restarts = num(v),
@@ -253,6 +257,7 @@ fn search(a: &Args) {
 }
 
 const HEAD: &str = "kind,family,signs,different_signs,filler,true_language,language,pieces_right,lead,lead_over_habit,reading,seconds,keys";
+const PROOF_HEAD: &str = "kind,family,signs,different_signs,filler,changed,true_language,language,pieces_right,lead,lead_over_habit,reading,seconds,keys";
 
 fn proof(a: &Args) {
     let out = a.out.clone().unwrap_or("out/proof.csv".into());
@@ -266,22 +271,24 @@ fn proof(a: &Args) {
             let mm = Model::load(&a.o.books, lg, &fam.form, fam.spaced, 2);
             for &n in &a.sizes {
                 for &fl in &a.fillers {
-                    for &seed in &a.seeds {
-                        let made = make::make(&lines, fam, &mm, n, fl, seed * 1000 + n as u64);
-                        if made.book.n_signs() < n * 8 / 10 {
-                            continue; // the old text is too short for this size
+                    for &ch in &a.changes {
+                        for &seed in &a.seeds {
+                            let made = make::make_dressed(&lines, fam, &mm, n, fl, ch, seed * 1000 + n as u64);
+                            if made.book.n_signs() < n * 8 / 10 {
+                                continue; // the old text is too short for this size
+                            }
+                            let mut o = a.o.clone();
+                            o.seed = seed;
+                            let v = ring(&made.book, fam, &ms, &o);
+                            let right = make::right(&made.truth, &v.reading, &made.book.halves(o.block));
+                            let l = format!(
+                                "planted,{},{},{},{},{},{},{},{:.3},{:.4},{:.4},{},{:.1},{}",
+                                fam.name, made.book.n_signs(), made.book.signs.len(), fl, ch, lg, v.lang, right, v.lead(), v.lead_gain(), margins::reads(&v), v.secs, v.tried
+                            );
+                            println!("{l}");
+                            append(&out, PROOF_HEAD, &l);
+                            log_search(a, "planted", &made.book, &v);
                         }
-                        let mut o = a.o.clone();
-                        o.seed = seed;
-                        let v = ring(&made.book, fam, &ms, &o);
-                        let right = make::right(&made.truth, &v.reading, &made.book.halves(o.block));
-                        let l = format!(
-                            "planted,{},{},{},{},{},{},{:.3},{:.4},{:.4},{},{:.1},{}",
-                            fam.name, made.book.n_signs(), made.book.signs.len(), fl, lg, v.lang, right, v.lead(), v.lead_gain(), margins::reads(&v), v.secs, v.tried
-                        );
-                        println!("{l}");
-                        append(&out, HEAD, &l);
-                        log_search(a, "planted", &made.book, &v);
                     }
                 }
             }

@@ -46,7 +46,7 @@
 ## What decides the turns
 
 - **If the finder fails (36), we cannot claim B.** Then road 2 and the engine carry on, and we say plainly that B is closed for now.
-- **The engine is built** ([engine/README.md](engine/README.md), 28 December 2026). It finds plain keys. It read none of 14 made-up books dressed in the book's own habits. So Round 39 waits until it can undo those habits, or searches for plain keys only and says so.
+- **The engine is built** ([engine/README.md](engine/README.md), 28 December 2026). It finds plain keys. It read none of 14 made-up books dressed in the book's own habits. A second try did no better: it still read none of 14, and once took an empty book for a reading. When filler is made of copied words, the search finds a wrong key that scores better than the true one. So Round 39 waits until it can undo those habits, or searches for plain keys only and says so.
 - **If the engine cannot find a kind of key in made-up books, that kind stays untested.** A search that finds nothing says nothing about kinds it cannot see.
 - **Round 37 found no tie between labels and text, so round 41 has dropped to the end of the list.** The names have nothing firm to hold on to.
 - **A "lead" in any round is tried a second time, a different way, before anyone tries to read it.**
