@@ -5,16 +5,15 @@
 ## The picture
 
 ```
- DONE: 36  37  38  43  44  47  48  51  52  53  54(stopped)  55
+ DONE: 36  37  38  43  44  47  48  51  52  53  54(stopped)  55  56
 
  NEXT, in this order. None of these needs other people.
 
- 56  a strong AI model looks for our mistakes
+ 50  a finder for the places still open      being tried on made-up books now
   |
-  +-- 49  do common words act like "and" and "the"?
-  +-- 46  the no-message method predicts new counts
+ 46  the no-message method predicts new counts
   |
- 50  a second finder, only for the kinds still open
+ 49  do common words act like "and" and "the"?
   |
  57  write the answer: what is ruled out, what is not
 
@@ -25,10 +24,9 @@
 
 | Round | What we ask | What it needs first | Done when | We stop if |
 |---|---|---|---|---|
-| **56** | Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55 | Nothing | Every fault it finds is checked, and mended or answered in writing | - |
-| **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | One run on each typed copy, or a write-up of why the proof failed | Word codes and those writers cannot be told apart |
+| **50** | Is there a message along a hidden path: every other word, down the columns, line starts, a word for each letter, in clumps, or in the choice of `k` or `t`? | Nothing. It moved up after [Round 56](ROUND56-RESULT.md) | It passes on made-up books it has not seen, and then runs once on each typed copy, plan first | More than 1 false alarm in 10 on books with no message, for any of three groups of writers |
 | **46** | Does one no-message method say beforehand what new counts will show? | The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code | One run of five new counts, plan published first | Its own books fail the check too often. Now 46 of 100 pass on both typings, so the check must be mended first |
-| **50** | A second finder, only for the kinds that [Round 55](ROUND55-RESULT.md) says could still hide: every other word, first word of the line, columns, choice of `k` or `t`, and a word code in a small part of the book | Round 46: the better made-up books | It passes on sealed made-up books, and then runs once on the book | More than 1 false alarm in 10 on empty books made by others |
+| **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | One run on each typed copy, or a write-up of why the proof failed | Word codes and those writers cannot be told apart |
 | **57** | What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open | Rounds 49, 46 and 50 | The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test | - |
 
 ## Done
@@ -44,9 +42,10 @@
 | **48** | What did the running text score? | [nothing for four plain kinds, cannot tell for the others](ROUND48-RESULT.md) |
 | **51** | Do the two halves of the book have the same word map? | [cannot tell](ROUND51-RESULT.md) |
 | **52** | Are the halves still alike once the known habits are taken out? | [nothing for word codes; close for the loosest](ROUND52-RESULT.md) |
-| **53** | Is the rest made by words that stand now as one, now as two? | [lead: unsteady spaces make most of what was left](ROUND53-RESULT.md) |
+| **53** | Is the rest made by words that stand now as one, now as two? | [lead: pairs that also stand joined make most of what was left](ROUND53-RESULT.md) |
 | **54** | Can the width of a gap show that a word was split? | [stopped: the method failed on made-up books](ROUND54-STOPPED.md) |
-| **55** | Which kinds of message could still hide in a book that scores like this one? | [twelve kinds would show; thin and scattered messages could still hide](ROUND55-RESULT.md) |
+| **55** | Which kinds of message could still hide in a book that scores like this one? | [ten kinds would show, two are close; thin and scattered messages could still hide](ROUND55-RESULT.md) |
+| **56** | Where is our reasoning wrong? | [two AI models found faults: Round 53 was said too strongly, and Round 55 a little](ROUND56-RESULT.md) |
 
 Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its [880 test books](ROUND36-BOOKS.md) are still used.
 
@@ -60,6 +59,7 @@ Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its
 | **42** | dropped | Jar words as keys |
 | **40** | on hold | Names on their own pages |
 | **41** | on hold | Plant names on labels that come back |
+| - | not planned yet | A message only in the rare words; in the order of signs with the spaces ignored; or in other small choices ([Round 56](ROUND56-RESULT.md)) |
 | - | waiting for people | Blind looks at doubtful gaps on the photographs: one word or two? 153 pairs cannot be told now ([weights/README.md](weights/README.md)) |
 
 ## What decides the turns

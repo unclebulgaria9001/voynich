@@ -1,4 +1,4 @@
-# Round 53: unsteady spaces make most of what was left
+# Round 53: pairs that also stand joined make most of what was left
 
 *Run once on each typed copy on 29 December 2026, after the plans were public: [first copy](ROUND53-PLAN.md), [second copy](ROUND53-SECOND-COPY-PLAN.md). No word is given a meaning. AI wrote this, and no person has checked it.*
 
@@ -13,6 +13,8 @@
 | Without as many other pairs, picked by chance | 0.055 | 0.057 | 0.035 or more |
 
 It is a pattern to follow up. It is not a reading, and it says nothing for or against a message.
+
+**Corrected later the same day.** This page first said that unsteady spaces make most of the rest, and that the rest needs no word order. That was too strong. Split words give this result, and so can a few strong favourite pairs: in made-up books with such pairs and no split words, 2 of the 10 that scored like the manuscript also got "lead" ([Round 56](ROUND56-RESULT.md)). Our rule cannot tell the two apart. The figures and the verdict stay as they were.
 
 ## In plain words
 
@@ -29,8 +31,8 @@ In both typed copies such pairs stand together about a tenth more often than cha
 
 ## What it means
 
-- **The rest needs no word order.** With Rounds 51 and 52, every bit of likeness between the halves now has a plain cause: writing styles, sections, topics, ties between signs, and spaces.
-- **The spaces of this book are unsteady**, by the writer or by the people who typed it. A code that works by whole words has to live with that.
+- **What is left is 0.03 to 0.07,** depending on whether the joined pairs are split words or real pairs. Either way it is far under a plain word code (0.17 or more in Round 55).
+- **The spaces of this book may well be unsteady**, by the writer or by the people who typed it. A code that works by whole words has to live with that.
 - **A person writing real words can do this too**, as in "to day" and "today". So it is no proof that there is no message.
 
 ## Limits

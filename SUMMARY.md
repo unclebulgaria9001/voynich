@@ -21,11 +21,12 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 48: the running text holds no message of the four plainest kinds. For thinner kinds, cannot tell ([ROUND48-RESULT.md](ROUND48-RESULT.md)).
 - Round 51: the two halves of the book have word maps that are a little alike. More than nearly all our nonsense, less than any strict word code. Cannot tell ([ROUND51-RESULT.md](ROUND51-RESULT.md)). Corrected the same day: the two writing styles alone can give this score, with no word order at all.
 - Round 52: with styles, topics and other known habits taken out, the halves are hardly alike. Nothing for word codes: firm for strict ones, weak for very loose ones ([ROUND52-RESULT.md](ROUND52-RESULT.md)).
-- Round 53: most of what was left comes from pairs of words that also stand joined as one word. A lead for unsteady spaces, not for or against a message ([ROUND53-RESULT.md](ROUND53-RESULT.md)).
+- Round 53: most of what was left comes from pairs of words that also stand joined as one word. Split words or a few favourite pairs; we cannot tell which ([ROUND53-RESULT.md](ROUND53-RESULT.md), corrected in Round 56).
 - Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - Round 54 was stopped: gap widths cannot tell a split word from a favourite pair, on made-up books ([ROUND54-STOPPED.md](ROUND54-STOPPED.md)).
-- Round 55: on made-up books, a message that fills the text would show for twelve of the kinds we tried. Thin and scattered ones could still hide ([ROUND55-RESULT.md](ROUND55-RESULT.md)).
-- Next, Round 56: a strong AI model looks for our mistakes. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+- Round 55: on made-up books, a message that fills the text would show for ten of the kinds we tried, and two are close. Thin and scattered ones could still hide ([ROUND55-RESULT.md](ROUND55-RESULT.md)).
+- Round 56: two AI models looked for our mistakes. Rounds 53 and 55 were said too strongly and are mended ([ROUND56-RESULT.md](ROUND56-RESULT.md)).
+- Next, Round 50: a finder for the places where a message could still hide. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 

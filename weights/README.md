@@ -23,7 +23,7 @@ The drop from 68 to 39 comes partly from how pairs were picked, so it is not evi
 - **narrow**: the middle gap is at least 0.2 of a small letter's height under the page's middle gap, from 5 gaps or more
 - **unsure**: the typist doubted at least a quarter of the spaces, and at least 2
 
-Two or three signs lean to one word (36 pairs). No sign, with 5 gaps or more measured, leans to two (8 pairs). For the other 153 we cannot tell. A leaning is not a finding: [on made-up books](../ROUND54-STOPPED.md) narrow gaps also came from favourite pairs.
+Two or three signs lean to one word (36 pairs). No sign, with 5 gaps or more measured, leans to two (8 pairs). For the other 153 we cannot tell. "One" means one word **or** a favourite pair: 35 of the 36 have the sign "together", and a favourite pair gives that sign too ([Round 56](../ROUND56-RESULT.md)). A leaning is not a finding: [on made-up books](../ROUND54-STOPPED.md) narrow gaps also came from favourite pairs.
 
 ## What counts as a link
 

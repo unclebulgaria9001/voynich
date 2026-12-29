@@ -128,7 +128,8 @@
    "weights/README.md": "../weights/README.md",
    "weights/model.json": "../weights/model.json",
    "ROUND54-STOPPED.md": "../ROUND54-STOPPED.md",
-   "ROUND55-RESULT.md": "../ROUND55-RESULT.md"
+   "ROUND55-RESULT.md": "../ROUND55-RESULT.md",
+   "ROUND56-RESULT.md": "../ROUND56-RESULT.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -214,7 +215,7 @@
     "round": "53",
     "state": "done",
     "asked": "Is the rest made by words that stand now as one, now as two?",
-    "came out": "lead: unsteady spaces make most of what was left",
+    "came out": "lead: pairs that also stand joined make most of what was left. Split words or favourite pairs",
     "node": "t-round53",
     "document": "ROUND53-RESULT.md"
    },
@@ -236,30 +237,27 @@
    },
    {
     "round": "56",
-    "state": "next",
-    "order": 1,
-    "asked": "Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55",
-    "needs first": "Nothing",
-    "done when": "Every fault it finds is checked, and mended or answered in writing",
-    "stop if": "-",
-    "node": "o-round56",
-    "document": "NEXT-ROUNDS.md"
+    "state": "done",
+    "asked": "Where is our reasoning wrong?",
+    "came out": "two AI models found faults: Round 53 was said too strongly, and Round 55 a little",
+    "node": "t-round56",
+    "document": "ROUND56-RESULT.md"
    },
    {
-    "round": "49",
+    "round": "50",
     "state": "next",
-    "order": 2,
-    "asked": "Do the 30 commonest words act like small words (\"and\", \"the\"), or like the fields of a list?",
-    "needs first": "A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines",
-    "done when": "One run on each typed copy, or a write-up of why the proof failed",
-    "stop if": "Word codes and those writers cannot be told apart",
-    "node": "o-smallwords",
+    "order": 1,
+    "asked": "Is there a message along a hidden path: every other word, columns, line starts, a word for each letter, clumps, or the choice of k or t?",
+    "needs first": "Nothing",
+    "done when": "It passes on sealed made-up books, and then runs once on the book",
+    "stop if": "More than 1 false alarm in 10 on empty books made by others",
+    "node": "o-round50",
     "document": "NEXT-ROUNDS.md"
    },
    {
     "round": "46",
     "state": "next",
-    "order": 3,
+    "order": 2,
     "asked": "Does one no-message method say beforehand what new counts will show?",
     "needs first": "The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code",
     "done when": "One run of five new counts, plan published first",
@@ -268,20 +266,20 @@
     "document": "NEXT-ROUNDS.md"
    },
    {
-    "round": "50",
+    "round": "49",
     "state": "next",
-    "order": 4,
-    "asked": "A second finder, only for the kinds that Round 55 says could still hide",
-    "needs first": "Rounds 55 and 46: the open kinds, and the better made-up books",
-    "done when": "It passes on sealed made-up books, and then runs once on the book",
-    "stop if": "More than 1 false alarm in 10 on empty books made by others",
-    "node": "o-round50",
+    "order": 3,
+    "asked": "Do the 30 commonest words act like small words (\"and\", \"the\"), or like the fields of a list?",
+    "needs first": "A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines",
+    "done when": "One run on each typed copy, or a write-up of why the proof failed",
+    "stop if": "Word codes and those writers cannot be told apart",
+    "node": "o-smallwords",
     "document": "NEXT-ROUNDS.md"
    },
    {
     "round": "57",
     "state": "next",
-    "order": 5,
+    "order": 4,
     "asked": "What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open",
     "needs first": "Rounds 49, 46 and 50",
     "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test",
@@ -11173,7 +11171,7 @@
    "id": "f-stripped",
    "kind": "finding",
    "name": "Little word order is left once habits are taken out",
-   "text": "Nearly half of the likeness of the halves came from writing styles, sections and topics. What is left is at the top edge of made-up books with no message. All 43 word codes that list every word score 0.27 or more. Round 53 found that most of the rest comes from unsteady spaces.",
+   "text": "Nearly half of the likeness of the halves came from writing styles, sections and topics. What is left is at the top edge of made-up books with no message. All 43 word codes that list every word score 0.27 or more. Round 53 found that most of the rest sits in pairs that also stand joined: split words, or favourite pairs.",
    "number": "0.07 and 0.06",
    "sure": "fair",
    "status": "ok",
@@ -11187,7 +11185,7 @@
   {
    "id": "t-round53",
    "kind": "test",
-   "name": "Round 53: do unsteady spaces make the rest?",
+   "name": "Round 53: do pairs that also stand joined make the rest?",
    "text": "The last score of Round 52 again, without pairs of words that also stand joined as one word. As many other pairs, picked by chance, were left out as a check. Marks held on fresh made-up books. Run once on each typed copy.",
    "result": "Lead: the rest falls to 0.029 and 0.034, under the mark of 0.035. The second copy is close to it.",
    "tries": 1,
@@ -11294,20 +11292,10 @@
    "person_checked": "no"
   },
   {
-   "id": "o-round56",
-   "kind": "task",
-   "name": "Round 56: a strong AI model looks for our mistakes",
-   "text": "It reads the word model, this map and the result of Round 55, and looks for faults and new questions. Each fault is checked before the next run on the book.",
-   "where": [
-    "NEXT-ROUNDS.md"
-   ],
-   "state": "next"
-  },
-  {
    "id": "o-round50",
    "kind": "task",
-   "name": "Round 50: a second finder, for the kinds still open",
-   "text": "Built only for the kinds of message that Round 55 says could still hide. It must pass on sealed made-up books, with at most 1 false alarm in 10 on empty books made by others, before it runs once on the book.",
+   "name": "Round 50: a finder for the places still open",
+   "text": "It reads a book along each hidden path: every other word, down the columns, line starts, a word for each letter, clumps, and the choice of k or t. It is being tried on made-up books. If it passes, it runs once on each typed copy.",
    "where": [
     "NEXT-ROUNDS.md"
    ],
@@ -11329,7 +11317,7 @@
    "kind": "test",
    "name": "Round 55: which kinds of message could still hide?",
    "text": "Real old texts were hidden in made-up books in 22 ways, and the word order left was measured as in Round 53. It read nothing from the manuscript. It was not blind, because the manuscript's figures were known.",
-   "result": "12 kinds would show, 7 could hide and 3 could not be tested. The first rule failed its check. A mended rule held on fresh books: 0 of 40 false alarms.",
+   "result": "Ten kinds would show, two are close to the line, 7 could hide and 3 could not be tested. The first rule failed its check. A mended rule held on fresh books: 0 of 40 false alarms, by one writer. Writers with other habits reach the mark in 20 of 80 books.",
    "tries": 0,
    "rows": [],
    "where": [
@@ -11341,7 +11329,7 @@
    "id": "f-show55",
    "kind": "finding",
    "name": "A message that fills the text would show, for the kinds we tried",
-   "text": "On made-up books, word codes with up to four code words each, codes with a new word made up half the time, small private languages, lists, two-letter pieces, and a word code in half of the book nearly always leave more word order than the manuscript has.",
+   "text": "On made-up books, word codes with up to four code words each, codes with a new word made up half the time, a private language of 1,000 words, lists, two-letter pieces nearly always leave more word order than the manuscript has.",
    "number": "0.045 or more in 9 of 10 books; the manuscript has 0.029 and 0.034",
    "sure": "fair",
    "status": "ok",
@@ -11364,6 +11352,19 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "t-round56",
+   "kind": "test",
+   "name": "Round 56: two AI models look for our mistakes",
+   "text": "Claude Fable 5.2 read the pages and code and ran its own made-up books. The first Claude Fable 5 only read, and was not told what the other found. Neither read the manuscript's text.",
+   "result": "Round 53 was said too strongly: a few strong favourite pairs can give the same result as split words. Round 55 lost two of its twelve kinds. Both pages are mended.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "ROUND56-RESULT.md"
+   ],
+   "status": "ok"
   }
  ],
  "links": [
@@ -21562,13 +21563,13 @@
    "why": "Those made-up books go in."
   },
   {
-   "from": "o-round56",
+   "from": "t-round56",
    "type": "uses",
    "to": "t-round55",
    "why": "It reads that result."
   },
   {
-   "from": "o-round56",
+   "from": "t-round56",
    "type": "uses",
    "to": "d-wordmodel",
    "why": "The file is written for this."
@@ -21638,6 +21639,12 @@
    "type": "explains",
    "to": "i-channel",
    "why": "It is why this idea stays open."
+  },
+  {
+   "from": "t-round56",
+   "type": "corrects",
+   "to": "t-round53",
+   "why": "Favourite pairs can give the same result."
   }
  ]
 }

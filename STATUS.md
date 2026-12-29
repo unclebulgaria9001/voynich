@@ -6,9 +6,11 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
 
-**Next (29 December 2026):** A strong AI model looks for our mistakes (Round 56). Then common words (49), the no-message method (46), a second finder (50), and the answer (57). None of these needs other people. The full plan is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+**Next (29 December 2026):** Round 50, a finder for the places where a message could still hide: every other word, down the columns, line starts, a word for each letter, clumps, and the choice of k or t. It is being tried on made-up books. If it passes, the plan is published and it runs once on the book. Then 46, 49 and 57 ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
 
-29 December 2026: Round 55 asked which kinds of message could still hide ([ROUND55-RESULT.md](ROUND55-RESULT.md)). Made-up books only. A message that fills the running text would show for twelve of the kinds we tried: word codes, small private languages, lists and two-letter pieces. A thin or scattered message could still be there: every other word, the first word of each line, columns, or a choice of spelling. Our first rule failed its own check, and a mended one held on fresh books. It was not blind.
+29 December 2026: Round 56, two AI models looked for our mistakes ([ROUND56-RESULT.md](ROUND56-RESULT.md)). Round 53 was said too strongly: split words or a few favourite pairs could each make its result. Round 55 now says ten kinds would show and two are close. Both pages are mended.
+
+29 December 2026: Round 55 asked which kinds of message could still hide ([ROUND55-RESULT.md](ROUND55-RESULT.md)). Made-up books only. A message that fills the running text would show for ten of the kinds we tried, and two are close: word codes, small private languages, lists and two-letter pieces. A thin or scattered message could still be there: every other word, the first word of each line, columns, or a choice of spelling. Our first rule failed its own check, and a mended one held on fresh books. It was not blind.
 
 28 December 2026: Round 35, the 13 models again with the hard goal only ([ROUND35.md](ROUND35.md)). All 13 say: aim to show there is no message, of kinds listed beforehand, and none thinks the book can be read with what we have. The way there is a message finder that works on books made to look like this one. The path is redrawn ([PATH.md](PATH.md)). Round 36, the finder, is being built.
 
@@ -16,7 +18,7 @@ that we now have a list of habits in how the text was put on the page. Most were
 
 28 December 2026: Round 37, labels and body text, ran once ([ROUND37-RESULT.md](ROUND37-RESULT.md)). Labels that come back in the text do not behave like names there, the same label does not stand by the same kind of drawing, and labels are not hidden in the text beside them in any of nine forms. A cipher with several spellings for each sign would escape this test. Verdict: "nothing", five times.
 
-29 December 2026: Round 53 found a plain cause for most of the rest: words that stand now as one, now as two ([ROUND53-RESULT.md](ROUND53-RESULT.md)). "Lead" on both typed copies, the second close to the mark. Round 54 tried to check this from gap widths. The method failed on made-up books, so it was not run ([ROUND54-STOPPED.md](ROUND54-STOPPED.md)). The [word model](weights/README.md) now gives every doubtful pair two branches, one word or two.
+29 December 2026: Round 53 found that most of the rest sits in pairs that also stand joined ([ROUND53-RESULT.md](ROUND53-RESULT.md)). "Lead" on both typed copies, the second close to the mark. Round 54 tried to check this from gap widths. The method failed on made-up books, so it was not run ([ROUND54-STOPPED.md](ROUND54-STOPPED.md)). The [word model](weights/README.md) now gives every doubtful pair two branches, one word or two.
 
 29 December 2026: Round 52 took the known habits out of the word maps, one after another ([ROUND52-RESULT.md](ROUND52-RESULT.md)). "Nothing" for word codes, sign groups and lists: 0.072 and 0.063, mark 0.075. Firm for strict codes, weak for very loose ones. A little is left that we cannot explain. Next: Round 46, one no-message writer with all the habits.
 

@@ -358,3 +358,5 @@ Two more suggestions from this ledger are not rules yet: put one of the five gra
 - Round 32, real ciphers and the line habit (28 December 2026): 50 answers on 40 made-up cipher books. No manuscript page was read ([ROUND32-RESULT.md](ROUND32-RESULT.md)).
 
 AI wrote and ran this, and no person has checked it.
+
+Update, 29 December 2026: Round 56 ([ROUND56-RESULT.md](ROUND56-RESULT.md)) was a review with made-up books. It read nothing from the manuscript and adds no counted test. The verdict of Round 53 stays "lead", but its page now says that favourite pairs can give the same result.
