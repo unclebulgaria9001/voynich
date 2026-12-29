@@ -38,6 +38,7 @@ The rule used the higher copy, 1.0. That is under the mark of 5.0, so "nothing" 
 - **The two copies differ by 2.2.** In the trial, books with a score under 3 differed that much between two typings in 35 of 232 cases, so it is not strange. It does show that this score cannot be read finely.
 - The manuscript has habits, such as those at line starts, that the trial books lack. We do not know which way they move the score.
 - An earlier count, [Round 30](ROUND30-RESULT.md), found far pairs of words a little above every fair empty book. That is one reason "cannot tell" stays for the other kinds.
+- **The word code was a strict one:** the same code word every time. A looser one can score as low as the manuscript ([LOOSE-CODE.md](LOOSE-CODE.md), added later the same day).
 - The pages are not fresh. The two copies are two typings of one book, not two pieces of evidence.
 
 ## What comes next
