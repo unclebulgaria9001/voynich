@@ -126,6 +126,7 @@ Four leaves (8, 48, 49 and 51) are kept sealed: no test has used them. On this d
 
 - No count was made with them, and the copy was deleted.
 - **The opening words of plant pages on these leaves are no longer fresh.** A test of plant names or first words must not use them as sealed evidence. The rest of those leaves is not affected.
-- From now on a page or paper that prints the manuscript's words is searched for these four leaves first, and those lines are taken out before anyone reads it.
+- Later the same day it happened again, on one page. A [paper on plant shapes](https://crackingthevoynichcipher.com/wp-content/uploads/2022/10/5_the_morphology_of_the_voynich_plants_siv_bugge_vatne_2022.pdf) has a table with a column for 49r. The filter took out the line with the page number, but not the words below it, so a few of the first words of its paragraphs were seen.
+- From now on any page of a paper or website that mentions one of these four leaves is skipped whole.
 
 AI wrote and ran this, and no person has checked it.

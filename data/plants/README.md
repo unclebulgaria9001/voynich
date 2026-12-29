@@ -7,6 +7,7 @@ Data gathering only. These files list plant names that other people have propose
 | File | What it holds |
 |---|---|
 | `candidates.tsv` | One row per (page, candidate plant, source): 916 rows. Columns: folio, section, scientific_name, common_name_english, source_short, source_url, rejected_by_source. |
+| `votes.csv` | How many separate groups of people name the same plant on a page, made by `src/plant_votes.py` ([PLANT-NAMES.md](../../PLANT-NAMES.md)) |
 | `names.tsv` | Period names (medieval and pharmacy Latin, Italian, German, other) for 100 of the most-cited candidates. Most of these names are marked `unsourced` (general knowledge). Give them less weight. |
 
 Only names, who proposed them and links are published here. The sources' own wording and the working copies of their

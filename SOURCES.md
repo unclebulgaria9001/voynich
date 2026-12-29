@@ -196,7 +196,7 @@ the USA, under the Project Gutenberg licence.
 ## Plant identifications (26 December 2026)
 
 Used in [PLANTS-SOURCES.md](PLANTS-SOURCES.md). Every source, with its address and terms, is listed in
-[data/plants/README.md](data/plants/README.md); each row of `data/plants/candidates.tsv` names who proposed it and
+[data/plants/README.md](data/plants/README.md), and lists added on 28 December 2026 are in [PLANT-NAMES.md](PLANT-NAMES.md); each row of `data/plants/candidates.tsv` names who proposed it and
 links to where. Only the names and links are published, not the sources' text.
 
 ## Ciphers with a memory (26 December 2026)
