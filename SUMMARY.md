@@ -28,7 +28,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 56: two AI models looked for our mistakes. Rounds 53 and 55 were said too strongly and are mended ([ROUND56-RESULT.md](ROUND56-RESULT.md)).
 - Round 50: a finder read the book along hidden paths. A word code in every other word, down the columns or in the first word of each line is ruled out. Two leads: the choice of k or t, which a small habit can explain, and more ordinary word order than our writers made ([ROUND50-RESULT.md](ROUND50-RESULT.md)).
 - Round 58: a writer who often reuses two words from nearby gives that second lead with no message (corrected: words from anywhere do not fit). "Clumps", our first name for it, was wrong ([ROUND58-RESULT.md](ROUND58-RESULT.md)).
-- Next, Round 46: a better no-message writer, now with reused phrases. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+- Next, Round 59: could it be a plain letter cipher, if we cut the signs another way? Then Rounds 60 to 64. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
