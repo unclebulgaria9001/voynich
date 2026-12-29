@@ -1,0 +1,1485 @@
+{
+ "try": {
+  "no message: no habit": {
+   "nothing": 199,
+   "cannot tell": 1,
+   "OVER": [
+    -1.2,
+    -0.0,
+    1.6
+   ],
+   "ALL": [
+    -1.6,
+    -0.3,
+    1.0
+   ],
+   "PAIR": [
+    -1.3,
+    -0.6,
+    0.5
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.5,
+    1.1
+   ]
+  },
+  "no message: the habit as published": {
+   "nothing": 199,
+   "lead": 1,
+   "OVER": [
+    -1.1,
+    0.0,
+    1.5
+   ],
+   "ALL": [
+    -1.6,
+    -0.2,
+    1.3
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    2.0
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.4,
+    1.5
+   ]
+  },
+  "no message: the habit twice as strong": {
+   "nothing": 199,
+   "lead": 1,
+   "OVER": [
+    -1.5,
+    -0.0,
+    1.7
+   ],
+   "ALL": [
+    -1.8,
+    -0.3,
+    1.0
+   ],
+   "PAIR": [
+    -1.2,
+    -0.0,
+    1.8
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.1,
+    2.1
+   ]
+  },
+  "no message: pages very different": {
+   "nothing": 197,
+   "cannot tell": 3,
+   "OVER": [
+    -0.5,
+    0.8,
+    2.5
+   ],
+   "ALL": [
+    1.0,
+    2.7,
+    4.7
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    1.4
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.5,
+    1.2
+   ]
+  },
+  "no message: pages alike": {
+   "nothing": 198,
+   "lead": 2,
+   "OVER": [
+    -1.5,
+    -0.1,
+    1.5
+   ],
+   "ALL": [
+    -2.0,
+    -0.6,
+    0.8
+   ],
+   "PAIR": [
+    -1.3,
+    -0.3,
+    1.9
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    1.9
+   ]
+  },
+  "no message: rates lean with the place in the paragraph": {
+   "nothing": 197,
+   "lead": 2,
+   "cannot tell": 1,
+   "OVER": [
+    -1.5,
+    0.0,
+    1.7
+   ],
+   "ALL": [
+    -1.4,
+    -0.1,
+    1.6
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    1.4
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    1.9
+   ]
+  },
+  "no message: rates wander inside the page": {
+   "nothing": 199,
+   "cannot tell": 1,
+   "OVER": [
+    -0.2,
+    1.5,
+    3.0
+   ],
+   "ALL": [
+    1.0,
+    2.8,
+    4.4
+   ],
+   "PAIR": [
+    -1.3,
+    -0.2,
+    1.4
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.5,
+    1.1
+   ]
+  },
+  "fool: also avoids the sign two lines up, a little": {
+   "nothing": 59,
+   "lead": 1,
+   "OVER": [
+    -1.1,
+    0.1,
+    1.5
+   ],
+   "ALL": [
+    -1.3,
+    0.0,
+    1.4
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    2.4
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.4,
+    1.6
+   ]
+  },
+  "fool: also avoids the sign two lines up, strongly": {
+   "nothing": 60,
+   "OVER": [
+    -1.4,
+    0.2,
+    1.5
+   ],
+   "ALL": [
+    -0.5,
+    1.1,
+    2.2
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.5
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    2.2
+   ]
+  },
+  "fool: copies 1 start in 10 from 2 to 5 lines up": {
+   "nothing": 60,
+   "OVER": [
+    -1.0,
+    -0.1,
+    1.6
+   ],
+   "ALL": [
+    -1.3,
+    0.2,
+    1.4
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    2.1
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.5,
+    1.7
+   ]
+  },
+  "fool: copies 1 start in 4 from 2 to 5 lines up": {
+   "nothing": 60,
+   "OVER": [
+    -1.5,
+    -0.4,
+    0.8
+   ],
+   "ALL": [
+    -0.1,
+    0.9,
+    2.0
+   ],
+   "PAIR": [
+    -1.3,
+    -0.5,
+    1.8
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.2,
+    1.2
+   ]
+  },
+  "message: one sign a letter": {
+   "lead": 60,
+   "OVER": [
+    13.5,
+    18.6,
+    28.4
+   ],
+   "ALL": [
+    13.5,
+    21.6,
+    39.2
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    2.1
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.2,
+    2.4
+   ]
+  },
+  "message: letters share signs": {
+   "cannot tell": 2,
+   "lead": 58,
+   "OVER": [
+    4.0,
+    8.4,
+    20.0
+   ],
+   "ALL": [
+    9.4,
+    14.4,
+    33.7
+   ],
+   "PAIR": [
+    -1.2,
+    0.2,
+    3.3
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    1.7
+   ]
+  },
+  "message: several signs a letter": {
+   "nothing": 47,
+   "cannot tell": 10,
+   "lead": 3,
+   "OVER": [
+    -0.3,
+    2.3,
+    5.0
+   ],
+   "ALL": [
+    -0.9,
+    1.6,
+    6.0
+   ],
+   "PAIR": [
+    -1.1,
+    0.0,
+    2.1
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.5,
+    1.2
+   ]
+  },
+  "message: one sign a letter, clerk avoids the sign above": {
+   "lead": 60,
+   "OVER": [
+    12.0,
+    15.3,
+    29.1
+   ],
+   "ALL": [
+    12.1,
+    17.6,
+    36.0
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    2.3
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    2.0
+   ]
+  },
+  "message: several signs a letter, clerk avoids the sign above": {
+   "nothing": 47,
+   "cannot tell": 8,
+   "lead": 5,
+   "OVER": [
+    0.4,
+    2.0,
+    4.3
+   ],
+   "ALL": [
+    -0.2,
+    1.5,
+    5.9
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    2.3
+   ],
+   "PAIR+": [
+    -1.1,
+    0.1,
+    2.6
+   ]
+  },
+  "message: letters share signs, clerk avoids the sign above": {
+   "lead": 52,
+   "nothing": 5,
+   "cannot tell": 3,
+   "OVER": [
+    2.6,
+    7.3,
+    17.7
+   ],
+   "ALL": [
+    5.0,
+    10.6,
+    27.5
+   ],
+   "PAIR": [
+    -1.1,
+    0.2,
+    2.9
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.0,
+    1.9
+   ]
+  },
+  "message: two lines a letter": {
+   "lead": 60,
+   "OVER": [
+    28.2,
+    40.2,
+    50.8
+   ],
+   "ALL": [
+    42.9,
+    58.5,
+    80.6
+   ],
+   "PAIR": [
+    46.7,
+    68.5,
+    87.2
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    1.7
+   ]
+  },
+  "message: two lines a letter, 3 ways each": {
+   "lead": 60,
+   "OVER": [
+    4.7,
+    8.1,
+    12.0
+   ],
+   "ALL": [
+    4.9,
+    8.8,
+    13.3
+   ],
+   "PAIR": [
+    27.5,
+    35.3,
+    48.8
+   ],
+   "PAIR+": [
+    -1.2,
+    0.1,
+    2.4
+   ]
+  },
+  "message: one sign a letter, through paragraph starts": {
+   "lead": 51,
+   "nothing": 4,
+   "cannot tell": 5,
+   "OVER": [
+    3.2,
+    6.8,
+    12.2
+   ],
+   "ALL": [
+    3.5,
+    8.2,
+    15.1
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    2.0
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.0,
+    3.3
+   ]
+  },
+  "message: letters share signs, through paragraph starts": {
+   "nothing": 35,
+   "lead": 16,
+   "cannot tell": 9,
+   "OVER": [
+    0.3,
+    2.7,
+    7.5
+   ],
+   "ALL": [
+    1.8,
+    4.2,
+    12.4
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    2.1
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    2.1
+   ]
+  },
+  "message: two lines a letter, through paragraph starts": {
+   "lead": 60,
+   "OVER": [
+    3.7,
+    8.0,
+    16.1
+   ],
+   "ALL": [
+    8.8,
+    13.5,
+    22.5
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.7
+   ],
+   "PAIR+": [
+    34.2,
+    45.6,
+    57.2
+   ]
+  },
+  "message: two lines a letter, 3 ways each, through paragraph starts": {
+   "lead": 60,
+   "OVER": [
+    -1.3,
+    0.3,
+    2.4
+   ],
+   "ALL": [
+    -1.0,
+    0.8,
+    2.5
+   ],
+   "PAIR": [
+    -1.2,
+    -0.1,
+    1.9
+   ],
+   "PAIR+": [
+    19.7,
+    27.1,
+    34.2
+   ]
+  },
+  "message: no vowels, letters share signs": {
+   "cannot tell": 8,
+   "lead": 42,
+   "nothing": 10,
+   "OVER": [
+    2.2,
+    6.7,
+    21.0
+   ],
+   "ALL": [
+    2.8,
+    9.2,
+    29.0
+   ],
+   "PAIR": [
+    -1.2,
+    0.4,
+    2.9
+   ],
+   "PAIR+": [
+    -1.1,
+    0.1,
+    2.6
+   ]
+  },
+  "message: no vowels, several signs a letter": {
+   "nothing": 55,
+   "cannot tell": 5,
+   "OVER": [
+    -0.3,
+    1.0,
+    4.3
+   ],
+   "ALL": [
+    -1.4,
+    0.3,
+    3.8
+   ],
+   "PAIR": [
+    -1.1,
+    -0.3,
+    1.1
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.4,
+    1.2
+   ]
+  },
+  "message: letters share signs, 1 in 5 wrong": {
+   "cannot tell": 15,
+   "nothing": 24,
+   "lead": 21,
+   "OVER": [
+    0.7,
+    4.1,
+    8.4
+   ],
+   "ALL": [
+    1.9,
+    5.0,
+    11.9
+   ],
+   "PAIR": [
+    -1.2,
+    0.2,
+    2.6
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.1,
+    1.4
+   ]
+  },
+  "message: several signs a letter, 1 in 5 wrong": {
+   "nothing": 59,
+   "lead": 1,
+   "OVER": [
+    -0.7,
+    0.9,
+    2.3
+   ],
+   "ALL": [
+    -1.6,
+    0.5,
+    1.9
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.8
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.3,
+    2.1
+   ]
+  },
+  "message: letters share signs, 1 line in 4 is filler": {
+   "nothing": 38,
+   "lead": 12,
+   "cannot tell": 10,
+   "OVER": [
+    0.5,
+    2.9,
+    6.6
+   ],
+   "ALL": [
+    0.9,
+    3.2,
+    7.0
+   ],
+   "PAIR": [
+    -1.2,
+    -0.5,
+    2.3
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    2.0
+   ]
+  },
+  "message: letters share signs, half the lines are filler": {
+   "nothing": 60,
+   "OVER": [
+    -1.0,
+    0.5,
+    1.9
+   ],
+   "ALL": [
+    -1.1,
+    0.1,
+    1.6
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    1.2
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.4,
+    1.8
+   ]
+  },
+  "message: several signs a letter, 1 line in 4 is filler": {
+   "nothing": 59,
+   "cannot tell": 1,
+   "OVER": [
+    -0.9,
+    0.9,
+    2.0
+   ],
+   "ALL": [
+    -1.3,
+    0.2,
+    1.5
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    1.8
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.4,
+    1.1
+   ]
+  },
+  "message: several signs a letter, half the lines are filler": {
+   "nothing": 59,
+   "lead": 1,
+   "OVER": [
+    -1.7,
+    -0.1,
+    1.8
+   ],
+   "ALL": [
+    -1.5,
+    -0.5,
+    1.0
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    0.8
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    1.6
+   ]
+  }
+ },
+ "check": {
+  "no message: no habit": {
+   "nothing": 200,
+   "OVER": [
+    -1.5,
+    -0.1,
+    1.4
+   ],
+   "ALL": [
+    -1.5,
+    -0.3,
+    1.0
+   ],
+   "PAIR": [
+    -1.2,
+    -0.6,
+    0.8
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.5,
+    0.8
+   ]
+  },
+  "no message: the habit as published": {
+   "nothing": 200,
+   "OVER": [
+    -1.5,
+    0.0,
+    1.6
+   ],
+   "ALL": [
+    -1.5,
+    -0.2,
+    1.1
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.9
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    1.4
+   ]
+  },
+  "no message: the habit twice as strong": {
+   "nothing": 197,
+   "lead": 3,
+   "OVER": [
+    -1.2,
+    0.1,
+    1.5
+   ],
+   "ALL": [
+    -1.4,
+    -0.2,
+    1.4
+   ],
+   "PAIR": [
+    -1.2,
+    -0.0,
+    2.2
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    2.0
+   ]
+  },
+  "no message: pages very different": {
+   "nothing": 193,
+   "lead": 1,
+   "cannot tell": 6,
+   "OVER": [
+    -0.3,
+    1.0,
+    2.8
+   ],
+   "ALL": [
+    1.2,
+    2.9,
+    5.0
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    1.2
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.5,
+    1.4
+   ]
+  },
+  "no message: pages alike": {
+   "nothing": 198,
+   "lead": 2,
+   "OVER": [
+    -1.5,
+    -0.1,
+    1.4
+   ],
+   "ALL": [
+    -1.9,
+    -0.6,
+    0.7
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.9
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    1.9
+   ]
+  },
+  "no message: rates lean with the place in the paragraph": {
+   "nothing": 198,
+   "lead": 2,
+   "OVER": [
+    -1.3,
+    0.1,
+    1.6
+   ],
+   "ALL": [
+    -1.3,
+    -0.2,
+    1.2
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.6
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    2.0
+   ]
+  },
+  "no message: rates wander inside the page": {
+   "nothing": 196,
+   "cannot tell": 4,
+   "OVER": [
+    -0.3,
+    1.5,
+    3.2
+   ],
+   "ALL": [
+    1.1,
+    2.6,
+    4.3
+   ],
+   "PAIR": [
+    -1.2,
+    -0.5,
+    1.3
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.5,
+    1.1
+   ]
+  },
+  "fool: also avoids the sign two lines up, a little": {
+   "nothing": 58,
+   "lead": 2,
+   "OVER": [
+    -1.3,
+    0.1,
+    1.7
+   ],
+   "ALL": [
+    -1.4,
+    -0.3,
+    1.2
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    1.6
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    2.2
+   ]
+  },
+  "fool: also avoids the sign two lines up, strongly": {
+   "nothing": 60,
+   "OVER": [
+    -1.1,
+    0.2,
+    1.3
+   ],
+   "ALL": [
+    -0.4,
+    1.0,
+    2.5
+   ],
+   "PAIR": [
+    -1.3,
+    -0.5,
+    1.0
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.3,
+    1.8
+   ]
+  },
+  "fool: copies 1 start in 10 from 2 to 5 lines up": {
+   "nothing": 60,
+   "OVER": [
+    -1.5,
+    -0.1,
+    1.6
+   ],
+   "ALL": [
+    -1.1,
+    0.3,
+    1.3
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    2.1
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.4,
+    1.2
+   ]
+  },
+  "fool: copies 1 start in 4 from 2 to 5 lines up": {
+   "nothing": 60,
+   "OVER": [
+    -1.7,
+    -0.4,
+    0.8
+   ],
+   "ALL": [
+    -0.4,
+    0.9,
+    2.2
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.6
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.3,
+    1.2
+   ]
+  },
+  "message: one sign a letter": {
+   "lead": 60,
+   "OVER": [
+    15.8,
+    19.1,
+    22.6
+   ],
+   "ALL": [
+    19.2,
+    27.3,
+    34.8
+   ],
+   "PAIR": [
+    -1.2,
+    0.1,
+    3.3
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.1,
+    2.0
+   ]
+  },
+  "message: letters share signs": {
+   "lead": 59,
+   "cannot tell": 1,
+   "OVER": [
+    4.8,
+    10.4,
+    16.4
+   ],
+   "ALL": [
+    13.5,
+    19.2,
+    28.8
+   ],
+   "PAIR": [
+    -1.1,
+    -0.0,
+    2.5
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.4,
+    1.7
+   ]
+  },
+  "message: several signs a letter": {
+   "nothing": 54,
+   "lead": 3,
+   "cannot tell": 3,
+   "OVER": [
+    -0.2,
+    1.8,
+    4.7
+   ],
+   "ALL": [
+    0.4,
+    2.3,
+    5.4
+   ],
+   "PAIR": [
+    -1.3,
+    -0.2,
+    1.9
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    1.4
+   ]
+  },
+  "message: one sign a letter, clerk avoids the sign above": {
+   "lead": 60,
+   "OVER": [
+    13.5,
+    16.4,
+    19.7
+   ],
+   "ALL": [
+    16.2,
+    21.5,
+    33.7
+   ],
+   "PAIR": [
+    -1.2,
+    0.1,
+    2.0
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.1,
+    2.2
+   ]
+  },
+  "message: several signs a letter, clerk avoids the sign above": {
+   "nothing": 53,
+   "cannot tell": 7,
+   "OVER": [
+    0.2,
+    2.0,
+    3.9
+   ],
+   "ALL": [
+    0.5,
+    2.2,
+    4.5
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    1.8
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.2,
+    2.0
+   ]
+  },
+  "message: letters share signs, clerk avoids the sign above": {
+   "lead": 57,
+   "cannot tell": 3,
+   "OVER": [
+    3.8,
+    7.5,
+    12.6
+   ],
+   "ALL": [
+    8.2,
+    11.9,
+    21.7
+   ],
+   "PAIR": [
+    -1.1,
+    -0.1,
+    2.1
+   ],
+   "PAIR+": [
+    -1.1,
+    -0.2,
+    1.4
+   ]
+  },
+  "message: two lines a letter": {
+   "lead": 60,
+   "OVER": [
+    26.3,
+    38.4,
+    48.7
+   ],
+   "ALL": [
+    38.2,
+    55.5,
+    67.9
+   ],
+   "PAIR": [
+    49.4,
+    63.4,
+    83.3
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    2.1
+   ]
+  },
+  "message: two lines a letter, 3 ways each": {
+   "lead": 60,
+   "OVER": [
+    5.6,
+    8.6,
+    13.0
+   ],
+   "ALL": [
+    5.5,
+    9.3,
+    12.8
+   ],
+   "PAIR": [
+    27.6,
+    36.2,
+    45.4
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.1,
+    2.0
+   ]
+  },
+  "message: one sign a letter, through paragraph starts": {
+   "lead": 58,
+   "cannot tell": 1,
+   "nothing": 1,
+   "OVER": [
+    4.1,
+    6.6,
+    10.0
+   ],
+   "ALL": [
+    6.5,
+    9.1,
+    15.9
+   ],
+   "PAIR": [
+    -1.2,
+    0.2,
+    1.8
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.2,
+    2.3
+   ]
+  },
+  "message: letters share signs, through paragraph starts": {
+   "cannot tell": 19,
+   "nothing": 18,
+   "lead": 23,
+   "OVER": [
+    1.5,
+    3.2,
+    8.9
+   ],
+   "ALL": [
+    3.4,
+    6.3,
+    11.2
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    2.7
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.4,
+    1.8
+   ]
+  },
+  "message: two lines a letter, through paragraph starts": {
+   "lead": 60,
+   "OVER": [
+    3.3,
+    6.5,
+    11.4
+   ],
+   "ALL": [
+    8.8,
+    14.0,
+    20.9
+   ],
+   "PAIR": [
+    -1.2,
+    -0.2,
+    1.7
+   ],
+   "PAIR+": [
+    38.4,
+    48.5,
+    59.4
+   ]
+  },
+  "message: two lines a letter, 3 ways each, through paragraph starts": {
+   "lead": 60,
+   "OVER": [
+    -1.5,
+    0.5,
+    2.1
+   ],
+   "ALL": [
+    -1.3,
+    0.6,
+    2.3
+   ],
+   "PAIR": [
+    -1.2,
+    -0.0,
+    1.7
+   ],
+   "PAIR+": [
+    20.1,
+    26.1,
+    32.9
+   ]
+  },
+  "message: no vowels, letters share signs": {
+   "lead": 54,
+   "cannot tell": 6,
+   "OVER": [
+    3.2,
+    5.9,
+    11.7
+   ],
+   "ALL": [
+    6.3,
+    11.1,
+    17.6
+   ],
+   "PAIR": [
+    -0.9,
+    0.4,
+    2.8
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.4,
+    1.5
+   ]
+  },
+  "message: no vowels, several signs a letter": {
+   "nothing": 59,
+   "cannot tell": 1,
+   "OVER": [
+    -0.6,
+    1.3,
+    3.3
+   ],
+   "ALL": [
+    -1.1,
+    0.7,
+    2.7
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    1.1
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.3,
+    1.7
+   ]
+  },
+  "message: letters share signs, 1 in 5 wrong": {
+   "nothing": 17,
+   "lead": 30,
+   "cannot tell": 13,
+   "OVER": [
+    1.4,
+    4.2,
+    7.2
+   ],
+   "ALL": [
+    2.7,
+    6.2,
+    10.3
+   ],
+   "PAIR": [
+    -1.2,
+    -0.1,
+    2.2
+   ],
+   "PAIR+": [
+    -1.2,
+    -0.1,
+    1.4
+   ]
+  },
+  "message: several signs a letter, 1 in 5 wrong": {
+   "nothing": 59,
+   "lead": 1,
+   "OVER": [
+    -1.1,
+    0.6,
+    2.1
+   ],
+   "ALL": [
+    -0.8,
+    0.3,
+    1.7
+   ],
+   "PAIR": [
+    -1.3,
+    -0.1,
+    1.8
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.4,
+    0.7
+   ]
+  },
+  "message: letters share signs, 1 line in 4 is filler": {
+   "nothing": 45,
+   "lead": 7,
+   "cannot tell": 8,
+   "OVER": [
+    0.8,
+    2.5,
+    5.1
+   ],
+   "ALL": [
+    1.7,
+    3.3,
+    5.7
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    2.7
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.4,
+    2.2
+   ]
+  },
+  "message: letters share signs, half the lines are filler": {
+   "nothing": 60,
+   "OVER": [
+    -1.1,
+    0.6,
+    2.2
+   ],
+   "ALL": [
+    -1.2,
+    0.2,
+    1.8
+   ],
+   "PAIR": [
+    -1.2,
+    -0.3,
+    1.9
+   ],
+   "PAIR+": [
+    -1.0,
+    -0.3,
+    1.2
+   ]
+  },
+  "message: several signs a letter, 1 line in 4 is filler": {
+   "nothing": 60,
+   "OVER": [
+    -0.9,
+    0.6,
+    2.1
+   ],
+   "ALL": [
+    -1.4,
+    0.1,
+    1.5
+   ],
+   "PAIR": [
+    -1.2,
+    -0.4,
+    1.3
+   ],
+   "PAIR+": [
+    -1.0,
+    -0.1,
+    1.2
+   ]
+  },
+  "message: several signs a letter, half the lines are filler": {
+   "nothing": 60,
+   "OVER": [
+    -1.4,
+    0.3,
+    2.5
+   ],
+   "ALL": [
+    -1.1,
+    -0.2,
+    1.5
+   ],
+   "PAIR": [
+    -1.2,
+    -0.6,
+    1.0
+   ],
+   "PAIR+": [
+    -1.3,
+    -0.3,
+    1.7
+   ]
+  }
+ }
+}
