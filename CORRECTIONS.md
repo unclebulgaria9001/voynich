@@ -129,4 +129,8 @@ Four leaves (8, 48, 49 and 51) are kept sealed: no test has used them. On this d
 - Later the same day it happened again, on one page. A [paper on plant shapes](https://crackingthevoynichcipher.com/wp-content/uploads/2022/10/5_the_morphology_of_the_voynich_plants_siv_bugge_vatne_2022.pdf) has a table with a column for 49r. The filter took out the line with the page number, but not the words below it, so a few of the first words of its paragraphs were seen.
 - From now on any page of a paper or website that mentions one of these four leaves is skipped whole.
 
+## Round 48 said too much about word codes, 29 December 2026
+
+Round 48 said "nothing" for word codes. Its made-up codes listed the common words only and spelt the rest in parts. A code that lists every word scores under the mark in 8 of 26 texts, so for that kind the answer is "cannot tell" ([ROUND48-RESULT.md](ROUND48-RESULT.md)). The run itself was sound.
+
 AI wrote and ran this, and no person has checked it.

@@ -100,7 +100,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   off the finder, but seldom as loudly ([ROUND47-RESULT.md](ROUND47-RESULT.md)).
 - An outside review (Round 44) said the finder had not told us about the running text, and corrected two of our sentences
   ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
-- Round 48 wrote that score down. "Nothing" for the four plainest kinds of message, such as a word code. "Cannot tell" for
+- Round 48 wrote that score down. "Nothing" for the four plainest kinds of message. Corrected 29 December: a word code that lists every word is "cannot tell". "Cannot tell" for
   thinner ones ([ROUND48-RESULT.md](ROUND48-RESULT.md)).
 - Round 43 asked if a row of plants is a recipe for its jar. Five of six tests found nothing. The sixth, a common word
   just before a rare one more often where there are more plants, is "cannot tell" ([ROUND43-RESULT.md](ROUND43-RESULT.md)).

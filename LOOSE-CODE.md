@@ -1,6 +1,6 @@
 # A sloppy word code can hide from our finder
 
-**A strict word code is easy for the finder to see. A loose one is not.** So [Round 48](ROUND48-RESULT.md) says "nothing" about strict word codes only.
+**A loose word code can hide from the finder.** Corrected 29 December 2026: so can a strict one, if it lists every word. The strict codes below spelt rare words out in parts, which made them easy to see ([Round 48](ROUND48-RESULT.md)).
 
 A quick trial on made-up books, 28 December 2026. The manuscript was not read, so there is no verdict. AI wrote and ran this, and no person has checked it.
 
@@ -14,7 +14,7 @@ We took the 14 word-code books of Round 48's trial and loosened them step by ste
 
 | How the code is used | Lowest score | Middle | Highest | Scored no higher than the manuscript | Different words in the book |
 |---|---|---|---|---|---|
-| Strict | 8.4 | 13.3 | 19.8 | 0 of 14 | 7,930 |
+| Strict, rare words in parts | 8.4 | 13.3 | 19.8 | 0 of 14 | 7,930 |
 | 2 code words each | 2.0 | 4.6 | 10.2 | 0 of 14 | 9,996 |
 | 4 code words each | -0.6 | 1.2 | 3.5 | 6 of 14 | 12,459 |
 | 8 code words each | -1.9 | -0.1 | 2.4 | 10 of 14 | 15,307 |

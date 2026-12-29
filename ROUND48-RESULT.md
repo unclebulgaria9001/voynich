@@ -2,11 +2,14 @@
 
 *Run once on each typed copy on 28 December 2026 (29 December, UTC), after the plans were public: [first copy](ROUND48-PLAN.md), [second copy](ROUND48-SECOND-COPY-PLAN.md). No word is given a meaning. AI wrote this, and no person has checked it.*
 
+> **Corrected 29 December 2026: the word code result is narrower than we said.** Our made-up word codes listed only the common words and spelt the rare ones out in parts. A code that lists every word was not tried. When we tried it on 26 old texts, 8 scored under the mark of 5.0. So for that kind of word code the answer is **cannot tell**. See "The correction" below.
+
 ## The answer
 
 | Kind of message | Verdict |
 |---|---|
-| A word code (each word stands for a word) | **nothing** |
+| A word code that lists the common words and spells the rest in parts | **nothing** |
+| A word code that lists every word (added 29 December) | **cannot tell** |
 | Each letter written as a group of signs, with real spaces | **nothing** |
 | A list spread over lines | **nothing** |
 | A book full of message, in the ways our books hid it | **nothing** |
@@ -40,6 +43,22 @@ The rule used the higher copy, 1.0. That is under the mark of 5.0, so "nothing" 
 - An earlier count, [Round 30](ROUND30-RESULT.md), found far pairs of words a little above every fair empty book. That is one reason "cannot tell" stays for the other kinds.
 - **The word code was a strict one:** the same code word every time. A looser one can score as low as the manuscript ([LOOSE-CODE.md](LOOSE-CODE.md), added later the same day).
 - The pages are not fresh. The two copies are two typings of one book, not two pieces of evidence.
+
+## The correction
+
+The same stretch of each text was written both ways, with the same page shape, copying and typists. The manuscript's higher score is 1.0.
+
+| Word code | Texts | Lowest | Highest | Under the mark of 5.0 |
+|---|---|---|---|---|
+| Rare words spelt in parts, as in this round | 26 | 4.8 | 26.1 | 1 |
+| Every word listed | 26 | 1.1 | 28.7 | 8 |
+
+- **The 8 low ones are texts with many different words** (about 6,000 to 9,000): five in Latin, and one each in Italian, Greek and Hebrew. The manuscript has about 8,000.
+- None of the 26 scored as low as the manuscript's 1.0, but the lowest came close. That is why it is "cannot tell" and not "nothing".
+- A reader's idea led to it: cat = asdfg, turkey = ehdh, one made-up word for each word.
+- The run on the book is not changed and was not repeated. What was wrong is how far we stretched its meaning.
+
+Program: `src/full_wordcode.py`. Scores: `results/small_language/full_wordcode.jsonl`.
 
 ## What comes next
 
