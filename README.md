@@ -13,7 +13,35 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
-## Most of the latest session, on one page
+## Where things stand, 29 December 2026
+
+**Nobody has read this book, and neither have we.** We cannot tell a hidden message from writing with no message. What we can do is
+rule out hiding places, one at a time.
+
+| Where a message could be | Where we stand |
+|---|---|
+| Every other word, down the columns, or the first word of each line | **Ruled out**, in the plain form only |
+| First signs of the lines; labels used as names in the text | Nothing found |
+| The whole text, one code word for each word | Unlikely |
+| Half of the book or less, and the rest decoy | **Open** |
+| A whole word for each letter | **Open** |
+| Very loose codes, rare words only, signs with the spaces ignored, small choices, or a scrambled text | **Open** |
+
+The full table, with reasons: [HIDING-PLACES.md](HIDING-PLACES.md).
+
+**The newest result:** the word order we see does not need a message. A made-up writer who often reuses two words from nearby comes close
+to the manuscript on all five figures we compared. We knew those figures beforehand, so this is a good fit and not proof
+([ROUND58-RESULT.md](ROUND58-RESULT.md)).
+
+**Next:**
+
+1. A bank of old ways to hide a message, and of how solved ciphers were broken.
+2. A finder for a book that is part message and part decoy, tried first on made-up books.
+3. A better no-message writer, which has to say beforehand what new counts will show ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
+
+**For AI and programs:** [the map of everything](graph/graph.json) and [the word model](weights/model.json).
+
+## The session of 27 December, on one page
 
 [FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md): the tests run, the plain counts, two separate counts of the recipe-page pictures, the description of every page, thirteen models' stories of what the pictures show, and the leads that came out of it. It does not cover the later work: the sheet re-checks, the salt and wheel searches, and rounds 16 to 19. Those are listed below.
 
@@ -30,7 +58,7 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso (the back). The folio number is written small at the top right of each leaf. The recipe pages with jars are folios 88, 89 and 99 to 102.
 
-## Where things stand, 27 December 2026
+## Earlier results, 27 to 29 December 2026
 
 - The clearest thing from the latest session: the text's spelling habits seem to go with the physical sheet a page is
   on and with the writing style, and one of the four habits we measured goes partly with the scribe
@@ -132,7 +160,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,663 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,671 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
