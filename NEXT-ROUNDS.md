@@ -5,11 +5,11 @@
 ## The picture
 
 ```
- DONE: 36  37  38  43  44  47  48  51  52  53  54(stopped)  55  56
+ DONE: 36  37  38  43  44  47  48  50  51  52  53  54(stopped)  55  56
 
  NEXT, in this order. None of these needs other people.
 
- 50  a finder for the places still open      being tried on made-up books now
+ 58  what makes word order come in clumps?   made-up books first
   |
  46  the no-message method predicts new counts
   |
@@ -24,10 +24,10 @@
 
 | Round | What we ask | What it needs first | Done when | We stop if |
 |---|---|---|---|---|
-| **50** | Is there a message along a hidden path: every other word, down the columns, line starts, a word for each letter, in clumps, or in the choice of `k` or `t`? | Nothing. It moved up after [Round 56](ROUND56-RESULT.md) | It passes on made-up books it has not seen, and then runs once on each typed copy, plan first | More than 1 false alarm in 10 on books with no message, for any of three groups of writers |
+| **58** | [Round 50](ROUND50-RESULT.md) found that word order comes in clumps. Is that a plain habit, or a message in part of the book? | Nothing | Made-up writers who copy more on some pages, or repeat set phrases, are tried. If none explains it, a plan is published to see which pages hold the clumps | A plain habit gives the same clumps |
 | **46** | Does one no-message method say beforehand what new counts will show? | The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code | One run of five new counts, plan published first | Its own books fail the check too often. Now 46 of 100 pass on both typings, so the check must be mended first |
 | **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | One run on each typed copy, or a write-up of why the proof failed | Word codes and those writers cannot be told apart |
-| **57** | What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open | Rounds 49, 46 and 50 | The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test | - |
+| **57** | What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open | Rounds 58, 46 and 49 | The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test | - |
 
 ## Done
 
@@ -40,6 +40,7 @@
 | **44** | Is this still the best path? | [Outside review: the road is right, the job half done](ROUND44-REVIEW.md) |
 | **47** | Do the first signs of the lines hold a message? | [nothing](ROUND47-RESULT.md) |
 | **48** | What did the running text score? | [nothing for four plain kinds, cannot tell for the others](ROUND48-RESULT.md) |
+| **50** | Is there a message along a hidden path? | [nothing for every other word, columns and line starts; two leads, `k` or `t` and clumps](ROUND50-RESULT.md) |
 | **51** | Do the two halves of the book have the same word map? | [cannot tell](ROUND51-RESULT.md) |
 | **52** | Are the halves still alike once the known habits are taken out? | [nothing for word codes; close for the loosest](ROUND52-RESULT.md) |
 | **53** | Is the rest made by words that stand now as one, now as two? | [lead: pairs that also stand joined make most of what was left](ROUND53-RESULT.md) |

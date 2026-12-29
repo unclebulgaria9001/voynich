@@ -1,0 +1,50 @@
+{
+ "paths": {
+  "every other": "nothing",
+  "down": "nothing",
+  "line starts": "nothing",
+  "bursts": "lead",
+  "k or t": "lead"
+ },
+ "kinds of message": {
+  "word code in every other word": "ruled out",
+  "word code, read down the columns": "ruled out",
+  "word code in the first word of each line": "ruled out",
+  "spelling choice, k or t": "still open",
+  "word code, one code word each": "still open",
+  "word code, two code words each": "still open",
+  "word code, a new code word 1 time in 4": "still open",
+  "small language, 1,000 words, 1 in 4 misspelt": "still open",
+  "list over several lines": "still open",
+  "two-letter pieces, one code word each": "still open",
+  "two-letter pieces, as many code words as the book has": "still open",
+  "two-letter pieces, word ends ignored, as many as the book has": "still open"
+ },
+ "figures": {
+  "every other": [
+   0.00286,
+   0.0129,
+   0.0538
+  ],
+  "down": [
+   0.00568,
+   -0.0042,
+   0.05379
+  ],
+  "line starts": [
+   0.00124,
+   0.01228,
+   0.04305
+  ],
+  "bursts": [
+   0.11042,
+   0.10452,
+   0.08545
+  ],
+  "k or t": [
+   0.00868,
+   0.00942,
+   0.0019
+  ]
+ }
+}

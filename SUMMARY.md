@@ -26,7 +26,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 54 was stopped: gap widths cannot tell a split word from a favourite pair, on made-up books ([ROUND54-STOPPED.md](ROUND54-STOPPED.md)).
 - Round 55: on made-up books, a message that fills the text would show for ten of the kinds we tried, and two are close. Thin and scattered ones could still hide ([ROUND55-RESULT.md](ROUND55-RESULT.md)).
 - Round 56: two AI models looked for our mistakes. Rounds 53 and 55 were said too strongly and are mended ([ROUND56-RESULT.md](ROUND56-RESULT.md)).
-- Next, Round 50: a finder for the places where a message could still hide. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+- Round 50: a finder read the book along hidden paths. A word code in every other word, down the columns or in the first word of each line is ruled out. Two leads: the choice of k or t, which a small habit can explain, and word order that comes in clumps, which is not explained yet ([ROUND50-RESULT.md](ROUND50-RESULT.md)).
+- Next, Round 58: what makes the clumps? The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 

@@ -362,3 +362,5 @@ AI wrote and ran this, and no person has checked it.
 Update, 29 December 2026: Round 56 ([ROUND56-RESULT.md](ROUND56-RESULT.md)) was a review with made-up books. It read nothing from the manuscript and adds no counted test. The verdict of Round 53 stays "lead", but its page now says that favourite pairs can give the same result.
 
 Update, 29 December 2026: the flair part of the word model ([weights/README.md](weights/README.md)) is a description made by exploring. It adds no counted test.
+
+Update, 29 December 2026: Round 50, hidden paths, adds 5 counted tests on the book (three nothing, two leads) and 22 reported figures ([ROUND50-RESULT.md](ROUND50-RESULT.md)). The floor rises to at least about 5,671.

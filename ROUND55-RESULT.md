@@ -6,6 +6,8 @@
 
 **A message that fills the running text would show, for ten of the kinds we tried. Two more are close to the line. A thin or scattered message could still be there.**
 
+*Added the same day: [Round 50](ROUND50-RESULT.md) read the book along three of the paths in the middle column, and ruled out the plain form of each.*
+
 *Corrected the same day after a [review](ROUND56-RESULT.md): it first said twelve.*
 
 | Would show | Could still hide | Could not be tested |

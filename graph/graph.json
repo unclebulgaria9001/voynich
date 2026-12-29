@@ -129,7 +129,9 @@
    "weights/model.json": "../weights/model.json",
    "ROUND54-STOPPED.md": "../ROUND54-STOPPED.md",
    "ROUND55-RESULT.md": "../ROUND55-RESULT.md",
-   "ROUND56-RESULT.md": "../ROUND56-RESULT.md"
+   "ROUND56-RESULT.md": "../ROUND56-RESULT.md",
+   "ROUND50-RESULT.md": "../ROUND50-RESULT.md",
+   "ROUND50-PLAN.md": "../ROUND50-PLAN.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -196,6 +198,14 @@
     "document": "ROUND48-RESULT.md"
    },
    {
+    "round": "50",
+    "state": "done",
+    "asked": "Is there a message along a hidden path?",
+    "came out": "nothing for every other word, columns and line starts; two leads, k or t and clumps",
+    "node": "t-round50",
+    "document": "ROUND50-RESULT.md"
+   },
+   {
     "round": "51",
     "state": "done",
     "asked": "Do the two halves of the book have the same word map?",
@@ -244,14 +254,14 @@
     "document": "ROUND56-RESULT.md"
    },
    {
-    "round": "50",
+    "round": "58",
     "state": "next",
     "order": 1,
-    "asked": "Is there a message along a hidden path: every other word, columns, line starts, a word for each letter, clumps, or the choice of k or t?",
+    "asked": "What makes word order come in clumps: a plain habit, or a message in part of the book?",
     "needs first": "Nothing",
-    "done when": "It passes on sealed made-up books, and then runs once on the book",
-    "stop if": "More than 1 false alarm in 10 on empty books made by others",
-    "node": "o-round50",
+    "done when": "A plain habit gives the same clumps, or a published plan shows which pages hold them",
+    "stop if": "A plain habit gives the same clumps",
+    "node": "o-round58",
     "document": "NEXT-ROUNDS.md"
    },
    {
@@ -11292,16 +11302,6 @@
    "person_checked": "no"
   },
   {
-   "id": "o-round50",
-   "kind": "task",
-   "name": "Round 50: a finder for the places still open",
-   "text": "It reads a book along each hidden path: every other word, down the columns, line starts, a word for each letter, clumps, and the choice of k or t. It is being tried on made-up books. If it passes, it runs once on each typed copy.",
-   "where": [
-    "NEXT-ROUNDS.md"
-   ],
-   "state": "next"
-  },
-  {
    "id": "o-round57",
    "kind": "task",
    "name": "Round 57: write the answer",
@@ -11343,7 +11343,7 @@
    "id": "f-hide55",
    "kind": "finding",
    "name": "Thin and scattered messages could still hide",
-   "text": "On made-up books, a message in every other word, in the first word of each line, down the columns or in the choice of k or t leaves no more word order than a book with no message. A word code in a quarter or a tenth of the book, and a word for each letter, often do too.",
+   "text": "On made-up books, a message in every other word, in the first word of each line, down the columns or in the choice of k or t leaves no more word order than a book with no message. A word code in a quarter or a tenth of the book, and a word for each letter, often do too. Round 50 then ruled out the plain form of three of these paths.",
    "number": "0 of 160 books show for the first four kinds",
    "sure": "fair",
    "status": "ok",
@@ -11506,6 +11506,79 @@
     "weights/README.md"
    ],
    "state": "not planned yet"
+  },
+  {
+   "id": "t-round50",
+   "kind": "test",
+   "name": "Round 50: does a message hide along a path?",
+   "text": "A finder read the book along hidden paths: every other word, down the columns, the first word of each line, and the choice of k or t. It also asked if word order comes in clumps. Its first check on made-up books failed. A mended one had 0 false alarms in 260 and caught at least 9 in 10 on each path. Run once on each typed copy.",
+   "result": "Nothing for every other word, columns and line starts. Lead for k or t, and for clumps.",
+   "tries": 5,
+   "rows": [
+    393,
+    394,
+    395,
+    396,
+    397
+   ],
+   "where": [
+    "ROUND50-RESULT.md",
+    "ROUND50-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-paths50",
+   "kind": "finding",
+   "name": "Three hiding places are ruled out",
+   "text": "A word code in every other word, down the columns, or in the first word of each line would show, and the book scores like writing with no message. This holds for one code word for each word through the whole book. Looser hiding can slip past.",
+   "number": "0 of 300 made-up books with such a message score as low",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND50-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-kt50",
+   "kind": "finding",
+   "name": "The choice of k or t has some order",
+   "text": "The last few choices help to guess the next one a little. A writer who repeats his last choice 1 time in 10 gives the same score with no message.",
+   "number": "0.0087 and 0.0094, mark 0.0019",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND50-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-clumps50",
+   "kind": "finding",
+   "name": "Word order comes in clumps",
+   "text": "Some short stretches hold many word pairs that the other half of the book also has. No made-up book without a message did this so strongly. It fits a message in part of the book, or a writer who copies more on some pages. We cannot tell which.",
+   "number": "0.110 and 0.105, mark 0.085",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUND50-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-round58",
+   "kind": "task",
+   "name": "Round 58: what makes the clumps?",
+   "text": "Try made-up writers who copy more on some pages, or repeat set phrases. If none gives the clumps, publish a plan and see which pages hold them.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
   }
  ],
  "links": [
@@ -21674,10 +21747,10 @@
    "why": "It is why the pairs are still open."
   },
   {
-   "from": "o-round50",
-   "type": "still open",
+   "from": "t-round50",
+   "type": "tests",
    "to": "q-main",
-   "why": "It looks for the messages that could still be there."
+   "why": "It looks for messages that could still be there."
   },
   {
    "from": "o-round57",
@@ -21716,19 +21789,19 @@
    "why": "The file is written for this."
   },
   {
-   "from": "o-round50",
+   "from": "t-round50",
    "type": "uses",
    "to": "f-hide55",
    "why": "It takes the kinds left open."
   },
   {
-   "from": "o-round50",
+   "from": "t-round50",
    "type": "uses",
    "to": "o-path4",
    "why": "It takes the better made-up books."
   },
   {
-   "from": "o-round50",
+   "from": "t-round50",
    "type": "uses",
    "to": "o-path2",
    "why": "It is the finder that task asks for."
@@ -21736,7 +21809,7 @@
   {
    "from": "o-round57",
    "type": "uses",
-   "to": "o-round50",
+   "to": "t-round50",
    "why": "Its result goes into the answer."
   },
   {
@@ -21876,6 +21949,66 @@
    "type": "repeats",
    "to": "f-opener",
    "why": "The same habit, counted by someone else."
+  },
+  {
+   "from": "f-paths50",
+   "type": "found by",
+   "to": "t-round50",
+   "why": "Measured in this test of ours."
+  },
+  {
+   "from": "f-kt50",
+   "type": "found by",
+   "to": "t-round50",
+   "why": "Measured in this test of ours."
+  },
+  {
+   "from": "f-clumps50",
+   "type": "found by",
+   "to": "t-round50",
+   "why": "Measured in this test of ours."
+  },
+  {
+   "from": "t-round50",
+   "type": "uses",
+   "to": "d-zl",
+   "why": "The main typed copy."
+  },
+  {
+   "from": "t-round50",
+   "type": "uses",
+   "to": "d-it",
+   "why": "The second typed copy."
+  },
+  {
+   "from": "f-paths50",
+   "type": "argues against",
+   "to": "i-channel",
+   "why": "For three paths, in their plain form."
+  },
+  {
+   "from": "f-kt50",
+   "type": "supports",
+   "to": "i-channel",
+   "why": "Weakly: a small habit gives the same score."
+  },
+  {
+   "from": "o-round58",
+   "type": "still open",
+   "to": "q-main",
+   "why": "A message in part of the book would make clumps."
+  },
+  {
+   "from": "o-round58",
+   "type": "uses",
+   "to": "f-clumps50",
+   "why": "It asks what makes them."
+  },
+  {
+   "from": "o-round57",
+   "type": "uses",
+   "to": "o-round58",
+   "why": "Its result goes into the answer."
   }
  ]
 }
