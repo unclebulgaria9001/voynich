@@ -45,6 +45,7 @@ This was worked out after the run, so it is a description and not a test.
 - So the book is at the top edge of the nonsense, not in the middle of it. A small habit we do not know, a thin message, or a clerk with a few favourite pairs could each do that.
 - **It is not a lead.** The rule did not allow one, and the mark was not reached.
 - **Added later the same day:** we scored 60 new books by the no-message writer we are building for Round 46. He copies 46 of 57 published habits of the manuscript. In the 56 books with enough pairs the last score was -0.01 to 0.06, with a middle of 0.02. None reached 0.063. So the habits he has do not explain the rest. He is not finished: his common words also stand side by side less often (about 1,800 pairs in a half, where the book has about 3,300), so this does not settle it.
+- **A second version of that writer** copies 72 of 76 published habits and does reach the rest: 0.07 in the middle of 12 books. But he does it by leaving a gap after the front of a word, so that `qo` stands alone about 550 times. We then counted the manuscript: 48 times in the first typed copy and 26 in the second (`results/round46/fronts.json`). So he gets there by a habit the book does not have, and the rest is still not explained. Without that step he scores 0.02.
 
 ## What it means
 

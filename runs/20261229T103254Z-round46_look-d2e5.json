@@ -1,0 +1,68 @@
+{
+ "run": "20261229T103254Z-round46_look-d2e5",
+ "state": "finished",
+ "started": "2026-12-29T10:32:54+00:00",
+ "ended": "2026-12-29T10:32:55+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "Round 46: how often the front of a word stands alone, to set the gap step of the no-message writer",
+ "script": "src/round46_look.py",
+ "script_fingerprint": "d2e5aff13c68aa506fa1bd9701d4938714d2089d82be5a39ad66397ac858e302",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/fakebooks_read.py": "4a73611a62c869d6313ecd73c8b6bc0525570b45b970010d1a1010d7486a7475",
+  "src/heldback2_core.py": "702f7e70f5540882295e699123cedd704410a16fbf9d5b08c6583a6174484b77",
+  "src/heldback_run.py": "5a0065226abd64575e20d62fb128a68cb65a30cc35a864dc29c48b4e5607e703",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/paraend_core.py": "c15276344865501847bcc6557bcef2953b941e9975abc024701d73dba1c0ae34",
+  "src/paraend_ms.py": "1cb57ac0bc4ef929077560b7ed65c9dcf11328c8de901c9f81b69fd7504d14c6",
+  "src/paraend_sim.py": "1ff280a280b03deb29e3184ca1e78a7ec587cf7ef0124f8c52bd3b606291bab2",
+  "src/round34_books.py": "6ea475bb63b89c11a030399112f56de62dbdf9b5cdee3fdf6862638fb61f45e1",
+  "src/round34_core.py": "1907fffad1ffb0b59bd27b2e94906b917092816666472780af2f78c1086d6784",
+  "src/round36_dress.py": "e95962f2d25bcd9ee51e8b45b7dfb7804ed62c3126f7185af9e06a731fa92568",
+  "src/round36_finder.py": "7b4a6e057e97c460fdc2adc67bb29ff378e88a0c119d0bd9d45d292dfa650731",
+  "src/round36_finder_channels.py": "8a08b8343b43cf2d0e7658195a88a614e88e3c98017009fd296330153f43be1d",
+  "src/round36_finder_habits.py": "830678aa1628d40ab6ef013485f87452d35b165907eedaeb7058055927bff773",
+  "src/round36_finder_order.py": "4816d44c6c7137a3cc4e50abba7f8607e61814fdd2d220e0a04107374b72e63a",
+  "src/round36_finder_text.py": "124481622222f3d0605add0dbcbca742109f65d31be8961683e7833a214b5044",
+  "src/round38_core.py": "fe98b55c1d18c9fe143cb5271544bc6c13e41ba57219dc624f8474bbe69ba8ba",
+  "src/round38_proof.py": "4148c1fdf5e4958e5fcabaa09323b96fd4dbe4e1918567981fd457af8a3cbb01",
+  "src/round38_run.py": "3197e19574c6e9d4ca0ec70ce1ad649ccb5f9a684976ef8e702c3f592cfbe839",
+  "src/round38_second.py": "327a62534a0d2d88ca00b73aa91106b971a24ab115fed66cbeef4c045a959bea",
+  "src/round46_look.py": "d2e5aff13c68aa506fa1bd9701d4938714d2089d82be5a39ad66397ac858e302",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd",
+  "src/sheet_core.py": "205364888eb4e14f1832f4aeb626afb2755020e756b9f14fbb5be7f7d63249ef"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/round46_look.py"
+ ],
+ "seed": null,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "results/round46/fronts.json",
+   "fingerprint": "4a658a413a90a21fad22ef0030acb660720cf9e34bdb4b1b80fdac53418f42a6"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": 40,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 2735,
+  "chain": "4968f06edb7babf92e75149c653ec621"
+ }
+}

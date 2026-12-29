@@ -80,6 +80,8 @@ Update, 29 December 2026: Round 51, the word maps of the two halves, adds 1 coun
 
 Update, 29 December 2026: Round 52, the word maps with the known habits taken out, adds 1 counted test on the book (nothing, close to the mark) and 14 reported figures ([ROUND52-RESULT.md](ROUND52-RESULT.md)). The floor rises to at least about 5,665.
 
+Update, 29 December 2026: a count for building the Round 46 writer (how often the front of a word stands alone) read both typed copies as exploring. It adds no counted test and 40 reported figures (`src/round46_look.py`).
+
 I read most write-ups in full, but the long panel-round pages (ROUND3.md to ROUND12.md and BRAINSTORM.md) were only skimmed by heading and keyword. A test count hidden in them would be missed.
 
 The project's own running list, `TRIED.csv`, had 324 rows and stopped on 25 December 2026, with no row for any of the 26 December work. Nine rows were added on 26 December, one for each write-up of that day (see "Rules from 26 December 2026").
