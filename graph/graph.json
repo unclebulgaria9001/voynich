@@ -116,7 +116,9 @@
    "replica/README.md": "../replica/README.md",
    "ROUND48-RESULT.md": "../ROUND48-RESULT.md",
    "ROUND48-PLAN.md": "../ROUND48-PLAN.md",
-   "plant name sources": "../data/plants/README.md"
+   "plant name sources": "../data/plants/README.md",
+   "ROUND51-PLAN.md": "../ROUND51-PLAN.md",
+   "ROUND51-RESULT.md": "../ROUND51-RESULT.md"
   }
  },
  "nodes": [
@@ -10817,11 +10819,12 @@
    "id": "f-halves",
    "kind": "finding",
    "name": "The graph of neighbours sees codes the first finder missed",
-   "text": "Even a small language with bad spelling stands clear of the empty books tried so far. Six kinds of empty book are still to come.",
-   "number": "0.14 or more, against 0.08 or less",
-   "sure": "weak",
+   "text": "Every covered kind of message in the made-up books stands clear of its mark, even a small language with bad spelling. Seven of eight kinds of nonsense stay low. The eighth, a writer with favourite pairs, does not.",
+   "number": "0 of 32 new message books under the mark",
+   "sure": "fair",
    "status": "ok",
    "where": [
+    "ROUND51-PLAN.md",
     "WORD-GRAPH.md"
    ],
    "found_by": "us",
