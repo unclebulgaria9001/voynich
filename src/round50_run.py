@@ -50,14 +50,24 @@ def verdicts(a, b, marks, check):
 
 
 def pages_of(pages):
-    """[(style, lines of words)] without the 4 sealed leaves. A word with an unreadable sign becomes a gap, as in the trial."""
-    out = [(p.language or "A", [["?" if "?" in w else w for w in l.words if w] for l in p.lines if l.kind[0] == "P" and l.words])
+    """[(style, lines of words)] without the 4 sealed leaves. A word with an unreadable sign becomes a gap, and pages
+    with no named style are a group of their own, as in the trial."""
+    out = [(p.language or "", [["?" if "?" in w else w for w in l.words if w] for l in p.lines if l.kind[0] == "P" and l.words])
            for p in pages if p.leaf not in r38.core.SEALED]
     return [(s, ls) for s, ls in out if ls]
 
 
+def sizes(pages):
+    """How much there was to go by on each path: pairs of common words in the smaller half, and words with a k or t."""
+    ways = {"every other": paths.every_other(pages), "down": paths.down(pages), "line starts": paths.line_starts(pages), "bursts": pages}
+    out = {m: min(map(len, paths.joined.ready(p)["halves"])) for m, p in ways.items()}
+    return {**out, "k or t": sum("k" in w or "t" in w for _, ls in pages for ws in ls for w in ws)}
+
+
 def problems(ways):
-    bad = []
+    bad, (marks, check) = [], (json.loads((ROOT / f"results/round50/{f}.json").read_text(encoding="utf-8")) for f in ("marks", "check"))
+    if not check["passes"] or {m for x in check["message"].values() for m in x["covered by"]} - set(marks):
+        bad.append("the final check on made-up books is missing or was not passed")
     for copy, plan, name, _ in ways.values():
         path = ROOT / plan
         if not path.is_file():
@@ -84,10 +94,11 @@ def run_once(way, read=book.read, start=runlog.start, ways=WAYS, verdict_file=VE
     reads = dict(pages=pages, copy=copy, line_kinds="all", loose_text=False, spaces="split", give="words")
     with start(kind="test", plan=plan, seed=SEED, real=True, reads=reads) as run:
         got = read(purpose="test", why=plan, **reads)
-        score = paths.measures(pages_of(got if way == FIRST else r34.with_page_facts(got)))
+        pages = pages_of(got if way == FIRST else r34.with_page_facts(got))
+        score, went_by = paths.measures(pages), sizes(pages)
         with run.result(result).open("x", encoding="utf-8", newline="\n") as f:
-            json.dump({"plan": plan, "plan fingerprint": runlog.fingerprint(ROOT / plan), "book": copy, **score}, f, indent=1)
-        run.reported_figures = len(score)
+            json.dump({"plan": plan, "plan fingerprint": runlog.fingerprint(ROOT / plan), "book": copy, "went by": went_by, **score}, f, indent=1)
+        run.reported_figures = len(score) + len(went_by)
         if way == FIRST:
             run.counted_tests, run.verdicts = 0, {}
             return "the first copy is done; run the second"
