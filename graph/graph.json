@@ -111,6 +111,7 @@
    "LABELREF.md": "../LABELREF.md",
    "ideas table": "../model/ideas.csv",
    "PLANT-NAMES.md": "../PLANT-NAMES.md",
+   "LOOSE-CODE.md": "../LOOSE-CODE.md",
    "ROUND48-RESULT.md": "../ROUND48-RESULT.md",
    "ROUND48-PLAN.md": "../ROUND48-PLAN.md",
    "plant name sources": "../data/plants/README.md"
@@ -913,7 +914,13 @@
   {"id": "p-f95v2", "kind": "page", "name": "Page f95v2: a plant, no agreed name", "text": "No plant is named by two separate voices. Also named: Actaea.", "where": ["PLANT-NAMES.md"], "held_back": false},
   {"id": "p-f96r", "kind": "page", "name": "Page f96r: a plant, no agreed name", "text": "No plant is named by two separate voices. Also named: Angelica, Dipsacus.", "where": ["PLANT-NAMES.md"], "held_back": false},
   {"id": "p-f96v", "kind": "page", "name": "Page f96v: black bryony?", "text": "Rank 6 for agreement. Dioscorea (black bryony): 4 voices. Smilax: 2 voices. Also named: Atriplex, Blitum, Bryonia, Chenopodium, Fallopia, Solanum.", "where": ["PLANT-NAMES.md"], "held_back": false},
-  {"id": "f-runningscore", "kind": "finding", "name": "The running text scores like a book with no message", "text": "The finder gives the running text -1.2 and 1.0 on the two typed copies. Made-up books with a plain message score 5.7 or more, even after much copying and many mistakes. Books with no message score -2.0 to 2.7.", "number": "-1.2 and 1.0, mark 5.0", "sure": "fair", "status": "ok", "where": ["ROUND48-RESULT.md"], "found_by": "us", "person_checked": "no"}
+  {"id": "f-runningscore", "kind": "finding", "name": "The running text scores like a book with no message", "text": "The finder gives the running text -1.2 and 1.0 on the two typed copies. Made-up books with a plain message score 5.7 or more, even after much copying and many mistakes. Books with no message score -2.0 to 2.7.", "number": "-1.2 and 1.0, mark 5.0", "sure": "fair", "status": "ok", "where": ["ROUND48-RESULT.md"], "found_by": "us", "person_checked": "no"},
+  {"id": "t-loosecode", "kind": "test", "name": "How loose can a word code be before our finder misses it?", "text": "A trial on 14 made-up books. Each word gets several code words, or the writer forgets the old one and makes up a new one. The manuscript was not read.", "result": "A strict code is seen in all 14 books. With 4 code words for each word, 6 of 14 score as low as the manuscript.", "tries": 0, "rows": [], "where": ["LOOSE-CODE.md"], "status": "ok"},
+  {"id": "f-loosecode", "kind": "finding", "name": "A sloppy word code can hide from our finder", "text": "With 4 code words for each word, or a new one made up half the time, some made-up books score as low as the manuscript. So Round 48 speaks only about strict word codes.", "number": "6 of 14 and 4 of 14 books", "sure": "fair", "status": "ok", "where": ["LOOSE-CODE.md"], "found_by": "us", "person_checked": "no"},
+  {"id": "f-loosewords", "kind": "finding", "name": "A loose code makes too many different words", "text": "Loosened made-up books had 10,000 to 23,000 different words. The manuscript has about 8,000. So a loose code fits only if the plain text used far fewer different words than our real books do.", "number": "10,000 to 23,000, against about 8,000", "sure": "fair", "status": "ok", "where": ["LOOSE-CODE.md"], "found_by": "us", "person_checked": "no"},
+  {"id": "i-loosecode", "kind": "idea", "name": "A word code used loosely", "text": "A reader's idea. Every real word gets a made-up word of any length, with no letter matching a letter. The writer has several for one word, or forgets and makes up a new one.", "stance": "Open. Our finder can miss it. It makes more different words than the manuscript has, unless the plain text used few words.", "where": ["LOOSE-CODE.md", "BACKLOG.md"], "status": "ok"},
+  {"id": "i-twins", "kind": "idea", "name": "A small private language, learned by heart", "text": "A reader's idea. Some twins make up a language of their own. It would have few words, no written key, and spelling that wanders.", "stance": "Open and not tested. Few words with many spellings could add up to the number of different words in the manuscript.", "where": ["LOOSE-CODE.md", "BACKLOG.md"], "status": "ok"},
+  {"id": "o-twinbooks", "kind": "task", "name": "Next: made-up books in a small private language", "text": "Make books with few real words, each spelt in many ways, until there are about 8,000 different words. Then ask if they have the manuscript's habits, and if our finder can see them.", "where": ["BACKLOG.md", "LOOSE-CODE.md"]}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -2547,6 +2554,16 @@
   {"from": "f-runningscore", "type": "found by", "to": "t-round48", "why": "Measured in this test of ours."},
   {"from": "f-runningscore", "type": "argues against", "to": "i-codebook", "why": "A word code should have scored 6 or more."},
   {"from": "f-runningscore", "type": "argues against", "to": "i-verbose", "why": "Only the form where spaces are real. Other forms can score this low."},
-  {"from": "f-runningscore", "type": "supports", "to": "i-nomessage", "why": "It scores like a book with no message. Thin messages can score this low too."}
+  {"from": "f-runningscore", "type": "supports", "to": "i-nomessage", "why": "It scores like a book with no message. Thin messages can score this low too."},
+  {"from": "t-loosecode", "type": "uses", "to": "t-round48", "why": "The same books and the same frozen finder."},
+  {"from": "t-loosecode", "type": "tests", "to": "i-loosecode", "why": "It asks how loose a code can be and still be seen."},
+  {"from": "f-loosecode", "type": "found by", "to": "t-loosecode", "why": "Measured in this trial."},
+  {"from": "f-loosecode", "type": "supports", "to": "i-loosecode", "why": "It shows the idea is still possible, not that it is right."},
+  {"from": "f-loosewords", "type": "found by", "to": "t-loosecode", "why": "Counted in the same books."},
+  {"from": "f-loosewords", "type": "argues against", "to": "i-loosecode", "why": "Too many different words, unless the plain text has few."},
+  {"from": "f-loosewords", "type": "supports", "to": "i-twins", "why": "Only a little: a language of few words would get round this limit."},
+  {"from": "o-twinbooks", "type": "still open", "to": "i-twins", "why": "No such book has been made yet."},
+  {"from": "o-twinbooks", "type": "still open", "to": "i-loosecode", "why": "It tries a loose code on a text of few words."},
+  {"from": "o-twinbooks", "type": "still open", "to": "q-main", "why": "A finder must see such books before it can rule them out."}
  ]
 }
