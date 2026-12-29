@@ -111,6 +111,8 @@
    "LABELREF.md": "../LABELREF.md",
    "ideas table": "../model/ideas.csv",
    "PLANT-NAMES.md": "../PLANT-NAMES.md",
+   "ROUND48-RESULT.md": "../ROUND48-RESULT.md",
+   "ROUND48-PLAN.md": "../ROUND48-PLAN.md",
    "plant name sources": "../data/plants/README.md"
   }
  },
@@ -754,10 +756,10 @@
   {"id": "o-round39", "kind": "task", "name": "Round 39: the key search on the book", "text": "Dropped after the outside review. Run the fast key search on the book, with keys built like real ones of the 1400s. It starts only when the program finds hidden keys in made-up books. Scrambled text gets the same number of tries.", "where": ["NEXT-ROUNDS.md"]},
   {"id": "o-round40", "kind": "task", "name": "Round 40: names on their own pages", "text": "Look for one key that puts the name of the thing drawn, such as a plant or a star sign, on its own page, for many pages at once. Names dealt to the wrong pages show what luck gives.", "where": ["NEXT-ROUNDS.md"]},
   {"id": "i-channel", "kind": "idea", "name": "A message hidden in only some places", "text": "Most of the words are cover. The message sits at the edges of lines, in every so many words, or in which of two spellings is used.", "stance": "Open. It would fit weak word order, but so would text with no message. A search of a fixed list of places is being built", "where": ["PATH.md"], "status": "ok"},
-  {"id": "o-round44", "kind": "task", "name": "Round 48: what did the running text score?", "text": "The finder kept only its highest score, so its score for the running text was thrown away. Run the same frozen finder again, under a new public plan, and write it down. A low score is a firm nothing for many kinds. A high one is only cannot tell.", "where": ["ROUND44-REVIEW.md", "NEXT-ROUNDS.md"]},
+  {"id": "t-round48", "kind": "test", "name": "Round 48: what did the running text score?", "text": "The finder kept only its highest score. The same frozen finder ran again, once on each typed copy, to write down the score of the running text.", "result": "Nothing for a word code, sign groups with real spaces, a list over lines and a book full of message. Cannot tell for half messages, syllables and some others. Thin messages are not covered.", "tries": 1, "rows": [389], "where": ["ROUND48-RESULT.md", "ROUND48-PLAN.md", "TRIED.csv"], "status": "ok"},
   {"id": "o-smallwords", "kind": "task", "name": "Round 49: do common words act like \"and\" and \"the\"?", "text": "A reader's idea. Small words are spread evenly, seldom stand next to themselves, and keep to set places. The fields of a list act in another way. Prove on made-up books that a test can tell these from a writer who copies nearby words.", "where": ["ROUND44-REVIEW.md", "NEXT-ROUNDS.md", "LISTS.md"]},
   {"id": "o-path1", "kind": "task", "name": "Step 1: a message finder that works", "text": "Hide real old texts in made-up books of each kind of message, and give all the books this book's habits. Make books with no message and the same habits. One builder seals the answers, and another builds the finder without seeing them. It fails if it misses planted messages or finds them in empty books. A kind it cannot find is taken off our claim.", "where": ["PATH.md", "BACKLOG.md", "NEXT-ROUNDS.md"]},
-  {"id": "o-path2", "kind": "task", "name": "See the messages our finder misses", "text": "The finder misses thin messages: much filler, or a cipher with several signs for each letter. It also keeps only its highest score, so the score of the running text on the book is not known. A better finder needs a new proof on made-up books before it reads the book.", "where": ["ROUND47-RESULT.md", "ROUND38-RESULT.md", "ROUND36-FINDER.md"]},
+  {"id": "o-path2", "kind": "task", "name": "See the messages our finder misses", "text": "The finder misses thin messages: much filler, or a cipher with several signs for each letter. The running text of the book scored like a book with no message, which leaves the thin kinds open. A better finder needs a new proof on made-up books before it reads the book.", "where": ["ROUND47-RESULT.md", "ROUND38-RESULT.md", "ROUND36-FINDER.md"]},
   {"id": "o-path3a", "kind": "task", "name": "Round 45: if something is found, try to read it", "text": "Work only on the passages it points at. Fix the method on one half and try it on the other. Give the result to people who know the language, without saying where it came from. It fails if it reads no better than the same effort on an empty book.", "where": ["PATH.md", "BACKLOG.md", "NEXT-ROUNDS.md"]},
   {"id": "o-path3b", "kind": "task", "name": "Step 3b: if the finder finds nothing, say so for the proven kinds only", "text": "If it finds nothing, we say so, only for the kinds of message it was proven on. We would say no message found, and very likely at most.", "where": ["PATH.md", "BACKLOG.md", "NEXT-ROUNDS.md"]},
   {"id": "o-path4", "kind": "task", "name": "Round 46: one no-message method that predicts new counts", "text": "Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It must say beforehand what new counts will show. It fails if it misses its own predictions.", "where": ["PATH.md", "the goal page", "BACKLOG.md", "NEXT-ROUNDS.md"]},
@@ -910,7 +912,8 @@
   {"id": "p-f95v1", "kind": "page", "name": "Page f95v1: a plant, no agreed name", "text": "No plant is named by two separate voices. Also named: Artemisia.", "where": ["PLANT-NAMES.md"], "held_back": false},
   {"id": "p-f95v2", "kind": "page", "name": "Page f95v2: a plant, no agreed name", "text": "No plant is named by two separate voices. Also named: Actaea.", "where": ["PLANT-NAMES.md"], "held_back": false},
   {"id": "p-f96r", "kind": "page", "name": "Page f96r: a plant, no agreed name", "text": "No plant is named by two separate voices. Also named: Angelica, Dipsacus.", "where": ["PLANT-NAMES.md"], "held_back": false},
-  {"id": "p-f96v", "kind": "page", "name": "Page f96v: black bryony?", "text": "Rank 6 for agreement. Dioscorea (black bryony): 4 voices. Smilax: 2 voices. Also named: Atriplex, Blitum, Bryonia, Chenopodium, Fallopia, Solanum.", "where": ["PLANT-NAMES.md"], "held_back": false}
+  {"id": "p-f96v", "kind": "page", "name": "Page f96v: black bryony?", "text": "Rank 6 for agreement. Dioscorea (black bryony): 4 voices. Smilax: 2 voices. Also named: Atriplex, Blitum, Bryonia, Chenopodium, Fallopia, Solanum.", "where": ["PLANT-NAMES.md"], "held_back": false},
+  {"id": "f-runningscore", "kind": "finding", "name": "The running text scores like a book with no message", "text": "The finder gives the running text -1.2 and 1.0 on the two typed copies. Made-up books with a plain message score 5.7 or more, even after much copying and many mistakes. Books with no message score -2.0 to 2.7.", "number": "-1.2 and 1.0, mark 5.0", "sure": "fair", "status": "ok", "where": ["ROUND48-RESULT.md"], "found_by": "us", "person_checked": "no"}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -2246,9 +2249,9 @@
   {"from": "o-rowsum", "type": "uses", "to": "t-round43", "why": "It could not see this kind of recipe."},
   {"from": "o-rowsum", "type": "still open", "to": "i-recipes", "why": "A kind of recipe we have not tested."},
   {"from": "o-round31", "type": "uses", "to": "o-pairlist", "why": "It needs a list of pairs made with the writing covered."},
-  {"from": "o-round44", "type": "uses", "to": "o-round36", "why": "It uses the same frozen finder."},
-  {"from": "o-round44", "type": "uses", "to": "t-round38", "why": "It asks for the score that run threw away."},
-  {"from": "o-round44", "type": "uses", "to": "d-zl", "why": "The main typed copy."},
+  {"from": "t-round48", "type": "uses", "to": "o-round36", "why": "It uses the same frozen finder."},
+  {"from": "t-round48", "type": "uses", "to": "t-round38", "why": "It wrote down the score that run threw away."},
+  {"from": "t-round48", "type": "uses", "to": "d-zl", "why": "The main typed copy."},
   {"from": "o-path3a", "type": "uses", "to": "o-path2", "why": "It starts only if something is found."},
   {"from": "o-path3a", "type": "uses", "to": "o-round39", "why": "It starts only if something is found."},
   {"from": "o-path4", "type": "uses", "to": "o-path2", "why": "It starts only if nothing is found."},
@@ -2257,7 +2260,7 @@
   {"from": "o-smallwords", "type": "still open", "to": "q-main", "why": "Small words would point to sentences."},
   {"from": "o-smallwords", "type": "still open", "to": "i-list", "why": "Lists over several lines are not ruled out."},
   {"from": "o-smallwords", "type": "still open", "to": "i-scheme", "why": "A made-up scheme was never tested."},
-  {"from": "o-round44", "type": "still open", "to": "q-main", "why": "It could rule out many kinds of message at once."},
+  {"from": "t-round48", "type": "tests", "to": "q-main", "why": "It rules out four plain kinds of message."},
   {"from": "f-labeltext", "type": "argues against", "to": "i-labels", "why": "Names used plainly or shortened in the text, on most pages, would have been seen."},
   {"from": "i-channel", "type": "explains", "to": "q-main", "why": "A real message, with most of the text as cover."},
   {"from": "o-round36", "type": "still open", "to": "i-channel", "why": "The finder also searches a fixed list of hidden places."},
@@ -2539,6 +2542,11 @@
   {"from": "p-f96v", "type": "found by", "to": "s-pl-petersen", "why": "Says Smilax."},
   {"from": "p-f96v", "type": "found by", "to": "s-pl-sherwood", "why": "Says Dioscorea."},
   {"from": "p-f96v", "type": "found by", "to": "s-pl-tucker", "why": "Says Dioscorea."},
-  {"from": "p-f96v", "type": "found by", "to": "s-pl-vatne", "why": "Says Dioscorea."}
+  {"from": "p-f96v", "type": "found by", "to": "s-pl-vatne", "why": "Says Dioscorea."},
+  {"from": "t-round48", "type": "uses", "to": "d-it", "why": "The second typed copy."},
+  {"from": "f-runningscore", "type": "found by", "to": "t-round48", "why": "Measured in this test of ours."},
+  {"from": "f-runningscore", "type": "argues against", "to": "i-codebook", "why": "A word code should have scored 6 or more."},
+  {"from": "f-runningscore", "type": "argues against", "to": "i-verbose", "why": "Only the form where spaces are real. Other forms can score this low."},
+  {"from": "f-runningscore", "type": "supports", "to": "i-nomessage", "why": "It scores like a book with no message. Thin messages can score this low too."}
  ]
 }

@@ -4,7 +4,7 @@
 
 ## The answer
 
-We have run at least about 5,662 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
+We have run at least about 5,663 tests on the real book, counting the updates below. When this page was first written the figure was about 4,250. Both are floors, not totals: the true number is higher.
 
 The first figure is made of 4,029 tests where a write-up states its own count, plus 228 that I estimated from the saved result files. Another nine write-ups give no count at all, and I could not build one, so they add nothing to the 4,250.
 
@@ -73,6 +73,8 @@ Update, 28 December 2026: Round 43, plants and jars, adds 6 counted tests on the
 Update, 28 December 2026: Round 38, the message finder, adds 1 counted test on the book (cannot tell) and 10 reported figures ([ROUND38-RESULT.md](ROUND38-RESULT.md)). It read two typed copies for one verdict. A first try at the second copy stopped before any word reached the finder; it is on record and adds nothing. The floor rises to at least about 5,661.
 
 Update, 28 December 2026: Round 47, the first signs of the lines, adds 1 counted test on the book (nothing) and 6 reported figures ([ROUND47-RESULT.md](ROUND47-RESULT.md)). The floor rises to at least about 5,662.
+
+Update, 28 December 2026: Round 48, the finder's score for the running text, adds 1 counted test on the book (nothing for four kinds of message, cannot tell for the others) and 2 reported figures ([ROUND48-RESULT.md](ROUND48-RESULT.md)). The floor rises to at least about 5,663.
 
 I read most write-ups in full, but the long panel-round pages (ROUND3.md to ROUND12.md and BRAINSTORM.md) were only skimmed by heading and keyword. A test count hidden in them would be missed.
 

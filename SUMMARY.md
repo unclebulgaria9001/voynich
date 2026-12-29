@@ -17,7 +17,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 36: the message finder works on sealed made-up books, but misses thin messages ([ROUND36-FINDER.md](ROUND36-FINDER.md)).
 - Round 38: the message finder on the book. Cannot tell: it rang loudest at the first sign of each line, where a habit was known ([ROUND38-RESULT.md](ROUND38-RESULT.md)).
 - Round 47: the first signs of the lines hold no message of the kinds covered, and the habit alone can set off the finder ([ROUND47-RESULT.md](ROUND47-RESULT.md)).
-- Round 44: an outside review. The running text has not been judged yet by our finder ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
+- Round 44: an outside review of the road ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
+- Round 48: the running text holds no message of the four plainest kinds. For thinner kinds, cannot tell ([ROUND48-RESULT.md](ROUND48-RESULT.md)).
 - Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - What comes next is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 

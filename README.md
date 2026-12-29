@@ -98,8 +98,10 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   at the first sign of each line, where a writing habit was already known ([ROUND38-RESULT.md](ROUND38-RESULT.md)).
 - Round 47 asked if those signs hold a message. "Nothing", for the kinds it covers. The habit alone can set
   off the finder, but seldom as loudly ([ROUND47-RESULT.md](ROUND47-RESULT.md)).
-- An outside review (Round 44) says we still do not know if the running text holds a message, because the finder kept only
-  its highest score. It corrected two of our sentences ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
+- An outside review (Round 44) said the finder had not told us about the running text, and corrected two of our sentences
+  ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
+- Round 48 wrote that score down. "Nothing" for the four plainest kinds of message, such as a word code. "Cannot tell" for
+  thinner ones ([ROUND48-RESULT.md](ROUND48-RESULT.md)).
 - Round 43 asked if a row of plants is a recipe for its jar. Five of six tests found nothing. The sixth, a common word
   just before a rare one more often where there are more plants, is "cannot tell" ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - The row-label test found nothing: labels in the same row of a recipe page do not share beginnings, endings or
@@ -120,7 +122,7 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
   ([COPIALE.md](COPIALE.md)).
 - What holds up is a set of facts about how the text sits on the page: neighbouring words are tied, the tie nearly
   stops at the line end, and it is not a plain language written letter for letter (list below).
-- We have run at least about 5,662 tests on the book, and most write-ups did not correct for running many tests. The
+- We have run at least about 5,663 tests on the book, and most write-ups did not correct for running many tests. The
   half of the open pages kept for confirming has been used 11 times, so it is no longer fresh
   ([TESTS-LEDGER.md](TESTS-LEDGER.md)).
 
@@ -333,7 +335,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 796 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 797 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -409,6 +411,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [LABELREF.md](LABELREF.md) | Do the picture labels behave like names? Not of their section |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 pages. Data only |
 | [ROUND48-PLAN.md](ROUND48-PLAN.md), [second copy](ROUND48-SECOND-COPY-PLAN.md) | Round 48: what the message finder says about the running text alone. Plans, published before the run |
+| [ROUND48-RESULT.md](ROUND48-RESULT.md) | Round 48, run once: nothing for the four plainest kinds of message, cannot tell for the others |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |
 | [PLANTS-AI.md](PLANTS-AI.md) | Plant names suggested by three AI models: candidates for a later test only |
@@ -459,7 +462,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [RESHEET-PLAN.md](RESHEET-PLAN.md) | The plan for those re-runs, proved on fake books: 5 tests kept, the rest fixed at "cannot tell". Run once: four stand, one weakened ([RESHEET-RESULT.md](RESHEET-RESULT.md)) |
 | [RESHEET-RESULT.md](RESHEET-RESULT.md) | The result of those re-runs: four section and scribe results stand, the label lift is weakened to a hint, and why one label figure looked odd |
 | [TESTS-LEDGER.md](TESTS-LEDGER.md) | How many tests we have run (at least about 5,654), how often each set of pages was used, and the rules since 26 December 2026 |
-| [TRIED.csv](TRIED.csv) | Everything tried, failures included (388 rows) |
+| [TRIED.csv](TRIED.csv) | Everything tried, failures included (389 rows) |
 | [SOURCES.md](SOURCES.md) | Where each text came from, and its terms |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to continue the work |
 | [TEST-REQUEST.md](TEST-REQUEST.md) | A form to ask us to run a test |

@@ -7,14 +7,15 @@
 ```
  DONE                                         NEXT, in this order
 
- 36 finder: PASSED, on books of our make      48 what did the running text score?   (needs a yes)
+ 36 finder: PASSED, on books of our make      46 a no-message method with all the habits
  37 labels: NOTHING                                      |
- 38 finder on the book: CANNOT TELL           46 a no-message method with all the habits
- 43 plants make a jar: NO                                |
- 47 line starts hold a message: NOTHING       50 a second finder, proven on those better books
- 44 outside review: road is right,            49 do common words act like "and" and "the",
-    but the job is half done                     or like the fields of a list?   (can run beside 50)
-                                              31 same plant drawn twice   (needs people)
+ 38 finder on the book: CANNOT TELL           50 a second finder, proven on those better books
+ 43 plants make a jar: NO                     49 do common words act like "and" and "the",
+ 44 outside review: road is right,               or like the fields of a list?   (can run beside 50)
+    but the job is half done                  31 same plant drawn twice   (needs people)
+ 47 line starts hold a message: NOTHING
+ 48 running text: NOTHING for four plain
+    kinds of message, else CANNOT TELL
 
  something found at any step  ->  45 try to read it
  DROPPED: 39 (key search on the whole book), 42 (jar words as keys).   ON HOLD: 40, 41 (names)
@@ -35,7 +36,7 @@
 | **43** (done: [five times nothing, one cannot tell](ROUND43-RESULT.md)) | Is a jar's word built from the plant words in its row? Is the passage a list of them? | A | - | - |
 | **31** | If the same plant is drawn twice, does the same writing come back? | A | A list of pairs made by people with the writing covered. The word test starts only with enough good pairs | Fewer than 20 good pairs with labels |
 | **44** (done: [the review](ROUND44-REVIEW.md)) | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | - | - |
-| **48** (proposed) | What did the running text score in Round 38, and every other place? Same frozen finder, same two copies, one thing written down that was thrown away | B | A yes, because the Round 38 page said we would not run it again | Nothing stops it. A low score on both copies is "nothing". A high one is only "cannot tell", because the book copies nearby words far more than the books the finder learned from |
+| **48** (done: [nothing for four plain kinds, cannot tell for the others](ROUND48-RESULT.md)) | What did the running text score? Same frozen finder, same two copies | B | - | - |
 | **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | B, and A a little | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | Word codes and those writers cannot be told apart |
 | **50** | A second finder. With the copies taken out first, does any order remain? | B, and A if it finds something | The better made-up books from 46, some with 2, 5 and 10 words in 100 spoilt beyond repair | More than 1 false alarm in 10 on empty books made by others |
 | **45** | Try to read what was found. Fix the method on one half, try it on the other | A | 38 to 42 find something | It reads no better than the same work on an empty book |

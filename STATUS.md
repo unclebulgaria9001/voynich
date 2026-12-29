@@ -12,6 +12,8 @@ that we now have a list of habits in how the text was put on the page. Most were
 
 28 December 2026: Round 37, labels and body text, ran once ([ROUND37-RESULT.md](ROUND37-RESULT.md)). Labels that come back in the text do not behave like names there, the same label does not stand by the same kind of drawing, and labels are not hidden in the text beside them in any of nine forms. A cipher with several spellings for each sign would escape this test. Verdict: "nothing", five times.
 
+28 December 2026: Round 48, the finder's score for the running text, ran once on both typed copies ([ROUND48-RESULT.md](ROUND48-RESULT.md)). "Nothing" for a word code, sign groups with real spaces, a list over lines and a book full of message. "Cannot tell" for half messages, syllables and some others. Thin messages are not covered. Next: Round 46, a no-message method with all the known habits.
+
 28 December 2026: Round 44, an outside review of the road ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)). It found two sentences of ours too strong, and both are corrected. Its main point: the finder has not told us anything about the running text. It proposes to read out that score first, then build better made-up books, a second finder, and a test of whether the commonest words act like small words or like the fields of a list. Rounds 39 and 42 are dropped.
 
 28 December 2026: Round 47, the first signs of the lines, ran once ([ROUND47-RESULT.md](ROUND47-RESULT.md)). "Nothing": they do not behave like a message of the kinds covered. A cipher with several signs for each letter would escape. A check on made-up books shows that the known writing habit alone can set off the finder, though seldom as loudly as in Round 38 (corrected the same day).

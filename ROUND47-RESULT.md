@@ -46,7 +46,7 @@ The plan calls one of its made-up writers "the habit as published". It is weaker
 
 ## What comes next
 
-This is **not** the same as "no message". The finder misses thin messages, and it keeps only its highest score, so we do not know what the running text scored. The [outside review](ROUND44-REVIEW.md) of the road has these two results in hand. See [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+This is **not** the same as "no message". The finder misses thin messages, and it keeps only its highest score, so at the time we did not know what the running text scored ([Round 48](ROUND48-RESULT.md) found out). The [outside review](ROUND44-REVIEW.md) of the road has these two results in hand. See [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 ## Files
 
