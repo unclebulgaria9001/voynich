@@ -79,6 +79,9 @@ svg.map text { font: 700 13px var(--sg-font); text-anchor: middle; dominant-base
   <p class="dim" id="means"></p>
   <h3>Most</h3><div class="rows" id="most"></div>
   <h3>Least</h3><div class="rows" id="least"></div>
+  <h2>What is done and what is next</h2>
+  <div id="rounds"></div>
+  <p>The full order is on the <a href="../graph/index.html">big map</a>.</p>
   <h2>How it was made</h2>
   <p id="made"></p>
   <p>Chance is worked out by comparing with the same pages, and rare words are pulled towards the middle so they can't look special by luck. Lines and paragraphs stand in for sentences, because nobody knows where a sentence ends.</p>
@@ -166,6 +169,7 @@ function branches(n) {
   return "<h3>One word or two?</h3><p class=\"dim\">These neighbours are also written joined. Two or three signs lean to one word: often together, a narrow gap, or a space the typist doubted.</p><ul>" + p.slice(0, 8).map(function (x) {
     return "<li>Words " + x[0] + " and " + x[1] + ": <b>" + ({ one: "leans to one word", two: "leans to two words" }[x[10]] || "cannot tell") + "</b>. Apart " + x[4] + " times, joined " + x[3] + "." + (x[9].length ? " Signs: " + x[9].map(function (s) { return { together: "often together", narrow: "narrow gap", unsure: "doubted space" }[s]; }).join(", ") + "." : "") + "</li>"; }).join("") + "</ul>";
 }
+["done with this model", "next"].forEach(function (k) { $("rounds").innerHTML += "<h3>" + (k === "next" ? "Next" : "Done") + "</h3><ul>" + D.guide[k].filter(function (x) { return x.indexOf("Round") === 0; }).map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>"; });
 $("made").textContent = "We counted " + D.total.toLocaleString("en") + " words on " + D.pages + " open pages. Of " + D.different.toLocaleString("en") + " different words, the " + W.length + " used 5 times or more are listed. The pages kept back for a last test are left out.";
 stand(); branch("two");
 </script>

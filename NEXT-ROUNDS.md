@@ -1,50 +1,80 @@
 # The next rounds, in order
 
-*28 December 2026. The goal is to read the book (A) or show there is no message of the kinds we searched for (B): see [SOLVED.md](SOLVED.md). The reasons for this order are in [PATH.md](PATH.md). Every idea in the queue is in [BACKLOG.md](BACKLOG.md).*
+*Updated 29 December 2026. The goal is to read the book (A) or show there is no message of the kinds we searched for (B): see [SOLVED.md](SOLVED.md). The reasons for this order are in [PATH.md](PATH.md). Every idea in the queue is in [BACKLOG.md](BACKLOG.md).*
 
 ## The picture
 
 ```
- DONE                                         NEXT, in this order
+ DONE: 36  37  38  43  44  47  48  51  52  53  54(stopped)
 
- 36 finder: PASSED, on books of our make      46 a no-message method with all the habits
- 37 labels: NOTHING                                      |
- 38 finder on the book: CANNOT TELL           50 a second finder, proven on those better books
- 43 plants make a jar: NO                     49 do common words act like "and" and "the",
- 44 outside review: road is right,               or like the fields of a list?   (can run beside 50)
-    but the job is half done                  31 same plant drawn twice   (needs people)
- 47 line starts hold a message: NOTHING
- 48 running text: NOTHING for four plain
-    kinds of message, else CANNOT TELL
+ NEXT, in this order. None of these needs other people.
 
- something found at any step  ->  45 try to read it
- DROPPED: 39 (key search on the whole book), 42 (jar words as keys).   ON HOLD: 40, 41 (names)
+ 55  which kinds of message could still hide?      made-up books only
+  |
+ 56  a strong AI model looks for our mistakes
+  |
+  +-- 49  do common words act like "and" and "the"?
+  +-- 46  the no-message method predicts new counts
+  |
+ 50  a second finder, only for the kinds still open
+  |
+ 57  write the answer: what is ruled out, what is not
+
+ something found at any step  ->  45  try to read it
 ```
 
-## The rounds
+## Next
 
-| Round | What we ask | Leads to | Waits for | We stop if |
+| Round | What we ask | What it needs first | Done when | We stop if |
 |---|---|---|---|---|
-| **36** (done: [it works](ROUND36-FINDER.md)) | Can a program tell books with a hidden message from books without? It also searches a fixed list of hidden channels ([PATH.md](PATH.md)) | A and B | Nothing. The [880 test books](ROUND36-BOOKS.md) are ready | It does no better than simple counts, about 0.7 |
-| **37** (done: [nothing](ROUND37-RESULT.md)) | Do labels that come back in the text act like names? Are labels hidden in the text in a changed form? | A | - | - |
-| **38** (done: [cannot tell](ROUND38-RESULT.md)) | Run the finder once on the book, on both typed copies. It rang loudest at the first sign of each line | A and B | - | - |
-| **47** (done: [nothing](ROUND47-RESULT.md)) | Do the first signs of the lines, read down the page, hold a message or only a writing habit? | A and B | - | - |
-| **39** (dropped) | Run the key-search engine on the book, with keys built like real ones of the 1400s | A | The engine finds hidden keys in made-up books | It finds as good a "key" in scrambled text |
-| **40** (on hold) | Is there one key that puts the name of the thing drawn on its own page, for many pages? | A | The engine, and a proof of how many right names it needs | Names dealt to the wrong pages do as well |
-| **41** (moved to the end of the list) | The same with plant names and the labels that come back | A | A lead in 40. Round 37 found no tie between labels and text | The same check |
-| **42** (dropped) | Is a jar's word the key for the passage beside it? | A | The engine | Another jar's word does as well |
-| **43** (done: [five times nothing, one cannot tell](ROUND43-RESULT.md)) | Is a jar's word built from the plant words in its row? Is the passage a list of them? | A | - | - |
-| **31** | If the same plant is drawn twice, does the same writing come back? | A | A list of pairs made by people with the writing covered. The word test starts only with enough good pairs | Fewer than 20 good pairs with labels |
-| **44** (done: [the review](ROUND44-REVIEW.md)) | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | - | - |
-| **48** (done: [nothing for four plain kinds, cannot tell for the others](ROUND48-RESULT.md)) | What did the running text score? Same frozen finder, same two copies | B | - | - |
-| **51** (done: [cannot tell](ROUND51-RESULT.md)) | Do the two halves of the book have the same word map? | B | - | - |
-| **52** (done: [nothing for word codes; close for the loosest](ROUND52-RESULT.md)) | Are the two halves still alike once the known habits are taken out? | B | - | - |
-| **53** (done: [lead, unsteady spaces](ROUND53-RESULT.md)) | Is the rest of Round 52 made by words that stand now as one, now as two? | B | - | - |
-| **54** ([stopped on made-up books](ROUND54-STOPPED.md)) | Can the width of a gap show that a word was split? | B | It failed its trial | - |
-| **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | B, and A a little | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | Word codes and those writers cannot be told apart |
-| **50** | A second finder. With the copies taken out first, does any order remain? | B, and A if it finds something | The better made-up books from 46, some with 2, 5 and 10 words in 100 spoilt beyond repair | More than 1 false alarm in 10 on empty books made by others |
-| **45** | Try to read what was found. Fix the method on one half, try it on the other | A | 38 to 42 find something | It reads no better than the same work on an empty book |
-| **46** | One no-message method, for both writing styles, that says beforehand what new counts will show | B | Nothing. B needs it whatever the finder says, and 50 needs its books | It misses its own predictions |
+| **55** | Which kinds of message could still hide in a book that scores like this one? | Nothing. Made-up books only | Every kind on the list is marked: would show, could hide, or not tested | Books with a message and books without cannot be told apart for any kind |
+| **56** | Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55 | Round 55 | Every fault it finds is checked, and mended or answered in writing | - |
+| **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | One run on each typed copy, or a write-up of why the proof failed | Word codes and those writers cannot be told apart |
+| **46** | Does one no-message method say beforehand what new counts will show? | The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code | One run of five new counts, plan published first | Its own books fail the check too often. Now 46 of 100 pass on both typings, so the check must be mended first |
+| **50** | A second finder, only for the kinds that Round 55 says could still hide | Rounds 55 and 46: the open kinds, and the better made-up books | It passes on sealed made-up books, and then runs once on the book | More than 1 false alarm in 10 on empty books made by others |
+| **57** | What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open | Rounds 49, 46 and 50 | The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test | - |
+
+### Round 55 in more detail
+
+Most of the word order that was left in the book went away when pairs that also stand joined were left out ([Round 53](ROUND53-RESULT.md)). Real sentences normally leave much more. So we ask what kinds of message could leave so little.
+
+1. **Hide real old texts in made-up books, one kind at a time:** strict word codes; loose word codes with several code words and bad spelling; a code that makes up new words as it goes; a small private language; syllables; sign groups with real spaces and with false ones; several signs for each letter; a list over several lines; a message in the choice of spelling; and a message in a lot of filler, at several strengths.
+2. **Give the books the manuscript's habits:** two writing styles, copying, the tie between neighbours, and loose spaces.
+3. **Score them** with the frozen measures of Rounds 52 and 53.
+4. **Set the marks on one batch** and check them on a fresh batch, with no-message books beside them.
+5. **Sort the kinds:** would show, could hide, or not tested. A kind goes under "would show" only if nearly all its fresh books score clearly above the manuscript.
+
+**Its weak point:** we already know the manuscript's scores, so this is not a blind test. The write-up must say so. It reads nothing new from the book and adds no test on it.
+
+## Done
+
+| Round | What we asked | What came out |
+|---|---|---|
+| **36** | Can a program tell books with a hidden message from books without? | [The finder works on made-up books](ROUND36-FINDER.md) |
+| **37** | Do labels that come back in the text act like names? | [nothing](ROUND37-RESULT.md) |
+| **38** | Does the finder see a message in any hiding place? | [cannot tell](ROUND38-RESULT.md) |
+| **43** | Is a jar's word built from the plant words in its row? | [five times nothing, one cannot tell](ROUND43-RESULT.md) |
+| **44** | Is this still the best path? | [Outside review: the road is right, the job half done](ROUND44-REVIEW.md) |
+| **47** | Do the first signs of the lines hold a message? | [nothing](ROUND47-RESULT.md) |
+| **48** | What did the running text score? | [nothing for four plain kinds, cannot tell for the others](ROUND48-RESULT.md) |
+| **51** | Do the two halves of the book have the same word map? | [cannot tell](ROUND51-RESULT.md) |
+| **52** | Are the halves still alike once the known habits are taken out? | [nothing for word codes; close for the loosest](ROUND52-RESULT.md) |
+| **53** | Is the rest made by words that stand now as one, now as two? | [lead: unsteady spaces make most of what was left](ROUND53-RESULT.md) |
+| **54** | Can the width of a gap show that a word was split? | [stopped: the method failed on made-up books](ROUND54-STOPPED.md) |
+
+Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its [880 test books](ROUND36-BOOKS.md) are still used.
+
+## Not in the order above
+
+| Round | Where it stands | What it is |
+|---|---|---|
+| **31** | waiting for people | Plants drawn twice: people must match the drawings |
+| **45** | only if something is found | Try to read it. Fix the method on one half, try it on the other |
+| **39** | dropped | The key search on the whole book |
+| **42** | dropped | Jar words as keys |
+| **40** | on hold | Names on their own pages |
+| **41** | on hold | Plant names on labels that come back |
+| - | waiting for people | Blind looks at doubtful gaps on the photographs: one word or two? 153 pairs cannot be told now ([weights/README.md](weights/README.md)) |
 
 ## What decides the turns
 
@@ -52,7 +82,7 @@
 - **The engine is built** ([engine/README.md](engine/README.md), 28 December 2026). It finds plain keys. It read none of 14 made-up books dressed in the book's own habits. A second try did no better: it still read none of 14, and once took an empty book for a reading. When filler is made of copied words, the search finds a wrong key that scores better than the true one. So Round 39 waits until it can undo those habits, or searches for plain keys only and says so.
 - **If the engine cannot find a kind of key in made-up books, that kind stays untested.** A search that finds nothing says nothing about kinds it cannot see.
 - **Round 37 found no tie between labels and text, so round 41 has dropped to the end of the list.** The names have nothing firm to hold on to.
-- **The finder of Round 36 does not carry claim B by itself.** Five habits were too weak in its made-up books, and it gave 5 false alarms in 20 on empty books made by others. That is why 46 and 50 come next ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
+- **The finder of Round 36 does not carry claim B by itself.** Five habits were too weak in its made-up books, and it gave 5 false alarms in 20 on empty books made by others. That is why 46 and 50 are on the list ([ROUND44-REVIEW.md](ROUND44-REVIEW.md)).
 - **A "lead" in any round is tried a second time, a different way, before anyone tries to read it.**
 
 - **If one hidden channel stands out, the key search looks at that stream alone.** It is far smaller than the whole book.

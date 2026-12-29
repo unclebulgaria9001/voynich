@@ -19,7 +19,7 @@ var KINDS = [
   ["page", "Page or drawing", "Pages and drawings", "cyan", "A page of the book, or a group of pages. f35v means leaf 35, back. The letter r means front."],
   ["book", "Look-alike book", "Look-alike books", "magenta", "Another old book or picture that looks a bit like it."],
   ["dataset", "Data", "Data", "ink", "Texts, counts or photos that can be measured."],
-  ["task", "Open task", "Open tasks", "yellow", "Something still to be done."]
+  ["task", "Task", "Tasks", "yellow", "Something to be done. Its label says if it is next, done, dropped, or waiting."]
 ];
 var KIND = {}; KINDS.forEach(function (k) { KIND[k[0]] = { one: k[1], many: k[2], colour: k[3], means: k[4] }; });
 var DIAMOND = "M12 1.8 22.2 12 12 22.2 1.8 12Z";
@@ -82,6 +82,7 @@ function labels(n) {
   var o = [];
   if (n.kind === "finding" && n.sure !== "withdrawn") o.push('<span class="sg-label' + (n.sure === "weak" ? " later" : "") + '">' + SUREWORD[n.sure] + "</span>");
   if (bad(n)) o.push('<span class="sg-label magenta later">' + badWord(n) + "</span>");
+  if (n.state) o.push('<span class="sg-label' + (n.state === "next" ? " cyan" : " later") + '">' + esc(n.state.charAt(0).toUpperCase() + n.state.slice(1)) + "</span>");
   if (n.unsettled) o.push('<span class="sg-label yellow later">Unsettled</span>');
   if (n.untested) o.push('<span class="sg-label yellow later">Untested idea</span>');
   if (n.held_back) o.push('<span class="sg-label later">Held back: we name the drawing only</span>');
@@ -134,6 +135,9 @@ function drawStart() {
     '<div class="sg-note"><b>Please note</b><ul>' + DATA.about.plain.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></div>" +
     '<button type="button" class="mainq" data-go="q-main"><b>' + mark(BY["q-main"]) + "<span>" + esc(BY["q-main"].name) + "</span></b><span>" + esc(BY["q-main"].answer) + "</span></button>" +
     '<p><a class="sg-btn main wordmodel" href="../weights/index.html">Open the word model</a></p><p class="dim small">A second graph: how each common word behaves, and which words stand beside it.</p>' +
+    "<h2>What is next</h2><ol class=\"rounds\">" + DATA.about.rounds.filter(function (r) { return r.state === "next"; }).map(function (r) { return "<li>" + card(BY[r.node], '<span class="snip">' + esc(r.asked) + "</span>") + "</li>"; }).join("") + "</ol>" +
+    "<h2>What is done</h2><ul class=\"rounds\">" + DATA.about.rounds.filter(function (r) { return r.state === "done" || r.state === "stopped"; }).reverse().map(function (r) { return "<li><b>Round " + r.round + ".</b> " + esc(r.asked) + ' <a href="' + DATA.about.documents[r.document] + '">' + esc(r["came out"].charAt(0).toUpperCase() + r["came out"].slice(1)) + "</a>.</li>"; }).join("") + "</ul>" +
+    "<h2>The ideas</h2>" +
     '<ul class="ideas" aria-label="Ideas">' + ideas.map(function (n) {
       var a = counted(n.id, "supports"), b = counted(n.id, "argues against");
       return "<li>" + card(n, '<span class="meta">' + labels(n) + "<span>" + esc(n.stance) + "</span></span>" +

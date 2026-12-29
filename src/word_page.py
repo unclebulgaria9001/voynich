@@ -51,9 +51,16 @@ def build():
     with (HERE / "word_weights.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     L = json.loads((HERE / "model.json").read_text(encoding="utf-8"))
+    if L["guide"] != ww.GUIDE:                                    # the guide's words may change without reading the book again
+        new = json.dumps(ww.GUIDE, ensure_ascii=False, indent=1).replace("\n", "\n ")
+        text = (HERE / "model.json").read_text(encoding="utf-8")
+        start, end = text.index('"guide": ') + 9, text.index('"marks": {')
+        text = text[:start] + new + ",\n " + text[end:]
+        assert json.loads(text) == {**L, "guide": ww.GUIDE}
+        (HERE / "model.json").write_text(text, encoding="utf-8", newline="")
     keys = [s for s, *_ in ww.SIDES]
     words = [[int(r["word number"]), int(r["uses"]), float(r["in 100 lines"]), r["part it leans to"]] + [float(r[k]) for k in keys] for r in rows]
-    data = {"sides": ww.SIDES, "words": words, "spread": [round(statistics.pstdev(w[4 + i] for w in words) or 1, 3) for i in range(len(keys))], "graphs": {k: {"links": [l for l in g["links"]], "places": places(g["links"]), "luck": g["links by luck"]} for k, g in L["graphs"].items()},
+    data = {"guide": {k: ww.GUIDE[k] for k in ("done with this model", "next")}, "sides": ww.SIDES, "words": words, "spread": [round(statistics.pstdev(w[4 + i] for w in words) or 1, 3) for i in range(len(keys))], "graphs": {k: {"links": [l for l in g["links"]], "places": places(g["links"]), "luck": g["links by luck"]} for k, g in L["graphs"].items()},
             "pairs": L["one_or_two"]["pairs"], "leans": L["one_or_two"]["leans"],
             "wide": WIDE, "high": HIGH, "mapped": L["marks"]["MAPPED"], "total": L["counts"]["words"], "different": L["counts"]["different words"], "pages": L["counts"]["pages"]}
     fonts = "".join("@font-face{font-family:'Atkinson Hyperlegible';font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format('woff2')}\n"

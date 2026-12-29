@@ -131,10 +131,209 @@
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
-   "before you suggest a test": "Look for it among nodes of kind 'test', and in ../TRIED.csv. Open tasks have kind 'task'.",
+   "before you suggest a test": "Look for it among nodes of kind 'test', and in ../TRIED.csv. Tasks have kind 'task' and a 'state'.",
    "the second graph": "../weights/model.json holds the word model: neighbours of common words, with one-word and two-word branches for doubtful spaces.",
-   "limits": "Nobody has read this book. AI did this work and no person has checked it. Counts of findings for and against do not weigh them."
-  }
+   "limits": "Nobody has read this book. AI did this work and no person has checked it. Counts of findings for and against do not weigh them.",
+   "what is done and what is next": "'about.rounds' lists the rounds in order, with their state. A task's 'state' says if it is next, done, dropped, on hold, or waiting for people."
+  },
+  "rounds": [
+   {
+    "round": "36",
+    "state": "done",
+    "asked": "Can a program tell books with a hidden message from books without?",
+    "came out": "The finder works on made-up books",
+    "node": "o-round36",
+    "document": "ROUND36-FINDER.md"
+   },
+   {
+    "round": "37",
+    "state": "done",
+    "asked": "Do labels that come back in the text act like names?",
+    "came out": "nothing",
+    "node": "t-round37",
+    "document": "ROUND37-RESULT.md"
+   },
+   {
+    "round": "38",
+    "state": "done",
+    "asked": "Does the finder see a message in any hiding place?",
+    "came out": "cannot tell",
+    "node": "t-round38",
+    "document": "ROUND38-RESULT.md"
+   },
+   {
+    "round": "43",
+    "state": "done",
+    "asked": "Is a jar's word built from the plant words in its row?",
+    "came out": "five times nothing, one cannot tell",
+    "node": "t-round43",
+    "document": "ROUND43-RESULT.md"
+   },
+   {
+    "round": "44",
+    "state": "done",
+    "asked": "Is this still the best path?",
+    "came out": "Outside review: the road is right, the job half done",
+    "node": null,
+    "document": "ROUND44-REVIEW.md"
+   },
+   {
+    "round": "47",
+    "state": "done",
+    "asked": "Do the first signs of the lines hold a message?",
+    "came out": "nothing",
+    "node": "t-round47",
+    "document": "ROUND47-RESULT.md"
+   },
+   {
+    "round": "48",
+    "state": "done",
+    "asked": "What did the running text score?",
+    "came out": "nothing for four plain kinds, cannot tell for the others",
+    "node": "t-round48",
+    "document": "ROUND48-RESULT.md"
+   },
+   {
+    "round": "51",
+    "state": "done",
+    "asked": "Do the two halves of the book have the same word map?",
+    "came out": "cannot tell",
+    "node": "t-round51",
+    "document": "ROUND51-RESULT.md"
+   },
+   {
+    "round": "52",
+    "state": "done",
+    "asked": "Are the halves still alike once the known habits are taken out?",
+    "came out": "nothing for word codes; close for the loosest",
+    "node": "t-round52",
+    "document": "ROUND52-RESULT.md"
+   },
+   {
+    "round": "53",
+    "state": "done",
+    "asked": "Is the rest made by words that stand now as one, now as two?",
+    "came out": "lead: unsteady spaces make most of what was left",
+    "node": "t-round53",
+    "document": "ROUND53-RESULT.md"
+   },
+   {
+    "round": "54",
+    "state": "stopped",
+    "asked": "Can the width of a gap show that a word was split?",
+    "came out": "stopped: the method failed on made-up books",
+    "node": "t-round54",
+    "document": "ROUND54-STOPPED.md"
+   },
+   {
+    "round": "55",
+    "state": "next",
+    "order": 1,
+    "asked": "Which kinds of message could still hide in a book that scores like this one?",
+    "needs first": "Nothing. Made-up books only",
+    "done when": "Every kind on the list is marked: would show, could hide, or not tested",
+    "stop if": "Books with a message and books without cannot be told apart for any kind",
+    "node": "o-round55",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "56",
+    "state": "next",
+    "order": 2,
+    "asked": "Where is our reasoning wrong? A strong AI model reads the word model, the map and the result of Round 55",
+    "needs first": "Round 55",
+    "done when": "Every fault it finds is checked, and mended or answered in writing",
+    "stop if": "-",
+    "node": "o-round56",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "49",
+    "state": "next",
+    "order": 3,
+    "asked": "Do the 30 commonest words act like small words (\"and\", \"the\"), or like the fields of a list?",
+    "needs first": "A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines",
+    "done when": "One run on each typed copy, or a write-up of why the proof failed",
+    "stop if": "Word codes and those writers cannot be told apart",
+    "node": "o-smallwords",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "46",
+    "state": "next",
+    "order": 4,
+    "asked": "Does one no-message method say beforehand what new counts will show?",
+    "needs first": "The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code",
+    "done when": "One run of five new counts, plan published first",
+    "stop if": "Its own books fail the check too often. Now 46 of 100 pass on both typings, so the check must be mended first",
+    "node": "o-path4",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "50",
+    "state": "next",
+    "order": 5,
+    "asked": "A second finder, only for the kinds that Round 55 says could still hide",
+    "needs first": "Rounds 55 and 46: the open kinds, and the better made-up books",
+    "done when": "It passes on sealed made-up books, and then runs once on the book",
+    "stop if": "More than 1 false alarm in 10 on empty books made by others",
+    "node": "o-round50",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "57",
+    "state": "next",
+    "order": 6,
+    "asked": "What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open",
+    "needs first": "Rounds 49, 46 and 50",
+    "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test",
+    "stop if": "-",
+    "node": "o-round57",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "31",
+    "state": "waiting for people",
+    "asked": "Plants drawn twice: people must match the drawings",
+    "node": "o-round31",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "45",
+    "state": "only if something is found",
+    "asked": "Try to read it. Fix the method on one half, try it on the other",
+    "node": "o-path3a",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "39",
+    "state": "dropped",
+    "asked": "The key search on the whole book",
+    "node": "o-round39",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "42",
+    "state": "dropped",
+    "asked": "Jar words as keys",
+    "node": "o-jarkeys",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "40",
+    "state": "on hold",
+    "asked": "Names on their own pages",
+    "node": "o-round40",
+    "document": "NEXT-ROUNDS.md"
+   },
+   {
+    "round": "41",
+    "state": "on hold",
+    "asked": "Plant names on labels that come back",
+    "node": "o-plantnames",
+    "document": "NEXT-ROUNDS.md"
+   }
+  ]
  },
  "nodes": [
   {
@@ -6910,7 +7109,8 @@
    "where": [
     "PLAN.md",
     "RESULTS.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-gaps",
@@ -6921,7 +7121,8 @@
     "GAPS.md",
     "TIE.md",
     "SEARCH.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-drawings",
@@ -6930,7 +7131,8 @@
    "text": "The whole book has several times as many as we used. A clear stop at drawings would nearly rule out a cause inside a hidden text.",
    "where": [
     "TIE.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-expert",
@@ -6939,7 +7141,8 @@
    "text": "Did the scribe write straight across a drawing, or write each side as its own block?",
    "where": [
     "TIE.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-program",
@@ -6949,7 +7152,8 @@
    "where": [
     "RESULTS.md",
     "TIE.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-picked",
@@ -6958,7 +7162,8 @@
    "text": "It needs a place where words starting with qo and words starting with o differ more, or many more cases.",
    "where": [
     "TIE.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-lineend",
@@ -6969,7 +7174,8 @@
     "RESULTS.md",
     "TIE.md",
     "HELDBACK-RESULT.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-twins",
@@ -6978,7 +7184,8 @@
    "text": "Two people who cannot see the text pick plants that look alike. Then see if those pages share unusual words. Try it on a readable plant book first.",
    "where": [
     "IMAGES.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-counts",
@@ -6987,7 +7194,8 @@
    "text": "Four comparisons are fixed in advance: petals with paragraphs, petals with word length, leaves with word length, and petals with the first sign.",
    "where": [
     "IMAGES.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-petalcheck",
@@ -6996,7 +7204,8 @@
    "text": "Two AI counters may make the same mistakes.",
    "where": [
     "petal counting trial"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-starpoints",
@@ -7005,7 +7214,8 @@
    "text": "The most sensitive count test we know of. The points repeat in runs, which makes a link less likely.",
    "where": [
     "IMAGES.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-claims",
@@ -7016,7 +7226,8 @@
     "SEARCH.md",
     "RESULTS.md",
     "SOURCES.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-papers",
@@ -7025,7 +7236,8 @@
    "text": "The final Smith and Ponzi paper, the Naibbe paper, the September 2026 Latin paper, and two by Timm and Schinner.",
    "where": [
     "SEARCH.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-v101",
@@ -7034,7 +7246,8 @@
    "text": "Claston's typed copy splits signs differently. It would be a good later check.",
    "where": [
     "KNOWN.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-decode",
@@ -7043,7 +7256,8 @@
    "text": "The plan allows this only if a cipher maker with a real message passes. None did, so it was not started.",
    "where": [
     "PLAN.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-yale",
@@ -7052,7 +7266,8 @@
    "text": "Yale's page says use may be subject to copyright law or other terms.",
    "where": [
     "IMAGES.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "i-eclipse",
@@ -8401,7 +8616,8 @@
    "text": "Measure the tie between words again, with signs split into pen strokes.",
    "where": [
     "COMMUNITY.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-eclipse",
@@ -8410,7 +8626,8 @@
    "text": "Compare 18 and 39 with a published list of eclipses, and see how often such counts fit by luck.",
    "where": [
     "COMMUNITY.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "i-symbols",
@@ -8430,7 +8647,8 @@
    "text": "Give each word of a real book its own group of signs, built by rules, and measure it. Then see if look-alike words in the Voynich keep to the same pages.",
    "where": [
     "COMMUNITY.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "i-romance",
@@ -8820,7 +9038,8 @@
    "text": "Give any proposed reading the same words in random order. If that reads just as well, the reading does not come from the book.",
    "where": [
     "COMMUNITY.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-plantnames",
@@ -8830,7 +9049,8 @@
    "where": [
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "on hold"
   },
   {
    "id": "o-jarkeys",
@@ -8840,7 +9060,8 @@
    "where": [
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "dropped"
   },
   {
    "id": "o-rowsum",
@@ -8849,7 +9070,8 @@
    "text": "A recipe need not name its plants, except one that needs its own instructions. Then passages beside a jar should share an instruction, and a passage that names a plant should differ from the rest. Few cases, so it needs a proof on made-up books first.",
    "where": [
     "BACKLOG.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-round39",
@@ -8858,7 +9080,8 @@
    "text": "Dropped after the outside review. Run the fast key search on the book, with keys built like real ones of the 1400s. It starts only when the program finds hidden keys in made-up books. Scrambled text gets the same number of tries.",
    "where": [
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "dropped"
   },
   {
    "id": "o-round40",
@@ -8867,7 +9090,8 @@
    "text": "Look for one key that puts the name of the thing drawn, such as a plant or a star sign, on its own page, for many pages at once. Names dealt to the wrong pages show what luck gives.",
    "where": [
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "on hold"
   },
   {
    "id": "i-channel",
@@ -8906,7 +9130,8 @@
     "ROUND44-REVIEW.md",
     "NEXT-ROUNDS.md",
     "LISTS.md"
-   ]
+   ],
+   "state": "next"
   },
   {
    "id": "o-path1",
@@ -8917,7 +9142,8 @@
     "PATH.md",
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "done"
   },
   {
    "id": "o-path2",
@@ -8928,7 +9154,8 @@
     "ROUND47-RESULT.md",
     "ROUND38-RESULT.md",
     "ROUND36-FINDER.md"
-   ]
+   ],
+   "state": "part of another round"
   },
   {
    "id": "o-path3a",
@@ -8939,7 +9166,8 @@
     "PATH.md",
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "only if something is found"
   },
   {
    "id": "o-path3b",
@@ -8950,19 +9178,21 @@
     "PATH.md",
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-path4",
    "kind": "task",
    "name": "Round 46: one no-message method that predicts new counts",
-   "text": "Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It must say beforehand what new counts will show. It fails if it misses its own predictions.",
+   "text": "The writer is built. It matches 79 of 84 published habits, and it has not been run against the manuscript. It must say beforehand what new counts will show. First the check must be mended: only 46 of 100 of its own books pass on both typings.",
    "where": [
     "PATH.md",
     "the goal page",
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "next"
   },
   {
    "id": "o-farpairs",
@@ -8972,7 +9202,8 @@
    "where": [
     "PATH.md",
     "BACKLOG.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-round31",
@@ -8983,7 +9214,8 @@
     "PATH.md",
     "BACKLOG.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-pairlist",
@@ -8994,7 +9226,8 @@
     "BACKLOG.md",
     "PATH.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "o-round36",
@@ -9007,7 +9240,8 @@
     "BACKLOG.md",
     "NEXT-ROUNDS.md",
     "ROUND36-FINDER.md"
-   ]
+   ],
+   "state": "done"
   },
   {
    "id": "t-round37",
@@ -9206,7 +9440,8 @@
    "text": "The zodiac pages are where a picture tells us the subject with least doubt. Look for one key that puts the right star sign or month on its own page, using all the zodiac pages and more kinds of code than before. Names dealt to the wrong pages show what luck gives.",
    "where": [
     "BACKLOG.md"
-   ]
+   ],
+   "state": "on hold"
   },
   {
    "id": "o-rankscore",
@@ -9216,7 +9451,8 @@
    "where": [
     "BACKLOG.md",
     "the word cube"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "f-labeltext",
@@ -9242,7 +9478,8 @@
     "BACKLOG.md",
     "PATH.md",
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-blindrecount",
@@ -9251,7 +9488,8 @@
    "text": "Count jars, rows, drawings and passages on the open recipe pages, with the writing covered. Done in part: two separate counts of all four, and a third of drawings and writings, but in the first two the writing was not covered. Six of 13 models said this would change their mind most.",
    "where": [
     "BACKLOG.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "o-herbalproof",
@@ -9260,7 +9498,8 @@
    "text": "Prove the test on a readable European herbal of the 1400s, with its pictures shuffled as a control that must give nothing. Done in part: it was proven on a herbal of 1633 instead, with its captions disguised step by step. The 1400s herbal is not done.",
    "where": [
     "BACKLOG.md"
-   ]
+   ],
+   "state": "not planned yet"
   },
   {
    "id": "s-pl-petersen",
@@ -10670,12 +10909,13 @@
   {
    "id": "o-twinbooks",
    "kind": "task",
-   "name": "Next: put small private languages into the second finder",
-   "text": "The books in natural sentences are made, and they can hide from the first finder. They now go into the proof of Round 51 and the books for the second finder (Round 50).",
+   "name": "Small private languages, ready for the next rounds",
+   "text": "Books in natural sentences are made, and they can hide from the first finder. They went into the proof of Round 51 and go into Round 55.",
    "where": [
     "WORD-GRAPH.md",
     "BACKLOG.md"
-   ]
+   ],
+   "state": "done"
   },
   {
    "id": "t-replica",
@@ -10867,7 +11107,8 @@
    "text": "A picture sheet with 27 questions is ready, with all writing covered. A person matches small plants to big ones.",
    "where": [
     "NEXT-ROUNDS.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "f-halfalike",
@@ -11024,7 +11265,8 @@
    "where": [
     "weights/model.json",
     "ROUND54-STOPPED.md"
-   ]
+   ],
+   "state": "waiting for people"
   },
   {
    "id": "t-round54",
@@ -11052,6 +11294,47 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "o-round55",
+   "kind": "task",
+   "name": "Round 55: which kinds of message could still hide?",
+   "text": "Hide real texts in made-up books by many methods, give the books the manuscript's habits and loose spaces, and measure the word order left. Kinds that leave clearly more than the manuscript would have shown. The manuscript's scores are known already, so this is not blind.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-round56",
+   "kind": "task",
+   "name": "Round 56: a strong AI model looks for our mistakes",
+   "text": "It reads the word model, this map and the result of Round 55, and looks for faults and new questions. Each fault is checked before the next run on the book.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-round50",
+   "kind": "task",
+   "name": "Round 50: a second finder, for the kinds still open",
+   "text": "Built only for the kinds of message that Round 55 says could still hide. It must pass on sealed made-up books, with at most 1 false alarm in 10 on empty books made by others, before it runs once on the book.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-round57",
+   "kind": "task",
+   "name": "Round 57: write the answer",
+   "text": "Say which kinds of message are ruled out, how firmly, and which stay open. The four sealed leaves are used once, as the last check, if there is a claim they can test.",
+   "where": [
+    "NEXT-ROUNDS.md",
+    "the goal page"
+   ],
+   "state": "next"
   }
  ],
  "links": [
@@ -21218,6 +21501,102 @@
    "type": "explains",
    "to": "o-onetwo",
    "why": "It is why the pairs are still open."
+  },
+  {
+   "from": "o-round55",
+   "type": "still open",
+   "to": "q-main",
+   "why": "It would turn 'no message found' into a list of kinds."
+  },
+  {
+   "from": "o-round50",
+   "type": "still open",
+   "to": "q-main",
+   "why": "It looks for the messages that could still be there."
+  },
+  {
+   "from": "o-round57",
+   "type": "still open",
+   "to": "q-main",
+   "why": "It is the answer itself, as far as it goes."
+  },
+  {
+   "from": "o-round55",
+   "type": "uses",
+   "to": "t-round52",
+   "why": "Its measure, unchanged."
+  },
+  {
+   "from": "o-round55",
+   "type": "uses",
+   "to": "t-round53",
+   "why": "Its measure, unchanged."
+  },
+  {
+   "from": "o-round55",
+   "type": "still open",
+   "to": "i-loosecode",
+   "why": "Loose codes are the closest to the mark."
+  },
+  {
+   "from": "o-round55",
+   "type": "still open",
+   "to": "i-twins",
+   "why": "Small private languages are on its list."
+  },
+  {
+   "from": "o-round55",
+   "type": "uses",
+   "to": "o-twinbooks",
+   "why": "Those made-up books go in."
+  },
+  {
+   "from": "o-round56",
+   "type": "uses",
+   "to": "o-round55",
+   "why": "It reads that result."
+  },
+  {
+   "from": "o-round56",
+   "type": "uses",
+   "to": "d-wordmodel",
+   "why": "The file is written for this."
+  },
+  {
+   "from": "o-round50",
+   "type": "uses",
+   "to": "o-round55",
+   "why": "It takes the kinds left open."
+  },
+  {
+   "from": "o-round50",
+   "type": "uses",
+   "to": "o-path4",
+   "why": "It takes the better made-up books."
+  },
+  {
+   "from": "o-round50",
+   "type": "uses",
+   "to": "o-path2",
+   "why": "It is the finder that task asks for."
+  },
+  {
+   "from": "o-round57",
+   "type": "uses",
+   "to": "o-round50",
+   "why": "Its result goes into the answer."
+  },
+  {
+   "from": "o-round57",
+   "type": "uses",
+   "to": "o-smallwords",
+   "why": "Its result goes into the answer."
+  },
+  {
+   "from": "o-round57",
+   "type": "uses",
+   "to": "o-path4",
+   "why": "Its result goes into the answer."
   }
  ]
 }

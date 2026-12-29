@@ -1,10 +1,12 @@
 # Where we are and what is next
 
-*Updated 28 December 2026 (UTC). The one-page progress note. The full list of everything tried is in
+*Updated 29 December 2026 (UTC). The one-page progress note. The full list of everything tried is in
 [SUMMARY.md](SUMMARY.md).*
 
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
+
+**Next (29 December 2026):** Round 55 asks which kinds of message could still hide in a book that scores like this one. It uses made-up books only. Then a strong AI model looks for our mistakes (56), common words (49), the no-message method (46), a second finder (50), and the answer (57). None of these needs other people. The full plan is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 28 December 2026: Round 35, the 13 models again with the hard goal only ([ROUND35.md](ROUND35.md)). All 13 say: aim to show there is no message, of kinds listed beforehand, and none thinks the book can be read with what we have. The way there is a message finder that works on books made to look like this one. The path is redrawn ([PATH.md](PATH.md)). Round 36, the finder, is being built.
 

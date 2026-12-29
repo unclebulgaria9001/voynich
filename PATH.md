@@ -19,6 +19,8 @@
 | **3b. If it finds nothing** | Say so, for the kinds it was proven on only | - |
 | **4. One no-message method** | Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It says beforehand what new counts will show | It misses its own predictions |
 
+**Where we are (29 December 2026):** steps 1, 2 and 3b are done for the plainest kinds of message. Round 55 works out which kinds are still open, and Round 46 is step 4.
+
 The rounds, in order, are in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 ## The second road: the pictures (Round 31)

@@ -53,6 +53,8 @@ article.sg-card ul { margin: 0; padding-left: 20px; }
 article.sg-card li { margin: 2px 0; }
 
 /* start */
+.rounds { padding-left: 24px; margin: 8px 0; }
+.rounds li { margin: 8px 0; }
 .wordmodel { text-decoration: none; margin-top: 12px; }
 .lede { font-size: calc(var(--sg-scale-lg) * 1rem); }
 .start h1 { font-size: calc(var(--sg-scale-xl) * 1rem); margin-bottom: 8px; }

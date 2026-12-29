@@ -21,7 +21,7 @@ PARTS = HERE / "parts"
 KINDS = {
     "question": "Questions", "idea": "Ideas", "finding": "Findings", "test": "Tests of ours",
     "maker": "Text makers and ciphers", "source": "Sources", "page": "Pages and drawings",
-    "book": "Look-alike books", "dataset": "Data", "task": "Open tasks",
+    "book": "Look-alike books", "dataset": "Data", "task": "Tasks",
 }
 TYPES = {
     "supports", "argues against", "tests", "found by", "explains", "looks like", "repeats", "corrects", "uses",
@@ -33,7 +33,7 @@ FOUND_BY = {"us", "others", "us and others", "our reading of others"}
 NEEDS = {
     "question": ["answer"], "idea": ["stance", "status"], "test": ["result", "tries", "rows", "status"],
     "finding": ["sure", "status", "found_by", "person_checked"], "source": ["url", "date", "read", "source_type"],
-    "maker": ["status"],
+    "maker": ["status"], "task": ["state"],
 }
 PRIVATE = re.compile(r"[A-Za-z]:[\\/](?!/)|/c/|\\Users\\|/home/|/Users/|localhost|@\w+\.\w+", re.I)
 
