@@ -112,6 +112,7 @@
    "ideas table": "../model/ideas.csv",
    "PLANT-NAMES.md": "../PLANT-NAMES.md",
    "LOOSE-CODE.md": "../LOOSE-CODE.md",
+   "replica/README.md": "../replica/README.md",
    "ROUND48-RESULT.md": "../ROUND48-RESULT.md",
    "ROUND48-PLAN.md": "../ROUND48-PLAN.md",
    "plant name sources": "../data/plants/README.md"
@@ -920,7 +921,9 @@
   {"id": "f-loosewords", "kind": "finding", "name": "A loose code makes too many different words", "text": "Loosened made-up books had 10,000 to 23,000 different words. The manuscript has about 8,000. So a loose code fits only if the plain text used far fewer different words than our real books do.", "number": "10,000 to 23,000, against about 8,000", "sure": "fair", "status": "ok", "where": ["LOOSE-CODE.md"], "found_by": "us", "person_checked": "no"},
   {"id": "i-loosecode", "kind": "idea", "name": "A word code used loosely", "text": "A reader's idea. Every real word gets a made-up word of any length, with no letter matching a letter. The writer has several for one word, or forgets and makes up a new one.", "stance": "Open. Our finder can miss it. It makes more different words than the manuscript has, unless the plain text used few words.", "where": ["LOOSE-CODE.md", "BACKLOG.md"], "status": "ok"},
   {"id": "i-twins", "kind": "idea", "name": "A small private language, learned by heart", "text": "A reader's idea. Some twins make up a language of their own. It would have few words, no written key, and spelling that wanders.", "stance": "Open and not tested. Few words with many spellings could add up to the number of different words in the manuscript.", "where": ["LOOSE-CODE.md", "BACKLOG.md"], "status": "ok"},
-  {"id": "o-twinbooks", "kind": "task", "name": "Next: made-up books in a small private language", "text": "Make books with few real words, each spelt in many ways, until there are about 8,000 different words. Then ask if they have the manuscript's habits, and if our finder can see them.", "where": ["BACKLOG.md", "LOOSE-CODE.md"]}
+  {"id": "o-twinbooks", "kind": "task", "name": "Next: made-up books in a small private language", "text": "Make books with few real words, each spelt in many ways, until there are about 8,000 different words. Then ask if they have the manuscript's habits, and if our finder can see them.", "where": ["BACKLOG.md", "LOOSE-CODE.md"]},
+  {"id": "t-replica", "kind": "test", "name": "A made-up copy of the whole book, with a thesaurus", "text": "The shape of 218 pages, filled with invented remedies. Each idea has several words and many spellings. The manuscript's words were not read.", "result": "With about 8,000 different words, as in the manuscript, the made-up copy scores over 30. The manuscript scores about 1.", "tries": 0, "rows": [], "where": ["replica/README.md"], "status": "ok"},
+  {"id": "f-replica", "kind": "finding", "name": "A small private language is easier to see, not harder", "text": "146 ideas, with 4 code words each and loose spelling, make about 8,500 different words but still score over 30. The text repeats stock sentences, which pushes the score up, so this is not a fair last word.", "number": "32 to 34, against about 1", "sure": "weak", "status": "ok", "where": ["replica/README.md"], "found_by": "us", "person_checked": "no"}
  ],
  "links": [
   {"from": "i-language", "type": "explains", "to": "q-main", "why": "One of the main answers people give."},
@@ -2564,6 +2567,11 @@
   {"from": "f-loosewords", "type": "supports", "to": "i-twins", "why": "Only a little: a language of few words would get round this limit."},
   {"from": "o-twinbooks", "type": "still open", "to": "i-twins", "why": "No such book has been made yet."},
   {"from": "o-twinbooks", "type": "still open", "to": "i-loosecode", "why": "It tries a loose code on a text of few words."},
-  {"from": "o-twinbooks", "type": "still open", "to": "q-main", "why": "A finder must see such books before it can rule them out."}
+  {"from": "o-twinbooks", "type": "still open", "to": "q-main", "why": "A finder must see such books before it can rule them out."},
+  {"from": "t-replica", "type": "tests", "to": "i-twins", "why": "It builds a book from a small stock of ideas."},
+  {"from": "t-replica", "type": "uses", "to": "t-round48", "why": "The same frozen finder."},
+  {"from": "f-replica", "type": "found by", "to": "t-replica", "why": "Measured on three books for each setting."},
+  {"from": "f-replica", "type": "argues against", "to": "i-twins", "why": "Only a little, because the text is made of stock sentences."},
+  {"from": "o-twinbooks", "type": "uses", "to": "t-replica", "why": "The next books need natural sentences in place of stock ones."}
  ]
 }

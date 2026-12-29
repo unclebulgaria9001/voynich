@@ -26,7 +26,7 @@ We took the 14 word-code books of Round 48's trial and loosened them step by ste
 
 - **A loose word code is still possible.** With 4 code words for each word, or a new one made up half the time, some books score as low as the manuscript.
 - **The number of different words is a limit.** The manuscript has about 8,000. Loose codes swell that number, to 12,000 and more here. So a loose code fits only if the plain text used far fewer different words than our Latin and Italian books do. We have not tried such a text yet.
-- **A second idea from the same reader fits that:** a small private language, spoken and learned by heart, as some twins make up. It would have few words, no written key, and spelling that wanders.
+- **A second idea from the same reader fits that:** a small private language, spoken and learned by heart, as some twins make up. It would have few words, no written key, and spelling that wanders. A first made-up copy of that kind was easy for the finder to see ([replica/](replica/README.md)).
 
 ## Limits
 

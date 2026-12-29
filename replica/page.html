@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The made-up copy</title>
+<style>
+:root{--bg:#080a10;--pan:#121520;--line:#2c3148;--ink:#ecf0f8;--dim:#a9b2c8;--cy:#00d4ff;--ye:#ffd60a;--ma:#ff6ad5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif}
+header{background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;z-index:2}
+.warn{color:var(--bg);background:var(--ye);border-radius:8px;padding:6px 12px;font-weight:700;display:inline-block}
+h1{font-size:22px;margin:8px 0}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+button,select{font:inherit;font-size:16px;color:var(--ink);background:var(--pan);border:2px solid var(--line);border-radius:10px;padding:7px 13px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--cy);color:var(--cy)}button[aria-pressed=true]::before{content:"✓ "}
+button:focus-visible,select:focus-visible,.w:focus-visible{outline:3px solid var(--ye);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;max-width:1240px;margin:0 auto;padding:16px}
+.page{background:#efe4c6;color:#33260f;border-radius:12px;padding:20px}.l{display:flex;gap:10px;margin:0 0 2px}.n{color:#75643f;font-size:13px;min-width:30px;text-align:right;padding-top:4px}
+.p{margin-top:16px}.w{background:none;border:0;padding:0 2px;margin:0 5px 0 0;color:inherit;font:inherit;min-height:0;display:inline;border-bottom:3px solid transparent;border-radius:3px}
+.w:hover,.w.on{background:#ffd60a;color:#000}.w.s{border-bottom-color:#0089b0}.lab{display:inline-block;margin:6px 8px 0 40px;border:2px dashed #b0148a;border-radius:8px;padding:2px 10px}.lab small{color:#7d0f62;font-size:13px}
+aside{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:16px;align-self:start;position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+label{display:block;margin:8px 0;font-size:16px}output{color:var(--ye);font-weight:700}input[type=range]{width:100%;height:32px;accent-color:var(--cy)}input:focus-visible{outline:3px solid var(--ye)}hr{border:0;border-top:1px solid var(--line);margin:14px 0}.w.m{border-bottom:3px dotted #b0148a}aside h2{overflow-wrap:anywhere}aside h2{margin:0 0 6px;color:var(--ye);font-size:21px}aside h3{margin:12px 0 2px;color:var(--cy);font-size:16px}aside p{margin:2px 0}.dim{color:var(--dim);font-size:15px}
+@media(max-width:860px){main{grid-template-columns:1fr;padding:10px}aside{position:sticky;bottom:0;top:auto;order:2;max-height:46vh;overflow:auto;display:flex;flex-direction:column}#card{order:-1}aside hr{display:none}.page{padding:12px}}
+</style></head><body>
+<header><span class="warn">MADE UP. This is not a reading of the manuscript.</span>
+<h1 id="t"></h1><p class="dim" id="facts" style="margin:0"></p>
+<div class="row"><button id="prev">Page before</button><select id="pick" aria-label="Choose a page"></select><button id="next">Next page</button></div>
+<div class="row" id="langs"></div></header>
+<main><section class="page" id="page"></section>
+<aside><h2>Levers</h2>
+<label>Words for one thing <output id="on"></output><input type="range" id="n" min="1" max="12" value="1"></label>
+<label>Bad spelling <output id="obad"></output><input type="range" id="bad" min="0" max="100" step="5" value="0"></label>
+<label>Each scribe keeps to favourites <output id="oown"></output><input type="range" id="own" min="0" max="100" step="5" value="0"></label>
+<p id="count" aria-live="polite"></p><button id="reset">Start again</button><hr><div id="card"></div></aside></main>
+<script>
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),L=[...D.languages,"In code"],CODES=12,WAYS=30;
+let st={p:0,l:0,n:1,bad:0,own:0},one={},every={},on=null;
+const SY=["gu","bo","mi","ta","ve","ko","lu","ra","si","no","pe","du","fa","zi","we","ho"];
+const SOUND=[["ph","f"],["ck","k"],["ee","ea"],["y","i"],["c","k"],["u","v"],["ll","l"],["tt","t"],["i","y"],["th","t"],["s","z"],["e",""],["o","oo"],["a","aa"]];
+const small=new Set(D.groups.small),GROUP={};for(const g in D.groups)for(const c of D.groups[g])GROUP[c]=g;GROUP.put="do";
+const NAMES={Lf:"by a small plant",Lc:"on a jar",Ls:"by a star",Lz:"by a zodiac figure",Ln:"by a bathing figure",Lt:"by a tube or pool"};
+function hash(x){let h=2166136261;for(let i=0;i<x.length;i++)h=Math.imul(h^x.charCodeAt(i),16777619);h^=h>>>13;h=Math.imul(h,1540483477);return(h^h>>>15)>>>0}
+const part=x=>hash(x)/4294967296;
+function code(c,k){let h=hash(c+"|"+k),s="";for(let i=0;i<2+h%2;i++)s+=SY[(h>>>(4+i*5))%16];return s}
+const words=c=>st.l==4?Array.from({length:CODES},(_,k)=>code(c,k)):D.words[c][st.l].map(w=>w[0]);
+function wrong(w,k){if(!k)return w;if(st.l==4){const q=k%w.length,z="abdefghiklmnoprstuvwz"[hash(w+k)%21];return k%3==0?w.slice(0,q)+z+w.slice(q):k%3==1?w.slice(0,q)+z+w.slice(q+1):w.slice(0,q)+w.slice(q+1)}const can=SOUND.filter(x=>w.slice(1).includes(x[0]));const j=(k-1)%(can.length+1);if(j<can.length)return w[0]+w.slice(1).replace(can[j][0],can[j][1]);const q=1+k%Math.max(1,w.length-1);return w.slice(0,q)+w[q-1]+w.slice(q)}
+// the three sides of one word place: meaning, which word, which spelling (0 is the good one)
+function sides(at,c0,scribe){const o={...(every[c0]||{}),...(one[at]||{})},c=o.c||c0,ws=words(c),n=Math.min(st.n,ws.length);
+ let k=part(at+"k")*100<st.own?hash(scribe+"|"+c0)%n:Math.floor(part(at+"w")*n);if(o.k!=null)k=Math.min(o.k,ws.length-1);
+ const b=o.b!=null?o.b:part(at+"b")*100<st.bad?1+hash(at+"s")%WAYS:0;return{c,k,b,ws,text:wrong(ws[k],b)}}
+function each(p,f){p.lines.forEach((l,i)=>{for(let j=2;j<l.length;j++)f(p.page+"."+i+"."+j,l[j][0],i,j)})}
+function draw(){const p=D.pages[st.p];$("t").textContent="Page "+p.page+": "+p.about+(p.why=="people agree"?" (people agree on this plant)":p.why=="topic"?"":" (plant picked by chance)");
+ $("facts").textContent=`Leaf ${p.leaf} · gathering ${p.gathering||"not known"} · scribe ${p.scribe||"not known"} · writing style ${p.style||"not known"}`;
+ $("pick").value=st.p;const box=$("page");box.textContent="";
+ p.lines.forEach(([s,kind,...ws],i)=>{const lab=kind[0]=="L",d=document.createElement("div");d.className=lab?"lab":"l"+(s?" p":"");
+  if(!lab){const e=document.createElement("span");e.className="n";e.textContent=i+1;d.append(e)}
+  const t=document.createElement("div");ws.forEach((x,j)=>{const at=p.page+"."+i+"."+(j+2),w=document.createElement("button"),v=sides(at,x[0],p.scribe);w.className="w"+(small.has(v.c)?" s":"")+(one[at]||every[x[0]]?" m":"")+(on&&on.at==at?" on":"");w.textContent=v.text;w.onclick=()=>{on={at,c0:x[0],scribe:p.scribe};draw();card()};t.append(w)});
+  d.append(t);if(lab){const m=document.createElement("small");m.textContent=NAMES[kind]||"by a drawing";d.append(m)}box.append(d)});
+ [...$("langs").children].forEach((b,i)=>b.setAttribute("aria-pressed",i==st.l));
+ $("on").textContent=st.n;$("obad").textContent=st.bad+" in 100";$("oown").textContent=st.own+" in 100";for(const k of["n","bad","own"])$(k).value=st[k];
+ const seen=new Set();let all=0;D.pages.forEach(q=>each(q,(at,c)=>{seen.add(sides(at,c,q.scribe).text);all++}));
+ $("count").textContent=`Whole copy: ${seen.size.toLocaleString("en")} different words. The manuscript has about 8,000.`}
+let wide=false,made=null;
+// the card is built once for a chosen word and then only refreshed, so a slider can be dragged
+function card(){const a=$("card");if(!on){made=null;a.innerHTML="<h2>Press a word</h2><p>Then slide it through the thesaurus.</p><p class=dim>Blue line: a small, common word such as <i>and</i>. Dashed box: a label beside a drawing. Dotted line: a word you have changed. Lines and labels are in the same order, and as long, as on the real page. The words are invented and turned one by one, so the grammar is rough.</p>";return}
+ if(made!==on){made=on;a.innerHTML='<h2></h2><label>Meaning: <output></output><input type="range" min="0"></label><label>Word for it: <output></output><input type="range" min="0"></label><label>Spelling: <output></output><input type="range" min="0"></label><button>Change it on every page</button>'+D.languages.map(()=>"<p class=dim></p>").join("");
+  const g=D.groups[GROUP[on.c0]],set=(k,x)=>{const o=wide?every[on.c0]=every[on.c0]||{}:one[on.at]=one[on.at]||{};if(wide)delete one[on.at];o[k]=x;if(k=="c")o.k=o.b=0;draw();card()};
+  const r=a.querySelectorAll("input");r[0].oninput=()=>set("c",g[+r[0].value]);r[1].oninput=()=>set("k",+r[1].value);r[2].oninput=()=>set("b",+r[2].value);
+  a.querySelector("button").onclick=()=>{wide=!wide;card()}}
+ const v=sides(on.at,on.c0,on.scribe),g=D.groups[GROUP[on.c0]],r=a.querySelectorAll("input"),o=a.querySelectorAll("output");
+ a.querySelector("h2").textContent=v.text;
+ [[g.length-1,Math.max(0,g.indexOf(v.c)),v.c],[v.ws.length-1,v.k,v.ws[v.k]],[Math.max(WAYS,v.b),v.b,v.b?"wrong, way "+v.b:"good"]].forEach(([m,x,t],q)=>{r[q].max=m;r[q].disabled=m<1;r[q].value=x;o[q].textContent=t});
+ a.querySelector("button").setAttribute("aria-pressed",wide);
+ a.querySelectorAll("p").forEach((e,q)=>e.textContent=D.languages[q]+": "+D.words[v.c][q].map(x=>x[0]).join(", "))}
+D.pages.forEach((p,i)=>$("pick").add(new Option(p.page+"  "+p.about,i)));
+L.forEach((x,i)=>{const b=document.createElement("button");b.textContent=x;b.onclick=()=>{st.l=i;draw();card()};$("langs").append(b)});
+const show=k=>{st.p=(k+D.pages.length)%D.pages.length;on=null;draw();card();scrollTo(0,0)};$("prev").onclick=()=>show(st.p-1);$("next").onclick=()=>show(st.p+1);$("pick").onchange=e=>show(+e.target.value);
+for(const k of["n","bad","own"])$(k).oninput=e=>{st[k]=+e.target.value;draw();card()};
+$("reset").onclick=()=>{one={};every={};st.n=1;st.bad=st.own=0;wide=false;draw();card()};
+const k=D.pages.findIndex(p=>p.page==location.hash.slice(1));show(k>=0?k:D.pages.findIndex(p=>p.page=="f9v"));
+</script></body></html>
