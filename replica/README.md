@@ -48,7 +48,7 @@ All 14 rows are in `scores.json`.
 - **Scribes with their own favourites make it easier still.** Each scribe's part repeats itself more.
 - **To hide, it needs 12 words for everything and bad spelling 3 times in 4.** Then it has nearly twice as many different words as the manuscript.
 
-**This does not rule the idea out.** Our text is made from about 25 stock sentences, so it repeats far more than a person would. That pushes the scores up. A fair test needs a small stock of words used in natural sentences.
+**This does not rule the idea out.** Our text is made from about 25 stock sentences, so it repeats far more than a person would. That pushes the scores up. A fair test needs a small stock of words used in natural sentences. **Done on 29 December 2026:** in natural sentences it can hide from this finder ([WORD-GRAPH.md](../WORD-GRAPH.md)).
 
 ## Run it again
 

@@ -506,3 +506,5 @@ Page photographs: on 28 December 2026 we downloaded the last 37 pictures we were
 Celsus, On Medicine (Latin), used in some made-up books: we kept no record of where our copy came from. The [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0141) holds a text that opens with the same words.
 
 The word cube (`cube/`): drawn with [three.js](https://threejs.org) (MIT licence), in the letters [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont) by the Braille Institute. Word places come from the typed copy by [Zandbergen and Landini](https://www.voynich.nu/transcr.html).
+
+Laying one graph of words over another (`src/word_match.py`, `src/round51_proof.py`): the FAQ method of Vogelstein and others, [Fast Approximate Quadratic Programming for Graph Matching](https://doi.org/10.1371/journal.pone.0121002), 2015, written again by us.
