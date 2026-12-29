@@ -409,6 +409,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [LABELREF.md](LABELREF.md) | Do the picture labels behave like names? Not of their section |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 pages. Data only |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
+| [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |
 | [PLANTS-AI.md](PLANTS-AI.md) | Plant names suggested by three AI models: candidates for a later test only |
 | [CRIB-RESULT.md](CRIB-RESULT.md) | The plant-name test result: nothing |
 | [ZODIAC-RESULT.md](ZODIAC-RESULT.md) | The zodiac-name test result: nothing in 48 runs |

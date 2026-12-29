@@ -1,0 +1,51 @@
+f17v | Dioscorea | black bryony | cough and chest | leaf, seed | lay on, boil
+f2r | Centaurea | knapweed | wounds | root, leaf | boil, drink
+f9v | Viola | violet / pansy | cough and chest | flower, leaf | boil, lay on
+f2v | Nymphaea | water lily | stops bleeding | root, leaf | lay on, crush
+f2v | Nymphoides | floating heart | not found in Gerard |  | 
+f5r | Paris | herb Paris | urine and stone | leaf, flower | boil, drink
+f25v | Plantago | plantain | stops bleeding | leaf, root | boil, lay on
+f1v | Atropa | deadly nightshade | purges | leaf, flower | lay on, crush
+f94r | Botrychium | moonwort | not found in Gerard |  | 
+f16r | Cannabis | hemp | stops bleeding | leaf, root | boil, drink
+f21r | Polygonum | knotweed | urine and stone | leaf, root | crush, lay on
+f46v | Tanacetum | feverfew | purges | leaf, flower | crush, drink
+f95r | Actaea | baneberry | not found in Gerard |  | 
+f32r | Prunella | self-heal | swellings | flower, leaf | boil, crush
+f17v | Smilax | smilax | urine and stone | root, leaf | boil, crush
+f24r | Silene | campion | women's courses | leaf, flower | drink, crush
+f6v | Ricinus | castor oil plant | purges | seed, leaf | boil, lay on
+f23r | Veronica | speedwell | swellings | leaf, flower | boil, drink
+f25r | Urtica | nettle | not found in Gerard |  | 
+f29v | Nigella | love-in-a-mist | women's courses | seed, leaf | drink, lay on
+f3v | Helleborus | hellebore | purges | root, leaf | boil, drink
+f18r | Aster | aster | purges | leaf, flower | boil, crush
+f42r | Arum | arum | sleep or poison | leaf, flower | boil, drink
+f54v | Solanum | bittersweet | sleep or poison | leaf, root | lay on, crush
+f95v | Fumaria | fumitory | urine and stone | root, leaf | boil, drink
+f13r | Petasites | butterbur | women's courses | leaf, root | drink, crush
+f18v | Malvaceae | hollyhock / mallow group | not found in Gerard |  | 
+f47r | Sempervivum | houseleek | not found in Gerard |  | 
+f16v | Eryngium | eryngo / sea holly | urine and stone | root, leaf | boil, drink
+f20r | Vaccinium | Bilberry | purges | leaf, flower | boil, drink
+f21r | Herniaria | rupturewort | urine and stone | leaf, seed | drink
+f32v | Campanula | rampion | purges | leaf, flower | 
+f34r | Astrantia | great masterwort | purges | root, seed | 
+f47v | Pulmonaria | lungwort | cough and chest | leaf, flower | boil, lay on
+f56r | Drosera | sundew | not found in Gerard |  | 
+f25r | Mercurialis | dog's mercury | purges | seed, leaf | boil, crush
+f42v | Aquilegia | columbine | purges | flower, leaf | crush
+f65v | Matricaria | chamomile | women's courses | leaf, flower | boil, lay on
+f5v | Geranium | cranesbill | wounds | leaf, flower | crush, drink
+f5v | Potentilla | cinquefoil | stops bleeding | leaf, root | drink, boil
+f6r | Reseda | white mignonette | cough and chest | leaf, flower | drink, lay on
+f7v | Persicaria | knotweed | swellings | leaf, seed | crush, lay on
+f41v | Coriandrum | coriander | swellings | leaf, seed | drink, boil
+f41v | Daucus | wild carrot | sleep or poison | seed, root | drink
+f93r | Helichrysum | everlasting | not found in Gerard |  | 
+uses: Counter({'purges': 10, 'not found in Gerard': 8, 'urine and stone': 6, 'cough and chest': 4, 'stops bleeding': 4, 'swellings': 4, "women's courses": 4, 'sleep or poison': 3, 'wounds': 2})
+146 plants in both herbals; Counter({'purges': 35, 'stops bleeding': 22, 'urine and stone': 21, 'cough and chest': 20, 'sleep or poison': 16, "women's courses": 13, 'wounds': 10, 'swellings': 9})
+44 pages, 0% of the names wrong: seen in 0 of 40 tries (2 expected by luck)
+44 pages, 50% of the names wrong: seen in 4 of 40 tries (2 expected by luck)
+146 pages, 0% of the names wrong: seen in 0 of 40 tries (2 expected by luck)
+146 pages, 50% of the names wrong: seen in 1 of 40 tries (2 expected by luck)
