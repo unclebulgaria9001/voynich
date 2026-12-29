@@ -38,7 +38,7 @@
 | **44** (done: [the review](ROUND44-REVIEW.md)) | Outside review by a strong AI model: is this still the best path, and what are the odds? | Checks the road | - | - |
 | **48** (done: [nothing for four plain kinds, cannot tell for the others](ROUND48-RESULT.md)) | What did the running text score? Same frozen finder, same two copies | B | - | - |
 | **51** (done: [cannot tell](ROUND51-RESULT.md)) | Do the two halves of the book have the same word map? | B | - | - |
-| **52** | Which known habits can make the halves alike: longer sign habits, places in the line, kinds of pages? | B | Made-up writers with each habit | A habit alone reaches the book's 0.14: then the word map says nothing about a message |
+| **52** (done: [nothing for word codes; close for the loosest](ROUND52-RESULT.md)) | Are the two halves still alike once the known habits are taken out? | B | - | - |
 | **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | B, and A a little | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | Word codes and those writers cannot be told apart |
 | **50** | A second finder. With the copies taken out first, does any order remain? | B, and A if it finds something | The better made-up books from 46, some with 2, 5 and 10 words in 100 spoilt beyond repair | More than 1 false alarm in 10 on empty books made by others |
 | **45** | Try to read what was found. Fix the method on one half, try it on the other | A | 38 to 42 find something | It reads no better than the same work on an empty book |

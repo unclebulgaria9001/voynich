@@ -65,7 +65,7 @@ An AI reviewer (Claude Fable 5.2) read the plan, the code and the result, and ma
 - **A word beside itself was counted.** Repeats can raise the score.
 - We found no error in the figures, and the rule was applied as written.
 
-Round 52 will take these causes out one at a time, on made-up books first.
+[Round 52](ROUND52-RESULT.md) took these causes out one at a time. Nearly half of the score went with the styles, sections and topics.
 
 ## Limits
 

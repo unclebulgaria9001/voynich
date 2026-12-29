@@ -33,7 +33,7 @@ A reader suggested it. Give every word weights for how it behaves. Then draw a l
 
 ## What spoiled it, and what we did
 
-- **Found after the run:** two writing styles with different word rates make the halves alike with no word order at all ([ROUND51-REVIEW.md](ROUND51-REVIEW.md)). Round 52 will work out chance inside each page.
+- **Found after the run:** two writing styles with different word rates make the halves alike with no word order at all ([ROUND51-REVIEW.md](ROUND51-REVIEW.md)). Round 52 worked out chance inside each page and took other habits out too. Then little is left: "nothing" ([ROUND52-RESULT.md](ROUND52-RESULT.md)).
 - All eight kinds of writer with no message were tried. Seven stay low. The "fitting writer", who has favourite pairs of words, does not.
 - In the manuscript the end of one word goes with the start of the next. That alone made the halves of a made-up book alike (0.42). It is now taken out first, and then such a book scores 0.00.
 - A book with few word pairs scores low by noise alone. All books are now cut to the same number of pairs.

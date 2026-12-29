@@ -119,7 +119,9 @@
    "plant name sources": "../data/plants/README.md",
    "ROUND51-PLAN.md": "../ROUND51-PLAN.md",
    "ROUND51-RESULT.md": "../ROUND51-RESULT.md",
-   "ROUND51-REVIEW.md": "../ROUND51-REVIEW.md"
+   "ROUND51-REVIEW.md": "../ROUND51-REVIEW.md",
+   "ROUND52-PLAN.md": "../ROUND52-PLAN.md",
+   "ROUND52-RESULT.md": "../ROUND52-RESULT.md"
   }
  },
  "nodes": [
@@ -10707,12 +10709,13 @@
    "id": "f-fullcode",
    "kind": "finding",
    "name": "A word code that lists every word is not ruled out",
-   "text": "It can score as low as 1.1, close to the manuscript's 1.0. The low ones are texts with many different words, as the manuscript has.",
+   "text": "It can score as low as 1.1, close to the manuscript's 1.0. The low ones are texts with many different words, as the manuscript has. Round 52, a different test, later said nothing for it.",
    "number": "8 of 26 under the mark",
    "sure": "fair",
    "status": "ok",
    "where": [
-    "ROUND48-RESULT.md"
+    "ROUND48-RESULT.md",
+    "ROUND52-RESULT.md"
    ],
    "found_by": "us",
    "person_checked": "no"
@@ -10900,6 +10903,37 @@
    "where": [
     "ROUND51-RESULT.md",
     "ROUND51-REVIEW.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "t-round52",
+   "kind": "test",
+   "name": "Round 52: are the halves still alike without the known habits?",
+   "text": "The word maps of the two halves again, with styles, topics, repeats, line places, sign ties and look-alikes taken out one after another. The mark held on 119 new made-up books. Run once on each typed copy.",
+   "result": "Nothing for word codes, sign groups and lists: 0.072 and 0.063, under the mark of 0.075. Firm for strict codes, weak for very loose ones.",
+   "tries": 1,
+   "rows": [
+    391
+   ],
+   "where": [
+    "ROUND52-RESULT.md",
+    "ROUND52-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-stripped",
+   "kind": "finding",
+   "name": "Little word order is left once habits are taken out",
+   "text": "Nearly half of the likeness of the halves came from writing styles, sections and topics. What is left is at the top edge of made-up books with no message. All 43 word codes that list every word score 0.27 or more.",
+   "number": "0.07 and 0.06",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND52-RESULT.md"
    ],
    "found_by": "us",
    "person_checked": "no"
@@ -20949,6 +20983,42 @@
    "type": "found by",
    "to": "t-round51",
    "why": "Found by a review of this test, and checked with its own program."
+  },
+  {
+   "from": "t-round52",
+   "type": "uses",
+   "to": "d-zl",
+   "why": "The main typed copy."
+  },
+  {
+   "from": "t-round52",
+   "type": "uses",
+   "to": "d-it",
+   "why": "The second typed copy."
+  },
+  {
+   "from": "t-round52",
+   "type": "tests",
+   "to": "q-main",
+   "why": "It rules out strict word codes, by its rule."
+  },
+  {
+   "from": "t-round52",
+   "type": "uses",
+   "to": "t-round51",
+   "why": "The same word maps, with habits taken out."
+  },
+  {
+   "from": "f-stripped",
+   "type": "found by",
+   "to": "t-round52",
+   "why": "Measured in this test of ours."
+  },
+  {
+   "from": "t-round52",
+   "type": "tests",
+   "to": "i-wordgraph",
+   "why": "The word graph of each half, compared."
   }
  ]
 }

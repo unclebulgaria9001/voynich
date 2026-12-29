@@ -9,7 +9,7 @@
 | Kind of message | Verdict |
 |---|---|
 | A word code that lists the common words and spells the rest in parts | **nothing** |
-| A word code that lists every word (added 29 December) | **cannot tell** |
+| A word code that lists every word (added 29 December) | **cannot tell** here; [Round 52](ROUND52-RESULT.md) says **nothing** |
 | Each letter written as a group of signs, with real spaces | **nothing** |
 | A list spread over lines | **nothing** |
 | A book full of message, in the ways our books hid it | **nothing** |
