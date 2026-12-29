@@ -1,0 +1,288 @@
+{
+ "no message": {
+  "ours": {
+   "books": 60,
+   "over any mark": 0,
+   "every other": 0,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 0
+  },
+  "others": {
+   "books": 100,
+   "over any mark": 2,
+   "every other": 0,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 1
+  },
+  "odd habits": {
+   "books": 60,
+   "over any mark": 7,
+   "every other": 0,
+   "down": 0,
+   "line starts": 4,
+   "few letters": 3,
+   "bursts": 0,
+   "k or t": 0
+  }
+ },
+ "message": {
+  "word code, one code word each": {
+   "books": 40,
+   "every other": 37,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 38,
+   "bursts": 39,
+   "k or t": 0,
+   "covered by": [
+    "every other",
+    "few letters",
+    "bursts"
+   ]
+  },
+  "word code, two code words each": {
+   "books": 40,
+   "every other": 30,
+   "down": 0,
+   "line starts": 2,
+   "few letters": 34,
+   "bursts": 37,
+   "k or t": 0,
+   "covered by": [
+    "bursts"
+   ]
+  },
+  "word code, four code words each": {
+   "books": 40,
+   "every other": 19,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 25,
+   "bursts": 25,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code, eight code words each": {
+   "books": 40,
+   "every other": 8,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 16,
+   "bursts": 16,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code, a new code word 1 time in 4": {
+   "books": 40,
+   "every other": 33,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 23,
+   "bursts": 35,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code, a new code word half of the time": {
+   "books": 40,
+   "every other": 19,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 8,
+   "bursts": 10,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code, a new code word 3 times in 4": {
+   "books": 40,
+   "every other": 1,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": []
+  },
+  "small language, 1,000 words, 1 in 4 misspelt": {
+   "books": 40,
+   "every other": 35,
+   "down": 0,
+   "line starts": 2,
+   "few letters": 36,
+   "bursts": 40,
+   "k or t": 1,
+   "covered by": [
+    "few letters",
+    "bursts"
+   ]
+  },
+  "small language, 300 words, four names, half misspelt": {
+   "books": 40,
+   "every other": 1,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 3,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": []
+  },
+  "small language, 300 words, twelve names, half misspelt": {
+   "books": 40,
+   "every other": 0,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": []
+  },
+  "list over several lines": {
+   "books": 40,
+   "every other": 40,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 40,
+   "bursts": 40,
+   "k or t": 0,
+   "covered by": [
+    "every other",
+    "few letters",
+    "bursts"
+   ]
+  },
+  "two-letter pieces, one code word each": {
+   "books": 40,
+   "every other": 40,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 40,
+   "bursts": 40,
+   "k or t": 3,
+   "covered by": [
+    "every other",
+    "few letters",
+    "bursts"
+   ]
+  },
+  "two-letter pieces, as many code words as the book has": {
+   "books": 40,
+   "every other": 34,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 40,
+   "bursts": 40,
+   "k or t": 0,
+   "covered by": [
+    "few letters",
+    "bursts"
+   ]
+  },
+  "two-letter pieces, word ends ignored, as many as the book has": {
+   "books": 40,
+   "every other": 26,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 27,
+   "bursts": 36,
+   "k or t": 0,
+   "covered by": [
+    "bursts"
+   ]
+  },
+  "a word for each letter, as many as the book has": {
+   "books": 40,
+   "every other": 1,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 25,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code, read down the columns": {
+   "books": 40,
+   "every other": 0,
+   "down": 40,
+   "line starts": 38,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": [
+    "down",
+    "line starts"
+   ]
+  },
+  "word code in every other word": {
+   "books": 40,
+   "every other": 38,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": [
+    "every other"
+   ]
+  },
+  "word code in the first word of each line": {
+   "books": 40,
+   "every other": 0,
+   "down": 9,
+   "line starts": 39,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": [
+    "line starts"
+   ]
+  },
+  "word code in runs, half of the book": {
+   "books": 40,
+   "every other": 24,
+   "down": 0,
+   "line starts": 2,
+   "few letters": 16,
+   "bursts": 34,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code in runs, a quarter of the book": {
+   "books": 40,
+   "every other": 6,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 4,
+   "bursts": 14,
+   "k or t": 0,
+   "covered by": []
+  },
+  "word code in runs, a tenth of the book": {
+   "books": 40,
+   "every other": 1,
+   "down": 0,
+   "line starts": 0,
+   "few letters": 1,
+   "bursts": 0,
+   "k or t": 0,
+   "covered by": []
+  },
+  "spelling choice, k or t": {
+   "books": 40,
+   "every other": 0,
+   "down": 0,
+   "line starts": 1,
+   "few letters": 0,
+   "bursts": 0,
+   "k or t": 36,
+   "covered by": [
+    "k or t"
+   ]
+  }
+ },
+ "passes": false
+}
