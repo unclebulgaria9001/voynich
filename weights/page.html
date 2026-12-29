@@ -46,6 +46,7 @@ svg.map text { font: 700 13px var(--sg-font); text-anchor: middle; dominant-base
 .pick .sg-field { margin: 0; flex: 1 1 130px; }
 .rows { display: flex; flex-wrap: wrap; gap: 6px; }
 .rows button { min-height: var(--sg-press); }
+details { border-bottom: 1px solid var(--plain-line); } summary { cursor: pointer; padding: 10px 0; max-width: 70ch; }
 </style>
 </head>
 <body class="sg-page">
@@ -79,6 +80,12 @@ svg.map text { font: 700 13px var(--sg-font); text-anchor: middle; dominant-base
   <p class="dim" id="means"></p>
   <h3>Most</h3><div class="rows" id="most"></div>
   <h3>Least</h3><div class="rows" id="least"></div>
+  <h2>Letters with flair, and what they could be</h2>
+  <p>Some letters are drawn with extra flair: a long bar, extra curls, or a doubled loop. Tap a word above to see if it opens paragraphs that way.</p>
+  <p id="flairs"></p>
+  <h3>Ideas from research</h3>
+  <p class="dim">None of these is proved to carry a message. Each says how strong its evidence is, in our AI's judgement. Tap one to open it. Letters such as p, f, t and k are only the names typists use for signs. Nobody knows their sounds.</p>
+  <div id="ideas"></div>
   <h2>What is done and what is next</h2>
   <div id="rounds"></div>
   <p>The full order is on the <a href="../graph/index.html">big map</a>.</p>
@@ -131,7 +138,7 @@ function choose(n) {
     '<div class="pick"><div class="sg-field"><label for="number">Go to word (1 to ' + W.length + ')</label><input id="number" type="number" inputmode="numeric" min="1" max="' + W.length + '" value="' + n + '"></div><button type="button" class="sg-btn main" id="show">Show</button></div>' +
     "<h3>Often comes after it</h3>" + (after.length ? '<div class="rows">' + buttons(after.map(function (l) { return [l[1], l[2] + " times, chance " + l[3] + (l[4] ? ", also one word" : "")]; })) + "</div>" : '<p class="dim">' + none(n) + "</p>") +
     "<h3>Often comes before it</h3>" + (before.length ? '<div class="rows">' + buttons(before.map(function (l) { return [l[0], l[2] + " times, chance " + l[3] + (l[4] ? ", also one word" : "")]; })) + "</div>" : '<p class="dim">' + none(n) + "</p>") +
-    branches(n) + "<h3>Behaves most like</h3><div class=\"rows\">" + buttons(like(n)) + "</div><h3>Its twelve sides</h3>";
+    flair(n) + branches(n) + "<h3>Behaves most like</h3><div class=\"rows\">" + buttons(like(n)) + "</div><h3>Its twelve sides</h3>";
   S.forEach(function (s, i) {
     var v = w[FIRST + i], p = Math.min(50, Math.abs(v) / 6 * 50);
     h += '<div class="side"><span><b>' + s[1] + ":</b> " + tell(s, v, w) + '</span><div class="bar" aria-hidden="true"><i class="' + (v < 0 ? "less" : "more") + '" style="width:' + p + "%;left:" + (v < 0 ? 50 - p : 50) + '%"></i><b></b></div></div>';
@@ -163,6 +170,22 @@ function branch(name) {
   $("says").textContent = t + (name === "two" ? J + " of them are also written as one word somewhere in the book. Tap a word to see how it behaves." : "Here the " + D.leans.one + " pairs that lean to one word are joined first. Part of the drop comes from how the pairs were picked, so it proves nothing by itself.");
   drawMap(); choose(now); every();
 }
+function safe(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function times(n) { return n === 1 ? "once" : n === 2 ? "twice" : n + " times"; }
+function flair(n) {
+  var f = D.flair.words.filter(function (x) { return x[0] === n; })[0]; if (!f) return "";
+  var t = [];
+  if (f[1]) t.push("Opens a paragraph " + times(f[1]) + (f[2] ? ", drawn fancy " + times(f[2]) : "") + ".");
+  if (f[3]) t.push("Opens a paragraph under an extra tall sign " + times(f[3]) + (f[4] ? ", drawn fancy " + times(f[4]) : "") + ".");
+  if (f[6]) t.push("Typed with a rare sign " + times(f[6]) + ".");
+  return "<h3>Drawn with flair</h3><ul>" + t.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
+}
+function ideas() {
+  var p = D.flair.paragraphs, seen = p.plain + p.stretched + p.ornate + p.doubled + p["not tall"];
+  $("flairs").textContent = "Two AI lookers agreed on how the first letter is drawn in " + seen + " of " + p.all + " paragraphs. " + p.stretched + " are stretched, " + p.ornate + " have extra curls, and " + p.doubled + " is doubled. " + p["not looked at"] + " are not looked at yet, or their page could not be matched.";
+  $("ideas").innerHTML = D.flair["what it could be"].map(function (x) {
+    return "<details><summary><b>" + safe(x.idea) + "</b> <span class=\"dim\">(" + safe(x.kind) + ", " + safe(x["how strong"]) + ")</span></summary><p>About: " + safe(x.about) + ". " + safe(x.found) + "</p>" + (x["for"] ? "<p>For: " + safe(x["for"]) + "</p>" : "") + (x.against ? "<p>Against: " + safe(x.against) + "</p>" : "") + (x["test we could run"] ? "<p>A test we could run: " + safe(x["test we could run"]) + "</p>" : "") + "<p>From: <a href=\"" + safe(x.url) + "\">" + safe(x.source) + "</a></p></details>"; }).join("");
+}
 function branches(n) {
   var p = D.pairs.filter(function (x) { return x[0] === n || x[1] === n; }).sort(function (a, b) { return b[4] - a[4]; });
   if (!p.length) return "";
@@ -171,7 +194,7 @@ function branches(n) {
 }
 ["done with this model", "next"].forEach(function (k) { $("rounds").innerHTML += "<h3>" + (k === "next" ? "Next" : "Done") + "</h3><ul>" + D.guide[k].filter(function (x) { return x.indexOf("Round") === 0; }).map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>"; });
 $("made").textContent = "We counted " + D.total.toLocaleString("en") + " words on " + D.pages + " open pages. Of " + D.different.toLocaleString("en") + " different words, the " + W.length + " used 5 times or more are listed. The pages kept back for a last test are left out.";
-stand(); branch("two");
+stand(); branch("two"); ideas();
 </script>
 </body>
 </html>

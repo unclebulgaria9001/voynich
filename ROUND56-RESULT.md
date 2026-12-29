@@ -20,7 +20,7 @@
 ## What we do not agree with
 
 - **"The books that were counted are the easy half"** (Fable 5). A fair worry, but 15 of 16 dropped books still showed when scored with fewer pairs. The very loosest codes stay "not tested".
-- **"Message books get fewer split words, and that lifts their score"** (Fable 5). On 72 practice books with no message, the score hardly moved when we split none, a few or many words: the middle stayed between 0.01 and 0.02. We did not try it on books with a message.
+- **"Message books get fewer split words, and that lifts their score"** (Fable 5). On 12 practice books with no message, each made with six rates of split words from none to 1 in 5, the score hardly moved: the middle stayed between 0.01 and 0.02. We did not try it on books with a message.
 
 ## What they said about the new finder
 

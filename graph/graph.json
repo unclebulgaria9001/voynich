@@ -11217,7 +11217,7 @@
    "id": "d-wordmodel",
    "kind": "dataset",
    "name": "The word model",
-   "text": "Which of the 150 commonest words stand side by side, and how 828 words behave on twelve sides. Made for AI to read first (model.json). Each doubtful pair has two branches: one word, or two. Words are numbers, with no meaning.",
+   "text": "Which of the 150 commonest words stand side by side, and how 828 words behave on twelve sides. Made for AI to read first (model.json). Each doubtful pair has two branches: one word, or two. It also says which words are drawn with flair and what that could be. Words are numbers, with no meaning.",
    "where": [
     "weights/model.json",
     "The word model",
@@ -11365,6 +11365,147 @@
     "ROUND56-RESULT.md"
    ],
    "status": "ok"
+  },
+  {
+   "id": "i-flair",
+   "kind": "idea",
+   "name": "Letters with flair could mean something",
+   "text": "Some letters have long bars, extra curls or doubled loops. They could be decoration, a paragraph mark, a scribe's habit, or a hidden sign. The word model lists 25 readings of this from research, each with its evidence.",
+   "stance": "Open. The best evidence points to place on the page and habit. Nobody we found has tested fancy against plain letters as a hidden code.",
+   "where": [
+    "The word model",
+    "weights/README.md"
+   ],
+   "status": "ok",
+   "url": "https://unclebulgaria9001.github.io/voynich/weights/"
+  },
+  {
+   "id": "f-topsigns",
+   "kind": "finding",
+   "name": "Two tall signs belong to first lines",
+   "text": "Most uses of two one-legged tall signs are in the first line of a paragraph, for three scribes alike. The usual reason given, room to decorate, is not tested. An AI added these up from the paper's tables.",
+   "number": "about 80 in 100, against 17 to 24 in 100 for the other two",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "weights/README.md"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-notredrawn",
+   "kind": "finding",
+   "name": "They are not just the common tall signs redrawn",
+   "text": "One small sign often follows the two common tall signs and almost never follows the one-legged ones. A plain change of shape would not do that.",
+   "number": "13 to 37 in 100, against almost none",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "weights/README.md"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-curlplace",
+   "kind": "finding",
+   "name": "The curl on the joined sign is not random",
+   "text": "Words with the curl stand further left in the line than the same words without it. That is a habit of place, not a meaning.",
+   "number": "22 of 24 word pairs",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "weights/README.md"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-tallopeners",
+   "kind": "finding",
+   "name": "Nearly every paragraph starts with a tall sign",
+   "text": "Counted by hand on the first plant pages. Old books had paragraph marks with similar shapes.",
+   "number": "206 of 219 paragraphs",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "weights/README.md"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "s-stafford2022",
+   "kind": "source",
+   "name": "Stafford 2022, on tall signs",
+   "text": "Counted where each tall sign stands, for three scribes.",
+   "source_type": "paper",
+   "date": "2022",
+   "read": "Read by an AI, with the main figure checked on the page",
+   "url": "https://ceur-ws.org/Vol-3313/paper13.pdf",
+   "where": [
+    "weights/README.md"
+   ]
+  },
+  {
+   "id": "s-feaster2021",
+   "kind": "source",
+   "name": "Feaster 2021, on places in the line",
+   "text": "Compared pairs of words that differ by one sign, by where they stand.",
+   "source_type": "blog",
+   "date": "18 August 2021",
+   "read": "Read by an AI, with the main figure checked on the page",
+   "url": "https://griffonagedotcom.wordpress.com/2021/08/18/rightward-and-downward-in-the-voynich-manuscript/",
+   "where": [
+    "weights/README.md"
+   ]
+  },
+  {
+   "id": "s-pilcrows2016",
+   "kind": "source",
+   "name": "Voynich Portal 2016, on paragraph marks",
+   "text": "Set the tall openers beside paragraph marks from old books.",
+   "source_type": "blog",
+   "date": "11 March 2016",
+   "read": "Read by an AI, with the main figure checked on the page",
+   "url": "https://voynichportal.com/2016/03/11/more-about-those-puzzling-pilcrows/",
+   "where": [
+    "weights/README.md"
+   ]
+  },
+  {
+   "id": "t-flairmodel",
+   "kind": "test",
+   "name": "Which words are drawn with flair?",
+   "text": "A record, not a test with a mark. Two AI lookers, each alone, said how the first letter of a paragraph is drawn. The word model shows each word with and without that letter.",
+   "result": "They agree on 308 of 579 paragraphs: 74 stretched, 10 with extra curls, 1 doubled. Measuring the ink failed: it saw 3 of 55 stretched letters. Counts of long tails did not agree and were dropped.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "weights/README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "o-flairlook",
+   "kind": "task",
+   "name": "Look at every word for flair",
+   "text": "Only the first letters of paragraphs were looked at, and 237 of 579 have no usable record. Two lookers for each page, each alone, would mark every fancy letter.",
+   "where": [
+    "weights/README.md"
+   ],
+   "state": "not planned yet"
+  },
+  {
+   "id": "o-flairroom",
+   "kind": "task",
+   "name": "Do showy letters gather where there is room above?",
+   "text": "When the paragraph above ends in a short line, see if the one-legged tall signs stand under the blank part. The common tall signs are the comparison. A made-up proof and a published plan come first.",
+   "where": [
+    "weights/README.md"
+   ],
+   "state": "not planned yet"
   }
  ],
  "links": [
@@ -21645,6 +21786,96 @@
    "type": "corrects",
    "to": "t-round53",
    "why": "Favourite pairs can give the same result."
+  },
+  {
+   "from": "f-topsigns",
+   "type": "found by",
+   "to": "s-stafford2022",
+   "why": "Counted in this paper."
+  },
+  {
+   "from": "f-notredrawn",
+   "type": "found by",
+   "to": "s-stafford2022",
+   "why": "Counted in this paper."
+  },
+  {
+   "from": "f-curlplace",
+   "type": "found by",
+   "to": "s-feaster2021",
+   "why": "Counted in this post."
+  },
+  {
+   "from": "f-tallopeners",
+   "type": "found by",
+   "to": "s-pilcrows2016",
+   "why": "Counted in this post."
+  },
+  {
+   "from": "f-topsigns",
+   "type": "supports",
+   "to": "i-flair",
+   "why": "The place is no accident, whatever the reason."
+  },
+  {
+   "from": "f-notredrawn",
+   "type": "supports",
+   "to": "i-flair",
+   "why": "The showy form changes what follows it."
+  },
+  {
+   "from": "f-curlplace",
+   "type": "supports",
+   "to": "i-flair",
+   "why": "The curl follows a rule."
+  },
+  {
+   "from": "f-tallopeners",
+   "type": "supports",
+   "to": "i-flair",
+   "why": "It could be a paragraph mark."
+  },
+  {
+   "from": "f-opener",
+   "type": "supports",
+   "to": "i-flair",
+   "why": "The tall first sign could be an added mark."
+  },
+  {
+   "from": "t-flairmodel",
+   "type": "tests",
+   "to": "i-flair",
+   "why": "It records which letters are fancy."
+  },
+  {
+   "from": "t-flairmodel",
+   "type": "uses",
+   "to": "d-wordmodel",
+   "why": "The record is part of the word model."
+  },
+  {
+   "from": "i-flair",
+   "type": "uses",
+   "to": "d-wordmodel",
+   "why": "The readings from research are listed there."
+  },
+  {
+   "from": "o-flairlook",
+   "type": "still open",
+   "to": "i-flair",
+   "why": "We have only looked at first letters."
+  },
+  {
+   "from": "o-flairroom",
+   "type": "still open",
+   "to": "i-flair",
+   "why": "It would test the plain reason: room to decorate."
+  },
+  {
+   "from": "f-tallopeners",
+   "type": "repeats",
+   "to": "f-opener",
+   "why": "The same habit, counted by someone else."
   }
  ]
 }

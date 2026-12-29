@@ -360,3 +360,5 @@ Two more suggestions from this ledger are not rules yet: put one of the five gra
 AI wrote and ran this, and no person has checked it.
 
 Update, 29 December 2026: Round 56 ([ROUND56-RESULT.md](ROUND56-RESULT.md)) was a review with made-up books. It read nothing from the manuscript and adds no counted test. The verdict of Round 53 stays "lead", but its page now says that favourite pairs can give the same result.
+
+Update, 29 December 2026: the flair part of the word model ([weights/README.md](weights/README.md)) is a description made by exploring. It adds no counted test.

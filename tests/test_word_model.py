@@ -60,6 +60,15 @@ class Model(unittest.TestCase):
         for g in m["graphs"].values():
             self.assertTrue(all(name.fullmatch(str(x)) for l in g["links"] for x in l[:2]))
 
+    def test_flair_holds_no_typed_word(self):
+        f, m = (json.loads((ROOT / f"weights/{x}.json").read_text(encoding="utf-8")) for x in ("flair", "model"))
+        for x in f["openers"]:
+            self.assertTrue(isinstance(x[2], int) or x[2] == "rare", x)
+            self.assertTrue(x[5] is None or isinstance(x[5], int) or x[5] in ("rare", "not a word"), x)
+        self.assertTrue(all(isinstance(x[1], int) or x[1] == "rare" for x in f["rare signs"]))
+        self.assertEqual(sum(x[1] for x in m["flair"]["words"]), sum(isinstance(x[2], int) for x in f["openers"]))
+        self.assertTrue(all(x["url"].startswith("https://") and x["kind"] in ("idea", "observation", "counted", "tested") for x in m["flair"]["what it could be"]))
+
 
 if __name__ == "__main__":
     unittest.main()

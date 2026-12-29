@@ -42,7 +42,7 @@ MAY_HAVE_WORDS = {"build": ("src/model_build.py", "src/cards.py"), "card": ("src
                   "self-check": ("tests/test_model.py",)}
 # Typed words that are also plain English or a file ending: they may stand in a reason, a verdict or a table.
 PLAIN = frozenset("in on of or to an as are for so do all key sheet far old fold pair day say told tail chain org "
-                  "py rs cs lo das shea".split())
+                  "py rs cs lo das shea par".split())
 _INK_FINGERPRINT = "665b893688e6feaa43169b1e58fe6a199008941a98429a7295910d9b5935a9b1"       # the map is remade by its owner: refuse any other copy
 
 
