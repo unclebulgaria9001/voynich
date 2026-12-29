@@ -131,7 +131,8 @@
    "ROUND55-RESULT.md": "../ROUND55-RESULT.md",
    "ROUND56-RESULT.md": "../ROUND56-RESULT.md",
    "ROUND50-RESULT.md": "../ROUND50-RESULT.md",
-   "ROUND50-PLAN.md": "../ROUND50-PLAN.md"
+   "ROUND50-PLAN.md": "../ROUND50-PLAN.md",
+   "ROUND58-RESULT.md": "../ROUND58-RESULT.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -201,7 +202,7 @@
     "round": "50",
     "state": "done",
     "asked": "Is there a message along a hidden path?",
-    "came out": "nothing for every other word, columns and line starts; two leads, k or t and clumps",
+    "came out": "nothing for every other word, columns and line starts; two leads, both with a plain cause",
     "node": "t-round50",
     "document": "ROUND50-RESULT.md"
    },
@@ -255,19 +256,16 @@
    },
    {
     "round": "58",
-    "state": "next",
-    "order": 1,
-    "asked": "What makes word order come in clumps: a plain habit, or a message in part of the book?",
-    "needs first": "Nothing",
-    "done when": "A plain habit gives the same clumps, or a published plan shows which pages hold them",
-    "stop if": "A plain habit gives the same clumps",
-    "node": "o-round58",
-    "document": "NEXT-ROUNDS.md"
+    "state": "done",
+    "asked": "What gives the second lead of Round 50?",
+    "came out": "reusing short phrases is enough; no message is needed",
+    "node": "t-round58",
+    "document": "ROUND58-RESULT.md"
    },
    {
     "round": "46",
     "state": "next",
-    "order": 2,
+    "order": 1,
     "asked": "Does one no-message method say beforehand what new counts will show?",
     "needs first": "The writer is built and matches 79 of 84 habits. Someone other than its builder must check the counting code",
     "done when": "One run of five new counts, plan published first",
@@ -278,7 +276,7 @@
    {
     "round": "49",
     "state": "next",
-    "order": 3,
+    "order": 2,
     "asked": "Do the 30 commonest words act like small words (\"and\", \"the\"), or like the fields of a list?",
     "needs first": "A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines",
     "done when": "One run on each typed copy, or a write-up of why the proof failed",
@@ -289,9 +287,9 @@
    {
     "round": "57",
     "state": "next",
-    "order": 4,
+    "order": 3,
     "asked": "What can we now say? Write the answer: which kinds of message are ruled out, how firmly, and which stay open",
-    "needs first": "Rounds 49, 46 and 50",
+    "needs first": "Rounds 46 and 49",
     "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, as the last check, if there is a claim they can test",
     "stop if": "-",
     "node": "o-round57",
@@ -11511,8 +11509,8 @@
    "id": "t-round50",
    "kind": "test",
    "name": "Round 50: does a message hide along a path?",
-   "text": "A finder read the book along hidden paths: every other word, down the columns, the first word of each line, and the choice of k or t. It also asked if word order comes in clumps. Its first check on made-up books failed. A mended one had 0 false alarms in 260 and caught at least 9 in 10 on each path. Run once on each typed copy.",
-   "result": "Nothing for every other word, columns and line starts. Lead for k or t, and for clumps.",
+   "text": "A finder read the book along hidden paths: every other word, down the columns, the first word of each line, and the choice of k or t. It also measured ordinary word order where it is strongest. Its first check on made-up books failed. A mended one had 0 false alarms in 260 and caught at least 9 in 10 on each path. Run once on each typed copy.",
+   "result": "Nothing for every other word, columns and line starts. Lead for k or t, and for ordinary word order. Both leads have a plain cause.",
    "tries": 5,
    "rows": [
     393,
@@ -11559,26 +11557,44 @@
   {
    "id": "f-clumps50",
    "kind": "finding",
-   "name": "Word order comes in clumps",
-   "text": "Some short stretches hold many word pairs that the other half of the book also has. No made-up book without a message did this so strongly. It fits a message in part of the book, or a writer who copies more on some pages. We cannot tell which.",
+   "name": "More word order than our plain writers make",
+   "text": "The strongest stretches of the book hold more word pairs from its other half than any book of our plain writer. We first called this clumps, which was wrong. A writer who often reuses two or three words from earlier gives the same score with no message.",
    "number": "0.110 and 0.105, mark 0.085",
-   "sure": "weak",
+   "sure": "fair",
    "status": "ok",
    "where": [
+    "ROUND58-RESULT.md",
     "ROUND50-RESULT.md"
    ],
    "found_by": "us",
    "person_checked": "no"
   },
   {
-   "id": "o-round58",
-   "kind": "task",
-   "name": "Round 58: what makes the clumps?",
-   "text": "Try made-up writers who copy more on some pages, or repeat set phrases. If none gives the clumps, publish a plan and see which pages hold them.",
+   "id": "t-round58",
+   "kind": "test",
+   "name": "Round 58: can a plain habit give the second lead of Round 50?",
+   "text": "Seven kinds of made-up writers with no message. The bands came from published figures, and were fixed before the fresh books were made. It read nothing from the manuscript. It was not blind.",
+   "result": "Yes: writers who reuse short phrases fit all four figures in 21 of 72 fresh books, and the plain writer in 0 of 24. Favourite pairs and uneven copying did not do it.",
+   "tries": 0,
+   "rows": [],
    "where": [
-    "NEXT-ROUNDS.md"
+    "ROUND58-RESULT.md"
    ],
-   "state": "next"
+   "status": "ok"
+  },
+  {
+   "id": "f-phrases58",
+   "kind": "finding",
+   "name": "Reusing short phrases is enough",
+   "text": "A writer who takes two or three words together from earlier in the book, about 2 words in 10, gives the word order we see, and almost no run of three words that comes back. People who write real words do this too, so it does not rule out a message.",
+   "number": "21 of 72 fresh books fit four figures at once; 0 of 24 without the habit",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND58-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -21993,13 +22009,7 @@
    "why": "Weakly: a small habit gives the same score."
   },
   {
-   "from": "o-round58",
-   "type": "still open",
-   "to": "q-main",
-   "why": "A message in part of the book would make clumps."
-  },
-  {
-   "from": "o-round58",
+   "from": "t-round58",
    "type": "uses",
    "to": "f-clumps50",
    "why": "It asks what makes them."
@@ -22007,8 +22017,20 @@
   {
    "from": "o-round57",
    "type": "uses",
-   "to": "o-round58",
+   "to": "t-round58",
    "why": "Its result goes into the answer."
+  },
+  {
+   "from": "f-phrases58",
+   "type": "found by",
+   "to": "t-round58",
+   "why": "It came out of the made-up books."
+  },
+  {
+   "from": "f-phrases58",
+   "type": "explains",
+   "to": "f-clumps50",
+   "why": "The same score with no message."
   }
  ]
 }

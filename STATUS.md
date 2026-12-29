@@ -6,9 +6,11 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
 
-**Next (29 December 2026):** Round 58, what makes word order come in clumps? Made-up books first. Then 46, 49 and 57 ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
+**Next (29 December 2026):** Round 46, a better no-message writer, now with reused phrases. Then 49 and 57 ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
 
-29 December 2026: Round 50 looked along hidden paths, once on each typed copy ([ROUND50-RESULT.md](ROUND50-RESULT.md)). A word code in every other word, down the columns or in the first word of each line is ruled out, for the plain way of hiding it. The choice of k or t gave a lead that a small habit can explain. Word order in clumps gave a lead that nothing we tried explains yet.
+29 December 2026: Round 58 found a plain cause for the second lead of Round 50 ([ROUND58-RESULT.md](ROUND58-RESULT.md)). A made-up writer who often reuses two or three words from earlier gets the same score with no message. We had called the lead "clumps", and that was wrong. Made-up books only.
+
+29 December 2026: Round 50 looked along hidden paths, once on each typed copy ([ROUND50-RESULT.md](ROUND50-RESULT.md)). A word code in every other word, down the columns or in the first word of each line is ruled out, for the plain way of hiding it. The choice of k or t gave a lead that a small habit can explain. Ordinary word order gave a second lead, which Round 58 explains.
 
 29 December 2026: Round 56, two AI models looked for our mistakes ([ROUND56-RESULT.md](ROUND56-RESULT.md)). Round 53 was said too strongly: split words or a few favourite pairs could each make its result. Round 55 now says ten kinds would show and two are close. Both pages are mended.
 

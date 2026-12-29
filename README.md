@@ -110,7 +110,8 @@ Page names such as "f99r" mean folio (leaf) 99, recto (the front); "v" is verso 
 - Round 53 found where most of the last bit comes from: pairs of words that also stand joined, as one word. Split words or a few favourite
   pairs could each do that, and we cannot tell which ([ROUND56-RESULT.md](ROUND56-RESULT.md)). It says nothing for or against a message ([ROUND53-RESULT.md](ROUND53-RESULT.md)).
 - Round 50 looked for a message along hidden paths. A word code in every other word, down the columns or in the first word of each line
-  is ruled out. Word order comes in clumps, and we don't know why yet ([ROUND50-RESULT.md](ROUND50-RESULT.md)).
+  is ruled out. The two leads it gave have plain causes ([ROUND50-RESULT.md](ROUND50-RESULT.md),
+  [ROUND58-RESULT.md](ROUND58-RESULT.md)).
 - Round 43 asked if a row of plants is a recipe for its jar. Five of six tests found nothing. The sixth, a common word
   just before a rare one more often where there are more plants, is "cannot tell" ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - The row-label test found nothing: labels in the same row of a recipe page do not share beginnings, endings or
@@ -344,7 +345,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 851 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 852 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -436,6 +437,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND56-RESULT.md](ROUND56-RESULT.md) | Two AI models look for our mistakes: Round 53 was said too strongly, and is mended |
 | [ROUND50-PLAN.md](ROUND50-PLAN.md), [second copy](ROUND50-SECOND-COPY-PLAN.md) | Round 50: does a message hide along a path? Plans, published before the run |
 | [ROUND50-RESULT.md](ROUND50-RESULT.md) | Round 50, run once: three hiding places ruled out, two leads |
+| [ROUND58-RESULT.md](ROUND58-RESULT.md) | Made-up books only: reusing short phrases gives the second lead of Round 50 with no message |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

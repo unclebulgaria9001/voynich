@@ -364,3 +364,5 @@ Update, 29 December 2026: Round 56 ([ROUND56-RESULT.md](ROUND56-RESULT.md)) was 
 Update, 29 December 2026: the flair part of the word model ([weights/README.md](weights/README.md)) is a description made by exploring. It adds no counted test.
 
 Update, 29 December 2026: Round 50, hidden paths, adds 5 counted tests on the book (three nothing, two leads) and 22 reported figures ([ROUND50-RESULT.md](ROUND50-RESULT.md)). The floor rises to at least about 5,671.
+
+Update, 29 December 2026: Round 58 ([ROUND58-RESULT.md](ROUND58-RESULT.md)) used made-up books only. It read nothing from the manuscript and adds no counted test. It explains the second lead of Round 50 with a plain habit; the verdict of that run stays "lead".

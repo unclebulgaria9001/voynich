@@ -10,7 +10,7 @@
 | Down the columns | 0.006 | -0.004 | 0.054 | **nothing** |
 | First word of each line | 0.001 | 0.012 | 0.043 | **nothing** |
 | Choice of `k` or `t` | 0.0087 | 0.0094 | 0.0019 | **lead** |
-| Bursts: word order in clumps | 0.110 | 0.105 | 0.085 | **lead** |
+| Bursts: ordinary word order, where it is strongest | 0.110 | 0.105 | 0.085 | **lead** |
 
 **Ruled out:** a word code in every other word, down the columns, or in the first word of each line. The manuscript scores like our books with no message on all three. None of the 300 made-up books with such a message scored as low as either copy's figure.
 
@@ -31,17 +31,16 @@ After the run we took ten new books with no message, and let the writer now and 
 
 The manuscript's 0.0087 and 0.0094 are what 1 time in 10 gives. So a small habit is enough, and no message is needed. This does not prove that the habit is the cause.
 
-## The clumps are not explained yet
+## The "bursts" lead has a plain explanation too
 
-Word order in this book comes in clumps: some stretches of about 30 pairs hold many pairs that the other half of the book also has. No book of ours without a message went over 0.069.
+**Corrected later the same day.** This page first said that word order in this book "comes in clumps", and that nothing explained it. The score can't tell clumps from order spread evenly, so that was wrong. In [Round 58](ROUND58-RESULT.md), made-up writers with no message who often reuse two or three words from earlier in the book got the same score. The figures and the verdict stay as they were.
 
-- **For a message in part of the book:** word codes in half or a quarter of a made-up book gave from about 0.04 to 0.28, so the manuscript fits among them.
-- **Against reading much into it:** our no-message writer works evenly from page to page. A real writer may copy more on some pages, or repeat set phrases.
-- **One plain habit did not do it.** We gave each part of ten books its own favourite pairs. The highest score was 0.025.
+- **For a message in part of the book:** word codes in half or a quarter of a made-up book gave from about 0.04 to 0.28, so the manuscript fits among them too.
+- **Favourite pairs did not do it.** We gave each part of ten books its own favourite pairs. The highest score was 0.025.
 
 ## The plain kinds of message
 
-By the plan's rule, the eight plain kinds are "still open" here, because the clumps could come from one of them. That does not undo [Round 55](ROUND55-RESULT.md), where such messages leave far more word order than this book has.
+By the plan's rule, the eight plain kinds are "still open" here, because the bursts lead could come from one of them. That does not undo [Round 55](ROUND55-RESULT.md), where such messages leave far more word order than this book has.
 
 ## Still open
 
@@ -55,7 +54,7 @@ A message in half, a quarter or a tenth of the book; a whole word for each lette
 
 ## Next
 
-**Find out what makes the clumps** (Round 58): first on made-up books, with writers who copy more on some pages and who repeat phrases. If none of them does it, look at which pages the clumps are on.
+Done the same day: [Round 58](ROUND58-RESULT.md) looked for a plain cause of the "bursts" lead, and found one.
 
 ## Files
 
