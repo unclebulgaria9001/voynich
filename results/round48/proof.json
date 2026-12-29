@@ -1,0 +1,183 @@
+{
+ "plain kinds": {
+  "list over lines": {
+   "books": 14,
+   "under 0.53": 0,
+   "under 5.0": 0,
+   "of": 42,
+   "lowest": 24.36,
+   "highest": 55.927,
+   "covered by 0.53": true
+  },
+  "message in filler, 1.0": {
+   "books": 14,
+   "under 0.53": 0,
+   "under 5.0": 0,
+   "of": 42,
+   "lowest": 6.013,
+   "highest": 19.943,
+   "covered by 0.53": true
+  },
+  "sign groups, spaces real": {
+   "books": 14,
+   "under 0.53": 0,
+   "under 5.0": 0,
+   "of": 42,
+   "lowest": 5.687,
+   "highest": 28.658,
+   "covered by 0.53": true
+  },
+  "word code": {
+   "books": 14,
+   "under 0.53": 0,
+   "under 5.0": 0,
+   "of": 42,
+   "lowest": 6.185,
+   "highest": 19.836,
+   "covered by 0.53": true
+  }
+ },
+ "other kinds": {
+  "many signs, copying clerk": {
+   "books": 14,
+   "under 0.53": 3,
+   "under 5.0": 42,
+   "of": 42,
+   "lowest": -0.094,
+   "highest": 4.336,
+   "covered by 0.53": true
+  },
+  "message in filler, 0.1": {
+   "books": 14,
+   "under 0.53": 13,
+   "under 5.0": 42,
+   "of": 42,
+   "lowest": -1.098,
+   "highest": 2.848,
+   "covered by 0.53": false
+  },
+  "message in filler, 0.25": {
+   "books": 14,
+   "under 0.53": 8,
+   "under 5.0": 41,
+   "of": 42,
+   "lowest": -1.348,
+   "highest": 6.568,
+   "covered by 0.53": false
+  },
+  "message in filler, 0.5": {
+   "books": 14,
+   "under 0.53": 2,
+   "under 5.0": 36,
+   "of": 42,
+   "lowest": 0.297,
+   "highest": 7.373,
+   "covered by 0.53": true
+  },
+  "set places or odd order": {
+   "books": 14,
+   "under 0.53": 19,
+   "under 5.0": 34,
+   "of": 42,
+   "lowest": -1.196,
+   "highest": 13.613,
+   "covered by 0.53": false
+  },
+  "shortened or syllables": {
+   "books": 14,
+   "under 0.53": 3,
+   "under 5.0": 19,
+   "of": 42,
+   "lowest": -0.535,
+   "highest": 19.319,
+   "covered by 0.53": true
+  },
+  "sign groups, spaces ignored": {
+   "books": 14,
+   "under 0.53": 2,
+   "under 5.0": 31,
+   "of": 42,
+   "lowest": -0.331,
+   "highest": 16.844,
+   "covered by 0.53": true
+  },
+  "spelling choice": {
+   "books": 15,
+   "under 0.53": 24,
+   "under 5.0": 45,
+   "of": 45,
+   "lowest": -1.137,
+   "highest": 2.583,
+   "covered by 0.53": false
+  }
+ },
+ "empty books": {
+  "copy and change": {
+   "books": 20,
+   "under 0.53": 41,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.844,
+   "highest": 1.834
+  },
+  "far-run copier": {
+   "books": 20,
+   "under 0.53": 27,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.53,
+   "highest": 2.597
+  },
+  "fitting writer": {
+   "books": 20,
+   "under 0.53": 32,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.792,
+   "highest": 2.65
+  },
+  "line maker": {
+   "books": 20,
+   "under 0.53": 42,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.24,
+   "highest": 1.774
+  },
+  "shuffled real book": {
+   "books": 20,
+   "under 0.53": 35,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -2.018,
+   "highest": 2.03
+  },
+  "skribe": {
+   "books": 20,
+   "under 0.53": 39,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.451,
+   "highest": 2.707
+  },
+  "table writer": {
+   "books": 20,
+   "under 0.53": 34,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.055,
+   "highest": 2.495
+  },
+  "topic writer": {
+   "books": 20,
+   "under 0.53": 32,
+   "under 5.0": 60,
+   "of": 60,
+   "lowest": -1.875,
+   "highest": 2.58
+  }
+ },
+ "set 1, plain kinds: scores": 84,
+ "set 1, plain kinds: under 5.0": 0,
+ "plain mark holds": true
+}

@@ -38,7 +38,7 @@ That third habit is about the very place where the finder rang. So the likely re
 
 ## What we do not know
 
-- **What the running text scored.** The finder keeps only its highest score. The running text scored lower than the line starts, and we cannot say more. We will not run it again to find out.
+- **What the running text scored.** The finder keeps only its highest score. The running text scored lower than the line starts, and we cannot say more. We will not run it again to find out. *Changed on 28 December 2026:* after an outside review we decided to find out after all, with a rule fixed first: [ROUND48-PLAN.md](ROUND48-PLAN.md).
 - Whether the answer would be the same with small changes. The score is jumpy: one page left out moved it by 0.6 in the middle case and 4.1 in the worst, on made-up books.
 - The two copies are two typings of one book, so two alarms are not two pieces of evidence.
 

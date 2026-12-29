@@ -408,6 +408,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [IMAGES.md](IMAGES.md) | Are the drawings a key, and do they turn up in other books? |
 | [LABELREF.md](LABELREF.md) | Do the picture labels behave like names? Not of their section |
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 pages. Data only |
+| [ROUND48-PLAN.md](ROUND48-PLAN.md), [second copy](ROUND48-SECOND-COPY-PLAN.md) | Round 48: what the message finder says about the running text alone. Plans, published before the run |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |
 | [PLANTS-AI.md](PLANTS-AI.md) | Plant names suggested by three AI models: candidates for a later test only |
