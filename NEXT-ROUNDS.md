@@ -5,7 +5,7 @@
 ## The picture
 
 ```
- DONE: 36  37  38  43  44  47  48  50  51  52  53  54(stopped)  55  56  58
+ DONE: 36  37  38  43  44  47  48  50  51  52  53  54(stopped)  55  56  58  62
 
  NEXT, in this order. None of these needs other people.
 
@@ -15,8 +15,6 @@
  60  two apart: does a word, or one sign of it, stand for a letter?
   |
  61  where: is there a message in only a part of the book?
-  |
- 62  word codes again, with Latin (made-up books only)
   |
  63  a fair fight: a message writer tuned as well as the no-message writer
   |
@@ -36,7 +34,6 @@
 | **59** | Can any cipher with one sign for each letter give this book's letter figures, however we cut its signs? | The two letter figures of 45 old books, plain and changed: spare signs, empty signs, shared signs, no vowels. Most of it is counted. Also books with a group of signs for each letter, to show the test can say yes | One count on each typed copy under five ways of cutting the signs | No way of cutting can be agreed beforehand |
 | **60** | Is there order between words two apart, and do words fall into two sides, like vowels and consonants? | Made-up books with a word for each letter, and with a letter in the first or last sign of each word. No-message writers who reuse their own words | One run on each copy, for six features of a word | The two sorts of book cannot be told apart |
 | **61** | Where in the book is there order? Do some pages agree with each other while the rest agree with nothing? | A finder that scores page by page, tried on books with a half, a quarter and a tenth of message, and on writers with a stock of set phrases in one part | One run on each copy, with a map of pages | It rings for writers with no message |
-| **62** | Is a word code really ruled out if the hidden text is Latin? | Made-up books only: Latin plant books with one, two and four code words for each word, and no book dropped | The Round 52 verdict is confirmed or taken back. No look at the book is needed | - |
 | **63** | Can a cipher with a group of signs for each letter copy the habits of the book as well as our no-message writer does? | A message writer tuned with the same care as the no-message writer, on the same 84 habits. It includes spaces that mean nothing | Both writers have a score on the same habits | - |
 | **64** | Is there a message at set places: line ends, paragraph starts, every so many signs, uneven steps, a sheet with holes, five choices to a letter? | A trial for each place, with the smallest message it can see | One run on each copy for the places that can be tested. The others are listed as too short to test | A place holds too few signs |
 | **46** | Does one no-message method say beforehand what the new counts will show? | Not a round of its own any more. The writer is frozen, and says what Rounds 59, 60, 61 and 64 will show before each is run | The forecasts are compared with the results | Its own books fail its own forecast too often |
@@ -93,7 +90,7 @@ Latin is the likeliest hidden language for a book of plants and medicine from th
 | Letter cipher, signs cut another way | In full, shortened, without vowels, with spare and empty signs. First table below | 59 |
 | A word, or one sign of it, for each letter | Shortened Latin has fewer vowels, so "vowels and consonants take turns" gets weaker | 60 |
 | Mostly decoy | A tenth of the book in Latin gives only about a dozen word pairs above chance. The smallest message we can see must be given for Latin | 61 |
-| Word codes | Few words come back, so a loose code leaves little to find | 62 |
+| Word codes | Few words come back, so a loose code leaves little to find. [Done](ROUND62-RESULT.md): 0 of 240 look like the manuscript | 62 |
 | A group of signs for each letter | The best fit so far, see below | 63 |
 | Set places and uneven steps | Smallest message seen, in Latin letters | 64 |
 
@@ -143,6 +140,7 @@ The last three count something a round will test. So they are made for made-up b
 | **55** | Which kinds of message could still hide in a book that scores like this one? | [ten kinds would show, two are close; thin and scattered messages could still hide](ROUND55-RESULT.md) |
 | **56** | Where is our reasoning wrong? | [two AI models found faults: Round 53 was said too strongly, and Round 55 a little](ROUND56-RESULT.md) |
 | **58** | What gives the second lead of Round 50? | [reusing word pairs from nearby is enough; "clumps" was the wrong word](ROUND58-RESULT.md) |
+| **62** | Is a word code really ruled out if the hidden text is Latin? | [yes, for a message that fills the book: 0 of 240 made-up books look like the manuscript](ROUND62-RESULT.md) |
 
 Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its [880 test books](ROUND36-BOOKS.md) are still used.
 

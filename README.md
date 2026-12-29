@@ -467,6 +467,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND50-PLAN.md](ROUND50-PLAN.md), [second copy](ROUND50-SECOND-COPY-PLAN.md) | Round 50: does a message hide along a path? Plans, published before the run |
 | [ROUND50-RESULT.md](ROUND50-RESULT.md) | Round 50, run once: three hiding places ruled out, two leads |
 | [ROUND58-RESULT.md](ROUND58-RESULT.md) | Made-up books only: reusing word pairs from nearby gives the second lead of Round 50 with no message |
+| [ROUND62-RESULT.md](ROUND62-RESULT.md) | Made-up books only: a word code hiding Latin through the whole book does not look like the manuscript (0 of 240) |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

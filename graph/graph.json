@@ -133,7 +133,8 @@
    "ROUND50-RESULT.md": "../ROUND50-RESULT.md",
    "ROUND50-PLAN.md": "../ROUND50-PLAN.md",
    "ROUND58-RESULT.md": "../ROUND58-RESULT.md",
-   "HIDING-PLACES.md": "../HIDING-PLACES.md"
+   "HIDING-PLACES.md": "../HIDING-PLACES.md",
+   "ROUND62-RESULT.md": "../ROUND62-RESULT.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -266,6 +267,14 @@
     "document": "ROUND58-RESULT.md"
    },
    {
+    "round": "62",
+    "state": "done",
+    "asked": "Is a word code really ruled out if the hidden text is Latin?",
+    "came out": "yes, for a message that fills the book: 0 of 240 made-up books look like the manuscript",
+    "node": null,
+    "document": "ROUND62-RESULT.md"
+   },
+   {
     "round": "59",
     "state": "next",
     "order": 1,
@@ -299,20 +308,9 @@
     "document": "NEXT-ROUNDS.md"
    },
    {
-    "round": "62",
-    "state": "next",
-    "order": 4,
-    "asked": "Is a word code really ruled out if the hidden text is Latin?",
-    "needs first": "Made-up books only: Latin plant books with one, two and four code words for each word, and no book dropped",
-    "done when": "The Round 52 verdict is confirmed or taken back. No look at the book is needed",
-    "stop if": "-",
-    "node": null,
-    "document": "NEXT-ROUNDS.md"
-   },
-   {
     "round": "63",
     "state": "next",
-    "order": 5,
+    "order": 4,
     "asked": "Can a cipher with a group of signs for each letter copy the habits of the book as well as our no-message writer does?",
     "needs first": "A message writer tuned with the same care as the no-message writer, on the same 84 habits. It includes spaces that mean nothing",
     "done when": "Both writers have a score on the same habits",
@@ -323,7 +321,7 @@
    {
     "round": "64",
     "state": "next",
-    "order": 6,
+    "order": 5,
     "asked": "Is there a message at set places: line ends, paragraph starts, every so many signs, uneven steps, a sheet with holes, five choices to a letter?",
     "needs first": "A trial for each place, with the smallest message it can see",
     "done when": "One run on each copy for the places that can be tested. The others are listed as too short to test",
@@ -334,7 +332,7 @@
    {
     "round": "46",
     "state": "next",
-    "order": 7,
+    "order": 6,
     "asked": "Does one no-message method say beforehand what the new counts will show?",
     "needs first": "Not a round of its own any more. The writer is frozen, and says what Rounds 59, 60, 61 and 64 will show before each is run",
     "done when": "The forecasts are compared with the results",
@@ -345,7 +343,7 @@
    {
     "round": "57",
     "state": "next",
-    "order": 8,
+    "order": 7,
     "asked": "What can we now say? Which kinds of message are ruled out, how firmly, and which stay open?",
     "needs first": "All the rounds above",
     "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, for one forecast",
@@ -435,7 +433,7 @@
    {
     "place": "The whole text, one code word for each word",
     "standing": "unlikely",
-    "why": "It should leave far more word order than the book has",
+    "why": "It should leave far more word order than the book has. Round 62: 0 of 240 books hiding Latin look like the manuscript",
     "document": "ROUND55-RESULT.md",
     "nodes": [
      "t-round55",

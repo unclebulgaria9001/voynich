@@ -1,0 +1,365 @@
+{
+ "rule": "fixed before the books were made. The manuscript's figures (Round 53): without joined pairs .029 and .034, all pairs .066 and .062; its smaller\nhalf holds 3,488 and 3,235 pairs.\n    A kind is \"ruled out for Latin\" if at least 40 of its 48 books are counted and every counted book is over the manuscript's higher figure on both\n    scores (.034 and .066). It is \"would show\" if at least 9 in 10 are. Otherwise \"cannot tell\", also when more than 8 books drop out.\n    The check stands if at most 2 of the 48 books with no message are over Round 55's line (.045 without joined pairs, or .11 with all).\n\nThe first trial (books 0 to 47): the check failed. 5 books with no message were over the line, all by the score with all pairs, which split words lift\nwithout any message. So there is a second trial with fresh books (1000 to 1047), half of them from the Latin plant book, and a new rule, fixed before\nthose were made:\n    A book LOOKS LIKE the manuscript if its score without joined pairs is under .045 and its smaller half holds at least 1,500 pairs of common words\n    (the manuscript: .029 and .034, 3,488 and 3,235). A book with fewer pairs is unlike the manuscript for that reason, and is not dropped.\n    A kind is \"ruled out for Latin\" if none of its 48 books looks like the manuscript, \"would show\" if at most 4 do, else \"cannot tell\".\n    The check stands if at least 44 of the 48 books with no message look like it.\n",
+ "first trial": {
+  "no message": {
+   "books": 48,
+   "counted": 48,
+   "over both of the manuscript's figures": 1,
+   "over Round 55's line": 5,
+   "says": "the check fails",
+   "lowest, middle, highest": {
+    "without": [
+     -0.0089,
+     0.0109,
+     0.0347
+    ],
+    "all": [
+     0.0314,
+     0.0749,
+     0.171
+    ],
+    "pairs": [
+     2301,
+     2768,
+     3491
+    ],
+    "different words": [
+     6658,
+     7154,
+     7548
+    ]
+   },
+   "left out, their pairs": []
+  },
+  "one each": {
+   "books": 48,
+   "counted": 46,
+   "over both of the manuscript's figures": 46,
+   "over Round 55's line": 46,
+   "says": "ruled out for Latin",
+   "lowest, middle, highest": {
+    "without": [
+     0.1445,
+     0.2362,
+     0.4443
+    ],
+    "all": [
+     0.2247,
+     0.3202,
+     0.5723
+    ],
+    "pairs": [
+     1536,
+     2227,
+     4115
+    ],
+    "different words": [
+     3241,
+     8326,
+     10063
+    ]
+   },
+   "left out, their pairs": [
+    1434,
+    1499
+   ]
+  },
+  "two each": {
+   "books": 48,
+   "counted": 28,
+   "over both of the manuscript's figures": 28,
+   "over Round 55's line": 28,
+   "says": "cannot tell",
+   "lowest, middle, highest": {
+    "without": [
+     0.1101,
+     0.2049,
+     0.4332
+    ],
+    "all": [
+     0.1913,
+     0.2995,
+     0.4627
+    ],
+    "pairs": [
+     1503,
+     1707,
+     2888
+    ],
+    "different words": [
+     4295,
+     8297,
+     10120
+    ]
+   },
+   "left out, their pairs": [
+    916,
+    1068,
+    1087,
+    1093,
+    1125,
+    1149,
+    1179,
+    1224,
+    1263,
+    1270,
+    1304,
+    1312,
+    1317,
+    1325,
+    1353,
+    1357,
+    1372,
+    1378,
+    1391,
+    1496
+   ]
+  },
+  "four, one a favourite": {
+   "books": 48,
+   "counted": 12,
+   "over both of the manuscript's figures": 12,
+   "over Round 55's line": 12,
+   "says": "cannot tell",
+   "lowest, middle, highest": {
+    "without": [
+     0.1588,
+     0.3475,
+     0.4549
+    ],
+    "all": [
+     0.2651,
+     0.4402,
+     0.5036
+    ],
+    "pairs": [
+     1524,
+     1814,
+     2353
+    ],
+    "different words": [
+     5295,
+     7434,
+     11005
+    ]
+   },
+   "left out, their pairs": [
+    898,
+    935,
+    943,
+    949,
+    991,
+    993,
+    1028,
+    1062,
+    1069,
+    1071,
+    1081,
+    1108,
+    1116,
+    1127,
+    1134,
+    1146,
+    1147,
+    1159,
+    1191,
+    1206,
+    1206,
+    1209,
+    1214,
+    1222,
+    1230,
+    1233,
+    1244,
+    1261,
+    1272,
+    1280,
+    1357,
+    1377,
+    1410,
+    1413,
+    1417,
+    1434
+   ]
+  },
+  "fitted": {
+   "books": 48,
+   "counted": 43,
+   "over both of the manuscript's figures": 43,
+   "over Round 55's line": 43,
+   "says": "ruled out for Latin",
+   "lowest, middle, highest": {
+    "without": [
+     0.1264,
+     0.2007,
+     0.4488
+    ],
+    "all": [
+     0.1813,
+     0.2788,
+     0.5176
+    ],
+    "pairs": [
+     1600,
+     2028,
+     2746
+    ],
+    "different words": [
+     5910,
+     6904,
+     7392
+    ]
+   },
+   "left out, their pairs": [
+    1300,
+    1395,
+    1453,
+    1460,
+    1462
+   ]
+  },
+  "fitted, 1 in 10 spoilt": {
+   "books": 48,
+   "counted": 40,
+   "over both of the manuscript's figures": 40,
+   "over Round 55's line": 40,
+   "says": "ruled out for Latin",
+   "lowest, middle, highest": {
+    "without": [
+     0.0935,
+     0.1828,
+     0.4058
+    ],
+    "all": [
+     0.1888,
+     0.2709,
+     0.475
+    ],
+    "pairs": [
+     1555,
+     1968,
+     2450
+    ],
+    "different words": [
+     7579,
+     8494,
+     9008
+    ]
+   },
+   "left out, their pairs": [
+    1270,
+    1306,
+    1344,
+    1381,
+    1404,
+    1452,
+    1460,
+    1497
+   ]
+  }
+ },
+ "second trial": {
+  "no message": {
+   "books": 48,
+   "look like the manuscript": 48,
+   "too few pairs": 0,
+   "from the plant book": 0,
+   "without joined pairs, lowest, middle, highest": [
+    -0.0064,
+    0.0174,
+    0.0405
+   ],
+   "pairs, lowest, middle, highest": [
+    2124,
+    2726,
+    3739
+   ],
+   "says": "the check stands"
+  },
+  "one each": {
+   "books": 48,
+   "look like the manuscript": 0,
+   "too few pairs": 6,
+   "from the plant book": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.124,
+    0.2342,
+    0.286
+   ],
+   "pairs, lowest, middle, highest": [
+    1280,
+    1851,
+    2924
+   ],
+   "says": "ruled out for Latin"
+  },
+  "two each": {
+   "books": 48,
+   "look like the manuscript": 0,
+   "too few pairs": 35,
+   "from the plant book": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.0864,
+    0.1376,
+    0.2222
+   ],
+   "pairs, lowest, middle, highest": [
+    962,
+    1288,
+    1828
+   ],
+   "says": "ruled out for Latin"
+  },
+  "four, one a favourite": {
+   "books": 48,
+   "look like the manuscript": 0,
+   "too few pairs": 47,
+   "from the plant book": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.1121,
+    0.1121,
+    0.1121
+   ],
+   "pairs, lowest, middle, highest": [
+    715,
+    1157,
+    1612
+   ],
+   "says": "ruled out for Latin"
+  },
+  "fitted": {
+   "books": 48,
+   "look like the manuscript": 0,
+   "too few pairs": 3,
+   "from the plant book": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.1048,
+    0.202,
+    0.3521
+   ],
+   "pairs, lowest, middle, highest": [
+    1381,
+    1791,
+    2523
+   ],
+   "says": "ruled out for Latin"
+  },
+  "fitted, 1 in 10 spoilt": {
+   "books": 48,
+   "look like the manuscript": 0,
+   "too few pairs": 17,
+   "from the plant book": 24,
+   "without joined pairs, lowest, middle, highest": [
+    0.087,
+    0.2009,
+    0.2747
+   ],
+   "pairs, lowest, middle, highest": [
+    1206,
+    1654,
+    2307
+   ],
+   "says": "ruled out for Latin"
+  }
+ }
+}
