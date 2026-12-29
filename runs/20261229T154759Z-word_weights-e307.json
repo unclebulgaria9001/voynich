@@ -1,0 +1,53 @@
+{
+ "run": "20261229T154759Z-word_weights-e307",
+ "state": "finished",
+ "started": "2026-12-29T15:47:59+00:00",
+ "ended": "2026-12-29T15:48:15+00:00",
+ "error": null,
+ "kind": "exploration",
+ "real": false,
+ "reason": "how each word behaves on twelve sides, for a table of weights; a description, not a test",
+ "script": "src/word_weights.py",
+ "script_fingerprint": "e3070ff7e0cf7fec171ab4c432d9a78864f733969e63a65e2c9e427b127fce71",
+ "modules": {
+  "src/book.py": "4c3c0819764ea982e583043ead5dfb51ec269790f9264af74ece7a673518fdb7",
+  "src/loader.py": "e066a8599fcfbd8968cb22cbd4319be32625c50ff0d3ce80d8e3a4cbf92a542b",
+  "src/runlog.py": "9c72b3fed3af03b9729d8f8c3182696627e9a5f3bb9fb6ae4c807414b8bedffd",
+  "src/word_weights.py": "e3070ff7e0cf7fec171ab4c432d9a78864f733969e63a65e2c9e427b127fce71"
+ },
+ "repository_version": "0b79f448faf2bb86877377a1bece9e887ade78c9",
+ "unsaved_changes": true,
+ "command_line": [
+  "src/word_weights.py"
+ ],
+ "seed": 49,
+ "plan": null,
+ "plan_fingerprint": null,
+ "plan_marks": null,
+ "near_copies": [],
+ "reads": null,
+ "python": "3.11.9",
+ "libraries": {
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "pandas": "2.3.3"
+ },
+ "result_files": [
+  {
+   "path": "weights/word_weights.csv",
+   "fingerprint": "e5f9fd7bf957dcd82ed98a4609c40cd8d26f9f8d5b15fbf8257073cc74d30fa9"
+  },
+  {
+   "path": "weights/model.json",
+   "fingerprint": "7ad825f7538a92f0d9871f7c8f075ac06e179429d10588352dfca5e3d61f295c"
+  }
+ ],
+ "counted_tests": null,
+ "reported_figures": null,
+ "verdicts": {},
+ "log_at_end": {
+  "lines": 2923,
+  "chain": "b28f4b0ed16a9ee5f458c0a5bf4cc144"
+ }
+}

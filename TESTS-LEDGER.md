@@ -82,7 +82,7 @@ Update, 29 December 2026: Round 52, the word maps with the known habits taken ou
 
 Update, 29 December 2026: a count for building the Round 46 writer (how often the front of a word stands alone) read both typed copies as exploring. It adds no counted test and 40 reported figures (`src/round46_look.py`).
 
-Update, 29 December 2026: the word model (`src/word_weights.py`) read the open pages of one typed copy once, as exploring. It adds no counted test. It reports a table of 828 words and 73 links.
+Update, 29 December 2026: the word model (`src/word_weights.py`) read the open pages of one typed copy three times while it was being built, as exploring. It adds no counted test. It reports a table of 828 words, two graphs of links (68 and 39) and 197 doubtful pairs. Round 54 was stopped on made-up books and adds nothing here.
 
 Update, 29 December 2026: Round 53, unsteady spaces, adds 1 counted test on the book (lead, second copy close to the mark) and 16 reported figures ([ROUND53-RESULT.md](ROUND53-RESULT.md)). The floor rises to at least about 5,666.
 

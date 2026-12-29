@@ -1,6 +1,6 @@
 """Build the page of the word model from the saved figures. It does not read the manuscript.
 
-    python -I src/word_page.py       # weights/word_weights.csv, weights/links.json, weights/page.html -> weights/index.html
+    python -I src/word_page.py       # weights/word_weights.csv, weights/model.json, weights/page.html -> weights/index.html
 
 Colours, typeface and buttons are those of the big map (graph/parts).
 """
@@ -24,7 +24,7 @@ WIDE, HIGH = 760, 760
 
 def places(links, rounds=900):
     """[word number, x, y] for every word with a link. Linked words are near each other. Same data, same picture."""
-    ids = sorted({w for l in links for w in l[:2]})
+    ids = sorted({w for l in links for w in l[:2]}, key=lambda w: (str(w).count("+"), int(str(w).split("+")[0]), str(w)))
     at = {w: i for i, w in enumerate(ids)}
     a, b = np.array([[at[l[0]], at[l[1]]] for l in links if l[0] != l[1]]).T
     pos = np.random.default_rng(51).normal(size=(len(ids), 2)) * 150
@@ -50,11 +50,12 @@ def places(links, rounds=900):
 def build():
     with (HERE / "word_weights.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
-    L = json.loads((HERE / "links.json").read_text(encoding="utf-8"))
+    L = json.loads((HERE / "model.json").read_text(encoding="utf-8"))
     keys = [s for s, *_ in ww.SIDES]
     words = [[int(r["word number"]), int(r["uses"]), float(r["in 100 lines"]), r["part it leans to"]] + [float(r[k]) for k in keys] for r in rows]
-    data = {"sides": ww.SIDES, "words": words, "spread": [round(statistics.pstdev(w[4 + i] for w in words) or 1, 3) for i in range(len(keys))], "links": L["links"], "places": places(L["links"]),
-            "wide": WIDE, "high": HIGH, "mapped": L["words on the map"], "luck": L["links by luck"], "total": L["words in all"], "different": L["different words"], "pages": L["pages"]}
+    data = {"sides": ww.SIDES, "words": words, "spread": [round(statistics.pstdev(w[4 + i] for w in words) or 1, 3) for i in range(len(keys))], "graphs": {k: {"links": [l for l in g["links"]], "places": places(g["links"]), "luck": g["links by luck"]} for k, g in L["graphs"].items()},
+            "pairs": L["one_or_two"]["pairs"], "leans": L["one_or_two"]["leans"],
+            "wide": WIDE, "high": HIGH, "mapped": L["marks"]["MAPPED"], "total": L["counts"]["words"], "different": L["counts"]["different words"], "pages": L["counts"]["pages"]}
     fonts = "".join("@font-face{font-family:'Atkinson Hyperlegible';font-weight:%d;font-display:swap;src:url(data:font/woff2;base64,%s) format('woff2')}\n"
                     % (w, base64.b64encode((PARTS / f"atkinson-hyperlegible-latin-{n}.woff2").read_bytes()).decode()) for w, n in ((400, "386222"), (700, "a0b5f6")))
     html = (HERE / "page.html").read_text(encoding="utf-8")
@@ -62,8 +63,8 @@ def build():
         assert html.count("/*{{%s}}*/" % key) == 1, key
         html = html.replace("/*{{%s}}*/" % key, value)
     (HERE / "index.html").write_text(html, encoding="utf-8", newline="")
-    return len(words), len(L["links"]), len(data["places"])
+    return len(words), len(data["graphs"]["two"]["links"]), len(data["graphs"]["one"]["links"])
 
 
 if __name__ == "__main__":
-    print("%d words, %d links, %d words on the map" % build())
+    print("%d words, %d links as typed, %d with the doubtful pairs joined" % build())

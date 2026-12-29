@@ -1,0 +1,26 @@
+# Voynich manuscript research
+
+> An open record of tests on the Voynich manuscript (Beinecke MS 408). Nobody has read this book. We cannot tell a cipher from nonsense. AI did this work, and no person has checked it.
+
+Read the JSON files first. They explain themselves. The web pages show the same things to people.
+
+## Start here
+
+- [Word model](https://raw.githubusercontent.com/unclebulgaria9001/voynich/main/weights/model.json): how common words stand beside each other, with two branches for doubtful spaces, one word or two (20 KB)
+- [Twelve sides of 828 words](https://raw.githubusercontent.com/unclebulgaria9001/voynich/main/weights/word_weights.csv): how each word behaves, by word number (75 KB)
+- [Big map](https://raw.githubusercontent.com/unclebulgaria9001/voynich/main/graph/graph.json): every question, idea, finding, test and source, and the links between them (540 KB). `about.for_ai` says how to read it
+- [Every test tried](https://raw.githubusercontent.com/unclebulgaria9001/voynich/main/TRIED.csv): so that you don't repeat one
+- [Ledger of tests on the book](https://raw.githubusercontent.com/unclebulgaria9001/voynich/main/TESTS-LEDGER.md)
+
+## Rules that matter
+
+- Give no word a meaning without a test that could have failed.
+- Publish the plan and the pass marks before a run on the book, run it once, and count it.
+- Prove a method on made-up books first, with and without a message.
+- Leaves 8, 48, 49 and 51 are sealed for a last test. Leave them out.
+
+## For people
+
+- [Summary](https://github.com/unclebulgaria9001/voynich/blob/main/SUMMARY.md)
+- [Big map](https://unclebulgaria9001.github.io/voynich/graph/)
+- [Word model](https://unclebulgaria9001.github.io/voynich/weights/)

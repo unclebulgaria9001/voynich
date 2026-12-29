@@ -40,6 +40,7 @@
 | **51** (done: [cannot tell](ROUND51-RESULT.md)) | Do the two halves of the book have the same word map? | B | - | - |
 | **52** (done: [nothing for word codes; close for the loosest](ROUND52-RESULT.md)) | Are the two halves still alike once the known habits are taken out? | B | - | - |
 | **53** (done: [lead, unsteady spaces](ROUND53-RESULT.md)) | Is the rest of Round 52 made by words that stand now as one, now as two? | B | - | - |
+| **54** ([stopped on made-up books](ROUND54-STOPPED.md)) | Can the width of a gap show that a word was split? | B | It failed its trial | - |
 | **49** | Do the 30 commonest words act like small words ("and", "the"), or like the fields of a list? | B, and A a little | A proof on made-up books, with writers who sprinkle or copy common words, and lists over several lines | Word codes and those writers cannot be told apart |
 | **50** | A second finder. With the copies taken out first, does any order remain? | B, and A if it finds something | The better made-up books from 46, some with 2, 5 and 10 words in 100 spoilt beyond repair | More than 1 false alarm in 10 on empty books made by others |
 | **45** | Try to read what was found. Fix the method on one half, try it on the other | A | 38 to 42 find something | It reads no better than the same work on an empty book |

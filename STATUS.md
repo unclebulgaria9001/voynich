@@ -12,7 +12,7 @@ that we now have a list of habits in how the text was put on the page. Most were
 
 28 December 2026: Round 37, labels and body text, ran once ([ROUND37-RESULT.md](ROUND37-RESULT.md)). Labels that come back in the text do not behave like names there, the same label does not stand by the same kind of drawing, and labels are not hidden in the text beside them in any of nine forms. A cipher with several spellings for each sign would escape this test. Verdict: "nothing", five times.
 
-29 December 2026: Round 53 found a plain cause for most of the rest: words that stand now as one, now as two ([ROUND53-RESULT.md](ROUND53-RESULT.md)). "Lead" on both typed copies, the second close to the mark. Next: look at the gaps on the photographs.
+29 December 2026: Round 53 found a plain cause for most of the rest: words that stand now as one, now as two ([ROUND53-RESULT.md](ROUND53-RESULT.md)). "Lead" on both typed copies, the second close to the mark. Round 54 tried to check this from gap widths. The method failed on made-up books, so it was not run ([ROUND54-STOPPED.md](ROUND54-STOPPED.md)). The [word model](weights/README.md) now gives every doubtful pair two branches, one word or two.
 
 29 December 2026: Round 52 took the known habits out of the word maps, one after another ([ROUND52-RESULT.md](ROUND52-RESULT.md)). "Nothing" for word codes, sign groups and lists: 0.072 and 0.063, mark 0.075. Firm for strict codes, weak for very loose ones. A little is left that we cannot explain. Next: Round 46, one no-message writer with all the habits.
 

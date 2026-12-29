@@ -125,7 +125,15 @@
    "ROUND53-PLAN.md": "../ROUND53-PLAN.md",
    "ROUND53-RESULT.md": "../ROUND53-RESULT.md",
    "The word model": "../weights/index.html",
-   "weights/README.md": "../weights/README.md"
+   "weights/README.md": "../weights/README.md",
+   "weights/model.json": "../weights/model.json",
+   "ROUND54-STOPPED.md": "../ROUND54-STOPPED.md"
+  },
+  "for_ai": {
+   "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
+   "before you suggest a test": "Look for it among nodes of kind 'test', and in ../TRIED.csv. Open tasks have kind 'task'.",
+   "the second graph": "../weights/model.json holds the word model: neighbours of common words, with one-word and two-word branches for doubtful spaces.",
+   "limits": "Nobody has read this book. AI did this work and no person has checked it. Counts of findings for and against do not weigh them."
   }
  },
  "nodes": [
@@ -10972,8 +10980,9 @@
    "id": "d-wordmodel",
    "kind": "dataset",
    "name": "The word model",
-   "text": "How the 828 commonest words of the open pages behave, on twelve sides, and which of the 150 commonest stand side by side. Words are numbers. No word has a meaning here.",
+   "text": "Which of the 150 commonest words stand side by side, and how 828 words behave on twelve sides. Made for AI to read first (model.json). Each doubtful pair has two branches: one word, or two. Words are numbers, with no meaning.",
    "where": [
+    "weights/model.json",
     "The word model",
     "weights/README.md"
    ],
@@ -10985,7 +10994,7 @@
    "kind": "test",
    "name": "Which common words stand side by side?",
    "text": "A count, not a test with a mark. Chance was worked out inside each page, and the words of each page were shuffled 20 times to see what luck gives.",
-   "result": "73 pairs stand together clearly more than chance. Luck gives about 3.",
+   "result": "68 pairs stand together clearly more than chance, with luck giving about 3. With 36 doubtful pairs joined, 39 are left.",
    "tries": 0,
    "rows": [],
    "where": [
@@ -10997,8 +11006,8 @@
    "id": "f-wordlinks",
    "kind": "finding",
    "name": "Most pairs of common words that go together are also written as one word",
-   "text": "Of 73 pairs that stand side by side more than chance, 45 also stand joined as one word somewhere. That fits loose spaces. We did not work out how many would be joined by accident.",
-   "number": "45 of 73 pairs",
+   "text": "Of 68 pairs that stand side by side more than chance, 39 also stand joined as one word somewhere. That fits loose spaces. We did not work out how many would be joined by accident.",
+   "number": "39 of 68 pairs",
    "sure": "weak",
    "status": "ok",
    "where": [
@@ -11008,14 +11017,41 @@
    "person_checked": "no"
   },
   {
-   "id": "o-round54",
+   "id": "o-onetwo",
    "kind": "task",
-   "name": "Next: are the gaps inside joined pairs narrower?",
-   "text": "Round 54. If loose spaces split words, the gap inside such a pair should be narrower on the page than its signs, page and place explain. The method is being tried on made-up books first.",
+   "name": "Settle the doubtful pairs: one word or two?",
+   "text": "153 pairs of words cannot be told either way. Blind looks at the photographs by people, or better gap measures, could settle some of them.",
    "where": [
-    "ROUND53-RESULT.md",
-    "GAPS.md"
+    "weights/model.json",
+    "ROUND54-STOPPED.md"
    ]
+  },
+  {
+   "id": "t-round54",
+   "kind": "test",
+   "name": "Round 54, stopped: can gap widths show split words?",
+   "text": "Tried on 300 made-up books only. It asked whether pairs that also stand joined sit closer than their signs, words, page and place explain. It was not run on the manuscript.",
+   "result": "It failed its trial. It took 7 of 60 books with no split words for split ones, when the writer set favourite pairs close together.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "ROUND54-STOPPED.md"
+   ],
+   "status": "failed"
+  },
+  {
+   "id": "f-gaps54",
+   "kind": "finding",
+   "name": "Close-set gaps cannot tell a split word from a favourite pair",
+   "text": "In made-up books both habits make the gaps look alike. So a narrow gap is a hint for one word, never proof.",
+   "number": "7 of 60 false alarms",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND54-STOPPED.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -21148,16 +21184,40 @@
    "why": "The same pattern among the commonest words, seen pair by pair. It is the same book, so it is not fresh evidence."
   },
   {
-   "from": "o-round54",
+   "from": "o-onetwo",
    "type": "still open",
    "to": "f-spaces53",
    "why": "The gaps on the page would be a separate kind of evidence."
   },
   {
-   "from": "o-round54",
+   "from": "o-onetwo",
    "type": "still open",
    "to": "i-wordgraph",
    "why": "It would say what the links in the graph are."
+  },
+  {
+   "from": "f-gaps54",
+   "type": "found by",
+   "to": "t-round54",
+   "why": "It showed in the trial."
+  },
+  {
+   "from": "t-round54",
+   "type": "uses",
+   "to": "t-round53",
+   "why": "It was meant to check that lead on the page itself."
+  },
+  {
+   "from": "o-onetwo",
+   "type": "still open",
+   "to": "d-wordmodel",
+   "why": "The pairs are listed there."
+  },
+  {
+   "from": "f-gaps54",
+   "type": "explains",
+   "to": "o-onetwo",
+   "why": "It is why the pairs are still open."
   }
  ]
 }
