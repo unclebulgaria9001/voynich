@@ -2,6 +2,8 @@
 
 *Run once on each typed copy on 29 December 2026, after the plans were public: [first copy](ROUND51-PLAN.md), [second copy](ROUND51-SECOND-COPY-PLAN.md). No word is given a meaning. AI wrote this, and no person has checked it.*
 
+> **Corrected the same day, after [an outside review](ROUND51-REVIEW.md): the 0.14 may have nothing to do with word order.** The book has two writing styles, and some words are common in one and rare in the other. We mixed both styles when we worked out chance. We tried that on made-up text with no word order at all, and it scored 0.06 to 0.32. One style alone scored 0.02 or less. The verdict stays "cannot tell". See "The correction" below.
+
 ## The answer
 
 **Cannot tell.** We cannot rule out a word code, sign groups or a list with this test. It is **not** a sign of a message either.
@@ -28,12 +30,13 @@ This was looked at after the run, so it is a description and not a test. All boo
 | No message, 6 kinds of writer | 38 | -0.02 | 0.08 |
 | No message, the "fitting writer" | 3 | 0.10 | 0.37 |
 | **The manuscript** | | **0.14** | **0.14** |
+| Many signs for a letter, with a copying clerk | 9 | 0.14 | 0.25 |
 | Sign groups, spaces ignored | 8 | 0.15 | 0.26 |
 | Word code, 300 words listed, four code words each, half misspelt | 3 | 0.08 | 0.45 |
 | Word code, every word listed | 26 | 0.32 | 0.67 |
 
-- **It is higher than nearly every kind of nonsense we made.** Something about which words stand together stays the same through the book, and it is more than the last sign going with the next first sign.
-- **It is lower than all 26 strict word codes.** If the book were one, its words would have to be used much more loosely than in any of the 26 texts.
+- **It is higher than nearly every kind of nonsense we made.** But none of those writers had two styles as different as the book may have, so this says little.
+- **It is lower than all 26 strict word codes.** The score also depends on how many pairs of words there are, so it does not mean "less than half as alike".
 - **One kind of nonsense scores like this too.** The "fitting writer" picks words that go well with the word before, from a table in his head, and means nothing.
 
 ## What could cause it, besides a message
@@ -41,9 +44,28 @@ This was looked at after the run, so it is a description and not a test. All boo
 1. A habit that ties more than one sign at the end of a word to the start of the next. We took out one sign only.
 2. Places in the line. Some words like the start or the end of a line, so the words next to them come back too.
 3. Favourite pairs of words, as in the fitting writer.
-4. Kinds of pages. A plant page and a star page may each have their own common pairs.
+4. **The two writing styles, and kinds of pages.** This now looks like the first thing to check.
+5. Words that come twice in a row, or crowd together on some pages.
 
 Each can be tried on made-up books first. They are the next step.
+
+## The correction
+
+An AI reviewer (Claude Fable 5.2) read the plan, the code and the result, and made these points. We checked the first with our own scoring program: 24 made-up books of words drawn at random, 200 pages each.
+
+| How different the two styles are | Both styles together | One style alone |
+|---|---|---|
+| Not at all | 0.00 to 0.02 | -0.01 to 0.02 |
+| Mildly | 0.01 to 0.04 | -0.02 to 0.01 |
+| Strongly | 0.06 to 0.17 | 0.00 to 0.01 |
+| Very strongly | 0.16 to 0.32 | -0.01 to 0.01 |
+
+- **Our "topic writer" should have caught this and could not.** None of its books had 1,000 pairs, and its commonest words are shared by all topics.
+- **We said the pattern "stays the same through the book". That was not shown.** The halves are every other page, so it only shows that neighbouring pages are alike.
+- **A word beside itself was counted.** Repeats can raise the score.
+- We found no error in the figures, and the rule was applied as written.
+
+Round 52 will take these causes out one at a time, on made-up books first.
 
 ## Limits
 

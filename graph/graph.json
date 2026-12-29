@@ -118,7 +118,8 @@
    "ROUND48-PLAN.md": "../ROUND48-PLAN.md",
    "plant name sources": "../data/plants/README.md",
    "ROUND51-PLAN.md": "../ROUND51-PLAN.md",
-   "ROUND51-RESULT.md": "../ROUND51-RESULT.md"
+   "ROUND51-RESULT.md": "../ROUND51-RESULT.md",
+   "ROUND51-REVIEW.md": "../ROUND51-REVIEW.md"
   }
  },
  "nodes": [
@@ -10863,12 +10864,13 @@
    "id": "f-halfalike",
    "kind": "finding",
    "name": "The book's two halves have word maps that are a little alike",
-   "text": "More than 38 made-up books with no message, of 6 kinds. Less than all 26 word codes that list every word. One kind of nonsense, a writer with favourite pairs, scores like this too. So it is no sign of a message.",
+   "text": "More than 38 made-up books with no message, of 6 kinds. Less than all 26 word codes that list every word. But two writing styles with different word rates can give this score with no word order at all. So it is no sign of a message.",
    "number": "0.14 (0 is not at all alike, 1 is the same)",
    "sure": "fair",
    "status": "ok",
    "where": [
-    "ROUND51-RESULT.md"
+    "ROUND51-RESULT.md",
+    "ROUND51-REVIEW.md"
    ],
    "found_by": "us",
    "person_checked": "no"
@@ -10883,6 +10885,21 @@
    "status": "ok",
    "where": [
     "ROUND51-RESULT.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-stylemix",
+   "kind": "finding",
+   "name": "Two writing styles can fake a word map that holds",
+   "text": "Words drawn at random, with two styles that use different words, make the two halves of a book look alike. Inside one style they do not. So chance must be worked out inside each style or page.",
+   "number": "0.06 to 0.32 for strong style differences, 0.02 or less inside one style",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND51-RESULT.md",
+    "ROUND51-REVIEW.md"
    ],
    "found_by": "us",
    "person_checked": "no"
@@ -20926,6 +20943,12 @@
    "type": "found by",
    "to": "t-round51",
    "why": "Its self-check on made-up text."
+  },
+  {
+   "from": "f-stylemix",
+   "type": "found by",
+   "to": "t-round51",
+   "why": "Found by a review of this test, and checked with its own program."
   }
  ]
 }

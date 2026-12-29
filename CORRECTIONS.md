@@ -134,3 +134,7 @@ Four leaves (8, 48, 49 and 51) are kept sealed: no test has used them. On this d
 Round 48 said "nothing" for word codes. Its made-up codes listed the common words only and spelt the rest in parts. A code that lists every word scores under the mark in 8 of 26 texts, so for that kind the answer is "cannot tell" ([ROUND48-RESULT.md](ROUND48-RESULT.md)). The run itself was sound.
 
 AI wrote and ran this, and no person has checked it.
+
+## Round 51 said too much about word order, 29 December 2026
+
+Round 51 found the word maps of the book's two halves a little alike (0.14) and said something about word order stays the same through the book. An [outside review](ROUND51-REVIEW.md) showed that two writing styles with different word rates can give that score with no word order at all. We checked it, and it does (0.06 to 0.32). The verdict was "cannot tell" and still is. What was wrong is what we said the number shows ([ROUND51-RESULT.md](ROUND51-RESULT.md)).
