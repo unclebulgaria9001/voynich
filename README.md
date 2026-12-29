@@ -417,6 +417,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND48-RESULT.md](ROUND48-RESULT.md) | Round 48, run once: nothing for the four plainest kinds of message, cannot tell for the others |
 | [ROUND51-PLAN.md](ROUND51-PLAN.md), [second copy](ROUND51-SECOND-COPY-PLAN.md) | Round 51: do the two halves of the book have the same word map? Plans, published before the run |
 | [ROUND51-RESULT.md](ROUND51-RESULT.md), [review](ROUND51-REVIEW.md) | Round 51, run once: cannot tell. The halves are a little alike, and the two writing styles alone could cause it |
+| [ROUND52-PLAN.md](ROUND52-PLAN.md), [second copy](ROUND52-SECOND-COPY-PLAN.md) | Round 52: are the two halves still alike once the known habits are taken out? Plans, published before the run |
 | [replica/](replica/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/replica/)) | A made-up copy of the whole book, with a thesaurus and levers. Not a reading |
 | [WORD-GRAPH.md](WORD-GRAPH.md) | Which words stand beside which, as one graph. A method in testing, not yet run on the book |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
