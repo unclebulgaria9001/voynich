@@ -15,6 +15,7 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 34: eleven habits hold on a copy typed by a second person ([ROUND34-RESULT.md](ROUND34-RESULT.md)).
 - Round 37: nothing. No tie was found between labels and the running text ([ROUND37-RESULT.md](ROUND37-RESULT.md)).
 - Round 36: the message finder works on sealed made-up books, but misses thin messages ([ROUND36-FINDER.md](ROUND36-FINDER.md)).
+- Round 38: the message finder on the book. Cannot tell: it rang only at the first sign of each line, where a habit was known ([ROUND38-RESULT.md](ROUND38-RESULT.md)).
 - Round 43: plants and jars. Five times nothing, one cannot tell ([ROUND43-RESULT.md](ROUND43-RESULT.md)).
 - What comes next is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 

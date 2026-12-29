@@ -14,7 +14,7 @@
 | Step | What we do | What kills it |
 |---|---|---|
 | **1. A finder that works** | Hide real old texts in made-up books, using each kind of message below, and give all the books this book's habits. Make books with no message that have the same habits. One builder makes the books and seals the answers. Another builds the finder without seeing them. | It misses planted messages, or finds them in empty books, on the sealed set. A kind it cannot find is taken off our claim. If it fails on most kinds, we cannot claim B and will say so |
-| **2. One run** | The finder runs once, on both typed copies | The two copies disagree |
+| **2. One run** (done: [cannot tell](ROUND38-RESULT.md)) | The finder runs once, on both typed copies | The two copies disagree |
 | **3a. If it finds something** | Work only on the passages it points at. Fix the method on one half and try it on the other. Give the result to people who know the language, without saying where it came from | It reads no better than the same effort on an empty book |
 | **3b. If it finds nothing** | Say so, for the kinds it was proven on only | - |
 | **4. One no-message method** | Write one method a person could do by hand, for both writing styles, with fewer settings than habits it gets right by itself. It says beforehand what new counts will show | It misses its own predictions |
