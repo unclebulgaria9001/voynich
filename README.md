@@ -412,6 +412,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [PLANTS-SOURCES.md](PLANTS-SOURCES.md) | Who has named which plant: 916 proposals for 125 pages. Data only |
 | [ROUND48-PLAN.md](ROUND48-PLAN.md), [second copy](ROUND48-SECOND-COPY-PLAN.md) | Round 48: what the message finder says about the running text alone. Plans, published before the run |
 | [ROUND48-RESULT.md](ROUND48-RESULT.md) | Round 48, run once: nothing for the four plainest kinds of message, cannot tell for the others |
+| [ROUND51-PLAN.md](ROUND51-PLAN.md), [second copy](ROUND51-SECOND-COPY-PLAN.md) | Round 51: do the two halves of the book have the same word map? Plans, published before the run |
 | [replica/](replica/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/replica/)) | A made-up copy of the whole book, with a thesaurus and levers. Not a reading |
 | [WORD-GRAPH.md](WORD-GRAPH.md) | Which words stand beside which, as one graph. A method in testing, not yet run on the book |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
