@@ -345,7 +345,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 852 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 854 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -435,9 +435,10 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND54-STOPPED.md](ROUND54-STOPPED.md) | Can gap widths show split words? The method failed on made-up books, so it was not run on the book |
 | [ROUND55-RESULT.md](ROUND55-RESULT.md) | Which kinds of message could still hide? Made-up books: ten kinds would show, two are close, thin and scattered ones could hide |
 | [ROUND56-RESULT.md](ROUND56-RESULT.md) | Two AI models look for our mistakes: Round 53 was said too strongly, and is mended |
+| [HIDING-PLACES.md](HIDING-PLACES.md) | **Where a message could still be:** every place we thought of, and where each stands |
 | [ROUND50-PLAN.md](ROUND50-PLAN.md), [second copy](ROUND50-SECOND-COPY-PLAN.md) | Round 50: does a message hide along a path? Plans, published before the run |
 | [ROUND50-RESULT.md](ROUND50-RESULT.md) | Round 50, run once: three hiding places ruled out, two leads |
-| [ROUND58-RESULT.md](ROUND58-RESULT.md) | Made-up books only: reusing short phrases gives the second lead of Round 50 with no message |
+| [ROUND58-RESULT.md](ROUND58-RESULT.md) | Made-up books only: reusing word pairs from nearby gives the second lead of Round 50 with no message |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

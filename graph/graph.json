@@ -132,7 +132,8 @@
    "ROUND56-RESULT.md": "../ROUND56-RESULT.md",
    "ROUND50-RESULT.md": "../ROUND50-RESULT.md",
    "ROUND50-PLAN.md": "../ROUND50-PLAN.md",
-   "ROUND58-RESULT.md": "../ROUND58-RESULT.md"
+   "ROUND58-RESULT.md": "../ROUND58-RESULT.md",
+   "HIDING-PLACES.md": "../HIDING-PLACES.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -258,7 +259,7 @@
     "round": "58",
     "state": "done",
     "asked": "What gives the second lead of Round 50?",
-    "came out": "reusing short phrases is enough; no message is needed",
+    "came out": "reusing word pairs from nearby is enough; no message is needed",
     "node": "t-round58",
     "document": "ROUND58-RESULT.md"
    },
@@ -336,6 +337,120 @@
     "asked": "Plant names on labels that come back",
     "node": "o-plantnames",
     "document": "NEXT-ROUNDS.md"
+   }
+  ],
+  "hiding_places": [
+   {
+    "place": "Every other word, down the columns, first word of each line",
+    "standing": "ruled out, plain form only",
+    "why": "One code word for each word, through the whole book",
+    "document": "ROUND50-RESULT.md",
+    "nodes": [
+     "t-round50",
+     "f-paths50"
+    ]
+   },
+   {
+    "place": "First signs of the lines",
+    "standing": "nothing found",
+    "why": "",
+    "document": "ROUND47-RESULT.md",
+    "nodes": [
+     "t-round47"
+    ]
+   },
+   {
+    "place": "Labels that come back in the text like names",
+    "standing": "nothing found",
+    "why": "",
+    "document": "ROUND37-RESULT.md",
+    "nodes": [
+     "t-round37"
+    ]
+   },
+   {
+    "place": "The whole text, one code word for each word",
+    "standing": "unlikely",
+    "why": "It should leave far more word order than the book has",
+    "document": "ROUND55-RESULT.md",
+    "nodes": [
+     "t-round55",
+     "f-show55"
+    ]
+   },
+   {
+    "place": "Half of the book, the rest decoy",
+    "standing": "open",
+    "why": "38 of 40 made-up books show in one measure, but a writer with no message can reach the same score",
+    "document": "ROUND55-RESULT.md",
+    "nodes": [
+     "i-decoy"
+    ]
+   },
+   {
+    "place": "A quarter or a tenth of the book, the rest decoy",
+    "standing": "open",
+    "why": "A quarter shows in 30 of 40 books, a tenth in 10 of 40",
+    "document": "ROUND55-RESULT.md",
+    "nodes": [
+     "i-decoy"
+    ]
+   },
+   {
+    "place": "A whole word stands for each letter",
+    "standing": "open",
+    "why": "Shows in 32 of 40 made-up books, often close to the line",
+    "document": "ROUND55-RESULT.md",
+    "nodes": [
+     "i-wordletter"
+    ]
+   },
+   {
+    "place": "Very loose word codes, or a language of about 300 words",
+    "standing": "open",
+    "why": "Our finder misses many of them",
+    "document": "ROUND50-PLAN.md",
+    "nodes": [
+     "i-loosecode",
+     "i-twins"
+    ]
+   },
+   {
+    "place": "Only the rare words",
+    "standing": "open, not tested",
+    "why": "",
+    "document": "ROUND56-RESULT.md",
+    "nodes": [
+     "i-channel"
+    ]
+   },
+   {
+    "place": "The order of the signs, with the spaces ignored",
+    "standing": "open",
+    "why": "Some forms were tested, not all",
+    "document": "ROUND56-RESULT.md",
+    "nodes": [
+     "i-channel"
+    ]
+   },
+   {
+    "place": "Small choices: k or t, fancy letters, gap widths",
+    "standing": "mostly open",
+    "why": "k or t gave a weak lead that a small habit explains. Fancy letters are not tested",
+    "document": "ROUND50-RESULT.md",
+    "nodes": [
+     "f-kt50",
+     "i-flair"
+    ]
+   },
+   {
+    "place": "Scrambled before it was written",
+    "standing": "open",
+    "why": "It may leave no order to find",
+    "document": "ROUND50-PLAN.md",
+    "nodes": [
+     "i-channel"
+    ]
    }
   ]
  },
@@ -11558,7 +11673,7 @@
    "id": "f-clumps50",
    "kind": "finding",
    "name": "More word order than our plain writers make",
-   "text": "The strongest stretches of the book hold more word pairs from its other half than any book of our plain writer. We first called this clumps, which was wrong. A writer who often reuses two or three words from earlier gives the same score with no message.",
+   "text": "The strongest stretches of the book hold more word pairs from its other half than any book of our plain writer. We first called this clumps, which was wrong. A writer who often reuses two words from nearby gives the same score with no message.",
    "number": "0.110 and 0.105, mark 0.085",
    "sure": "fair",
    "status": "ok",
@@ -11573,8 +11688,8 @@
    "id": "t-round58",
    "kind": "test",
    "name": "Round 58: can a plain habit give the second lead of Round 50?",
-   "text": "Seven kinds of made-up writers with no message. The bands came from published figures, and were fixed before the fresh books were made. It read nothing from the manuscript. It was not blind.",
-   "result": "Yes: writers who reuse short phrases fit all four figures in 21 of 72 fresh books, and the plain writer in 0 of 24. Favourite pairs and uneven copying did not do it.",
+   "text": "Made-up writers with no message were measured against figures we already had. It read nothing from the manuscript. It was not blind.",
+   "result": "Yes: a writer who reuses 2 words from the last 1,500 has all five figures close to the manuscript's, and 5 of 20 fresh books fit all five at once. Reusing words from anywhere fails: none of 36 books fits the far pairs.",
    "tries": 0,
    "rows": [],
    "where": [
@@ -11585,9 +11700,9 @@
   {
    "id": "f-phrases58",
    "kind": "finding",
-   "name": "Reusing short phrases is enough",
-   "text": "A writer who takes two or three words together from earlier in the book, about 2 words in 10, gives the word order we see, and almost no run of three words that comes back. People who write real words do this too, so it does not rule out a message.",
-   "number": "21 of 72 fresh books fit four figures at once; 0 of 24 without the habit",
+   "name": "Reusing word pairs from nearby is enough",
+   "text": "A writer who often takes two words together from the last 1,500 or so gives the word order we see, almost no run of three that comes back, and the right number of far pairs. People who write real words repeat themselves nearby too, so it does not rule out a message. Corrected: we first said the words could come from anywhere.",
+   "number": "far pairs 8.2 and 3.9 (book 7.8 and 3.8); word order 0.098 (book 0.110 and 0.105)",
    "sure": "fair",
    "status": "ok",
    "where": [
@@ -11595,6 +11710,30 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "i-decoy",
+   "kind": "idea",
+   "name": "Mostly decoy: the message is in a part of the book",
+   "text": "Half of the text, or less, carries the message. The rest is cover, written to look the same. A writer who feared punishment might do this, but we have no sign that this one did.",
+   "stance": "Open. Counts over the whole book can miss it. It needs a finder that says where the order is, tried first on made-up books with a decoy half.",
+   "where": [
+    "HIDING-PLACES.md",
+    "ROUND55-RESULT.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "i-wordletter",
+   "kind": "idea",
+   "name": "A whole word stands for each letter",
+   "text": "Each letter has a list of words, and the writer picks one each time. The page looks like words, and a long page holds a short message.",
+   "stance": "Open. It leaves weak word order, close to what the book has. With many words for each letter it can hide from our finder.",
+   "where": [
+    "HIDING-PLACES.md",
+    "ROUND55-RESULT.md"
+   ],
+   "status": "ok"
   }
  ],
  "links": [
@@ -22031,6 +22170,42 @@
    "type": "explains",
    "to": "f-clumps50",
    "why": "The same score with no message."
+  },
+  {
+   "from": "i-decoy",
+   "type": "explains",
+   "to": "q-main",
+   "why": "A real message, with much of the text as cover."
+  },
+  {
+   "from": "i-wordletter",
+   "type": "explains",
+   "to": "q-main",
+   "why": "A real message that looks like word writing."
+  },
+  {
+   "from": "t-round55",
+   "type": "tests",
+   "to": "i-decoy",
+   "why": "Made-up books with half, a quarter and a tenth of message."
+  },
+  {
+   "from": "t-round55",
+   "type": "tests",
+   "to": "i-wordletter",
+   "why": "Made-up books with a word for each letter."
+  },
+  {
+   "from": "t-round50",
+   "type": "tests",
+   "to": "i-decoy",
+   "why": "Its finder caught half-book messages in 34 of 40 made-up books at first, too few to count."
+  },
+  {
+   "from": "f-phrases58",
+   "type": "argues against",
+   "to": "i-decoy",
+   "why": "The order we see needs no message, in part of the book or in all of it."
   }
  ]
 }

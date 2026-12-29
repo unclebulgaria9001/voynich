@@ -33,7 +33,7 @@ The manuscript's 0.0087 and 0.0094 are what 1 time in 10 gives. So a small habit
 
 ## The "bursts" lead has a plain explanation too
 
-**Corrected later the same day.** This page first said that word order in this book "comes in clumps", and that nothing explained it. The score can't tell clumps from order spread evenly, so that was wrong. In [Round 58](ROUND58-RESULT.md), made-up writers with no message who often reuse two or three words from earlier in the book got the same score. The figures and the verdict stay as they were.
+**Corrected later the same day.** This page first said that word order in this book "comes in clumps", and that nothing explained it. The score can't tell clumps from order spread evenly, so that was wrong. In [Round 58](ROUND58-RESULT.md), made-up writers with no message who often reuse two words from nearby got the same score. The figures and the verdict stay as they were.
 
 - **For a message in part of the book:** word codes in half or a quarter of a made-up book gave from about 0.04 to 0.28, so the manuscript fits among them too.
 - **Favourite pairs did not do it.** We gave each part of ten books its own favourite pairs. The highest score was 0.025.

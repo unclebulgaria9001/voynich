@@ -45,7 +45,7 @@
 | **54** | Can the width of a gap show that a word was split? | [stopped: the method failed on made-up books](ROUND54-STOPPED.md) |
 | **55** | Which kinds of message could still hide in a book that scores like this one? | [ten kinds would show, two are close; thin and scattered messages could still hide](ROUND55-RESULT.md) |
 | **56** | Where is our reasoning wrong? | [two AI models found faults: Round 53 was said too strongly, and Round 55 a little](ROUND56-RESULT.md) |
-| **58** | What gives the second lead of Round 50? | [reusing short phrases is enough; "clumps" was the wrong word](ROUND58-RESULT.md) |
+| **58** | What gives the second lead of Round 50? | [reusing word pairs from nearby is enough; "clumps" was the wrong word](ROUND58-RESULT.md) |
 
 Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its [880 test books](ROUND36-BOOKS.md) are still used.
 

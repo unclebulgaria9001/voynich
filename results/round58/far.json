@@ -1,0 +1,364 @@
+{
+ "bands": {
+  "far": [
+   4.8,
+   10.8
+  ],
+  "far, harder": [
+   1.8,
+   5.8
+  ]
+ },
+ "table": {
+  "plain": {
+   "books": 12,
+   "far, lowest middle highest": [
+    2.8,
+    4.4,
+    7.0
+   ],
+   "harder": [
+    -2.3,
+    0.9,
+    2.5
+   ],
+   "fits far": 1,
+   "fits far and the four": 0
+  },
+  "pairs again": {
+   "books": 12,
+   "far, lowest middle highest": [
+    27.5,
+    33.5,
+    42.9
+   ],
+   "harder": [
+    13.4,
+    17.0,
+    25.9
+   ],
+   "fits far": 0,
+   "fits far and the four": 0
+  },
+  "short phrases": {
+   "books": 12,
+   "far, lowest middle highest": [
+    19.0,
+    25.9,
+    36.1
+   ],
+   "harder": [
+    10.9,
+    14.4,
+    16.7
+   ],
+   "fits far": 0,
+   "fits far and the four": 0
+  },
+  "phrases": {
+   "books": 12,
+   "far, lowest middle highest": [
+    19.1,
+    22.7,
+    29.5
+   ],
+   "harder": [
+    7.7,
+    10.9,
+    14.1
+   ],
+   "fits far": 0,
+   "fits far and the four": 0
+  }
+ },
+ "books": [
+  {
+   "kind": "plain",
+   "seed": 5000,
+   "far": 3.574,
+   "far, harder": 0.869
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5001,
+   "far": 32.711,
+   "far, harder": 16.407
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5002,
+   "far": 21.446,
+   "far, harder": 10.892
+  },
+  {
+   "kind": "phrases",
+   "seed": 5003,
+   "far": 21.76,
+   "far, harder": 7.661
+  },
+  {
+   "kind": "plain",
+   "seed": 5005,
+   "far": 4.653,
+   "far, harder": 0.982
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5006,
+   "far": 30.72,
+   "far, harder": 17.167
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5007,
+   "far": 36.105,
+   "far, harder": 15.518
+  },
+  {
+   "kind": "phrases",
+   "seed": 5008,
+   "far": 20.628,
+   "far, harder": 10.566
+  },
+  {
+   "kind": "plain",
+   "seed": 5010,
+   "far": 4.373,
+   "far, harder": 1.714
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5011,
+   "far": 37.005,
+   "far, harder": 18.245
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5000,
+   "far": 34.375,
+   "far, harder": 16.904
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5001,
+   "far": 24.127,
+   "far, harder": 16.723
+  },
+  {
+   "kind": "phrases",
+   "seed": 5002,
+   "far": 24.253,
+   "far, harder": 11.05
+  },
+  {
+   "kind": "plain",
+   "seed": 5004,
+   "far": 4.488,
+   "far, harder": -0.207
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5005,
+   "far": 29.366,
+   "far, harder": 25.898
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5006,
+   "far": 25.394,
+   "far, harder": 12.266
+  },
+  {
+   "kind": "phrases",
+   "seed": 5007,
+   "far": 25.185,
+   "far, harder": 8.114
+  },
+  {
+   "kind": "plain",
+   "seed": 5009,
+   "far": 4.352,
+   "far, harder": -0.233
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5010,
+   "far": 34.373,
+   "far, harder": 17.93
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5011,
+   "far": 30.605,
+   "far, harder": 16.521
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5000,
+   "far": 19.014,
+   "far, harder": 16.321
+  },
+  {
+   "kind": "phrases",
+   "seed": 5001,
+   "far": 24.125,
+   "far, harder": 12.981
+  },
+  {
+   "kind": "plain",
+   "seed": 5003,
+   "far": 4.949,
+   "far, harder": 0.945
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5004,
+   "far": 35.454,
+   "far, harder": 19.895
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5005,
+   "far": 21.65,
+   "far, harder": 13.4
+  },
+  {
+   "kind": "phrases",
+   "seed": 5006,
+   "far": 20.123,
+   "far, harder": 12.612
+  },
+  {
+   "kind": "plain",
+   "seed": 5008,
+   "far": 2.819,
+   "far, harder": 0.827
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5009,
+   "far": 42.887,
+   "far, harder": 20.204
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5010,
+   "far": 26.857,
+   "far, harder": 15.363
+  },
+  {
+   "kind": "phrases",
+   "seed": 5011,
+   "far": 22.115,
+   "far, harder": 8.834
+  },
+  {
+   "kind": "phrases",
+   "seed": 5000,
+   "far": 23.346,
+   "far, harder": 14.079
+  },
+  {
+   "kind": "plain",
+   "seed": 5002,
+   "far": 4.452,
+   "far, harder": 2.143
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5003,
+   "far": 31.621,
+   "far, harder": 13.362
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5004,
+   "far": 27.376,
+   "far, harder": 13.117
+  },
+  {
+   "kind": "phrases",
+   "seed": 5005,
+   "far": 20.261,
+   "far, harder": 11.055
+  },
+  {
+   "kind": "plain",
+   "seed": 5007,
+   "far": 3.962,
+   "far, harder": -2.257
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5008,
+   "far": 27.535,
+   "far, harder": 15.3
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5009,
+   "far": 26.313,
+   "far, harder": 15.432
+  },
+  {
+   "kind": "phrases",
+   "seed": 5010,
+   "far": 19.137,
+   "far, harder": 11.957
+  },
+  {
+   "kind": "plain",
+   "seed": 5001,
+   "far": 6.95,
+   "far, harder": 2.549
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5002,
+   "far": 35.234,
+   "far, harder": 16.353
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5003,
+   "far": 23.886,
+   "far, harder": 10.944
+  },
+  {
+   "kind": "phrases",
+   "seed": 5004,
+   "far": 29.543,
+   "far, harder": 10.713
+  },
+  {
+   "kind": "plain",
+   "seed": 5006,
+   "far": 3.96,
+   "far, harder": -0.483
+  },
+  {
+   "kind": "pairs again",
+   "seed": 5007,
+   "far": 31.323,
+   "far, harder": 15.095
+  },
+  {
+   "kind": "short phrases",
+   "seed": 5008,
+   "far": 27.337,
+   "far, harder": 12.553
+  },
+  {
+   "kind": "phrases",
+   "seed": 5009,
+   "far": 24.112,
+   "far, harder": 10.809
+  },
+  {
+   "kind": "plain",
+   "seed": 5011,
+   "far": 3.778,
+   "far, harder": 1.171
+  }
+ ]
+}

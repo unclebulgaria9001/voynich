@@ -8,7 +8,7 @@ that we now have a list of habits in how the text was put on the page. Most were
 
 **Next (29 December 2026):** Round 46, a better no-message writer, now with reused phrases. Then 49 and 57 ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
 
-29 December 2026: Round 58 found a plain cause for the second lead of Round 50 ([ROUND58-RESULT.md](ROUND58-RESULT.md)). A made-up writer who often reuses two or three words from earlier gets the same score with no message. We had called the lead "clumps", and that was wrong. Made-up books only.
+29 December 2026: Round 58 found a plain cause for the second lead of Round 50 ([ROUND58-RESULT.md](ROUND58-RESULT.md)). A made-up writer who often reuses two words from nearby gets the same score with no message. (Corrected the same day: we first said "from anywhere", and that breaks a figure of Round 30.) We had called the lead "clumps", and that was wrong. Made-up books only.
 
 29 December 2026: Round 50 looked along hidden paths, once on each typed copy ([ROUND50-RESULT.md](ROUND50-RESULT.md)). A word code in every other word, down the columns or in the first word of each line is ruled out, for the plain way of hiding it. The choice of k or t gave a lead that a small habit can explain. Ordinary word order gave a second lead, which Round 58 explains.
 
