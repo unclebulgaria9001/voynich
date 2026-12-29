@@ -17,6 +17,8 @@ Last updated: 28 December 2026: plant names against labels that come back was ad
 
 | Status | What would be done | Why it is first | From |
 |---|---|---|---|
+| next, needs a yes: Round 48 | **What did the running text score in Round 38?** | The finder worked it out and threw it away. It is the cheapest step that could give a firm "nothing" | [ROUND44-REVIEW.md](ROUND44-REVIEW.md) |
+| open: Round 49 | **Do the commonest words act like small words, or like the fields of a list?** | Never tested directly. A list over several lines and a made-up scheme are still open too | A reader's idea; [ROUND44-REVIEW.md](ROUND44-REVIEW.md), section 6 |
 | done in part: two separate counts of all four ([FINDINGS-2026-12-27.md](FINDINGS-2026-12-27.md), section 3) and a third of drawings and writings ([BLINDCOUNT.md](BLINDCOUNT.md)). In the first two the writing was not covered | **Blind recount of jars, rows, drawings and passages** on the open recipe pages | Six of 13 models said this would change their mind most, and every test below needs these counts | Round 13 |
 | done in part ([GERARD-PROOF.md](GERARD-PROOF.md)): proven on Gerard's herbal of 1633 instead, with its captions disguised step by step; the 1400s herbal is not done | **Prove the test on a readable book first:** a European herbal of the 1400s (a Tractatus de herbis copy), with the Badianus Manuscript as a one-page check, and the same book with its pictures shuffled as a control that must give "nothing" | Our tests are proven only on fake pages we made ourselves | Round 13; [community note](community/recipe-section-jars-and-passages.md) |
 

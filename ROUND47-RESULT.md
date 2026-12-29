@@ -23,7 +23,9 @@ In the trial, 419 of 420 made-up messages of the covered kinds were found:
 
 **It does not rule out** a cipher with several signs for each letter, a message with much filler or many mistakes, or a message on only some pages. In the trial those were mostly missed.
 
-## This also explains the alarm of Round 38
+## The habit can set off the finder of Round 38
+
+> **Corrected on 28 December 2026**, after an [outside review](ROUND44-REVIEW.md). This part first said the habit "explains the alarm". It explains why the finder rings, but not how loud it rang.
 
 [Round 38](ROUND38-RESULT.md) ran our message finder on the book. It rang at the first sign of each line, with 9.7 and 11.1 on the two typed copies. We asked afterwards if the habit alone can do that. We put it into 24 made-up books with no message:
 
@@ -34,9 +36,9 @@ In the trial, 419 of 420 made-up messages of the covered kinds were found:
 | 1.5 | 23 of 24 | 7.9 | 1.5 to 10.0 |
 | 2 | 24 of 24 | 14.1 | 10.0 to 16.8 |
 
-The strength in the book is matched at about 1.25 to 1.5, judged by the counts [published on 24 December](LINESTARTS.md). So **the habit alone is enough to make the finder ring.** The book's scores are at the top of that range or a little over it.
+The strength in the book is matched at about 1.25 to 1.5, judged by the counts [published on 24 December](LINESTARTS.md). So **the habit alone is enough to make the finder ring.** But it seldom rings as loudly as it did on the book. At strength 1.5, 3 of 24 books reached 9.7 and none reached 11.1. At 1.25 none reached either.
 
-This was a check on made-up books after the run, and not a planned test. The verdict of Round 38 stays "cannot tell". But the one place where the finder rang now has an ordinary reason.
+This was a check on made-up books after the run, and not a planned test. The verdict of Round 38 stays "cannot tell". The habit is a likely part of the reason for the alarm. It may not be all of it. On the second copy the first sign of each word was over the mark too, and that has not been looked into.
 
 ## One wrong label in the plan
 
@@ -44,7 +46,7 @@ The plan calls one of its made-up writers "the habit as published". It is weaker
 
 ## What comes next
 
-The finder's only alarm is explained, and it found nothing else that beat it. That is **not** the same as "no message": it misses thin messages, and it keeps only its highest score. The next step is an outside review of the road (Round 44), with these two results in hand. See [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+This is **not** the same as "no message". The finder misses thin messages, and it keeps only its highest score, so we do not know what the running text scored. The [outside review](ROUND44-REVIEW.md) of the road has these two results in hand. See [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 ## Files
 

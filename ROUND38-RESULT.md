@@ -4,7 +4,7 @@
 
 ## The answer
 
-**Cannot tell.** The finder said "message" on both typed copies. But it said so because of one place only, the first sign of each line, and we already knew that place has a pattern of its own.
+**Cannot tell.** The finder said "message" on both typed copies. But its score came from one place, the first sign of each line, and we already knew that place has a pattern of its own.
 
 | | First copy (Zandbergen and Landini) | Second copy (Takahashi) |
 |---|---|---|
@@ -16,7 +16,9 @@
 | Unlike the books it learned from? | yes | yes |
 | Words read | 34,063 | 33,510 |
 
-> **Added later on 28 December 2026:** [Round 47](ROUND47-RESULT.md) found no message in the first signs of the lines, of the kinds it covers. It also showed that the known habit alone makes this finder ring. The verdict here stays "cannot tell".
+> **Added later on 28 December 2026:** [Round 47](ROUND47-RESULT.md) found no message in the first signs of the lines, of the kinds it covers. It also showed that the known habit alone can make this finder ring, though seldom this loudly. The verdict here stays "cannot tell".
+>
+> **Corrected the same day**, after an [outside review](ROUND44-REVIEW.md): this page said "because of one place only". That is true of the highest score. But on the second copy the next place in the table, the first sign of each word, was also over the alarm mark (5.6 against 2.5). On the first copy it was just under (2.4).
 
 ## Why this is not a lead
 
