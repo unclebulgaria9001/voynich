@@ -120,4 +120,12 @@ The review is [GRAPH-REVIEW-2026-12-28.md](GRAPH-REVIEW-2026-12-28.md). We check
 - The count of claims confirmed on fresh pages is 8. Pages that still said 9 with no limit were corrected.
 - The reviewer was wrong on some points: one cipher row it used is about a different kind of cipher, two findings it listed as sharing the label words do not, and 25 findings lack a row in TRIED.csv, not 27.
 
+## Sealed first words seen by accident, 28 December 2026
+
+Four leaves (8, 48, 49 and 51) are kept sealed: no test has used them. On this day the AI opened a [web page of 1998](https://www.ic.unicamp.br/~stolfi/EXPORT/00-EXPORT/98-01-27-plant-names/PlantNames.html) that lists the opening words of each plant page, for a reader who had sent the link. The list includes pages of these four leaves (8r, 8v, 48r, 48v, 49r, 51r and 51v). So their opening words, one to three a page, were on the AI's screen, outside the one logged way of reading the book.
+
+- No count was made with them, and the copy was deleted.
+- **The opening words of plant pages on these leaves are no longer fresh.** A test of plant names or first words must not use them as sealed evidence. The rest of those leaves is not affected.
+- From now on a page or paper that prints the manuscript's words is searched for these four leaves first, and those lines are taken out before anyone reads it.
+
 AI wrote and ran this, and no person has checked it.
