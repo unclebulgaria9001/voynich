@@ -12210,6 +12210,26 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "o-fit63",
+   "kind": "task",
+   "name": "Fit the scribe who hides Latin to the book's habits",
+   "text": "A loop of small regressions moves 25 settings. A step is kept only if new made-up books come nearer. For books with Latin in half the words the miss went from 0.71 to 0.40 in the first three loops. It is still running. 19 habits are kept out and looked at once at the end.",
+   "where": [
+    "ROUND63-LIBRARY.md"
+   ],
+   "state": "running"
+  },
+  {
+   "id": "o-key67",
+   "kind": "task",
+   "name": "Search for the key once the shape of the lock is known",
+   "text": "The fit can say how words carry letters. It cannot say which spelling is which letter. A search must first find the known key in made-up books that hide Latin, and find nothing in books whose letters were shuffled. Only then is a plan published for the manuscript.",
+   "where": [
+    "ROUND63-LIBRARY.md"
+   ],
+   "state": "planned"
   }
  ],
  "links": [
@@ -22826,6 +22846,30 @@
    "type": "argues against",
    "to": "i-homophonic",
    "why": "Latin all through the book moves it away, before any tuning."
+  },
+  {
+   "from": "o-fit63",
+   "type": "uses",
+   "to": "t-round63b",
+   "why": "It starts from the scribe of the library."
+  },
+  {
+   "from": "o-fit63",
+   "type": "tests",
+   "to": "i-verbose",
+   "why": "Few spellings for each letter, tuned."
+  },
+  {
+   "from": "o-key67",
+   "type": "uses",
+   "to": "o-fit63",
+   "why": "It needs the shape of the lock."
+  },
+  {
+   "from": "o-key67",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "The next try at a key search."
   }
  ]
 }
