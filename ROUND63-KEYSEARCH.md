@@ -82,14 +82,14 @@ Published on 30 December 2026 **before** any of these is run. The second search 
 
 We expect A to fail: the new first guess leans on how our own scribe builds a word. Whatever comes out is reported.
 
-## Harder tests: results so far (30 December 2026)
+## Harder tests: results (30 December 2026)
 
 Counted from the result files; the code is [src/round63_harder.py](src/round63_harder.py). Every book has two tables, one for each writing style.
 
 | Test | Result | Mark | Verdict |
 |---|---|---|---|
 | A. Another maker, a half of the words | 0 of 12 books found; 0 of 12 twins over the mark | 9 of 12 | **fail** |
-| A. Another maker, a quarter | not run yet | 9 of 12 | - |
+| A. Another maker, a quarter | 0 of 12 books found; 0 of 12 twins over the mark | 9 of 12 | **fail** |
 | B. Harder empty books | 0 of 32 over the mark (12 with Latin written backwards, 20 fresh no-message books) | none | **pass** |
 | C. The cut of the word not told, a quarter | right cut and a table found in 5 of 12: middle and ending 4 of 4, front and ending 0 of 4, whole word 1 of 4 | 10 of 12 | **fail** |
 | D. A tenth of the words | 0 of 12 books found; 0 of 12 twins over the mark | 9 of 12 | **fail** |
@@ -97,9 +97,11 @@ Counted from the result files; the code is [src/round63_harder.py](src/round63_h
 
 **What this means.** The second search is proved for one kind of lock only: the middle and ending of a word carries the letter, about 37 spellings, in books by our own scribe. Away from that it nearly always answers "all silent". So a "nothing" from it would mean little, and it will not be run on the manuscript as it stands.
 
-- **No false alarm in any test so far.**
+- **No false alarm in any test.**
 - **A quarter is reached with the middle-and-ending cut only.** Not with the other two cuts, and not yet shown for another maker.
-- **Another maker's book is missed even at a half.** We said beforehand that we expected this. The first guess from word fronts leans on how our own scribe builds a word.
+- **Another maker's book is missed at a quarter and at a half.** We said beforehand that we expected this. The first guess from word fronts leans on how our own scribe builds a word. At a half the other maker also has about 5 or 6 spellings for each letter, so that test mixes two difficulties.
+- **"No false alarm" is weak evidence here.** In tests A and D the search also found nothing in books that do hold Latin. A search that is nearly always silent will not ring falsely either.
+- **In test C no wrong cut was ever chosen.** The seven missed books were silent under all three cuts.
 
 **Corrected the same day.** The first version of this table said "5 of 21 tables" for test E; it is 5 of 24, because three books' silent tables had been left out of the count. It also said "the floor is a quarter" without naming the cut, and it was dated a day late. A review by a Claude Fable model found all three.
 

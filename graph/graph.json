@@ -12487,9 +12487,9 @@
   {
    "id": "f-key-maker",
    "kind": "finding",
-   "name": "The second key search misses books by another maker, even at a half",
+   "name": "The second key search misses books by another maker",
    "text": "The other maker picks a whole word for each letter. The search answered 'all silent' for every book. Its first guess, from word fronts, leans on how our own scribe builds a word. We expected this and said so before the run.",
-   "number": "0 of 12 books at a half; mark was 9 of 12",
+   "number": "0 of 12 books at a quarter and 0 of 12 at a half; mark was 9 of 12",
    "sure": "fair",
    "status": "ok",
    "where": [
