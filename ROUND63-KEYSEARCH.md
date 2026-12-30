@@ -105,6 +105,37 @@ Counted from the result files; the code is [src/round63_harder.py](src/round63_h
 
 **Corrected the same day.** The first version of this table said "5 of 21 tables" for test E; it is 5 of 24, because three books' silent tables had been left out of the count. It also said "the floor is a quarter" without naming the cut, and it was dated a day late. A review by a Claude Fable model found all three.
 
+## Why the second search fails, and what comes next
+
+Measured by the review on made-up books, using the true key for diagnosis only. These are small trials and not a proof.
+
+| Fault | What was seen | The mend, tried on fresh books |
+|---|---|---|
+| **The first guess leans on our own scribe.** It looks at the fronts of words | On the other maker's books it holds 10 to 15 true spellings in 40. A plainer guess, the commonest word parts, holds 32 | With the plain guess, books where the whole word carries the letter, at a quarter: 6 of 6 tables |
+| **It solves only 40 word parts at first.** With nine spellings a letter, 100 to 143 carry one | One solve of 40 found 0 of 24 tables. One solve of 100 found 17 of 24 | Solving 100 and 140: 6 of 6 tables in the larger writing style, 0 of 6 in the smaller, 0 of 3 twins |
+| **The front-and-ending cut at a quarter** | Still unsolved | 1 of 6 tables |
+
+A third search is being built with both first guesses, several sizes and no time limit. It will be frozen, its marks published, and then proved once on fresh books by both makers. The manuscript waits for that.
+
+## Could we tell which language it is?
+
+Measured by the review on known texts, with no manuscript text. "Order" means that the letters before help to guess the next one.
+
+**Order can be found without knowing the language.** In all nine languages tried, every sample of real text scored above every shuffled copy, from 2,000 letters up. But a text made with a table and a card with holes scored higher than real Latin. So order is not proof of a language.
+
+**With the letters renamed, so that only habits are left, can the language family be named?** By family, at three lengths:
+
+| Family | 2,000 letters | 5,000 letters | 20,000 letters |
+|---|---|---|---|
+| Romance, with Latin | 242 of 248 | 223 of 232 | 174 of 177 |
+| Semitic | 52 of 53 | 49 of 50 | 43 of 44 |
+| Germanic | 28 of 40 | 29 of 38 | 30 of 33 |
+| Greek | 12 of 24 | 18 of 24 | 12 of 19 |
+| Slavic | 0 of 16 | 1 of 16 | 6 of 16 |
+| All, with the few Turkic samples | 345 of 392 | 321 of 365 | 265 of 289 |
+
+The total looks like 9 in 10, but most samples are Romance. **Outside Romance it is about 7 to 8 in 10, and Slavic is mostly missed.** The exact language was right 73 to 82 times in 100. All of this is on clean letters; letters recovered by a search would have mistakes in them.
+
 ## Three more tests: backwards, shorthand, and no language at all
 
 Marks published on 30 December 2026 **before** these are built or run. The idea is the project owner's: the search should not care which way the text runs, and should cope with clerks' shorthand. The search itself stays frozen; only the model of the hidden language changes. Made-up books only. Each test set is run once. A table is "found" at +0.3 or more on the set-aside pages.

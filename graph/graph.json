@@ -423,7 +423,7 @@
     "round": "63, the key search",
     "state": "done",
     "asked": "Can a search find the key in made-up books, and nothing where there is none?",
-    "came out": "Yes at a half of the words, for three cuts of the word: no false alarms. No at a quarter or a tenth. The manuscript is not searched yet",
+    "came out": "The second search reaches a quarter for one cut of the word in our own scribe's books, with no false alarm. It misses another maker's books, a tenth and nine spellings. A third is being built. The manuscript is not searched yet",
     "node": "t-key63",
     "document": "ROUND63-KEYSEARCH.md"
    },
@@ -431,7 +431,7 @@
     "round": "63, the battery",
     "state": "done",
     "asked": "Can one command ask any made-up book the questions we asked the manuscript?",
-    "came out": "Yes, for 93 of them so far. No book of ours is at parity; the best, 76 of 93, has no message",
+    "came out": "Yes, for 103 of them so far. No book of ours is at parity; the best hold no message. It can veto a key, not confirm one",
     "node": "t-battery",
     "document": "BATTERY.md"
    }
@@ -12233,17 +12233,17 @@
    "id": "o-fit63",
    "kind": "task",
    "name": "Fit the scribe who hides Latin to the book's habits",
-   "text": "A loop of small regressions moves 25 settings. A step is kept only if new made-up books come nearer. For books with Latin in half the words the miss went from 0.71 to 0.31. A book with no message reaches the same. 19 habits are kept out and looked at once at the end.",
+   "text": "Done on 30 December 2026. After a bug was mended, books with no message, with Latin in a quarter and with Latin in a half all come equally near the habits. The fit decides nothing about a message; only three quarters fits worse.",
    "where": [
     "ROUND63-LIBRARY.md"
    ],
-   "state": "running"
+   "state": "done"
   },
   {
    "id": "o-key67",
    "kind": "task",
-   "name": "Search for the key once the shape of the lock is known",
-   "text": "The fit can say how words carry letters. It cannot say which spelling is which letter. A search must first find the known key in made-up books that hide Latin, and find nothing in books whose letters were shuffled. Only then is a plan published for the manuscript. The first proof on made-up books passed on 30 December 2026.",
+   "name": "A third key search that finds other makers' books too",
+   "text": "Being built. Two first guesses (word fronts, commonest parts), several sizes, a fixed number of tries and no time limit, three cuts of the word, Latin forwards and backwards. It will be frozen, its marks published, and proved once on fresh books by both makers before the manuscript is touched.",
    "where": [
     "ROUND63-KEYSEARCH.md",
     "ROUND63-LIBRARY.md"
@@ -12388,7 +12388,7 @@
    "id": "o-battery-more",
    "kind": "task",
    "name": "Turn more of the old tests round so the battery can run them",
-   "text": "The battery holds 93 tests. Next: the held-back claims, the sheet and label tests, first signs of lines, neighbour repeats and the list test. Then a second battery for the Latin a key reads out: openers, closing phrases, words by section, words of one family.",
+   "text": "The battery holds 103 tests; the held-back claims, sheet and label tests and first signs of lines are in. Next: a second battery for the Latin a key reads out: openers, closing phrases, words by section, words of one family.",
    "where": [
     "BATTERY.md"
    ],
@@ -12439,7 +12439,7 @@
   {
    "id": "f-key-nine",
    "kind": "finding",
-   "name": "Nine spellings for each letter beat the key search",
+   "name": "Nine spellings for each letter beat the second key search",
    "text": "With nine spellings for each letter and Latin in half the words, the second search found a table in fewer than half the books. A careful cipher of the 1400s would use several spellings.",
    "number": "5 of 12 books, 5 of 24 tables; mark was 9 of 12",
    "sure": "fair",
@@ -12468,7 +12468,7 @@
    "id": "o-run65",
    "kind": "task",
    "name": "Round 65: the key search on the manuscript, once",
-   "text": "Three cuts of the word by three reading orders, a fixed number of tries, a third of the pages set aside, twins made from the manuscript's own words, and Latin planted in copies. The plan is published only when the Latin tests of Round 63 are in.",
+   "text": "The third search, a third of the pages set aside, twins made from the manuscript's own words, and Latin planted in copies. The plan is published only after the third search passes its proof on made-up books.",
    "where": [
     "NEXT-ROUNDS.md"
    ],
@@ -12478,7 +12478,7 @@
    "id": "o-lang66",
    "kind": "task",
    "name": "Round 66: other languages, shorthand, and no language at all",
-   "text": "The search with other models of the hidden language. A test that knows no language can detect order but not tell language from a text made with a table; a check that letters take turns like vowels and consonants helps. Texts in Akkadian, Syriac, Old Turkic and Middle Mongolian are gathered.",
+   "text": "First a practice run of the whole chain on made-up books that hide other languages: find the stream of letters, name the family, then solve with that family's languages. Texts in Akkadian, Syriac, Old Turkic and Middle Mongolian are gathered.",
    "where": [
     "NEXT-ROUNDS.md"
    ],
@@ -12504,6 +12504,62 @@
    "name": "When the cut of the word is not told, the second search finds it for one cut only",
    "text": "At a quarter of the words. The right cut was chosen and a table found for the middle-and-ending books, for none of the front-and-ending books and for one of the whole-word books.",
    "number": "5 of 12: 4 of 4, 0 of 4, 1 of 4; mark was 10 of 12",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-guess",
+   "kind": "finding",
+   "name": "The second search's first guess leans on our own scribe",
+   "text": "It looks at the fronts of words, which our scribe adds by habit. On another maker's books it holds few true spellings; the commonest word parts hold many more. A review's trial.",
+   "number": "10 to 15 of 40 against 32 of 40",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-size",
+   "kind": "finding",
+   "name": "With many spellings the search must start with more word parts",
+   "text": "With nine spellings a letter, 100 to 143 word parts carry a letter, and the search solved only 40 at first. Starting with 100 to 140 mends it in the larger writing style. The smaller style has too little text. A review's small trial.",
+   "number": "one solve of 40: 0 of 24 tables; one of 100: 17 of 24; mend on fresh books: 6 of 6 larger style, 0 of 6 smaller",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-order-nolang",
+   "kind": "finding",
+   "name": "Order in letters can be found without knowing the language",
+   "text": "The letters before help to guess the next one in all nine languages tried, against shuffled copies. A text made with a table and a card with holes scores higher than Latin, so order is not proof of a language.",
+   "number": "every sample above every shuffled copy, from 2,000 letters; nine languages",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-lang-family",
+   "kind": "finding",
+   "name": "Habits alone can name the language family, best for Romance and Semitic",
+   "text": "With the letters renamed at random. The total is lifted by the many Romance samples. Measured on clean letters, not on letters recovered by a search.",
+   "number": "at 5,000 letters: Romance 223 of 232, Semitic 49 of 50, Germanic 29 of 38, Greek 18 of 24, Slavic 1 of 16",
    "sure": "fair",
    "status": "ok",
    "where": [
@@ -23307,6 +23363,72 @@
    "type": "argues against",
    "to": "f-key-quarter2",
    "why": "The quarter result does not carry over to a book made another way."
+  },
+  {
+   "from": "f-key-guess",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Measured on the books of the harder tests."
+  },
+  {
+   "from": "f-key-size",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Measured on the nine-spellings books."
+  },
+  {
+   "from": "f-order-nolang",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Measured beside the key search, on known texts."
+  },
+  {
+   "from": "f-lang-family",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Measured beside the key search, on known texts."
+  },
+  {
+   "from": "f-key-guess",
+   "type": "explains",
+   "to": "f-key-maker",
+   "why": "Why the other maker's books are missed."
+  },
+  {
+   "from": "f-key-size",
+   "type": "explains",
+   "to": "f-key-nine",
+   "why": "Why nine spellings are missed."
+  },
+  {
+   "from": "o-key67",
+   "type": "uses",
+   "to": "f-key-guess",
+   "why": "It adds the plainer first guess."
+  },
+  {
+   "from": "o-key67",
+   "type": "uses",
+   "to": "f-key-size",
+   "why": "It starts from several sizes."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "o-key67",
+   "why": "It waits for the third search."
+  },
+  {
+   "from": "o-lang66",
+   "type": "uses",
+   "to": "f-lang-family",
+   "why": "It names the family first."
+  },
+  {
+   "from": "o-lang66",
+   "type": "uses",
+   "to": "f-order-nolang",
+   "why": "It looks for order first."
   }
  ]
 }
