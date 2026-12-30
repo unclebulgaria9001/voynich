@@ -136,7 +136,10 @@
    "HIDING-PLACES.md": "../HIDING-PLACES.md",
    "ROUND62-RESULT.md": "../ROUND62-RESULT.md",
    "ROUND59-RESULT.md": "../ROUND59-RESULT.md",
-   "ROUND59-PLAN.md": "../ROUND59-PLAN.md"
+   "ROUND59-PLAN.md": "../ROUND59-PLAN.md",
+   "ROUND60-RESULT.md": "../ROUND60-RESULT.md",
+   "ROUND60-PLAN.md": "../ROUND60-PLAN.md",
+   "ROUND60-SECOND-COPY-PLAN.md": "../ROUND60-SECOND-COPY-PLAN.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -277,6 +280,14 @@
     "document": "ROUND59-RESULT.md"
    },
    {
+    "round": "60",
+    "state": "done",
+    "asked": "Does a word, or its first or last sign, stand for a letter? Is there order between words two apart?",
+    "came out": "nothing, for a message all through the book; a small part of the book stays open",
+    "node": "t-round60",
+    "document": "ROUND60-RESULT.md"
+   },
+   {
     "round": "62",
     "state": "done",
     "asked": "Is a word code really ruled out if the hidden text is Latin?",
@@ -285,20 +296,9 @@
     "document": "ROUND62-RESULT.md"
    },
    {
-    "round": "60",
-    "state": "next",
-    "order": 1,
-    "asked": "Is there order between words two apart, and do words fall into two sides, like vowels and consonants?",
-    "needs first": "Made-up books with a word for each letter, and with a letter in the first or last sign of each word. No-message writers who reuse their own words",
-    "done when": "One run on each copy, for six features of a word",
-    "stop if": "The two sorts of book cannot be told apart",
-    "node": null,
-    "document": "NEXT-ROUNDS.md"
-   },
-   {
     "round": "61",
     "state": "next",
-    "order": 2,
+    "order": 1,
     "asked": "Where in the book is there order? Do some pages agree with each other while the rest agree with nothing? Are a few plants real, tied to the recipe pages, and the rest decoys?",
     "needs first": "A finder that scores page by page, tried on books with a half, a quarter and a tenth of message, and on writers with a stock of set phrases in one part",
     "done when": "One run on each copy, with a map of pages",
@@ -309,7 +309,7 @@
    {
     "round": "63",
     "state": "next",
-    "order": 3,
+    "order": 2,
     "asked": "Can a cipher with a group of signs for each letter copy the habits of the book as well as our no-message writer does?",
     "needs first": "A message writer tuned with the same care as the no-message writer, on the same 84 habits. It includes spaces that mean nothing",
     "done when": "Both writers have a score on the same habits",
@@ -320,7 +320,7 @@
    {
     "round": "64",
     "state": "next",
-    "order": 4,
+    "order": 3,
     "asked": "Is there a message at set places: line ends, paragraph starts, every so many signs, uneven steps, a sheet with holes, five choices to a letter?",
     "needs first": "A trial for each place, with the smallest message it can see",
     "done when": "One run on each copy for the places that can be tested. The others are listed as too short to test",
@@ -331,7 +331,7 @@
    {
     "round": "46",
     "state": "next",
-    "order": 5,
+    "order": 4,
     "asked": "Does one no-message method say beforehand what the new counts will show?",
     "needs first": "Not a round of its own any more. The writer is frozen, and says what Rounds 59, 60, 61 and 64 will show before each is run",
     "done when": "The forecasts are compared with the results",
@@ -342,7 +342,7 @@
    {
     "round": "57",
     "state": "next",
-    "order": 6,
+    "order": 5,
     "asked": "What can we now say? Which kinds of message are ruled out, how firmly, and which stay open?",
     "needs first": "All the rounds above",
     "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, for one forecast",
@@ -582,26 +582,26 @@
    {
     "family": "A whole word for each letter",
     "ways": 6,
-    "standing": "not tried",
-    "verdict": "made-up books only",
-    "round": "60",
-    "what": "first test"
+    "standing": "partly",
+    "verdict": "nothing, for up to 3 code words each",
+    "round": "done",
+    "what": "nothing for up to 3 code words, all through the book. Very many code words stay open"
    },
    {
     "family": "First or last sign of each word",
     "ways": 9,
-    "standing": "partly",
-    "verdict": "cannot tell",
-    "round": "60",
-    "what": "follows up the alarm of Round 38"
+    "standing": "tried",
+    "verdict": "nothing",
+    "round": "done",
+    "what": "nothing, all through the book. Part of the book goes to 61"
    },
    {
     "family": "A sign or a word for each syllable, or shorthand",
     "ways": 10,
     "standing": "partly",
     "verdict": "cannot tell",
-    "round": "60, 62",
-    "what": "two apart, and as a word code"
+    "round": "62",
+    "what": "as a word code"
    },
    {
     "family": "A message told in pieces, or buried in padding",
@@ -12036,6 +12036,38 @@
     "ROUND55-RESULT.md"
    ],
    "status": "ok"
+  },
+  {
+   "id": "t-round60",
+   "kind": "test",
+   "name": "Round 60: does a word, or its first or last sign, stand for a letter?",
+   "text": "Letters say something about the letter two places on, as vowels and consonants take turns. We looked for order between words two apart, in the whole word, its first sign and its last sign. Chance was taken inside the same part of the page and line. Run once on each typed copy.",
+   "result": "Nothing in all three, on both copies. It speaks against such a message all through the book, in most of the forms tried. It does not speak against one in a quarter of the book, or very many code words for each letter.",
+   "tries": 3,
+   "rows": [
+    408,
+    409,
+    410
+   ],
+   "where": [
+    "ROUND60-RESULT.md",
+    "ROUND60-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-place60",
+   "kind": "finding",
+   "name": "Place habits and set phrases can look like a hidden message",
+   "text": "A second AI fooled the first rule of Round 60 with made-up books that hide nothing: signs that like line ends or the top of a page, and set phrases that keep coming back. Mixing words only inside the same part of the page and line, and counting each run of three words once, mended it. Exact columns, and lists of words by turns, still look like a message.",
+   "where": [
+    "ROUND60-PLAN.md"
+   ],
+   "status": "ok",
+   "sure": "well supported",
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -22526,6 +22558,18 @@
    "type": "found by",
    "to": "t-round59",
    "why": "The writer's forecast missed in four of five."
+  },
+  {
+   "from": "t-round60",
+   "type": "argues against",
+   "to": "i-wordletter",
+   "why": "No order between whole words two apart, for up to three code words a letter."
+  },
+  {
+   "from": "f-place60",
+   "type": "found by",
+   "to": "t-round60",
+   "why": "The outside check of its first rule."
   }
  ]
 }

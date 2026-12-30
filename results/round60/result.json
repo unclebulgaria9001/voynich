@@ -1,0 +1,102 @@
+{
+ "verdicts": {
+  "whole word": "nothing",
+  "first sign": "nothing",
+  "last sign": "nothing"
+ },
+ "marks": {
+  "whole word": 1.1,
+  "first sign": 4.3,
+  "last sign": 5.6
+ },
+ "scores": [
+  {
+   "whole word": {
+    "pairs": 3122,
+    "one": 3.2305,
+    "order": 0.0545,
+    "turn": 0.0218,
+    "once": 0.0713
+   },
+   "first sign": {
+    "pairs": 8536,
+    "one": 18.4676,
+    "order": 1.5843,
+    "turn": 0.0033,
+    "once": 1.5886
+   },
+   "last sign": {
+    "pairs": 8511,
+    "one": 4.8159,
+    "order": 0.6619,
+    "turn": 0.0182,
+    "once": 0.709
+   },
+   "first two signs": {
+    "pairs": 7850,
+    "one": 11.2215,
+    "order": 0.735,
+    "turn": 0.0136,
+    "once": 0.774
+   },
+   "last two signs": {
+    "pairs": 8123,
+    "one": 6.2241,
+    "order": -0.5873,
+    "turn": -0.0009,
+    "once": -0.5888
+   },
+   "length": {
+    "pairs": 8570,
+    "one": 15.3539,
+    "order": -0.2164,
+    "turn": -0.0091,
+    "once": -0.2065
+   }
+  },
+  {
+   "whole word": {
+    "pairs": 2986,
+    "one": 2.8965,
+    "order": 0.1691,
+    "turn": 0.0158,
+    "once": 0.1588
+   },
+   "first sign": {
+    "pairs": 8282,
+    "one": 16.7039,
+    "order": 1.7948,
+    "turn": 0.0207,
+    "once": 1.8215
+   },
+   "last sign": {
+    "pairs": 8250,
+    "one": 5.6587,
+    "order": 0.4728,
+    "turn": 0.0116,
+    "once": 0.5138
+   },
+   "first two signs": {
+    "pairs": 7621,
+    "one": 8.9289,
+    "order": 0.5745,
+    "turn": 0.0182,
+    "once": 0.5756
+   },
+   "last two signs": {
+    "pairs": 7945,
+    "one": 4.4561,
+    "order": 0.3944,
+    "turn": -0.007,
+    "once": 0.4111
+   },
+   "length": {
+    "pairs": 8296,
+    "one": 13.077,
+    "order": -0.1603,
+    "turn": -0.0038,
+    "once": -0.1443
+   }
+  }
+ ]
+}

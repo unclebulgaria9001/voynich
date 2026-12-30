@@ -373,7 +373,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 856 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 858 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -467,6 +467,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND50-PLAN.md](ROUND50-PLAN.md), [second copy](ROUND50-SECOND-COPY-PLAN.md) | Round 50: does a message hide along a path? Plans, published before the run |
 | [ROUND50-RESULT.md](ROUND50-RESULT.md) | Round 50, run once: three hiding places ruled out, two leads |
 | [ROUND58-RESULT.md](ROUND58-RESULT.md) | Made-up books only: reusing word pairs from nearby gives the second lead of Round 50 with no message |
+| [ROUND60-RESULT.md](ROUND60-RESULT.md) | Does a word, or its first or last sign, stand for a letter? Nothing, for a message all through the book |
+| [ROUND60-PLAN.md](ROUND60-PLAN.md) and [ROUND60-SECOND-COPY-PLAN.md](ROUND60-SECOND-COPY-PLAN.md) | The plan, written before the run, and how a second AI broke its first rule |
 | [ROUND59-RESULT.md](ROUND59-RESULT.md) | One sign for one letter: nothing, in all five ways of cutting the signs |
 | [ROUND59-PLAN.md](ROUND59-PLAN.md) and [ROUND59-SECOND-COPY-PLAN.md](ROUND59-SECOND-COPY-PLAN.md) | The plan, written before the run: could one sign stand for one letter, if the signs are cut another way? |
 | [ROUND62-RESULT.md](ROUND62-RESULT.md) | Made-up books only: a word code hiding Latin through the whole book does not look like the manuscript (0 of 240) |

@@ -6,7 +6,7 @@
 **It is not solved, and we are not close to reading it.** We do not try to translate it. What has changed this month is
 that we now have a list of habits in how the text was put on the page. Most were already described by others, and no person has checked ours.
 
-**Next (29 December 2026):** Round 60, is there order between words two apart? Then 61, 63, 64 and 57. Round 59 is done: not a plain letter cipher, in five ways of cutting the signs ([ROUND59-RESULT.md](ROUND59-RESULT.md)). Every known way of hiding now has a round ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
+**Next (29 December 2026):** Round 61, is there a message in only a part of the book? Then 63, 64 and 57. Round 60 is done: a word, or its first or last sign, does not stand for a letter all through the book, in most of the forms we tried ([ROUND60-RESULT.md](ROUND60-RESULT.md)). Round 59 is done: not a plain letter cipher, in five ways of cutting the signs ([ROUND59-RESULT.md](ROUND59-RESULT.md)). Every known way of hiding now has a round ([NEXT-ROUNDS.md](NEXT-ROUNDS.md)).
 
 29 December 2026: Round 58 found a plain cause for the second lead of Round 50 ([ROUND58-RESULT.md](ROUND58-RESULT.md)). A made-up writer who often reuses two words from nearby gets the same score with no message. (Corrected the same day: we first said "from anywhere", and that breaks a figure of Round 30.) We had called the lead "clumps", and that was wrong. Made-up books only.
 

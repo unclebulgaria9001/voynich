@@ -368,3 +368,5 @@ Update, 29 December 2026: Round 50, hidden paths, adds 5 counted tests on the bo
 Update, 29 December 2026: Round 58 ([ROUND58-RESULT.md](ROUND58-RESULT.md)) used made-up books only. It read nothing from the manuscript and adds no counted test. It explains the second lead of Round 50 with a plain habit (corrected the same day: pairs reused from nearby, not from anywhere); the verdict of that run stays "lead".
 
 Update, 29 December 2026: Round 59, one sign for one letter under five ways of cutting the signs, adds 10 counted tests on the book (all nothing, one of them close to the mark) and 20 planned figures; its files hold 110 ([ROUND59-RESULT.md](ROUND59-RESULT.md)). The floor rises to at least about 5,681. Round 62 used made-up books only and adds none.
+
+Update, 29 December 2026: Round 60, order between words two apart, adds 3 counted tests on the book (all nothing) and 48 reported figures ([ROUND60-RESULT.md](ROUND60-RESULT.md)). The floor rises to at least about 5,684.

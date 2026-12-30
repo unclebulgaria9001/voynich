@@ -29,7 +29,8 @@ the manuscript on everything. AI did all of this, and no person has checked it. 
 - Round 50: a finder read the book along hidden paths. A word code in every other word, down the columns or in the first word of each line is ruled out. Two leads: the choice of k or t, which a small habit can explain, and more ordinary word order than our writers made ([ROUND50-RESULT.md](ROUND50-RESULT.md)).
 - Round 58: a writer who often reuses two words from nearby gives that second lead with no message (corrected: words from anywhere do not fit). "Clumps", our first name for it, was wrong ([ROUND58-RESULT.md](ROUND58-RESULT.md)).
 - Round 59: it is not a plain letter cipher, in five ways of cutting the signs.
-- Next, Round 60: is there order between words two apart? Then Rounds 61, 63 and 64. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
+- Round 60: we found no sign that a word, or its first or last sign, stands for a letter all through the book. A message in a small part could still be there.
+- Next, Round 61: is there a message in only a part of the book? Then Rounds 63 and 64. The full order is in [NEXT-ROUNDS.md](NEXT-ROUNDS.md).
 
 26 December 2026: the workflow behind these tests was itself tested blind on 24 texts with known answers and did not reach its pass mark (18 of 48 points); it called two real messages meaningless, one of them a code-book text, so lean on our "no message" findings with care ([BENCH-SCORE.md](BENCH-SCORE.md)).
 
