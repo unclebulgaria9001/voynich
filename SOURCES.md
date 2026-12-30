@@ -519,3 +519,5 @@ What the letters with flair could be (`weights/flair_ideas.json`), read by an AI
 | Isidore of Seville, [Etymologies](https://la.wikisource.org/wiki/Etymologiarum_libri_XX), books 4 and 17, about 630, as `latin_0630_plants_medicine_isidore` | Latin Wikisource, from the edition of W. M. Lindsay, 1911 | CC BY-SA 4.0; the work is out of copyright |
 
 The texts are not copied into this repository.
+
+**Round 63, first step (29 December 2026).** The Naibbe cipher by Michael A. Greshko: its table, its Pliny text and its code read as text (MIT licence), https://github.com/greshko/naibbe-cipher , paper https://doi.org/10.1080/01611194.2025.2566408 . None of its code was run. The idea that the last sign picks the next table, afresh on each line: Lexxx-Pro, https://github.com/Lexxx-Pro/voynich-boundary-analysis .

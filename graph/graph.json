@@ -139,7 +139,8 @@
    "ROUND59-PLAN.md": "../ROUND59-PLAN.md",
    "ROUND60-RESULT.md": "../ROUND60-RESULT.md",
    "ROUND60-PLAN.md": "../ROUND60-PLAN.md",
-   "ROUND60-SECOND-COPY-PLAN.md": "../ROUND60-SECOND-COPY-PLAN.md"
+   "ROUND60-SECOND-COPY-PLAN.md": "../ROUND60-SECOND-COPY-PLAN.md",
+   "ROUND63-START.md": "../ROUND63-START.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -398,6 +399,14 @@
     "node": "o-smallwords",
     "document": "NEXT-ROUNDS.md",
     "state": "dropped"
+   },
+   {
+    "round": "63, first step",
+    "state": "done",
+    "asked": "Can a book hide Latin and keep the manuscript's habits?",
+    "came out": "Yes, in up to about half its words, on made-up books. Tuning comes next",
+    "node": "t-round63a",
+    "document": "ROUND63-START.md"
    }
   ],
   "hiding_places": [
@@ -12068,6 +12077,75 @@
    "sure": "well supported",
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "t-round63a",
+   "kind": "test",
+   "name": "Round 63, first step: can a book hide Latin and keep the manuscript's habits?",
+   "text": "Made-up books only. Some words carry a Latin letter by their middle and ending. The scribe picks among words that fit his habits. 23 books, with none to nearly all of the words carrying a letter.",
+   "result": "The Latin reads back with no wrong letter. With up to half the words carrying a letter, 71 to 73 of 83 habits are close, against 77 with no message. Past that it falls to 53 to 55. It does not show that the manuscript holds a message.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "ROUND63-START.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-room63",
+   "kind": "finding",
+   "name": "Half the words can carry Latin with most habits kept",
+   "text": "In made-up books, a scribe who picks among ordinary-looking words can hide one Latin letter in up to about half of them. The model was not tuned for this yet. It shows a message of that size is possible, not that there is one.",
+   "number": "about 15,500 letters; 73 of 83 habits close",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-START.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-order63",
+   "kind": "finding",
+   "name": "Too much message shows as too much word order",
+   "text": "When three quarters or more of the words carry a letter, word order grows too strong, doubled words get too rare and split words too few.",
+   "number": "55 and 53 of 83 habits close",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-START.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-naibbe-read",
+   "kind": "finding",
+   "name": "The Naibbe cipher's published text reads back",
+   "text": "By its own reading rule, nearly every word has one reading and it is right. The rest have two.",
+   "number": "99.3% of 34,764 words",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-START.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-naibbe-habits",
+   "kind": "finding",
+   "name": "The Naibbe cipher lacks the page and line habits",
+   "text": "Our own run with its published table is close on 23 of 83 habits. It was never tuned on them, so this is no fair race with our writer. Its table is made from words and half-words of the manuscript.",
+   "number": "23 of 83",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-START.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -22570,6 +22648,78 @@
    "type": "found by",
    "to": "t-round60",
    "why": "The outside check of its first rule."
+  },
+  {
+   "from": "f-room63",
+   "type": "found by",
+   "to": "t-round63a",
+   "why": "Measured on made-up books or its own published text."
+  },
+  {
+   "from": "f-order63",
+   "type": "found by",
+   "to": "t-round63a",
+   "why": "Measured on made-up books or its own published text."
+  },
+  {
+   "from": "f-naibbe-read",
+   "type": "found by",
+   "to": "t-round63a",
+   "why": "Measured on made-up books or its own published text."
+  },
+  {
+   "from": "f-naibbe-habits",
+   "type": "found by",
+   "to": "t-round63a",
+   "why": "Measured on made-up books or its own published text."
+  },
+  {
+   "from": "t-round63a",
+   "type": "tests",
+   "to": "i-decoy",
+   "why": "Books where only some of the words carry the message."
+  },
+  {
+   "from": "t-round63a",
+   "type": "tests",
+   "to": "q-makers",
+   "why": "A made-up book that also holds a message."
+  },
+  {
+   "from": "f-room63",
+   "type": "supports",
+   "to": "i-decoy",
+   "why": "A message in up to half the words keeps most habits."
+  },
+  {
+   "from": "f-room63",
+   "type": "supports",
+   "to": "i-cipher",
+   "why": "A hidden Latin text can sit under the book's habits."
+  },
+  {
+   "from": "f-order63",
+   "type": "argues against",
+   "to": "i-wordletter",
+   "why": "With nearly every word a letter, too much order shows."
+  },
+  {
+   "from": "f-naibbe-read",
+   "type": "uses",
+   "to": "m-naibbe",
+   "why": "The cipher in question."
+  },
+  {
+   "from": "f-naibbe-habits",
+   "type": "uses",
+   "to": "m-naibbe",
+   "why": "The cipher in question."
+  },
+  {
+   "from": "f-naibbe-read",
+   "type": "supports",
+   "to": "i-verbose",
+   "why": "Such a cipher can be read back."
   }
  ]
 }

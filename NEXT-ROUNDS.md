@@ -10,9 +10,9 @@
  NEXT, in this order. None of these needs other people.
 
   |
- 61  where: is there a message in only a part of the book?
+ 63  a fair fight: a message writer tuned as well as the no-message writer   <- started, see ROUND63-START.md
   |
- 63  a fair fight: a message writer tuned as well as the no-message writer
+ 61  where: is there a message in only a part of the book?
   |
  64  set places and uneven steps
   |
