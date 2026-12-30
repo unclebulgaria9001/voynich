@@ -12268,7 +12268,7 @@
    "kind": "finding",
    "name": "The key comes back when Latin is in half the words",
    "text": "In made-up books where the middle and ending of a word carries a letter, a search with no help finds which spelling is which letter.",
-   "number": "20 of 20 books; 1,349 of 1,480 spellings right (91%)",
+   "number": "first panel: 20 of 20 books by the looser count; recounted by table, 39 of 40",
    "sure": "fair",
    "status": "ok",
    "where": [
@@ -12309,8 +12309,8 @@
    "id": "f-key-quarter",
    "kind": "finding",
    "name": "At a quarter of the words the search is much weaker",
-   "text": "A review's own trial on made-up books got 0 of 4 tables, then 5 of 6 with a second kind of first guess. Our own panel with that guess then got 1 of 12.",
-   "number": "0 of 4, then 5 of 6; our panel 1 of 12",
+   "text": "At a quarter the commonest word parts are only 44 in 100 true spellings, against 80 to 88 at a half, and the search cannot climb out. The true key still scores above 'all silent' in 24 of 24 tables. More time was never really tested: the search stops by itself.",
+   "number": "1 of 24 tables",
    "sure": "weak",
    "status": "ok",
    "where": [
@@ -12374,8 +12374,8 @@
    "id": "f-key-limit",
    "kind": "finding",
    "name": "The key search works at half the words and fails at a quarter",
-   "text": "For three cuts of the word, and with the 40 commonest words silent, the key comes back when half the words carry a letter. At a quarter and a tenth it does not, and more search time does not help. There are no false alarms.",
-   "number": "20 of 20 and 36 of 36 at a half; 1 of 12 at a quarter; 0 of 12 at a tenth; 0 false in 200",
+   "text": "Counted by table with a fixed mark of +0.3 on the pages set aside. For three cuts of the word, and with the 40 commonest words silent, nearly every table comes back when half the words carry a letter. With nine spellings a letter, at a quarter and at a tenth it mostly fails. The first guess is the fault, not the score.",
+   "number": "half 39 of 40 tables; other cuts and silent words 71 of 72; nine spellings 7 of 24; a quarter 1 of 24; a tenth 0 of 24; 0 false in 232 searches of 112 books",
    "sure": "fair",
    "status": "ok",
    "where": [

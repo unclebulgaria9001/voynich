@@ -14,31 +14,46 @@ A search can find the key in made-up books that hide Latin, and it finds nothing
 
 The score is in bits for each letter read out. Above zero, the letters read out look like Latin. Below zero, they look like noise.
 
-**The pass mark was set before the run:** every book with Latin must beat every book without by at least 0.3. The gap was 1.7.
+The pass mark was: every book with Latin must beat every book without by at least 0.3. The gap was 1.7. See the corrections below for what is wrong with that mark and with "key found".
 
 In the 20 books with Latin, 1,349 of 1,480 spellings came out as the right letter (91%). The whole table was right in 15 books.
 
-## The harder panels
+## Corrections, 30 December 2026
 
-Run later on 30 December 2026, with a search that has two more first guesses (the word parts that tell most about their neighbours). Made-up books only.
+A review by a Claude Fable model found four faults in this page. All four were right. The figures below are recounted.
 
-| Panel | Books with Latin where the key was found | False alarms in books without |
-|---|---|---|
-| Half the words, the first panel again | 20 of 20 (1,443 of 1,480 spellings right) | 0 of 40 |
-| The letter sits in the front and ending | 12 of 12 | 0 of 32 |
-| The whole word carries the letter | 12 of 12 | 0 of 32 |
-| The 40 commonest words silent | 12 of 12 | 0 of 32 |
-| Nine spellings for each letter | 9 of 12 | 0 of 32 |
-| **A quarter of the words** | **1 of 12** | 0 of 32 |
-| **A tenth of the words** | **0 of 12** | 0 of 32 |
+1. **"More search time did not help" was not a test.** The search stops by itself, so the extra time was never used; the second run gave the same figures to the last digit. Why a quarter fails is given below instead.
+2. **"Key found" was too generous.** A book has two tables, one for each writing style. We counted a book as found if either table came out. The count below is by table.
+3. **The pass mark moved.** In the code it was "0.3 above the best book without a message". Where every such book came out "all silent" that bar fell far below zero. The count below uses a fixed mark: the held-back pages must score at least +0.3.
+4. **The mark and the first result were published together,** so we cannot show the mark came first. It is fixed from here on.
 
-**The limit today is a half.** At a quarter the search says "all silent" for 11 books of 12. Five times the search time gave the same 1 of 12, so time is not the cause. In every panel the search was told the right cut of the word.
+Also: "no false alarms in 200" was 232 searches of 112 different books.
+
+## The panels, counted by table with a fixed mark
+
+The search has two more first guesses than in the first panel. Made-up books only. In every panel the search was told the right cut of the word.
+
+| Panel | Tables found, of all tables | Books with both tables found | Books without a message over the mark |
+|---|---|---|---|
+| Half the words | 39 of 40 | 19 of 20 | 0 of 40 |
+| The letter sits in the front and ending | 23 of 24 | 11 of 12 | 0 of 32 |
+| The whole word carries the letter | 24 of 24 | 12 of 12 | 0 of 32 |
+| The 40 commonest words silent | 24 of 24 | 12 of 12 | 0 of 32 |
+| Nine spellings for each letter | 7 of 24 | 0 of 12 | 0 of 32 |
+| **A quarter of the words** | **1 of 24** | 0 of 12 | 0 of 32 |
+| **A tenth of the words** | **0 of 24** | 0 of 12 | 0 of 32 |
+
+"Found" means the pages set aside score +0.3 or more. It does not mean every spelling is right: at a half, 24 of 40 tables came out with no wrong spelling.
+
+**The limit today is a half, with few spellings.** With nine spellings for each letter, or at a quarter, the search mostly fails.
+
+**Why a quarter fails** (the review's measurements on the same made-up books): the score is sound, since the true key beats "all silent" in 24 of 24 tables. The first guess is the fault. At a half, the 40 commonest word parts are 80 to 88 in 100 true spellings. At a quarter the guess is 44 in 100, and the search cannot climb out. The second kind of first guess, which the same review had proposed, holds almost no true spellings and is withdrawn.
 
 ## What it does not show
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
 - **One shape of lock only.** The letter sits in the middle and ending of a word, and half the words carry one. Other shapes are not tried yet.
-- **Half the words only.** At a quarter and at a tenth it fails (see "The harder panels").
+- **Half the words only, and few spellings.** At a quarter, at a tenth, and with nine spellings for each letter it mostly fails.
 - **Our own scribe.** The books come from our own program, [src/round63_scribe.py](src/round63_scribe.py). A real clerk may have worked another way.
 
 ## How the search works
@@ -86,8 +101,8 @@ We gave the plan, the code and the results to four AI models and asked seven que
 | Part | Who had it first |
 |---|---|
 | Guess a key, score the text read out against a language, keep improving ("hill climbing"), for ciphers with several signs for a letter | Long known. A standard account: Dhavare, Low and Stamp, [Efficient cryptanalysis of homophonic substitution ciphers](https://www.tandfonline.com/doi/abs/10.1080/01611194.2013.797041), Cryptologia, 2013 |
-| A solver with a "silent" choice, judged on held-back text, proved on planted ciphers, with marks fixed beforehand, for this manuscript | The [voynich-testbench](https://github.com/Frostbyrne/voynich-testbench) by Frostbyrne. We found it on 30 December 2026, after our run, and have read only its front page |
-| The search works on one part of a word, each part may become a letter or silent in the same search, and the first guesses come from the commonest parts and from those that tell most about their neighbours | Ours, as far as one short search shows. We are not sure nobody did it before |
+| A solver with a "silent" choice, judged on held-back text, proved on planted ciphers, with a plan committed first, word and half-word units, harder empty texts, and a run on this manuscript | The [voynich-testbench](https://github.com/Frostbyrne/voynich-testbench) by Frostbyrne. We found it on 30 December 2026, after our run |
+| Cuts that follow our own model of the word, silent words charged in the same search, the figure "found at a half, lost at a quarter", and made-up books that copy the manuscript's habits | Ours, as far as we can tell. It is less than we first thought |
 
 **What the testbench found matters for us.** With ciphers of the Naibbe kind planted, its search found nothing when it had to work out the cut of the words blind, and about half when the cut was given. It says the hard part is the cut, not the many spellings. Our proof gives the search the right cut, so it is the easier case. On the manuscript the cut is a guess, one of a short list.
 
@@ -95,7 +110,7 @@ It also reports that 208 planned tests on the manuscript showed no sign of a lan
 
 ## Next
 
-1. A better search for a quarter of the words, or the plain statement that a quarter is out of reach.
+1. A truer first guess for a quarter of the words, or the plain statement that the limit is a half. Then harder made-up tests: empty books that keep the order of neighbours, and the cut of the word not told.
 2. A published plan with pass marks.
 3. One run on the manuscript: two thirds searched, one third held back.
 4. A key is not believed on its score alone. Made-up books written with a found key must still give what the manuscript gave on our earlier tests, and the text read out must pass them too.
