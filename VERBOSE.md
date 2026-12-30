@@ -7,6 +7,8 @@ had 800 tries for each style.
 
 ## The answer
 
+> **Note, 30 December 2026.** Later work reopens this family. A scribe who picks among ordinary-looking words for each letter fits the book's habits as well as a book with no message ([ROUND63-LIBRARY.md](ROUND63-LIBRARY.md)). The verdict below stands for the ciphers built here, not for every cipher with many spellings.
+
 **The many-spellings cipher is dead, as we built it.** Given 3,200 tries, its best version reaches 3 of the
 seven hard measures in Currier A and 1 of seven in Currier B. Both halves of the open leaves agree.
 

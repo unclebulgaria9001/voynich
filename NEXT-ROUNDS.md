@@ -175,7 +175,7 @@ Only the last one comes near the manuscript. But then the words come out about t
 | **58** | What gives the second lead of Round 50? | [reusing word pairs from nearby is enough; "clumps" was the wrong word](ROUND58-RESULT.md) |
 | **59** | Could one sign stand for one letter, if we cut the signs another way? | [nothing, in all five ways of cutting](ROUND59-RESULT.md), Latin and real clerks' shorthand included |
 | **60** | Does a word, or its first or last sign, stand for a letter? | [nothing, for a message all through the book](ROUND60-RESULT.md) |
-| **62** | Is a word code really ruled out if the hidden text is Latin? | [yes, for a message that fills the book: 0 of 240 made-up books look like the manuscript](ROUND62-RESULT.md) |
+| **62** | Is a word code really ruled out if the hidden text is Latin? | [yes, for a message that fills the book, with the word codes we built: 0 of 240 made-up books look like the manuscript. All 240 come from our own maker](ROUND62-RESULT.md) |
 
 Round 36 also searched a fixed list of hidden channels ([PATH.md](PATH.md)). Its [880 test books](ROUND36-BOOKS.md) are still used.
 

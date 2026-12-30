@@ -12567,6 +12567,48 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "o-chaintwin",
+   "kind": "task",
+   "name": "Empty books that keep the order of neighbours",
+   "text": "Each word leans on the word before it, all through the book. The key search has never met an empty book that keeps this in the word parts it reads, so it could take the habit for a message. Such books come into the proof before the search is frozen, and into the real run.",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-naibbeproof",
+   "kind": "task",
+   "name": "Prove the key search on a cipher made by someone else",
+   "text": "Text from the published Naibbe cipher, whose table is known, as an outside maker. So far every test book comes from our own writers.",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-manyspell",
+   "kind": "task",
+   "name": "A search for the lock with many spellings",
+   "text": "First group word parts that stand in for each other, with no language used. Then solve the groups. Our reviewer's guess is that this is the likeliest lock if there is a message, and the dearest to search.",
+   "where": [
+    "ROUND63-KEYSEARCH.md",
+    "VERBOSE.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-groupstream",
+   "kind": "task",
+   "name": "Sign groups as letters, with the spaces ignored",
+   "text": "The mended grouping and word-order tools passed their proofs and were never run on the manuscript. First Round 24 needs the check it still owes: the same measure on texts with no meaning.",
+   "where": [
+    "ROUND24-RESULT.md",
+    "GROUPING.md"
+   ],
+   "state": "planned"
   }
  ],
  "links": [
@@ -23429,6 +23471,48 @@
    "type": "uses",
    "to": "f-order-nolang",
    "why": "It looks for order first."
+  },
+  {
+   "from": "o-chaintwin",
+   "type": "uses",
+   "to": "t-key63",
+   "why": "It closes a gap in the search's false-alarm checks."
+  },
+  {
+   "from": "o-naibbeproof",
+   "type": "uses",
+   "to": "t-key63",
+   "why": "It tests the same search on an outside cipher."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "o-chaintwin",
+   "why": "A key must beat every one of these twins."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "o-naibbeproof",
+   "why": "The proof comes before the run."
+  },
+  {
+   "from": "o-manyspell",
+   "type": "uses",
+   "to": "f-key-nine",
+   "why": "It starts from what beat the second search."
+  },
+  {
+   "from": "o-manyspell",
+   "type": "uses",
+   "to": "o-key67",
+   "why": "The third search is the first step."
+  },
+  {
+   "from": "o-groupstream",
+   "type": "uses",
+   "to": "f-spacesdropped",
+   "why": "It pays the check that result still owes."
   }
  ]
 }

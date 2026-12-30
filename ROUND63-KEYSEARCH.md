@@ -136,6 +136,18 @@ Measured by the review on known texts, with no manuscript text. "Order" means th
 
 The total looks like 9 in 10, but most samples are Romance. **Outside Romance it is about 7 to 8 in 10, and Slavic is mostly missed.** The exact language was right 73 to 82 times in 100. All of this is on clean letters; letters recovered by a search would have mistakes in them.
 
+## A gap found on 30 December 2026: habit could look like a key
+
+In the manuscript each word leans on the word before it. That habit runs through the whole book, so it also holds on the pages set aside. Our books without a message shuffle the letters or come from a no-message writer, and none was built to keep this habit in the word parts the search reads. A search could take the habit for a message.
+
+**What we will add before the search is frozen:**
+
+- **Empty books that keep the order of neighbours.** Each word part is drawn from the one before it. None may score over the mark.
+- **The same kind of twin made from the manuscript's own words** in the real run. A key must beat every one of them.
+- **An outside maker:** text from the published [Naibbe cipher](https://github.com/greshko/naibbe-cipher), beside our own second maker.
+
+And a "nothing" will speak for this one kind of lock only: a part of a word stands for a letter, with few spellings. A review of our records by a Claude Fable model found this gap.
+
 ## Three more tests: backwards, shorthand, and no language at all
 
 Marks published on 30 December 2026 **before** these are built or run. The idea is the project owner's: the search should not care which way the text runs, and should cope with clerks' shorthand. The search itself stays frozen; only the model of the hidden language changes. Made-up books only. Each test set is run once. A table is "found" at +0.3 or more on the set-aside pages.
