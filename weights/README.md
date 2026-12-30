@@ -58,3 +58,7 @@ An earlier version, public for about an hour on 29 December 2026, gave 73 links.
 `src/word_weights.py` reads the book and writes the figures. `src/word_page.py` builds the page and does not read the book. `src/flair_words.py` makes the flair record from the lookers' own files, which are not in this repository. Self-checks: `tests/test_word_model.py`.
 
 The typed copy is by [Zandbergen and Landini](https://www.voynich.nu/transcr.html). Gap widths were measured from [Ryan Allen's glyph map](https://ryanallen.com/voynich) (CC BY 4.0). The pages kept back for a last test are left out.
+
+## How likely each word is
+
+`weights/likelihood.json` has the likelihood of each of the 828 words, and for each link how likely the second word is after the first. It is worked out from the published figures here by `src/word_likelihood.py`, which opens no typed copy. The ten commonest words hold 12.5% of the text. No common word is followed by one particular word more than 16% of the time.

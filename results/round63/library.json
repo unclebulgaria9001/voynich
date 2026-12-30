@@ -1,0 +1,250 @@
+{
+ "what": "Made-up books only: how close each kind of book in the library is to 83 published habits of the manuscript. Miss: mean of squared distance in allowed gaps, at most 9 each.",
+ "kinds": {
+  "carrier: ends": {
+   "books": 6,
+   "units hidden, middle": 16445.0,
+   "close": 48,
+   "of": 83,
+   "miss": 1.81
+  },
+  "carrier: word": {
+   "books": 6,
+   "units hidden, middle": 16514.0,
+   "close": 44,
+   "of": 83,
+   "miss": 2.1
+  },
+  "doubles: dropped": {
+   "books": 6,
+   "units hidden, middle": 16451.0,
+   "close": 52,
+   "of": 83,
+   "miss": 1.5
+  },
+  "join: 0.05": {
+   "books": 6,
+   "units hidden, middle": 16400.5,
+   "close": 53,
+   "of": 83,
+   "miss": 1.51
+  },
+  "join: 0.15": {
+   "books": 6,
+   "units hidden, middle": 16455.5,
+   "close": 46,
+   "of": 83,
+   "miss": 1.84
+  },
+  "look: 0.0": {
+   "books": 6,
+   "units hidden, middle": 16420.0,
+   "close": 54,
+   "of": 83,
+   "miss": 1.54
+  },
+  "look: 0.8": {
+   "books": 6,
+   "units hidden, middle": 16365.5,
+   "close": 56,
+   "of": 83,
+   "miss": 1.16
+  },
+  "mix": {
+   "books": 300,
+   "units hidden, middle": 7656.0,
+   "close": 60,
+   "of": 83,
+   "miss": 0.68
+  },
+  "no message, writer 1": {
+   "books": 20,
+   "units hidden, middle": 0.0,
+   "close": 53,
+   "of": 83,
+   "miss": 1.52
+  },
+  "no message, writer 2": {
+   "books": 20,
+   "units hidden, middle": 0.0,
+   "close": 72,
+   "of": 83,
+   "miss": 0.87
+  },
+  "no message, writer 3": {
+   "books": 20,
+   "units hidden, middle": 0.0,
+   "close": 76,
+   "of": 83,
+   "miss": 0.41
+  },
+  "no message, writer 4": {
+   "books": 20,
+   "units hidden, middle": 0.0,
+   "close": 75,
+   "of": 83,
+   "miss": 0.43
+  },
+  "no message, writer 5": {
+   "books": 20,
+   "units hidden, middle": 0.0,
+   "close": 53,
+   "of": 83,
+   "miss": 1.57
+  },
+  "order: shuffled": {
+   "books": 6,
+   "units hidden, middle": 16437.5,
+   "close": 47,
+   "of": 83,
+   "miss": 1.71
+  },
+  "silent: 12": {
+   "books": 6,
+   "units hidden, middle": 16437.5,
+   "close": 46,
+   "of": 83,
+   "miss": 1.24
+  },
+  "silent: 40": {
+   "books": 6,
+   "units hidden, middle": 16656.5,
+   "close": 46,
+   "of": 83,
+   "miss": 1.4
+  },
+  "speak: 0.1": {
+   "books": 6,
+   "units hidden, middle": 3220.0,
+   "close": 45,
+   "of": 83,
+   "miss": 2.58
+  },
+  "speak: 0.25": {
+   "books": 6,
+   "units hidden, middle": 8116.0,
+   "close": 42,
+   "of": 83,
+   "miss": 1.91
+  },
+  "speak: 0.7": {
+   "books": 6,
+   "units hidden, middle": 23179.5,
+   "close": 45,
+   "of": 83,
+   "miss": 1.82
+  },
+  "speak: 0.9": {
+   "books": 6,
+   "units hidden, middle": 29967.5,
+   "close": 33,
+   "of": 83,
+   "miss": 3.1
+  },
+  "spellings: 3": {
+   "books": 6,
+   "units hidden, middle": 16464.5,
+   "close": 51,
+   "of": 83,
+   "miss": 1.51
+  },
+  "spellings: 9": {
+   "books": 6,
+   "units hidden, middle": 16543.0,
+   "close": 40,
+   "of": 83,
+   "miss": 2.76
+  },
+  "split: 0.0": {
+   "books": 6,
+   "units hidden, middle": 16766.0,
+   "close": 50,
+   "of": 83,
+   "miss": 1.59
+  },
+  "split: 0.8": {
+   "books": 6,
+   "units hidden, middle": 16123.0,
+   "close": 49,
+   "of": 83,
+   "miss": 1.65
+  },
+  "starting book": {
+   "books": 6,
+   "units hidden, middle": 16298.0,
+   "close": 53,
+   "of": 83,
+   "miss": 1.43
+  },
+  "text: herbal verse": {
+   "books": 6,
+   "units hidden, middle": 16459.5,
+   "close": 54,
+   "of": 83,
+   "miss": 1.42
+  },
+  "text: medicine": {
+   "books": 6,
+   "units hidden, middle": 16431.5,
+   "close": 53,
+   "of": 83,
+   "miss": 1.45
+  },
+  "text: recipes": {
+   "books": 6,
+   "units hidden, middle": 16318.0,
+   "close": 48,
+   "of": 83,
+   "miss": 1.38
+  },
+  "text: shorthand medicine": {
+   "books": 6,
+   "units hidden, middle": 16408.5,
+   "close": 51,
+   "of": 83,
+   "miss": 1.53
+  },
+  "text: shorthand school": {
+   "books": 6,
+   "units hidden, middle": 16264.5,
+   "close": 52,
+   "of": 83,
+   "miss": 1.53
+  },
+  "unit: pair": {
+   "books": 6,
+   "units hidden, middle": 16294.5,
+   "close": 40,
+   "of": 83,
+   "miss": 2.69
+  },
+  "where: a quarter in one block": {
+   "books": 6,
+   "units hidden, middle": 3452.0,
+   "close": 72,
+   "of": 83,
+   "miss": 0.52
+  },
+  "where: half the pages": {
+   "books": 6,
+   "units hidden, middle": 7966.0,
+   "close": 63,
+   "of": 83,
+   "miss": 0.77
+  },
+  "where: style A": {
+   "books": 6,
+   "units hidden, middle": 5403.5,
+   "close": 65,
+   "of": 83,
+   "miss": 0.87
+  },
+  "where: style B": {
+   "books": 6,
+   "units hidden, middle": 11056.5,
+   "close": 67,
+   "of": 83,
+   "miss": 0.95
+  }
+ }
+}

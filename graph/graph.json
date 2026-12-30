@@ -140,7 +140,8 @@
    "ROUND60-RESULT.md": "../ROUND60-RESULT.md",
    "ROUND60-PLAN.md": "../ROUND60-PLAN.md",
    "ROUND60-SECOND-COPY-PLAN.md": "../ROUND60-SECOND-COPY-PLAN.md",
-   "ROUND63-START.md": "../ROUND63-START.md"
+   "ROUND63-START.md": "../ROUND63-START.md",
+   "ROUND63-LIBRARY.md": "../ROUND63-LIBRARY.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -407,6 +408,14 @@
     "came out": "Yes, in a quarter to a half of its words, on made-up books. Part of the likeness is built in",
     "node": "t-round63a",
     "document": "ROUND63-START.md"
+   },
+   {
+    "round": "63, the library",
+    "state": "done",
+    "asked": "Which ways of hiding Latin look most like the book?",
+    "came out": "Those that use only some pages. Tuning by regression has started",
+    "node": "t-round63b",
+    "document": "ROUND63-LIBRARY.md"
    }
   ],
   "hiding_places": [
@@ -12146,6 +12155,61 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "t-round63b",
+   "kind": "test",
+   "name": "Round 63, the library: which ways of hiding Latin look most like the book?",
+   "text": "574 made-up books: 29 kinds that change one thing at a time, 300 mixes and 100 with no message. A scribe starts from the letter and picks one of its few spellings, as real clerks did about 1400.",
+   "result": "Every message reads back. Untuned, Latin in a quarter to half of the pages is close on 72 and 63 of 83 habits, Latin in half of all words on 53, our tuned no-message writer on 76. It does not show that the manuscript holds a message.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "ROUND63-LIBRARY.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-lib-more",
+   "kind": "finding",
+   "name": "The more Latin, the worse the first match",
+   "text": "In made-up books by an untuned scribe, the match to the manuscript's habits falls as more words carry a letter.",
+   "number": "76 of 83 habits with none, 53 at a half, 33 at nine in ten",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-LIBRARY.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-lib-double",
+   "kind": "finding",
+   "name": "A doubled-letter clue is too weak alone",
+   "text": "Latin seldom doubles most letters, so some word endings should seldom repeat. On made-up books it just missed its pass mark, and a scribe who leaves his commonest words silent escapes it.",
+   "number": "14 of 20 seen, 15 needed; 1 false alarm in 20",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-LIBRARY.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-likely",
+   "kind": "finding",
+   "name": "No common word is tied tightly to the next one",
+   "text": "Worked out from our published word model. Among the 150 commonest words, the strongest link is one word followed by one other 16% of the time.",
+   "number": "0.162; the ten commonest words hold 12.5% of the text",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "weights/README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -22720,6 +22784,48 @@
    "type": "supports",
    "to": "i-verbose",
    "why": "Such a cipher can be read back."
+  },
+  {
+   "from": "f-lib-more",
+   "type": "found by",
+   "to": "t-round63b",
+   "why": "Counted on the library of made-up books."
+  },
+  {
+   "from": "f-lib-double",
+   "type": "found by",
+   "to": "t-round63b",
+   "why": "Counted on the library of made-up books."
+  },
+  {
+   "from": "f-likely",
+   "type": "found by",
+   "to": "t-round63b",
+   "why": "Worked out beside the library, from figures already published."
+  },
+  {
+   "from": "t-round63b",
+   "type": "tests",
+   "to": "i-verbose",
+   "why": "Few spellings for each letter, with split and joined words."
+  },
+  {
+   "from": "t-round63b",
+   "type": "tests",
+   "to": "i-decoy",
+   "why": "Books where only some pages speak."
+  },
+  {
+   "from": "f-likely",
+   "type": "tests",
+   "to": "i-wordgraph",
+   "why": "How likely each word is after another."
+  },
+  {
+   "from": "f-lib-more",
+   "type": "argues against",
+   "to": "i-homophonic",
+   "why": "Latin all through the book moves it away, before any tuning."
   }
  ]
 }
