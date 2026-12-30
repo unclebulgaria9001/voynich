@@ -94,6 +94,21 @@ Marks published on 30 December 2026 **before** these are built or run. The idea 
 
 **Flukes.** More models means more tries. So for every test the same search, with the same number of tries, is also run on 32 books without a message (12 letter-shuffled twins and 20 no-message books). Pass needs none of them over the mark.
 
+## Notes after a second review (31 December 2026)
+
+A Claude Fable model reviewed the second search and the eight tests while they were running. No pass mark is changed. These notes are dated so the order is plain.
+
+- **The quarter result is honest but it is a rate.** No leak and no tuning on the test books was found. Run again on four books with other random draws, style B was found 4 of 4 again; in style A one table was gained and one lost. Read "21 of 24" as "about 85 to 90 in 100, in books of our own making".
+- **The time limit makes it wobble.** 240 seconds gives 13 to 36 tries, by how busy the machine is. For any run on the manuscript the number of tries will be fixed, not the seconds.
+- **"0 of 32" supports only "fewer than 1 false alarm in 10".**
+- **The word-front guess is an artefact of our scribe.** He writes a letter over the middle and ending of a habit word, so the front cannot depend on it. Under the "whole word" and "front and ending" cuts each word part has one front only, and the guess carries no information. We expect tests A and C to show this.
+- **Tests B and F do not agree in wording.** Latin written backwards is a message. If the forward search fires on it in test B, that is a hit in the wrong direction, not a false alarm. Test B's mark stays as published, and its result will be read with this in mind.
+- **"Backwards" in test F means the whole stream reversed.** Lines written right to left are a different thing and are not yet tested.
+- **Test H needs a second condition:** every Latin book above all 32 empty books on its own scale.
+- **Still missing:** empty books that keep the order of neighbours, a text by an outside maker, word parts that speak only sometimes, misread words, and a language other than Latin.
+
+**The fit says nothing about how much of the text could carry a message.** Measured again on fresh books after the bug was mended: no message 0.23 to 0.28 from the manuscript's habits, a quarter 0.26 to 0.33, a half 0.34, three quarters 0.72. The first three cannot be told apart. Only "three quarters or more" fits worse.
+
 ## What it does not show
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
