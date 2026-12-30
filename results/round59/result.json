@@ -1,0 +1,194 @@
+{
+ "verdicts": {
+  "every typed letter": "nothing",
+  "benches whole": "nothing",
+  "benches and runs whole": "nothing, if signs keep their shape everywhere in a word",
+  "and common pairs whole": "nothing, if signs keep their shape everywhere in a word",
+  "tall signs taken out of benches": "nothing, if signs keep their shape everywhere in a word",
+  "Latin: every typed letter": "nothing",
+  "Latin: benches whole": "nothing",
+  "Latin: benches and runs whole": "nothing",
+  "Latin: and common pairs whole": "nothing, if signs keep their shape everywhere in a word",
+  "Latin: tall signs taken out of benches": "nothing"
+ },
+ "mark": 0.788,
+ "mark, at place": 0.613,
+ "mark, at place, Latin": 0.661,
+ "mark, alphabetical": 0.663,
+ "scores": [
+  {
+   "every typed letter": {
+    "kept": {
+     "at place": 0.522,
+     "first": 3.866,
+     "second": 2.062,
+     "left": 0.533,
+     "signs": 25,
+     "length": 4.99
+    },
+    "ignored": {
+     "first": 3.866,
+     "second": 2.273,
+     "left": 0.588,
+     "signs": 25,
+     "length": 40.64
+    }
+   },
+   "benches whole": {
+    "kept": {
+     "at place": 0.552,
+     "first": 3.881,
+     "second": 2.199,
+     "left": 0.567,
+     "signs": 31,
+     "length": 4.47
+    },
+    "ignored": {
+     "first": 3.881,
+     "second": 2.444,
+     "left": 0.63,
+     "signs": 31,
+     "length": 36.38
+    }
+   },
+   "benches and runs whole": {
+    "kept": {
+     "at place": 0.626,
+     "first": 3.994,
+     "second": 2.445,
+     "left": 0.612,
+     "signs": 74,
+     "length": 4.01
+    },
+    "ignored": {
+     "first": 3.994,
+     "second": 2.662,
+     "left": 0.667,
+     "signs": 74,
+     "length": 32.71
+    }
+   },
+   "and common pairs whole": {
+    "kept": {
+     "at place": 0.74,
+     "first": 4.541,
+     "second": 3.338,
+     "left": 0.735,
+     "signs": 117,
+     "length": 2.97
+    },
+    "ignored": {
+     "first": 4.541,
+     "second": 3.508,
+     "left": 0.773,
+     "signs": 117,
+     "length": 24.23
+    }
+   },
+   "tall signs taken out of benches": {
+    "kept": {
+     "at place": 0.625,
+     "first": 3.927,
+     "second": 2.416,
+     "left": 0.615,
+     "signs": 70,
+     "length": 4.07
+    },
+    "ignored": {
+     "first": 3.927,
+     "second": 2.621,
+     "left": 0.667,
+     "signs": 70,
+     "length": 33.17
+    }
+   }
+  },
+  {
+   "every typed letter": {
+    "kept": {
+     "at place": 0.527,
+     "first": 3.864,
+     "second": 2.077,
+     "left": 0.538,
+     "signs": 21,
+     "length": 5.07
+    },
+    "ignored": {
+     "first": 3.864,
+     "second": 2.284,
+     "left": 0.591,
+     "signs": 21,
+     "length": 42.1
+    }
+   },
+   "benches whole": {
+    "kept": {
+     "at place": 0.556,
+     "first": 3.88,
+     "second": 2.21,
+     "left": 0.57,
+     "signs": 27,
+     "length": 4.53
+    },
+    "ignored": {
+     "first": 3.88,
+     "second": 2.456,
+     "left": 0.633,
+     "signs": 27,
+     "length": 37.67
+    }
+   },
+   "benches and runs whole": {
+    "kept": {
+     "at place": 0.629,
+     "first": 3.993,
+     "second": 2.457,
+     "left": 0.615,
+     "signs": 66,
+     "length": 4.08
+    },
+    "ignored": {
+     "first": 3.993,
+     "second": 2.676,
+     "left": 0.67,
+     "signs": 66,
+     "length": 33.87
+    }
+   },
+   "and common pairs whole": {
+    "kept": {
+     "at place": 0.744,
+     "first": 4.542,
+     "second": 3.356,
+     "left": 0.739,
+     "signs": 109,
+     "length": 3.02
+    },
+    "ignored": {
+     "first": 4.542,
+     "second": 3.522,
+     "left": 0.775,
+     "signs": 109,
+     "length": 25.09
+    }
+   },
+   "tall signs taken out of benches": {
+    "kept": {
+     "at place": 0.628,
+     "first": 3.925,
+     "second": 2.428,
+     "left": 0.619,
+     "signs": 62,
+     "length": 4.14
+    },
+    "ignored": {
+     "first": 3.925,
+     "second": 2.634,
+     "left": 0.671,
+     "signs": 62,
+     "length": 34.36
+    }
+   }
+  }
+ ]
+}

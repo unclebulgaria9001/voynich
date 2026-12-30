@@ -134,7 +134,9 @@
    "ROUND50-PLAN.md": "../ROUND50-PLAN.md",
    "ROUND58-RESULT.md": "../ROUND58-RESULT.md",
    "HIDING-PLACES.md": "../HIDING-PLACES.md",
-   "ROUND62-RESULT.md": "../ROUND62-RESULT.md"
+   "ROUND62-RESULT.md": "../ROUND62-RESULT.md",
+   "ROUND59-RESULT.md": "../ROUND59-RESULT.md",
+   "ROUND59-PLAN.md": "../ROUND59-PLAN.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -267,6 +269,14 @@
     "document": "ROUND58-RESULT.md"
    },
    {
+    "round": "59",
+    "state": "done",
+    "asked": "Can any cipher with one sign for each letter give this book's letter figures, however we cut its signs?",
+    "came out": "nothing, in all five ways of cutting the signs; real clerks' Latin included",
+    "node": "t-round59",
+    "document": "ROUND59-RESULT.md"
+   },
+   {
     "round": "62",
     "state": "done",
     "asked": "Is a word code really ruled out if the hidden text is Latin?",
@@ -275,20 +285,9 @@
     "document": "ROUND62-RESULT.md"
    },
    {
-    "round": "59",
-    "state": "next",
-    "order": 1,
-    "asked": "Can any cipher with one sign for each letter give this book's letter figures, however we cut its signs?",
-    "needs first": "The two letter figures of 45 old books, plain and changed: spare signs, empty signs, shared signs, no vowels. Most of it is counted. Also books with a group of signs for each letter, to show the test can say yes",
-    "done when": "One count on each typed copy under five ways of cutting the signs",
-    "stop if": "No way of cutting can be agreed beforehand",
-    "node": null,
-    "document": "NEXT-ROUNDS.md"
-   },
-   {
     "round": "60",
     "state": "next",
-    "order": 2,
+    "order": 1,
     "asked": "Is there order between words two apart, and do words fall into two sides, like vowels and consonants?",
     "needs first": "Made-up books with a word for each letter, and with a letter in the first or last sign of each word. No-message writers who reuse their own words",
     "done when": "One run on each copy, for six features of a word",
@@ -299,7 +298,7 @@
    {
     "round": "61",
     "state": "next",
-    "order": 3,
+    "order": 2,
     "asked": "Where in the book is there order? Do some pages agree with each other while the rest agree with nothing?",
     "needs first": "A finder that scores page by page, tried on books with a half, a quarter and a tenth of message, and on writers with a stock of set phrases in one part",
     "done when": "One run on each copy, with a map of pages",
@@ -310,7 +309,7 @@
    {
     "round": "63",
     "state": "next",
-    "order": 4,
+    "order": 3,
     "asked": "Can a cipher with a group of signs for each letter copy the habits of the book as well as our no-message writer does?",
     "needs first": "A message writer tuned with the same care as the no-message writer, on the same 84 habits. It includes spaces that mean nothing",
     "done when": "Both writers have a score on the same habits",
@@ -321,7 +320,7 @@
    {
     "round": "64",
     "state": "next",
-    "order": 5,
+    "order": 4,
     "asked": "Is there a message at set places: line ends, paragraph starts, every so many signs, uneven steps, a sheet with holes, five choices to a letter?",
     "needs first": "A trial for each place, with the smallest message it can see",
     "done when": "One run on each copy for the places that can be tested. The others are listed as too short to test",
@@ -332,7 +331,7 @@
    {
     "round": "46",
     "state": "next",
-    "order": 6,
+    "order": 5,
     "asked": "Does one no-message method say beforehand what the new counts will show?",
     "needs first": "Not a round of its own any more. The writer is frozen, and says what Rounds 59, 60, 61 and 64 will show before each is run",
     "done when": "The forecasts are compared with the results",
@@ -343,7 +342,7 @@
    {
     "round": "57",
     "state": "next",
-    "order": 7,
+    "order": 6,
     "asked": "What can we now say? Which kinds of message are ruled out, how firmly, and which stay open?",
     "needs first": "All the rounds above",
     "done when": "The answer is written with every limit beside it. The four sealed leaves are used once, for one forecast",
@@ -520,40 +519,40 @@
     "family": "One sign for each letter, words kept",
     "ways": 28,
     "standing": "tried",
-    "verdict": "does not fit",
-    "round": "59",
-    "what": "checked again under other ways of cutting signs"
+    "verdict": "nothing",
+    "round": "done",
+    "what": "five ways of cutting the signs, Latin included"
    },
    {
     "family": "Several signs for a letter, few or no empty signs",
     "ways": 26,
     "standing": "partly",
     "verdict": "cannot tell",
-    "round": "59, 63",
-    "what": "59 if one typed sign is one cipher sign, 63 if it is a group"
+    "round": "63",
+    "what": "groups of signs"
    },
    {
     "family": "Letters with many empty signs",
     "ways": 20,
     "standing": "partly",
     "verdict": "cannot tell",
-    "round": "59, 63",
-    "what": "the same"
+    "round": "63",
+    "what": "groups of signs"
    },
    {
     "family": "One sign for several letters, or letters left out",
     "ways": 5,
-    "standing": "partly",
-    "verdict": "cannot tell",
-    "round": "59",
-    "what": "first test"
+    "standing": "tried",
+    "verdict": "nothing",
+    "round": "done",
+    "what": "tried on random sharing and on vowels left out"
    },
    {
     "family": "Music for letters",
     "ways": 3,
     "standing": "partly",
     "verdict": "cannot tell",
-    "round": "59",
+    "round": "done",
     "what": "notes for letters are one sign for each letter"
    },
    {
@@ -561,24 +560,24 @@
     "ways": 17,
     "standing": "partly",
     "verdict": "speaks against it, no test of its own",
-    "round": "59, 64",
-    "what": "letter figures, then set orders"
+    "round": "64",
+    "what": "set orders"
    },
    {
     "family": "Numbers for letters",
     "ways": 10,
     "standing": "partly",
     "verdict": "does not fit as we built it",
-    "round": "59, 62",
-    "what": "numbers for letters in 59, numbers for words in 62"
+    "round": "63",
+    "what": "numbers written with groups of signs"
    },
    {
     "family": "Turning disk, or letters mixed in pairs",
     "ways": 4,
     "standing": "tried",
     "verdict": "does not fit",
-    "round": "59",
-    "what": "the second half of the pages is added"
+    "round": "none left",
+    "what": "alphabets in turn are not covered by Round 59; earlier tests stand"
    },
    {
     "family": "A whole word for each letter",
@@ -617,8 +616,8 @@
     "ways": 13,
     "standing": "tried",
     "verdict": "nothing, for one code word each",
-    "round": "62",
-    "what": "the Latin corner"
+    "round": "done",
+    "what": "whole-book codes, Latin included. Part of the book goes to 61"
    },
    {
     "family": "A fixed group of signs for each letter",
@@ -641,8 +640,8 @@
     "ways": 4,
     "standing": "partly",
     "verdict": "cannot tell",
-    "round": "59, 63",
-    "what": "figures with the spaces ignored"
+    "round": "63",
+    "what": "with groups of signs"
    },
    {
     "family": "Last sign of a line, first sign of a paragraph, or every so many words",
@@ -11962,6 +11961,45 @@
    "status": "ok"
   },
   {
+   "id": "t-round59",
+   "kind": "test",
+   "name": "Round 59: is it one sign for one letter, if the signs are cut another way?",
+   "text": "The signs were cut in five ways. How easily each sign can be guessed from the one before was set beside 46 old books written in many ways, real clerks' shortened Latin included. Run once on each typed copy.",
+   "result": "Nothing in all five ways, on both copies. With common pairs glued it comes close to the mark.",
+   "tries": 10,
+   "rows": [
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407
+   ],
+   "where": [
+    "ROUND59-RESULT.md",
+    "ROUND59-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-strict59",
+   "kind": "finding",
+   "name": "The signs follow each other more strictly than our no-message writer's",
+   "text": "In four of five ways of cutting the signs, the next sign is easier to guess in the manuscript than in any of 20 books by our no-message writer. So he is not yet a full copy of the book. It is no evidence for a message.",
+   "where": [
+    "ROUND59-RESULT.md"
+   ],
+   "status": "ok",
+   "sure": "well supported",
+   "found_by": "our reading of others",
+   "person_checked": "no"
+  },
+  {
    "id": "f-phrases58",
    "kind": "finding",
    "name": "Reusing word pairs from nearby is enough",
@@ -22470,6 +22508,24 @@
    "type": "argues against",
    "to": "i-decoy",
    "why": "The order we see needs no message, in part of the book or in all of it."
+  },
+  {
+   "from": "t-round59",
+   "type": "argues against",
+   "to": "i-onesign",
+   "why": "Nothing in all five ways of cutting the signs."
+  },
+  {
+   "from": "t-round59",
+   "type": "supports",
+   "to": "f-oneletter",
+   "why": "The same answer when the signs are cut in other ways."
+  },
+  {
+   "from": "f-strict59",
+   "type": "found by",
+   "to": "t-round59",
+   "why": "The writer's forecast missed in four of five."
   }
  ]
 }

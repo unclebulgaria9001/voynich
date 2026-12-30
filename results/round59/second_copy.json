@@ -1,0 +1,90 @@
+{
+ "plan": "ROUND59-SECOND-COPY-PLAN.md",
+ "plan fingerprint": "94575527c0bbeae0a606f0546b76b2aa16b46397d6fe673e3ae87ae61f8e60dd",
+ "book": "IT2a",
+ "every typed letter": {
+  "kept": {
+   "at place": 0.527,
+   "first": 3.864,
+   "second": 2.077,
+   "left": 0.538,
+   "signs": 21,
+   "length": 5.07
+  },
+  "ignored": {
+   "first": 3.864,
+   "second": 2.284,
+   "left": 0.591,
+   "signs": 21,
+   "length": 42.1
+  }
+ },
+ "benches whole": {
+  "kept": {
+   "at place": 0.556,
+   "first": 3.88,
+   "second": 2.21,
+   "left": 0.57,
+   "signs": 27,
+   "length": 4.53
+  },
+  "ignored": {
+   "first": 3.88,
+   "second": 2.456,
+   "left": 0.633,
+   "signs": 27,
+   "length": 37.67
+  }
+ },
+ "benches and runs whole": {
+  "kept": {
+   "at place": 0.629,
+   "first": 3.993,
+   "second": 2.457,
+   "left": 0.615,
+   "signs": 66,
+   "length": 4.08
+  },
+  "ignored": {
+   "first": 3.993,
+   "second": 2.676,
+   "left": 0.67,
+   "signs": 66,
+   "length": 33.87
+  }
+ },
+ "and common pairs whole": {
+  "kept": {
+   "at place": 0.744,
+   "first": 4.542,
+   "second": 3.356,
+   "left": 0.739,
+   "signs": 109,
+   "length": 3.02
+  },
+  "ignored": {
+   "first": 4.542,
+   "second": 3.522,
+   "left": 0.775,
+   "signs": 109,
+   "length": 25.09
+  }
+ },
+ "tall signs taken out of benches": {
+  "kept": {
+   "at place": 0.628,
+   "first": 3.925,
+   "second": 2.428,
+   "left": 0.619,
+   "signs": 62,
+   "length": 4.14
+  },
+  "ignored": {
+   "first": 3.925,
+   "second": 2.634,
+   "left": 0.671,
+   "signs": 62,
+   "length": 34.36
+  }
+ }
+}
