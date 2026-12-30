@@ -45,15 +45,34 @@ The search has two more first guesses than in the first panel. Made-up books onl
 
 "Found" means the pages set aside score +0.3 or more. It does not mean every spelling is right: at a half, 24 of 40 tables came out with no wrong spelling.
 
-**The limit today is a half, with few spellings.** With nine spellings for each letter, or at a quarter, the search mostly fails.
+**For this first search the limit is a half, with few spellings.** With nine spellings for each letter, or at a quarter, it mostly fails. A second search, below, reaches a quarter.
 
 **Why a quarter fails** (the review's measurements on the same made-up books): the score is sound, since the true key beats "all silent" in 24 of 24 tables. The first guess is the fault. At a half, the 40 commonest word parts are 80 to 88 in 100 true spellings. At a quarter the guess is 44 in 100, and the search cannot climb out. The second kind of first guess, which the same review had proposed, holds almost no true spellings and is withdrawn.
+
+## A quarter now works (second search, 30 December 2026)
+
+A second search, [src/round63_keysearch2.py](src/round63_keysearch2.py), keeps the score and the judging of the first and changes only the first guess. Made-up books only. It was built on 16 fresh books and then run **once** on the test books.
+
+| Test, counted by table, fixed mark +0.3 | Tables found | Books with at least one table | Books without a message over the mark |
+|---|---|---|---|
+| A quarter of the words | **21 of 24** (was 1 of 24) | 12 of 12 | 0 of 32, all came back "all silent" |
+| Half the words, to check nothing was lost | 16 of 16 | 8 of 8 | 0 of 8 |
+
+Spellings right at a quarter: 770 of 877. 20 silent word parts were wrongly given a letter. The three tables it missed are all in writing style A, which has the fewer hidden letters (about 1,700).
+
+**What changed.**
+1. **The first guess comes from the fronts of words.** Our scribe adds the front of a speaking word by habit, whatever the letter. So a word part that carries a letter takes fronts in the same mix as all words do. The 40 parts whose fronts depend on them least hold 27 to 36 of the 37 true spellings.
+2. **Many cheap tries** in place of four long ones. Each try keeps the best of 24 short solves and then polishes once.
+
+**The catch, and it is a big one.** The new first guess leans on how *our* scribe builds a word: front chosen apart from the part that carries the letter. A real writer who chose whole words for each letter would break it. So this result says the search can reach a quarter in books of our own making. It does not yet say so for any other maker's book.
+
+Three other ways were tried and failed: a hidden "speaks or not" state, slow cooling, and a Latin model that expects gaps. One book takes about 8 minutes.
 
 ## What it does not show
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
 - **One shape of lock only.** The letter sits in the middle and ending of a word, and half the words carry one. Other shapes are not tried yet.
-- **Half the words only, and few spellings.** At a quarter, at a tenth, and with nine spellings for each letter it mostly fails.
+- **A quarter at best, and few spellings.** A tenth and nine spellings for each letter still fail or are untested with the second search.
 - **Our own scribe.** The books come from our own program, [src/round63_scribe.py](src/round63_scribe.py). A real clerk may have worked another way.
 
 ## How the search works
@@ -110,7 +129,7 @@ It also reports that 208 planned tests on the manuscript showed no sign of a lan
 
 ## Next
 
-1. A truer first guess for a quarter of the words, or the plain statement that the limit is a half. Then harder made-up tests: empty books that keep the order of neighbours, and the cut of the word not told.
+1. Harder made-up tests for the second search: books by a different maker, empty books that keep the order of neighbours, the cut of the word not told, a tenth of the words, and nine spellings.
 2. A published plan with pass marks.
 3. One run on the manuscript: two thirds searched, one third held back.
 4. A key is not believed on its score alone. Made-up books written with a found key must still give what the manuscript gave on our earlier tests, and the text read out must pass them too.

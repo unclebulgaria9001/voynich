@@ -8,6 +8,7 @@ the step that brings the FIT habits nearest; 15 new books at the new place. The 
 One cause is one group and has one vote. KEPT habits are never read by the loop: it stores that they were left out.
 """
 import json
+import os
 import random
 import statistics
 import sys
@@ -23,6 +24,8 @@ import round46_habits3 as h3  # noqa: E402
 import round63_scribe as sc  # noqa: E402
 
 OUT = sc.ROOT / "work/par/r63/loop"
+if os.environ.get("LOOP_OUT"):
+    OUT = OUT.parent / os.environ["LOOP_OUT"]
 GROUPS = {                                                             # first match wins, so the order matters
     "KEPT repeats": ["same word twice", "a word comes back later", "share of a line's words also", "doubled words"],
     "KEPT word order": ["word order (M2)", "word pairs that come back", "far word pairs", "halves alike", "pairs of common words"],
@@ -74,7 +77,7 @@ def one(job):
         if sc.read(book, table, how["carrier"], set(quiet)) != sent:
             return None
     else:
-        book, sent = sc.write(seed, {"split": how["split"], **how["dials"]}), []
+        book, sent = sc.write(seed, {"split": how["split"], **how["dials"]}, join=how["join"], look=how["look"], again=how.get("again", 0.0)), []
     got = h3.habits(book)
     return {"seed": seed, "letters": len(sent), "off": [None if got.get(n) is None else (got[n] - h3.TARGETS[n][0]) / h3.TARGETS[n][2] for n in names]}
 

@@ -12373,7 +12373,7 @@
   {
    "id": "f-key-limit",
    "kind": "finding",
-   "name": "The key search works at half the words and fails at a quarter",
+   "name": "The first key search works at half the words and fails at a quarter",
    "text": "Counted by table with a fixed mark of +0.3 on the pages set aside. For three cuts of the word, and with the 40 commonest words silent, nearly every table comes back when half the words carry a letter. With nine spellings a letter, at a quarter and at a tenth it mostly fails. The first guess is the fault, not the score.",
    "number": "half 39 of 40 tables; other cuts and silent words 71 of 72; nine spellings 7 of 24; a quarter 1 of 24; a tenth 0 of 24; 0 false in 232 searches of 112 books",
    "sure": "fair",
@@ -12393,6 +12393,20 @@
     "BATTERY.md"
    ],
    "state": "planned"
+  },
+  {
+   "id": "f-key-quarter2",
+   "kind": "finding",
+   "name": "A second search finds the key at a quarter of the words, in books of our own making",
+   "text": "The first guess now comes from the fronts of words: a word part that carries a letter takes fronts in the same mix as all words. Built on 16 fresh books, run once on the test books. It leans on how our own scribe builds a word, so it is not yet shown for any other maker's book.",
+   "number": "21 of 24 tables (was 1 of 24); 12 of 12 books; 0 of 32 books without a message; half: 16 of 16",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -23123,6 +23137,12 @@
    "type": "uses",
    "to": "t-battery",
    "why": "A found key must pass the battery."
+  },
+  {
+   "from": "f-key-quarter2",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted on the quarter panel with the second search."
   }
  ]
 }
