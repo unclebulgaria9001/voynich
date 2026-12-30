@@ -11,6 +11,17 @@ It has two uses.
 1. **Parity.** Does a made-up book behave like the manuscript? No book of ours does yet.
 2. **Checking a key.** If a search ever finds a key, a book written with that key must answer as the manuscript did. A key that fails this is not believed, whatever its score.
 
+## Read this first: what a review found
+
+A review by a Claude Fable model, the same day, says "the same on N tests" is **not sound as one number**. It is right.
+
+- **The tests overlap.** Seven are about the two halves being alike, three about near copies, and one figure is counted twice. The review's rough count is about 16 separate things, not 93.
+- **There is no ceiling.** We do not know what one half of the manuscript would score against the other half. Another project measured that for its own tests: the real text failed 3 or 4 of 17 against itself.
+- **The gaps were set by hand.**
+- **The battery cannot confirm a key.** A book with no message scores best. It can only veto one: write books with the found key and books with its letters dealt again, and count only the tests where those two groups differ.
+
+So read the tables below as "where does this book differ", test by test, and not as a score.
+
 ## How to run it
 
 ```
@@ -22,18 +33,20 @@ One book takes about half a minute. The program is [src/battery.py](src/battery.
 
 A book is a file of lines, each with a page name, a line number and its words, using the manuscript's own page and line names. All our writers make that.
 
-## What is in it today: 93 tests
+## What is in it today: 103 tests
 
 | Kind | How many | What "the same" means |
 |---|---|---|
 | Habit | 84 | A figure of the manuscript with an allowed gap, such as how easy the next sign is to guess. The same = inside the gap |
-| Verdict | 9 | A test with a pass mark that was fixed before it was run on the manuscript. The same = the same word, lead or nothing, by the same rule |
+| Verdict | 19 | A test with a pass mark that was fixed before it was run on the manuscript. The same = the same word by the same rule |
 
 The nine verdicts are the five word-order paths of [Round 50](ROUND50-RESULT.md), split words in [Round 53](ROUND53-RESULT.md), and order two words apart in [Round 60](ROUND60-RESULT.md) for three ways of looking at a word.
 
-A test where the manuscript itself came out "cannot tell" has no answer to copy, so it is left out. Round 51 is one.
+Ten verdicts were added later the same day: two claims of the first held-back plan (line starts, page spelling), seven of the second (sheets, labels, rings, openers, late plant pages), and the first signs of lines from Round 47.
 
-## The proof, on 40 made-up books
+A test where the manuscript itself came out "cannot tell" has no answer to copy, so it is listed but not counted. Round 51 and five held-back claims are such. The neighbour-repeat and list tests stay out: their marks were not fixed before they were run.
+
+## The first proof, on 40 made-up books, with the first 93 tests
 
 | Kind of book | Books | Habits the same, of 84 | Verdicts the same, of 9 |
 |---|---|---|---|
@@ -52,14 +65,25 @@ A test where the manuscript itself came out "cannot tell" has no answer to copy,
 - **Two tests no book passes** (0 of 40): the lean of late plant pages towards recipe pages, and the "k or t" lead of Round 50. Any book that claims parity must explain these two.
 - 11 tests every book passes. They tell us little.
 
-Five small checks of the rules are in [tests/test_battery.py](tests/test_battery.py).
+Ten small checks of the rules are in [tests/test_battery.py](tests/test_battery.py).
+
+## The grown battery, on 20 made-up books
+
+| Kind of book (5 each) | Habits, of 84 | First verdicts, of 9 | Added verdicts, of 10 | All, of 103 |
+|---|---|---|---|---|
+| No message, our third writer | 57 to 68 | 6 to 7 | 6 to 9 | 72 to 83 |
+| No message, our fourth writer | 51 to 69 | 7 to 8 | 7 to 9 | 66 to 84 |
+| Latin in half the words | 54 to 59 | 6 to 7 | 8 to 9 | 68 to 74 |
+| The same scribe, letters shuffled | 43 to 50 | 6 | 6 to 9 | 56 to 65 |
+
+Of the added tests, no book passes the late-plant-pages one, every book passes five (line starts, three label tests, Round 47), and the sheet test passes in 5 of 20. One book takes 41 to 56 seconds.
 
 ## What it does not do yet
 
-- **It holds 93 tests, not all of them.** [TESTS-LEDGER.md](TESTS-LEDGER.md) counts about 5,700 tests on the manuscript. Most were written to run on the manuscript only and must be turned round one by one.
-- **Next to add**, all of which already take any text: the held-back claims (about 19), the sheet and label tests (about 8), first signs of lines (Round 47), neighbour repeats, and the list test.
+- **It holds 103 tests, not all of them.** [TESTS-LEDGER.md](TESTS-LEDGER.md) counts about 5,700 tests on the manuscript. Most were written to run on the manuscript only and must be turned round one by one.
+- **To be kept away from any tuning loop** (the review's list): all the verdicts, the two tests no book passes, and every test about place in the line.
 - **Left out for good reason:** tests that need the pictures or the ink, tests that need two typed copies, and tests that need outside collections of old books.
-- **A pass is not proof.** A book that passes all 93 only fails to differ on these 93.
+- **A pass is not proof.** A book that passes every test only fails to differ on these tests.
 
 ## A second battery, for text that a key reads out
 
