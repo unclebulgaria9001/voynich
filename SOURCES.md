@@ -521,3 +521,5 @@ What the letters with flair could be (`weights/flair_ideas.json`), read by an AI
 The texts are not copied into this repository.
 
 **Round 63, first step (29 December 2026).** The Naibbe cipher by Michael A. Greshko: its table, its Pliny text and its code read as text (MIT licence), https://github.com/greshko/naibbe-cipher , paper https://doi.org/10.1080/01611194.2025.2566408 . None of its code was run. The idea that the last sign picks the next table, afresh on each line: Lexxx-Pro, https://github.com/Lexxx-Pro/voynich-boundary-analysis .
+
+**Round 63, the key search (30 December 2026).** Earlier work on the method, read as web pages only, nothing copied: Amrapali Dhavare, Richard M. Low and Mark Stamp, Efficient cryptanalysis of homophonic substitution ciphers, Cryptologia 37(3), 2013, https://www.tandfonline.com/doi/abs/10.1080/01611194.2013.797041 (abstract only); the voynich-testbench by Frostbyrne, https://github.com/Frostbyrne/voynich-testbench (front page only). Reviews by GPT, Gemini, Grok and Claude models.
