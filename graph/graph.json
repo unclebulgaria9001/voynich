@@ -142,7 +142,8 @@
    "ROUND60-SECOND-COPY-PLAN.md": "../ROUND60-SECOND-COPY-PLAN.md",
    "ROUND63-START.md": "../ROUND63-START.md",
    "ROUND63-LIBRARY.md": "../ROUND63-LIBRARY.md",
-   "ROUND63-KEYSEARCH.md": "../ROUND63-KEYSEARCH.md"
+   "ROUND63-KEYSEARCH.md": "../ROUND63-KEYSEARCH.md",
+   "BATTERY.md": "../BATTERY.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -422,9 +423,17 @@
     "round": "63, the key search",
     "state": "done",
     "asked": "Can a search find the key in made-up books, and nothing where there is none?",
-    "came out": "Yes, at a half of the words and for one shape of lock: 20 of 20 found, 0 of 40 false. The manuscript is not searched yet",
+    "came out": "Yes at a half of the words, for three cuts of the word: no false alarms. No at a quarter or a tenth. The manuscript is not searched yet",
     "node": "t-key63",
     "document": "ROUND63-KEYSEARCH.md"
+   },
+   {
+    "round": "63, the battery",
+    "state": "done",
+    "asked": "Can one command ask any made-up book the questions we asked the manuscript?",
+    "came out": "Yes, for 93 of them so far. No book of ours is at parity; the best, 76 of 93, has no message",
+    "node": "t-battery",
+    "document": "BATTERY.md"
    }
   ],
   "hiding_places": [
@@ -12300,8 +12309,8 @@
    "id": "f-key-quarter",
    "kind": "finding",
    "name": "At a quarter of the words the search is much weaker",
-   "text": "One review's own trial on made-up books. Starting from the commonest word parts failed; starting from the parts that tell most about their neighbours did better. A tenth is untested.",
-   "number": "0 of 4 tables, then 5 of 6",
+   "text": "A review's own trial on made-up books got 0 of 4 tables, then 5 of 6 with a second kind of first guess. Our own panel with that guess then got 1 of 12.",
+   "number": "0 of 4, then 5 of 6; our panel 1 of 12",
    "sure": "weak",
    "status": "ok",
    "where": [
@@ -12328,9 +12337,60 @@
    "id": "o-key-harder",
    "kind": "task",
    "name": "The key search at a quarter and a tenth, and for other lock shapes",
-   "text": "The proof so far is for one shape and for half the words. The next panels say how small a message the search can still catch. Then a plan with pass marks is published before the manuscript is touched.",
+   "text": "Done on 30 December 2026: the search passes for three cuts of the word at a half, and fails at a quarter and a tenth. Next comes a better search for a quarter, or the plain limit, and then a plan with pass marks before the manuscript is touched.",
    "where": [
     "ROUND63-KEYSEARCH.md"
+   ],
+   "state": "done"
+  },
+  {
+   "id": "t-battery",
+   "kind": "test",
+   "name": "The battery: our tests, run on any made-up book",
+   "text": "One command asks a made-up book 93 of the questions we asked the manuscript: 84 habits with allowed gaps and 9 verdicts with pass marks fixed beforehand. It says where the book differs. It never opens the manuscript.",
+   "result": "Proved on 40 made-up books of eight kinds. The best reaches 76 of 93 and holds no message. No book is at parity.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "BATTERY.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-battery-two",
+   "kind": "finding",
+   "name": "Two answers of the manuscript that none of our books gives",
+   "text": "The lean of late plant pages towards recipe pages, and the 'k or t' lead of Round 50. A book that claims to be like the manuscript must give both.",
+   "number": "0 of 40 made-up books",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "BATTERY.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-limit",
+   "kind": "finding",
+   "name": "The key search works at half the words and fails at a quarter",
+   "text": "For three cuts of the word, and with the 40 commonest words silent, the key comes back when half the words carry a letter. At a quarter and a tenth it does not, and more search time does not help. There are no false alarms.",
+   "number": "20 of 20 and 36 of 36 at a half; 1 of 12 at a quarter; 0 of 12 at a tenth; 0 false in 200",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-battery-more",
+   "kind": "task",
+   "name": "Turn more of the old tests round so the battery can run them",
+   "text": "The battery holds 93 tests. Next: the held-back claims, the sheet and label tests, first signs of lines, neighbour repeats and the list test. Then a second battery for the Latin a key reads out: openers, closing phrases, words by section, words of one family.",
+   "where": [
+    "BATTERY.md"
    ],
    "state": "planned"
   }
@@ -23033,6 +23093,36 @@
    "type": "uses",
    "to": "t-key63",
    "why": "The same test, made harder."
+  },
+  {
+   "from": "f-battery-two",
+   "type": "found by",
+   "to": "t-battery",
+   "why": "Counted with the battery."
+  },
+  {
+   "from": "f-key-limit",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted on the harder panels."
+  },
+  {
+   "from": "o-battery-more",
+   "type": "uses",
+   "to": "t-battery",
+   "why": "It adds tests to it."
+  },
+  {
+   "from": "t-battery",
+   "type": "uses",
+   "to": "t-round63b",
+   "why": "Its proof books come from the library and the panels."
+  },
+  {
+   "from": "o-key67",
+   "type": "uses",
+   "to": "t-battery",
+   "why": "A found key must pass the battery."
   }
  ]
 }

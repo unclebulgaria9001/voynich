@@ -13,6 +13,7 @@ The verdict is scored ONLY on the held-back third, ONLY on the decoded letters, 
 A key passes only if a Latin book beats every shuffled twin by a clear margin on that held-back third (all four reviews agree).
 """
 import gzip
+import os
 import json
 import math
 import random
@@ -27,7 +28,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parent.parent
 BANK = ROOT.parent / "cipher-bank/books/texts"
 LIB = ROOT / "data/library63"
-OUT = ROOT / "work/par/r63/keysearch2"
+OUT = ROOT / "work/par/r63" / os.environ.get("KS_OUT", "keysearch2")     # KS_OUT and KS_BUDGET: a second run with more search time
 LAYOUT = json.loads((ROOT / "data/outside/fakebooks/layout.json").read_text(encoding="utf-8"))["pages"]
 HEART = re.compile(r"cth|ckh|cph|cfh|ch|sh|[ktpfe]")
 ALPHA = "abcdefghilmnopqrstux"
@@ -177,7 +178,7 @@ def held_gain(key, ids_test, n_fit, lp3):
     return float((ll - base) / math.log(2) / (len(Ls) - 2))
 
 
-def search_book(num, shapes=("core",), least=15, budget=240, hold=1 / 3):
+def search_book(num, shapes=("core",), least=15, budget=float(os.environ.get("KS_BUDGET", 240)), hold=1 / 3):
     d = json.load(gzip.open(num if isinstance(num, Path) else LIB / f"{num:04}.json.gz"))
     if "failed" in d:
         return None
@@ -278,7 +279,7 @@ if __name__ == "__main__":
         print(json.dumps(search_book(int(sys.argv[2])), ensure_ascii=False))
     elif sys.argv[1] == "panel":
         k, of = int(sys.argv[3]), int(sys.argv[4])
-        for i, (num, shape) in enumerate(build_panel(sys.argv[2])):
+        for i, (num, shape) in enumerate(b for b in build_panel(sys.argv[2]) if not os.environ.get("KS_SKIP_EMPTY") or b[0].name.startswith("p_")):
             p = OUT / shape / (num.name.replace(".json.gz", "") + ".json")
             p.parent.mkdir(parents=True, exist_ok=True)
             if i % of != k or p.exists():

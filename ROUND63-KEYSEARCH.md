@@ -18,11 +18,27 @@ The score is in bits for each letter read out. Above zero, the letters read out 
 
 In the 20 books with Latin, 1,349 of 1,480 spellings came out as the right letter (91%). The whole table was right in 15 books.
 
+## The harder panels
+
+Run later on 30 December 2026, with a search that has two more first guesses (the word parts that tell most about their neighbours). Made-up books only.
+
+| Panel | Books with Latin where the key was found | False alarms in books without |
+|---|---|---|
+| Half the words, the first panel again | 20 of 20 (1,443 of 1,480 spellings right) | 0 of 40 |
+| The letter sits in the front and ending | 12 of 12 | 0 of 32 |
+| The whole word carries the letter | 12 of 12 | 0 of 32 |
+| The 40 commonest words silent | 12 of 12 | 0 of 32 |
+| Nine spellings for each letter | 9 of 12 | 0 of 32 |
+| **A quarter of the words** | **1 of 12** | 0 of 32 |
+| **A tenth of the words** | **0 of 12** | 0 of 32 |
+
+**The limit today is a half.** At a quarter the search says "all silent" for 11 books of 12. Five times the search time gave the same 1 of 12, so time is not the cause. In every panel the search was told the right cut of the word.
+
 ## What it does not show
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
 - **One shape of lock only.** The letter sits in the middle and ending of a word, and half the words carry one. Other shapes are not tried yet.
-- **Half the words only.** A first trial at a quarter of the words was much weaker (see "What four reviews said"). A tenth is untested.
+- **Half the words only.** At a quarter and at a tenth it fails (see "The harder panels").
 - **Our own scribe.** The books come from our own program, [src/round63_scribe.py](src/round63_scribe.py). A real clerk may have worked another way.
 
 ## How the search works
@@ -79,7 +95,7 @@ It also reports that 208 planned tests on the manuscript showed no sign of a lan
 
 ## Next
 
-1. The same test at a quarter and a tenth of the words, and for the other lock shapes.
+1. A better search for a quarter of the words, or the plain statement that a quarter is out of reach.
 2. A published plan with pass marks.
 3. One run on the manuscript: two thirds searched, one third held back.
 4. A key is not believed on its score alone. Made-up books written with a found key must still give what the manuscript gave on our earlier tests, and the text read out must pass them too.
