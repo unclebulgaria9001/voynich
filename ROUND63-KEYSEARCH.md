@@ -82,6 +82,18 @@ Published on 30 December 2026 **before** any of these is run. The second search 
 
 We expect A to fail: the new first guess leans on how our own scribe builds a word. Whatever comes out is reported.
 
+## Three more tests: backwards, shorthand, and no language at all
+
+Marks published on 30 December 2026 **before** these are built or run. The idea is the project owner's: the search should not care which way the text runs, and should cope with clerks' shorthand. The search itself stays frozen; only the model of the hidden language changes. Made-up books only. Each test set is run once. A table is "found" at +0.3 or more on the set-aside pages.
+
+| Test | Hidden text | What the search is given | Books | Pass mark |
+|---|---|---|---|---|
+| F. Either direction | Latin written backwards, at a half and at a quarter. Also forward Latin, to check nothing is lost | A forward and a backward Latin model. It keeps the one with the better fit score on the fitted pages, never the set-aside pages | 12 backwards at each size, 12 forward at a quarter | At least 9 of 12 books at each, with the right direction chosen |
+| G. Shorthand | Clerks' Latin with its shortening signs, at a half and at a quarter | A model built from other shorthand Latin, never the hidden text | 12 at each size | At least 9 of 12 at a half. A quarter is reported; we expect it to fail |
+| H. No language | Forward Latin, backwards Latin and shorthand, at a half | No model of any language. It learns letter habits from the fitted pages and is judged on whether they hold on the set-aside pages | 12 of each | At least 9 of 12 of each |
+
+**Flukes.** More models means more tries. So for every test the same search, with the same number of tries, is also run on 32 books without a message (12 letter-shuffled twins and 20 no-message books). Pass needs none of them over the mark.
+
 ## What it does not show
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
