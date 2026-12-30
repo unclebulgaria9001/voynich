@@ -74,6 +74,20 @@ We keep a bank of 246 ways to hide a message, sorted into 25 families. Each fami
 
 "Covered" means that a test of the plain form is run. It never means that every form is ruled out.
 
+## An idea to test in Round 61: some plants are real and some are decoys
+
+Say the book holds real instructions for a few plants, with decoy plants and labels around them, so that a thief could not simply use them all.
+
+Our earlier tests of plants, labels and recipes ([Round 37](ROUND37-RESULT.md), [RECIPES.md](RECIPES.md)) asked about all pages **on average**, and found nothing. An average can hide a few real pages among many decoys. So we ask it another way:
+
+1. For each plant page: do its own rarer words come back on the recipe pages more than chance allows?
+2. Do the pages fall into **two groups**, a few with strong ties and the rest with none? Or do all lie on one smooth hill, as with a writer who has no message?
+3. Do the pages with ties also stand apart in Round 61's page map, which uses word order and not shared words?
+
+It needs made-up books first: with a tenth, a quarter and a half of the plants real. The no-message writer reuses words from nearby pages, so distance in the book and the two styles of writing must be allowed for. If a tenth can't be seen, we say so.
+
+**Latin without spaces** is a fair point too. Old Latin was often written so. By the 1400s clerks did use spaces, but a cipher could still put false ones in. Round 59 ran the words together for this reason, and Round 63 will as well.
+
 ## Latin has to pass by itself
 
 Latin is the likeliest hidden language for a book of plants and medicine from the 1420s. It is also the hardest for our tests: it has many different words, and few that come back. So from now on:
