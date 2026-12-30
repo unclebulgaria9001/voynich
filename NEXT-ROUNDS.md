@@ -1,6 +1,6 @@
 # The next rounds, in order
 
-*Updated 31 December 2026. The goal is to read the book (A) or show there is no message of the kinds we searched for (B): see [SOLVED.md](SOLVED.md). The reasons for this order are in [PATH.md](PATH.md). Every idea in the queue is in [BACKLOG.md](BACKLOG.md).*
+*Updated 30 December 2026. The goal is to read the book (A) or show there is no message of the kinds we searched for (B): see [SOLVED.md](SOLVED.md). The reasons for this order are in [PATH.md](PATH.md). Every idea in the queue is in [BACKLOG.md](BACKLOG.md).*
 
 ## The picture
 
@@ -27,11 +27,11 @@
 
 ## The rounds backlog
 
-*Every round that is waiting, in order, with what holds it up. New on 31 December 2026.*
+*Every round that is waiting, in order, with what holds it up. New on 30 December 2026.*
 
 | Round | What we ask | State | Waiting on |
 |---|---|---|---|
-| **63** | Can a search find a planted key in made-up books, and how small a message can it see? | Running. Found at a half and at a quarter in books of our own making. Eight harder tests (A to H) have their marks published: [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | The eight tests |
+| **63** | Can a search find a planted key in made-up books, and how small a message can it see? | Running. The second search works for one lock only: it failed on another maker's books, on the other two cuts at a quarter, on a tenth and on nine spellings. A third search is next. Tests and marks: [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | A search that finds other makers' books too, proved once on fresh books |
 | **65** | Is there a fixed table that turns parts of the manuscript's words into Latin letters, with the other words silent? One run, on both typed copies | **Plan not yet published.** It is added here once the Latin tests of Round 63 are in, and is public for 24 hours before the run | Tests A to F of Round 63. A word cut or a reading order that fails its test is dropped from the plan |
 | **66** | The same search with other languages: clerks' shorthand, and no language at all. Later Akkadian, Syriac, Old Turkic and Middle Mongolian, which a reader of our video asked about | Texts are being gathered. Each language is a side report with its own fluke check, never a lead alone | Tests G and H of Round 63; the texts and their terms |
 | **67** | If a key is found: does the text it reads out behave like real text? Openers, closing phrases, words by section, words of one family | Designed, not built | A lead from Round 65 or 66. Without one this round is not run |
@@ -43,7 +43,7 @@
 **What changed since 29 December 2026**
 
 - The fit cannot tell a book with no message from one with Latin in a quarter or a half of the words. Only three quarters or more fits worse.
-- The key search is real at a half and at a quarter, but its best first guess leans on how our own scribe builds a word.
+- The key search is real at a half and at a quarter for one cut of the word in books by our own scribe. It missed all 12 books by another maker at a half.
 - An outside project, the [voynich-testbench](https://github.com/Frostbyrne/voynich-testbench), had much of the method before us and has run on the manuscript. We credit it and will test our books on its measures.
 - [The battery](BATTERY.md) runs 103 of our old tests on any made-up book. It can veto a key, not confirm one.
 - Two answers of the manuscript that none of our books gives: late plant pages lean towards recipe pages, and the "k or t" lead of Round 50.
@@ -53,7 +53,7 @@
 | Round | What we ask | What it needs first | Done when | We stop if |
 |---|---|---|---|---|
 | **61** | Where in the book is there order? Do some pages agree with each other while the rest agree with nothing? | A finder that scores page by page, tried on books with a half, a quarter and a tenth of message, and on writers with a stock of set phrases in one part | One run on each copy, with a map of pages | It rings for writers with no message |
-| **63** | Can a cipher with a group of signs for each letter copy the habits of the book as well as our no-message writer does? | A message writer tuned with the same care as the no-message writer, on the same 84 habits. It includes spaces that mean nothing | **Answered on 31 December 2026: yes, equally well, so the fit decides nothing.** The round went on to the key search; see the backlog above | - |
+| **63** | Can a cipher with a group of signs for each letter copy the habits of the book as well as our no-message writer does? | A message writer tuned with the same care as the no-message writer, on the same 84 habits. It includes spaces that mean nothing | **Answered on 30 December 2026: yes, equally well, so the fit decides nothing.** The round went on to the key search; see the backlog above | - |
 | **64** | Is there a message at set places: line ends, paragraph starts, every so many signs, uneven steps, a sheet with holes, five choices to a letter? | A trial for each place, with the smallest message it can see | One run on each copy for the places that can be tested. The others are listed as too short to test | A place holds too few signs |
 | **46** | Does one no-message method say beforehand what the new counts will show? | Not a round of its own any more. The writer says what Rounds 61 and 64 will show before each is run. He was right about Round 60, which was easy. **He missed four of five in Round 59**: his signs follow each other too loosely. He is mended on that before Round 63 | The forecasts are compared with the results | Its own books fail its own forecast too often |
 | **57** | What can we now say? Which kinds of message are ruled out, how firmly, and which stay open? | All the rounds above | The answer is written with every limit beside it. The four sealed leaves are used once, for one forecast | - |

@@ -49,7 +49,7 @@ The search has two more first guesses than in the first panel. Made-up books onl
 
 **Why a quarter fails** (the review's measurements on the same made-up books): the score is sound, since the true key beats "all silent" in 24 of 24 tables. The first guess is the fault. At a half, the 40 commonest word parts are 80 to 88 in 100 true spellings. At a quarter the guess is 44 in 100, and the search cannot climb out. The second kind of first guess, which the same review had proposed, holds almost no true spellings and is withdrawn.
 
-## A quarter now works (second search, 30 December 2026)
+## A quarter now works, for one cut of the word (second search, 30 December 2026)
 
 A second search, [src/round63_keysearch2.py](src/round63_keysearch2.py), keeps the score and the judging of the first and changes only the first guess. Made-up books only. It was built on 16 fresh books and then run **once** on the test books.
 
@@ -82,19 +82,26 @@ Published on 30 December 2026 **before** any of these is run. The second search 
 
 We expect A to fail: the new first guess leans on how our own scribe builds a word. Whatever comes out is reported.
 
-## Harder tests: first results (31 December 2026)
+## Harder tests: results so far (30 December 2026)
 
-Three of the five have finished. Counted from the result files; the code is [src/round63_harder.py](src/round63_harder.py). Tests A and C are still running.
+Counted from the result files; the code is [src/round63_harder.py](src/round63_harder.py). Every book has two tables, one for each writing style.
 
 | Test | Result | Mark | Verdict |
 |---|---|---|---|
-| B. Harder empty books | 0 of 32 books over the mark (12 with Latin written backwards, 20 fresh no-message books) | none | **pass** |
+| A. Another maker, a half of the words | 0 of 12 books found; 0 of 12 twins over the mark | 9 of 12 | **fail** |
+| A. Another maker, a quarter | not run yet | 9 of 12 | - |
+| B. Harder empty books | 0 of 32 over the mark (12 with Latin written backwards, 20 fresh no-message books) | none | **pass** |
+| C. The cut of the word not told, a quarter | right cut and a table found in 5 of 12: middle and ending 4 of 4, front and ending 0 of 4, whole word 1 of 4 | 10 of 12 | **fail** |
 | D. A tenth of the words | 0 of 12 books found; 0 of 12 twins over the mark | 9 of 12 | **fail** |
-| E. Nine spellings for each letter, half the words | 5 of 12 books found (5 of 21 tables); 0 of 12 twins over the mark | 9 of 12 | **fail** |
+| E. Nine spellings for each letter, half the words | 5 of 12 books found (5 of 24 tables); 0 of 12 twins over the mark | 9 of 12 | **fail** |
 
-- **No false alarm yet in any test.**
-- **The floor is a quarter of the words.** A tenth is out of reach for this search.
-- **Many spellings for a letter beat it.** This matters: a careful cipher of the 1400s would use several.
+**What this means.** The second search is proved for one kind of lock only: the middle and ending of a word carries the letter, about 37 spellings, in books by our own scribe. Away from that it nearly always answers "all silent". So a "nothing" from it would mean little, and it will not be run on the manuscript as it stands.
+
+- **No false alarm in any test so far.**
+- **A quarter is reached with the middle-and-ending cut only.** Not with the other two cuts, and not yet shown for another maker.
+- **Another maker's book is missed even at a half.** We said beforehand that we expected this. The first guess from word fronts leans on how our own scribe builds a word.
+
+**Corrected the same day.** The first version of this table said "5 of 21 tables" for test E; it is 5 of 24, because three books' silent tables had been left out of the count. It also said "the floor is a quarter" without naming the cut, and it was dated a day late. A review by a Claude Fable model found all three.
 
 ## Three more tests: backwards, shorthand, and no language at all
 
@@ -108,7 +115,7 @@ Marks published on 30 December 2026 **before** these are built or run. The idea 
 
 **Flukes.** More models means more tries. So for every test the same search, with the same number of tries, is also run on 32 books without a message (12 letter-shuffled twins and 20 no-message books). Pass needs none of them over the mark.
 
-## Notes after a second review (31 December 2026)
+## Notes after a second review (30 December 2026)
 
 A Claude Fable model reviewed the second search and the eight tests while they were running. No pass mark is changed. These notes are dated so the order is plain.
 
@@ -127,7 +134,7 @@ A Claude Fable model reviewed the second search and the eight tests while they w
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
 - **One shape of lock only.** The letter sits in the middle and ending of a word, and half the words carry one. Other shapes are not tried yet.
-- **A quarter at best, and few spellings.** A tenth and nine spellings for each letter still fail or are untested with the second search.
+- **A quarter at best, with one cut of the word, few spellings, and our own scribe.** A tenth, nine spellings for each letter and another maker's books all fail with the second search.
 - **Our own scribe.** The books come from our own program, [src/round63_scribe.py](src/round63_scribe.py). A real clerk may have worked another way.
 
 ## How the search works
