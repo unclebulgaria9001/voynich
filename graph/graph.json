@@ -404,7 +404,7 @@
     "round": "63, first step",
     "state": "done",
     "asked": "Can a book hide Latin and keep the manuscript's habits?",
-    "came out": "Yes, in up to about half its words, on made-up books. Tuning comes next",
+    "came out": "Yes, in a quarter to a half of its words, on made-up books. Part of the likeness is built in",
     "node": "t-round63a",
     "document": "ROUND63-START.md"
    }
@@ -12094,8 +12094,8 @@
   {
    "id": "f-room63",
    "kind": "finding",
-   "name": "Half the words can carry Latin with most habits kept",
-   "text": "In made-up books, a scribe who picks among ordinary-looking words can hide one Latin letter in up to about half of them. The model was not tuned for this yet. It shows a message of that size is possible, not that there is one.",
+   "name": "A quarter to a half of the words can carry Latin with most habits kept",
+   "text": "In made-up books, a scribe who picks among ordinary-looking words can hide one Latin letter in a quarter to a half of them. Part of the likeness is built in: he is our no-message writer with a filter, and he thinks of about 64 words for each letter, too many for a person. It shows a message of that size is possible, not that there is one.",
    "number": "about 15,500 letters; 73 of 83 habits close",
    "sure": "fair",
    "status": "ok",

@@ -95,12 +95,13 @@ def core(text):
     return text[m.start():].replace("p", "k").replace("f", "t") if m else "-" + text
 
 
-def make_key(twin, latin, speak, style):
+def make_key(twin, latin, speak, style, silent=0):
     """The table {style: {core: letter}}, made from the scribe's own habits (a book of his with no message) and the counts of Latin letters."""
     out, want = {}, Counter(latin)
     for s in "AB":
         c = Counter(core(w) for (p, _l), ws in twin.items() if style[p] == s for w in ws)
         cores = [(k, n) for k, n in c.most_common() if n >= 8]
+        cores = cores[silent:]                                    # trial: the commonest middles and endings say nothing
         random.Random(f"round 63 table {s}").shuffle(cores)       # not the commonest first: with few speaking words every letter still needs one
         room, total, got = speak * c.total(), 0, []
         for k, n in cores:
@@ -223,7 +224,7 @@ def write(seed, settings=None, cut=None, latin="", code=None, tell=None):
                     i = rng.randrange(len(old) - 2)
                     phrase = [(x, True) for x in old[i:i + 2]]
                 table = code[s] if code else {}
-                first = None
+                first = gap = None
                 for turn in range(TRIES):
                     rest = None
                     w, known = phrase.pop(0) if phrase and first is None else pick(before, last, j / max(1, n - 1), row, above if j == 0 and not opens else None)
@@ -254,11 +255,13 @@ def write(seed, settings=None, cut=None, latin="", code=None, tell=None):
                             text, rest = "".join(g[:k]), "".join(g[k:])
                     says = [table[core(t)] for t in ([] if j == 0 and opens else [text]) + ([rest] if rest else []) if core(t) in table]
                     if first is None:
-                        first = len(says)
-                    if (len(says) == first or turn > TRIES // 2) and "".join(says) == latin[at:at + len(says)]:
+                        first, gap = len(says), bool(rest)
+                    # first the same kind of word he thought of; then, for a word with a gap, any that keeps the gap; then any that fits
+                    if ((len(says) == first and bool(rest) == gap) or (turn > (200 if gap else TRIES // 2) and bool(rest) == gap) or turn > TRIES // 2) and "".join(says) == latin[at:at + len(says)]:
                         break
                 else:                                              # never leaves a wrong letter: a word that says nothing
-                    text, rest, w, known, says = "s", None, ("", "", "", "", "s"), False, []
+                    text = next(t for t, _n in used[s].most_common() if core(t) not in table)
+                    rest, w, known, says = None, ("", "", "", "", text), False, []
                     short += 1
                 at += len(says)
                 if rest and cut is not None:
@@ -292,7 +295,7 @@ def other_word(card, slip, label, S, rng):
     return "".join(w) or "o"
 
 
-def message_book(seed, speak, name, settings=None):
+def message_book(seed, speak, name, settings=None, silent=0):
     """-> (book, key, Latin written, notes). The twin is the same scribe's book with no message."""
     import naibbe_check as nc
     style = {p["name"]: p["language"] or "A" for p in json.loads(LAYOUT.read_text(encoding="utf-8"))["pages"]}
@@ -300,7 +303,7 @@ def message_book(seed, speak, name, settings=None):
     i = random.Random(f"round 63 start {seed}").randrange(len(text))
     text = (text[i:] + text[:i])
     text = text * (1 + 50000 // len(text))
-    key, tell = make_key(write(seed, settings), text, speak, style), {}
+    key, tell = make_key(write(seed, settings), text, speak, style, silent), {}
     book = write(seed, settings, latin=text, code=key, tell=tell)
     return book, key, text[:tell["letters"]], tell
 

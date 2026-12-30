@@ -18,12 +18,21 @@ With the table, the Latin reads back with no wrong letter in all 17 books that h
 | A quarter | 4 | about 6,500 | 71 |
 | A half | 5 | about 15,500 | 73 |
 | Three quarters | 4 | about 23,300 | 55 |
-| Nearly all | 4 | about 25,000 | 53 |
+| Three quarters to four fifths (we asked for nearly all) | 4 | about 25,000 | 53 |
 
 Thirty books were planned. The run was stopped when the laptop was short of memory, so 23 were made.
 
-- Up to about half the words can carry Latin, and the book keeps most of its habits.
-- Past that it goes wrong. Word order grows too strong, the same word comes twice running too seldom, and split words get too rare.
+- With a quarter or a half of the words carrying Latin, the book keeps most of its habits. The groups are too small to put those two in order.
+- At three quarters it goes wrong. Word order grows too strong, the same word comes twice running too seldom, and split words get too rare.
+
+## Corrected the same day
+
+An outside review by an AI model (Fable 5.2) found these faults:
+
+- **Part of the likeness is built in.** This writer is our no-message writer with a filter, so with little Latin it is bound to match. Only the point where it breaks says something, and only about this table.
+- **No scribe worked like this.** At a half, he would think of about 64 words for each letter. A person would go the other way: from the letter to one of a few middles and endings. That writer is not built yet.
+- **Split words were hurt by our program,** not only by the message. This is mended in the program. The table above was made before that.
+- The three Latin texts differ in how much they repeat themselves, and the table mixes them.
 
 ## What it does not show
 
