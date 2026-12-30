@@ -12407,6 +12407,82 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "f-key-noalarm",
+   "kind": "finding",
+   "name": "The key search gives no false alarm on harder empty books",
+   "text": "Twelve books whose hidden letters are Latin written backwards, and twenty fresh books with no message: none scored over the mark. The mark was published before the run.",
+   "number": "0 of 32",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-tenth",
+   "kind": "finding",
+   "name": "A tenth of the words is out of reach for the key search",
+   "text": "With Latin in a tenth of the words the second search found nothing in twelve books. The floor of this search is a quarter.",
+   "number": "0 of 12 books; mark was 9 of 12",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-nine",
+   "kind": "finding",
+   "name": "Nine spellings for each letter beat the key search",
+   "text": "With nine spellings for each letter and Latin in half the words, the second search found a table in fewer than half the books. A careful cipher of the 1400s would use several spellings.",
+   "number": "5 of 12 books, 5 of 21 tables; mark was 9 of 12",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-fit-cannot",
+   "kind": "finding",
+   "name": "The fit cannot say how much of the text could carry a message",
+   "text": "After a bug was mended, made-up books with no message, with Latin in a quarter and with Latin in a half of the words all sit equally near the manuscript's habits. Only three quarters or more fits worse.",
+   "number": "no message 0.23 to 0.28; a quarter 0.26 to 0.33; a half 0.34; three quarters 0.72",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-run65",
+   "kind": "task",
+   "name": "Round 65: the key search on the manuscript, once",
+   "text": "Three cuts of the word by three reading orders, a fixed number of tries, a third of the pages set aside, twins made from the manuscript's own words, and Latin planted in copies. The plan is published only when the Latin tests of Round 63 are in.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-lang66",
+   "kind": "task",
+   "name": "Round 66: other languages, shorthand, and no language at all",
+   "text": "The search with other models of the hidden language. A test that knows no language can detect order but not tell language from a text made with a table; a check that letters take turns like vowels and consonants helps. Texts in Akkadian, Syriac, Old Turkic and Middle Mongolian are gathered.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "planned"
   }
  ],
  "links": [
@@ -23143,6 +23219,48 @@
    "type": "found by",
    "to": "t-key63",
    "why": "Counted on the quarter panel with the second search."
+  },
+  {
+   "from": "f-key-noalarm",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted in the harder tests, marks published first."
+  },
+  {
+   "from": "f-key-tenth",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted in the harder tests, marks published first."
+  },
+  {
+   "from": "f-key-nine",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted in the harder tests, marks published first."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "t-key63",
+   "why": "It runs the search proved there."
+  },
+  {
+   "from": "o-lang66",
+   "type": "uses",
+   "to": "t-key63",
+   "why": "The same search with other models."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "t-battery",
+   "why": "A lead must pass the battery's veto."
+  },
+  {
+   "from": "f-fit-cannot",
+   "type": "found by",
+   "to": "t-round63b",
+   "why": "The fair rerun after the bug was mended."
   }
  ]
 }

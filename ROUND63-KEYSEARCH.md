@@ -82,6 +82,20 @@ Published on 30 December 2026 **before** any of these is run. The second search 
 
 We expect A to fail: the new first guess leans on how our own scribe builds a word. Whatever comes out is reported.
 
+## Harder tests: first results (31 December 2026)
+
+Three of the five have finished. Counted from the result files; the code is [src/round63_harder.py](src/round63_harder.py). Tests A and C are still running.
+
+| Test | Result | Mark | Verdict |
+|---|---|---|---|
+| B. Harder empty books | 0 of 32 books over the mark (12 with Latin written backwards, 20 fresh no-message books) | none | **pass** |
+| D. A tenth of the words | 0 of 12 books found; 0 of 12 twins over the mark | 9 of 12 | **fail** |
+| E. Nine spellings for each letter, half the words | 5 of 12 books found (5 of 21 tables); 0 of 12 twins over the mark | 9 of 12 | **fail** |
+
+- **No false alarm yet in any test.**
+- **The floor is a quarter of the words.** A tenth is out of reach for this search.
+- **Many spellings for a letter beat it.** This matters: a careful cipher of the 1400s would use several.
+
 ## Three more tests: backwards, shorthand, and no language at all
 
 Marks published on 30 December 2026 **before** these are built or run. The idea is the project owner's: the search should not care which way the text runs, and should cope with clerks' shorthand. The search itself stays frozen; only the model of the hidden language changes. Made-up books only. Each test set is run once. A table is "found" at +0.3 or more on the set-aside pages.
