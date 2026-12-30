@@ -141,7 +141,8 @@
    "ROUND60-PLAN.md": "../ROUND60-PLAN.md",
    "ROUND60-SECOND-COPY-PLAN.md": "../ROUND60-SECOND-COPY-PLAN.md",
    "ROUND63-START.md": "../ROUND63-START.md",
-   "ROUND63-LIBRARY.md": "../ROUND63-LIBRARY.md"
+   "ROUND63-LIBRARY.md": "../ROUND63-LIBRARY.md",
+   "ROUND63-KEYSEARCH.md": "../ROUND63-KEYSEARCH.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -413,9 +414,17 @@
     "round": "63, the library",
     "state": "done",
     "asked": "Which ways of hiding Latin look most like the book?",
-    "came out": "Those that use only some pages. Tuning by regression has started",
+    "came out": "Those that use only some pages. Tuned by regression, a book with no message fits as well as one with Latin",
     "node": "t-round63b",
     "document": "ROUND63-LIBRARY.md"
+   },
+   {
+    "round": "63, the key search",
+    "state": "done",
+    "asked": "Can a search find the key in made-up books, and nothing where there is none?",
+    "came out": "Yes, at a half of the words and for one shape of lock: 20 of 20 found, 0 of 40 false. The manuscript is not searched yet",
+    "node": "t-key63",
+    "document": "ROUND63-KEYSEARCH.md"
    }
   ],
   "hiding_places": [
@@ -12215,7 +12224,7 @@
    "id": "o-fit63",
    "kind": "task",
    "name": "Fit the scribe who hides Latin to the book's habits",
-   "text": "A loop of small regressions moves 25 settings. A step is kept only if new made-up books come nearer. For books with Latin in half the words the miss went from 0.71 to 0.40 in the first three loops. It is still running. 19 habits are kept out and looked at once at the end.",
+   "text": "A loop of small regressions moves 25 settings. A step is kept only if new made-up books come nearer. For books with Latin in half the words the miss went from 0.71 to 0.31. A book with no message reaches the same. 19 habits are kept out and looked at once at the end.",
    "where": [
     "ROUND63-LIBRARY.md"
    ],
@@ -12225,9 +12234,103 @@
    "id": "o-key67",
    "kind": "task",
    "name": "Search for the key once the shape of the lock is known",
-   "text": "The fit can say how words carry letters. It cannot say which spelling is which letter. A search must first find the known key in made-up books that hide Latin, and find nothing in books whose letters were shuffled. Only then is a plan published for the manuscript.",
+   "text": "The fit can say how words carry letters. It cannot say which spelling is which letter. A search must first find the known key in made-up books that hide Latin, and find nothing in books whose letters were shuffled. Only then is a plan published for the manuscript. The first proof on made-up books passed on 30 December 2026.",
    "where": [
+    "ROUND63-KEYSEARCH.md",
     "ROUND63-LIBRARY.md"
+   ],
+   "state": "running"
+  },
+  {
+   "id": "t-key63",
+   "kind": "test",
+   "name": "Round 63, the key search: can a search find the key in made-up books?",
+   "text": "60 made-up books: 20 with Latin in half the words, 20 by the same scribe with the letters shuffled, 20 with no message. A third of the pages is set aside and the key is judged there. Made-up books only.",
+   "result": "Passed. The key was found in 20 of 20 books with Latin and in none of the other 40. It says nothing yet about the manuscript.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-key-half",
+   "kind": "finding",
+   "name": "The key comes back when Latin is in half the words",
+   "text": "In made-up books where the middle and ending of a word carries a letter, a search with no help finds which spelling is which letter.",
+   "number": "20 of 20 books; 1,349 of 1,480 spellings right (91%)",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-empty",
+   "kind": "finding",
+   "name": "The search finds no key where there is none",
+   "text": "Books with the letters shuffled and books with no message score far below zero on the pages set aside.",
+   "number": "0 of 40 books; best -1.07 against +0.55 for the worst book with Latin",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-judge",
+   "kind": "finding",
+   "name": "Score every word to search; judge only the letters on pages held back",
+   "text": "A search that scores only the letters it reads out can prefer a wrong key. Counting the silent words mends that. The judging is done once, on pages the search never saw.",
+   "number": "one review's trial: a wrong key scored 0.61 against 0.45 for the true one",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-quarter",
+   "kind": "finding",
+   "name": "At a quarter of the words the search is much weaker",
+   "text": "One review's own trial on made-up books. Starting from the commonest word parts failed; starting from the parts that tell most about their neighbours did better. A tenth is untested.",
+   "number": "0 of 4 tables, then 5 of 6",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-fit-same",
+   "kind": "finding",
+   "name": "A book with no message fits the habits as well as one with Latin",
+   "text": "After the loops, both kinds sit about the same distance from the manuscript on 55 habits. So the fit cannot say which the manuscript is.",
+   "number": "miss 0.31 for both; Latin in half the words started at 0.71",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-key-harder",
+   "kind": "task",
+   "name": "The key search at a quarter and a tenth, and for other lock shapes",
+   "text": "The proof so far is for one shape and for half the words. The next panels say how small a message the search can still catch. Then a plan with pass marks is published before the manuscript is touched.",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
    ],
    "state": "planned"
   }
@@ -22870,6 +22973,66 @@
    "type": "still open",
    "to": "q-keysearch",
    "why": "The next try at a key search."
+  },
+  {
+   "from": "f-key-half",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted on the 60 made-up books."
+  },
+  {
+   "from": "f-key-empty",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted on the 60 made-up books."
+  },
+  {
+   "from": "f-key-judge",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "How the search scores and how it is judged."
+  },
+  {
+   "from": "f-key-quarter",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "A review's own trial on made-up books, beside the panel."
+  },
+  {
+   "from": "f-fit-same",
+   "type": "found by",
+   "to": "t-round63b",
+   "why": "Counted on books by the scribe of the library."
+  },
+  {
+   "from": "t-key63",
+   "type": "uses",
+   "to": "t-round63b",
+   "why": "Its books come from the scribe of the library."
+  },
+  {
+   "from": "t-key63",
+   "type": "tests",
+   "to": "i-verbose",
+   "why": "A few spellings for each letter, and silent words."
+  },
+  {
+   "from": "o-key67",
+   "type": "uses",
+   "to": "t-key63",
+   "why": "The proof on made-up books."
+  },
+  {
+   "from": "o-key-harder",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "Smaller messages and other lock shapes."
+  },
+  {
+   "from": "o-key-harder",
+   "type": "uses",
+   "to": "t-key63",
+   "why": "The same test, made harder."
   }
  ]
 }

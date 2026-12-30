@@ -373,7 +373,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 869 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 876 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -472,6 +472,8 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND59-RESULT.md](ROUND59-RESULT.md) | One sign for one letter: nothing, in all five ways of cutting the signs |
 | [ROUND59-PLAN.md](ROUND59-PLAN.md) and [ROUND59-SECOND-COPY-PLAN.md](ROUND59-SECOND-COPY-PLAN.md) | The plan, written before the run: could one sign stand for one letter, if the signs are cut another way? |
 | [ROUND62-RESULT.md](ROUND62-RESULT.md) | Made-up books only: a word code hiding Latin through the whole book does not look like the manuscript (0 of 240) |
+| [ROUND63-LIBRARY.md](ROUND63-LIBRARY.md) | Made-up books only: 574 books by a scribe who hides Latin, and how close each kind comes |
+| [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | Made-up books only: a search finds the key in 20 of 20 books with Latin and in none of 40 without. The manuscript is not searched yet |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

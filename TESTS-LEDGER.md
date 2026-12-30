@@ -370,3 +370,5 @@ Update, 29 December 2026: Round 58 ([ROUND58-RESULT.md](ROUND58-RESULT.md)) used
 Update, 29 December 2026: Round 59, one sign for one letter under five ways of cutting the signs, adds 10 counted tests on the book (all nothing, one of them close to the mark) and 20 planned figures; its files hold 110 ([ROUND59-RESULT.md](ROUND59-RESULT.md)). The floor rises to at least about 5,681. Round 62 used made-up books only and adds none.
 
 Update, 29 December 2026: Round 60, order between words two apart, adds 3 counted tests on the book (all nothing) and 48 reported figures ([ROUND60-RESULT.md](ROUND60-RESULT.md)). The floor rises to at least about 5,684.
+
+Update, 30 December 2026: Round 63 so far (the library of made-up books, the fit and the key search, [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md)) used made-up books only. It read nothing from the manuscript and adds no counted test.

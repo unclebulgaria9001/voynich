@@ -44,3 +44,5 @@ Latin seldom doubles most letters. So a word's middle and ending, if it stands f
 A loop of small regressions moves the scribe's settings towards the manuscript's published habits. It starts from the anchors: common words, labels, line and paragraph habits, neighbouring words. Word order and repeated words are kept out of the loop and looked at once at the end.
 
 Figures: [results/round63/library.json](results/round63/library.json). Code: [the scribe](src/round63_scribe.py), [the measuring](src/round63_measure.py), [the failed clue](src/round63_double.py), [the loop](src/round63_loop.py). The Latin texts are named in [SOURCES.md](SOURCES.md).
+
+**Update, 30 December 2026.** The loop has run: Latin in half the words went from a miss of 0.71 to 0.31, and a book with no message reaches the same. The search for a key, proved on made-up books, is in [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md).

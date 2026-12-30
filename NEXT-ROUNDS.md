@@ -10,7 +10,7 @@
  NEXT, in this order. None of these needs other people.
 
   |
- 63  a fair fight: a message writer tuned as well as the no-message writer   <- started, see ROUND63-START.md
+ 63  a fair fight: a message writer tuned as well as the no-message writer   <- started, see ROUND63-START.md, ROUND63-LIBRARY.md and ROUND63-KEYSEARCH.md
   |
  61  where: is there a message in only a part of the book?
   |

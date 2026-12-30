@@ -80,16 +80,29 @@ def one(job):
 
 
 def table_of(rows):
-    return np.array([[0.0 if x is None else x for x in r["off"]] for r in rows if r], float)
+    """Books by habits; a habit not measured in a book is nan, not zero."""
+    return np.array([[np.nan if x is None else x for x in r["off"]] for r in rows if r], float)
 
 
 def miss(Y, names):
-    """Mean over groups of the mean clipped square of the middle book."""
-    mid = np.median(Y, 0)
+    """Mean over groups of the mean clipped square of the middle book. A book with no number for a habit does not count for that habit."""
+    mid = np.nanmedian(Y, 0)
     by = {}
     for n, x in zip(names, mid):
-        by.setdefault(group(n), []).append(min(9.0, x * x))
+        by.setdefault(group(n), []).append(9.0 if np.isnan(x) else min(9.0, x * x))
     return statistics.fmean(statistics.fmean(v) for v in by.values()), {g: round(statistics.fmean(v), 2) for g, v in by.items()}
+
+
+def book_spread(Y, names):
+    """The miss of each whole book, so a good median cannot hide bad books. -> lowest, middle, highest."""
+    out = []
+    for row in Y:
+        by = {}
+        for n, x in zip(names, row):
+            by.setdefault(group(n), []).append(9.0 if np.isnan(x) else min(9.0, x * x))
+        out.append(statistics.fmean(statistics.fmean(v) for v in by.values()))
+    out.sort()
+    return [round(out[0], 2), round(out[len(out) // 2], 2), round(out[-1], 2)]
 
 
 def run(kind, loops):
@@ -107,7 +120,7 @@ def run(kind, loops):
         if not S["history"]:
             Y = table_of(pool.map(one, [(kind, base + 9000 + i, S["at"], names) for i in range(15)]))
             m, by = miss(Y[:, :len(FIT)], FIT)
-            S["history"].append({"loop": 0, "miss": round(m, 3), "groups": by, "watched": miss(Y[:, len(FIT):], WATCH)[1], "kept": True})
+            S["history"].append({"loop": 0, "miss": round(m, 3), "groups": by, "watched": miss(Y[:, len(FIT):], WATCH)[1], "whole books: low, middle, high": book_spread(Y[:, :len(FIT)], FIT), "kept": True})
             print(kind, S["history"][-1], flush=True)
         while len(S["history"]) <= loops and S["size"] > .12:
             loop = len(S["history"])
@@ -125,6 +138,8 @@ def run(kind, loops):
             rows = list(pool.map(one, jobs))
             keep = [i for i, r in enumerate(rows) if r]
             X, Y = np.array(X)[keep], table_of(rows)[:, :len(FIT)]
+            col = np.nanmean(np.where(np.isnan(Y), np.nan, Y), 0)
+            Y = np.where(np.isnan(Y), col[None, :], Y)
             A = np.hstack([np.ones((len(X), 1)), X])
             B = np.linalg.solve(A.T @ A + np.diag([1e-6] + [2 * S["size"] ** 2] * len(keys)), A.T @ np.clip(Y, -8, 8))
             J, r0 = B[1:].T * w[:, None], B[0] * w
@@ -137,7 +152,8 @@ def run(kind, loops):
             Yn, Yo = (table_of(pool.map(one, [(kind, s, at, names) for s in fresh])) for at in (new, S["at"]))
             (mn, by), (mo, _b) = miss(Yn[:, :len(FIT)], FIT), miss(Yo[:, :len(FIT)], FIT)
             better = mn < mo
-            S["history"].append({"loop": loop, "miss": round(mn, 3), "miss of the old place on the same books": round(mo, 3), "groups": by, "watched": miss((Yn if better else Yo)[:, len(FIT):], WATCH)[1], "kept": better})
+            spread = book_spread((Yn if better else Yo)[:, :len(FIT)], FIT)
+            S["history"].append({"loop": loop, "miss": round(mn, 3), "miss of the old place on the same books": round(mo, 3), "groups": by, "watched": miss((Yn if better else Yo)[:, len(FIT):], WATCH)[1], "whole books: low, middle, high": spread, "kept": better})
             if better:
                 S["at"] = new
             else:
