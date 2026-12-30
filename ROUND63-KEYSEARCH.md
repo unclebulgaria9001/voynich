@@ -68,6 +68,20 @@ Spellings right at a quarter: 770 of 877. 20 silent word parts were wrongly give
 
 Three other ways were tried and failed: a hidden "speaks or not" state, slow cooling, and a Latin model that expects gaps. One book takes about 8 minutes.
 
+## Harder tests: marks fixed before the run
+
+Published on 30 December 2026 **before** any of these is run. The second search is frozen as it stands in this commit: no change to it during these tests. Made-up books only. Each test is run once. A table is "found" when its set-aside pages score +0.3 or more.
+
+| Test | Books | Pass mark |
+|---|---|---|
+| A. A different maker: for each letter the writer picks a whole word from a list, and silent words come from our no-message writer. Latin in a quarter and in a half of the words | 12 and 12, with 12 and 12 letter-shuffled twins | At least 9 of 12 books with a table found, at each size; no twin over the mark |
+| B. Harder empty books: the hidden letters are Latin written backwards (12), and fresh no-message books (20) | 32 | None over the mark |
+| C. The cut of the word not told: all three cuts are tried and the search must choose by its fit score, never by the set-aside pages | 12 at a quarter, 4 of each cut | The right cut chosen and a table found in at least 10 of 12 |
+| D. A tenth of the words | 12, with 12 twins | At least 9 of 12 books; no twin over the mark |
+| E. Nine spellings for each letter, half the words | 12, with 12 twins | At least 9 of 12 books; no twin over the mark |
+
+We expect A to fail: the new first guess leans on how our own scribe builds a word. Whatever comes out is reported.
+
 ## What it does not show
 
 - **Nothing about the manuscript.** The search has not been run on it. A plan with pass marks will be published first.
