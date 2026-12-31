@@ -146,7 +146,9 @@
    "BATTERY.md": "../BATTERY.md",
    "GROUPING.md": "../GROUPING.md",
    "D'Imperio 1978": "",
-   "CIPHERS-1400.md": "../CIPHERS-1400.md"
+   "CIPHERS-1400.md": "../CIPHERS-1400.md",
+   "ROUND66-RESULT.md": "../ROUND66-RESULT.md",
+   "ROUND66-PLAN.md": "../ROUND66-PLAN.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -437,6 +439,14 @@
     "came out": "Yes, for 103 of them so far. No book of ours is at parity; the best hold no message. It can veto a key, not confirm one",
     "node": "t-battery",
     "document": "BATTERY.md"
+   },
+   {
+    "round": "66",
+    "state": "done",
+    "asked": "Are the lists of single signs, or the letters on 1r, part of a key?",
+    "came out": "no lead: 11 nothing, 5 cannot tell",
+    "node": "t-round66",
+    "document": "ROUND66-RESULT.md"
    }
   ],
   "hiding_places": [
@@ -14248,6 +14258,38 @@
    "where": [
     "CIPHERS-1400.md"
    ]
+  },
+  {
+   "id": "t-round66",
+   "kind": "test",
+   "name": "Round 66: are the lists of single signs part of a key?",
+   "text": "The margin columns on 49v and 66r, the ring on 57v, the short lists on 69r and 76r and the letters on 1r, tested five ways: as an alphabet in order, as the setting for each line, as taken from the line, as sharing one order, and the 1r pairs as a key. Chance came from shuffled lists. Plan published first, run once.",
+   "result": "No lead in 16 tests: 11 nothing, 5 cannot tell. The alphabet-order test is too weak to say nothing.",
+   "tries": 16,
+   "rows": [
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426
+   ],
+   "where": [
+    "ROUND66-RESULT.md",
+    "ROUND66-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
   }
  ],
  "links": [
@@ -27036,6 +27078,48 @@
    "type": "argues against",
    "to": "i-homophonic",
    "why": "In the plain diplomatic form."
+  },
+  {
+   "from": "t-round66",
+   "type": "tests",
+   "to": "p-f49v",
+   "why": "Its margin column was tested four ways."
+  },
+  {
+   "from": "t-round66",
+   "type": "tests",
+   "to": "p-f66r",
+   "why": "Its margin column was tested four ways."
+  },
+  {
+   "from": "t-round66",
+   "type": "tests",
+   "to": "p-f57v",
+   "why": "Its ring was tested as an alphabet and for a shared order."
+  },
+  {
+   "from": "t-round66",
+   "type": "tests",
+   "to": "p-f1r",
+   "why": "Its letter pairs were tested as a key."
+  },
+  {
+   "from": "t-round66",
+   "type": "tests",
+   "to": "p-f76r",
+   "why": "Its short list was tested for a shared order."
+  },
+  {
+   "from": "t-round66",
+   "type": "tests",
+   "to": "p-f69r",
+   "why": "Its six signs were tested for a shared order."
+  },
+  {
+   "from": "t-round66",
+   "type": "argues against",
+   "to": "f-brumbaugh",
+   "why": "Key-like pages gave no key in the forms tested."
   }
  ]
 }

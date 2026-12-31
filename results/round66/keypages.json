@@ -1,0 +1,128 @@
+{
+ "plan": "ROUND66-PLAN.md",
+ "verdicts": {
+  "order / 57v / every sign": "cannot tell",
+  "order / 49v / every sign": "cannot tell",
+  "order / 66r / every sign": "cannot tell",
+  "order / 66r / first sign": "cannot tell",
+  "pairs / 1r / every sign": "nothing",
+  "pairs / 1r / first sign": "nothing",
+  "pairs / 1r / last sign": "cannot tell",
+  "setting / 49v / signs": "nothing",
+  "setting / 49v / first signs": "nothing",
+  "setting / 49v / words": "nothing",
+  "setting / 66r / signs": "nothing",
+  "setting / 66r / first signs": "nothing",
+  "setting / 66r / words": "nothing",
+  "taken / 49v / all rules": "nothing",
+  "taken / 66r / all rules": "nothing",
+  "shared / all / all pairs": "nothing"
+ },
+ "figures": {
+  "order / 57v / every sign": {
+   "p": 0.3482587064676617,
+   "deals": 200,
+   "searched": 0.0532,
+   "aside": 0.0508,
+   "judge": -0.947,
+   "signs read": 9,
+   "share of signs read": 0.532
+  },
+  "order / 49v / every sign": {
+   "p": 0.12935323383084577,
+   "deals": 200,
+   "searched": 0.0952,
+   "aside": 0.0881,
+   "judge": -0.831,
+   "signs read": 8,
+   "share of signs read": 0.564
+  },
+  "order / 66r / every sign": {
+   "p": 0.7711442786069652,
+   "deals": 200,
+   "searched": 0.0223,
+   "aside": 0.0166,
+   "judge": -0.961,
+   "signs read": 9,
+   "share of signs read": 0.508
+  },
+  "order / 66r / first sign": {
+   "p": 0.7263681592039801,
+   "deals": 200,
+   "searched": -0.0576,
+   "aside": -0.0531,
+   "judge": -1.22,
+   "signs read": 9,
+   "share of signs read": 0.564
+  },
+  "pairs / 1r / every sign": {
+   "p": 0.7611940298507462,
+   "deals": 200,
+   "searched": -0.7833,
+   "aside": -0.8168,
+   "judge": -0.87,
+   "signs read": 14,
+   "share of signs read": 0.907,
+   "column": 1
+  },
+  "pairs / 1r / first sign": {
+   "p": 0.0845771144278607,
+   "deals": 200,
+   "searched": -0.4539,
+   "aside": -0.4344,
+   "judge": -0.851,
+   "signs read": 12,
+   "share of signs read": 0.877,
+   "column": 1
+  },
+  "pairs / 1r / last sign": {
+   "p": 0.19900497512437812,
+   "deals": 200,
+   "searched": -0.3578,
+   "aside": -0.3294,
+   "judge": -1.939,
+   "signs read": 7,
+   "share of signs read": 0.953,
+   "column": 2
+  },
+  "setting / 49v / signs": {
+   "p": 0.18407960199004975,
+   "deals": 200
+  },
+  "setting / 49v / first signs": {
+   "p": 0.29850746268656714,
+   "deals": 200
+  },
+  "setting / 49v / words": {
+   "p": 0.4626865671641791,
+   "deals": 200
+  },
+  "setting / 66r / signs": {
+   "p": 0.9800995024875622,
+   "deals": 200
+  },
+  "setting / 66r / first signs": {
+   "p": 0.39303482587064675,
+   "deals": 200
+  },
+  "setting / 66r / words": {
+   "p": 0.26865671641791045,
+   "deals": 200
+  },
+  "taken / 49v / all rules": {
+   "p": 0.6417910447761194,
+   "deals": 200,
+   "rule": "how many a"
+  },
+  "taken / 66r / all rules": {
+   "p": 0.8557213930348259,
+   "deals": 200,
+   "rule": "rarest sign"
+  },
+  "shared / all / all pairs": {
+   "p": 0.7761194029850746,
+   "deals": 200,
+   "pairs used": 9
+  }
+ }
+}

@@ -374,3 +374,5 @@ Update, 29 December 2026: Round 60, order between words two apart, adds 3 counte
 Update, 30 December 2026: Round 63 so far (the library of made-up books, the fit and the key search, [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md)) used made-up books only. It read nothing from the manuscript and adds no counted test.
 
 Update, 30 December 2026: a count of how far the two typed copies disagree, sign by sign ([src/noise_copies.py](src/noise_copies.py), numbers only, exploration through the door). Running text: 2.6 sign edits per 100 signs between the copies (style A 3.3, style B 2.3); labels and ring text 7 to 11. It is an exploration, counted apart, and adds no counted test. It sets the share of wrong signs the key search's judge must stand before the real run.
+
+Update, 30 December 2026: Round 66, the lists of single signs and the letters on 1r tested as keys, adds 16 counted tests on the book (11 nothing, 5 cannot tell, no lead) and 32 reported figures ([ROUND66-RESULT.md](ROUND66-RESULT.md)). The floor rises to at least about 5,700.
