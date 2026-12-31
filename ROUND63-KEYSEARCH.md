@@ -66,6 +66,12 @@ Spellings right at a quarter: 770 of 877. 20 silent word parts were wrongly give
 
 **The catch, and it is a big one.** The new first guess leans on how *our* scribe builds a word: front chosen apart from the part that carries the letter. A real writer who chose whole words for each letter would break it. So this result says the search can reach a quarter in books of our own making. It does not yet say so for any other maker's book.
 
+**Correction, added 30 December 2026.** The builder went back over its own report and made these points, which this page had left out:
+
+- The search was changed three times while it was being built. The four versions found 5, 6, 7 and then 8 of the same 8 practice books with Latin. So the 8 of 8 is flattering. The fair figure is the single run on the test books, 12 of 12.
+- The idea of using word fronts came from reading our own scribe's code, and was picked by checking it against the true keys of the practice books. The search does not use that knowledge while it runs, but the test books come from the same scribe. This is one more reason for the catch above.
+- When told which words speak, the solving step found the full key in 3 of 4 first trials, not every time.
+
 Three other ways were tried and failed: a hidden "speaks or not" state, slow cooling, and a Latin model that expects gaps. One book takes about 8 minutes.
 
 ## Harder tests: marks fixed before the run
