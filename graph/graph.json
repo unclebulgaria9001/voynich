@@ -148,7 +148,9 @@
    "D'Imperio 1978": "",
    "CIPHERS-1400.md": "../CIPHERS-1400.md",
    "ROUND66-RESULT.md": "../ROUND66-RESULT.md",
-   "ROUND66-PLAN.md": "../ROUND66-PLAN.md"
+   "ROUND66-PLAN.md": "../ROUND66-PLAN.md",
+   "ROUND67-RESULT.md": "../ROUND67-RESULT.md",
+   "ROUND67-PLAN.md": "../ROUND67-PLAN.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -447,6 +449,14 @@
     "came out": "no lead: 11 nothing, 5 cannot tell",
     "node": "t-round66",
     "document": "ROUND66-RESULT.md"
+   },
+   {
+    "round": "67",
+    "state": "done",
+    "asked": "Is the margin sign the answer for one word of its line?",
+    "came out": "nothing on both pages",
+    "node": "t-round67",
+    "document": "ROUND67-RESULT.md"
    }
   ],
   "hiding_places": [
@@ -14332,6 +14342,34 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "t-round67",
+   "kind": "test",
+   "name": "Round 67: is the margin sign the answer for a word of its line?",
+   "text": "The project owner's idea: the margin signs on 49v and 66r are worked examples. One word of the line would carry a letter in one part of the word, and the margin sign would name it. Three word places and four cuts were tried, against shuffled columns. Plan published first, run once. Each page's test is the best of 12 tries, and the picking is paid for.",
+   "result": "Nothing on both pages. On made-up pages the test found 23 or 24 of 24 planted cases, so it could have seen it in every line. A sign that answers only some lines is not covered.",
+   "tries": 2,
+   "rows": [
+    427,
+    428
+   ],
+   "where": [
+    "ROUND67-RESULT.md",
+    "ROUND67-PLAN.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "o-margincheck",
+   "kind": "task",
+   "name": "Check any table from the key search against the margin columns",
+   "text": "Fixed before any table exists: on 49v or 66r at least 8 lines must agree with the table, and shuffled columns and reshuffled tables must do as well at most 5 times in 1,000. It works for 2 or 3 spellings a letter and cannot judge a table with one. The two words in the book's script on the last page are reported the same way, as a figure only.",
+   "state": "planned",
+   "where": [
+    "ROUND67-PLAN.md"
+   ]
   }
  ],
  "links": [
@@ -27192,6 +27230,42 @@
    "type": "uses",
    "to": "f-key-shorthand",
    "why": "Shortened Latin underneath is one of the recipes."
+  },
+  {
+   "from": "t-round67",
+   "type": "tests",
+   "to": "p-f49v",
+   "why": "Its margin column and the words beside it."
+  },
+  {
+   "from": "t-round67",
+   "type": "tests",
+   "to": "p-f66r",
+   "why": "Its margin column and the words beside it."
+  },
+  {
+   "from": "t-round67",
+   "type": "uses",
+   "to": "t-round66",
+   "why": "It asks what Round 66 left open."
+  },
+  {
+   "from": "o-margincheck",
+   "type": "uses",
+   "to": "t-round67",
+   "why": "The rule was proved with this round's program."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "o-margincheck",
+   "why": "An outside check for any table found."
+  },
+  {
+   "from": "o-margincheck",
+   "type": "uses",
+   "to": "p-f116v",
+   "why": "The two words in the book's script on the last page."
   }
  ]
 }

@@ -373,7 +373,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 1,032 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 1,034 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -478,6 +478,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND66-PLAN.md](ROUND66-PLAN.md) | The plan for testing the lists of single signs (57v, 49v, 66r and others) and the letters on 1r as keys. Published before the run |
 | [ROUND66-RESULT.md](ROUND66-RESULT.md) | The result: no lead in 16 tests of the single-sign lists and the 1r letters as keys (11 nothing, 5 cannot tell) |
 | [ROUND67-PLAN.md](ROUND67-PLAN.md) | The plan for a follow-up, from the project owner's idea: is the margin sign the answer for one word of its line? It also fixes an outside check for any table a key search returns. Published before the run |
+| [ROUND67-RESULT.md](ROUND67-RESULT.md) | The result: nothing on 49v and on 66r |
 | [CIPHERS-1400.md](CIPHERS-1400.md) | The real ciphers of about 1400 (Parma 1379, Venice 1411, Urbino 1440): every trick in use, which ones our key search covers, and recipes for practice books. History and method only |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
