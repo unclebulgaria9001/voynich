@@ -1,7 +1,7 @@
 {
  "about": {
   "title": "A map of what we know about the Voynich manuscript",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "plain": [
    "Nobody has read this book. It is not solved.",
    "We cannot tell a cipher from nonsense, and we do not lean either way.",
@@ -151,7 +151,9 @@
    "ROUND66-PLAN.md": "../ROUND66-PLAN.md",
    "ROUND67-RESULT.md": "../ROUND67-RESULT.md",
    "ROUND67-PLAN.md": "../ROUND67-PLAN.md",
-   "ROUND65-PLAN.md": "../ROUND65-PLAN.md"
+   "ROUND65-PLAN.md": "../ROUND65-PLAN.md",
+   "ROUNDS68-76.md": "../ROUNDS68-76.md",
+   "OBJECTIVE.md": "../OBJECTIVE.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -458,6 +460,110 @@
     "came out": "nothing on both pages",
     "node": "t-round67",
     "document": "ROUND67-RESULT.md"
+   },
+   {
+    "round": "68",
+    "state": "done",
+    "asked": "Do look-alike words in made-up books give better odds for each letter?",
+    "came out": "Not passed. Ripples helped, but not for every maker",
+    "node": "t-odds68",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "74",
+    "state": "done",
+    "asked": "If we undo the grouping or wheel first, does the ripple show?",
+    "came out": "Not passed, but far better than the raw words: 52 of 60 against 15, on made-up books",
+    "node": "t-layers74",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "69",
+    "state": "next",
+    "order": 10,
+    "asked": "Is the message in the changes?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-changes69",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "70",
+    "state": "next",
+    "order": 11,
+    "asked": "Is it shortened Latin?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-short70",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "71",
+    "state": "next",
+    "order": 12,
+    "asked": "One word in each line?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-oneline71",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "72",
+    "state": "next",
+    "order": 13,
+    "asked": "Pairs of signs, spaces ignored?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-pairs72",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "73",
+    "state": "next",
+    "order": 14,
+    "asked": "Which program can tell a message from none?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-contest73",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "74, second version",
+    "state": "next",
+    "order": 15,
+    "asked": "Can short wheels be found safely?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-layers74b",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "75",
+    "state": "next",
+    "order": 16,
+    "asked": "Does the ripple name a language or lead to a key?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-ripple75",
+    "document": "ROUNDS68-76.md"
+   },
+   {
+    "round": "76",
+    "state": "next",
+    "order": 17,
+    "asked": "Do look-alikes hide word order?",
+    "needs first": "A pass on made-up books, with the mark fixed first",
+    "done when": "The result is written, whatever it is",
+    "stop if": "It fails on made-up books",
+    "node": "o-merge76",
+    "document": "ROUNDS68-76.md"
    }
   ],
   "hiding_places": [
@@ -788,7 +894,8 @@
     "PLAN.md",
     "RESULTS.md",
     "the goal page",
-    "PATH.md"
+    "PATH.md",
+    "OBJECTIVE.md"
    ]
   },
   {
@@ -12492,12 +12599,12 @@
    "id": "o-run65",
    "kind": "task",
    "name": "Round 65: the key search on the manuscript, once",
-   "text": "The third search, a third of the pages set aside, empty twins made from the manuscript's own words, and Latin planted in copies. Pass mark +0.25. The plan is published before the run.",
+   "text": "The third search, a third of the pages set aside, empty twins made from the manuscript's own words, and Latin planted in copies. Pass mark +0.25. The plan was published first. The run is going now.",
    "where": [
     "ROUND65-PLAN.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "planned"
+   "state": "next"
   },
   {
    "id": "o-lang66",
@@ -14391,11 +14498,342 @@
    "id": "o-odds68",
    "kind": "task",
    "name": "Round 68: odds from look-alike words",
-   "text": "The project owner's idea. Each word part is matched to look-alikes in many made-up books, where its job is known. That gives odds for each letter, and the odds of one word change those of its neighbours, like ripples. It is a better first guess for the key search. Made-up books come first.",
+   "text": "The project owner's idea. Each word part is matched to look-alikes in many made-up books, where its job is known. That gives odds for each letter, and the odds of one word change those of its neighbours, like ripples. Tried on made-up books: it did not pass.",
    "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "done"
+  },
+  {
+   "id": "t-odds68",
+   "kind": "test",
+   "name": "Round 68: look-alike odds with ripples",
+   "text": "Each word part is matched to look-alikes in made-up books by other makers. Made-up books only.",
+   "result": "Not passed: a better first guess in 10, 5 and 2 of 12 books by left-out makers; 9 of each were needed.",
+   "tries": 1,
+   "rows": [
+    429
+   ],
+   "where": [
+    "ROUNDS68-76.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-layers74",
+   "kind": "test",
+   "name": "Round 74: undo the layer, then look for the ripple",
+   "text": "97 ways of undoing a grouping or a wheel; the one with the strongest ripple is chosen. No language is used. Made-up books only.",
+   "result": "Not passed: 12, 12, 8, 5 and 5 of 12 right for five kinds of hiding, and 2 false alarms in 20.",
+   "tries": 1,
+   "rows": [
+    430
+   ],
+   "where": [
+    "ROUNDS68-76.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-graph55",
+   "kind": "test",
+   "name": "The manuscript's graph beside 55 readable books",
+   "text": "Exploration without a mark. An AI model compared 242 figures.",
+   "result": "Like none of them. No language stands out.",
+   "tries": 1,
+   "rows": [
+    431
+   ],
+   "where": [
+    "ROUNDS68-76.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-ripple-helps",
+   "kind": "finding",
+   "name": "Ripples find letters but not whether there is a message",
+   "text": "The odds of one word change those of its neighbours. That made the first guess better, and also marked parts in books with no message.",
+   "number": "115 of about 161 parts marked wrongly in no-message books, against 64 without ripples",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-layer-first",
+   "kind": "finding",
+   "name": "Undoing the layer first shows the ripple",
+   "text": "In made-up books, a hidden message showed far more often once the grouping or wheel was undone.",
+   "number": "52 of 60 message books over the mark, against 15 on the words as they stand",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-short-wheels",
+   "kind": "finding",
+   "name": "Short wheels can be found, long ones not",
+   "text": "Made-up wheels that turn with each word: all of 2 to 6 places were named, and none of 8 to 24.",
+   "number": "5 of 12 wheels named",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-half-silent",
+   "kind": "finding",
+   "name": "Random silent words hide the ripple",
+   "text": "When a random half of the words carries no message, the right layer is mostly missed.",
+   "number": "5 of 12 named",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-like-none55",
+   "kind": "finding",
+   "name": "Like none of 55 readable books",
+   "text": "Its word counts are ordinary. Its signs are far easier to foresee, repeats of a word are more common, and word order matters less. The books compared are mostly printed or edited texts.",
+   "number": "242 figures compared; the same word twice running 9.2 in 1,000, others at most 4.9",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-changes69",
+   "kind": "task",
+   "name": "Round 69: is the message in the changes?",
+   "text": "A word stands for a letter by how it differs from the word before. Trial on made-up books.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-short70",
+   "kind": "task",
+   "name": "Round 70: the key search with shortened Latin",
+   "text": "Clerks left letters out. The search gets a letter model made from old registers typed as they stand. Made-up books first.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-oneline71",
+   "kind": "task",
+   "name": "Round 71: one word in each line",
+   "text": "Read only one word of each line, at a fixed place.",
+   "where": [
+    "ROUNDS68-76.md",
     "NEXT-ROUNDS.md"
    ],
    "state": "planned"
+  },
+  {
+   "id": "o-pairs72",
+   "kind": "task",
+   "name": "Round 72: pairs of signs, spaces ignored",
+   "text": "Two signs stand for a letter, and the spaces mean nothing.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-contest73",
+   "kind": "task",
+   "name": "Round 73: a contest between programs",
+   "text": "Each program says whether a made-up book hides a message. Some hidden books are by makers nobody has seen. Scored once.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-layers74b",
+   "kind": "task",
+   "name": "Round 74, second version",
+   "text": "Short wheels only, words compared only at the same step of the wheel, a stricter mark, fresh books.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-ripple75",
+   "kind": "task",
+   "name": "Round 75: does the ripple name a language, or lead to a key?",
+   "text": "None is an allowed answer. Two keys, from odd and from even pages, must agree.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-merge76",
+   "kind": "task",
+   "name": "Round 76: join look-alike words",
+   "text": "If look-alikes are loose spellings of one word, joining them should bring word order back.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-fairbooks",
+   "kind": "task",
+   "name": "Made-up books that borrow nothing from the manuscript, and real old cipher texts",
+   "text": "Our made-up books were shaped to look like the manuscript, and we have few real cipher texts to compare with. Done in part: 48 such books are made, and one real cipher book and two letters are in hand.",
+   "where": [
+    "ROUNDS68-76.md",
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "q-rules",
+   "kind": "question",
+   "name": "What are the rules of the writing?",
+   "text": "How was the text put on the page: how signs make a word, what a line does to its words, how one word leans on the next? This is a stop on the way to a key, not the goal.",
+   "answer": "Partly known. Five layers can be shown. None is proved to be a cipher step.",
+   "where": [
+    "OBJECTIVE.md"
+   ]
+  },
+  {
+   "id": "q-language",
+   "kind": "question",
+   "name": "Which language lies under it, if any?",
+   "text": "Could the ripple between letters name a language before there is a key? None is an allowed answer.",
+   "answer": "Not known. No language stands out in the figures compared so far.",
+   "where": [
+    "OBJECTIVE.md"
+   ]
+  },
+  {
+   "id": "t-layerlook",
+   "kind": "test",
+   "name": "A look at the layers in the book",
+   "text": "Exploration without a mark. An AI model read the whole book through the logged reader and counted about 1,800 figures; about 90 would look special by luck.",
+   "result": "Five layers of structure. No wheel, no table that comes round, no rules taking turns.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-five-layers",
+   "kind": "finding",
+   "name": "Five layers of structure can be shown",
+   "text": "Signs build a word; style, section and page; line ends and paragraph starts; the tie to the next word; nearby reuse. Only the first looks as if it could be a cipher step, and a writing habit would look the same.",
+   "number": "about half of what a word holds is left unexplained",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-skip-one",
+   "kind": "finding",
+   "name": "In the second style a word returns two places on more than next door",
+   "text": "Seen while exploring, so it must be tested on its own. Most of it goes away when chance is worked out inside the line.",
+   "number": "1.56 against 1.20 times chance; 1.20 against 1.09 inside the line",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-skip78",
+   "kind": "task",
+   "name": "Round 78: the skip-one test",
+   "text": "Does a word, or its first sign, return two places on more than next door? Made-up books first: a writer who never writes a word twice running, two streams woven together, and a wheel of two.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-fill79",
+   "kind": "task",
+   "name": "Round 79: the fill-the-line test",
+   "text": "Did the scribe pick short words when the line was nearly full? It needs the places of the ink.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-label80",
+   "kind": "task",
+   "name": "Round 80: the label-chain test",
+   "text": "Was each label made by changing the one before it? The order must come from the photographs.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "d-realcipher",
+   "kind": "dataset",
+   "name": "A real cipher book and two cipher letters",
+   "text": "The Borg cipher, a book of medicine of about the 1600s with its Latin answer, and two letters of the papal state office of 1535 and 1539. Kept private.",
+   "where": [
+    "SOURCES.md"
+   ],
+   "status": "ok",
+   "url": "https://www.su.se/",
+   "terms": "None stated, so the files are not copied here."
+  },
+  {
+   "id": "d-fairbooks",
+   "kind": "dataset",
+   "name": "48 made-up books that borrow nothing from the manuscript",
+   "text": "Twelve kinds, four of each, built from the practice of the time: plain ciphers, code words, wheels, rules taking turns, shortened writing, and writers with no message. Every setting was fixed before any figure was looked at.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "status": "ok"
   }
  ],
  "links": [
@@ -27316,6 +27754,288 @@
    "type": "uses",
    "to": "o-key67",
    "why": "It gives that search a new first guess."
+  },
+  {
+   "from": "f-ripple-helps",
+   "type": "found by",
+   "to": "t-odds68",
+   "why": "Counted in books by left-out makers and in books with no message."
+  },
+  {
+   "from": "t-odds68",
+   "type": "tests",
+   "to": "i-homophonic",
+   "why": "It looks for the letter each word part stands for."
+  },
+  {
+   "from": "t-odds68",
+   "type": "uses",
+   "to": "o-odds68",
+   "why": "The trial of that idea."
+  },
+  {
+   "from": "f-ripple-helps",
+   "type": "argues against",
+   "to": "o-odds68",
+   "why": "It did not pass its mark."
+  },
+  {
+   "from": "f-layer-first",
+   "type": "found by",
+   "to": "t-layers74",
+   "why": "Compared with the raw words of the same books."
+  },
+  {
+   "from": "f-short-wheels",
+   "type": "found by",
+   "to": "t-layers74",
+   "why": "One of its five kinds."
+  },
+  {
+   "from": "f-half-silent",
+   "type": "found by",
+   "to": "t-layers74",
+   "why": "One of its five kinds."
+  },
+  {
+   "from": "t-layers74",
+   "type": "tests",
+   "to": "i-repeatkey",
+   "why": "A wheel is a key that repeats. Made-up books only."
+  },
+  {
+   "from": "t-layers74",
+   "type": "tests",
+   "to": "i-filler",
+   "why": "Silent words are fillers. Made-up books only."
+  },
+  {
+   "from": "f-like-none55",
+   "type": "found by",
+   "to": "t-graph55",
+   "why": "The figures come from that comparison."
+  },
+  {
+   "from": "t-graph55",
+   "type": "tests",
+   "to": "q-main",
+   "why": "It asks what kind of text is nearest."
+  },
+  {
+   "from": "f-like-none55",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "Its signs and word order lie outside the readable books compared."
+  },
+  {
+   "from": "o-changes69",
+   "type": "still open",
+   "to": "i-memcipher",
+   "why": "The message would be in the step from word to word."
+  },
+  {
+   "from": "o-short70",
+   "type": "still open",
+   "to": "i-shortlatin",
+   "why": "It searches for that kind of Latin."
+  },
+  {
+   "from": "o-short70",
+   "type": "uses",
+   "to": "o-run65",
+   "why": "The same search with another letter model."
+  },
+  {
+   "from": "o-oneline71",
+   "type": "still open",
+   "to": "i-filler",
+   "why": "The other words would be fillers."
+  },
+  {
+   "from": "o-pairs72",
+   "type": "still open",
+   "to": "i-verbose",
+   "why": "Two signs for each letter."
+  },
+  {
+   "from": "o-contest73",
+   "type": "still open",
+   "to": "q-main",
+   "why": "A program that works on unseen makers could be tried on the book, under its own plan."
+  },
+  {
+   "from": "o-layers74b",
+   "type": "uses",
+   "to": "f-layer-first",
+   "why": "It builds on what worked."
+  },
+  {
+   "from": "o-layers74b",
+   "type": "uses",
+   "to": "f-short-wheels",
+   "why": "It keeps to wheels that can be seen."
+  },
+  {
+   "from": "o-layers74b",
+   "type": "uses",
+   "to": "f-half-silent",
+   "why": "The hardest case to mend."
+  },
+  {
+   "from": "o-layers74b",
+   "type": "still open",
+   "to": "i-repeatkey",
+   "why": "A second try at finding a wheel."
+  },
+  {
+   "from": "o-ripple75",
+   "type": "uses",
+   "to": "o-layers74b",
+   "why": "The layer has to be known first."
+  },
+  {
+   "from": "o-ripple75",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "Another road to a key."
+  },
+  {
+   "from": "o-merge76",
+   "type": "uses",
+   "to": "f-like-none55",
+   "why": "Weak word order is what it tries to explain."
+  },
+  {
+   "from": "o-merge76",
+   "type": "still open",
+   "to": "i-language",
+   "why": "Loose spelling could hide a language."
+  },
+  {
+   "from": "o-fairbooks",
+   "type": "uses",
+   "to": "f-like-none55",
+   "why": "The comparison lacked such books."
+  },
+  {
+   "from": "o-fairbooks",
+   "type": "still open",
+   "to": "q-makers",
+   "why": "It gives a fairer comparison."
+  },
+  {
+   "from": "q-rules",
+   "type": "uses",
+   "to": "q-main",
+   "why": "The rules say where a key could be."
+  },
+  {
+   "from": "q-language",
+   "type": "uses",
+   "to": "q-rules",
+   "why": "The layer has to be undone before the ripple can be read."
+  },
+  {
+   "from": "q-keysearch",
+   "type": "uses",
+   "to": "q-language",
+   "why": "The language tells the search which letters to expect."
+  },
+  {
+   "from": "f-five-layers",
+   "type": "found by",
+   "to": "t-layerlook",
+   "why": "Counted layer by layer."
+  },
+  {
+   "from": "f-skip-one",
+   "type": "found by",
+   "to": "t-layerlook",
+   "why": "One of the figures looked at."
+  },
+  {
+   "from": "t-layerlook",
+   "type": "tests",
+   "to": "q-rules",
+   "why": "It asks how many layers can be seen."
+  },
+  {
+   "from": "f-five-layers",
+   "type": "supports",
+   "to": "i-verbose",
+   "why": "Very predictable signs inside a word are what a group of signs for each letter would give. A habit gives the same."
+  },
+  {
+   "from": "f-five-layers",
+   "type": "argues against",
+   "to": "i-repeatkey",
+   "why": "No steady distance between repeats."
+  },
+  {
+   "from": "o-skip78",
+   "type": "uses",
+   "to": "f-skip-one",
+   "why": "The thing it tests."
+  },
+  {
+   "from": "o-skip78",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "A rule about not writing a word twice running."
+  },
+  {
+   "from": "o-fill79",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "A rule about filling the line."
+  },
+  {
+   "from": "o-label80",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "A rule about how labels were made."
+  },
+  {
+   "from": "o-label80",
+   "type": "still open",
+   "to": "q-crib",
+   "why": "Labels made from each other would be poor cribs."
+  },
+  {
+   "from": "o-ripple75",
+   "type": "still open",
+   "to": "q-language",
+   "why": "It tries to name the language."
+  },
+  {
+   "from": "o-merge76",
+   "type": "still open",
+   "to": "q-language",
+   "why": "Loose spelling could hide a language."
+  },
+  {
+   "from": "o-layers74b",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "It names the layer."
+  },
+  {
+   "from": "o-fairbooks",
+   "type": "uses",
+   "to": "d-fairbooks",
+   "why": "The books that were made."
+  },
+  {
+   "from": "o-fairbooks",
+   "type": "uses",
+   "to": "d-realcipher",
+   "why": "The real texts found so far."
+  },
+  {
+   "from": "o-contest73",
+   "type": "uses",
+   "to": "d-fairbooks",
+   "why": "Fresh makers for a later round."
   }
  ]
 }

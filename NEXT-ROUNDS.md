@@ -1,6 +1,6 @@
 # The next rounds, in order
 
-*Updated 30 December 2026. The goal is to read the book (A) or show there is no message of the kinds we searched for (B): see [SOLVED.md](SOLVED.md). The reasons for this order are in [PATH.md](PATH.md). Every idea in the queue is in [BACKLOG.md](BACKLOG.md).*
+*Updated 31 December 2026: Rounds 68 to 76 are in [ROUNDS68-76.md](ROUNDS68-76.md). What we are looking for, and which technique is for what: [OBJECTIVE.md](OBJECTIVE.md). The goal is to read the book (A) or show there is no message of the kinds we searched for (B): see [SOLVED.md](SOLVED.md). The reasons for this order are in [PATH.md](PATH.md). Every idea in the queue is in [BACKLOG.md](BACKLOG.md).*
 
 ## The picture
 
@@ -12,7 +12,17 @@
   |
  63  a fair fight, and a key search proved on made-up books   <- running, see ROUND63-KEYSEARCH.md and BATTERY.md
   |
- 65  the key search on the manuscript, once   <- plan published 31 December 2026: ROUND65-PLAN.md
+ 65  the key search on the manuscript, once   <- running since 31 December 2026: ROUND65-PLAN.md
+  |
+ 70  the same search with shortened Latin          (made-up books first, all of these)
+  |
+ 74  undo the layer first, then look for the ripple: second version
+  |
+ 75  does the ripple name a language, or lead to a key?
+  |
+ 76  join look-alike words: does word order come back?
+  |
+ 71, 72  one word in each line; pairs of signs
   |
  61  where: is there a message in only a part of the book?
   |
@@ -35,8 +45,8 @@
 | **65** | Is there a fixed table that turns parts of the manuscript's words into Latin letters, with the other words silent? One run, on both typed copies | **Plan published 31 December 2026: [ROUND65-PLAN.md](ROUND65-PLAN.md).** We had said it would be public for 24 hours before the run. The project owner chose to run straight after publishing | Tests A to F of Round 63. A word cut or a reading order that fails its test is dropped from the plan |
 | **66** | The same search with other languages: clerks' shorthand, and no language at all. Later Akkadian, Syriac, Old Turkic and Middle Mongolian, which a reader of our video asked about | Texts are being gathered. Each language is a side report with its own fluke check, never a lead alone | Tests G and H of Round 63; the texts and their terms |
 | **67** | If a key is found: does the text it reads out behave like real text? Openers, closing phrases, words by section, words of one family | Designed, not built | A lead from Round 65 or 66. Without one this round is not run |
-| **68** | The project owner's idea: match each word part to look-alikes in many made-up books, where its job is known, and use the odds as the key search's first guess. The odds of one word then change those of its neighbours | Planned. Made-up books come first | It must beat the first guesses we have, on books it has not seen |
-| **68** | Do our made-up books pass tests they were never tuned on, and does our search work on books by another maker? | Partly in test A of Round 63. The rest: an outside project's 17 measures on held-out leaves, and its planted texts | Reading that project's paper in full |
+| **68** | The project owner's idea: match each word part to look-alikes in many made-up books, where its job is known, and use the odds as the key search's first guess. The odds of one word then change those of its neighbours | **Not passed on made-up books, 31 December 2026: [ROUNDS68-76.md](ROUNDS68-76.md)** | It must beat the first guesses we have, on books it has not seen |
+| **77** (was a second 68) | Do our made-up books pass tests they were never tuned on, and does our search work on books by another maker? | Partly in test A of Round 63. The rest: an outside project's 17 measures on held-out leaves, and its planted texts | Reading that project's paper in full |
 | **61** | Where in the book is there order? | Waiting | Round 65: its result says whether a search by part of the book is worth running |
 | **64** | Is there a message at set places: line ends, paragraph starts, every so many signs? | Waiting | Round 61 |
 | **57** | What can we now say, with every limit beside it? | Waiting | All the rounds above |

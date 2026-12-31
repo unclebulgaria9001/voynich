@@ -1,0 +1,65 @@
+# What we are trying to find
+
+*31 December 2026. AI wrote this. No person has checked it. Nothing here is met today.*
+
+**We are looking for one of three things: the key, the rules, or the language.** "None" and "cannot tell" stay allowed answers for each.
+
+| Target | In plain words | What it would count as |
+|---|---|---|
+| **1. The key** | Which signs stand for which letters, and how to read them off | A reading, if it passes every check in [SOLVED.md](SOLVED.md): the key works on pages it was not made from, and people who know the language can read the result |
+| **2. The rules** | How the text was put on the page: how signs make a word, what a line does to its words, how one word leans on the next | A stop on the way. It tells us where a key could be, and where it could not |
+| **3. The language** | Which language lies under the writing, even before there is a key | A clue, never a reading. It tells the key search which letters to expect |
+
+The order of work is rules, then language, then key, because each one narrows the next:
+
+```
+ 1. the rules        2. the language        3. the key           4. the check
+ undo each layer ->  read the ripple   ->   fit letters to   ->  two keys, from odd and from
+ of writing habit    that is left           the signs            even pages, must agree
+```
+
+## The techniques, and what each is for
+
+| Technique | Finds | Where it stands |
+|---|---|---|
+| **Key search.** A search over tables that turn word parts into letters | The key | Proved on made-up books. Running on the manuscript as Round 65 ([plan](ROUND65-PLAN.md)). Next with shortened Latin, Round 70 |
+| **Ripple.** One letter changes the odds of the next few, fading with distance | The key, the language | Helps to find letters, but also "finds" letters in books with no message ([Rounds 68 to 76](ROUNDS68-76.md)) |
+| **Undo the layer first.** Take away the grouping, then look for the ripple | The rules | On made-up books: 52 of 60 messages seen, against 15 on the raw words. Not yet safe enough: Round 74, second version |
+| **Sort by step.** Compare only words written under the same rule | The rules, the key | Designed, Round 75 |
+| **Two keys must agree.** Work the key out twice, from odd and from even pages | The check on a key | Designed, Round 75 |
+| **Join look-alikes.** Treat near-twin words as one word, then see if word order comes back | The rules, the language | Being built, Round 76 |
+| **Skip one.** Does a word return two places on more than next door? | The rules | Planned, Round 78 |
+| **Fill the line.** Were short words picked when the line was nearly full? | The rules | Planned, Round 79 |
+| **Label chain.** Was each label made by changing the one before? | The rules | Planned, Round 80 |
+| **A graph of every book.** The same figures for each book we can read, for old ciphers and for the manuscript | What it is most like | 55 readable books, 48 made-up books that borrow nothing from the manuscript, and a real cipher book of the 1600s are in hand |
+| **A contest between programs.** Which program tells a message from none, in books by makers it never saw? | Whether any method can be trusted | Round 73. The first entry failed on unseen makers |
+
+Every technique is proved on made-up books first. None goes to the manuscript before its marks are published.
+
+## A look at the layers in the book (exploration, not a finding)
+
+An AI model (Fable 5.2) read the whole book through our logged reader and counted about 1,800 figures. With so many, about 90 look special by luck alone. It was asked how many layers of structure it could see, in the order it would undo them.
+
+| Layer | What it does | More like |
+|---|---|---|
+| 1. Signs build a word | One sign strongly gives away the next | A cipher step or a writing habit: it cannot tell |
+| 2. Style, section, sheet, page | The choice of words shifts from place to place | A habit |
+| 3. Line ends and paragraph starts | First and last words differ from the rest | A habit |
+| 4. The tie to the next word | The end of a word changes the start of the next | A habit |
+| 5. Nearby reuse | Words come back within a few places, then fade | A habit |
+
+- With all five taken away, about half of what a word holds is still not explained. A message could be there, or free choice.
+- It saw no wheel, no table that comes round, and no rules taking turns: repeats bunch nearby and fade, with no steady distance. This agrees with [PERIOD.md](PERIOD.md).
+- One small thing to test: in the second writing style a word returns two places on more often than next door (1.56 against 1.20 times chance). Most of it goes away when chance is worked out inside the line, so it may only mean that a line has its own words.
+
+A layer of structure is not a layer of cipher. Habits of writing make layers too.
+
+## How wheels and tables are solved, and where this book stops us
+
+1. Find the size of the wheel: repeats that keep coming at the same distance.
+2. Deal the text into piles by that size. Each pile then has one simple table.
+3. Solve each pile from how common its signs are and from which follow which.
+4. Line the tables up against each other.
+5. Check the key on text that was not used.
+
+The book stops us at step 1: no steady distance shows. That leaves no wheel, a wheel that starts again or moves unevenly, or silent words that throw the count off.
