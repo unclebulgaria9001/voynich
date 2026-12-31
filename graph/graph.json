@@ -523,13 +523,10 @@
    },
    {
     "round": "73",
-    "state": "next",
-    "order": 14,
+    "state": "done",
     "asked": "Which program can tell a message from none?",
-    "needs first": "A pass on made-up books, with the mark fixed first",
-    "done when": "The result is written, whatever it is",
-    "stop if": "It fails on made-up books",
-    "node": "o-contest73",
+    "came out": "Nobody won. The better one reached 0.86 on unseen makers, with 3 false alarms in 30",
+    "node": "t-contest73",
     "document": "ROUNDS68-76.md"
    },
    {
@@ -556,13 +553,10 @@
    },
    {
     "round": "76",
-    "state": "next",
-    "order": 17,
+    "state": "done",
     "asked": "Do look-alikes hide word order?",
-    "needs first": "A pass on made-up books, with the mark fixed first",
-    "done when": "The result is written, whatever it is",
-    "stop if": "It fails on made-up books",
-    "node": "o-merge76",
+    "came out": "Not passed. It flags ordinary books too",
+    "node": "t-merge76",
     "document": "ROUNDS68-76.md"
    }
   ],
@@ -14659,13 +14653,13 @@
   {
    "id": "o-pairs72",
    "kind": "task",
-   "name": "Round 72: pairs of signs, spaces ignored",
-   "text": "Two signs stand for a letter, and the spaces mean nothing.",
+   "name": "Round 72: runs of signs, spaces ignored",
+   "text": "A short run of signs stands for a letter, and the spaces do not mark words. After the peel this is first in line.",
    "where": [
     "ROUNDS68-76.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "planned"
+   "state": "next"
   },
   {
    "id": "o-contest73",
@@ -14676,7 +14670,7 @@
     "ROUNDS68-76.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-layers74b",
@@ -14709,7 +14703,7 @@
     "ROUNDS68-76.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-fairbooks",
@@ -14834,6 +14828,121 @@
     "OBJECTIVE.md"
    ],
    "status": "ok"
+  },
+  {
+   "id": "t-merge76",
+   "kind": "test",
+   "name": "Round 76: join look-alike words, then measure word order",
+   "text": "Loose spelling was planted in readable books at three strengths. Readable and made-up books only.",
+   "result": "Not passed: 10, 11 and 7 of 12 books; 9 of each were needed. It also flags ordinary books.",
+   "tries": 1,
+   "rows": [
+    432
+   ],
+   "where": [
+    "ROUNDS68-76.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-contest73",
+   "kind": "test",
+   "name": "Round 73: a contest between two programs",
+   "text": "Each program says how sure it is that a made-up book hides a message. Scored once on 60 hidden books, 24 by makers not in the practice set.",
+   "result": "Nobody won. The better one reached 0.86 on unseen makers but gave 3 false alarms in 30, where 1 was allowed.",
+   "tries": 1,
+   "rows": [
+    433
+   ],
+   "where": [
+    "ROUNDS68-76.md",
+    "TRIED.csv"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-peel",
+   "kind": "test",
+   "name": "Peeling the book, layer by layer",
+   "text": "Exploration without a mark, half done. Each layer was learned on the odd pages and measured on the even pages.",
+   "result": "The rule for which sign follows which takes 28 of 39.6 bits a word; all other layers under half a bit.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-signrule28",
+   "kind": "finding",
+   "name": "The sign rule holds nearly all the order",
+   "text": "Which sign follows the two before it explains most of what can be explained in a word. Style, page, place in the line, the tie and nearby reuse add very little.",
+   "number": "28 of 39.6 bits a word; all other layers together 0.46; about 11 left",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-wordlist-nothing",
+   "kind": "finding",
+   "name": "A list of known words adds nothing to the sign rule",
+   "text": "Not yet compared with ordinary books, so we do not know how odd this is.",
+   "number": "0.001 bits a word; 17 in 100 words on the even pages never come on the odd pages",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-message-room",
+   "kind": "finding",
+   "name": "A message could only be in the path of the signs",
+   "text": "Word order, the choice among known words, line ends and the tie hold almost nothing. What the sign rule leaves is room for two or three letters a word at most. This is reasoning from the peel, not a test.",
+   "number": "9 to 11 bits a word left; under 0.5 in everything else",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-contest-unseen",
+   "kind": "finding",
+   "name": "One program told message from none in books by unseen makers",
+   "text": "It fits letters to words so that pairs look like Latin, and Latin must beat 14 made-up languages. One kind of no-message maker fooled it.",
+   "number": "0.86 on unseen makers; 26 of 30 messages found; 3 false alarms in 30",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-merge-fooled",
+   "kind": "finding",
+   "name": "Joining look-alikes brings order back, but flags ordinary books too",
+   "text": "It worked in readable books with planted loose spelling and failed in a script full of look-alikes.",
+   "number": "10, 11 and 7 of 12; 10 of 12 ordinary books flagged",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUNDS68-76.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -28036,6 +28145,108 @@
    "type": "uses",
    "to": "d-fairbooks",
    "why": "Fresh makers for a later round."
+  },
+  {
+   "from": "f-signrule28",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Measured on the even pages."
+  },
+  {
+   "from": "f-wordlist-nothing",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Measured on the even pages."
+  },
+  {
+   "from": "f-message-room",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Read off the table of layers."
+  },
+  {
+   "from": "t-peel",
+   "type": "tests",
+   "to": "q-rules",
+   "why": "It measures each rule's share."
+  },
+  {
+   "from": "f-signrule28",
+   "type": "supports",
+   "to": "i-verbose",
+   "why": "A run of signs for each letter would give such a rule. So would a writer with no message."
+  },
+  {
+   "from": "f-signrule28",
+   "type": "supports",
+   "to": "i-nomessage",
+   "why": "A small table walked sign by sign gives such a rule."
+  },
+  {
+   "from": "f-wordlist-nothing",
+   "type": "argues against",
+   "to": "i-codebook",
+   "why": "A code book draws from a fixed list of words."
+  },
+  {
+   "from": "f-message-room",
+   "type": "argues against",
+   "to": "i-repeatkey",
+   "why": "A wheel does not fit the peel."
+  },
+  {
+   "from": "o-pairs72",
+   "type": "uses",
+   "to": "f-message-room",
+   "why": "It searches where a message could be."
+  },
+  {
+   "from": "o-pairs72",
+   "type": "uses",
+   "to": "f-signrule28",
+   "why": "The runs come from the sign rule."
+  },
+  {
+   "from": "f-contest-unseen",
+   "type": "found by",
+   "to": "t-contest73",
+   "why": "The score on the hidden books."
+  },
+  {
+   "from": "t-contest73",
+   "type": "uses",
+   "to": "o-contest73",
+   "why": "The contest that was planned."
+  },
+  {
+   "from": "t-contest73",
+   "type": "tests",
+   "to": "q-makers",
+   "why": "Books by makers nobody had seen."
+  },
+  {
+   "from": "f-merge-fooled",
+   "type": "found by",
+   "to": "t-merge76",
+   "why": "Counted on fresh books."
+  },
+  {
+   "from": "t-merge76",
+   "type": "uses",
+   "to": "o-merge76",
+   "why": "The trial of that idea."
+  },
+  {
+   "from": "f-merge-fooled",
+   "type": "argues against",
+   "to": "o-merge76",
+   "why": "It did not pass and flags ordinary books."
+  },
+  {
+   "from": "t-peel",
+   "type": "uses",
+   "to": "f-five-layers",
+   "why": "The layers found in the first look."
   }
  ]
 }

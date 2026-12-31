@@ -63,3 +63,39 @@ A layer of structure is not a layer of cipher. Habits of writing make layers too
 5. Check the key on text that was not used.
 
 The book stops us at step 1: no steady distance shows. That leaves no wheel, a wheel that starts again or moves unevenly, or silent words that throw the count off.
+
+## Working backwards from the book (exploration, half done)
+
+The project owner's point: our made-up books pass our tests, but the manuscript is like none of them. So an AI model (Fable 5.2) started from the manuscript. It learned each layer on the odd pages and measured on the even pages, in bits for each word. The second half of this work, which looks at what is left, is not done yet.
+
+| Layer taken away | Takes | Left |
+|---|---|---|
+| Nothing: any sign as likely as any other | | 39.6 |
+| How common each sign is | 16.3 | 23.3 |
+| The sign before | 10.6 | 12.8 |
+| The two signs before | 1.26 | 11.5 |
+| A list of the words on the odd pages | 0.001 | 11.5 |
+| Style, section and page | 0.15 | 11.4 |
+| Place in the line, paragraph start | 0.20 | 11.2 |
+| The tie to the word before | 0.10 | 11.1 |
+| Nearby reuse | 0.02 | 11.05 |
+
+- **The rule for which sign follows which takes 28 of the 39.6 bits. All the other layers together take under half a bit.**
+- A list of known words adds nothing to that rule, and 17 in 100 words on the even pages never come on the odd pages. We have not yet checked how ordinary books do on this figure.
+
+**What any maker of this text must do:** build words by a rule that looks two signs back and starts again at each word; keep making new words; let the last sign lean on the next word inside a line; treat the first and last word of a line differently; drift by style and section; repeat a word next door about 9 times in 1,000.
+
+**What it must not do:** carry word order; have a wheel or a fixed distance between repeats; draw from a fixed list of words; carry the tie over a line end.
+
+| Kind of maker that fits | What it says about a figure nobody has counted |
+|---|---|
+| A writer with no message who goes sign by sign from a small table | New words are no nearer to old words than the table's own words are |
+| Copy a nearby word and change one sign | New words sit one sign from an earlier word on the same page far more often than the table gives |
+| A cipher that spells each letter as a short run of signs, with spaces that do not mark words | With the spaces taken out, what is left ripples one to three runs on, the same on odd and even pages, and across line ends |
+| A language written with heavy shortening (the weakest fit) | What is left clumps by page in the middle of a word, not at its ends |
+
+These four are written down before they are counted. Each will be counted once, on the second typed copy, under a published plan. A code with one word for each word, and a wheel, do not fit.
+
+**Where a message could be.** Not in word order, in the choice among known words, in line ends or in the tie: together these hold under half a bit a word. Only in the 9 to 11 bits a word that the sign rule leaves, which is room for two or three letters a word at most. So the next search fits keys to runs of signs with the spaces ignored (Round 72), and searches that trust the spaces move down the list.
+
+**What it cost.** Both halves of the first typed copy have now been looked at for these figures, so they cannot be tested there again.

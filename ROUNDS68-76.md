@@ -33,6 +33,31 @@ Also the project owner's idea. If words are grouped or a wheel turns with each w
 
 A weak point: wheels and skipped words were tried only on the word cut that the maker used.
 
+### Round 76: join look-alike words, then measure word order
+
+If a word has several loose spellings, word order is hidden. We planted loose spelling in readable books, joined the look-alikes, and asked whether at least half of the lost order came back.
+
+| Spellings of each word | Books passed | Needed |
+|---|---|---|
+| 2 | 10 of 12 | 9 |
+| 4 | 11 of 12 | 9 |
+| 8 | 7 of 12 | 9 |
+
+**It did not pass,** and it is too easy to fool. It also flagged 10 of 12 ordinary books with no loose spelling, and 6 of 12 cipher books where each letter is a word. In a made-up script full of look-alikes only 3, 2 and 1 of 12 passed. There were no false alarms in 20 books with no message. It is not used on the manuscript.
+
+### Round 73: a contest between programs
+
+Two AI models each wrote one program that says how sure it is that a made-up book hides a message. Each was scored once on 60 hidden books, 24 of them by makers that were not in the practice set. The figure is how often a message book gets a higher number than a book without: 0.5 is luck.
+
+| On the hidden books | Opus 5.5 | Fable 5.2 | Needed |
+|---|---|---|---|
+| Makers it had seen | 0.99 | 0.90 | 0.90 |
+| Makers it had not seen | 0.86 | 0.38 | 0.80 |
+| False alarms | 3 of 30 | 4 of 30 | at most 1 |
+| Message books found | 26 of 30 | 5 of 30 | |
+
+**Nobody won.** The better program fits letters to words so that pairs look like Latin, and Latin has to beat 14 made-up languages. All three of its false alarms came from one kind of no-message maker, the same kind that fooled the other program. The hidden set is now used up: a new entry needs new hidden books.
+
 ### A look at the manuscript beside 55 other books (exploration, no verdict)
 
 We made the same kind of graph for the manuscript as for 55 books we can read, and an AI model (Fable 5.2) compared 242 figures. The manuscript was like none of them. Its word counts are ordinary. Its signs give away the next sign far more, the same word comes twice in a row more often (9.2 in 1,000 words; the other books reach 4.9), and word order matters less. No language stood out. Most of the other books are printed or edited texts, and none is a real old cipher, so this shows what is odd and not why.
@@ -45,11 +70,11 @@ We made the same kind of graph for the manuscript as for 55 books we can read, a
 | **69** | Is the message in the change from one word to the next? | Trial on made-up books, nearly done |
 | **70** | The Round 65 search with Latin shortened as clerks wrote it | Built. Starts on made-up books when Round 65 ends |
 | **71** | One word in each line, at a fixed place | Planned |
-| **72** | Pairs of signs, with the spaces ignored | Planned |
-| **73** | A contest: which program can tell a book with a message from one without, by makers it never saw? | Running, on made-up books |
+| **72** | Runs of signs, with the spaces ignored | Planned, and now first in line: see [OBJECTIVE.md](OBJECTIVE.md) |
+| **73** | A contest: which program can tell a book with a message from one without, by makers it never saw? | Done: nobody won |
 | **74, second version** | Undo the layer first, with short wheels, words compared only at the same step of the wheel, and a stricter mark | Planned, on fresh books |
 | **75** | Does the ripple under the layer name a language, or lead to a key? "None" is an allowed answer. Keys worked out from odd and from even pages must agree | Designed |
-| **76** | If look-alike words are loose spellings of one word, does joining them bring back word order? | Being built, on readable and made-up books |
+| **76** | If look-alike words are loose spellings of one word, does joining them bring back word order? | Done: not passed |
 
 Beside these, we are making a set of made-up books that borrow nothing from the manuscript, and a list of real old cipher texts to compare with.
 
