@@ -99,3 +99,49 @@ These four are written down before they are counted. Each will be counted once, 
 **Where a message could be.** Not in word order, in the choice among known words, in line ends or in the tie: together these hold under half a bit a word. Only in the 9 to 11 bits a word that the sign rule leaves, which is room for two or three letters a word at most. So the next search fits keys to runs of signs with the spaces ignored (Round 72), and searches that trust the spaces move down the list.
 
 **What it cost.** Both halves of the first typed copy have now been looked at for these figures, so they cannot be tested there again.
+
+## The second half of the peel: what is left (exploration)
+
+About 700 figures were counted, so about 35 would look special by luck.
+
+**In every readable book a list of words helps to foresee the text. In the manuscript it does not.**
+
+| Figure | 46 readable books | The manuscript |
+|---|---|---|
+| Bits a word that a word list takes beyond the sign rule | 0.14 to 1.97 | 0.001 |
+| Gain from looking a third sign back | 0.9 to 3.9 | -0.01 |
+
+- **The ordinary-looking word counts are made by the sign rule alone.** Words drawn at random from the rule give 17.0 new words in 100 on unseen pages; the manuscript has 17.3. The share of words used once is 0.70 against 0.69. So these counts are no sign of a real stock of words.
+- **What is left ripples one word far and no further,** mostly in the second writing style. It clumps by page and by line.
+- **It sits evenly in the whole word:** first sign 2.8 bits, last sign 2.2, length 1.9, middle 2.0. A line of 8.4 words has about 93 bits left.
+- **New words lean towards copying:** 76 in 100 are one sign away from a word on the other pages, against 67 for the rule alone.
+- **The nearest readable books** on the word-list figure are two texts in shortened Latin, Hebrew and Syriac: writing that leaves letters out. Shortening was rated the weakest fit above. It is now open.
+
+## A second model's view (Gemini 3.1 Pro, 31 December 2026)
+
+A second AI model was given everything: the whole typed text, the number graph of the book, this map and all the figures above. It could not run programs, so its own numbers are estimates.
+
+**Where the two models agree**
+
+- The text was made sign by sign or run by run, not word by word. It has no stock of words.
+- There is no wheel and no code with one word for each word.
+- A message could only be inside the words, two or three letters a word at most.
+- Three kinds of maker still fit: a walk through a small table of signs (no message), copying a nearby word and changing a sign (no message), and a cipher that writes each letter as a run of two to four signs with spaces that only dress the page (a message).
+
+**What the second model added**
+
+- A test for the cipher: with the spaces taken out, the step from the end of a line to the start of the next should look like a step inside a word.
+- A test for copying: words two places apart should share a beginning more often than neighbours do.
+- A criticism: the first count treated every one-sign change as equally likely, so it under-counts what copying explains. If a fair count of copying takes all that is left, that speaks for no message.
+- A second criticism: spaces that the typists were unsure of were counted as sure, which may make the tie between words look stronger than it is.
+
+**Three of its claims are guesses, with no count behind them:** that 15 to 20 in 100 words at line ends are padded or cut to fit, that the tall first letters of paragraphs are decoration, and that labels carry no meaning.
+
+## What both models recommend, in order
+
+1. **Stop trusting the spaces.** Treat the text as one stream of signs, find the runs that act as units, and search for a key on those (Round 72).
+2. **Count copying fairly**, with likely changes weighted more than unlikely ones.
+3. **Check on made-up books whether a cipher with dress-up spaces can give the "word list adds nothing" figure at all** (Round 81, running). If it cannot, that leans towards no message.
+4. **Keep going round the loop**: take away a layer, look at what is left, choose the next layer from that, until what is left is noise or looks like a language (running).
+5. **Drop**: tests of word order, joining look-alike words, and wheels.
+

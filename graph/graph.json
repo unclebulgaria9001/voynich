@@ -14892,8 +14892,8 @@
    "id": "f-wordlist-nothing",
    "kind": "finding",
    "name": "A list of known words adds nothing to the sign rule",
-   "text": "Not yet compared with ordinary books, so we do not know how odd this is.",
-   "number": "0.001 bits a word; 17 in 100 words on the even pages never come on the odd pages",
+   "text": "In 46 readable books a list of the words helps to foresee the text. In the manuscript it adds nothing to the rule for which sign follows which. The nearest books are shortened Latin, Hebrew and Syriac.",
+   "number": "0.001 bits a word; readable books 0.14 to 1.97",
    "sure": "weak",
    "status": "ok",
    "where": [
@@ -14943,6 +14943,139 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "f-countlaw-rule",
+   "kind": "finding",
+   "name": "The sign rule alone gives the book's word counts",
+   "text": "Words drawn at random from the rule give the same share of new words and of words used once as the book. So ordinary-looking counts are no sign of a real stock of words.",
+   "number": "new words on unseen pages 17.0 in 100 against 17.3; used once 0.70 against 0.69",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-third-sign",
+   "kind": "finding",
+   "name": "A third sign of memory adds nothing",
+   "text": "Readable books gain from looking three signs back. The manuscript does not.",
+   "number": "-0.01 bits a word; readable books 0.9 to 3.9",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-left-ripple",
+   "kind": "finding",
+   "name": "What is left ripples one word far, and clumps by page",
+   "text": "After every layer is taken away, how hard a word is to foresee still goes with its neighbour, and with its page and line. Mostly in the second writing style.",
+   "number": "0.08 against 0.03 by chance one place on; gone by four; pages spread 1.29 bits against 1.02",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-left-even",
+   "kind": "finding",
+   "name": "What is left sits evenly in the whole word",
+   "text": "No part of the word is empty and none holds most of it.",
+   "number": "first sign 2.8 bits, last sign 2.2, length 1.9, middle 2.0; about 93 bits a line",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-new-near",
+   "kind": "finding",
+   "name": "New words lean towards copying",
+   "text": "Words not seen on the other pages are one sign from a known word more often than the sign rule alone gives.",
+   "number": "76 in 100 against 67",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "s-gemini31",
+   "kind": "source",
+   "name": "Gemini 3.1 Pro, a second model's view",
+   "text": "Given the whole typed text, the number graph, this map and all figures. It agrees that the text has no stock of words and was made sign by sign or run by run. It could not run programs, so its own numbers are estimates.",
+   "source_type": "AI model, asked by us",
+   "date": "31 December 2026",
+   "read": "Its whole reply",
+   "url": "https://openrouter.ai/google/gemini-3.1-pro-preview",
+   "where": [
+    "OBJECTIVE.md"
+   ]
+  },
+  {
+   "id": "o-lineend82",
+   "kind": "task",
+   "name": "Test: do line ends vanish when the spaces are taken out?",
+   "text": "If each letter is a run of signs and spaces only dress the page, the step from the end of a line to the start of the next should look like a step inside a word. Proposed by the second model.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-prefix83",
+   "kind": "task",
+   "name": "Test: do words two apart share a beginning more than neighbours?",
+   "text": "What copying with a habit of not repeating at once would give. Proposed by the second model.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "o-peel2",
+   "kind": "task",
+   "name": "Count copying fairly",
+   "text": "The first count treated every one-sign change as equally likely. Weight the changes, then see how much of what is left copying takes.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-wordlist81",
+   "kind": "task",
+   "name": "Round 81: can a cipher give the word-list figure?",
+   "text": "On made-up books: which makers give a word list that adds nothing, and which cannot.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-loop",
+   "kind": "task",
+   "name": "Go round the loop until it ends",
+   "text": "Take away a layer, look at what is left, choose the next layer from that. Find the true unit without trusting the spaces, then ask what the stream of units is nearest to. A key is fitted only under a published plan.",
+   "where": [
+    "OBJECTIVE.md"
+   ],
+   "state": "next"
   }
  ],
  "links": [
@@ -28247,6 +28380,192 @@
    "type": "uses",
    "to": "f-five-layers",
    "why": "The layers found in the first look."
+  },
+  {
+   "from": "f-countlaw-rule",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Drawn from the fitted rule."
+  },
+  {
+   "from": "f-third-sign",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Same split of pages."
+  },
+  {
+   "from": "f-left-ripple",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Measured on what is left."
+  },
+  {
+   "from": "f-left-even",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Measured on what is left."
+  },
+  {
+   "from": "f-new-near",
+   "type": "found by",
+   "to": "t-peel",
+   "why": "Counted on the even pages."
+  },
+  {
+   "from": "f-countlaw-rule",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "Ordinary word counts were the best point for a language."
+  },
+  {
+   "from": "f-countlaw-rule",
+   "type": "supports",
+   "to": "i-nomessage",
+   "why": "A walk on the table gives them."
+  },
+  {
+   "from": "f-wordlist-nothing",
+   "type": "supports",
+   "to": "i-shortlatin",
+   "why": "Shortened Latin is the nearest readable text on this figure, though still far off."
+  },
+  {
+   "from": "f-new-near",
+   "type": "supports",
+   "to": "i-copying",
+   "why": "New words sit close to old ones."
+  },
+  {
+   "from": "f-left-ripple",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "Something ties a word to its neighbour and its page."
+  },
+  {
+   "from": "f-left-even",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "A key would have to use the whole word, not one part."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "supports",
+   "to": "f-wordlist-nothing",
+   "why": "It calls this the most telling figure."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "supports",
+   "to": "f-message-room",
+   "why": "It gives the same limit of two or three letters a word."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "supports",
+   "to": "i-verbose",
+   "why": "One of its three surviving makers."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "supports",
+   "to": "i-nomessage",
+   "why": "Two of its three surviving makers."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "corrects",
+   "to": "t-peel",
+   "why": "It says copying was under-counted and unsure spaces were taken as sure."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "argues against",
+   "to": "i-codebook",
+   "why": "No stock of words."
+  },
+  {
+   "from": "s-gemini31",
+   "type": "argues against",
+   "to": "i-repeatkey",
+   "why": "No period in any search."
+  },
+  {
+   "from": "o-lineend82",
+   "type": "uses",
+   "to": "s-gemini31",
+   "why": "Its proposal."
+  },
+  {
+   "from": "o-lineend82",
+   "type": "still open",
+   "to": "i-verbose",
+   "why": "A test that could speak for a cipher."
+  },
+  {
+   "from": "o-prefix83",
+   "type": "uses",
+   "to": "s-gemini31",
+   "why": "Its proposal."
+  },
+  {
+   "from": "o-prefix83",
+   "type": "still open",
+   "to": "i-copying",
+   "why": "A test of copying."
+  },
+  {
+   "from": "o-prefix83",
+   "type": "uses",
+   "to": "f-skip-one",
+   "why": "The same echo, measured another way."
+  },
+  {
+   "from": "o-peel2",
+   "type": "uses",
+   "to": "s-gemini31",
+   "why": "Its criticism."
+  },
+  {
+   "from": "o-peel2",
+   "type": "still open",
+   "to": "i-copying",
+   "why": "How much copying really explains."
+  },
+  {
+   "from": "o-wordlist81",
+   "type": "uses",
+   "to": "f-wordlist-nothing",
+   "why": "The figure to be copied."
+  },
+  {
+   "from": "o-wordlist81",
+   "type": "still open",
+   "to": "i-verbose",
+   "why": "Can such a cipher give it?"
+  },
+  {
+   "from": "o-loop",
+   "type": "uses",
+   "to": "f-signrule28",
+   "why": "Where the loop starts."
+  },
+  {
+   "from": "o-loop",
+   "type": "still open",
+   "to": "q-language",
+   "why": "It asks what the units are nearest to."
+  },
+  {
+   "from": "o-loop",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "It says what a key fit would need."
+  },
+  {
+   "from": "o-pairs72",
+   "type": "uses",
+   "to": "s-gemini31",
+   "why": "Both models put this first."
   }
  ]
 }
