@@ -475,6 +475,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND63-LIBRARY.md](ROUND63-LIBRARY.md) | Made-up books only: 574 books by a scribe who hides Latin, and how close each kind comes |
 | [BATTERY.md](BATTERY.md) | One command that runs 93 of our tests on any made-up book and says where it differs from the manuscript. No book is at parity yet |
 | [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | Made-up books only: a search finds the key in 20 of 20 books with Latin and in none of 40 without. The manuscript is not searched yet |
+| [ROUND66-PLAN.md](ROUND66-PLAN.md) | The plan for testing the lists of single signs (57v, 49v, 66r and others) and the letters on 1r as keys. Published before the run |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |
