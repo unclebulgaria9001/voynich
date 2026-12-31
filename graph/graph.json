@@ -1,7 +1,7 @@
 {
  "about": {
   "title": "A map of what we know about the Voynich manuscript",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "plain": [
    "Nobody has read this book. It is not solved.",
    "We cannot tell a cipher from nonsense, and we do not lean either way.",
@@ -144,7 +144,8 @@
    "ROUND63-LIBRARY.md": "../ROUND63-LIBRARY.md",
    "ROUND63-KEYSEARCH.md": "../ROUND63-KEYSEARCH.md",
    "BATTERY.md": "../BATTERY.md",
-   "GROUPING.md": "../GROUPING.md"
+   "GROUPING.md": "../GROUPING.md",
+   "D'Imperio 1978": "https://archive.org/details/DTIC_ADA070618"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -12610,6 +12611,1488 @@
     "GROUPING.md"
    ],
    "state": "planned"
+  },
+  {
+   "id": "s-dimperio",
+   "kind": "source",
+   "name": "M. E. D'Imperio, The Voynich Manuscript: An Elegant Enigma (1978)",
+   "text": "A survey written for the National Security Agency of everything known about the book up to 1978: its history, drawings, script, past readings, the code-breakers' study groups, and ideas for research.",
+   "source_type": "book (government report)",
+   "date": "1978",
+   "read": "Read in full: chapters 1 to 11 and all 45 figures, from the Internet Archive scan.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-tiltman1951",
+   "kind": "source",
+   "name": "John Tiltman's report of 1951",
+   "text": "A British code-breaker's study of the script, made at William Friedman's request. He found the beginner, middle and ender pattern of signs in words (p. 42 to 44).",
+   "source_type": "reported in D'Imperio 1978",
+   "date": "1951",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-tiltman1967",
+   "kind": "source",
+   "name": "John Tiltman 1967 and 1968",
+   "text": "His paper 'The Voynich Manuscript: The Most Mysterious Manuscript in the World' (1967) and a talk of 1968 (p. 13, 35, 44).",
+   "source_type": "paper and talk, reported in D'Imperio 1978",
+   "date": "1967 and 1968",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-tiltman1975",
+   "kind": "source",
+   "name": "John Tiltman, letters of 1975 and foreword of 1976",
+   "text": "His later comments on Currier's two hands, on forgery and on the star paragraphs. The foreword is printed in D'Imperio's book (p. vii, 5, 21, 45).",
+   "source_type": "reported in D'Imperio 1978",
+   "date": "1975 and 1976",
+   "read": "The foreword was read. The letters are known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-fsg",
+   "kind": "source",
+   "name": "Friedman's First Study Group, 1944 to 1946",
+   "text": "A wartime group of code-breakers led by William Friedman. They made a typing alphabet and put the text on punched cards (p. 40 to 41).",
+   "source_type": "unpublished group work, reported in D'Imperio 1978",
+   "date": "1944 to 1946",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-ssg",
+   "kind": "source",
+   "name": "Friedman's Second Study Group, 1962 to 1963",
+   "text": "A second group, using an RCA computer. It planned to count strings of signs and their places in words (p. 41 to 42).",
+   "source_type": "unpublished group work, reported in D'Imperio 1978",
+   "date": "1962 to 1963",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-friedman1959",
+   "kind": "source",
+   "name": "William and Elizebeth Friedman, anagram of 1959",
+   "text": "A sentence in an article in Philological Quarterly whose letters hide Friedman's view of the book (p. 42).",
+   "source_type": "paper, reported in D'Imperio 1978",
+   "date": "1959",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-efriedman1962",
+   "kind": "source",
+   "name": "Elizebeth Friedman 1962",
+   "text": "A short account of the First Study Group's results: what the counts showed and which ciphers were ruled out (p. 27).",
+   "source_type": "reported in D'Imperio 1978",
+   "date": "1962",
+   "read": "The quoted part was read in D'Imperio's book.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-krischer",
+   "kind": "source",
+   "name": "Jeffrey Krischer 1969",
+   "text": "A Harvard student's computer study of part of the text, with the advice of Harvard experts on the date (p. 8, 44 to 45).",
+   "source_type": "student paper, reported in D'Imperio 1978",
+   "date": "1969",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-petersen",
+   "kind": "source",
+   "name": "Theodore Petersen's hand copy and concordance",
+   "text": "Father Petersen copied the whole text by hand from photographs, checked it against the original, and made a full index of words in context (p. 41).",
+   "source_type": "unpublished papers, reported in D'Imperio 1978",
+   "date": "1931 to 1944, notes to 1966",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-panofsky",
+   "kind": "source",
+   "name": "Erwin Panofsky 1954",
+   "text": "An art historian's opinion on the drawings: authentic, from about 1470 to 1520, perhaps Spanish or southern (p. 5, 6, 8).",
+   "source_type": "written opinion, reported in D'Imperio 1978",
+   "date": "1954",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-sacco",
+   "kind": "source",
+   "name": "Luigi Sacco 1947",
+   "text": "An Italian history of ciphers. D'Imperio copies the Venice 1411 and Urbino 1440 keys from it (p. 67, Figure 39).",
+   "source_type": "book, reported in D'Imperio 1978",
+   "date": "1947",
+   "read": "Only the two keys copied in Figure 39 were read.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-meister1906",
+   "kind": "source",
+   "name": "Aloys Meister 1906",
+   "text": "A history of the Pope's ciphers. D'Imperio copies the Parma key of 1379 from it and dates the first code lists to 1320 or 1327 (p. 67, Figure 39).",
+   "source_type": "book, reported in D'Imperio 1978",
+   "date": "1906",
+   "read": "Only the key copied in Figure 39 was read.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-meister1902",
+   "kind": "source",
+   "name": "Aloys Meister 1902",
+   "text": "The beginnings of secret writing in Italy, from 1226. Also the source of Hildegard's alphabet in Figure 43 (p. 67).",
+   "source_type": "book, reported in D'Imperio 1978",
+   "date": "1902",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-manly1931",
+   "kind": "source",
+   "name": "John Manly 1931",
+   "text": "A paper in Speculum that showed Newbold's reading to be false (p. 34 to 35).",
+   "source_type": "paper, reported in D'Imperio 1978",
+   "date": "1931",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-newbold1928",
+   "kind": "source",
+   "name": "Newbold and Kent 1928",
+   "text": "The Cipher of Roger Bacon, Newbold's reading, published after his death by Roland Kent (p. 33 to 35).",
+   "source_type": "book, reported in D'Imperio 1978",
+   "date": "1928",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-feely",
+   "kind": "source",
+   "name": "Joseph Feely 1943",
+   "text": "Roger Bacon's Cipher: The Right Key Found. A claimed reading as shortened Latin (p. 35, Figure 25).",
+   "source_type": "book, reported in D'Imperio 1978",
+   "date": "1943",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-strong",
+   "kind": "source",
+   "name": "Leonell Strong 1945",
+   "text": "A claimed reading published in Science, naming an English author (p. 36).",
+   "source_type": "paper, reported in D'Imperio 1978",
+   "date": "1945",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-brumbaugh",
+   "kind": "source",
+   "name": "Robert Brumbaugh 1974 to 1976",
+   "text": "A philosopher's claimed reading in several papers and a book, with a number key (p. 37 to 38, Figure 26).",
+   "source_type": "papers and book, reported in D'Imperio 1978",
+   "date": "1974 to 1976",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-silvester",
+   "kind": "source",
+   "name": "Jakob Silvester 1526",
+   "text": "A printed book on secret writing with a Latin word code. D'Imperio copies the code from folios 24 to 31 (p. 67, Figure 40).",
+   "source_type": "old printed book, reported in D'Imperio 1978",
+   "date": "1526",
+   "read": "Only the part copied in Figure 40 was read.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-carter1946",
+   "kind": "source",
+   "name": "A. H. Carter 1946",
+   "text": "A study of the drawings, pigments and writing for the First Study Group's time (p. 5, 6, 11, 12).",
+   "source_type": "paper, reported in D'Imperio 1978",
+   "date": "1946",
+   "read": "Not read. Known only from D'Imperio's account.",
+   "url": "https://archive.org/details/DTIC_ADA070618",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "f-dim-tepenecz",
+   "kind": "finding",
+   "name": "A former owner's name is on the first page",
+   "text": "The name of Jacobus de Tepenecz, a chemist at Emperor Rudolf's court, was found on f1r. It showed up after a photographic accident and can be seen in special light. He was given that title after 1608 and died in 1622 (p. 1).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "after 1608, before 1622"
+  },
+  {
+   "id": "f-dim-marci",
+   "kind": "finding",
+   "name": "A letter of the 1660s says Rudolf paid 600 ducats",
+   "text": "A letter from Marci in Prague to Athanasius Kircher, sent with the book, says Emperor Rudolf bought it for 600 ducats and that one Raphael believed Roger Bacon wrote it (p. 1).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "600 ducats"
+  },
+  {
+   "id": "f-dim-found1912",
+   "kind": "finding",
+   "name": "Voynich found it at Villa Mondragone in 1912",
+   "text": "Wilfrid Voynich found the book in 1912 among books of the Jesuits at Villa Mondragone, Frascati, near Rome. It reached Yale as MS 408 in 1969 (p. 1 to 2).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "1912"
+  },
+  {
+   "id": "f-dim-notests",
+   "kind": "finding",
+   "name": "No test of inks, paint or skin had been made by 1978",
+   "text": "D'Imperio reports that no scientific study of the inks, paint or skin had been made, and no study in special light (p. 2, 77).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-dates",
+   "kind": "finding",
+   "name": "Experts in 1978 mostly dated it 1400 to 1550",
+   "text": "Guesses ranged from the 1200s to the 1500s. Elizebeth Friedman said 1500, give or take 20 years. Panofsky said 1470 to 1520. D'Imperio's own tally gave 12 votes to 1400 to 1550 and 5 to 1250 to 1399 (p. 8).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "12 votes to 5"
+  },
+  {
+   "id": "f-dim-sunflower",
+   "kind": "finding",
+   "name": "A sunflower and a pepper were claimed",
+   "text": "In 1944 the botanist Hugh O'Neill named f93 a sunflower and f101v a pepper. Both come from America, so the book would be after 1493. Others did not accept this (p. 8, 14).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-samehand",
+   "kind": "finding",
+   "name": "The same person wrote the text and drew the pictures",
+   "text": "Elizebeth Friedman and Carter thought one person wrote the text and made the drawings, with the same ink. The writing flows round the drawings and rarely crosses them (p. 11, 25).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-holm",
+   "kind": "finding",
+   "name": "Only 16 plants were named with confidence",
+   "text": "A Dutch botanist, Holm, named 16 European plants. The rest look like composites of several plants (p. 14).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "16 plants"
+  },
+  {
+   "id": "f-dim-monthnames",
+   "kind": "finding",
+   "name": "The month names are in a later hand",
+   "text": "The months by the zodiac pictures (mars, abril, may, yony and others) are in a different, later hand. Nobody had tried to find out what language they are (p. 16, 26, Figure 10).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-janfeb",
+   "kind": "finding",
+   "name": "The January and February pages are missing",
+   "text": "The zodiac run starts with March. Aries and Taurus each have two pictures of 15 figures, one light and one dark animal. The pages for the first two months are lost (p. 16, Figure 11).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "15 figures in each half"
+  },
+  {
+   "id": "f-dim-starrecipes",
+   "kind": "finding",
+   "name": "One star paragraph for each day was suggested",
+   "text": "From f103 on, a small star stands before each paragraph. Tiltman guessed there were once about 365, one star recipe a day. Petersen counted 324 short paragraphs on f103 to f116 (p. 21 to 22).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "324 counted, about 365 guessed"
+  },
+  {
+   "id": "f-dim-f85",
+   "kind": "finding",
+   "name": "The 'clock' on f85r is a star picture",
+   "text": "Brumbaugh saw a clock with hands on f85r and used it to date the book. D'Imperio reads it as a figure holding stars, like those in the Picatrix, a book of star magic (p. 8, 21).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-bathers",
+   "kind": "finding",
+   "name": "Nearly all the bathing figures are women",
+   "text": "Of 230 human figures on the bathing pages, 227 are women and about 3 may be men (p. 22, Figure 13).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "227 of 230"
+  },
+  {
+   "id": "f-dim-copyist",
+   "kind": "finding",
+   "name": "Two Aries and two Taurus pictures were taken as a sign of copying",
+   "text": "Carter thought the doubled Aries and Taurus pictures showed a copyist at work. D'Imperio found the pairs differ, so this does not hold (p. 6).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-numerals",
+   "kind": "finding",
+   "name": "Some signs look like early Arabic numerals",
+   "text": "Several signs look like the numerals used in Europe in the 1400s. Exell (1957) and Brumbaugh pointed this out (p. 23, 63, Figure 16).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-abbrev",
+   "kind": "finding",
+   "name": "Some signs look like Latin shortening marks",
+   "text": "Petersen and Feely saw signs like the marks scribes used to shorten Latin words. D'Imperio compares them with Cappelli's tables (p. 23, Figure 17).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-tall",
+   "kind": "finding",
+   "name": "The tall looped signs look like decorated top-line letters",
+   "text": "Tiltman, and D'Imperio on her own, saw that the four tall looped signs look like the ornate tall letters scribes wrote in the top line of a page (p. 23 to 24).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-builtsigns",
+   "kind": "finding",
+   "name": "D'Imperio thinks the script was built from known signs",
+   "text": "She thinks the signs were designed from Latin shortening marks, early numerals, and alchemy and star signs, built up from strokes. Tiltman thought of Chinese writing as a model (p. 23 to 24).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-ligature",
+   "kind": "finding",
+   "name": "Joined signs also appear unjoined",
+   "text": "Signs that are often written joined also stand side by side unjoined. So D'Imperio thinks the joining itself may carry meaning (p. 24).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-alphabets",
+   "kind": "finding",
+   "name": "Students counted from about 15 to over 50 signs",
+   "text": "Tiltman and the First Study Group used small alphabets. Currier, Krischer and the Second Study Group used large ones, counting groups of one to three short strokes before some endings as single signs (p. 24, 28, Figure 19).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-loops",
+   "kind": "finding",
+   "name": "One-loop and two-loop forms work alike on f57v",
+   "text": "In the f57v ring, the ninth sign has one loop in two copies and two loops in the other two. So the two forms may mean the same, yet forms in between never occur (p. 25).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-noerasures",
+   "kind": "finding",
+   "name": "The text has not a single erasure",
+   "text": "D'Imperio reports that the original text has no erasure or correction anywhere. Embellishment is restrained (p. 25).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-lastink",
+   "kind": "finding",
+   "name": "The last page is in the main text's ink",
+   "text": "Petersen said the writing on the last page is in the same ink as the main text, while other later marks are in other inks (p. 25 to 26).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-lastreads",
+   "kind": "finding",
+   "name": "Readers copy the last page differently",
+   "text": "Petersen, Brumbaugh and Newbold (twice) wrote down different letters for the same lines of f116v. Salomon read one line as German, 'so nim geismi[l]ch o', 'then take goat's milk' (p. 7, 26, Figure 23).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-margins",
+   "kind": "finding",
+   "name": "Greek-like and Arabic-like scribbles stand in margins",
+   "text": "f17r has a line of Greek-like letters and a shield. f66r has Greek-like letters, read by Salomon as German 'der musz del'. f66v and the foldout have Arabic-like scrawls (p. 7, 25 to 26).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-quire",
+   "kind": "finding",
+   "name": "A quire mark uses a sign like a common Voynich sign",
+   "text": "The gathering numbers are in another ink and old numerals. One uses the shortening for -us, which looks exactly like a common sign of the script (p. 26, Figure 22).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-folios",
+   "kind": "finding",
+   "name": "The page numbers are later and show lost leaves",
+   "text": "The folio numbers were added in the 1500s or 1600s. Gaps in them show leaves were lost before Voynich bought it: 102 of 116 leaves remain (p. 26, Figure 1).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "102 of 116 leaves"
+  },
+  {
+   "id": "f-dim-keyorder",
+   "kind": "finding",
+   "name": "The key-like sign rows share no order",
+   "text": "Rows of single signs stand on f1r, f49v (26 signs in three partial cycles), f57v, f66r, f69r (six signs between star points) and f76r (nine signs). No order runs from one row to the next. D'Imperio wonders if single signs stand for sets of ideas (p. 26 to 27, Figure 24).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-near57",
+   "kind": "finding",
+   "name": "f57v is the only near-exact repeat",
+   "text": "The f57v ring, 17 signs written four times, is the only row that repeats nearly exactly. It is one of very few repeating lists in the book (p. 18, 26).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "17 signs, 4 times"
+  },
+  {
+   "id": "f-dim-efriedman",
+   "kind": "finding",
+   "name": "The First Study Group ruled out common ciphers",
+   "text": "A count of 500 words looked like one sign for each letter, yet tries in Latin, Greek, German and Italian gave nothing. Ciphers that move letters or use many alphabets were ruled out by too much repetition. A three-sign group came 66 times in 19 lines, and one word three times in a row (p. 27).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "66 times in 19 lines"
+  },
+  {
+   "id": "f-dim-wordorder",
+   "kind": "finding",
+   "name": "Tiltman found signs keep set places in words",
+   "text": "Tiltman first showed that some signs begin words, some come in the middle and some end them. He split words into roots and endings (p. 27, 42 to 43, Figure 27).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-phenomena",
+   "kind": "finding",
+   "name": "Fifteen things any answer must explain",
+   "text": "D'Imperio lists them: a small alphabet of 15 to 25 signs, joined forms, few different words, words of 4 to 5 signs, words repeated two or three times in a row, words that differ by one sign, set places in words, rare signs on a few pages, few doubled signs, few one-sign words, starting pieces, and others (p. 28).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "15"
+  },
+  {
+   "id": "f-dim-firstlines",
+   "kind": "finding",
+   "name": "Plant pages start with a few tall signs, in no order",
+   "text": "The first lines of the plant pages begin with a small set of tall signs. The plants are not in alphabetical order by them (p. 28).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-labels",
+   "kind": "finding",
+   "name": "Labels rarely begin with the tall looped signs",
+   "text": "Labels by the drawings seldom start with the four tall looped signs that are common at the start of paragraphs (p. 28).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-pet",
+   "kind": "finding",
+   "name": "Every way of making the text sorts into three parts",
+   "text": "D'Imperio sorts methods by the text underneath (Latin, another language, a code, pure picture-writing), how signs replace it (one for one, groups, whole words, many alphabets), and other changes (vowels dropped, words shortened, empty signs added, letters moved, a message hidden in padding). All were known in the 1400s and 1500s (p. 29).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-notsimple",
+   "kind": "finding",
+   "name": "One sign for each letter is unlikely",
+   "text": "Short words, many repeats, rare one- and two-sign words, few doubled signs, and no matching context round the same word all speak against it (p. 30).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-notpicture",
+   "kind": "finding",
+   "name": "Pure picture-writing is unlikely",
+   "text": "Tiltman's fixed order of signs inside words speaks against signs that each stand for a whole idea (p. 30).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-notmoved",
+   "kind": "finding",
+   "name": "Moving letters about is unlikely",
+   "text": "Near copies stand close together and labels are short, which a cipher that moves letters over long stretches would break. It would also be very slow to write (p. 30).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-easy",
+   "kind": "finding",
+   "name": "The method must be easy and shared",
+   "text": "The text is about 250,000 signs long and at least two scribes wrote it, so the method was quick and could be taught. This speaks against many-step methods like Newbold's (p. 30).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "about 250,000 signs"
+  },
+  {
+   "id": "f-dim-manly1920",
+   "kind": "finding",
+   "name": "Manly thought it a simple cipher hidden by empty signs",
+   "text": "In letters of 1920, Manly judged from counts on eight pages that the text was a simple cipher disguised with meaningless signs (p. 29).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-newbold",
+   "kind": "finding",
+   "name": "Newbold's tiny strokes were cracks in the ink",
+   "text": "Newbold read 'michi dabas multas portas' on f116v and found tiny Greek shorthand in the strokes, turned into Latin in six steps ending with an anagram. Manly showed in 1931 that the strokes were cracks in drying ink and that the anagram step could give any message (p. 33 to 35).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-anagram",
+   "kind": "finding",
+   "name": "An anagram can say anything",
+   "text": "William Friedman turned one of Newbold's sentences into another, 'Paris is lured with loving Vestals', to show that anagrams prove nothing (p. 35).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-feely",
+   "kind": "finding",
+   "name": "Feely's Latin was not real Latin",
+   "text": "Feely guessed letters from Latin letter counts and from labels on f78r, working only from a few printed plates. Tiltman said in 1968 that the result is unacceptable Latin with shortenings no scribe used (p. 35).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-strong",
+   "kind": "finding",
+   "name": "Strong's 'medieval English' was not medieval English",
+   "text": "Strong used running number keys over several alphabets and read English naming Anthony Askham as author, with a herbal medicine. Nobody accepted it, and he explained little of the method (p. 6, 36).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-brumbaugh",
+   "kind": "finding",
+   "name": "Brumbaugh's number key allows too many readings",
+   "text": "Brumbaugh turned signs into the digits 1 to 9 and each digit into several letters, with a key that changed every eight pages. Tiltman said this was too loose to prove anything. D'Imperio says it explains more than other claims, but her own tries gave mixed results (p. 37 to 38, Figure 26).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-photostats",
+   "kind": "finding",
+   "name": "All study copies came from photographs of 1931",
+   "text": "Every copy the students used came from Petersen's photostats of 1931: black and white, with foldouts cut up and earlier readers' marks on them (p. 39, 41).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "172 sheets"
+  },
+  {
+   "id": "f-dim-fsg",
+   "kind": "finding",
+   "name": "The First Study Group's results were lost",
+   "text": "Sixteen people met on 26 May 1944. They made a typing alphabet and punched at least 48,000 signs, about 1,661 lines, onto cards. Their results were lost, so later students had to start again (p. 40 to 41).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "at least 48,000 signs"
+  },
+  {
+   "id": "f-dim-wilkins",
+   "kind": "finding",
+   "name": "Friedman found a made-up language much like the book",
+   "text": "In December 1944 Friedman showed the group Wilkins's made-up language. Its word starts, endings, number of signs and word lengths were close to the book's (p. 40).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-ssg",
+   "kind": "finding",
+   "name": "The Second Study Group stopped with no results",
+   "text": "It met from 25 December 1962 and planned to type at least 60,000 signs on a computer. RCA's managers stopped it before any result (p. 41 to 42).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "about 60,000 signs planned"
+  },
+  {
+   "id": "f-dim-petersen",
+   "kind": "finding",
+   "name": "Petersen copied the whole text by hand",
+   "text": "Petersen worked about four years, checked his copy against the original, and finished in July 1944. He made a full index of words in context and noted plant names. His papers are in the Friedman Collection, Lexington, Virginia (p. 41).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "about 250,000 signs"
+  },
+  {
+   "id": "f-dim-friedman",
+   "kind": "finding",
+   "name": "Friedman thought it a made-up language",
+   "text": "His 1959 anagram reads, unscrambled, that the book is an early try at a made-up universal language. He thought words were built from classes with coded endings. Tiltman came to the same view on his own (p. 42).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-tiltman",
+   "kind": "finding",
+   "name": "Tiltman: no cipher, a mixed made-up language",
+   "text": "Tiltman concluded in 1951 that no swap of one sign for each letter could give the text, in any language. He saw a primitive made-up language, less tidy than Wilkins (1668) or Dalgarno (1661): a highly illogical mixture of kinds of swap (p. vii, 43 to 44).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-roman",
+   "kind": "finding",
+   "name": "Roman numerals did not fit",
+   "text": "A friend of Tiltman tried reading the signs as Roman numerals. It did not work well (p. 43).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-herbals",
+   "kind": "finding",
+   "name": "Tiltman found no other book like it",
+   "text": "Tiltman searched English herbals in 1957 and found no parallel. He knew of no link to any other manuscript, and there is no key or crib (p. 13, 44).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-krischer",
+   "kind": "finding",
+   "name": "Krischer's study stopped at 2% of the text",
+   "text": "Krischer typed 5,500 of about 250,000 signs in Currier's alphabet and drew the output in the book's own shapes. He planned measures of how compact and how predictable the text is, but needed 25,000 signs and a comparison text, and did not finish (p. 44 to 45).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "5,500 signs"
+  },
+  {
+   "id": "f-dim-hands",
+   "kind": "finding",
+   "name": "Currier: both sides of a leaf are in one hand",
+   "text": "Currier found at least two hands, A and B. Both sides of a leaf are always in the same hand. One ending came 8 times in 25 A pages and 554 times in 25 B pages. A 1976 computer test on matched plant pages showed clear differences (p. 45).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "8 against 554"
+  },
+  {
+   "id": "f-dim-tiltmanhands",
+   "kind": "finding",
+   "name": "Tiltman: two scribes using the same loose rules",
+   "text": "Tiltman read Currier's two hands as two scribes applying the same loose rules in different ways. He said this made a forgery unlikely (p. 5, 45).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-notbacon",
+   "kind": "finding",
+   "name": "D'Imperio thought Roger Bacon very unlikely",
+   "text": "She thought the book more likely from the 1500s, perhaps alchemical, from a secret group in Germany or eastern Europe (p. 50 to 51).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-alchemy",
+   "kind": "finding",
+   "name": "The closest drawings are alchemical",
+   "text": "The nearest drawings she found are two in Ashmole's Theatrum Chemicum Britannicum (1652), linked to Ripley. She thinks the book may be at least partly about alchemy (p. 61, 75, Figure 36).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-decans",
+   "kind": "finding",
+   "name": "No sets of 36 star names fit the drawings",
+   "text": "Petersen studied the Coptic names of the 36 star groups of the year. There are no sets of 36 in the diagrams (p. 56, Figure 31).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-costume",
+   "kind": "finding",
+   "name": "Clothes in the drawings fit 1450 to 1550",
+   "text": "D'Imperio dates the hats and dress in the small figures to about 1450 to 1550. Brumbaugh saw a Florentine archer's hat (p. 8, 64, Figure 37).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "1450 to 1550"
+  },
+  {
+   "id": "f-dim-deebook",
+   "kind": "finding",
+   "name": "Dee's book of signs does not clearly match",
+   "text": "John Dee and Edward Kelley had a small book of strange writing, kept in a velvet bag, burned and found again. It may not be this book (p. 62 to 63).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-shorthand",
+   "kind": "finding",
+   "name": "No early shorthand is close",
+   "text": "The shorthands of Bright (about 1588), Bales (about 1590) and Willis (1602) are not like the script. The only likeness is a hook over one sign. Latin shortenings and numerals are more likely sources (p. 65 to 66, Figure 38).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-papal",
+   "kind": "finding",
+   "name": "Papal ciphers mixed many tricks at once",
+   "text": "The Pope's ciphers of the 1300s and 1400s used several signs for a letter, invented alphabets, empty signs and code lists for names, all together. The first code list dates from 1320 or 1327 (p. 67).",
+   "sure": "well supported",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "1320 or 1327"
+  },
+  {
+   "id": "f-dim-charms",
+   "kind": "finding",
+   "name": "Medical charms repeat a word two or three times",
+   "text": "Old healing charms, such as those in the Anglo-Saxon Lacnunga, repeat one to three words several times, as the book does (p. 69 to 70).",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "f-dim-layout",
+   "kind": "finding",
+   "name": "The page layout is unlike other herbals",
+   "text": "In usual herbals the scribe left gaps for the painter. Here text and drawings seem made together. No source for the drawings has been found (p. 73 to 75).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "found_by": "others",
+   "person_checked": "not known"
+  },
+  {
+   "id": "i-dim-glossary",
+   "kind": "idea",
+   "name": "A small Latin word code with coded endings",
+   "text": "D'Imperio's own favourite: a code with a glossary of a few hundred Latin words. The start of a word gives a page, column or subject class, the end gives the grammar, with extra signs and empty signs added, as in Church codes (p. 30 to 31).",
+   "stance": "Not tested by us as such. Close to a code book and a classing scheme; needs the code book to read",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-novowels",
+   "kind": "idea",
+   "name": "Latin with the vowels left out",
+   "text": "Latin written without vowels, then hidden with extra sign forms and empty signs. D'Imperio thought it worth study (p. 30).",
+   "stance": "Not tested by us as an answer on its own. Our key-search engine can make texts this way",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-forgery",
+   "kind": "idea",
+   "name": "A fake made to sell to Emperor Rudolf",
+   "text": "Brumbaugh thought the book was made to sell to Rudolf, with dummy text and planted 'keys', though still with a message underneath (p. 5, 37).",
+   "stance": "Others doubted it: Tiltman thought it unlikely if Currier's two hands are real",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-bacon",
+   "kind": "idea",
+   "name": "Roger Bacon wrote it",
+   "text": "Voynich and Newbold believed the English friar Roger Bacon wrote the book. The Marci letter reports the same belief in the 1600s (p. 1, 3).",
+   "stance": "Ruled out: Bacon died in 1292 and the skin is from the early 1400s",
+   "status": "failed",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-feely",
+   "kind": "idea",
+   "name": "Shortened Latin from letter counts (Feely, 1943)",
+   "text": "A claimed reading: signs matched to letters by Latin letter counts, giving shortened Latin about women's bodies. His claims, which failed (p. 35).",
+   "stance": "Not accepted: the Latin is not real Latin",
+   "status": "failed",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-strong",
+   "kind": "idea",
+   "name": "English by number keys (Strong, 1945)",
+   "text": "A claimed reading: running number keys over several alphabets, giving English naming Anthony Askham. His claims, which failed (p. 36).",
+   "stance": "Not accepted: not medieval English, and the method was not shown",
+   "status": "failed",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-brumbaugh",
+   "kind": "idea",
+   "name": "A number key with many shapes for each digit (Brumbaugh, 1974 to 1976)",
+   "text": "A claimed reading: letters go to the digits 1 to 9 in a 4 by 9 box, and each digit has several fancy shapes. He read 'Roger Bacon' on f116v. His claims, which failed (p. 37 to 38).",
+   "stance": "Not accepted: too many readings fit, and no proof",
+   "status": "failed",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-lull",
+   "kind": "idea",
+   "name": "A memory-art system under the words",
+   "text": "The memory arts of Lull, Camillo and Bruno were a kind of universal code. D'Imperio thought such a system might underlie the code-like words, and the circle diagrams recall Lull (p. 55).",
+   "stance": "Not tested by us",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-inspired",
+   "kind": "idea",
+   "name": "A made-up language, perhaps felt as inspired",
+   "text": "Like Hildegard's Lingua Ignota or Dee's Enochian, a private language could have been made up. D'Imperio says it cannot be ruled out (p. 70 to 71).",
+   "stance": "Not tested by us. Close to a small private language",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "i-dim-hiddentext",
+   "kind": "idea",
+   "name": "Latin hidden in a longer dummy text",
+   "text": "A simple cipher of Latin spread through a longer meaningless text, which would explain the near copies (p. 31).",
+   "stance": "We tested this kind: a little hidden Latin was found only when a quarter or more of lines held it",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-parma",
+   "kind": "maker",
+   "name": "Cipher of Parma, 1379",
+   "text": "One invented sign for each letter, plus a short code list with signs for the Pope, cardinals, the King of France, Montpellier, the Venetians, a monk and the Florentines (Figure 39).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-venice",
+   "kind": "maker",
+   "name": "Venetian cipher, 1411",
+   "text": "Several signs for most vowels and some consonants, a row of empty signs, and single signs for 'Pope', 'et', 'con' and 'quo' (Figure 39).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-urbino",
+   "kind": "maker",
+   "name": "Code of Urbino, 1440",
+   "text": "One of 72 like it: two or three signs for each letter, empty signs, signs for doubled letters (bb to tt), signs for qua to quu, and a code list (Figure 39).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-silvester",
+   "kind": "maker",
+   "name": "Silvester's Latin word code, 1526",
+   "text": "Latin words stand in numbered columns. A word is written as its column mark (a Roman numeral or a letter pair) and its row number, then letters for case, number, gender, mood, tense and person. An invented alphabet and empty signs are added (p. 67 to 68, Figure 40).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-notaria",
+   "kind": "maker",
+   "name": "Notaria Aristotelis, an English shorthand of the 1200s",
+   "text": "A shorthand built from the letters a to k and early numerals. Some signs look like the book's, probably because both come from numerals (p. 65, Figure 38).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-bright",
+   "kind": "maker",
+   "name": "Bright's Characterie, about 1588",
+   "text": "An English shorthand: 18 base signs, each with 12 marks at its foot, standing for whole words. Other words are shown by a sign plus a letter for a like or opposite word (p. 65, Figure 38).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-willis",
+   "kind": "maker",
+   "name": "Willis's Stenographie, 1602",
+   "text": "An English shorthand with a sign for each letter, dotted signs for syllables and signs for some whole words (p. 65, Figure 38).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-beck",
+   "kind": "maker",
+   "name": "Cave Beck's Universal Character, 1657",
+   "text": "Words are dictionary numbers from 1 to 1999, with letters before them for part of speech and after for plural. 175 common words are three-letter groups. Tiltman thought a common ending in the book could be a plural mark plus a word break (p. 44).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-wilkins",
+   "kind": "maker",
+   "name": "Wilkins (1668) and Dalgarno (1661), languages by class",
+   "text": "Made-up languages where each word is built from its class: Dalgarno used 20 classes, Wilkins 40. Tiltman found them 'much too systematic' to be the book's model (p. 43 to 44, 68).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-ignota",
+   "kind": "maker",
+   "name": "Hildegard's Lingua Ignota, 1100s",
+   "text": "A made-up language with its own alphabet of 23 letters and about 900 words with Latin-like endings, such as names for God, a man and a cherry tree (p. 70, Figure 43).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-enochian",
+   "kind": "maker",
+   "name": "Dee's Enochian, 1580s",
+   "text": "A language Dee and Kelley said angels gave them, with its own alphabet, dictated backwards from 49 by 49 tables. Words repeat with or without additions. Hooke thought it a code (p. 70 to 71, Figures 43 to 45).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "m-dim-padding",
+   "kind": "maker",
+   "name": "Letters hidden in harmless text (Trithemius, Francis Bacon)",
+   "text": "Ways of hiding a message inside a longer, ordinary-looking text: Trithemius's word lists and three-letter system, and Francis Bacon's two-letter cipher (p. 29, 67).",
+   "status": "ok",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "p-f85r",
+   "kind": "page",
+   "name": "Page f85r: figures with stars",
+   "text": "Part of the large foldout. Brumbaugh saw a clock with hands. D'Imperio sees figures holding stars, as in the Picatrix (p. 21).",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "held_back": false
+  },
+  {
+   "id": "p-f78r",
+   "kind": "page",
+   "name": "Page f78r: bathing figures with labels",
+   "text": "Feely took labels here as 'femmino' and 'ova' to start his reading. Those were his guesses, which failed (p. 35).",
+   "where": [
+    "D'Imperio 1978"
+   ],
+   "held_back": false
+  },
+  {
+   "id": "o-dim-science",
+   "kind": "task",
+   "name": "D'Imperio's ask: test the inks, paint and skin",
+   "text": "She asked for a study of the inks, paint and skin, and photos in special light (p. 77). Since done by others: radiocarbon dating and special-light photos.",
+   "state": "done",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-history",
+   "kind": "task",
+   "name": "D'Imperio's ask: search past owners' papers",
+   "text": "Search letters of past owners, the Mondragone and Jesuit papers, Kircher's notes, Rudolf's records, and Petersen's papers in the Friedman Collection (p. 77). Not in our record. It would help date and place the book, not read it.",
+   "state": "not planned yet",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-collateral",
+   "kind": "task",
+   "name": "D'Imperio's ask: search alchemy books and early ciphers",
+   "text": "Look in alchemy writings and the ciphers of the 1300s to 1500s, and for other work by the same scribe (p. 77). Partly done: our bank of real key designs of the 1400s is being built.",
+   "state": "part of another round",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-machinefile",
+   "kind": "task",
+   "name": "D'Imperio's ask: one full typed copy with hand and subject",
+   "text": "Put the whole text in a computer in Currier's alphabet, marked with hand, style and subject (p. 77 to 78). Done by others: the typed copies we use have this.",
+   "state": "done",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-parallel",
+   "kind": "task",
+   "name": "D'Imperio's ask: test ideas on samples against parallel texts",
+   "text": "Test several ideas on chosen samples, set beside texts in Latin, other languages and made-up languages (p. 45 to 46, 78). Done for real languages and many made-up texts. Not done for a made-up language by class.",
+   "state": "part of another round",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-classlang",
+   "kind": "task",
+   "name": "Test a language by class, like Wilkins or Silvester",
+   "text": "Friedman, Tiltman and D'Imperio all leaned to a made-up language built from classes with coded endings. Build such texts (Silvester's code, Beck's numbers, a Wilkins-style scheme) and compare them with the book (p. 30 to 31, 42 to 44, 67 to 68).",
+   "state": "not planned yet",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-months",
+   "kind": "task",
+   "name": "Find the language of the month names",
+   "text": "D'Imperio noted in 1978 that nobody had tried to find the language of the month names on the zodiac pages (p. 26). Others have studied them since. Our own record has no test of it.",
+   "state": "not planned yet",
+   "where": [
+    "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "o-dim-phenomena",
+   "kind": "task",
+   "name": "Check our makers against D'Imperio's fifteen points",
+   "text": "Score each made-up text maker on her list of fifteen things any answer must explain (p. 28). Many are already among our measures.",
+   "state": "not planned yet",
+   "where": [
+    "D'Imperio 1978"
+   ]
   }
  ],
  "links": [
@@ -23514,6 +24997,1716 @@
    "type": "uses",
    "to": "f-spacesdropped",
    "why": "It pays the check that result still owes."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-tiltman1951",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-tiltman1967",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-tiltman1975",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-fsg",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-ssg",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-friedman1959",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-efriedman1962",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-krischer",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-petersen",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-panofsky",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-sacco",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-meister1906",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-meister1902",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-manly1931",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-newbold1928",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-feely",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-strong",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-brumbaugh",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-silvester",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-carter1946",
+   "why": "D'Imperio reports this work."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-currier",
+   "why": "D'Imperio reports Currier's work in full (p. 45)."
+  },
+  {
+   "from": "s-dimperio",
+   "type": "uses",
+   "to": "s-cappelli",
+   "why": "Her Figure 17 compares the signs with Cappelli's shortenings (p. 23)."
+  },
+  {
+   "from": "f-dim-tepenecz",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-tepenecz",
+   "type": "uses",
+   "to": "p-f1r",
+   "why": "The page with the name."
+  },
+  {
+   "from": "f-dim-marci",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-marci",
+   "type": "explains",
+   "to": "f-f1r",
+   "why": "The same Marci who is thought to have added the f1r alphabets."
+  },
+  {
+   "from": "f-dim-found1912",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-notests",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-skin",
+   "type": "corrects",
+   "to": "f-dim-notests",
+   "why": "The skin was later dated by radiocarbon."
+  },
+  {
+   "from": "f-dim-dates",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-dates",
+   "type": "found by",
+   "to": "s-panofsky",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-dates",
+   "type": "found by",
+   "to": "s-krischer",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-skin",
+   "type": "corrects",
+   "to": "f-dim-dates",
+   "why": "The skin is from 1404 to 1438, earlier than most of these guesses."
+  },
+  {
+   "from": "f-dim-sunflower",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-skin",
+   "type": "argues against",
+   "to": "f-dim-sunflower",
+   "why": "Skin made in the early 1400s makes plants from America unlikely, though the writing could be later."
+  },
+  {
+   "from": "f-dim-sunflower",
+   "type": "uses",
+   "to": "p-f93r",
+   "why": "The page called a sunflower."
+  },
+  {
+   "from": "f-dim-samehand",
+   "type": "found by",
+   "to": "s-carter1946",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-samehand",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-samehand",
+   "type": "explains",
+   "to": "q-drawings-written",
+   "why": "Bears on whether the scribe wrote across drawings."
+  },
+  {
+   "from": "f-dim-samehand",
+   "type": "argues against",
+   "to": "f-scribes",
+   "why": "One maker for text and pictures fits badly with five scribes."
+  },
+  {
+   "from": "f-dim-holm",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-holm",
+   "type": "uses",
+   "to": "p-plants",
+   "why": "The plant pages."
+  },
+  {
+   "from": "f-dim-monthnames",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-monthnames",
+   "type": "uses",
+   "to": "p-zodiac",
+   "why": "The pages with the month names."
+  },
+  {
+   "from": "f-dim-monthnames",
+   "type": "explains",
+   "to": "q-crib",
+   "why": "A later reader's notes, not part of the text, so not a crib by themselves."
+  },
+  {
+   "from": "f-dim-janfeb",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-janfeb",
+   "type": "uses",
+   "to": "p-zodiac",
+   "why": "The zodiac pages."
+  },
+  {
+   "from": "f-dim-starrecipes",
+   "type": "found by",
+   "to": "s-tiltman1975",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-starrecipes",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-starrecipes",
+   "type": "supports",
+   "to": "i-days",
+   "why": "A paragraph for each day is a calendar count."
+  },
+  {
+   "from": "f-dim-starrecipes",
+   "type": "uses",
+   "to": "p-starpages",
+   "why": "The star paragraph pages."
+  },
+  {
+   "from": "o-starpoints",
+   "type": "uses",
+   "to": "f-dim-starrecipes",
+   "why": "The paragraph counts behind the test."
+  },
+  {
+   "from": "f-dim-f85",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-f85",
+   "type": "found by",
+   "to": "s-brumbaugh",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-f85",
+   "type": "uses",
+   "to": "p-f85r",
+   "why": "The page in question."
+  },
+  {
+   "from": "f-dim-bathers",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-bathers",
+   "type": "uses",
+   "to": "p-bathing",
+   "why": "The bathing pages. The map counts 231 figures there."
+  },
+  {
+   "from": "f-dim-copyist",
+   "type": "found by",
+   "to": "s-carter1946",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-copyist",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-copyist",
+   "type": "uses",
+   "to": "p-zodiac",
+   "why": "The doubled zodiac pictures."
+  },
+  {
+   "from": "f-dim-numerals",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-numerals",
+   "type": "found by",
+   "to": "s-brumbaugh",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-numerals",
+   "type": "supports",
+   "to": "i-numcode",
+   "why": "Signs shaped like numerals invite a number code."
+  },
+  {
+   "from": "f-dim-abbrev",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-abbrev",
+   "type": "found by",
+   "to": "s-feely",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-abbrev",
+   "type": "supports",
+   "to": "i-shortlatin",
+   "why": "Shortening marks suggest shortened Latin."
+  },
+  {
+   "from": "f-dim-tall",
+   "type": "found by",
+   "to": "s-tiltman1967",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-builtsigns",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-builtsigns",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-builtsigns",
+   "type": "supports",
+   "to": "i-strokes",
+   "why": "Signs built from strokes."
+  },
+  {
+   "from": "f-dim-ligature",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-ligature",
+   "type": "supports",
+   "to": "i-strokes",
+   "why": "Where signs are cut matters."
+  },
+  {
+   "from": "f-dim-alphabets",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-alphabets",
+   "type": "found by",
+   "to": "s-fsg",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-alphabets",
+   "type": "found by",
+   "to": "s-currier",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-alphabets",
+   "type": "found by",
+   "to": "s-krischer",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-alphabets",
+   "type": "supports",
+   "to": "i-parts",
+   "why": "The same strokes can be counted as one sign or several."
+  },
+  {
+   "from": "f-dim-loops",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-loops",
+   "type": "uses",
+   "to": "p-f57v",
+   "why": "The ring with the four copies."
+  },
+  {
+   "from": "f-dim-noerasures",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-noerasures",
+   "type": "explains",
+   "to": "q-main",
+   "why": "A text written without one correction was copied or made easily."
+  },
+  {
+   "from": "f-dim-lastink",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-lastink",
+   "type": "uses",
+   "to": "p-f116v",
+   "why": "The last page."
+  },
+  {
+   "from": "f-dim-lastreads",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-lastreads",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-lastreads",
+   "type": "found by",
+   "to": "s-brumbaugh",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-lastreads",
+   "type": "uses",
+   "to": "p-f116v",
+   "why": "The last page."
+  },
+  {
+   "from": "f-dim-lastreads",
+   "type": "supports",
+   "to": "f-f116v-charm",
+   "why": "Goat's milk is part of the home-cure reading."
+  },
+  {
+   "from": "f-dim-margins",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-margins",
+   "type": "uses",
+   "to": "p-f17r",
+   "why": "The Greek-like line."
+  },
+  {
+   "from": "f-dim-margins",
+   "type": "uses",
+   "to": "p-f66r",
+   "why": "The Greek-like letters."
+  },
+  {
+   "from": "f-dim-margins",
+   "type": "uses",
+   "to": "p-f66v",
+   "why": "The Arabic-like scrawl."
+  },
+  {
+   "from": "f-dim-quire",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-quire",
+   "type": "supports",
+   "to": "f-dim-abbrev",
+   "why": "A Latin shortening mark that matches a script sign."
+  },
+  {
+   "from": "f-dim-folios",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-keyorder",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-keyorder",
+   "type": "uses",
+   "to": "p-f49v",
+   "why": "One of the key-like rows."
+  },
+  {
+   "from": "f-dim-keyorder",
+   "type": "uses",
+   "to": "p-f57v",
+   "why": "One of the key-like rows."
+  },
+  {
+   "from": "f-dim-keyorder",
+   "type": "uses",
+   "to": "p-f66r",
+   "why": "One of the key-like rows."
+  },
+  {
+   "from": "f-dim-keyorder",
+   "type": "uses",
+   "to": "p-f69r",
+   "why": "One of the key-like rows."
+  },
+  {
+   "from": "f-dim-keyorder",
+   "type": "uses",
+   "to": "p-f76r",
+   "why": "One of the key-like rows."
+  },
+  {
+   "from": "f-f49v",
+   "type": "repeats",
+   "to": "f-dim-keyorder",
+   "why": "Our own check of f49v against f57v also found no shared order."
+  },
+  {
+   "from": "f-columns",
+   "type": "repeats",
+   "to": "f-dim-keyorder",
+   "why": "We also found the margin columns are not plain alphabets."
+  },
+  {
+   "from": "f-dim-near57",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-near57",
+   "type": "uses",
+   "to": "p-f57v",
+   "why": "The ring."
+  },
+  {
+   "from": "f-dim-efriedman",
+   "type": "found by",
+   "to": "s-efriedman1962",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-efriedman",
+   "type": "found by",
+   "to": "s-fsg",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-efriedman",
+   "type": "argues against",
+   "to": "i-onesign",
+   "why": "Tries in four languages gave nothing."
+  },
+  {
+   "from": "f-dim-efriedman",
+   "type": "argues against",
+   "to": "i-repeatkey",
+   "why": "Too much repetition for many alphabets."
+  },
+  {
+   "from": "f-dim-wordorder",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-wordorder",
+   "type": "supports",
+   "to": "i-scheme",
+   "why": "A stiff order of signs inside words."
+  },
+  {
+   "from": "f-dim-phenomena",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-phenomena",
+   "type": "explains",
+   "to": "q-makers",
+   "why": "A list a made-up text would have to match."
+  },
+  {
+   "from": "f-dim-firstlines",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-firstlines",
+   "type": "argues against",
+   "to": "i-list",
+   "why": "No alphabetical order of entries."
+  },
+  {
+   "from": "f-dim-firstlines",
+   "type": "uses",
+   "to": "p-plants",
+   "why": "The plant pages."
+  },
+  {
+   "from": "f-dim-labels",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-labels",
+   "type": "explains",
+   "to": "q-labelwords",
+   "why": "Labels differ from the running text at their start."
+  },
+  {
+   "from": "f-dim-pet",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-pet",
+   "type": "explains",
+   "to": "q-main",
+   "why": "A full list of the kinds of answer."
+  },
+  {
+   "from": "f-dim-notsimple",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-notsimple",
+   "type": "argues against",
+   "to": "i-onesign",
+   "why": "Her reasons against a one-for-one swap."
+  },
+  {
+   "from": "f-oneletter",
+   "type": "repeats",
+   "to": "f-dim-notsimple",
+   "why": "Our test came to the same answer."
+  },
+  {
+   "from": "f-dim-notpicture",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-notpicture",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-notpicture",
+   "type": "argues against",
+   "to": "i-symbols",
+   "why": "Words built to a fixed pattern are not free picture-signs."
+  },
+  {
+   "from": "f-dim-notmoved",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-notmoved",
+   "type": "argues against",
+   "to": "i-reorder",
+   "why": "Moved letters would break up near copies."
+  },
+  {
+   "from": "f-dim-easy",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-easy",
+   "type": "argues against",
+   "to": "i-newbold",
+   "why": "A six-step method is far too slow for so long a text."
+  },
+  {
+   "from": "f-dim-easy",
+   "type": "explains",
+   "to": "q-hands",
+   "why": "Two scribes would have shared the method."
+  },
+  {
+   "from": "f-dim-manly1920",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-manly1920",
+   "type": "supports",
+   "to": "i-filler",
+   "why": "Empty signs added to a simple cipher."
+  },
+  {
+   "from": "f-dim-newbold",
+   "type": "found by",
+   "to": "s-manly1931",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-newbold",
+   "type": "found by",
+   "to": "s-newbold1928",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-newbold",
+   "type": "argues against",
+   "to": "i-newbold",
+   "why": "The tiny writing was not there."
+  },
+  {
+   "from": "f-dim-anagram",
+   "type": "found by",
+   "to": "s-friedman1959",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-anagram",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-anagram",
+   "type": "argues against",
+   "to": "i-newbold",
+   "why": "Newbold's last step could give any message."
+  },
+  {
+   "from": "f-dim-feely",
+   "type": "found by",
+   "to": "s-tiltman1967",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-feely",
+   "type": "found by",
+   "to": "s-feely",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-strong",
+   "type": "found by",
+   "to": "s-strong",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-strong",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "found by",
+   "to": "s-brumbaugh",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "found by",
+   "to": "s-tiltman1975",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "repeats",
+   "to": "f-brumbaugh",
+   "why": "Same claimant; this gives the reasons it failed."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "argues against",
+   "to": "f-f1r",
+   "why": "Brumbaugh took the f1r alphabets as a real key, shifted by three letters."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "uses",
+   "to": "p-f1r",
+   "why": "The page he took as a key."
+  },
+  {
+   "from": "f-dim-photostats",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-photostats",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-photostats",
+   "type": "uses",
+   "to": "d-othercopies",
+   "why": "The older typed copies were made from these photographs."
+  },
+  {
+   "from": "f-dim-fsg",
+   "type": "found by",
+   "to": "s-fsg",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-fsg",
+   "type": "uses",
+   "to": "d-othercopies",
+   "why": "The First Study Group copy."
+  },
+  {
+   "from": "f-dim-wilkins",
+   "type": "found by",
+   "to": "s-fsg",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-wilkins",
+   "type": "supports",
+   "to": "i-scheme",
+   "why": "A classifying language looked like the book on simple counts."
+  },
+  {
+   "from": "f-dim-ssg",
+   "type": "found by",
+   "to": "s-ssg",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-petersen",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-petersen",
+   "type": "uses",
+   "to": "d-othercopies",
+   "why": "An early full copy, not typed."
+  },
+  {
+   "from": "f-dim-friedman",
+   "type": "found by",
+   "to": "s-friedman1959",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-friedman",
+   "type": "supports",
+   "to": "i-scheme",
+   "why": "A classing language."
+  },
+  {
+   "from": "f-dim-tiltman",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-tiltman",
+   "type": "supports",
+   "to": "i-scheme",
+   "why": "A made-up classing language."
+  },
+  {
+   "from": "f-dim-tiltman",
+   "type": "argues against",
+   "to": "i-onesign",
+   "why": "No one-for-one swap fits."
+  },
+  {
+   "from": "f-dim-roman",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-roman",
+   "type": "argues against",
+   "to": "i-numcode",
+   "why": "One number reading that failed."
+  },
+  {
+   "from": "f-dim-herbals",
+   "type": "found by",
+   "to": "s-tiltman1967",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-herbals",
+   "type": "explains",
+   "to": "q-elsewhere",
+   "why": "No matching drawings were found."
+  },
+  {
+   "from": "f-dim-krischer",
+   "type": "found by",
+   "to": "s-krischer",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-hands",
+   "type": "found by",
+   "to": "s-currier",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-hands",
+   "type": "found by",
+   "to": "s-tiltman1975",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-hands",
+   "type": "repeats",
+   "to": "f-styles",
+   "why": "The same two styles, with more detail."
+  },
+  {
+   "from": "f-dim-hands",
+   "type": "explains",
+   "to": "q-hands",
+   "why": "Two hands that split by leaf."
+  },
+  {
+   "from": "f-dim-tiltmanhands",
+   "type": "found by",
+   "to": "s-tiltman1975",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-tiltmanhands",
+   "type": "explains",
+   "to": "q-hands",
+   "why": "One reading of the two styles."
+  },
+  {
+   "from": "f-dim-tiltmanhands",
+   "type": "argues against",
+   "to": "i-dim-forgery",
+   "why": "Two scribes sharing a system is unlikely in a fake."
+  },
+  {
+   "from": "f-dim-notbacon",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-notbacon",
+   "type": "argues against",
+   "to": "i-dim-bacon",
+   "why": "Her view on the author."
+  },
+  {
+   "from": "f-skin",
+   "type": "supports",
+   "to": "f-dim-notbacon",
+   "why": "Skin from the early 1400s rules out Bacon, who died in 1292."
+  },
+  {
+   "from": "f-dim-alchemy",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-alchemy",
+   "type": "explains",
+   "to": "q-elsewhere",
+   "why": "A possible family of drawings."
+  },
+  {
+   "from": "f-dim-alchemy",
+   "type": "looks like",
+   "to": "b-alchemical",
+   "why": "Another alchemical family of drawings."
+  },
+  {
+   "from": "f-dim-decans",
+   "type": "found by",
+   "to": "s-petersen",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-decans",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-decans",
+   "type": "uses",
+   "to": "p-zodiac",
+   "why": "The star diagrams."
+  },
+  {
+   "from": "f-dim-costume",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-skin",
+   "type": "argues against",
+   "to": "f-dim-costume",
+   "why": "The skin is older than most of that range."
+  },
+  {
+   "from": "f-dim-deebook",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-shorthand",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-papal",
+   "type": "found by",
+   "to": "s-meister1906",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-papal",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-papal",
+   "type": "supports",
+   "to": "i-homophonic",
+   "why": "Several signs for a letter were common."
+  },
+  {
+   "from": "f-dim-papal",
+   "type": "explains",
+   "to": "d-keybank",
+   "why": "The kind of real key the bank collects."
+  },
+  {
+   "from": "f-dim-charms",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-charms",
+   "type": "supports",
+   "to": "f-f116v-charm",
+   "why": "Charms are part of the last-page reading."
+  },
+  {
+   "from": "f-dim-layout",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Reported in this source."
+  },
+  {
+   "from": "f-dim-layout",
+   "type": "explains",
+   "to": "q-elsewhere",
+   "why": "No model book found."
+  },
+  {
+   "from": "f-dim-layout",
+   "type": "supports",
+   "to": "f-dim-samehand",
+   "why": "Text and drawing made together."
+  },
+  {
+   "from": "i-dim-glossary",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-glossary",
+   "type": "explains",
+   "to": "q-main",
+   "why": "One of the answers to what kind of text this is."
+  },
+  {
+   "from": "i-dim-glossary",
+   "type": "looks like",
+   "to": "i-codebook",
+   "why": "A word code."
+  },
+  {
+   "from": "i-dim-glossary",
+   "type": "looks like",
+   "to": "i-scheme",
+   "why": "Classes with coded endings."
+  },
+  {
+   "from": "i-dim-novowels",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-novowels",
+   "type": "explains",
+   "to": "q-main",
+   "why": "One of the answers to what kind of text this is."
+  },
+  {
+   "from": "i-dim-novowels",
+   "type": "looks like",
+   "to": "i-shortlatin",
+   "why": "Another way of shortening Latin."
+  },
+  {
+   "from": "i-dim-forgery",
+   "type": "found by",
+   "to": "s-brumbaugh",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-forgery",
+   "type": "explains",
+   "to": "q-main",
+   "why": "One of the answers to what kind of text this is."
+  },
+  {
+   "from": "i-dim-forgery",
+   "type": "looks like",
+   "to": "i-decoy",
+   "why": "Mostly padding, with the message in part of it."
+  },
+  {
+   "from": "i-dim-bacon",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "f-skin",
+   "type": "argues against",
+   "to": "i-dim-bacon",
+   "why": "The skin is over a century younger than Bacon."
+  },
+  {
+   "from": "i-newbold",
+   "type": "uses",
+   "to": "i-dim-bacon",
+   "why": "Newbold's reading assumed Bacon."
+  },
+  {
+   "from": "i-dim-feely",
+   "type": "found by",
+   "to": "s-feely",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-feely",
+   "type": "explains",
+   "to": "q-decode",
+   "why": "A past reading, or attempt at one. It was not accepted."
+  },
+  {
+   "from": "f-dim-feely",
+   "type": "argues against",
+   "to": "i-dim-feely",
+   "why": "Tiltman's verdict."
+  },
+  {
+   "from": "i-dim-strong",
+   "type": "found by",
+   "to": "s-strong",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-strong",
+   "type": "explains",
+   "to": "q-decode",
+   "why": "A past reading, or attempt at one. It was not accepted."
+  },
+  {
+   "from": "f-dim-strong",
+   "type": "argues against",
+   "to": "i-dim-strong",
+   "why": "Why it was rejected."
+  },
+  {
+   "from": "i-dim-brumbaugh",
+   "type": "found by",
+   "to": "s-brumbaugh",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-brumbaugh",
+   "type": "explains",
+   "to": "q-decode",
+   "why": "A past reading, or attempt at one. It was not accepted."
+  },
+  {
+   "from": "f-dim-brumbaugh",
+   "type": "argues against",
+   "to": "i-dim-brumbaugh",
+   "why": "Why it was rejected."
+  },
+  {
+   "from": "i-dim-brumbaugh",
+   "type": "uses",
+   "to": "p-f116v",
+   "why": "Where he read a name."
+  },
+  {
+   "from": "i-dim-brumbaugh",
+   "type": "looks like",
+   "to": "i-numcode",
+   "why": "A number code written in signs."
+  },
+  {
+   "from": "i-dim-lull",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-lull",
+   "type": "explains",
+   "to": "q-main",
+   "why": "One of the answers to what kind of text this is."
+  },
+  {
+   "from": "i-dim-lull",
+   "type": "looks like",
+   "to": "i-scheme",
+   "why": "Words built from classes."
+  },
+  {
+   "from": "i-dim-inspired",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-inspired",
+   "type": "explains",
+   "to": "q-main",
+   "why": "One of the answers to what kind of text this is."
+  },
+  {
+   "from": "i-dim-inspired",
+   "type": "looks like",
+   "to": "i-twins",
+   "why": "A small made-up language."
+  },
+  {
+   "from": "i-dim-hiddentext",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Put forward or reported in this source."
+  },
+  {
+   "from": "i-dim-hiddentext",
+   "type": "looks like",
+   "to": "i-channel",
+   "why": "A message in only some places."
+  },
+  {
+   "from": "m-hidden",
+   "type": "tests",
+   "to": "i-dim-hiddentext",
+   "why": "Our maker of Latin hidden in nonsense."
+  },
+  {
+   "from": "m-dim-parma",
+   "type": "found by",
+   "to": "s-meister1906",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-parma",
+   "type": "looks like",
+   "to": "i-codebook",
+   "why": "A small code list beside a letter cipher."
+  },
+  {
+   "from": "m-dim-venice",
+   "type": "found by",
+   "to": "s-sacco",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-venice",
+   "type": "looks like",
+   "to": "i-homophonic",
+   "why": "Several signs for each letter."
+  },
+  {
+   "from": "m-dim-venice",
+   "type": "looks like",
+   "to": "i-filler",
+   "why": "Empty signs."
+  },
+  {
+   "from": "m-dim-urbino",
+   "type": "found by",
+   "to": "s-sacco",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-urbino",
+   "type": "looks like",
+   "to": "i-homophonic",
+   "why": "Several signs for each letter."
+  },
+  {
+   "from": "m-dim-urbino",
+   "type": "explains",
+   "to": "d-keybank",
+   "why": "A real key design of the 1400s."
+  },
+  {
+   "from": "m-dim-silvester",
+   "type": "found by",
+   "to": "s-silvester",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-silvester",
+   "type": "looks like",
+   "to": "i-dim-glossary",
+   "why": "D'Imperio says this code fits her favourite idea exactly."
+  },
+  {
+   "from": "m-dim-silvester",
+   "type": "looks like",
+   "to": "i-codebook",
+   "why": "A code book of whole words."
+  },
+  {
+   "from": "m-dim-notaria",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-bright",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-bright",
+   "type": "looks like",
+   "to": "i-symbols",
+   "why": "A sign for each whole word."
+  },
+  {
+   "from": "m-dim-willis",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-beck",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-beck",
+   "type": "looks like",
+   "to": "i-scheme",
+   "why": "A numbered word list with coded endings."
+  },
+  {
+   "from": "m-dim-wilkins",
+   "type": "found by",
+   "to": "s-tiltman1951",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-wilkins",
+   "type": "found by",
+   "to": "s-fsg",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-wilkins",
+   "type": "looks like",
+   "to": "i-scheme",
+   "why": "A classifying scheme."
+  },
+  {
+   "from": "m-dim-ignota",
+   "type": "found by",
+   "to": "s-meister1902",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-ignota",
+   "type": "looks like",
+   "to": "i-dim-inspired",
+   "why": "An inspired made-up language."
+  },
+  {
+   "from": "m-dim-enochian",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-enochian",
+   "type": "looks like",
+   "to": "i-dim-inspired",
+   "why": "An inspired made-up language."
+  },
+  {
+   "from": "m-dim-padding",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Shown or described in this source."
+  },
+  {
+   "from": "m-dim-padding",
+   "type": "looks like",
+   "to": "m-hidden",
+   "why": "Our maker hides Latin in nonsense the same way."
+  },
+  {
+   "from": "m-dim-padding",
+   "type": "looks like",
+   "to": "i-channel",
+   "why": "A message in only some places."
+  },
+  {
+   "from": "p-f85r",
+   "type": "found by",
+   "to": "s-dimperio",
+   "why": "Described in this source."
+  },
+  {
+   "from": "p-f85r",
+   "type": "explains",
+   "to": "p-foldout",
+   "why": "Part of the foldout."
+  },
+  {
+   "from": "p-f78r",
+   "type": "found by",
+   "to": "s-feely",
+   "why": "Described in this source."
+  },
+  {
+   "from": "p-f78r",
+   "type": "explains",
+   "to": "p-bathing",
+   "why": "One of the bathing pages."
+  },
+  {
+   "from": "i-dim-feely",
+   "type": "uses",
+   "to": "p-f78r",
+   "why": "His starting point."
+  },
+  {
+   "from": "o-dim-science",
+   "type": "uses",
+   "to": "f-skin",
+   "why": "The skin was dated."
+  },
+  {
+   "from": "o-dim-science",
+   "type": "uses",
+   "to": "d-lightphotos",
+   "why": "Special-light photos were taken."
+  },
+  {
+   "from": "o-dim-science",
+   "type": "still open",
+   "to": "q-main",
+   "why": "Dating does not say what the text is."
+  },
+  {
+   "from": "o-dim-history",
+   "type": "uses",
+   "to": "f-dim-marci",
+   "why": "The letter that starts the trail."
+  },
+  {
+   "from": "o-dim-history",
+   "type": "uses",
+   "to": "f-dim-petersen",
+   "why": "Petersen's papers and index."
+  },
+  {
+   "from": "o-dim-history",
+   "type": "still open",
+   "to": "q-elsewhere",
+   "why": "Where the book came from."
+  },
+  {
+   "from": "o-dim-collateral",
+   "type": "uses",
+   "to": "d-keybank",
+   "why": "The key bank."
+  },
+  {
+   "from": "o-dim-collateral",
+   "type": "uses",
+   "to": "f-dim-papal",
+   "why": "The ciphers she points to."
+  },
+  {
+   "from": "o-dim-collateral",
+   "type": "still open",
+   "to": "q-elsewhere",
+   "why": "Other books by the same hand."
+  },
+  {
+   "from": "o-dim-machinefile",
+   "type": "uses",
+   "to": "d-zl",
+   "why": "The full typed copy we use."
+  },
+  {
+   "from": "o-dim-machinefile",
+   "type": "uses",
+   "to": "f-dim-krischer",
+   "why": "Earlier tries stopped short."
+  },
+  {
+   "from": "o-dim-parallel",
+   "type": "uses",
+   "to": "d-controls",
+   "why": "Our made-up control texts."
+  },
+  {
+   "from": "o-dim-parallel",
+   "type": "still open",
+   "to": "q-main",
+   "why": "The kind of text."
+  },
+  {
+   "from": "o-dim-classlang",
+   "type": "tests",
+   "to": "i-scheme",
+   "why": "The classing idea."
+  },
+  {
+   "from": "o-dim-classlang",
+   "type": "tests",
+   "to": "i-dim-glossary",
+   "why": "Her favourite idea."
+  },
+  {
+   "from": "o-dim-classlang",
+   "type": "uses",
+   "to": "m-dim-silvester",
+   "why": "A real code of this kind."
+  },
+  {
+   "from": "o-dim-classlang",
+   "type": "uses",
+   "to": "m-dim-wilkins",
+   "why": "A real language of this kind."
+  },
+  {
+   "from": "o-dim-classlang",
+   "type": "uses",
+   "to": "o-lang66",
+   "why": "Could join the round on other languages and shorthand."
+  },
+  {
+   "from": "o-dim-months",
+   "type": "uses",
+   "to": "f-dim-monthnames",
+   "why": "The names to study."
+  },
+  {
+   "from": "o-dim-months",
+   "type": "still open",
+   "to": "q-elsewhere",
+   "why": "Where the book was in its early life."
+  },
+  {
+   "from": "o-dim-phenomena",
+   "type": "uses",
+   "to": "f-dim-phenomena",
+   "why": "The list."
+  },
+  {
+   "from": "o-dim-phenomena",
+   "type": "still open",
+   "to": "q-makers",
+   "why": "Whether any maker matches everything."
   }
  ]
 }
