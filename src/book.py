@@ -11,7 +11,8 @@ run of the same kind, started by a script that is a file in this repository.
 purpose     "test"         planned; its run must be real=True and hold these same settings. A proof on made-up books
                            (real=False) gets nothing here
             "lookup"       named lines only: `pages` is a list of line names (f1r.12) that a published plan lists
-            "exploration"  counted apart, never a finding
+            "exploration"  counted apart, never a finding. May read the whole book: the owner released every page on
+                           28 December 2026. Each read is logged
             "build", "card"  places only; words go to src/model_build.py and src/cards.py alone
             "self-check"   tests/test_model.py alone
 why         the plan file for a test or lookup; for the rest, a written reason

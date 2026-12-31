@@ -39,6 +39,7 @@ PATHS = {
     "typed copy": r"ZL3b-n|IT2a-n|data[/\\]+transliteration|[\"']transliteration[\"']|\b(?:ZL|IT)\s*\.\s*(?:read_|open)|open\(\s*(?:loader\.)?(?:ZL|IT)\b",
     "outside word-position map": r"voynich-gaps|\b(?:words|letters)\.tsv",
     "word list": r"data[/\\]+words|[\"']data[\"']\s*/\s*[\"']words[\"']|word_index\.csv|word_by_page\.csv|page_profiles\.txt",
+    "loose copy of the text": r"voynich-closed|wholelook_text|round37[/\\]+threads|returns[/\\]+wordcounts|pass_[1-6]_text",
     "outside whole-book copy": r"karolrybak|voynichese[/\\\"']|(?:RF1b|GC2a|LSI|FSG)[-_\w]*\.txt",
     "inside of the door": r"\bbook\s*\.\s*_\w|from\s+book\s+import[^\n]*\b_\w|getattr\(\s*book\b",
     "moves the records": r"\brunlog\s*\.\s*(?:RUNS|LOG|OLD_RUNS|_current)\s*=[^=]|setattr\(\s*runlog\b",
@@ -133,6 +134,36 @@ def listed(name, old):
     return name in old or "/".join(name.split("/")[:3]) + "/" in old
 
 
+TEXT_FILES = {".txt", ".csv", ".tsv", ".json", ".jsonl", ".md", ".log", ".out", ".html", ".js"}
+MAY_HOLD_TEXT = ("data/transliteration/", "data/outside/")          # the typed copies, and code kept as downloaded
+
+
+RUN = 6                                                             # words in a row that must be the same
+
+
+def runs(words):
+    return {hash(tuple(words[i:i + RUN])) for i in range(len(words) - RUN + 1)}
+
+
+def loose_copies(root, known, most=100):
+    """{file: how many runs of six words it shares with the text} for every file that shares more than `most`."""
+    found = {}
+    for top in ("results", "data", "work", "logs"):
+        for path in sorted((root / top).rglob("*")) if (root / top).exists() else ():
+            name = path.relative_to(root).as_posix()
+            if path.suffix.lower() not in TEXT_FILES or name.startswith(MAY_HOLD_TEXT) or not path.is_file():
+                continue
+            shared, tail = set(), []
+            with path.open(encoding="utf-8", errors="replace") as f:
+                while part := f.read(1 << 22):
+                    words = tail + re.findall(r"[a-z]+", part.lower())
+                    shared |= runs(words) & known
+                    tail = words[-RUN:]
+            if len(shared) > most:
+                found[name] = len(shared)
+    return found
+
+
 class OneDoor(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -141,6 +172,21 @@ class OneDoor(unittest.TestCase):
     def test_no_new_script_goes_round_the_door(self):
         new = {k: v for k, v in self.found.items() if not listed(k, old_scripts())}
         self.assertEqual(new, {}, "these scripts must read through src/book.py")
+
+    def test_no_loose_copy_of_the_text(self):
+        """Looks for lines of the whole book in the files of results/, data/, work/ and logs/. Names files, never words.
+        It cannot see a packed file, a picture, a list of single words or a text in other letters."""
+        import sys
+        sys.path.insert(0, str(ROOT / "src"))
+        import loader
+        lines = [l.words for p in loader.load(which="all", reason="one-door test: is there a loose copy of the text") for l in p.lines]
+        known = set().union(*(runs(words) for words in lines))
+        self.assertGreater(len(known), 5000)
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "results").mkdir()
+            (Path(folder) / "results/copy.csv").write_text(chr(10).join(",".join(words) for words in lines[:200]), encoding="utf-8")
+            self.assertEqual(list(loose_copies(Path(folder), known)), ["results/copy.csv"], "the search must see a copy")
+        self.assertEqual(loose_copies(ROOT, known), {}, "move these out of the repository: the text is read through src/book.py")
 
     def test_no_script_is_listed_without_need(self):
         there = {s for s in old_scripts() if (ROOT / s).exists()}      # a copy without the outside folder is fine
