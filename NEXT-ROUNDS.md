@@ -12,7 +12,7 @@
   |
  63  a fair fight, and a key search proved on made-up books   <- running, see ROUND63-KEYSEARCH.md and BATTERY.md
   |
- 65  the key search on the manuscript, once   <- plan comes when the Latin tests of Round 63 are in
+ 65  the key search on the manuscript, once   <- plan published 31 December 2026: ROUND65-PLAN.md
   |
  61  where: is there a message in only a part of the book?
   |
@@ -32,9 +32,10 @@
 | Round | What we ask | State | Waiting on |
 |---|---|---|---|
 | **63** | Can a search find a planted key in made-up books, and how small a message can it see? | Running. The second search works for one lock only: it failed on another maker's books, on the other two cuts at a quarter, on a tenth and on nine spellings. A third search is next. Tests and marks: [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | A search that finds other makers' books too, proved once on fresh books |
-| **65** | Is there a fixed table that turns parts of the manuscript's words into Latin letters, with the other words silent? One run, on both typed copies | **Plan not yet published.** It is added here once the Latin tests of Round 63 are in, and is public for 24 hours before the run | Tests A to F of Round 63. A word cut or a reading order that fails its test is dropped from the plan |
+| **65** | Is there a fixed table that turns parts of the manuscript's words into Latin letters, with the other words silent? One run, on both typed copies | **Plan published 31 December 2026: [ROUND65-PLAN.md](ROUND65-PLAN.md).** We had said it would be public for 24 hours before the run. The project owner chose to run straight after publishing | Tests A to F of Round 63. A word cut or a reading order that fails its test is dropped from the plan |
 | **66** | The same search with other languages: clerks' shorthand, and no language at all. Later Akkadian, Syriac, Old Turkic and Middle Mongolian, which a reader of our video asked about | Texts are being gathered. Each language is a side report with its own fluke check, never a lead alone | Tests G and H of Round 63; the texts and their terms |
 | **67** | If a key is found: does the text it reads out behave like real text? Openers, closing phrases, words by section, words of one family | Designed, not built | A lead from Round 65 or 66. Without one this round is not run |
+| **68** | The project owner's idea: match each word part to look-alikes in many made-up books, where its job is known, and use the odds as the key search's first guess. The odds of one word then change those of its neighbours | Planned. Made-up books come first | It must beat the first guesses we have, on books it has not seen |
 | **68** | Do our made-up books pass tests they were never tuned on, and does our search work on books by another maker? | Partly in test A of Round 63. The rest: an outside project's 17 measures on held-out leaves, and its planted texts | Reading that project's paper in full |
 | **61** | Where in the book is there order? | Waiting | Round 65: its result says whether a search by part of the book is worth running |
 | **64** | Is there a message at set places: line ends, paragraph starts, every so many signs? | Waiting | Round 61 |

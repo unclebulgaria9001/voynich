@@ -121,7 +121,31 @@ Measured by the review on made-up books, using the true key for diagnosis only. 
 | **It solves only 40 word parts at first.** With nine spellings a letter, 100 to 143 carry one | One solve of 40 found 0 of 24 tables. One solve of 100 found 17 of 24 | Solving 100 and 140: 6 of 6 tables in the larger writing style, 0 of 6 in the smaller, 0 of 3 twins |
 | **The front-and-ending cut at a quarter** | Still unsolved | 1 of 6 tables |
 
-A third search is being built with both first guesses, several sizes and no time limit. It will be frozen, its marks published, and then proved once on fresh books by both makers. The manuscript waits for that.
+The third search was built from these. Its results are in the next section.
+
+## The third search, results (31 December 2026)
+
+Two first guesses, several sizes, a fixed number of tries and no clock. It reads each book 24 ways: six cuts of the word, two line orders, Latin forward or backward. All results are on made-up books, with a third of the pages set aside. AI made and checked this. No person has checked it.
+
+| Books | Keys found, right way of reading, score over +0.20 |
+|---|---|
+| The full practice set, books by both makers | 76 of 78 |
+| Ten kinds of key like those of about 1400, half of the words speaking | 40 of 40 |
+| Four of those kinds, a quarter of the words speaking | 21 of 24 |
+
+**A false alarm.** The first pass mark was +0.20, set from 46 no-message books, and none of 22 fresh ones went over. Then one no-message book in the practice set scored +0.223. It is a scrambled book made with the published [Naibbe cipher](https://github.com/greshko/naibbe-cipher). It fooled the reading that learns one or two parts of a word. So the first mark failed.
+
+**The new mark is +0.25.** It comes from all 100 no-message books searched so far, by the same kind of rule. None of the 137 keys found rightly is lost. The rule was written after the false alarm was seen, so only fresh books can test it: none of 12 went over. The margin is thin: the highest scored +0.228, and a rough curve says about 1 book in 100 of the worst kind could still reach +0.25.
+
+**Wrong signs in the typed text are the main limit.** The search was told the right way of reading here, so the real search will do no better.
+
+| Wrong signs in 100 | Keys found, at the new mark |
+|---|---|
+| 0, 1 and 2 | 6 of 6 each |
+| 3 | 4 of 6 (5 at the first mark) |
+| 5 | 0 of 6 |
+
+**Other limits.** With a quarter of the words speaking, a "no key" can be a miss: the true key was there in all three misses, and scored over the mark. Where a word part stands for two or three letters, only one of them is read. Programs: [src/round63_keysearch3.py](src/round63_keysearch3.py), [src/round63_keysearch3.rs](src/round63_keysearch3.rs) and [src/round63_recipes.py](src/round63_recipes.py).
 
 ## Could we tell which language it is?
 

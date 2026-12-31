@@ -12266,12 +12266,12 @@
    "id": "o-key67",
    "kind": "task",
    "name": "A third key search that finds other makers' books too",
-   "text": "Being built. Two first guesses (word fronts, commonest parts), several sizes, a fixed number of tries and no time limit, three cuts of the word, Latin forwards and backwards. It will be frozen, its marks published, and proved once on fresh books by both makers before the manuscript is touched.",
+   "text": "Built and frozen. Two first guesses, several sizes, a fixed number of tries, six cuts of the word, two line orders, Latin forwards and backwards. On made-up books it found 76 of 78 keys in the full practice set, and 61 of 64 in books made like keys of about 1400. Too many wrong signs stop it.",
    "where": [
     "ROUND63-KEYSEARCH.md",
     "ROUND63-LIBRARY.md"
    ],
-   "state": "running"
+   "state": "done"
   },
   {
    "id": "t-key63",
@@ -12491,8 +12491,9 @@
    "id": "o-run65",
    "kind": "task",
    "name": "Round 65: the key search on the manuscript, once",
-   "text": "The third search, a third of the pages set aside, twins made from the manuscript's own words, and Latin planted in copies. The plan is published only after the third search passes its proof on made-up books.",
+   "text": "The third search, a third of the pages set aside, empty twins made from the manuscript's own words, and Latin planted in copies. Pass mark +0.25. The plan is published before the run.",
    "where": [
+    "ROUND65-PLAN.md",
     "NEXT-ROUNDS.md"
    ],
    "state": "planned"
@@ -14370,6 +14371,30 @@
    "where": [
     "ROUND67-PLAN.md"
    ]
+  },
+  {
+   "id": "f-key-naibbe-alarm",
+   "kind": "finding",
+   "name": "A scrambled Naibbe book fooled the third search",
+   "text": "A no-message book made with the Naibbe cipher, its letters shuffled, gave a key over the first pass mark. It fooled the reading that learns one or two parts of a word. The mark was raised for this.",
+   "number": "one book over +0.20, at +0.223; new mark +0.25 from 100 no-message books",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-odds68",
+   "kind": "task",
+   "name": "Round 68: odds from look-alike words",
+   "text": "The project owner's idea. Each word part is matched to look-alikes in many made-up books, where its job is known. That gives odds for each letter, and the odds of one word change those of its neighbours, like ripples. It is a better first guess for the key search. Made-up books come first.",
+   "where": [
+    "NEXT-ROUNDS.md"
+   ],
+   "state": "planned"
   }
  ],
  "links": [
@@ -27266,6 +27291,30 @@
    "type": "uses",
    "to": "p-f116v",
    "why": "The two words in the book's script on the last page."
+  },
+  {
+   "from": "f-key-naibbe-alarm",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Seen in the practice set of the third search."
+  },
+  {
+   "from": "f-key-naibbe-alarm",
+   "type": "argues against",
+   "to": "o-key67",
+   "why": "A no-message book that gave a key."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "f-key-naibbe-alarm",
+   "why": "The pass mark was raised for it."
+  },
+  {
+   "from": "o-odds68",
+   "type": "uses",
+   "to": "o-key67",
+   "why": "It gives that search a new first guess."
   }
  ]
 }
