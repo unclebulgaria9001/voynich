@@ -145,7 +145,8 @@
    "ROUND63-KEYSEARCH.md": "../ROUND63-KEYSEARCH.md",
    "BATTERY.md": "../BATTERY.md",
    "GROUPING.md": "../GROUPING.md",
-   "D'Imperio 1978": "https://archive.org/details/DTIC_ADA070618"
+   "D'Imperio 1978": "",
+   "CIPHERS-1400.md": "../CIPHERS-1400.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -12616,7 +12617,7 @@
    "id": "s-dimperio",
    "kind": "source",
    "name": "M. E. D'Imperio, The Voynich Manuscript: An Elegant Enigma (1978)",
-   "text": "A survey written for the National Security Agency of everything known about the book up to 1978: its history, drawings, script, past readings, the code-breakers' study groups, and ideas for research.",
+   "text": "A survey written for the National Security Agency of everything known about the book up to 1978: its history, drawings, script, past readings, the code-breakers' study groups, and ideas for research. A reader pointed us to it.",
    "source_type": "book (government report)",
    "date": "1978",
    "read": "Read in full: chapters 1 to 11 and all 45 figures, from the Internet Archive scan.",
@@ -12762,8 +12763,8 @@
    "text": "An Italian history of ciphers. D'Imperio copies the Venice 1411 and Urbino 1440 keys from it (p. 67, Figure 39).",
    "source_type": "book, reported in D'Imperio 1978",
    "date": "1947",
-   "read": "Only the two keys copied in Figure 39 were read.",
-   "url": "https://archive.org/details/DTIC_ADA070618",
+   "read": "D'Imperio's Figure 39, and Sacco's own sections 2 and 3 with their plates, by an AI.",
+   "url": "https://archive.org/details/il-primato-italiano-di-crittografia-testo",
    "where": [
     "D'Imperio 1978"
    ]
@@ -14092,6 +14093,160 @@
    "state": "not planned yet",
    "where": [
     "D'Imperio 1978"
+   ]
+  },
+  {
+   "id": "s-ciphers1400",
+   "kind": "source",
+   "name": "Our study of the real ciphers of about 1400",
+   "text": "An AI read D'Imperio's figures, Sacco's plates and Meister's keys, listed every trick in use up to about 1450, and checked each against what our key search can do.",
+   "source_type": "our own page",
+   "date": "2026-12-30",
+   "read": "Written by an AI. No person has checked it.",
+   "url": "https://github.com/unclebulgaria9001/voynich/blob/main/CIPHERS-1400.md",
+   "where": [
+    "CIPHERS-1400.md"
+   ]
+  },
+  {
+   "id": "s-kranz",
+   "kind": "source",
+   "name": "Horst Kranz, Witches, Devils and Rockets (English edition)",
+   "text": "A study and translation of Giovanni Fontana's picture book of machines. It describes the sign alphabet Fontana wrote parts of his books in.",
+   "source_type": "book; one page sent to us by a reader",
+   "date": "not known to us",
+   "read": "One page only, as a picture. The link is to a general page on Fontana; we have no link to the book.",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Fontana_(engineer)",
+   "where": [
+    "COMMUNITY.md"
+   ]
+  },
+  {
+   "id": "s-bischoff1954",
+   "kind": "source",
+   "name": "Bernhard Bischoff 1954",
+   "text": "A survey of medieval ciphers used outside diplomacy, with two charts of alphabets (MIÖG 62, pages 1 to 27). Kranz cites it for Fontana's alphabet, at pages 13 and 25, column 67.",
+   "source_type": "journal article, known only through Kranz",
+   "date": "1954",
+   "read": "Not read.",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Fontana_(engineer)",
+   "where": [
+    "COMMUNITY.md"
+   ]
+  },
+  {
+   "id": "s-reader-chart",
+   "kind": "source",
+   "name": "A reader's chart on copying and the tie, 2026",
+   "text": "A chart sent privately by a reader: the manuscript against 160 made-up copying texts, on both typed copies.",
+   "source_type": "chart sent to us; method and data not seen",
+   "date": "2026-12-30",
+   "read": "The chart only.",
+   "url": "https://github.com/unclebulgaria9001/voynich/blob/main/COMMUNITY.md",
+   "where": [
+    "COMMUNITY.md"
+   ]
+  },
+  {
+   "id": "m-fontana",
+   "kind": "maker",
+   "name": "Fontana's sign alphabet, 1420s to 1430s",
+   "text": "Giovanni Fontana, an engineer of Padua and Venice, wrote parts of his books in his own signs. Each of 22 Latin letters has one sign; j, v, w and z are absent. All but x start from a circle, and the number and direction of short strokes tells them apart. Bischoff classed it as an alphabet invented on its own.",
+   "status": "ok",
+   "where": [
+    "COMMUNITY.md"
+   ]
+  },
+  {
+   "id": "f-reader-tie",
+   "kind": "finding",
+   "name": "A reader's chart: copying texts do not make the tie",
+   "text": "On both typed copies the manuscript scores about 0.14 bits for how far the end of a word goes with the start of the next, beyond what its sign counts give. 160 made-up copying texts, half with a known message and half with none, stay within about 0.03 of nought, though they repeat neighbouring words as often. We saw the chart only.",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "COMMUNITY.md"
+   ],
+   "found_by": "others",
+   "person_checked": "not known",
+   "number": "about 0.14 bits against 0.03 at most, 160 texts"
+  },
+  {
+   "id": "f-venice1411",
+   "kind": "finding",
+   "name": "The Venice key of 1411, counted",
+   "text": "28 signs for 17 letters: three each for a, e, i and u, two each for o, s and m. 12 signs that mean nothing. One sign each for 'quo', 'et', 'con' and 'Pope'. No signs for doubled letters. Counted from D'Imperio's figure and checked against Sacco's plate.",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "CIPHERS-1400.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no",
+   "number": "28 letter signs, 12 empty signs, 1 syllable sign"
+  },
+  {
+   "id": "f-urbino1440",
+   "kind": "finding",
+   "name": "The Urbino key of 1440, counted",
+   "text": "45 signs for 20 letters: three for each vowel, two for each consonant. 7 signs that mean nothing, 10 signs for doubled letters, 5 for qua, que, qui, quo and quu, 3 shorthand marks, and a code list of 114 words. Counted from D'Imperio's figure and Sacco's plate.",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "CIPHERS-1400.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no",
+   "number": "45 letter signs, 7 empty, 10 doubled, 5 syllables, 114 code words"
+  },
+  {
+   "id": "f-quo-shape",
+   "kind": "finding",
+   "name": "The '4o' likeness is real as a shape and weak as a clue",
+   "text": "In the Urbino key a '4' followed by 'o' stands for QUO, and the manuscript's commonest word start looks the same. But that start opens about 10 to 20 words in 100, against under 1 to 4 for Latin words in quo-. It keeps to word starts, where Latin 'qu' also sits inside words. The same shape has other values in other keys. No value is given to the sign.",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "CIPHERS-1400.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no",
+   "number": "10 to 20 words in 100 against 1 to 4"
+  },
+  {
+   "id": "f-search-multi",
+   "kind": "finding",
+   "name": "The key search cannot give one sign two or three letters",
+   "text": "Each word part gets one letter or 'silent'. Real keys of 1379 to 1440 also had signs for syllables (quo), short words (et, con) and doubled letters. In Latin these carry about 2.5 letters in 100 (doubled), 4 in 100 (qu and its vowel) and 5 to 6 words in 100 (et, cum).",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "CIPHERS-1400.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-diplomatic-nofit",
+   "kind": "finding",
+   "name": "A diplomatic cipher of the 1400s does not fit the manuscript as it stands",
+   "text": "Such a cipher gives short messages, an even spread of signs and no fixed place for a sign inside a word. The manuscript is long, its signs keep to the start, middle or end of words, and it repeats far more.",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "CIPHERS-1400.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-practice1400",
+   "kind": "task",
+   "name": "Try the key search on practice books built like the keys of 1411 and 1440",
+   "text": "Nine recipes are written down (data/ciphers1400_recipes.json): Parma, Venice and Urbino kinds, signs for two and three letters, a code list, signs made of two strokes, shortened Latin underneath, spaces dropped or faked, and two alphabets in turn. The search should be tried on these before its run on the manuscript.",
+   "state": "planned",
+   "where": [
+    "CIPHERS-1400.md"
    ]
   }
  ],
@@ -26707,6 +26862,180 @@
    "type": "still open",
    "to": "q-makers",
    "why": "Whether any maker matches everything."
+  },
+  {
+   "from": "m-fontana",
+   "type": "found by",
+   "to": "s-kranz",
+   "why": "Described in this book."
+  },
+  {
+   "from": "s-kranz",
+   "type": "uses",
+   "to": "s-bischoff1954",
+   "why": "Kranz cites it for the alphabet."
+  },
+  {
+   "from": "m-fontana",
+   "type": "looks like",
+   "to": "i-onesign",
+   "why": "One sign for each letter."
+  },
+  {
+   "from": "m-fontana",
+   "type": "looks like",
+   "to": "m-dim-parma",
+   "why": "Invented signs, one for each letter, from the same decades."
+  },
+  {
+   "from": "f-reader-tie",
+   "type": "found by",
+   "to": "s-reader-chart",
+   "why": "Shown in the chart."
+  },
+  {
+   "from": "f-reader-tie",
+   "type": "supports",
+   "to": "f-copylacks",
+   "why": "Copying alone does not give the tie."
+  },
+  {
+   "from": "f-reader-tie",
+   "type": "repeats",
+   "to": "f-tie",
+   "why": "The same tie, measured by someone else."
+  },
+  {
+   "from": "f-reader-tie",
+   "type": "argues against",
+   "to": "i-copying",
+   "why": "Copying by itself misses the tie."
+  },
+  {
+   "from": "f-venice1411",
+   "type": "found by",
+   "to": "s-ciphers1400",
+   "why": "Counted for this page."
+  },
+  {
+   "from": "f-venice1411",
+   "type": "uses",
+   "to": "s-sacco",
+   "why": "Checked against Sacco's plate."
+  },
+  {
+   "from": "f-venice1411",
+   "type": "supports",
+   "to": "m-dim-venice",
+   "why": "The exact counts for this key."
+  },
+  {
+   "from": "f-urbino1440",
+   "type": "found by",
+   "to": "s-ciphers1400",
+   "why": "Counted for this page."
+  },
+  {
+   "from": "f-urbino1440",
+   "type": "uses",
+   "to": "s-sacco",
+   "why": "Checked against Sacco's plate."
+  },
+  {
+   "from": "f-urbino1440",
+   "type": "supports",
+   "to": "m-dim-urbino",
+   "why": "The exact counts for this key."
+  },
+  {
+   "from": "f-quo-shape",
+   "type": "found by",
+   "to": "s-ciphers1400",
+   "why": "Argued on this page."
+  },
+  {
+   "from": "f-quo-shape",
+   "type": "uses",
+   "to": "m-dim-urbino",
+   "why": "The key with the '4o' sign for QUO."
+  },
+  {
+   "from": "f-quo-shape",
+   "type": "uses",
+   "to": "s-reader-chart",
+   "why": "The same reader pointed out the likeness."
+  },
+  {
+   "from": "f-search-multi",
+   "type": "found by",
+   "to": "s-ciphers1400",
+   "why": "Checked against the search's code."
+  },
+  {
+   "from": "f-search-multi",
+   "type": "argues against",
+   "to": "o-key67",
+   "why": "A gap in what the third search can find."
+  },
+  {
+   "from": "o-practice1400",
+   "type": "uses",
+   "to": "f-search-multi",
+   "why": "It tests this gap."
+  },
+  {
+   "from": "f-diplomatic-nofit",
+   "type": "found by",
+   "to": "s-ciphers1400",
+   "why": "Set out on this page."
+  },
+  {
+   "from": "f-diplomatic-nofit",
+   "type": "supports",
+   "to": "f-dim-phenomena",
+   "why": "The same habits earlier code-breakers listed."
+  },
+  {
+   "from": "o-practice1400",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "A check the search owes before its run."
+  },
+  {
+   "from": "o-practice1400",
+   "type": "uses",
+   "to": "m-dim-urbino",
+   "why": "A recipe follows this key."
+  },
+  {
+   "from": "o-practice1400",
+   "type": "uses",
+   "to": "m-dim-venice",
+   "why": "A recipe follows this key."
+  },
+  {
+   "from": "o-run65",
+   "type": "uses",
+   "to": "o-practice1400",
+   "why": "The run waits for this check."
+  },
+  {
+   "from": "s-ciphers1400",
+   "type": "uses",
+   "to": "s-dimperio",
+   "why": "Its main source."
+  },
+  {
+   "from": "s-ciphers1400",
+   "type": "uses",
+   "to": "s-meister1906",
+   "why": "The Lavinde keys."
+  },
+  {
+   "from": "f-diplomatic-nofit",
+   "type": "argues against",
+   "to": "i-homophonic",
+   "why": "In the plain diplomatic form."
   }
  ]
 }

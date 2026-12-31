@@ -373,7 +373,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [CLAIMS.md](CLAIMS.md) | Every claim, our number, its status and who found it first |
 | [RESULTS.md](RESULTS.md) | The first answer, the tables, and what failed |
 | [KNOWN.md](KNOWN.md) | What others have found, with links |
-| [graph/](graph/README.md) | A map of 1,016 questions, ideas, findings, tests and sources, linked both ways |
+| [graph/](graph/README.md) | A map of 1,028 questions, ideas, findings, tests and sources, linked both ways |
 | [engine/](engine/README.md) | A fast key search in Rust. It finds planted plain keys; it has not been run on the manuscript |
 | [cube/](cube/README.md) ([live page](https://unclebulgaria9001.github.io/voynich/cube/)) | A 3D picture you can turn: every page a layer, label words as high peaks, words used once as dips |
 | [COMMUNITY.md](COMMUNITY.md) | Ideas from other people, with notes on how to test them |
@@ -476,6 +476,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [BATTERY.md](BATTERY.md) | One command that runs 93 of our tests on any made-up book and says where it differs from the manuscript. No book is at parity yet |
 | [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | Made-up books only: a search finds the key in 20 of 20 books with Latin and in none of 40 without. The manuscript is not searched yet |
 | [ROUND66-PLAN.md](ROUND66-PLAN.md) | The plan for testing the lists of single signs (57v, 49v, 66r and others) and the letters on 1r as keys. Published before the run |
+| [CIPHERS-1400.md](CIPHERS-1400.md) | The real ciphers of about 1400 (Parma 1379, Venice 1411, Urbino 1440): every trick in use, which ones our key search covers, and recipes for practice books. History and method only |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
 | [PLANT-USES.md](PLANT-USES.md) | What the agreed plants were used for, and why the uses cannot help yet: too few pages. The manuscript was not used |

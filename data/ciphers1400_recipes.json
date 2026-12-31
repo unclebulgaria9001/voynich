@@ -1,0 +1,193 @@
+{
+  "about": {
+    "title": "Recipes for made-up books that follow real cipher keys of 1379 to 1450",
+    "date": "2026-12-30",
+    "what": "Each recipe says which units of the plain text get signs, how many signs each, and with what numbers, so that a made-up book can be written and the key search tried on it. Made-up books only. Nothing here reads the manuscript, and no manuscript text was used to write it.",
+    "write_up": "CIPHERS-1400.md (voynich repository), sections 3 and 4",
+    "marks": "seen = counted by eye in D'Imperio 1978 Figure 39 or in Sacco 1947 plates 1 and 2; source = stated in a cited work; guess = our own choice, to be varied",
+    "made_by": "AI wrote this. No person has checked it.",
+    "words_used": {
+      "unit": "A piece of the plain text that gets its own sign: a letter, a doubled letter, a syllable, a short word, a code-list word, or nothing (a null).",
+      "sign": "One written thing that stands for one unit. In our scribe (src/round63_scribe.py) a sign is a word part, called a carrier there. In a clerk's cipher it is one pen shape.",
+      "spellings": "How many different signs one unit has. The clerk picks freely among them.",
+      "null": "A sign that means nothing."
+    },
+    "how_to_build": [
+      "Start from src/round63_scribe.py. Its make_table gives every unit a number of spellings and its reader returns the unit for each carrier.",
+      "Change 1: let make_table take a table of spellings for each unit (the 'units' lists below) in place of the fixed REAL table.",
+      "Change 2: let a unit be more than one letter ('ll', 'quo', 'et'). The reader then returns the whole string, and the plain text is cut into units by the longest match first, in this order: code-list words, short words, syllables, doubled letters, single letters.",
+      "Change 3: add null units. A null has its own carriers and returns nothing. It is written after a speaking unit with the chance given as 'null_rate'.",
+      "Plain text: Latin from data/compare, lower case, j written as i, v as u, k as c, y as i, w as uu, z as s unless the recipe lists it.",
+      "Build each recipe in two layers. Layer 'word': one written word carries one unit, as in Round 63. Layer 'sign': one glyph group carries one unit and a written word is one Latin word, as the clerks wrote. The key search reads layer 'word'. Layer 'sign' is for the Round 59 kind of test.",
+      "For every book also write the letter-shuffled twin, as Round 63 does."
+    ],
+    "how_to_judge": [
+      "Same judge as ROUND63-KEYSEARCH.md: pages set aside, fixed mark of +0.3 bits a letter, counted by table.",
+      "Count a sign as right when the search gives it the first letter of its unit. Report apart how many many-letter units were given a letter, and how many were called silent.",
+      "Run the search as it stands first, with no change, to measure how blind it is. Only then let it assign many-letter units.",
+      "Publish the pass marks before the run."
+    ],
+    "latin_counts_used": {
+      "from": "13 Latin texts in data/compare, 1.1 million words, counted for this file",
+      "mean_word_length_letters": 5.7,
+      "letter_share_per_100": {"e": 11.6, "i": 11.3, "u": 9.0, "a": 8.6, "t": 8.1, "s": 7.6, "r": 6.5, "n": 6.5, "o": 5.6, "m": 5.3, "c": 4.2, "d": 3.3, "l": 3.2, "p": 2.7, "b": 1.6, "q": 1.4, "f": 1.0, "g": 1.0, "h": 0.8, "x": 0.4},
+      "letters_in_doubled_consonants_per_100": 2.5,
+      "letters_in_qu_plus_vowel_per_100": 4.2,
+      "syllables_per_100_words": {"qua": 2.2, "que": 1.9, "qui": 2.0, "quo": 2.0, "quu": 0.04},
+      "words_per_100": {"et": 4.6, "in": 2.8, "est": 1.1, "non": 1.0, "ad": 0.9, "cum": 0.8, "per": 0.5},
+      "share_of_words_covered_by_the_commonest_words_of_3_letters_or_more": {"12_words": "6 to 12 in 100", "60_words": "16 to 26 in 100", "114_words": "21 to 33 in 100"}
+    }
+  },
+  "ranking": [
+    {"rank": 1, "recipe": "S1", "feature": "shortened Latin underneath, shorthand marks as units", "likely_for_1420s": "very likely", "blinds_search": "badly", "covered": "partly (test G planned, no result)"},
+    {"rank": 2, "recipe": "U2", "feature": "signs for two or three letters: syllables, short words, doubled letters", "likely_for_1420s": "likely for quo, et, con; less for doubled letters", "blinds_search": "middling to badly", "covered": "not covered"},
+    {"rank": 3, "recipe": "P1", "feature": "spaces dropped or faked", "likely_for_1420s": "likely", "blinds_search": "badly", "covered": "partly"},
+    {"rank": 3, "recipe": "U4", "feature": "signs made of two strokes that are also signs alone", "likely_for_1420s": "likely", "blinds_search": "badly", "covered": "partly"},
+    {"rank": 4, "recipe": "U1", "feature": "two signs for every consonant, three for vowels", "likely_for_1420s": "possible (first seen 1440)", "blinds_search": "middling", "covered": "partly"},
+    {"rank": 5, "recipe": "V1", "feature": "few nulls at a low rate, nearly every unit speaks", "likely_for_1420s": "certain for a real cipher", "blinds_search": "not known, likely little", "covered": "partly"},
+    {"rank": 6, "recipe": "U3", "feature": "code list of names and common words", "likely_for_1420s": "certain in diplomacy, not known for a book on plants", "blinds_search": "little", "covered": "partly"},
+    {"rank": 7, "recipe": "A1", "feature": "two alphabets in turn", "likely_for_1420s": "unlikely before 1467", "blinds_search": "badly if present", "covered": "partly"},
+    {"rank": 8, "recipe": "L1", "feature": "one sign for each letter with a few nulls (the 1379 kind)", "likely_for_1420s": "likely for a private writer", "blinds_search": "none: a baseline", "covered": "covered"}
+  ],
+  "recipes": [
+    {
+      "id": "L1",
+      "name": "Lavinde kind, Parma 1379",
+      "basis": "source: Meister 1906, key collection I (28 keys); seen: D'Imperio Figure 39, top panel",
+      "units": [
+        {"kind": "letter", "which": "a b c d e f g h i l m n o p q r s t u x", "spellings_each": 1, "signs": 20, "mark": "source"},
+        {"kind": "short word", "which": ["et", "con"], "spellings_each": 1, "signs": 2, "mark": "source (key 3)"},
+        {"kind": "code list", "which": "the 12 commonest words of 3 letters or more in the plain text", "spellings_each": 1, "signs": 12, "mark": "source for the size (about a dozen); guess for which words"},
+        {"kind": "null", "signs": 6, "mark": "source (4 to 8 in the keys read)"}
+      ],
+      "null_rate": 0.08,
+      "null_rate_mark": "guess; vary 0.03, 0.08, 0.15",
+      "spaces": "kept",
+      "signs_in_all": 40,
+      "predicts": {"commonest_sign_share_per_100": 11.6, "speaking_share": "about 92 in 100"},
+      "expect_from_present_search": "guess: found. It is easier than the Round 63 starting book."
+    },
+    {
+      "id": "V1",
+      "name": "Venice 1411 kind",
+      "basis": "seen: D'Imperio Figure 39, middle panel, and Sacco plate 1",
+      "units": [
+        {"kind": "letter", "which": "a e i u", "spellings_each": 3, "signs": 12, "mark": "seen"},
+        {"kind": "letter", "which": "o s", "spellings_each": 2, "signs": 4, "mark": "seen"},
+        {"kind": "letter", "which": "m", "spellings_each": 2, "signs": 2, "mark": "seen in D'Imperio; Sacco has 1. Build with 2"},
+        {"kind": "letter", "which": "b c d g l n p q r t", "spellings_each": 1, "signs": 10, "mark": "seen"},
+        {"kind": "letter", "which": "f h", "spellings_each": 1, "signs": 2, "mark": "guess: blank in the figure, given one sign each so the book reads back"},
+        {"kind": "syllable", "which": ["quo"], "spellings_each": 1, "signs": 1, "mark": "seen"},
+        {"kind": "short word", "which": ["et", "con"], "spellings_each": 1, "signs": 2, "mark": "seen. Use the 'con' sign for the syllable con at the start of a word and for the word cum (guess)"},
+        {"kind": "code list", "which": "the 12 commonest words of 3 letters or more", "spellings_each": 1, "signs": 12, "mark": "guess: the figure shows only 'Pope'"},
+        {"kind": "null", "signs": 12, "mark": "seen"}
+      ],
+      "null_rate": 0.10,
+      "null_rate_mark": "guess. Papal rules of the 1560s ask for 8 to 10 nulls a line (Meister 1906, p. 49), about 1 sign in 8 to 10. Vary 0.05, 0.10, 0.20",
+      "spaces": ["kept", "dropped, then cut again as in recipe P1"],
+      "signs_in_all": 57,
+      "predicts": {"commonest_sign_share_per_100": 8.1, "commonest_sign": "t", "speaking_share": "about 90 in 100"},
+      "expect_from_present_search": "guess: letters found (30 spellings is under the 37 already proved); the 'quo', 'et' and 'con' signs called silent or given a wrong letter. The open point is a book where nine units in ten speak, which was never run."
+    },
+    {
+      "id": "U1",
+      "name": "Urbino 1440 kind, letters and nulls only",
+      "basis": "seen: D'Imperio Figure 39, bottom panel, and Sacco plate 2",
+      "units": [
+        {"kind": "letter", "which": "a e i o u", "spellings_each": 3, "signs": 15, "mark": "seen (u is 2 or 3 in the figure; 3 in the photograph)"},
+        {"kind": "letter", "which": "b c d f g h l m n p q r s t x", "spellings_each": 2, "signs": 30, "mark": "seen"},
+        {"kind": "null", "signs": 7, "mark": "seen"}
+      ],
+      "null_rate": 0.10,
+      "null_rate_mark": "guess; vary 0.05, 0.10, 0.20",
+      "spaces": "kept",
+      "signs_in_all": 52,
+      "predicts": {"commonest_sign_share_per_100": 4.1, "speaking_share": "about 90 in 100"},
+      "choice_of_spelling": "guess: first spelling most (weights 1, 0.8, 0.64 as the scribe does now) and, in a second set, all equal",
+      "expect_from_present_search": "guess: about half the tables. 37 spellings passed and 180 failed; 45 was never run."
+    },
+    {
+      "id": "U2",
+      "name": "Urbino 1440 kind, with signs for two and three letters",
+      "basis": "seen: D'Imperio Figure 39, bottom panel, and Sacco plate 2",
+      "units": [
+        {"kind": "letter", "as": "recipe U1", "signs": 45},
+        {"kind": "doubled letter", "which": ["bb", "cc", "dd", "ff", "gg", "ll", "nn", "rr", "ss", "tt"], "spellings_each": 1, "signs": 10, "mark": "seen"},
+        {"kind": "syllable", "which": ["qua", "que", "qui", "quo", "quu"], "spellings_each": 1, "signs": 5, "mark": "seen"},
+        {"kind": "shorthand mark", "which": ["et", "con", "us"], "spellings_each": 2, "signs": 6, "mark": "seen for 3 marks with 2 signs each; guess for which marks. 'et' is the word; 'con' is the syllable at the start of a word and the word cum; 'us' is the word ending"},
+        {"kind": "null", "signs": 7, "mark": "seen"}
+      ],
+      "null_rate": 0.10,
+      "spaces": "kept",
+      "signs_in_all": 73,
+      "share_of_text_under_many_letter_units": "from the Latin counts above: about 2.5 letters in 100 in doubled consonants, about 4 in 100 in qu and its vowel, 'et' 4.6 words in 100",
+      "sets_to_write": [
+        "a: doubled letters only",
+        "b: the five qu syllables only",
+        "c: the three shorthand marks only",
+        "d: all three kinds together",
+        "e: as d, with a wider table of 25 syllables (ba be bi bo bu, da de di do du, la le li lo lu, ra re ri ro ru, ta te ti to tu), which is the practice of about 1450 and later (source: Pelling 2016; Meister 1906, p. 48)"
+      ],
+      "expect_from_present_search": "guess: sets a and b are found with a lower score; sets c, d and e lose more, because the search must call every many-letter sign silent or give it one wrong letter. This is the feature the search does not cover at all."
+    },
+    {
+      "id": "U3",
+      "name": "Urbino 1440 kind, with the code list",
+      "basis": "source: Sacco 1947, section 2 (114 entries, in no order); seen: Sacco plate 2 (names, and everyday words too)",
+      "units": [
+        {"kind": "as", "recipe": "U2, set d", "signs": 73},
+        {"kind": "code list", "which": "the 114 commonest words of 3 letters or more in the plain text, after 'et', 'cum' and words under a shorthand mark are taken out", "spellings_each": 1, "signs": 114, "mark": "source for the size; guess for which words. The real list holds names, numbers and common words"}
+      ],
+      "null_rate": 0.10,
+      "spaces": "kept",
+      "signs_in_all": 187,
+      "share_of_words_under_the_code_list": "21 to 33 in 100 in three Latin texts (plants, medicine, travel)",
+      "sets_to_write": ["12 words", "60 words", "114 words"],
+      "expect_from_present_search": "guess: code words read as silent, so letters are still found. It behaves like a book where two thirds to four fifths of the words speak."
+    },
+    {
+      "id": "U4",
+      "name": "Signs made of two strokes that are also signs alone",
+      "basis": "seen: in the Urbino key '4' is a null, '44' is a null, '43' is LL, '4' then 'o' is QUO, and '3' is the letter I",
+      "what": "Take recipe U1. Choose 10 signs. Write each of them as two carriers run together, where each of the two carriers is also the sign of another unit when it stands alone. A reader with the key reads the longest match first.",
+      "numbers": {"two_stroke_signs": 10, "of_all_signs": 52, "mark": "guess; vary 5, 10, 20"},
+      "spaces": "kept",
+      "expect_from_present_search": "guess: the two-stroke signs are read as two letters and come out wrong. It measures how much a wrong cut costs."
+    },
+    {
+      "id": "S1",
+      "name": "Shortened Latin underneath (Alberti's advice)",
+      "basis": "source: Alberti, about 1467, in Sacco 1947 (shorten the words, ignore spelling, never double a letter); D'Imperio 5.2 (clerks' shortening took off about 35 letters in 100)",
+      "steps_on_the_plain_text_before_the_cipher": [
+        "1. Doubled consonants written once: ll to l, ss to s, tt to t, and so on.",
+        "2. 'et' becomes the unit ET. 'con', 'com' and 'cum' at the start of a word become the unit CON. The ending 'us' becomes the unit US. The ending 'rum' becomes the unit RUM. 'per', 'par', 'por' become the unit PER. 'pro' becomes PRO. 'prae' and 'pre' become PRE. 'que' at the end of a word becomes the unit QUE.",
+        "3. An m or n before a consonant, or at the end of a word, is dropped with the chance 'bar'.",
+        "4. The 60 commonest words of 4 letters or more are cut to their first 2 letters and last letter with the chance 'cut'."
+      ],
+      "numbers": {"bar": [0.3, 0.6, 0.9], "cut": [0.0, 0.5, 1.0], "mark": "guess; the three strengths should take off about 15, 25 and 35 letters in 100, measured and written down"},
+      "then": "Apply recipe L1 and recipe V1 to the shortened text. The eight shorthand units get 1 sign each in L1 and 2 each in V1.",
+      "what_the_search_is_given": "As test G in ROUND63-KEYSEARCH.md: a model built from other shortened Latin, never the hidden text. Also run it with the plain Latin model, to measure the loss.",
+      "expect_from_present_search": "guess: found at the weakest strength with the plain Latin model, lost at the strongest. Round 59 measured real clerks' Latin as harder to guess than plain Latin."
+    },
+    {
+      "id": "P1",
+      "name": "Spaces kept, dropped or faked",
+      "basis": "seen: Venice 1411 runs its cipher signs together (Sacco plate 1). Source: Alberti says the same of his day; Simonetta's 1474 rules need spaces; Meister 1906, p. 49, calls kept spaces the older habit",
+      "sets_to_write": [
+        "a: kept. Each Latin word is one written group.",
+        "b: dropped, then cut again by length alone. Lengths are drawn from the scribe's own word lengths.",
+        "c: faked by rule. A space is put after any sign from a fixed set of 6 'ender' signs and nowhere else.",
+        "d: a null used as the word divider. One of the nulls is written at every true word end and never elsewhere, and the visible spaces are as in b."
+      ],
+      "apply_to": ["L1", "V1"],
+      "expect_from_present_search": "guess: a found; b and c depend on the cut being found, which was 5 of 12 when not told; d is a way back to the true words that the search does not look for."
+    },
+    {
+      "id": "A1",
+      "name": "Two alphabets in turn",
+      "basis": "source: Simonetta 1474 names 'two quite different alphabets' as a defence (Sacco 1947, appendix 2). Not in use before about 1467; low priority",
+      "what": "Two whole tables as in recipe V1 with no sign in common. The writer changes table at each paragraph (set a), each line (set b), or every 10 units (set c).",
+      "expect_from_present_search": "guess: set a found if each paragraph is long enough; sets b and c found only if the two tables share no carrier, since each carrier then still has one value."
+    }
+  ]
+}
