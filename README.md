@@ -477,6 +477,7 @@ In words: we write one question with the evidence so far. Thirteen AI models fro
 | [ROUND63-KEYSEARCH.md](ROUND63-KEYSEARCH.md) | Made-up books only: a search finds the key in 20 of 20 books with Latin and in none of 40 without. The manuscript is not searched yet |
 | [ROUND66-PLAN.md](ROUND66-PLAN.md) | The plan for testing the lists of single signs (57v, 49v, 66r and others) and the letters on 1r as keys. Published before the run |
 | [ROUND66-RESULT.md](ROUND66-RESULT.md) | The result: no lead in 16 tests of the single-sign lists and the 1r letters as keys (11 nothing, 5 cannot tell) |
+| [ROUND67-PLAN.md](ROUND67-PLAN.md) | The plan for a follow-up, from the project owner's idea: is the margin sign the answer for one word of its line? It also fixes an outside check for any table a key search returns. Published before the run |
 | [CIPHERS-1400.md](CIPHERS-1400.md) | The real ciphers of about 1400 (Parma 1379, Venice 1411, Urbino 1440): every trick in use, which ones our key search covers, and recipes for practice books. History and method only |
 | [LOOSE-CODE.md](LOOSE-CODE.md) | A trial on made-up books: a word code used loosely can hide from our finder |
 | [PLANT-NAMES.md](PLANT-NAMES.md) | Which plant is on which page: the names people have given, ranked by how many separate voices agree. Not a test |
