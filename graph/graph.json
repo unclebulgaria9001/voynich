@@ -14290,6 +14290,48 @@
     "TRIED.csv"
    ],
    "status": "ok"
+  },
+  {
+   "id": "f-key-backwards",
+   "kind": "finding",
+   "name": "The key search finds Latin written backwards",
+   "text": "With a forward and a backward model of Latin, the search found every made-up book and chose the right direction each time, at a half and at a quarter of the words. Made-up books only.",
+   "number": "36 of 36 books, direction right in all; mark was 9 of 12 in each set",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-shorthand",
+   "kind": "finding",
+   "name": "Clerks' shortened Latin beats the key search",
+   "text": "With Latin written in clerks' shorthand the search often found the right table, but the score stayed under the mark, because the model came from a different shorthand text. Made-up books only.",
+   "number": "7 of 12 books at a half, 0 of 12 at a quarter; mark was 9 of 12",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-key-nolanguage",
+   "kind": "finding",
+   "name": "With no language given, the search finds Latin but not shorthand",
+   "text": "Given no model of any language, the search learned letter habits from the fitted pages and was judged on the pages set aside. It met its mark for Latin both ways round and missed it for shorthand by one book. Made-up books only.",
+   "number": "10, 12 and 8 of 12 books; mark was 9 of 12 of each",
+   "sure": "fair",
+   "status": "ok",
+   "where": [
+    "ROUND63-KEYSEARCH.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -27120,6 +27162,36 @@
    "type": "argues against",
    "to": "f-brumbaugh",
    "why": "Key-like pages gave no key in the forms tested."
+  },
+  {
+   "from": "f-key-backwards",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted in tests F, G and H, marks published first."
+  },
+  {
+   "from": "f-key-shorthand",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted in tests F, G and H, marks published first."
+  },
+  {
+   "from": "f-key-nolanguage",
+   "type": "found by",
+   "to": "t-key63",
+   "why": "Counted in tests F, G and H, marks published first."
+  },
+  {
+   "from": "f-key-shorthand",
+   "type": "argues against",
+   "to": "o-key67",
+   "why": "A lock the search cannot yet open."
+  },
+  {
+   "from": "o-practice1400",
+   "type": "uses",
+   "to": "f-key-shorthand",
+   "why": "Shortened Latin underneath is one of the recipes."
   }
  ]
 }

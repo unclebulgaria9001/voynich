@@ -248,3 +248,25 @@ The words for the outcome stay the same: a lead, nothing, or cannot tell.
 - The count of spellings for each letter follows clerks' keys of about 1395 to 1430; see [SOURCES.md](SOURCES.md).
 - The idea of a scribe who picks among spellings owes much to the [Naibbe cipher](https://github.com/greshko/naibbe-cipher) by Michael A. Greshko.
 - Reviews: GPT, Gemini, Grok and Claude models, asked on 29 and 30 December 2026.
+
+## Results of tests F, G and H (30 December 2026)
+
+Each set ran once, on made-up books, against the marks published above. Counted twice from the result files: by the builder and again by the main session. A table is found at +0.3 or more on the set-aside pages. The choices fixed before each run are in `src/round63_models.py`.
+
+| Test | Books found | Tables found | Mark | Books with no message over the mark | Verdict |
+|---|---|---|---|---|---|
+| F. Backwards Latin, half the words | 12 of 12, direction right in all | 24 of 24 | 9 of 12 | 0 of 32 | **Pass** |
+| F. Backwards Latin, a quarter | 12 of 12, direction right in all | 22 of 24 | 9 of 12 | | **Pass** |
+| F. Forward Latin, a quarter | 12 of 12, direction right in all | 22 of 24 | 9 of 12 | | **Pass** |
+| G. Clerks' shortened Latin, half | 7 of 12 | 8 of 24 | 9 of 12 | 0 of 32 | **Fail** |
+| G. Clerks' shortened Latin, a quarter | 0 of 12 | 0 of 24 | reported only | | As expected |
+| H. No language given: forward Latin | 10 of 12 | 15 of 24 | 9 of 12 | 0 of 32 | Meets its mark |
+| H. No language given: backwards Latin | 12 of 12 | 16 of 24 | 9 of 12 | | Meets its mark |
+| H. No language given: shorthand | 8 of 12 | 12 of 24 | 9 of 12 | | **Fail**, by one book |
+
+- **Test F passes.** The search does not care which way the hidden Latin runs, and picks the right direction from the fitted pages alone. Lines written right to left are a different thing and are still not tested.
+- **Test G fails.** The search mostly found the right table, but the score stayed under the mark: the two shorthand texts write their signs differently, so a model made from one judges the other harshly. The fault is in the judge's model, not the search. It is still a fail.
+- **Test H fails as a whole.** It needed all three sets, and shorthand missed by one book. The second condition, every book with a message above all 32 without, also fails for shorthand: its lowest book scored -0.042, and the best book with no message -0.018. Forward and backwards Latin meet both conditions.
+- **No false alarm in any set** (0 of 32 each time). As noted above, that supports only "fewer than 1 in 10".
+- Limits: the choices for G and H rest on 4 to 8 trial books, and F had no trial search, only a check of how the true table scores.
+

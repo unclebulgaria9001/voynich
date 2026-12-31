@@ -141,10 +141,10 @@ sign, and where the unit is a word part.
 | Signs for syllables | Not covered | The same. The library can write pairs of letters, but the search was not proved on them | Recipe U2 |
 | Signs for short words | Not covered | The same. "et" alone is about 4.6 words in 100 in our Latin texts | Recipe U2 |
 | Code list of 12 to 114 words | Partly | The search would read a code word as silent, which costs little. `CIPHERS2.md` built one such cipher (60 words) and only measured it. No key-search run | Recipe U3 |
-| Shorthand marks and shortened Latin underneath | Partly | Test G ran on made-up books on 30 December 2026 and did not pass (first count: 7 of 12 books at a half, mark 9; write-up to follow). The library has two shorthand texts. Round 59 found real clerks' Latin harder to guess, not easier | Recipe S1 |
+| Shorthand marks and shortened Latin underneath | Partly | Test G ran on made-up books on 30 December 2026 and did not pass (7 of 12 books at a half, mark 9; see ROUND63-KEYSEARCH.md). The library has two shorthand texts. Round 59 found real clerks' Latin harder to guess, not easier | Recipe S1 |
 | Numerals as signs | Does not matter | The search never looks at shapes. One side effect is real: two-stroke signs ("44", "4o", "o3") made of strokes that are also signs alone. That is the "which cut" problem | Recipe U4 |
 | Changing alphabets | Partly | Each writing style gets its own table, searched apart. The turning disk was measured in `CIPHERS2.md`, not searched | Recipe A1, low priority |
-| Writing backwards, letters moved | Partly | Test F passed on made-up books (first count); the third search tries Latin forward and backward. Lines written right to left are not tested | None new |
+| Writing backwards, letters moved | Partly | Test F passed on made-up books; the third search tries Latin forward and backward. Lines written right to left are not tested | None new |
 | Word spaces dropped or faked | Partly | The library can split and join words. In the proofs the search was told the cut; when not told it found 5 of 12 | Recipe P1 |
 | Cipher mixed with plain writing | Does not apply | The manuscript has no plain passages. Pages that are "only cover" are in the library | None |
 
@@ -155,14 +155,14 @@ search as it stands. Both columns are [GUESS], argued from the dates above and f
 
 | Rank | Feature | Likely for the 1420s | Blind | Why this rank |
 |---|---|---|---|---|
-| 1 | Shortened Latin underneath, with shorthand marks as units | Very likely. All clerks' Latin was shortened; Alberti advises it | Bad | The search scores what it reads against a model of Latin. Shortened Latin is a different letter stream, and test G ran on made-up books on 30 December 2026 and did not pass (first count: 7 of 12 books at a half, mark 9; write-up to follow) |
+| 1 | Shortened Latin underneath, with shorthand marks as units | Very likely. All clerks' Latin was shortened; Alberti advises it | Bad | The search scores what it reads against a model of Latin. Shortened Latin is a different letter stream, and test G ran on made-up books on 30 December 2026 and did not pass (7 of 12 books at a half, mark 9; see ROUND63-KEYSEARCH.md) |
 | 2 | Signs for two or three letters (syllables, short words, doubled letters) | Likely for "quo", "et", "con" (in use 1379 to 1411). Less likely for doubled letters (1440) | Middling to bad | Not covered at all. In our Latin texts these units carry about 2.5 letters in 100 (doubled), 4 in 100 ("qu" and its vowel) and 5 to 6 words in 100 ("et", "cum") |
 | 3 | Spaces dropped or faked, and signs made of two strokes | Likely. Venice 1411 runs words together | Bad | The cut is the hard part: 5 of 12 when not told |
 | 4 | Two signs for every consonant (45 to 51 signs) | Possible. First seen 1440, just after the vellum dates | Middling | Between a size that passes and a size that fails |
 | 5 | Few nulls at a low rate, nearly every unit speaks | Certain for a real cipher | Unknown, likely small | Never run; a book where nine words in ten speak also fits the manuscript's habits worst (`ROUND63-LIBRARY.md`) |
 | 6 | Code list of names | Certain in diplomacy; unknown for a book on plants | Small | Reads as silent |
 | 7 | Changing alphabets | Unlikely before 1467 | Bad if present | Dates |
-| 8 | Backwards or moved letters | Unlikely | Middling | Test F passed on made-up books for Latin written backwards (first count); moved letters are not covered |
+| 8 | Backwards or moved letters | Unlikely | Middling | Test F passed on made-up books for Latin written backwards; moved letters are not covered |
 
 ## 5. What these systems predict, set against the manuscript
 
