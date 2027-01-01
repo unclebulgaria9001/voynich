@@ -1,0 +1,138 @@
+{
+ "plans": [
+  "ROUND65-PLAN.md",
+  "ROUND65-REPEAT-PLAN.md"
+ ],
+ "verdicts": {
+  "A": {
+   "verdict": "cannot tell",
+   "why cannot tell": [],
+   "answer": "no key",
+   "set-aside score": null,
+   "fit": null,
+   "letters judged": null,
+   "speaking parts": null,
+   "table fingerprint": null,
+   "thrown out, the answer": 0.512,
+   "thrown out, every cut": {
+    "core": 0.362,
+    "ends": 0.272,
+    "word": 0.512,
+    "tail": 0.204,
+    "front": 0.111,
+    "parts": 0.214
+   },
+   "lead tests": {
+    "1 set-aside score at or over the mark": false,
+    "2 above all empty copies": false,
+    "3 above all dealt-again tables": false,
+    "4 second typed copy: same reading, over the mark": false
+   },
+   "empty copies": {
+    "count": 40,
+    "failed": 0,
+    "highest (harsh: any of 24 readings)": -0.085,
+    "highest (chosen key)": null,
+    "over the mark (harsh)": 0,
+    "over the mark (chosen key)": 0
+   },
+   "dealt again": {
+    "count": 0,
+    "highest": null,
+    "as good or better": null
+   },
+   "planted": {
+    "half": {
+     "found": 12,
+     "of": 12,
+     "not made": 0,
+     "chosen reading right": 12,
+     "over the mark": 12
+    },
+    "quarter": {
+     "found": 12,
+     "of": 12,
+     "not made": 0,
+     "chosen reading right": 12,
+     "over the mark": 12
+    }
+   },
+   "planted needed for nothing": {
+    "half": 10,
+    "quarter": 10
+   },
+   "second typed copy": {
+    "answer": "no key",
+    "set-aside score": null
+   },
+   "verdict if a no-key answer were judged only by the readings it can judge": "nothing",
+   "failed copies": [],
+   "outside checks (never raise a verdict)": {}
+  },
+  "B": {
+   "verdict": "nothing",
+   "why cannot tell": [],
+   "answer": "no key",
+   "set-aside score": null,
+   "fit": null,
+   "letters judged": null,
+   "speaking parts": null,
+   "table fingerprint": null,
+   "thrown out, the answer": 0.362,
+   "thrown out, every cut": {
+    "core": 0.244,
+    "ends": 0.181,
+    "word": 0.362,
+    "tail": 0.128,
+    "front": 0.071,
+    "parts": 0.19
+   },
+   "lead tests": {
+    "1 set-aside score at or over the mark": false,
+    "2 above all empty copies": false,
+    "3 above all dealt-again tables": false,
+    "4 second typed copy: same reading, over the mark": false
+   },
+   "empty copies": {
+    "count": 40,
+    "failed": 0,
+    "highest (harsh: any of 24 readings)": -0.107,
+    "highest (chosen key)": null,
+    "over the mark (harsh)": 0,
+    "over the mark (chosen key)": 0
+   },
+   "dealt again": {
+    "count": 0,
+    "highest": null,
+    "as good or better": null
+   },
+   "planted": {
+    "half": {
+     "found": 10,
+     "of": 12,
+     "not made": 0,
+     "chosen reading right": 10,
+     "over the mark": 12
+    },
+    "quarter": {
+     "found": 12,
+     "of": 12,
+     "not made": 0,
+     "chosen reading right": 12,
+     "over the mark": 12
+    }
+   },
+   "planted needed for nothing": {
+    "half": 10,
+    "quarter": 10
+   },
+   "second typed copy": {
+    "answer": "no key",
+    "set-aside score": null
+   },
+   "verdict if a no-key answer were judged only by the readings it can judge": "nothing",
+   "failed copies": [],
+   "outside checks (never raise a verdict)": {}
+  }
+ }
+}

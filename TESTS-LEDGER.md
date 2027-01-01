@@ -378,3 +378,5 @@ Update, 30 December 2026: a count of how far the two typed copies disagree, sign
 Update, 30 December 2026: Round 66, the lists of single signs and the letters on 1r tested as keys, adds 16 counted tests on the book (11 nothing, 5 cannot tell, no lead) and 32 reported figures ([ROUND66-RESULT.md](ROUND66-RESULT.md)). The floor rises to at least about 5,700.
 
 Update, 30 December 2026: Round 67, the margin sign as the answer for one word of its line, adds 2 counted tests on the book (both nothing), each the best of 12 tries, and 6 reported figures ([ROUND67-RESULT.md](ROUND67-RESULT.md)). The floor rises to at least about 5,724.
+
+Update, 31 December 2026: Round 65, one key search on the manuscript with its repeat on the second typed copy, adds 2 counted tests on the book (style A cannot tell, style B nothing, no lead), each the best of 24 ways of reading ([ROUND65-RESULT.md](ROUND65-RESULT.md)). The floor rises to at least about 5,726. Two loops of exploration the same day counted about 1,770 more figures on the book without marks ([OBJECTIVE.md](OBJECTIVE.md)); they are not tests and are not in the floor.

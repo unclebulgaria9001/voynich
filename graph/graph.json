@@ -153,7 +153,8 @@
    "ROUND67-PLAN.md": "../ROUND67-PLAN.md",
    "ROUND65-PLAN.md": "../ROUND65-PLAN.md",
    "ROUNDS68-76.md": "../ROUNDS68-76.md",
-   "OBJECTIVE.md": "../OBJECTIVE.md"
+   "OBJECTIVE.md": "../OBJECTIVE.md",
+   "ROUND65-RESULT.md": "../ROUND65-RESULT.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -12598,7 +12599,7 @@
     "ROUND65-PLAN.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-lang66",
@@ -15076,6 +15077,21 @@
     "OBJECTIVE.md"
    ],
    "state": "next"
+  },
+  {
+   "id": "t-run65",
+   "kind": "test",
+   "name": "Round 65: one key search on the manuscript",
+   "text": "Is there one fixed table that turns parts of the words into Latin letters, with other words silent? Plan first, run once, repeated on the second typed copy.",
+   "result": "No key. Style A cannot tell (too many rare words to judge), style B nothing. Every way of reading scored below the no-message copies. Planted Latin was found in 46 of 48 copies.",
+   "tries": 1,
+   "rows": [
+    434
+   ],
+   "where": [
+    "ROUND65-RESULT.md"
+   ],
+   "status": "ok"
   }
  ],
  "links": [
@@ -28566,6 +28582,30 @@
    "type": "uses",
    "to": "s-gemini31",
    "why": "Both models put this first."
+  },
+  {
+   "from": "t-run65",
+   "type": "tests",
+   "to": "o-run65",
+   "why": "The run this task asked for."
+  },
+  {
+   "from": "t-run65",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "No Latin key with whole words as units."
+  },
+  {
+   "from": "t-run65",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "Only whole-word units and typed spaces were searched."
+  },
+  {
+   "from": "o-pairs72",
+   "type": "uses",
+   "to": "t-run65",
+   "why": "The next search drops the whole-word unit."
   }
  ]
 }

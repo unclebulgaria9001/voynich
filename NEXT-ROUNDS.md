@@ -12,7 +12,7 @@
   |
  63  a fair fight, and a key search proved on made-up books   <- running, see ROUND63-KEYSEARCH.md and BATTERY.md
   |
- 65  the key search on the manuscript, once   <- running since 31 December 2026: ROUND65-PLAN.md
+ 65  the key search on the manuscript, once   <- done 31 December 2026, no key: ROUND65-RESULT.md
   |
  70  the same search with shortened Latin          (made-up books first, all of these)
   |
