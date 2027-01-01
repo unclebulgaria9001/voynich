@@ -21,6 +21,8 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 *The same story as a 54 second video: [docs/what-we-know.mp4](docs/what-we-know.mp4). Made by [tools/diagram/make_diagram.py](tools/diagram/make_diagram.py) and [tools/video/make_video.py](tools/video/make_video.py).*
 
+**The find in 54 seconds, on the real pages:** [docs/voynich-short.mp4](docs/voynich-short.mp4), a short upright video for a phone. It shows real pairs of neighbouring words cut from the page photographs, with the last sign of one word and the first sign of the next outlined. Images: Beinecke Rare Book and Manuscript Library, Yale University.
+
 **Everything on one page:** [everything we tried, and what we know now](docs/everything-tried.png) (made by [tools/diagram/make_everything.py](tools/diagram/make_everything.py)).
 
 **How the text is built**
