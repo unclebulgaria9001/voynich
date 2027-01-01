@@ -1,6 +1,6 @@
 # A map of what we know about the Voynich manuscript: map outline
 
-Built from graph.json on 31 December 2026. 1165 things, 2423 links.
+Built from graph.json on 31 December 2026. 1167 things, 2430 links.
 
 Not solved. We cannot tell a cipher from nonsense, and we do not lean either way. AI did this work; no person has checked it.
 
@@ -9,8 +9,8 @@ How to read this. The map is sorted into a few topics; open one at a time below.
 ## The topics
 
 - The question and the ideas (82). The main question, and every idea that might answer it.
-- What the writing does (453). Findings: the habits and numbers measured in the text.
-- Our tests and tools (139). The checks we ran, and the tools that run them.
+- What the writing does (454). Findings: the habits and numbers measured in the text.
+- Our tests and tools (140). The checks we ran, and the tools that run them.
 - Text makers and ciphers (41). Programs and methods that make fake text, to see what copies the book.
 - What others have written (146). Papers, blog posts and forum posts by other people.
 - Pages and look-alike books (170). Pages of the manuscript, and other old books that look a bit like it.
@@ -24,7 +24,7 @@ The main question, and every idea that might answer it.
 The main ideas, with findings counted for and against (withdrawn ones left out):
 
 - A real language, written plainly (id i-language): for 4, against 27. Unlikely: about 19 in 20 against
-- A cipher of a real text (id i-cipher): for 8, against 8. Open: we do not lean
+- A cipher of a real text (id i-cipher): for 8, against 9. Open: we do not lean
 - Copying and changing earlier words (id i-copying): for 8, against 11. Open: we do not lean
 - A table and a card with holes (id i-table): for 1, against 6. Weaker than copying in 2026 tests
 - Made up by feel (id i-feel): for 3, against 1. Open: only tested on short samples
@@ -52,7 +52,7 @@ Findings: the habits and numbers measured in the text.
 - Currier: both sides of a leaf are in one hand (id f-dim-hands): Currier found at least two hands, A and B.
 - The key-like sign rows share no order (id f-dim-keyorder): Rows of single signs stand on f1r, f49v (26 signs in three partial cycles), f57v, f66r, f69r (six signs between star points) and f76r (nine signs).
 - Krischer's study stopped at 2% of the text (id f-dim-krischer): Krischer typed 5,500 of about 250,000 signs in Currier's alphabet and drew the output in the book's own shapes.
-- ... and 429 more in this topic. See map.summary.json.
+- ... and 430 more in this topic. See map.summary.json.
 
 ## Our tests and tools
 
@@ -70,7 +70,7 @@ The checks we ran, and the tools that run them.
 - Plant names as the first words of plant pages (id t-crib): Proposed plant names were tried under simple codes against the first words of herbal pages, with names dealt to the wrong pages as the control.
 - A count of days on the zodiac and bathing pages (id t-cycles): 3,014 tests for a 28, 29 or 30 step rhythm on the open zodiac and bathing pages, with controls.
 - The fullest peel-cut-attack run on the book (id t-fablepeel): One run through the door, first typed copy only.
-- ... and 127 more in this topic. See map.summary.json.
+- ... and 128 more in this topic. See map.summary.json.
 
 ## Text makers and ciphers
 

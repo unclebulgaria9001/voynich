@@ -14696,7 +14696,7 @@
     "ROUNDS68-76.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "running now"
+   "state": "done"
   },
   {
    "id": "o-merge76",
@@ -16171,6 +16171,35 @@
    "where": [
     "BACKLOG.md"
    ]
+  },
+  {
+   "id": "t-ripplelangs",
+   "kind": "test",
+   "name": "The join ripple against every language",
+   "text": "The book's join lean (last sign of a word against the first sign of the next) measured and compared against all 62 languages in the library, with a within-page-twin luck band, spaces kept and ignored. The closest few then given the key search and the word-neighbour likeness. Proved on made-up text, marks written first; one read of the book through the door.",
+   "result": "Cannot tell. The join is ordinary, shared with almost every language, so it names no family. No working key; the likeness points away from a language. With spaces ignored the nearest are syllabary scripts, a likeness of writing system, not tongue.",
+   "tries": 1,
+   "rows": [
+    447
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-ripple-nolang",
+   "kind": "finding",
+   "name": "The join names no language and gives no key",
+   "text": "The book's join lean is real but plain, like many languages at once. Held to the rule that a shape must end in a key or a named language, it does neither: no self-agreeing key, and the word-neighbour likeness is weaker than in almost every real text. With spaces ignored it looks like a syllabary, which is about the writing, not the tongue.",
+   "number": "book word-coupling 0.13 bits vs language median 0.57; best key saving -0.21, halves disagree 0.41, below all 20 twins",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -30711,6 +30740,48 @@
    "type": "uses",
    "to": "f-writer-gaps",
    "why": "It is built to close the measured gaps."
+  },
+  {
+   "from": "t-ripplelangs",
+   "type": "tests",
+   "to": "o-ripple75",
+   "why": "The run this placeholder asked for."
+  },
+  {
+   "from": "f-ripple-nolang",
+   "type": "found by",
+   "to": "t-ripplelangs",
+   "why": "The 62-language comparison."
+  },
+  {
+   "from": "f-ripple-nolang",
+   "type": "corrects",
+   "to": "f-ripple-words",
+   "why": "The ripple is real but, tested against every language, names none."
+  },
+  {
+   "from": "f-ripple-nolang",
+   "type": "supports",
+   "to": "f-join-shape",
+   "why": "The join shape is ordinary, not a fingerprint."
+  },
+  {
+   "from": "f-ripple-nolang",
+   "type": "argues against",
+   "to": "i-cipher",
+   "why": "No key stood up on the ripple-ranked signs."
+  },
+  {
+   "from": "f-ripple-nolang",
+   "type": "supports",
+   "to": "f-slices-nothing",
+   "why": "Another careful way in that ends with nothing to name."
+  },
+  {
+   "from": "f-ripple-nolang",
+   "type": "supports",
+   "to": "o-wordweb",
+   "why": "The word-neighbour likeness points away from a language."
   }
  ]
 }

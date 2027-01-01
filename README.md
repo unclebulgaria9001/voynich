@@ -56,6 +56,18 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 AI did all of this. No person has checked it.
 
+### Later on 2 January: the join ripple against every language names none
+
+The book has a small, real join: the end of one word leans into the start of the next. We compared that lean against all 62 languages in the library, with a luck control, then ran the two harder tests our rule asks for.
+
+- Cannot tell. Almost every language has a small join too, so on the shape alone the book looks like many at once and names none. The top matches are scattered across unrelated families.
+- No key and no name. The key search finds no working, self-agreeing key; the book sits below all 20 of its own no-message copies. The word-neighbour likeness points away from a language, not toward one (the book is weaker on it than 118 of 120 real texts).
+- A quiet side note: with the spaces ignored, the book's nearest neighbours are one-sign-a-syllable and one-sign-a-word scripts. That is a likeness of writing system, strong sign-position habits inside the word, not of language.
+
+So the join is real structure, but it leads to no key and no tongue. This was run once through the door.
+
+AI did all of this. No person has checked it.
+
 ### Later on 2 January: the fullest search yet on the book, and the wall measured
 
 We ran the whole peel-cut-attack idea on the book in one go: the spaces kept and the spaces ignored, five ways of peeling, the two writing styles apart, the labels apart, 22 cuts by rule, the key stage in 41 languages, and a no-message writer carrying every habit we have measured. Marks were written first; the book was read once through the door.
