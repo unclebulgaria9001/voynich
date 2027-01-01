@@ -64,6 +64,17 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 **Next:** teach a program to undo joins, prove it on the Sanskrit text we have both ways, then run it once on the book: does the book then gain a stock of words? More languages are being added (Welsh, Irish, Cornish, Basque, Georgian, Coptic and others), each with its own graph.
 
+### 1 January, evening: what the last layer is made of, and 120 texts in 62 languages
+
+- **The unexplained part is now mostly explained, by habits.** "A hard word follows a hard word" (0.059) is half whole lines (the first and last lines of paragraphs are harder) and half order inside a line. Taking out paragraph edges, copies of a word just before or in the line above, word length and the word-end and word-start habit leaves about 21 bits in the whole book; copies with no message have up to 17. The first writing style is fully inside its copies; the second keeps about 16 bits more than its copies.
+- **It behaves like a habit, not like content words.** Two hard words side by side never come twice in the book. In readable texts 7 to 37 in 100 such pairs do.
+- **Undoing joins shows no hidden words.** A program that learns to undo changes where words meet put back 81 to 86 in 100 of planted changes and moved joined Sanskrit toward its un-joined text. On the book it found no rule worth keeping. The join pattern is a leaning, not a swap of signs.
+- **The last key place, tested fairly: nothing.** A key in how a word begins, given the last ending: the repaired fit finds 86 to 89 in 100 of a planted table; the book sits inside its copies.
+- **The engine on 120 readable texts in 62 languages** ([table](LANGUAGES-ENGINE.md); a smaller grid than the book's run, 5 copies each, so the comparison is rough). 113 of 120 beat their copies with no message, and all 64 full-size texts beat every copy, the closest by 0.108. The book scored 0.0013, below all 20 of its copies. The engine's key stage only knows Latin, shortened Latin, Italian and German, so it does not see most other languages as language: a blind spot to mend.
+- **What no count of ours can see:** whole words standing for whole words; content scattered among filler made by the same rule; a key that changes along the line.
+
+AI did all of this. No person has checked it.
+
 ## Where things stood, 31 December 2026
 
 **Nobody has read this book, and neither have we.** On this day we worked backwards from the book itself: take away one layer of pattern, look at what is left, choose the next layer from that. Details: [OBJECTIVE.md](OBJECTIVE.md). All of it is exploration by AI models, without pass marks, except where a plan is named.
