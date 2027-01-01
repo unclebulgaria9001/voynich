@@ -1,7 +1,7 @@
 """REVIEW3 exploratory: does the shortage of full last lines depend on how the break could be seen?
 Counts only. Unplanned, exploratory, not a finding."""
 import sys, collections, statistics as st
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load, glyphs
 pages = load(which="all", reason="REVIEW3: last-line fill by position on page and next opener (counts only)")
 def lw(l): return sum(len(glyphs(w)) for w in l.words) + max(len(l.words)-1, 0)

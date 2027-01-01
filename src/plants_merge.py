@@ -4,7 +4,7 @@ No word of the manuscript is given a meaning here. Each row is (folio, candidate
 Inputs: data/plants/raw/*.tsv (each has columns folio, scientific_name, common_name, source_short,
         source_url, source_confidence, note; tucker.tsv also has nahuatl_name).
 Outputs: data/plants/candidates.tsv, results/plants_agreement.json, data/plants/unmapped.txt
-Run: cd C:/projects/voynich && python -I src/plants_merge.py
+Run: cd voynich && python -I src/plants_merge.py
 """
 import csv
 import json

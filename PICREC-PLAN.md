@@ -48,7 +48,7 @@ link, and would not prove the video right.
 
 ## The frozen command
 
-From the project's top folder (`C:\projects\voynich`):
+From the project's top folder (`voynich`):
 
 ```
 python -I src/picrec_real.py

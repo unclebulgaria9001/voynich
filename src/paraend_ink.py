@@ -3,7 +3,7 @@
     python -I src/paraend_ink.py
 
 The glyph map (Ryan Allen, ryanallen.com/voynich, CC BY 4.0; snapshot of 22 November 2026, kept outside the
-repository at C:/projects/voynich-gaps/open, held-back leaves already cut out) gives every word it holds an ink
+repository at voynich-gaps/open, held-back leaves already cut out) gives every word it holds an ink
 box: ink_x0, ink_x1 (pixels, leftmost and rightmost ink of the word). A line's ink width is then
     rightmost ink_x1 of its last word - leftmost ink_x0 of its first word,
 usable only when the map holds the line's first and last word (words between may be missing). It is divided by
@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from loader import load  # noqa: E402
 from paraend_core import OUT, group_of  # noqa: E402
 
-MAP = Path("C:/projects/voynich-gaps/open/words.tsv")
+MAP = Path("voynich-gaps/open/words.tsv")
 
 
 def main():

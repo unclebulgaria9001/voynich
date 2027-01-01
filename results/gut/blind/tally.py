@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 GUT = HERE.parent
-VOY = Path("C:/projects/voynich")
+VOY = Path("voynich")
 sys.path.insert(0, str(VOY / "src"))
 from loader import load  # open pages only
 

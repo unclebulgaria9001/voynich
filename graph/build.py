@@ -27,6 +27,21 @@ TYPES = {
     "supports", "argues against", "tests", "found by", "explains", "looks like", "repeats", "corrects", "uses",
     "still open",
 }
+# A few top topics, so the map can be read one topic at a time. Each thing sits in exactly one, by its kind.
+CLUSTERS = [
+    ("ask", "The question and the ideas", "The main question, and every idea that might answer it."),
+    ("habits", "What the writing does", "Findings: the habits and numbers measured in the text."),
+    ("tests", "Our tests and tools", "The checks we ran, and the tools that run them."),
+    ("makers", "Text makers and ciphers", "Programs and methods that make fake text, to see what copies the book."),
+    ("sources", "What others have written", "Papers, blog posts and forum posts by other people."),
+    ("book", "Pages and look-alike books", "Pages of the manuscript, and other old books that look a bit like it."),
+    ("data", "The data we measured", "The texts, counts and photos the tests run on."),
+    ("tasks", "Work still to do", "Jobs not yet done, including the ones that need a person."),
+]
+KIND_CLUSTER = {
+    "question": "ask", "idea": "ask", "finding": "habits", "test": "tests", "maker": "makers",
+    "source": "sources", "page": "book", "book": "book", "dataset": "data", "task": "tasks",
+}
 SURE = ["well supported", "fair", "weak", "withdrawn"]
 STATUS = {"ok", "failed", "withdrawn"}
 FOUND_BY = {"us", "others", "us and others", "our reading of others"}
@@ -161,7 +176,7 @@ def words_date(iso):
 
 def page(g):
     data = {**g, "positions": positions(g), "tries_total": sum(len(n.get("rows", [])) for n in g["nodes"])}
-    data["about"] = {**g["about"], "date_words": words_date(g["about"]["date"])}
+    data["about"] = {**g["about"], "date_words": words_date(g["about"]["date"]), "clusters": clusters(g)}
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     fonts = ""
     for weight, name in ((400, "386222"), (700, "a0b5f6")):
@@ -191,6 +206,135 @@ def tally(g):
             elif x["type"] == "argues against":
                 out[x["to"]][1] += 1
     return out
+
+
+def clusters(g):
+    """Sort every thing into the few top topics, keeping the order of the nodes list."""
+    buckets = {cid: [] for cid, _, _ in CLUSTERS}
+    for n in g["nodes"]:
+        buckets[KIND_CLUSTER[n["kind"]]].append(n["id"])
+    return [{"id": cid, "name": name, "text": text, "nodes": buckets[cid]} for cid, name, text in CLUSTERS]
+
+
+def one_line(text):
+    """The first sentence of a thing's text, or a short cut of it: for the machine summary and the outline."""
+    t = " ".join(str(text).split())
+    m = re.match(r"(.+?[.!?])(?:\s|$)", t)
+    s = m[1] if (m and len(m[1]) >= 30) else t
+    return s if len(s) <= 160 else s[:157].rstrip() + "..."
+
+
+def summary(g):
+    """A small machine copy of the map: each thing with its topic and its links, to load instead of the big page."""
+    cl = clusters(g)
+    where = {i: c["id"] for c in cl for i in c["nodes"]}
+    out, inc = {}, {}
+    for x in g["links"]:
+        out.setdefault(x["from"], []).append([x["type"], x["to"]])
+        inc.setdefault(x["to"], []).append([x["type"], x["from"]])
+    nodes = []
+    for n in g["nodes"]:
+        d = {"id": n["id"], "kind": n["kind"], "name": n["name"], "line": one_line(n["text"]), "cluster": where[n["id"]]}
+        for k in ("sure", "status", "state", "overview"):
+            if n.get(k) not in (None, ""):
+                d[k] = n[k]
+        d["out"] = out.get(n["id"], [])
+        d["in"] = inc.get(n["id"], [])
+        nodes.append(d)
+    kinds = Counter(n["kind"] for n in g["nodes"])
+    return {
+        "note": "Built from graph.json by graph/build.py. Do not edit by hand; re-run the build.",
+        "about": {
+            "title": g["about"]["title"], "date": g["about"]["date"], "not_solved": g["about"]["plain"],
+            "for_ai": g["about"]["for_ai"],
+            "node_id_prefix": {"f-": "finding", "i-": "idea", "q-": "question", "t-": "test", "o-": "task",
+                               "m-": "maker", "s-": "source", "p-": "page", "b-": "book", "d-": "dataset"},
+            "link_type": "each out/in item is [type, other id]; follow ids to walk the map",
+        },
+        "counts": {"things": len(g["nodes"]), "links": len(g["links"]), "by_kind": dict(kinds)},
+        "clusters": [{"id": c["id"], "name": c["name"], "text": c["text"], "nodes": c["nodes"]} for c in cl],
+        "nodes": nodes,
+    }
+
+
+def summary_text(g):
+    return json.dumps(summary(g), ensure_ascii=False, separators=(",", ":")) + "\n"
+
+
+def map_md(g):
+    """A short outline: the topics, the main things under each, and the open questions. Built, never hand-written."""
+    by = {n["id"]: n for n in g["nodes"]}
+    cl = clusters(g)
+    t = tally(g)
+    ab = g["about"]
+
+    def rank(n):
+        if n["kind"] == "finding":
+            sr = {"well supported": 0, "fair": 1, "weak": 2, "withdrawn": 3}.get(n.get("sure"), 4)
+        elif n["kind"] == "task":
+            sr = {"next": 0, "planned": 1}.get(n.get("state"), 2)
+        else:
+            sr = 0
+        return (0 if n.get("overview") else 1, sr, n["id"])
+
+    out = []
+    out.append(f"# {ab['title']}: map outline")
+    out.append("")
+    out.append(f"Built from graph.json on {words_date(ab['date'])}. {len(g['nodes'])} things, {len(g['links'])} links.")
+    out.append("")
+    out.append("Not solved. We cannot tell a cipher from nonsense, and we do not lean either way. "
+               "AI did this work; no person has checked it.")
+    out.append("")
+    out.append("How to read this. The map is sorted into a few topics; open one at a time below. The full "
+               "machine copy, every thing with its links, is in map.summary.json. The source of truth is "
+               "graph.json, and the page to look at is index.html. An id like f-zipf is a finding, i-cipher an "
+               "idea, q-tie a question, t-book a test, o-person a task, m-v1 a text maker, s-zhang a source, "
+               "p-f57v a page, b-565 a look-alike book, d-open a dataset.")
+    out.append("")
+    out.append("## The topics")
+    out.append("")
+    for c in cl:
+        out.append(f"- {c['name']} ({len(c['nodes'])}). {c['text']}")
+    out.append("")
+    for c in cl:
+        nodes = [by[i] for i in c["nodes"]]
+        out.append(f"## {c['name']}")
+        out.append("")
+        out.append(c["text"])
+        out.append("")
+        if c["id"] == "ask":
+            ideas = sorted((n for n in nodes if n["kind"] == "idea" and n.get("overview")), key=lambda n: n["overview"])
+            out.append("The main ideas, with findings counted for and against (withdrawn ones left out):")
+            out.append("")
+            for n in ideas:
+                fo, ag = t[n["id"]]
+                out.append(f"- {n['name']} (id {n['id']}): for {fo}, against {ag}. {one_line(n.get('stance') or n['text'])}")
+            qn = sum(1 for n in nodes if n["kind"] == "question")
+            more = sum(1 for n in nodes if n["kind"] == "idea") - len(ideas)
+            out.append("")
+            out.append(f"Also here: the main question q-main, {qn} questions in all, and {more} more ideas. "
+                       "See map.summary.json.")
+        else:
+            main = [n for n in nodes if n.get("status", "ok") != "withdrawn"]
+            main.sort(key=rank)
+            for n in main[:12]:
+                out.append(f"- {n['name']} (id {n['id']}): {one_line(n['text'])}")
+            if len(main) > 12:
+                out.append(f"- ... and {len(main) - 12} more in this topic. See map.summary.json.")
+        out.append("")
+    out.append("## Open questions and what is next")
+    out.append("")
+    for n in sorted((n for n in g["nodes"] if n["kind"] == "question"), key=lambda n: n["id"] != "q-main"):
+        out.append(f"- {n['name']} (id {n['id']}): {one_line(n.get('answer') or n['text'])}")
+    nxt = [n for n in g["nodes"] if n["kind"] == "task" and n.get("state") == "next"]
+    if nxt:
+        out.append("")
+        out.append("Tasks marked next:")
+        out.append("")
+        for n in nxt:
+            out.append(f"- {n['name']} (id {n['id']}): {one_line(n['text'])}")
+    out.append("")
+    return "\n".join(out)
 
 
 def counts_text(g):
@@ -330,9 +474,11 @@ def main():
     print(f"The data is sound: {len(g['nodes'])} things, {len(g['links'])} links.")
     if not args.check:
         (HERE / "index.html").write_text(page(g), encoding="utf8", newline="\n")
+        (HERE / "map.summary.json").write_text(summary_text(g), encoding="utf8", newline="\n")
+        (HERE / "MAP.md").write_text(map_md(g) + "\n", encoding="utf8", newline="\n")
         readme(g)
         picture(g)
-        print("Built index.html, overview.png and the counts in README.md.")
+        print("Built index.html, map.summary.json, MAP.md, overview.png and the counts in README.md.")
     return 0
 
 

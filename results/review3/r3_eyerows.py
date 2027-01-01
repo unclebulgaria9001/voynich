@@ -1,10 +1,10 @@
 """REVIEW3 exploratory: do the eye-check sheet's line numbers match the count of text lines on the page?
 Counts only. Unplanned, exploratory, not a finding."""
 import sys, csv
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load
 pages = {p.name: p for p in load(which="all", reason="REVIEW3: eye-check sheet line numbers against text-line counts")}
-rows = list(csv.reader(open("C:/projects/voynich/results/eyecheck/sheet.csv", encoding="utf-8")))[1:]
+rows = list(csv.reader(open("voynich/results/eyecheck/sheet.csv", encoding="utf-8")))[1:]
 bad = 0; two = 0
 for r in rows:
     n, kind, page, a, b, nl, k = r[:7]

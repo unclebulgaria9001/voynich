@@ -1,7 +1,7 @@
 """HELDBACK2 (HELDBACK2-PLAN.md): the one-time SECOND run on the 21 held-back leaves that the first plan's run opens.
 It runs straight after the first plan's run, in the same sitting, before anyone reads that run's output.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/heldback2_real.py --set fake --seed 3 --mode power   # TEST ONLY: a fake set drawn from OPEN leaves
     python -I src/heldback2_real.py --set fake --seed 103 --mode null  # TEST ONLY: the same with every lead removed
     python -I src/heldback2_real.py --set real --open-heldback-once    # THE run. Once. Only after the owner's yes.

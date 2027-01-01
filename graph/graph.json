@@ -15908,7 +15908,7 @@
    "id": "o-peelattack",
    "kind": "task",
    "name": "Build the peel, cut and attack tool",
-   "text": "Three stages with plug-ins, every combination tried, copies with no message sent down the same path: take a layer out (chains of up to three), chunk what is left with and without the spaces, then look for a message several ways. Every figure goes into one results table.",
+   "text": "Three stages with plug-ins, every combination tried, copies with no message sent down the same path: take a layer out (chains of up to three), chunk what is left with and without the spaces, then look for a message several ways. Every figure goes into one results table. Built and checked on made-up books (planted messages found, a false alarm thrown out, the judge-to-key bridge shown live, templates down to 6 holes in 96); the one run on the real book comes next.",
    "where": [
     "README.md"
    ],
@@ -16016,6 +16016,88 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "t-labelkeys",
+   "kind": "test",
+   "name": "Brute-force search of label keys",
+   "text": "Key kinds tried on the labels alone: a marker plus a name, a counter or place code, a describing code tied to the drawing, a squeezed form of the text nearby, labels as the page's key, and the change from one label to the next. Each proved on made-up labels with a planted key; every alarm drilled against up to 120 fresh copies with the labels' own habits.",
+   "result": "Nothing survives. Of 2,408 figures, 245 beat every copy where luck gives about 120, and none stands after drilling.",
+   "tries": 1,
+   "rows": [
+    444
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-inkorder",
+   "kind": "test",
+   "name": "Writing order from the ink",
+   "text": "Pen dips (where the ink fades then jumps darker at a refill) and text bending around drawings, measured from the photographs. Ink and position only, no signs read. Proved on made-up pages.",
+   "result": "The order is partly readable: 70 pages have a clear dip rhythm, 9 were drawn before they were written.",
+   "tries": 1,
+   "rows": [
+    445
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-no-labelkey",
+   "kind": "finding",
+   "name": "No key on the labels survives",
+   "text": "The labels keep partly their own spelling, so they were searched hard. Every alarm fell to drilling. The 'neighbouring labels alike' signal is the known next-door habit at the book's own rate, not a code.",
+   "number": "245 of 2,408 figures beat every copy, luck about 120; 0 survive",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-label-describe-nearmiss",
+   "kind": "finding",
+   "name": "A describing code on the labels is a near-miss, not a lead",
+   "text": "A slot for 'flower or no flower' beats its matched copies but not the best copy in its group. Worth another look when the notes on what each label sits beside are sharper.",
+   "number": "beats matched copies; below best-in-group",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-writing-order-ink",
+   "kind": "finding",
+   "name": "The writing order can be partly read from the ink",
+   "text": "Where the ink fades then jumps the pen was refilled, which marks a stretch written in one go. On made-up pages the order came out right 98 times in 100. On the book, 70 pages show the rhythm clearly; 9 pages were drawn before they were written.",
+   "number": "70 of 144 pages a clear dip rhythm; 9 drawn first; made-up order 98 in 100",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-drift",
+   "kind": "task",
+   "name": "Watch the habits change through the writing order",
+   "text": "With the writing order in hand (sheet order and, inside a page, the pen dips), track how each habit grows or fades. A scribe copying a message and one inventing filler drift in different ways.",
+   "state": "next",
+   "where": [
+    "README.md"
+   ]
   }
  ],
  "links": [
@@ -30376,6 +30458,78 @@
    "type": "supports",
    "to": "f-slices-nothing",
    "why": "One more way in with nothing."
+  },
+  {
+   "from": "t-labelkeys",
+   "type": "tests",
+   "to": "q-crib",
+   "why": "Can the labels give us a crib?"
+  },
+  {
+   "from": "f-no-labelkey",
+   "type": "found by",
+   "to": "t-labelkeys",
+   "why": "The label-key search."
+  },
+  {
+   "from": "f-no-labelkey",
+   "type": "argues against",
+   "to": "i-labels",
+   "why": "No key where the labels would name what is drawn."
+  },
+  {
+   "from": "f-no-labelkey",
+   "type": "supports",
+   "to": "f-slices-nothing",
+   "why": "One more way in with nothing."
+  },
+  {
+   "from": "f-label-describe-nearmiss",
+   "type": "found by",
+   "to": "t-labelkeys",
+   "why": "The describing-code fit."
+  },
+  {
+   "from": "f-label-describe-nearmiss",
+   "type": "still open",
+   "to": "o-anchors",
+   "why": "Needs sharper drawing notes."
+  },
+  {
+   "from": "t-inkorder",
+   "type": "tests",
+   "to": "o-sheetorder",
+   "why": "The writing order, from the ink this time."
+  },
+  {
+   "from": "f-writing-order-ink",
+   "type": "found by",
+   "to": "t-inkorder",
+   "why": "Pen dips and crowding."
+  },
+  {
+   "from": "f-writing-order-ink",
+   "type": "supports",
+   "to": "f-sheet-by-sheet",
+   "why": "A second read on the order of writing."
+  },
+  {
+   "from": "f-writing-order-ink",
+   "type": "still open",
+   "to": "o-drift",
+   "why": "The order feeds the drift study."
+  },
+  {
+   "from": "o-drift",
+   "type": "uses",
+   "to": "f-writing-order-ink",
+   "why": "It needs the writing order."
+  },
+  {
+   "from": "f-writing-order-ink",
+   "type": "supports",
+   "to": "q-pictures",
+   "why": "On 9 pages the drawing came first."
   }
  ]
 }

@@ -4,6 +4,8 @@ var DATA = JSON.parse(document.getElementById("data").textContent);
 var NODES = DATA.nodes, LINKS = DATA.links, POS = DATA.positions, BY = {}, IN = {}, OUT = {};
 NODES.forEach(function (n) { BY[n.id] = n; IN[n.id] = []; OUT[n.id] = []; });
 LINKS.forEach(function (l) { OUT[l.from].push(l); IN[l.to].push(l); });
+var CLUSTERS = DATA.about.clusters || [], CLUSTER = {}, CLUSTERNAME = {};
+CLUSTERS.forEach(function (c) { CLUSTERNAME[c.id] = c.name; c.nodes.forEach(function (id) { CLUSTER[id] = c.id; }); });
 var $ = function (id) { return document.getElementById(id); };
 var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
 var fold = function (s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
@@ -65,7 +67,7 @@ var SURE = ["well supported", "fair", "weak", "withdrawn"];
 var SUREWORD = { "well supported": "Well supported", "fair": "Fair", "weak": "Weak", "withdrawn": "Withdrawn" };
 
 /* ---- state ---- */
-var state = { q: "", kinds: new Set(), sure: new Set(), hideBad: false, open: new Set(), all: false };
+var state = { q: "", kinds: new Set(), sure: new Set(), clusters: new Set(), hideBad: false, open: new Set(), all: false };
 var folded = new Set(), view = "start", current = "q-main", wholePick = null, scrolls = {}, lastHash = null;
 var TEXT = {};
 NODES.forEach(function (n) { TEXT[n.id] = fold([n.name, n.text, n.number, n.sure, n.stance, n.answer, n.result, n.date, n.read, n.source_type, n.short_for, n.short_against, n.terms, KIND[n.kind].one, bad(n) ? badWord(n) : "", n.unsettled ? "unsettled" : "", n.untested ? "untested" : ""].filter(Boolean).join(" ")); });
@@ -73,6 +75,7 @@ function shows(n, skipSearch) {
   if (state.hideBad && bad(n)) return false;
   if (state.kinds.size && !state.kinds.has(n.kind)) return false;
   if (state.sure.size && !(n.kind === "finding" && state.sure.has(n.sure))) return false;
+  if (state.clusters.size && !state.clusters.has(CLUSTER[n.id])) return false;
   if (skipSearch || !state.q) return true;
   return fold(state.q).split(/\s+/).filter(Boolean).every(function (w) { return TEXT[n.id].indexOf(w) >= 0; });
 }
@@ -122,6 +125,7 @@ function groupsOf(n) {
   return g;
 }
 function card(n, extra) {
+  if (!n) return "";
   return '<button type="button" class="sg-card" data-go="' + n.id + '"' + (view === "item" && current === n.id ? ' aria-current="true"' : "") + '><span class="title">' + mark(n) + "<span>" + '<span class="sg-vh">' + KIND[n.kind].one + ": </span>" + esc(n.name) + "</span></span>" + (extra || "") + "</button>";
 }
 
@@ -135,7 +139,9 @@ function drawStart() {
     '<div class="sg-note"><b>Please note</b><ul>' + DATA.about.plain.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></div>" +
     '<button type="button" class="mainq" data-go="q-main"><b>' + mark(BY["q-main"]) + "<span>" + esc(BY["q-main"].name) + "</span></b><span>" + esc(BY["q-main"].answer) + "</span></button>" +
     '<p><a class="sg-btn main wordmodel" href="../weights/index.html">Open the word model</a></p><p class="dim small">A second graph: how each common word behaves, and which words stand beside it.</p>' +
-    "<h2>What is next</h2><ol class=\"rounds\">" + DATA.about.rounds.filter(function (r) { return r.state === "next"; }).map(function (r) { return "<li>" + card(BY[r.node], '<span class="snip">' + esc(r.asked) + "</span>") + "</li>"; }).join("") + "</ol>" +
+    "<h2>The map by topic</h2><p class=\"dim small\">The map is sorted into a few topics. Open one at a time to see its things in the list.</p><div class=\"sg-list\">" +
+    CLUSTERS.map(function (c) { return '<button type="button" class="sg-card" data-cluster="' + c.id + '"><span class="title"><span>' + esc(c.name) + "</span></span><span class=\"snip\">" + esc(c.text) + '</span><span class="meta"><span class="sg-label later">' + c.nodes.length + " things</span></span></button>"; }).join("") + "</div>" +
+    "<h2>What is next</h2><ol class=\"rounds\">" + DATA.about.rounds.filter(function (r) { return r.state === "next" && BY[r.node]; }).map(function (r) { return "<li>" + card(BY[r.node], '<span class="snip">' + esc(r.asked) + "</span>") + "</li>"; }).join("") + "</ol>" +
     "<h2>What is done</h2><ul class=\"rounds\">" + DATA.about.rounds.filter(function (r) { return r.state === "done" || r.state === "stopped"; }).reverse().map(function (r) { return "<li><b>Round " + r.round + ".</b> " + esc(r.asked) + ' <a href="' + DATA.about.documents[r.document] + '">' + esc(r["came out"].charAt(0).toUpperCase() + r["came out"].slice(1)) + "</a>.</li>"; }).join("") + "</ul>" +
     "<h2>The ideas</h2>" +
     '<ul class="ideas" aria-label="Ideas">' + ideas.map(function (n) {
@@ -202,11 +208,12 @@ function drawList() {
   $("list").innerHTML = h;
   $("showing").textContent = "Showing " + hits.length + " of " + NODES.length;
   var chips = "";
+  state.clusters.forEach(function (c) { chips += chip("cluster:" + c, CLUSTERNAME[c]); });
   state.kinds.forEach(function (k) { chips += chip("kind:" + k, KIND[k].many); });
   state.sure.forEach(function (s) { chips += chip("sure:" + s, SUREWORD[s]); });
   if (state.hideBad) chips += chip("bad", "Failed and withdrawn hidden");
   $("chosen").innerHTML = chips;
-  var on = state.kinds.size + state.sure.size + (state.hideBad ? 1 : 0);
+  var on = state.kinds.size + state.sure.size + state.clusters.size + (state.hideBad ? 1 : 0);
   $("openfilters").querySelector("span:last-child").textContent = on ? "Filters " + on : "Filters";
   var done = document.querySelector("[data-closefilters]"); if (done) done.textContent = "Show " + hits.length + " items";
 }
@@ -215,6 +222,7 @@ function drawFilters() {
   var tick = function (name, val, on, html, k) { return '<label class="tick"><input type="checkbox" name="' + name + '" value="' + val + '"' + (on ? " checked" : "") + ">" + html + '<span class="n">' + k + "</span></label>"; };
   $("filters").innerHTML = '<div class="fhead"><h2>Filters</h2><button type="button" class="sg-btn" data-clear>Clear all</button></div>' +
     "<h3>Failed and withdrawn</h3>" + tick("bad", "1", !state.hideBad, "<span>Show failed and withdrawn things</span>", NODES.filter(bad).length) +
+    "<h3>Topic</h3>" + CLUSTERS.map(function (c) { return tick("cluster", c.id, state.clusters.has(c.id), "<span>" + esc(c.name) + "</span>", c.nodes.length); }).join("") +
     "<h3>Kind of thing</h3>" + KINDS.map(function (k) { return tick("kind", k[0], state.kinds.has(k[0]), markSvg(SHAPE[k[0] === "finding" ? "finding:well supported" : k[0]], k[3]) + "<span>" + k[2] + "</span>", NODES.filter(function (n) { return n.kind === k[0]; }).length); }).join("") +
     "<h3>How sure (findings only)</h3>" + SURE.map(function (s) { return tick("sure", s, state.sure.has(s), markSvg(SHAPE["finding:" + s], "yellow") + "<span>" + SUREWORD[s] + "</span>", NODES.filter(function (n) { return n.sure === s; }).length); }).join("") +
     '<div class="sg-actions"><button type="button" class="sg-btn main" data-closefilters>Show items</button></div>';
@@ -227,10 +235,13 @@ function filtersOpen(open) {
   if (open) { drawFilters(); drawList(); $("filters").querySelector("input").focus(); } else $("openfilters").focus();
 }
 function changed() { drawList(); drawStart(); if (view === "item") drawItem(); if (view === "whole") { if (wholePick && !shows(BY[wholePick])) pick(null); paint(); } }
-function clearAll() { state.q = ""; state.kinds.clear(); state.sure.clear(); state.hideBad = false; $("search").value = ""; if (!$("filters").hidden) drawFilters(); changed(); }
+function clearAll() { state.q = ""; state.kinds.clear(); state.sure.clear(); state.clusters.clear(); state.hideBad = false; $("search").value = ""; if (!$("filters").hidden) drawFilters(); changed(); }
 
 /* ---- whole map ---- */
 var cv, cx, W = 0, H = 0, T = { x: 0, y: 0, k: 1, s: 1 }, fitK = 1, pointers = new Map(), moved = 0, pinch = null;
+var rafId = null, busy = false, settleTimer = null;
+function requestPaint() { if (rafId) return; rafId = requestAnimationFrame(function () { rafId = null; paint(); }); }
+function settle() { clearTimeout(settleTimer); settleTimer = setTimeout(function () { busy = false; requestPaint(); }, 140); }
 var PATHS = {}; Object.keys(SHAPE).forEach(function (k) { PATHS[k] = SHAPE[k].map(function (p) { return [p[0], new Path2D(p[1])]; }); });
 var SIZE = { question: 1.5, idea: 1.35, finding: 0.85, test: 1, maker: 0.85, source: 0.75, page: 0.8, book: 0.85, dataset: 0.8, task: 0.95 };
 function drawWhole() {
@@ -239,7 +250,7 @@ function drawWhole() {
     '<div class="stage"><canvas id="cv" tabindex="0" role="img" aria-label="Map of everything and how it links. The list holds the same things in words." aria-describedby="maphelp"></canvas>' +
     '<div class="zoom"><button type="button" class="sg-btn icon" data-zoom="1.5" aria-label="Zoom in" title="Zoom in">' + icon("add") + '</button><button type="button" class="sg-btn icon" data-zoom="0.667" aria-label="Zoom out" title="Zoom out">' + icon("line") + '</button></div><div class="picked" id="picked" role="status" hidden></div></div></div>';
   cv = $("cv"); cx = cv.getContext("2d");
-  cv.addEventListener("pointerdown", function (e) { cv.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.offsetX, e.offsetY]); if (pointers.size === 1) moved = 0; pinch = null; });
+  cv.addEventListener("pointerdown", function (e) { cv.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.offsetX, e.offsetY]); if (pointers.size === 1) moved = 0; pinch = null; busy = true; });
   cv.addEventListener("pointermove", function (e) {
     var p = pointers.get(e.pointerId); if (!p) return;
     var q = [e.offsetX, e.offsetY];
@@ -250,11 +261,11 @@ function drawWhole() {
       if (pinch) { T.x += m[0] - pinch.m[0]; T.y += m[1] - pinch.m[1]; zoomAt(d / pinch.d, m[0], m[1]); }
       pinch = { d: d, m: m }; moved = 99;
     }
-    paint();
+    requestPaint();
   });
-  var up = function (e) { var was = pointers.delete(e.pointerId); pinch = null; if (was && e.type === "pointerup" && moved < 8 && !pointers.size) tapAt(e.offsetX, e.offsetY); };
+  var up = function (e) { var was = pointers.delete(e.pointerId); pinch = null; if (!pointers.size) busy = false; if (was && e.type === "pointerup" && moved < 8 && !pointers.size) tapAt(e.offsetX, e.offsetY); requestPaint(); };
   cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
-  cv.addEventListener("wheel", function (e) { e.preventDefault(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.offsetX, e.offsetY); paint(); }, { passive: false });
+  cv.addEventListener("wheel", function (e) { e.preventDefault(); busy = true; zoomAt(Math.exp(-e.deltaY * 0.0015), e.offsetX, e.offsetY); requestPaint(); settle(); }, { passive: false });
   cv.addEventListener("keydown", function (e) {
     var s = 60, k = e.key;
     if (k === "ArrowLeft") T.x += s; else if (k === "ArrowRight") T.x -= s; else if (k === "ArrowUp") T.y += s; else if (k === "ArrowDown") T.y -= s;
@@ -291,21 +302,42 @@ function paint() {
   var col = { cyan: c("cyan"), yellow: c("yellow"), magenta: c("magenta"), ink: c("ink") }, night = c("night"), dim = c("dim");
   var d = window.devicePixelRatio || 1, near = new Set();
   if (wholePick) { near.add(wholePick); IN[wholePick].forEach(function (l) { near.add(l.from); }); OUT[wholePick].forEach(function (l) { near.add(l.to); }); }
-  var vis = {}; NODES.forEach(function (n) { vis[n.id] = shows(n); });
+  /* screen place and whether shown, worked out once and reused for lines, shapes and names */
+  var SX = {}, SY = {}, vis = {}, kx = T.k, ky = T.k * T.s, M = 60;
+  NODES.forEach(function (n) { var id = n.id, P = POS[id]; SX[id] = T.x + kx * P[0]; SY[id] = T.y + ky * P[1]; vis[id] = shows(n); });
+  var offLink = function (ax, ay, bx, by) { return (ax < -M && bx < -M) || (ax > W + M && bx > W + M) || (ay < -M && by < -M) || (ay > H + M && by > H + M); };
   cx.setTransform(d, 0, 0, d, 0, 0); cx.clearRect(0, 0, W, H);
-  LINKS.forEach(function (l) {
-    if (!vis[l.from] || !vis[l.to]) return;
-    var hot = wholePick && (l.from === wholePick || l.to === wholePick), a = at(l.from), b = at(l.to), s = TYPES[l.type][2];
-    cx.globalAlpha = hot ? 1 : wholePick ? 0.08 : 0.28;
-    cx.strokeStyle = s === "for" ? col.cyan : s === "against" ? col.magenta : s === "corrects" ? col.yellow : dim;
-    cx.lineWidth = hot ? 2.5 : 1; cx.setLineDash(s === "against" ? [6, 4] : []);
-    cx.beginPath(); cx.moveTo(a[0], a[1]); cx.lineTo(b[0], b[1]); cx.stroke();
-  });
-  cx.setLineDash([]);
+  if (wholePick) {
+    LINKS.forEach(function (l) {
+      if (!vis[l.from] || !vis[l.to]) return;
+      var ax = SX[l.from], ay = SY[l.from], bx = SX[l.to], by = SY[l.to]; if (offLink(ax, ay, bx, by)) return;
+      var hot = l.from === wholePick || l.to === wholePick, s = TYPES[l.type][2];
+      cx.globalAlpha = hot ? 1 : 0.08;
+      cx.strokeStyle = s === "for" ? col.cyan : s === "against" ? col.magenta : s === "corrects" ? col.yellow : dim;
+      cx.lineWidth = hot ? 2.5 : 1; cx.setLineDash(s === "against" ? [6, 4] : []);
+      cx.beginPath(); cx.moveTo(ax, ay); cx.lineTo(bx, by); cx.stroke();
+    });
+    cx.setLineDash([]);
+  } else {
+    /* with no one picked every line is the same width, so gather lines by look and stroke each group in one go */
+    var bkt = { for: new Path2D(), corrects: new Path2D(), other: new Path2D(), against: new Path2D() };
+    LINKS.forEach(function (l) {
+      if (!vis[l.from] || !vis[l.to]) return;
+      var ax = SX[l.from], ay = SY[l.from], bx = SX[l.to], by = SY[l.to]; if (offLink(ax, ay, bx, by)) return;
+      var s = TYPES[l.type][2], p = bkt[s === "for" ? "for" : s === "against" ? "against" : s === "corrects" ? "corrects" : "other"];
+      p.moveTo(ax, ay); p.lineTo(bx, by);
+    });
+    cx.globalAlpha = 0.28; cx.lineWidth = 1; cx.setLineDash([]);
+    cx.strokeStyle = col.cyan; cx.stroke(bkt.for);
+    cx.strokeStyle = col.yellow; cx.stroke(bkt.corrects);
+    cx.strokeStyle = dim; cx.stroke(bkt.other);
+    cx.strokeStyle = col.magenta; cx.setLineDash([6, 4]); cx.stroke(bkt.against); cx.setLineDash([]);
+  }
+  cx.globalAlpha = 1;
   NODES.forEach(function (n) {
     if (!vis[n.id]) return;
-    var p = at(n.id), r = radius(n); if (p[0] < -20 || p[1] < -20 || p[0] > W + 20 || p[1] > H + 20) return;
-    cx.save(); cx.globalAlpha = wholePick && !near.has(n.id) ? 0.3 : 1; cx.translate(p[0] - r, p[1] - r); cx.scale(r / 12, r / 12);
+    var px = SX[n.id], py = SY[n.id], r = radius(n); if (px < -20 || py < -20 || px > W + 20 || py > H + 20) return;
+    cx.save(); cx.globalAlpha = wholePick && !near.has(n.id) ? 0.3 : 1; cx.translate(px - r, py - r); cx.scale(r / 12, r / 12);
     var key = n.kind === "finding" ? "finding:" + n.sure : n.kind, P = PATHS[key];
     cx.fillStyle = night; cx.fill(P[0][1]);
     cx.strokeStyle = cx.fillStyle = col[KIND[n.kind].colour]; cx.lineWidth = 2.4; cx.lineJoin = "round";
@@ -314,19 +346,21 @@ function paint() {
     if (n.id === wholePick) { cx.setLineDash([]); cx.strokeStyle = col.cyan; cx.lineWidth = 2; cx.strokeRect(-4, -4, 32, 32); }
     cx.restore();
   });
-  /* names: the big ones always, the rest as you zoom in; none may cover another */
-  var boxes = [], zoom = T.k / fitK;
-  var rank = function (n) { return n.id === wholePick ? 0 : near.has(n.id) ? 1 : n.id === "q-main" ? 2 : n.overview ? 3 : n.kind === "question" ? 4 : n.kind === "idea" ? 5 : 6; };
-  cx.font = "700 13px " + st.getPropertyValue("--sg-font"); cx.textBaseline = "middle";
-  NODES.filter(function (n) { return vis[n.id] && (rank(n) < 5 || zoom > 2.2 || (n.kind === "idea" && zoom > 1.5)) && (!wholePick || near.has(n.id) || zoom > 2.2); }).sort(function (a, b) { return rank(a) - rank(b); }).forEach(function (n) {
-    var p = at(n.id), r = radius(n), t = n.name.length > 34 ? n.name.slice(0, 32).replace(/\s\S*$/, "") + "..." : n.name, w = cx.measureText(t).width;
-    if (p[0] < 0 || p[1] < 0 || p[0] > W || p[1] > H) return;
-    var x = p[0] + r + 5; if (x + w > W - 4) x = p[0] - r - 5 - w; if (x < 2) x = Math.max(2, Math.min(W - w - 4, p[0] - w / 2));
-    var y = p[1]; if (x < p[0] && x + w > p[0]) y += r + 10;
-    var b = [x - 3, y - 9, x + w + 3, y + 9];
-    if (boxes.some(function (q) { return b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; })) return;
-    boxes.push(b); cx.globalAlpha = 0.82; cx.fillStyle = night; cx.fillRect(b[0], b[1], w + 6, 18); cx.globalAlpha = 1; cx.fillStyle = col.ink; cx.fillText(t, x, y);
-  });
+  /* names: the big ones always, the rest as you zoom in; none may cover another. Left out mid-drag to stay smooth. */
+  if (!busy) {
+    var boxes = [], zoom = T.k / fitK;
+    var rank = function (n) { return n.id === wholePick ? 0 : near.has(n.id) ? 1 : n.id === "q-main" ? 2 : n.overview ? 3 : n.kind === "question" ? 4 : n.kind === "idea" ? 5 : 6; };
+    cx.font = "700 13px " + st.getPropertyValue("--sg-font"); cx.textBaseline = "middle";
+    NODES.filter(function (n) { return vis[n.id] && (rank(n) < 5 || zoom > 2.2 || (n.kind === "idea" && zoom > 1.5)) && (!wholePick || near.has(n.id) || zoom > 2.2); }).sort(function (a, b) { return rank(a) - rank(b); }).forEach(function (n) {
+      var px = SX[n.id], py = SY[n.id], r = radius(n), t = n.name.length > 34 ? n.name.slice(0, 32).replace(/\s\S*$/, "") + "..." : n.name, w = cx.measureText(t).width;
+      if (px < 0 || py < 0 || px > W || py > H) return;
+      var x = px + r + 5; if (x + w > W - 4) x = px - r - 5 - w; if (x < 2) x = Math.max(2, Math.min(W - w - 4, px - w / 2));
+      var y = py; if (x < px && x + w > px) y += r + 10;
+      var b = [x - 3, y - 9, x + w + 3, y + 9];
+      if (boxes.some(function (q) { return b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; })) return;
+      boxes.push(b); cx.globalAlpha = 0.82; cx.fillStyle = night; cx.fillRect(b[0], b[1], w + 6, 18); cx.globalAlpha = 1; cx.fillStyle = col.ink; cx.fillText(t, x, y);
+    });
+  }
   cx.globalAlpha = 1;
 }
 
@@ -388,6 +422,7 @@ document.addEventListener("click", function (e) {
   var b = e.target.closest("button, #shade"); if (!b) return; var s = b.dataset;
   if (b.id === "shade") filtersOpen(false);
   else if (s.go) go("#/item/" + s.go);
+  else if (s.cluster) { state.kinds.clear(); state.sure.clear(); state.clusters.clear(); state.clusters.add(s.cluster); state.q = ""; $("search").value = ""; if (!$("filters").hidden) drawFilters(); changed(); go("#/list"); }
   else if (s.hash) go(s.hash);
   else if (s.place === "list" && !phone.matches) { $("desk").classList.toggle("pane-hidden"); drawPlaces(); $("column").querySelector('[data-place="list"]').focus(); }
   else if (s.place) go(s.place === "map" ? "#/item/" + current : "#/" + s.place);
@@ -397,13 +432,13 @@ document.addEventListener("click", function (e) {
   else if (b.id === "openfilters") filtersOpen($("filters").hidden);
   else if ("closefilters" in s) filtersOpen(false);
   else if ("clear" in s) { clearAll(); if (!document.contains(b)) ($("filters").hidden ? $("search") : $("filters").querySelector("[data-clear]")).focus(); }
-  else if (s.off) { var o = s.off.split(":"); if (o[0] === "kind") state.kinds.delete(o[1]); else if (o[0] === "sure") state.sure.delete(o[1]); else state.hideBad = false; if (!$("filters").hidden) drawFilters(); changed(); $("search").focus(); }
+  else if (s.off) { var o = s.off.split(":"); if (o[0] === "kind") state.kinds.delete(o[1]); else if (o[0] === "sure") state.sure.delete(o[1]); else if (o[0] === "cluster") state.clusters.delete(o[1]); else state.hideBad = false; if (!$("filters").hidden) drawFilters(); changed(); $("search").focus(); }
   else if (b.id === "writeout") { state.all = !state.all; b.setAttribute("aria-pressed", state.all); drawList(); }
   else if (s.zoom) { zoomAt(+s.zoom, W / 2, H / 2); paint(); }
   else if (s.look) { var l = s.look.split(":"); LOOK[l[0]] = l[1]; try { localStorage.setItem("voynich-map-look", JSON.stringify(LOOK)); } catch (x2) { /* see above */ } applyLook(); drawSettings(); document.querySelector('[data-look="' + s.look + '"]').focus(); }
 });
 $("filters").addEventListener("change", function (e) {
-  var i = e.target; if (i.name === "bad") state.hideBad = !i.checked; else { var set = i.name === "kind" ? state.kinds : state.sure; if (i.checked) set.add(i.value); else set.delete(i.value); }
+  var i = e.target; if (i.name === "bad") state.hideBad = !i.checked; else { var set = i.name === "kind" ? state.kinds : i.name === "cluster" ? state.clusters : state.sure; if (i.checked) set.add(i.value); else set.delete(i.value); }
   changed();
 });
 var wait; $("search").addEventListener("input", function () { clearTimeout(wait); wait = setTimeout(function () { state.q = $("search").value.trim(); changed(); }, 120); });

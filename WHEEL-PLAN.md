@@ -223,7 +223,7 @@ No word is given a meaning, a sound or a translation, whatever the result. The r
 ## How to run it (only after the owner says yes)
 
 ```
-cd C:/projects/voynich
+cd voynich
 python -I src/wheel_real.py --part A
 python -I src/wheel_real.py --part C
 ```

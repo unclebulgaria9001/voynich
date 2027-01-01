@@ -331,8 +331,8 @@ Named by two models each, and not found in TRIED.csv, BACKLOG.md or ROUND15.md:
   `python -I tally.py`; one run of about a minute)
 - Counts: `results/gut/blind/tally.json`
 - Answers and key: `results/gut/blind/`
-- Structure: `C:\projects\voynich\data\structure\bifolios.tsv`, `C:\projects\voynich\results\sheet_structure.json`,
-  and `C:\projects\voynich\src\loader.py` (open pages only)
+- Structure: `voynich\data\structure\bifolios.tsv`, `voynich\results\sheet_structure.json`,
+  and `voynich\src\loader.py` (open pages only)
 
 ## Sources and credit
 

@@ -181,7 +181,7 @@ that test does not run. All pairs in R3 and R4 are on one page, so the program r
 Only after the owner's yes and once the go file exists:
 
 ```
-cd C:/projects/voynich
+cd voynich
 python -I src/flair_real.py --set real
 ```
 

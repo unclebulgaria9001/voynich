@@ -1,7 +1,7 @@
 """REVIEW3 exploratory: zodiac labels as a possible 'known list'. Counts only, no words printed.
 Unplanned, exploratory, not a finding."""
 import sys, random, itertools, collections
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load, glyphs
 pages = [p for p in load(which="all", reason="REVIEW3: zodiac label overlap and neighbour likeness (counts only)") if p.section == "zodiac"]
 def ed(a, b):

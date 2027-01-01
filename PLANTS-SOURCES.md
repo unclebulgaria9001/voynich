@@ -8,7 +8,7 @@ We collected 916 proposals from 15 groups of sources. On average a page has abou
 
 Sources agree far less often than they differ. On 24 pages, two or more unrelated sources name the same species. On 24 more, they agree only on the genus (the plant's group, such as "a mint"). **The other 78 or so herbal pages have no agreement at all.**
 
-**This is data gathering only.** No word in the manuscript is given a meaning here. The files are in `C:\projects\voynich\data\plants\`: `candidates.tsv` (all proposals), `names.tsv` (old names for the main candidates) and `README.md` (every source and its terms).
+**This is data gathering only.** No word in the manuscript is given a meaning here. The files are in `voynich\data\plants\`: `candidates.tsv` (all proposals), `names.tsv` (old names for the main candidates) and `README.md` (every source and its terms).
 
 ## What "agree" means here
 

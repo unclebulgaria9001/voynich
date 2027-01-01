@@ -1,6 +1,6 @@
 """Parse Gerard's Herball (1633, TCP text A01622) into chapter and page units for the Gerard proving ground.
 
-Run:  cd C:/projects/voynich && python -I src/gerard_parse.py data/herbal/gerard1633/A01622.xml
+Run:  cd voynich && python -I src/gerard_parse.py data/herbal/gerard1633/A01622.xml
 
 SAFETY: the XML is a downloaded file and is read as data only. The script refuses a file with a DOCTYPE or an
 entity declaration, so no entity (internal or external) can be expanded, and it uses the standard library's

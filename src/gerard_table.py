@@ -1,6 +1,6 @@
 """Gerard proving ground: gather the step results into the degradation tables (GERARD-PROOF.md).
 
-Run:  cd C:/projects/voynich && python -I src/gerard_table.py
+Run:  cd voynich && python -I src/gerard_table.py
 Reads results/gerard_step_<step>.json and results/gerard_size_<step>.json; writes results/gerard_table.json and
 prints the tables as Markdown.
 """

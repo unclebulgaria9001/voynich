@@ -18,7 +18,7 @@ Fresh code, not imports of under_run.py / geometry_run.py, so a slip in either o
   D. The fade with distance, per eligible word (the old curve was a raw count, and fewer words have 8 lines above them
      than 1, so a raw count falls with distance even with no copying).
 
-    cd C:/projects/voynich && python -I src/under2_repro.py
+    cd voynich && python -I src/under2_repro.py
 """
 import csv
 import json
@@ -32,7 +32,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from loader import ROOT, glyphs, held_back_leaves, leaf_of, load
 
-MAP = Path("C:/projects/voynich-gaps/open")
+MAP = Path("voynich-gaps/open")
 SEED = 20261227
 OUT = ROOT / "results" / "under2_repro.json"
 

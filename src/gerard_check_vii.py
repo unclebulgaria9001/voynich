@@ -2,7 +2,7 @@
 claim A with rule L3 passed. Is that one unlucky shuffle, or does the chance test run too small p values when the
 same label word repeats on one unit (labels moving together in the book, but one by one in the shuffle)?
 
-Run:  cd C:/projects/voynich && python -I src/gerard_check_vii.py
+Run:  cd voynich && python -I src/gerard_check_vii.py
 Ten different text shuffles (seeds 1 to 10), 500 label shuffles each, for A_chap and A_page under rules L1 and L3.
 Writes results/gerard_check_vii.json.
 """

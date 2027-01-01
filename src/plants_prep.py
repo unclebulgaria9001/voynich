@@ -4,7 +4,7 @@ Inputs (text extracted from web pages, saved in data/plants/raw/):
   sh_all.txt    - Edith Sherwood's "The Voynich Botanical Plants" pages (one line per folio entry)
   velinska.txt  - Ellie Velinska's "The Voynich Manuscript: Plant ID List" blog post
 Outputs: data/plants/raw/sherwood.tsv and data/plants/raw/velinska.tsv
-Run: cd C:/projects/voynich && python -I src/plants_prep.py
+Run: cd voynich && python -I src/plants_prep.py
 """
 import html
 import re

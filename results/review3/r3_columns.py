@@ -1,7 +1,7 @@
 """REVIEW3 exploratory: the columns of single signs (f49v, f66r, f76r) and the f57v rings. Counts only.
 Unplanned, exploratory, not a finding."""
 import sys, random, collections
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load, glyphs
 pages = {p.name: p for p in load(which="all", reason="REVIEW3: single-sign columns and f57v rings, order and repeats (counts only)", extras=True)}
 allp = list(pages.values())

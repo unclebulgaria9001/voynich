@@ -1,6 +1,6 @@
 """Dry run of HELDBACK-PLAN.md on FAKE held-back sets drawn from OPEN pages only. No held-back page is touched.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/heldback_dryrun.py power 1 8        # fake sets with seeds 1..8, full pipeline (primaries and secondaries)
     python -I src/heldback_dryrun.py null 101 108     # null fakes: each primary on its own boundary or shuffled copy
     python -I src/heldback_dryrun.py summary          # power and false-alarm table -> results/heldback_dryrun.json

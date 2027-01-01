@@ -1,6 +1,6 @@
 """FLAIR-PLAN.md step 4: the frozen one-time program for the tests that may run after the proof (FLAIR-PROOF.md).
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/flair_real.py --set fake --seed 1 --mode null     # CHECK ONLY: made-up column and made-up lines
     python -I src/flair_real.py --set fake --seed 1 --mode power    # CHECK ONLY: the same with every effect put in
     python -I src/flair_real.py --set real                          # THE run. Once. Only after the owner's yes.

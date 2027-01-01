@@ -4,7 +4,7 @@ Open pages only (loader.load()). No shuffles, no tests: rates per 1,000 words on
 against the rest of the open pages, and label-line shares against paragraph-line shares.
 These counts were chosen after reading the claims, so they are leads, not tests.
 
-Run:  cd C:/projects/voynich && python -I <this file>
+Run:  cd voynich && python -I <this file>
 Writes picword.json beside this file.
 """
 import json
@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load  # noqa: E402
 
 OUT = Path(__file__).with_name("picword.json")

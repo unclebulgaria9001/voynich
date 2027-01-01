@@ -1,6 +1,6 @@
 """HELDBACK2 proof on fake held-back sets, drawn from OPEN leaves only (HELDBACK2-PLAN.md).
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/heldback2_fake.py --open-effects                 # each statistic on all open pages (the open size)
     python -I src/heldback2_fake.py --mode power --start 1 --count 25
     python -I src/heldback2_fake.py --mode null  --start 101 --count 25

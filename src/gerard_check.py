@@ -1,6 +1,6 @@
 """Gerard proving ground: checks that the light re-implementations give the same numbers as the project's own code.
 
-Run:  cd C:/projects/voynich && python -I src/gerard_check.py
+Run:  cd voynich && python -I src/gerard_check.py
   1. gerard_core.test_A_typed against recipe_core.test_A_page, rule L1, plain book, chapters as pages, 500 shuffles.
   2. The picrec Q1 statistic in gerard_core (q1_mc) against picrec_core.Q1 on 4 blocks: same observed value, and
      the exact p from picrec_core.Q1 close to the random-rearrangement p.

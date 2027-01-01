@@ -1,6 +1,6 @@
 """Pick the four reserve leaves that stay sealed after the one-time held-back run (HELDBACK-PLAN.md, decision 4).
 
-    cd C:/projects/voynich && python -I src/heldback_select.py
+    cd voynich && python -I src/heldback_select.py
 
 Reads NAMES ONLY: the leaf names and group counts in data/holdout.json. It never calls the loader on held-back
 pages and never opens the transliteration file.

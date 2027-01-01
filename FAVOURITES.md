@@ -359,7 +359,7 @@ code-book message from a meaningless text.
 
 ## Files
 
-All in `C:\projects\voynich`.
+All in `voynich`.
 
 - `results/favourites_plan.json`: every choice, written before the results. (Note added 26 December 2026: this file
   still has the first wording of the page-set keep, which let spare copies move across sections. That null was

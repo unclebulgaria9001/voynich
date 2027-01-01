@@ -1,6 +1,6 @@
 """HELDBACK2 options: how much would the sheet test (H1a) gain from also opening the reserve leaves (option 3)?
 
-    cd C:/projects/voynich && python -I src/heldback2_option3.py
+    cd voynich && python -I src/heldback2_option3.py
 
 The reserve leaves f49 and f51 (herbal A) would add 2 sheets with an open partner in blocks of 4 open leaves
 (f56 and f54 in gathering 7); f8 (partner f1 is mixed) and f48 (partner f41, scribe 5, alone in its block) would add

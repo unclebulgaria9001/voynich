@@ -1,6 +1,6 @@
 # Counter two - notes
 
-## Images used (all in C:\projects\voynich\data\images)
+## Images used (all in voynich\data\images)
 - 160_88r.jpg (page 88r)
 - 161_88v_and_89r.jpg (three panels: 88v on the left, then two parts of the 89r spread: middle page and the fold-out half on the right)
 - 162_89v_part.jpg (right page of that spread, page number 89 visible)
@@ -36,5 +36,5 @@ Strict list is in the JSON. Only one is medium (88r row 3 plant 2 and 89r fold-o
 
 ## Files
 Opened: only the six images listed above (full photographs reduced, plus crops I made in results\blindcount\scratch_two). Listed the image folder. Wrote counter_two.json, this file and the scratch crops, plus a helper script in the session scratchpad (outside the project) that wrote the JSON.
-Did not open: any transcription, any .md or text file in C:\projects\voynich, any result, plan or source code, anything in results\blindcount from another counter, anything on the internet, any photograph of folios 99 or 102.
+Did not open: any transcription, any .md or text file in voynich, any result, plan or source code, anything in results\blindcount from another counter, anything on the internet, any photograph of folios 99 or 102.
 No git was used, nothing was edited outside results\blindcount.

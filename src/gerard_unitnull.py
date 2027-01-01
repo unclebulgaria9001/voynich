@@ -8,7 +8,7 @@ word, in their own unit's text), but the chance test hands each unit another uni
   A_chap: chapter texts moved among the labelled chapters; A_row: chapter texts moved among the chapters of the same
   block; A_page: page texts moved among the labelled printed pages. 999 moves. Found if p <= 0.05 / 7.
 
-Run:  cd C:/projects/voynich && python -I src/gerard_unitnull.py
+Run:  cd voynich && python -I src/gerard_unitnull.py
 Writes results/gerard_unitnull.json.
 """
 import json

@@ -1,6 +1,6 @@
 """Round 32, step 1: make cipher books with two makers' own programs, and prove by program how well each reads back.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/round32_make.py lexxx      # Lexxx-Pro's cipher, with and without its line reset
     python -I src/round32_make.py coforfe    # Carlos Ortega's cipher and its variants, and the ordinary Naibbe cipher
     python -I src/round32_make.py list       # fingerprints -> data/outside/fakebooks32/list.json

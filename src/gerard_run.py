@@ -1,6 +1,6 @@
 """Gerard proving ground: run every test at one degradation step on the whole book (GERARD-PROOF.md).
 
-Run:  cd C:/projects/voynich && python -I src/gerard_run.py <step>      (step: i ii iii iv v4 v3 vi vii)
+Run:  cd voynich && python -I src/gerard_run.py <step>      (step: i ii iii iv v4 v3 vi vii)
 Writes results/gerard_step_<step>.json. Reads only data/herbal/gerard1633_parsed.json; never the manuscript.
 """
 import json

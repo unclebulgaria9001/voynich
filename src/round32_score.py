@@ -1,6 +1,6 @@
 """Round 32, step 2: ask the line habit of real ciphers. Nothing here reads the manuscript.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/round32_score.py proof                # known books only -> results/round32_proof.json
     python -I src/round32_score.py --run-round-32-once  # THE run. Only after ROUND32-PLAN.md is published
 

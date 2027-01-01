@@ -2,7 +2,7 @@
 Unplanned, exploratory, not a finding. Prints counts and unit kinds only, never Voynich words
 (single-sign column entries are shown only as lengths)."""
 import sys, collections
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load, glyphs
 pages = load(which="all", reason="REVIEW3: kinds of unit, key-like places, paragraph-end units (counts only)", extras=True)
 kinds = collections.Counter(l.kind for p in pages for l in p.lines)

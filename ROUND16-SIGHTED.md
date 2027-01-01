@@ -484,14 +484,14 @@ name it, but Sonnet 4.6 said it was leaning on background reading, and Haiku 4.5
 
 ## Files
 
-- Scripts (run as `cd C:/projects/voynich && python -I <script>`; each runs in a few seconds):
+- Scripts (run as `cd voynich && python -I <script>`; each runs in a few seconds):
   `results/gut/sighted/picword.py` (picture-word counts),
   `results/gut/sighted/pagecheck.py` (page-claim counts),
   and `results/gut/sighted/dump.py` (prints a page's typed
   lines with their kinds).
 - Counts: `picword.json` and `pagecheck.json` in the same folder.
 - Answers and brief: `results/gut/sighted/`
-- The blind half: `C:\projects\voynich\ROUND16-BLIND.md`; the round as a whole: `C:\projects\voynich\ROUND16.md`.
+- The blind half: `voynich\ROUND16-BLIND.md`; the round as a whole: `voynich\ROUND16.md`.
 - One slip to record: while looking up what the label codes `Lc` and `Lf` mean, I searched the raw transliteration
   file directly once, against the project rule. The output showed one line each from two held-back leaves (f6r and
   f8r). Nothing from them was used or kept. All counts above come from `load()`, open pages only.

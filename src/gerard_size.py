@@ -1,6 +1,6 @@
 """Gerard proving ground: the same tests on draws the size of the manuscript's recipe-page tests (GERARD-PROOF.md).
 
-Run:  cd C:/projects/voynich && python -I src/gerard_size.py <step>      (step: i ii iii iv v4 v3 vi vii)
+Run:  cd voynich && python -I src/gerard_size.py <step>      (step: i ii iii iv v4 v3 vi vii)
 Writes results/gerard_size_<step>.json.
 
 For each of 100 draws (the same draws at every step), rules L1 and L2 (one label a woodcut, as in the manuscript):

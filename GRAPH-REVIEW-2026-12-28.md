@@ -1,6 +1,6 @@
 # Review of the graph, 28 December 2026
 
-*An outside read of the tables in `model/` of the Voynich repository (public copy in the scratchpad `vpub` folder, working copy in `C:\projects\voynich`). Read-only. No manuscript text was read. No count was made on `lines.tsv`, `blocks.tsv` or `ink.tsv`; I did not open them. No word is given a meaning.*
+*An outside read of the tables in `model/` of the Voynich repository (public copy in the scratchpad `vpub` folder, working copy in `voynich`). Read-only. No manuscript text was read. No count was made on `lines.tsv`, `blocks.tsv` or `ink.tsv`; I did not open them. No word is given a meaning.*
 
 ## The answer first
 

@@ -13,7 +13,7 @@
   "share": "middle of the word in signs, divided by the line's total signs (0 = left edge, 1 = right edge)",
   "index_left": "word number from the left",
   "index_right": "word number from the right",
-  "pixel": "middle of the word's box on the photograph (glyph map, C:/projects/voynich-gaps/open/words.tsv), signs re-split with loader.glyphs; only lines the map covers"
+  "pixel": "middle of the word's box on the photograph (glyph map, voynich-gaps/open/words.tsv), signs re-split with loader.glyphs; only lines the map covers"
  },
  "offset_bins": {
   "share": "|source - target| in [0,0.05) [0.05,0.15) [0.15,0.25) [0.25,0.35) [0.35,0.5) [0.5,1]",

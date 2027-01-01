@@ -1,6 +1,6 @@
 """Round 29, step 3: ask the frozen checks of made-up books. Nothing here reads the manuscript.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/fakebooks_score.py --run-round-29-once        # THE run. Only after ROUND29-PLAN.md is published
 
 The checks themselves are not written here. They are imported unchanged from the two held-back plans' frozen programs

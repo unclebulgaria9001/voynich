@@ -1,6 +1,6 @@
 """Round 29, step 2: prove the scoring program on known books only.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/fakebooks_proof.py            # -> results/round29_proof.json
 
 1. The wrapper gives the recorded values on the recorded made-up books of the two held-back plans. Those books are open

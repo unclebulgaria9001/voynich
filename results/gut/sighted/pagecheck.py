@@ -1,7 +1,7 @@
 """Round 16, sighted half: plain counts used to check the models' close readings of single pages.
 
 Open pages only (loader.load()). Plain counts, no tests. Run:
-    cd C:/projects/voynich && python -I <this file>
+    cd voynich && python -I <this file>
 Writes pagecheck.json beside this file.
 """
 import json
@@ -10,7 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load, glyphs  # noqa: E402
 
 pages = {p.name: p for p in load()}

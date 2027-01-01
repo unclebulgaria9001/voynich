@@ -56,6 +56,24 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 AI did all of this. No person has checked it.
 
+### Later on 2 January: no key on the labels, the writing order from the ink, and a faster map
+
+**No key on the labels.** The short words beside the drawings follow partly their own spelling rules, so we searched them hard: a marker plus a name, a counter or place code, a describing code tied to the drawing, a squeezed form of the text nearby, and more. Each was first proved on made-up labels with a planted key, then every alarm was drilled against many fresh copies that carry the labels' own habits.
+
+- Of 2,408 figures on the book, 245 beat every copy, where luck alone gives about 120. Not one survived drilling.
+- The "neighbouring labels look alike" signal is the known next-door habit at the book's own rate, not a counter code.
+- A describing code (a slot for "flower or no flower") beats its matched copies but not the best copy in its group. A near-miss, not a lead, worth another look when the drawing notes are sharper.
+
+**The writing order can be partly read from the ink.** Where the ink fades and then jumps darker, the pen was refilled, which marks how much was written in one go. On made-up pages the method got the order right 98 times in 100.
+
+- On the book, 70 pages show a clear fade-then-dip rhythm, so there the reading path is the writing path.
+- 9 pages show the text bending around a drawing, so the drawing was on the page first.
+- This feeds a later study of how the scribe's habits change through the real writing order.
+
+**A faster, clearer map.** The map now groups its 1,153 things into eight plain topics you can open one at a time, pans about three times faster on a phone, and comes with a short written outline ([graph/MAP.md](graph/MAP.md)) and a small machine-readable file for tools to load.
+
+AI did all of this. No person has checked it.
+
 ### Later on 2 January: nine methods of the 1400s, and a tool that peels and attacks
 
 **None of nine period methods makes a book like this one.** This used made-up books only: 297 of them, each about as long as the manuscript, judged on 14 figures we know about the real book. The pass rule was written first.
@@ -75,6 +93,8 @@ Every method fails at the same wall. The book has two pairs of traits that no ma
 2. A word list that adds nothing, yet stretches of 12 signs that repeat often.
 
 So the book reuses whole stretches without a fixed vocabulary. A writer built to do just that is the next one to make.
+
+**The tool is now built and checked on made-up books** (not yet run on the real book). It found planted messages, threw out a false alarm, and in one test the key-hunt step read an enciphered Latin book that the judge had flagged: the whole loop working. A card with holes was found down to 6 holes in 96. One honest limit held: a card whose other holes are filled from the same word list is invisible, and the tool said so.
 
 ![The tool: peel, cut, attack. Six numbered parts: what goes in, peel, cut, attack, judge and go round again, and how it runs.](docs/peel-attack-tool.png)
 

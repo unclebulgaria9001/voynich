@@ -80,7 +80,7 @@ A gathering of 4 sheets, seen from the top edge (leaves numbered in reading orde
 
 ## The frozen command
 
-From the project's top folder (`C:\projects\voynich`):
+From the project's top folder (`voynich`):
 
 ```
 python -I src/sheet_real.py

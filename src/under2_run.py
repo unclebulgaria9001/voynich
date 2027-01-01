@@ -8,7 +8,7 @@ the sideways offset between them and bin it. Nulls move the words of the source 
 of pairs is the same in the data and in every draw; only where the pairs sit changes. "Directly under" = more pairs in
 the zero-offset bin than the null gives.
 
-    cd C:/projects/voynich && python -I src/under2_run.py
+    cd voynich && python -I src/under2_run.py
 """
 import csv
 import json
@@ -25,7 +25,7 @@ from under2_repro import one_sign
 
 PLAN = json.loads((ROOT / "results/under2_plan.json").read_text(encoding="utf-8"))
 SPLIT = json.loads((ROOT / "data/tie_split.json").read_text(encoding="utf-8"))
-MAP = Path("C:/projects/voynich-gaps/open")
+MAP = Path("voynich-gaps/open")
 SEED = PLAN["seed"]
 DRAWS = 2000
 PLANT_DRAWS = 500

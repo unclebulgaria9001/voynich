@@ -28,7 +28,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from loader import ROOT, held_back_leaves, leaf_of, load
 
-MAP = Path("C:/projects/voynich-gaps/open")
+MAP = Path("voynich-gaps/open")
 IMAGES = ROOT / "data" / "images"
 ENDS = {("a", "i", "n"): 1, ("a", "i", "i", "n"): 2, ("a", "i", "i", "i", "n"): 3}     # typed count of i
 

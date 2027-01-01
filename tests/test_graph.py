@@ -125,9 +125,23 @@ class Outputs(unittest.TestCase):
         self.assertNotRegex(self.html, r"@import|fetch\(|XMLHttpRequest|url\((?!data:)")
         self.assertIn("default-src 'none'", self.html)
 
+    def test_the_summary_is_in_step_with_the_graph(self):
+        on_disk = json.loads((GRAPH / "map.summary.json").read_text(encoding="utf8"))
+        self.assertEqual(on_disk, build.summary(self.g), "run python graph/build.py")
+        ids = {n["id"] for n in self.g["nodes"]}
+        self.assertEqual({n["id"] for n in on_disk["nodes"]}, ids)
+        clustered = set()
+        for c in on_disk["clusters"]:
+            clustered |= set(c["nodes"])
+        self.assertEqual(clustered, ids, "every thing is in exactly one topic")
+        self.assertEqual(sum(len(c["nodes"]) for c in on_disk["clusters"]), len(ids))
+
+    def test_the_outline_is_in_step_with_the_graph(self):
+        self.assertEqual((GRAPH / "MAP.md").read_text(encoding="utf8"), build.map_md(self.g) + "\n", "run python graph/build.py")
+
     def test_nothing_private_in_what_is_published(self):
         for name in ("index.html", "graph.json", "README.md", "build.py", "parts/page.js", "parts/page.css",
-                     "parts/page.html", "parts/styleguide.css"):
+                     "parts/page.html", "parts/styleguide.css", "map.summary.json", "MAP.md"):
             text = (GRAPH / name).read_text(encoding="utf8")
             self.assertNotRegex(text, r"(?i)\b[a-z]:\\(users|projects)|/c/projects|laptop|the owner", name)
 

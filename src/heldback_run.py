@@ -1,7 +1,7 @@
 """The one-time held-back run (HELDBACK-PLAN.md). One command computes every primary claim and the secondary list
 on one set of pages and writes ONE results file.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/heldback_run.py --set open                 # reproduce the published open-page numbers (table)
     python -I src/heldback_run.py --set fake --seed 3        # a fake held-back set drawn from OPEN pages
     python -I src/heldback_run.py --set real --open-heldback-once      # THE run. Once. See the guards below.

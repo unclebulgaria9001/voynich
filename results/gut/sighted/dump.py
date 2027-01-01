@@ -1,6 +1,6 @@
 import sys
 sys_ = __import__("sys"); sys_.stdout.reconfigure(encoding="utf-8", errors="replace")
-sys.path.insert(0, "C:/projects/voynich/src")
+sys.path.insert(0, "voynich/src")
 from loader import load
 pages = load()
 want = sys.argv[1:]

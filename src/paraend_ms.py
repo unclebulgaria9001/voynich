@@ -99,7 +99,7 @@ def ink_measure():
     the map get an ink width; a paragraph counts if its last line and at least two non-final lines have one."""
     import csv
     box = {}
-    with Path("C:/projects/voynich-gaps/open/words.tsv").open(encoding="utf-8", newline="") as f:
+    with Path("voynich-gaps/open/words.tsv").open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t"):
             if r["ink_x0"] and r["ink_x1"]:
                 box[(r["locus"], int(r["word"]))] = (int(r["ink_x0"]), int(r["ink_x1"]))

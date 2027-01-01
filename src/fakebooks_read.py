@@ -1,6 +1,6 @@
 """Round 29, step 1: make other people's made-up books, and our two known books, in the shape our frozen code takes.
 
-    cd C:/projects/voynich
+    cd voynich
     python -I src/fakebooks_read.py layout                      # the empty page shape: no word of the manuscript
     python -I src/fakebooks_read.py linemaker2 --seeds 5
     python -I src/fakebooks_read.py latin

@@ -2,7 +2,7 @@
 
 ## Images used
 
-All from `C:\projects\voynich\data\images`. The file names were the only guide to which folio each shows.
+All from `voynich\data\images`. The file names were the only guide to which folio each shows.
 
 - `160_88r.jpg`: one page (88r).
 - `161_88v_and_89r.jpg`: three panels. Left = 88v, middle = 89r first part, right = 89r second part (fold-out).
@@ -16,7 +16,7 @@ No photograph of folio 99 or 102 was in the folder, so none was opened.
 
 ## How I looked
 
-I made smaller copies and close-up crops in `C:\projects\voynich\results\blindcount\scratch_one` (Python with the PIL image library). I read the crops by eye.
+I made smaller copies and close-up crops in `voynich\results\blindcount\scratch_one` (Python with the PIL image library). I read the crops by eye.
 
 For four text blocks I zoomed in on the left edge to count lines one by one (100v, the lower block of 101r, 101v, and the 89v-part columns).
 
@@ -54,8 +54,8 @@ I found no pair I would rate medium or high. Five low-confidence pairs are in th
 
 ## Files opened and not opened
 
-- Opened: the folder listing of `C:\projects\voynich\data\images` (names only, filtered for 88, 89, 100 and 101), and the seven image files listed above.
+- Opened: the folder listing of `voynich\data\images` (names only, filtered for 88, 89, 100 and 101), and the seven image files listed above.
 - Written: my own scratch crops, the scripts `crop.py`, `lines.py` and `build.py` in `scratch_one`, `counter_one.json`, and this notes file.
-- Not opened: any other file in `C:\projects\voynich` or elsewhere. That means no transcription, no .md file, no results, no plans, no source code, no notes, and nothing else in `results\blindcount`. I did not read the other counter's output.
+- Not opened: any other file in `voynich` or elsewhere. That means no transcription, no .md file, no results, no plans, no source code, no notes, and nothing else in `results\blindcount`. I did not read the other counter's output.
 - No internet access and no git.
 - I did not try to read any writing. The only use I made of writing was "is there a word here" and counting lines. The small numbers at the page corners were seen but not used; I took the folio guesses from the file names.

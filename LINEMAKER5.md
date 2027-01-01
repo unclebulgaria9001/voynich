@@ -230,7 +230,7 @@ What this round adds (first half only):
 
 ## Files
 
-All in `C:\projects\voynich`.
+All in `voynich`.
 
 - `src/line5_make.py`: version 5, with each addition as a flag, and the counting of its settings.
 - `src/line5_run.py`: counting, making, scoring and the summary (`count`, `book`, `score <variant> <from> <to>`,
