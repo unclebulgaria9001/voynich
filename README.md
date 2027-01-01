@@ -13,7 +13,41 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
-## Where things stand, 29 December 2026
+## Where things stand, 31 December 2026
+
+**Nobody has read this book, and neither have we.** On this day we worked backwards from the book itself: take away one layer of pattern, look at what is left, choose the next layer from that. Details: [OBJECTIVE.md](OBJECTIVE.md). All of it is exploration by AI models, without pass marks, except where a plan is named.
+
+**How the text is built**
+
+- The building block is the single sign, not the word. About 25 signs carry the text.
+- One rule explains most of it: each sign leans on the two before it. That takes 28 of the 39.6 bits of surprise in a word.
+- A list of the book's words adds nothing to that rule. In 46 readable books it always adds something.
+- The book's ordinary-looking word counts come out of the sign rule alone, so they do not show a real stock of words.
+- The spaces are real boundaries. Wider gaps cut more cleanly. We found no hidden marker.
+- The two writing styles are one system: the same signs in the same roles, with different habits.
+- Copying a nearby word explains little: 1.5 to 4 words in 100.
+
+**Message or no message**
+
+- It is not a plain walk through a table of signs. With the spaces taken out, the sign three back still helps a little (0.0146 bits a sign). Walks give none, even with drifting tables and copying.
+- It is not the cipher we built, where each letter is a short run of signs. That cipher's memory is as long as a letter. The book's is as long as a word.
+- What is still unexplained is word order inside a line: about a quarter of a bit a word, a similar amount to plain Latin. Shuffle the words inside each line and it is gone.
+- Long words stand beside long words. In Latin it is the other way round.
+- Hard pages share a sheet of parchment, so the text follows how the book was made.
+- Labels have partly their own sign table, and labels next to each other look alike.
+
+**Ruled out or unlikely after this day**
+
+| What | Why |
+|---|---|
+| One fixed table from word parts to Latin letters | Round 65, plan first, run once: no key ([ROUND65-RESULT.md](ROUND65-RESULT.md)) |
+| Wheels, code books, one sign for each letter | None gives the book's figures on made-up books |
+| Shortened Latin | Its words hold 20 times more memory than the book's |
+| A match to a language | The book is no nearer to any language than noise from its own sign table |
+
+**Still open:** is the word order meaning, or a writer's habit of leaning on the word just written? A no-message writer of that kind is being built. If it gives the same figures, they say nothing about a message.
+
+## Where things stood, 29 December 2026
 
 **Nobody has read this book, and neither have we.** We cannot tell a hidden message from writing with no message. What we can do is
 rule out hiding places, one at a time.

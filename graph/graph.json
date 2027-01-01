@@ -15066,7 +15066,7 @@
    "where": [
     "OBJECTIVE.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-loop",
@@ -15076,7 +15076,7 @@
    "where": [
     "OBJECTIVE.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "t-run65",
@@ -15090,6 +15090,218 @@
    ],
    "where": [
     "ROUND65-RESULT.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-unit-sign",
+   "kind": "finding",
+   "name": "The building block is the single sign",
+   "text": "Joining signs into longer units made the text harder to foresee, except for four pairs. A walk on the sign table shows the same.",
+   "number": "about 25 units: 21 common signs and 4 joined pairs",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-spaces-real",
+   "kind": "finding",
+   "name": "The spaces are real boundaries",
+   "text": "A space cuts nine tenths of the tie between signs; decoy spaces in made-up ciphers do not. Wider gaps cut more cleanly. No hidden marker was found.",
+   "number": "tie left across a space 0.18 bits, inside a word 1.67; decoys 0.60 and 0.86",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-styles-one",
+   "kind": "finding",
+   "name": "The two writing styles are one system",
+   "text": "The same signs in the same roles. Re-naming the signs of one style does not bring it nearer to the other. Their habits differ.",
+   "number": "one style's table costs the other 1.8 to 2.8 bits a word",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-copy-small",
+   "kind": "finding",
+   "name": "Copying a nearby word explains little",
+   "text": "With every kind of change weighted, few words are best explained as a copy of a neighbour.",
+   "number": "1.5 to 4 words in 100; 0.02 bits a word",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-third-real",
+   "kind": "finding",
+   "name": "A faint memory of the third sign back is real",
+   "text": "With spaces removed, the sign three back helps to foresee the next one. Walks with drifting tables and copying give none. The made-up run ciphers give more, and theirs is as long as a letter; the book's is as long as a word.",
+   "number": "0.0146 bits a sign; walks 0.0001 to 0.0009; nine run ciphers 0.022 to 0.089",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-order-line",
+   "kind": "finding",
+   "name": "The unexplained part is word order inside a line",
+   "text": "Three figures fixed on made-up books put the book on the cipher side twice and in between once, two by a hair. All three fall to the level of a walk when the middle words of each line are shuffled.",
+   "number": "about a quarter of a bit a word, a similar amount to plain Latin",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-long-long",
+   "kind": "finding",
+   "name": "Long words stand beside long words",
+   "text": "In every Latin text counted, long stands beside short. The length of the word before still gives no bits once layout is allowed for.",
+   "number": "20 steps above chance",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-hard-sheet",
+   "kind": "finding",
+   "name": "Hard pages share a sheet of parchment",
+   "text": "Pages that are hard to foresee go together when they are two leaves of one sheet, not when they are next in reading order. Hard words stand beside hard words, up to the line end.",
+   "number": "one sheet 0.39 against 0.16 by chance; next pages on other sheets 0.02",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-labels-own",
+   "kind": "finding",
+   "name": "Labels have partly their own sign table",
+   "text": "Labels are harder to foresee from the running text than its own words of the same length. Half of the labels foresee the other half better than the running text does. Labels next to each other look alike.",
+   "number": "17.0 against 12.3 bits a word; alike 9.2 against 6.2 in 100",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-nolang-walk",
+   "kind": "finding",
+   "name": "No nearer to a language than its own noise",
+   "text": "The stream of signs is nearest to letters, not syllables, but a walk on the sign table is just as near. One sign gives away the next far more than letters do.",
+   "number": "5.0 spreads from the nearest letter stream, the walk 5.2; two languages are 4.5 apart",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-two-makers",
+   "kind": "finding",
+   "name": "On made-up books only two makers give the book's figures",
+   "text": "A walk on a table of signs, and a cipher that writes each letter as a short run of signs with spaces put in by rule. Spaces at real word ends, one sign a letter, a code book, plain copying and 48 fair books never did.",
+   "number": "walk 6 of 6; run cipher 9 of 72; 144 books",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-leaner82",
+   "kind": "task",
+   "name": "Round 82: a no-message writer who leans on the word before",
+   "text": "Can a writer with no message, drawing from the page's stock and tilted by the last word, give the book's word-order figures? If yes, they say nothing about a message.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-labels-drawings",
+   "kind": "task",
+   "name": "A list of which label belongs to which drawing part",
+   "text": "Labels sit next to drawings and have their own table. A list made from the page photographs would give something outside the text to test against.",
+   "where": [
+    "README.md"
+   ],
+   "state": "planned"
+  },
+  {
+   "id": "t-loop",
+   "kind": "test",
+   "name": "Two loops of working backwards from the book",
+   "text": "Exploration without marks, 24 turns by an AI model: take away a layer, look at what is left, choose the next layer from that. About 1,770 figures counted on the book, so about 90 would look special by luck.",
+   "result": "No language and no key. The unit is the single sign; the spaces are real; what is unexplained is word order inside a line.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "OBJECTIVE.md",
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-round81",
+   "kind": "test",
+   "name": "Round 81: which makers give the book's word-list figures?",
+   "text": "Made-up books only, rule written first: 144 books from walks, ciphers, code books, copying and fair fakes.",
+   "result": "Only a walk on a sign table (6 of 6) and a run cipher with spaces by rule (9 of 72) gave them.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "README.md"
    ],
    "status": "ok"
   }
@@ -28606,6 +28818,192 @@
    "type": "uses",
    "to": "t-run65",
    "why": "The next search drops the whole-word unit."
+  },
+  {
+   "from": "f-unit-sign",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-spaces-real",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-styles-one",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-copy-small",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-third-real",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-order-line",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-long-long",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-hard-sheet",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-labels-own",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-nolang-walk",
+   "type": "found by",
+   "to": "t-loop",
+   "why": "A turn of the loop on the book."
+  },
+  {
+   "from": "f-two-makers",
+   "type": "found by",
+   "to": "t-round81",
+   "why": "Round 81, made-up books."
+  },
+  {
+   "from": "f-two-makers",
+   "type": "argues against",
+   "to": "i-codebook",
+   "why": "A code book never gave the figures."
+  },
+  {
+   "from": "f-two-makers",
+   "type": "supports",
+   "to": "i-verbose",
+   "why": "The one message maker that fits."
+  },
+  {
+   "from": "f-two-makers",
+   "type": "supports",
+   "to": "i-nomessage",
+   "why": "The walk fits every time."
+  },
+  {
+   "from": "f-third-real",
+   "type": "argues against",
+   "to": "i-nomessage",
+   "why": "A plain walk has no such memory."
+  },
+  {
+   "from": "f-third-real",
+   "type": "argues against",
+   "to": "i-verbose",
+   "why": "The memory is as long as a word, not a letter."
+  },
+  {
+   "from": "f-copy-small",
+   "type": "argues against",
+   "to": "i-copying",
+   "why": "Few words are copies."
+  },
+  {
+   "from": "f-order-line",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "Meaning or habit?"
+  },
+  {
+   "from": "f-order-line",
+   "type": "still open",
+   "to": "q-language",
+   "why": "Plain Latin holds a similar amount."
+  },
+  {
+   "from": "f-long-long",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "Latin does the opposite."
+  },
+  {
+   "from": "f-nolang-walk",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "No language is nearer than noise."
+  },
+  {
+   "from": "f-nolang-walk",
+   "type": "still open",
+   "to": "q-language",
+   "why": "Cannot tell."
+  },
+  {
+   "from": "f-spaces-real",
+   "type": "corrects",
+   "to": "f-two-makers",
+   "why": "The made-up ciphers needed decoy spaces; the book's spaces are not decoys."
+  },
+  {
+   "from": "f-unit-sign",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "A key would be fitted on about 25 units."
+  },
+  {
+   "from": "f-styles-one",
+   "type": "explains",
+   "to": "f-hard-sheet",
+   "why": "Habits differ by style and by sheet."
+  },
+  {
+   "from": "f-labels-own",
+   "type": "still open",
+   "to": "o-labels-drawings",
+   "why": "Labels are the text nearest to the drawings."
+  },
+  {
+   "from": "o-leaner82",
+   "type": "uses",
+   "to": "f-order-line",
+   "why": "The figure to be copied."
+  },
+  {
+   "from": "o-leaner82",
+   "type": "still open",
+   "to": "i-nomessage",
+   "why": "Can habit alone give it?"
+  },
+  {
+   "from": "t-run65",
+   "type": "argues against",
+   "to": "i-shortlatin",
+   "why": "No Latin key; shortened Latin is not near either."
+  },
+  {
+   "from": "t-loop",
+   "type": "tests",
+   "to": "o-loop",
+   "why": "The loop this task asked for."
+  },
+  {
+   "from": "t-round81",
+   "type": "tests",
+   "to": "o-wordlist81",
+   "why": "The round this task asked for."
   }
  ]
 }
