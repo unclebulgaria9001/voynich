@@ -354,7 +354,7 @@ def build():
         ("ruled out", "not yet", "Putting re-ordered words back",
          "Did not work yet: 0 of 12 test books."),
         ("running", "running now", "A fast engine, on the book and 20 no-message copies",
-         "About 187,000 ways of cutting the text, peel the layers, then keys: 6 to 7 million "
+         "About 136,000 ways of cutting the text, peel the layers, then keys: 6 to 7 million "
          "key changes a second on each of 14 processor threads."),
         ("numbers", "3 found, 2 not", "The engine on known answers",
          "Found: the Borg cipher, runs of signs, re-ordered words. Not found: content hidden "

@@ -13,7 +13,34 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
-## Where things stand, 31 December 2026
+## Where things stand, 1 January 2027
+
+**No key yet.** The engine's first run on the book found nothing that stands out, and that run had blind spots.
+
+**The first run of the engine on the book** (exploration, no pass marks; what the engine does: [ENGINE.md](ENGINE.md))
+
+| | The book | 20 copies with no message |
+|---|---|---|
+| Ways of cutting tried, each | about 136,000 | about 133,000 |
+| Best score after peeling layers | 0.0013 | 0.0032 to 0.0073 |
+| Copies the book beat | 0 of 20 | |
+| Best key, against using no key (bits a sign) | 0.21 worse | from 0.04 worse to 0.28 better |
+| Keys from odd and even pages agree, at best | 41 in 100 | up to 36 in 100 |
+
+- The book did not beat one of its copies. No key saved anything over using no key.
+- The run took just under two hours on 14 processor threads.
+- **What this run could not see.** It ranked narrow slices of the book first, so the main running text got few key tries. The book got 13 key tries and each copy 6 to 8. On books with known answers it misses content hidden in half the words, and templates. So this is "nothing found by this search", not "no key".
+
+**Other results of the day**
+
+- **Is part of the words content and the rest filler?** No trace. What is unexplained is spread evenly over easy and hard words, nine pages in ten, every section and both writing styles. A letter-by-letter cipher scattered among filler made by the same sign rule would not show in these counts.
+- **Were the words moved about by a simple rule?** No: all 147 re-orderings tried made the signs flow worse.
+- **A writer with no message who leans on the last word** (Round 82, made-up books only) came out too weak to be a fair test. So "meaning or habit" is still open.
+- **A key in the choice of the next word** (made-up books only): found when strong (2 or 4 choices a word: 10 to 12 of 12 books, none of 12 copies with no message); a faint one only with a table aimed at it. Putting re-ordered words back did not work (0 of 12).
+
+**Next:** a fairer key search (the whole text, each writing style, the same number of tries for the book and every copy, and a copy that has the book's own word-end and word-start habit built in); templates, meaning a card with holes, one for every page or a few with a key choosing; a key in word order.
+
+## Where things stood, 31 December 2026
 
 **Nobody has read this book, and neither have we.** On this day we worked backwards from the book itself: take away one layer of pattern, look at what is left, choose the next layer from that. Details: [OBJECTIVE.md](OBJECTIVE.md). All of it is exploration by AI models, without pass marks, except where a plan is named.
 

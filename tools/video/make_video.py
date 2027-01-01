@@ -655,7 +655,7 @@ def scene_engine(t):
     boxes.sort(key=lambda b: -_turned(b[0], ry, rx)[2])
     for c, w in boxes:
         draw_box(d, _turned(c, ry, rx), (w, 26, 30), ry, rx, CYAN, a * u, lcx, lcy)
-    n = int(187000 * ease((t - T_ENGINE[0]) / 1.5))
+    n = int(136000 * ease((t - T_ENGINE[0]) / 1.5))
     text(d, (lcx, 40), f"about {n:,}", 60, a, True, CYAN, "ma")
     text(d, (lcx, 112), "ways of cutting", 32, a, True, WHITE, "ma")
     # right: the book's row, then 20 fainter copies with no message

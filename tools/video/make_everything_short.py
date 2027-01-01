@@ -646,7 +646,7 @@ def diag_cut(img, t, t0, a):
             if sx <= right:
                 d.line([(sx, y - 6), (sx, y + LINE_IMG.height + 6)], fill=YELLOW + (int(255 * a),), width=4)
         text(d, (W / 2, y + LINE_IMG.height + 8), names[r], 40, a, False, WHITE, "ma")
-    n = int(187000 * ease((tt - 0.1) / 1.3))
+    n = int(136000 * ease((tt - 0.1) / 1.3))
     text(d, (W / 2, 1320), f"about {n:,} ways", 60, a, True, YELLOW, "ma")
 
 

@@ -26,7 +26,7 @@ The engine is built so that the same search runs on known answers, on the book, 
 ![What our code does, in six steps: the book's signs come in, held in memory only; cut the text every way; peel layers and re-pick the best cuts after each layer; try keys on the best cuts; compare with 20 twins; anything that stands out goes to a published plan and one run on the second typed copy](docs/engine-1-overview.png)
 
 1. **The book's signs come in.** Each sign becomes a plain number. The text goes straight from the reader into the engine through a pipe. It is held in memory only and never written to disk.
-2. **Cut the text every way.** The engine cuts the stream of signs into pieces in about 187,000 different ways (see the next picture).
+2. **Cut the text every way.** The engine cuts the stream of signs into pieces in about 136,000 different ways (see the next picture).
 3. **Peel layers, and re-pick the best cuts after each layer.** It takes away one layer of pattern at a time. After each layer it ranks the cuts again and keeps the best 48.
 4. **Try keys on the best cuts.** It tries to fit a key for Latin, shortened Latin, Italian and German.
 5. **Compare with 20 twins.** Every twin goes through the very same steps.
@@ -34,7 +34,7 @@ The engine is built so that the same search runs on known answers, on the book, 
 
 ### Step 2: the ways of cutting
 
-![The same strip of signs cut six ways: at the spaces as written; with no spaces in pieces of two; after a marker sign; at the tall signs; at only the wide gaps; and where the next sign is hardest to guess. Below, the other choices combined with these, about 187,000 combinations for each book](docs/engine-2-cuts.png)
+![The same strip of signs cut six ways: at the spaces as written; with no spaces in pieces of two; after a marker sign; at the tall signs; at only the wide gaps; and where the next sign is hardest to guess. Below, the other choices combined with these, about 136,000 combinations for each book](docs/engine-2-cuts.png)
 
 A cut is where one piece ends and the next begins. The main ways of cutting are:
 
@@ -48,7 +48,7 @@ A cut is where one piece ends and the next begins. The main ways of cutting are:
 
 Each way of cutting is combined with other choices: whether a line end breaks a piece or lines run on; whether the first sign of each line, or the first line of each page, is kept or dropped; all words, or only the hard or easy ones; the word order as written, reversed, with neighbours swapped, or in a repeating pattern; and both writing styles together or each alone.
 
-That gives about 187,000 combinations for each book. Two choices that give exactly the same pieces are counted once.
+That gives about 136,000 combinations for each book. Two choices that give exactly the same pieces are counted once.
 
 A cut cannot win just by making big pieces. Every piece is paid for sign by sign, and a dropped sign is paid for too.
 
@@ -103,7 +103,7 @@ Even a clear win is not a reading. It only earns a test:
 
 ## Speed
 
-- About 187,000 ways of cutting for each book.
+- About 136,000 ways of cutting for each book.
 - About 25,000 cuts a minute.
 - Keys change at 6 to 7 million key changes a second on each processor thread.
 - 14 of the computer's 16 processor threads are in use, at low priority, in one process.
@@ -126,3 +126,8 @@ The engine's code is in this repository's `src` folder:
 - [src/round72_real.py](src/round72_real.py): feeds the book in from memory and starts the run at low priority.
 
 The pictures are drawn by [tools/diagram/make_engine.py](tools/diagram/make_engine.py).
+
+## The first run on the book, 1 January 2027
+
+The book did not beat one of its 20 copies with no message, and no key saved anything over using no key. The figures, and what this run could not see, are at the top of [README.md](README.md). On the book the engine tried about 136,000 distinct ways of cutting (a made-up test book of the same size gave about 187,000), at about 36,000 a minute. Nine tenths of the two hours went on cutting and counting; trying keys took about one minute in all.
+

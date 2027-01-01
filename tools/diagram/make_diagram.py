@@ -399,7 +399,7 @@ def build():
     # ---------- 5. running now, and what we try next ----------
     top = y
     steps = [
-        ("Running now: the engine tries about 187,000 ways of cutting, peels the layers, then tries keys, "
+        ("Running now: the engine tries about 136,000 ways of cutting, peels the layers, then tries keys, "
          "on the book and on 20 copies with no message", CYAN),
         ("Keys: 14 of 16 processor threads, 6 to 7 million key changes a second each. "
          "Graphics card tested, kept in reserve.", CYAN),

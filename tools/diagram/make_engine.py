@@ -66,7 +66,7 @@ def overview():
         ("The book's signs come in",
          "Each sign becomes a plain number. The text is held in memory only and is never written to disk.", CYAN, None),
         ("Cut the text every way",
-         "About 187,000 ways of cutting the stream of signs into pieces, for each book.", CYAN, None),
+         "About 136,000 ways of cutting the stream of signs into pieces, for each book.", CYAN, None),
         ("Peel layers, and re-pick the best cuts after each layer",
          "Take away one layer of pattern at a time. After each layer, rank the cuts again and keep the best 48.",
          CYAN, None),
@@ -198,7 +198,7 @@ def cuts_diagram():
             c.text(150, sy + 24 + k * 32, ln, 24, False, WHITE)
         sy += len(lines) * 32 + 14
     c.rect(100, sy + 14, W - 200, 76, fill="#1f1d10", stroke=YELLOW, sw=3, rx=12)
-    c.text(W / 2, sy + 62, "About 187,000 combinations for each book (choices that give the same pieces count once)",
+    c.text(W / 2, sy + 62, "About 136,000 combinations for each book (choices that give the same pieces count once)",
            26, True, WHITE, "middle")
     y += h + 40
     save(c, int(y), "engine-2-cuts")

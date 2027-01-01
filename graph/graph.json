@@ -154,7 +154,9 @@
    "ROUND65-PLAN.md": "../ROUND65-PLAN.md",
    "ROUNDS68-76.md": "../ROUNDS68-76.md",
    "OBJECTIVE.md": "../OBJECTIVE.md",
-   "ROUND65-RESULT.md": "../ROUND65-RESULT.md"
+   "ROUND65-RESULT.md": "../ROUND65-RESULT.md",
+   "README.md": "../README.md",
+   "ENGINE.md": "../ENGINE.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -15255,7 +15257,7 @@
    "where": [
     "OBJECTIVE.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-labels-drawings",
@@ -15292,6 +15294,120 @@
     "OBJECTIVE.md"
    ],
    "status": "ok"
+  },
+  {
+   "id": "t-grid72",
+   "kind": "test",
+   "name": "Round 72 engine, first run on the book",
+   "text": "Exploration without marks: every way of cutting in the grid, layers peeled with the best cuts re-picked after each, then keys, on the book and on 20 copies with no message.",
+   "result": "The book beat 0 of 20 copies and no key saved anything. The search ranked narrow slices first, so the main text got few key tries: not a fair key test yet.",
+   "tries": 1,
+   "rows": [
+    435
+   ],
+   "where": [
+    "README.md",
+    "ENGINE.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-round82",
+   "kind": "test",
+   "name": "Round 82: a writer with no message who leans on the last word",
+   "text": "Made-up books only, rule written first: can such a writer give a message book's word-order figures; can a key in word order or re-ordered words be found?",
+   "result": "Not settled: the writer came out too weak. A strong key in word order was found; a faint one only with a table aimed at it; putting re-ordered words back failed.",
+   "tries": 1,
+   "rows": [
+    436
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-loop3",
+   "kind": "test",
+   "name": "A third loop: is part of the words content and the rest filler?",
+   "text": "Exploration, 8 turns by an AI model, about 1,500 figures on the book, so about 70 would look special by luck. Two marks were fixed on made-up books first and counted once.",
+   "result": "No trace of a content part. The unexplained order is level across easy and hard words, pages, sections and styles.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-join",
+   "kind": "finding",
+   "name": "The end of one word steers the start of the next",
+   "text": "Which sign ends a word goes with which sign starts the next word, far more than chance, in both writing styles. The word before tells how the next word begins and almost nothing about how it ends; in Latin it is the ending that agrees. Not new: Currier saw it in 1976 and Smith and Ponzi measured it in 2019. Ours to add: it is spread evenly over the book and is what is left when the other layers are peeled.",
+   "number": "26,548 joins; the table is 12 times stronger than with the words of each line shuffled; one pair 3,085 against 1,781 by chance, another 98 against 655",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-no-part",
+   "kind": "finding",
+   "name": "No trace that part of the words is content and the rest filler",
+   "text": "The unexplained order is level across easy and hard words, nine pages in ten, every section, both styles. Taking out the easy or the hard words makes nothing flow better. Runs of hard words are barely longer than chance. A letter cipher scattered among filler from the same sign rule would not show in these counts.",
+   "number": "0.05 to 0.07 bits a word at every kind of join; room for a message 1,000 to 4,500 letters in the whole book",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-not-moved",
+   "kind": "finding",
+   "name": "The words were not moved about by a simple rule",
+   "text": "Every re-ordering of the words in a line that was tried makes the signs flow worse across the joins than the order on the page.",
+   "number": "147 re-orderings, all worse",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-grid-nothing",
+   "kind": "finding",
+   "name": "The engine's first run found nothing that stands out",
+   "text": "The book's best score after peeling was below every one of its 20 copies with no message, and no key saved anything over using no key. The run could not see hidden-half content or templates, and gave the main text few key tries.",
+   "number": "book 0.0013, copies 0.0032 to 0.0073; best key 0.21 bits a sign worse than none; odd and even keys agree 41 in 100 at best",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-orderkey-made",
+   "kind": "finding",
+   "name": "A key in word order can be found on made-up books when it is strong",
+   "text": "With 2 or 4 choices a word it is found and told from copies with no message; with 8 about half the time; a faint one, of the book's strength, only with a table from a word's length and last sign to the next word.",
+   "number": "10 to 12 of 12 books against 0 of 12 copies; faint key: 0.18 bits a word over its copy",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -28992,6 +29108,126 @@
    "type": "tests",
    "to": "o-wordlist81",
    "why": "The round this task asked for."
+  },
+  {
+   "from": "f-join",
+   "type": "found by",
+   "to": "t-loop3",
+   "why": "Turn 7 of the third loop; counted again as a table."
+  },
+  {
+   "from": "f-join",
+   "type": "repeats",
+   "to": "s-currier",
+   "why": "He described it first."
+  },
+  {
+   "from": "f-join",
+   "type": "repeats",
+   "to": "s-smith2019",
+   "why": "They measured it."
+  },
+  {
+   "from": "f-join",
+   "type": "still open",
+   "to": "q-rules",
+   "why": "A writing rule, or grammar?"
+  },
+  {
+   "from": "f-join",
+   "type": "explains",
+   "to": "f-order-line",
+   "why": "This is the shape of the word order inside a line."
+  },
+  {
+   "from": "f-join",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "Latin does the opposite: endings agree."
+  },
+  {
+   "from": "f-no-part",
+   "type": "found by",
+   "to": "t-loop3",
+   "why": "The loop's answer."
+  },
+  {
+   "from": "f-no-part",
+   "type": "argues against",
+   "to": "i-decoy",
+   "why": "No part stands out as content."
+  },
+  {
+   "from": "f-not-moved",
+   "type": "found by",
+   "to": "t-loop3",
+   "why": "Turn 5."
+  },
+  {
+   "from": "f-not-moved",
+   "type": "argues against",
+   "to": "i-reorder",
+   "why": "No simple re-ordering helps."
+  },
+  {
+   "from": "f-grid-nothing",
+   "type": "found by",
+   "to": "t-grid72",
+   "why": "The run's outcome."
+  },
+  {
+   "from": "f-grid-nothing",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "The search was not yet fair to the main text."
+  },
+  {
+   "from": "t-grid72",
+   "type": "tests",
+   "to": "o-pairs72",
+   "why": "The first run of this task's engine."
+  },
+  {
+   "from": "t-grid72",
+   "type": "uses",
+   "to": "f-unit-sign",
+   "why": "Single signs are one of its cuts."
+  },
+  {
+   "from": "f-orderkey-made",
+   "type": "found by",
+   "to": "t-round82",
+   "why": "On made-up books."
+  },
+  {
+   "from": "f-orderkey-made",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "A faint key needs an aimed table."
+  },
+  {
+   "from": "t-round82",
+   "type": "tests",
+   "to": "o-leaner82",
+   "why": "The round this task asked for."
+  },
+  {
+   "from": "t-round82",
+   "type": "uses",
+   "to": "f-order-line",
+   "why": "The figures it tried to copy."
+  },
+  {
+   "from": "t-loop3",
+   "type": "tests",
+   "to": "i-decoy",
+   "why": "The idea tested: half or less is content."
+  },
+  {
+   "from": "t-loop3",
+   "type": "uses",
+   "to": "t-loop",
+   "why": "It starts where the two loops ended."
   }
  ]
 }
