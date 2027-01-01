@@ -40,6 +40,30 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 **Next:** a fairer key search (the whole text, each writing style, the same number of tries for the book and every copy, and a copy that has the book's own word-end and word-start habit built in); templates, meaning a card with holes, one for every page or a few with a key choosing; a key in word order.
 
+### Later on 1 January: a fairer key search, and 55 languages
+
+**Still no key.** An AI model (Claude Fable) repaired the search's blind spots and ran it again on the book, as exploration without pass marks.
+
+- **What was fairer:** keys were tried on the whole text and on each writing style; the book and each of 20 copies with no message got the same tries; there were three kinds of copy, one with the book's own word-end and word-start habit built in; each kind of key was first planted in a made-up book and had to be found there.
+- **Result:** about 100 key fits gave about 300 figures. 13 of them beat all 20 copies, and luck alone gives about 14. A planted key scores 0.9 and agrees with itself 100 in 100; the book's best was 0.12 and 54 in 100.
+- **Not yet tested properly:** a key in how a word begins, given how the last one ended. The fit found only a third of a planted table of that kind.
+
+**Where the unexplained part lives.** Between whole words in a line: a word that is hard to predict tends to follow another hard one (0.059, against 0.007 or less in every copy). The word-end and word-start habit alone does not explain it, because the copies with that habit built in do not show it.
+
+**Is it a language, perhaps a lost one?** We measured the join between words in 55 readable texts, 46 of them also written as syllables. This is evidence about the kind of writing, not a name for any language.
+
+| Figure | The book | The languages |
+|---|---|---|
+| Size of the join pattern, against shuffled words | 20 times | inside their range: Sanskrit written with its join rules 25, Tagalog 16 to 19, an Italian chronicle 17 |
+| Shape: what the word before tells about the next word's beginning, against its ending | 6.2 times more | outside every one: the highest is Sanskrit with join rules, 4.4; the same text with the joins undone, 2.0 |
+| Doubt left about a sign after seeing the one before, inside a word | 0.64 | outside every one: letters 0.76 or more, syllables 0.68 or more |
+
+- The nearest real text is Sanskrit written the way it is spoken, where the end of one word and the start of the next change each other.
+- Writing a language as syllables does not move it toward the book. A cipher that writes letters as runs of signs, with spaces placed by a rule, does; so do the copies with no message.
+- So the figures point to a way of writing, not to a family of languages. A lost language written plainly, one sign a letter, does not fit.
+
+**Next:** teach a program to undo joins, prove it on the Sanskrit text we have both ways, then run it once on the book: does the book then gain a stock of words? More languages are being added (Welsh, Irish, Cornish, Basque, Georgian, Coptic and others), each with its own graph.
+
 ## Where things stood, 31 December 2026
 
 **Nobody has read this book, and neither have we.** On this day we worked backwards from the book itself: take away one layer of pattern, look at what is left, choose the next layer from that. Details: [OBJECTIVE.md](OBJECTIVE.md). All of it is exploration by AI models, without pass marks, except where a plan is named.

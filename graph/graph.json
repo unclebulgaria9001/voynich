@@ -15408,6 +15408,87 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "t-fairkey",
+   "kind": "test",
+   "name": "A fairer key search, 1 January 2027",
+   "text": "Exploration without marks by an AI model: seven kinds of key on the whole text and each style, the same tries for the book and 20 copies with no message of three kinds, each key first planted in a made-up book; the join between words measured in 55 texts.",
+   "result": "Nothing stands clear of the copies. The join pattern is the size a language can have but not the shape.",
+   "tries": 1,
+   "rows": [
+    437
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-fairkey-nothing",
+   "kind": "finding",
+   "name": "A fairer key search found no key",
+   "text": "Keys over signs, pairs, runs, word beginnings, the join between words, a table for each sheet and the labels: none stood clear of the copies with no message, and none came near what a planted key gives. A key in how a word begins given how the last ended is not yet tested properly.",
+   "number": "13 of about 300 figures beat all 20 copies, luck gives about 14; planted key 0.9 and 100 in 100, the book 0.12 and 54 in 100",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-ripple-words",
+   "kind": "finding",
+   "name": "The unexplained part lives between whole words in a line",
+   "text": "A word that is hard to predict tends to follow another hard one. No copy shows it, not even the copies with the book's word-end and word-start habit built in. It is stronger in the second writing style. Inside words there is nothing beyond the copies.",
+   "number": "0.059 one word on, fading to 0.018 at four; every copy 0.007 or less",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-join-size",
+   "kind": "finding",
+   "name": "The join pattern is the size a language can have",
+   "text": "How strongly the end of a word goes with the start of the next is inside the range of real texts. The nearest is Sanskrit written with its join rules.",
+   "number": "the book 20 times its shuffled level; Sanskrit with join rules 25, Tagalog 16 to 19, an Italian chronicle 17; 55 texts",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-join-shape",
+   "kind": "finding",
+   "name": "The join pattern is not the shape any language shows",
+   "text": "The word before tells far more about the next word's beginning than about its ending, more than in any text, also when the texts are written as syllables. Signs inside words are more predictable than in any text. A cipher of runs with rule-placed spaces and the copies with no message do match.",
+   "number": "beginning against ending 6.2; highest text 4.4 (Sanskrit with join rules), 2.0 with joins undone; doubt left inside words 0.64 against 0.76 or more for letters, 0.68 or more for syllables",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-unjoin",
+   "kind": "task",
+   "name": "Undo the joins, then look for a stock of words",
+   "text": "Teach a program to undo changes where words meet, prove it on a Sanskrit text we have both joined and un-joined and on made-up books, fix the marks, then run it once on the book: does the book gain a stock of words?",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
   }
  ],
  "links": [
@@ -29228,6 +29309,96 @@
    "type": "uses",
    "to": "t-loop",
    "why": "It starts where the two loops ended."
+  },
+  {
+   "from": "f-fairkey-nothing",
+   "type": "found by",
+   "to": "t-fairkey",
+   "why": "The run's outcome."
+  },
+  {
+   "from": "f-fairkey-nothing",
+   "type": "corrects",
+   "to": "f-grid-nothing",
+   "why": "The first run was not fair to the main text; this one was."
+  },
+  {
+   "from": "f-fairkey-nothing",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "One kind of key is not yet tested properly."
+  },
+  {
+   "from": "f-ripple-words",
+   "type": "found by",
+   "to": "t-fairkey",
+   "why": "The ripple measured beside three kinds of copy."
+  },
+  {
+   "from": "f-ripple-words",
+   "type": "explains",
+   "to": "f-order-line",
+   "why": "It says where the order inside a line sits."
+  },
+  {
+   "from": "f-ripple-words",
+   "type": "supports",
+   "to": "f-join",
+   "why": "Word to word, but more than the join habit."
+  },
+  {
+   "from": "f-join-size",
+   "type": "found by",
+   "to": "t-fairkey",
+   "why": "55 texts measured the same way."
+  },
+  {
+   "from": "f-join-size",
+   "type": "supports",
+   "to": "i-language",
+   "why": "A language can have a join pattern this strong."
+  },
+  {
+   "from": "f-join-shape",
+   "type": "found by",
+   "to": "t-fairkey",
+   "why": "55 texts, 46 also as syllables."
+  },
+  {
+   "from": "f-join-shape",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "No text has this shape."
+  },
+  {
+   "from": "f-join-shape",
+   "type": "supports",
+   "to": "i-linemaker",
+   "why": "Copies with no message match it."
+  },
+  {
+   "from": "o-unjoin",
+   "type": "tests",
+   "to": "f-join-size",
+   "why": "If joins were written as spoken, undoing them should show words."
+  },
+  {
+   "from": "o-unjoin",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "The next place to look."
+  },
+  {
+   "from": "t-fairkey",
+   "type": "uses",
+   "to": "t-grid72",
+   "why": "It repairs that run's blind spots."
+  },
+  {
+   "from": "t-fairkey",
+   "type": "uses",
+   "to": "f-join",
+   "why": "The join is one of the places searched."
   }
  ]
 }

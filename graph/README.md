@@ -48,20 +48,20 @@ line end, and whether words are picked or changed to fit.
 |---|---|
 | Questions | 19 |
 | Ideas | 63 |
-| Findings | 424 |
-| Tests of ours | 127 |
+| Findings | 428 |
+| Tests of ours | 128 |
 | Text makers and ciphers | 41 |
 | Sources | 146 |
 | Pages and drawings | 151 |
 | Look-alike books | 19 |
 | Data | 30 |
-| Tasks | 86 |
-| **All things** | **1106** |
-| **All links** | **2303** |
+| Tasks | 87 |
+| **All things** | **1112** |
+| **All links** | **2318** |
 
-Findings: 70 well supported, 230 fair, 112 weak, 12 withdrawn. Failed ideas, tests and text makers: 64.
+Findings: 70 well supported, 230 fair, 116 weak, 12 withdrawn. Failed ideas, tests and text makers: 64.
 
-Links: 758 "found by", 632 "uses", 212 "tests", 184 "argues against", 183 "explains", 116 "supports", 107 "still open", 46 "looks like", 41 "repeats", 24 "corrects".
+Links: 762 "found by", 634 "uses", 213 "tests", 185 "argues against", 184 "explains", 119 "supports", 109 "still open", 46 "looks like", 41 "repeats", 25 "corrects".
 <!-- end counts -->
 
 Pages kept back for the last test: the map names the drawing on them, and never their words.
