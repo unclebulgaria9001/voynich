@@ -156,7 +156,8 @@
    "OBJECTIVE.md": "../OBJECTIVE.md",
    "ROUND65-RESULT.md": "../ROUND65-RESULT.md",
    "README.md": "../README.md",
-   "ENGINE.md": "../ENGINE.md"
+   "ENGINE.md": "../ENGINE.md",
+   "LANGUAGES-ENGINE.md": "../LANGUAGES-ENGINE.md"
   },
   "for_ai": {
    "how to read": "'nodes' are things, 'links' are sentences: from, type, to, and why. Start at the node q-main. A finding's 'sure' is well supported, fair, weak or withdrawn. Do not use a withdrawn finding.",
@@ -15488,6 +15489,153 @@
    "where": [
     "README.md"
    ],
+   "state": "done"
+  },
+  {
+   "id": "t-unjoin",
+   "kind": "test",
+   "name": "Undo the joins, then look for a stock of words",
+   "text": "A program learns rules of the kind 'a word ending in this sign, before a word beginning with that one, once ended otherwise', keeping a rule only if the list of words gets shorter by more than the rule costs. Proved on Latin with planted joins and on Sanskrit we have both ways; marks written before the one run on the book.",
+   "result": "Nothing. No rule worth keeping on the whole book or the second style; one on the first style, the size its copies give.",
+   "tries": 1,
+   "rows": [
+    438
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-causes",
+   "kind": "test",
+   "name": "What carries hard-follows-hard, and the last key place",
+   "text": "Exploration: plain causes taken out one at a time, beside 20 copies with no message and five readable texts. Then a key in how a word begins given the last ending, with a repaired fit that finds 86 to 89 in 100 of a planted table and marks written first.",
+   "result": "Habits explain nearly all of it; about 21 bits are left in the book against up to 17 in copies. The key: nothing.",
+   "tries": 1,
+   "rows": [
+    439
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-langs120",
+   "kind": "test",
+   "name": "The engine on 120 readable texts in 62 languages",
+   "text": "Made-up layout of each text in the book's shape, a small grid of cuts, 5 copies with no message each. No manuscript text is read.",
+   "result": "113 of 120 beat their copies; all 64 full-size texts beat every copy. The key stage sees few of them as language: it knows only four languages.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "LANGUAGES-ENGINE.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-core-habits",
+   "kind": "finding",
+   "name": "The last layer is mostly habits",
+   "text": "Hard-follows-hard is half whole lines (the first and last lines of paragraphs are harder) and half order inside a line. Paragraph edges, copies of a word just before or in the line above, word length and the join habit explain nearly all of it. The first style ends inside its copies; the second keeps a little more than its copies.",
+   "number": "0.059 falls to 0.031, and to 0.011 once rare-beside-rare is allowed for; 118 bits fall to 21 in the whole book, copies up to 17; second style 26 against 10",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-hard-not-content",
+   "kind": "finding",
+   "name": "The hard words do not behave like content words",
+   "text": "Two hard words side by side never come twice in the book, as in the copies with no message. In five readable texts many such pairs come again. Hard words bunch by page no more than in a copy.",
+   "number": "0 repeats; readable texts 7 to 37 in 100, which is 70 to 165 times chance",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-unjoin-nothing",
+   "kind": "finding",
+   "name": "Undoing joins shows no hidden words",
+   "text": "The join pattern is a leaning (this ending is mostly followed by that beginning), not one sign swapped for another with a plainer word underneath. The book's gain from a word list stays below zero; readable texts gain.",
+   "number": "0 rules on the whole book; planted joins: 14 and 15 of 15 rules found, 81 to 86 in 100 words put back; word-list gain -0.21 against +1.2 to +3.7 for readable texts",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-beginkey-nothing",
+   "kind": "finding",
+   "name": "A key in how a word begins, given the last ending: nothing",
+   "text": "The place the first fair search could not test. The repaired fit finds most of a planted table. On the book every figure sits inside the copies, and the key costs more than no key.",
+   "number": "planted: 86 and 89 in 100 found, language over scrambled 0.71; the book 0.216, copies 0.154 to 0.246",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-langs-beat-copies",
+   "kind": "finding",
+   "name": "Readable texts stand far above their copies; the book does not",
+   "text": "Run through the same engine, every full-size text in 62 languages beats every one of its copies with no message. The book scored below all of its copies. The grids differ, so the comparison is rough.",
+   "number": "64 of 64 full-size texts, the closest by 0.108, the middle 0.54; the book 0.0013 against copies 0.0032 to 0.0073",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "LANGUAGES-ENGINE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-keystage-blind",
+   "kind": "finding",
+   "name": "The engine's key stage knows only four languages",
+   "text": "It fits keys against Latin, shortened Latin, Italian and German, so it measures likeness to those, not whether a text is a language. Most readable texts in other languages are not seen as language by it.",
+   "number": "agreement beats the copies on 38 of 120 texts and reaches the mark on 3",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "LANGUAGES-ENGINE.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-keylangs",
+   "kind": "task",
+   "name": "Teach the key stage more languages, then run the book again",
+   "text": "Build key tables for 25 to 30 languages from the text library, prove on planted books that the right language is now found, write the marks, then run the book once more with fair key tries.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-writer2",
+   "kind": "task",
+   "name": "A better writer with no message",
+   "text": "Give the copies paragraphs with harder first and last lines, copying from the line above and the rare-beside-rare tie, then see whether the second style's last bits go.",
+   "where": [
+    "README.md"
+   ],
    "state": "next"
   }
  ],
@@ -29399,6 +29547,126 @@
    "type": "uses",
    "to": "f-join",
    "why": "The join is one of the places searched."
+  },
+  {
+   "from": "t-unjoin",
+   "type": "tests",
+   "to": "o-unjoin",
+   "why": "The run this task asked for."
+  },
+  {
+   "from": "f-unjoin-nothing",
+   "type": "found by",
+   "to": "t-unjoin",
+   "why": "The run's outcome."
+  },
+  {
+   "from": "f-unjoin-nothing",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "A language with written joins would show words once they are undone."
+  },
+  {
+   "from": "f-unjoin-nothing",
+   "type": "explains",
+   "to": "f-join",
+   "why": "The join is a leaning, not a swap."
+  },
+  {
+   "from": "f-core-habits",
+   "type": "found by",
+   "to": "t-causes",
+   "why": "Causes taken out one at a time."
+  },
+  {
+   "from": "f-core-habits",
+   "type": "explains",
+   "to": "f-ripple-words",
+   "why": "It says what that ripple is made of."
+  },
+  {
+   "from": "f-core-habits",
+   "type": "supports",
+   "to": "i-linemaker",
+   "why": "Layout and copying habits are what a line-by-line maker would leave."
+  },
+  {
+   "from": "f-core-habits",
+   "type": "still open",
+   "to": "o-writer2",
+   "why": "The copies lack paragraphs and copying from the line above."
+  },
+  {
+   "from": "f-hard-not-content",
+   "type": "found by",
+   "to": "t-causes",
+   "why": "Compared with five readable texts."
+  },
+  {
+   "from": "f-hard-not-content",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "Names and phrases come again in a language."
+  },
+  {
+   "from": "f-beginkey-nothing",
+   "type": "found by",
+   "to": "t-causes",
+   "why": "The repaired fit."
+  },
+  {
+   "from": "f-beginkey-nothing",
+   "type": "corrects",
+   "to": "f-fairkey-nothing",
+   "why": "This place is now tested properly."
+  },
+  {
+   "from": "f-langs-beat-copies",
+   "type": "found by",
+   "to": "t-langs120",
+   "why": "120 texts through the engine."
+  },
+  {
+   "from": "f-langs-beat-copies",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "Every language stands above its copies; the book does not."
+  },
+  {
+   "from": "f-langs-beat-copies",
+   "type": "supports",
+   "to": "f-grid-nothing",
+   "why": "It gives that result its scale."
+  },
+  {
+   "from": "f-keystage-blind",
+   "type": "found by",
+   "to": "t-langs120",
+   "why": "Seen on readable texts."
+  },
+  {
+   "from": "f-keystage-blind",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "No key has meant no key into four languages."
+  },
+  {
+   "from": "f-keystage-blind",
+   "type": "still open",
+   "to": "o-keylangs",
+   "why": "The mend."
+  },
+  {
+   "from": "t-causes",
+   "type": "uses",
+   "to": "t-fairkey",
+   "why": "It starts from that run's ripple."
+  },
+  {
+   "from": "t-langs120",
+   "type": "uses",
+   "to": "t-grid72",
+   "why": "The same engine."
   }
  ]
 }
