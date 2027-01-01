@@ -36,6 +36,8 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 - It is not a plain walk through a table of signs. With the spaces taken out, the sign three back still helps a little (0.0146 bits a sign). Walks give none, even with drifting tables and copying.
 - It is not the cipher we built, where each letter is a short run of signs. That cipher's memory is as long as a letter. The book's is as long as a word.
 - What is still unexplained is word order inside a line: about a quarter of a bit a word, a similar amount to plain Latin. Shuffle the words inside each line and it is gone.
+- The shape of that order: the end of one word steers how the next word begins. A word ending in the sign typed `y` is followed by a word starting with `q` 3,085 times, where chance gives 1,781; by a word starting with `a` only 98 times, where chance gives 655. The whole table is 12 times stronger than when the words of each line are shuffled. In Latin it is the other way round: endings agree. **This is not new.** Prescott Currier described it in 1976, and Emma May Smith and Marco Ponzi measured it in 2019. What we add: it is spread evenly over the whole book, and it is what is left after every other layer is peeled.
+- We found no trace that part of the words is content and the rest filler, and no simple rule that moved the words about (all 147 re-orderings tried made the signs flow worse).
 - Long words stand beside long words. In Latin it is the other way round.
 - Hard pages share a sheet of parchment, so the text follows how the book was made.
 - Labels have partly their own sign table, and labels next to each other look alike.

@@ -2,7 +2,7 @@
 
 The same list of shapes is written out twice: once as SVG, once as a PNG
 drawn with Pillow. Facts come from README.md ("Where things stand,
-31 December 2026") and OBJECTIVE.md. No manuscript words or signs are shown.
+1 January 2027") and OBJECTIVE.md. No manuscript words or signs are shown.
 
 Run:  python tools/diagram/make_diagram.py
 """
@@ -95,7 +95,7 @@ class Canvas:
     def svg(self, h):
         out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h}" '
                f'viewBox="0 0 {W} {h}" font-family="Arial, Helvetica, sans-serif">',
-               '<title>What we know, and what we try next: the Voynich manuscript, 31 December 2026</title>',
+               '<title>What we know, and what we try next: the Voynich manuscript, 1 January 2027</title>',
                f'<rect width="{W}" height="{h}" fill="{BG}"/>']
         for op in self.ops:
             k = op[0]
@@ -212,7 +212,7 @@ def build():
     y = 80
     c.text(W / 2, y, "What we know, and what we try next", 52, True, WHITE, "middle")
     y += 48
-    c.text(W / 2, y, "The Voynich manuscript, 31 December 2026. Read from top to bottom.", 26, False, SOFT, "middle")
+    c.text(W / 2, y, "The Voynich manuscript, 1 January 2027. Read from top to bottom.", 26, False, SOFT, "middle")
     y += 30
 
     # ---------- 1. the onion ----------
@@ -269,7 +269,7 @@ def build():
 
     # ---------- 2. what the core holds ----------
     top = y
-    h2 = 340
+    h2 = 960
     section(c, top, 2, "What the core holds: the order of words inside a line", h2)
     widths = [90, 60, 130, 70, 110, 80, 100]
     bxs = 142
@@ -301,12 +301,54 @@ def build():
     c.para(142, by2 + 110,
            "Each block is one word. That quarter of a bit is a similar amount to plain Latin, "
            "so it could be meaning, or only a habit.", 24, W - 260, fill=SOFT)
+    c.para(142, by2 + 160,
+           "Its shape: the end of one word steers how the next word begins (its first two signs). "
+           "In Latin it is the other way round: word endings agree. So it looks more like a writing rule "
+           "than grammar.", 24, W - 260, fill=YELLOW)
+    # the book's own counts across word breaks
+    ty0 = by2 + 240
+    c.text(142, ty0, "Real counts from the book's running text: 226 pages, 26,548 places where one word "
+           "follows another in a line.", 22, False, SOFT)
+    c.text(142, ty0 + 28, "Typed letters stand in for the book's signs (the standard typed alphabet, called EVA); "
+           "they are not sounds.", 22, False, SOFT)
+    cols = [160, 420, 720, 880, 1070]
+    heads = ["Word ends with", "Next word starts with", "Seen", "By chance", "How often"]
+    table = [
+        ("y", "q", "3,085", "1,781", "1.7 times as often", True),
+        ("r", "a", "751", "232", "3.2 times as often", True),
+        ("s", "a", "254", "48", "5 times as often", True),
+        ("y", "a", "98", "655", "one seventh as often (avoided)", False),
+        ("r", "q", "208", "631", "one third as often (avoided)", False),
+    ]
+    hy = ty0 + 76
+    c.rect(142, hy - 30, W - 284, 42, fill="#1d275a", rx=6)
+    for x, hd in zip(cols, heads):
+        c.text(x, hy, hd, 22, True, WHITE)
+    for i, row in enumerate(table):
+        ry2 = hy + 44 + i * 40
+        fav = row[5]
+        # a shape as well as a colour: up arrow for favoured, a dashed line for avoided
+        if fav:
+            c.poly([(1030, ry2 - 2), (1040, ry2 - 20), (1050, ry2 - 2)], YELLOW)
+        else:
+            c.line(1028, ry2 - 10, 1052, ry2 - 10, MAGENTA, 4, dash=(5, 4))
+        for x, v in zip(cols, row[:5]):
+            c.text(x, ry2, v, 22, x == cols[4], WHITE)
+        c.line(142, ry2 + 14, W - 142, ry2 + 14, PANEL_EDGE, 1)
+    ly = hy + 44 + 5 * 40 + 24
+    ly = c.para(142, ly, "The whole table is 12 times stronger than when the words of each line are shuffled "
+                "(8,162 against 680), and it holds in both writing styles.", 22, W - 284, bold=True, fill=YELLOW)
+    c.para(142, ly + 40,
+           "Not new: first seen by Currier, 1976; measured by Smith and Ponzi, 2019 (\"Glyph combinations "
+           "across word breaks in the Voynich manuscript\", Cryptologia). What this project adds: it is spread "
+           "evenly over the whole book, and it is what is left after every other layer is peeled.",
+           22, W - 284, fill=CYAN)
     y = top + h2 + 24
 
     # ---------- 3. ruled out ----------
     top = y
-    h3 = 450
-    section(c, top, 3, "Ruled out, or unlikely", h3)
+    h3 = 560
+    section(c, top, 3, "Ruled out, unlikely, or no trace", h3)
     items = [
         ("One fixed table to Latin letters", "Round 65, planned first, run once: no key"),
         ("Wheels", "Made-up books built this way do not give the book's figures"),
@@ -314,6 +356,8 @@ def build():
         ("One sign for each letter", "Made-up books built this way do not give the book's figures"),
         ("Shortened Latin", "Its words hold 20 times more memory than the book's"),
         ("A match to a language", "No nearer to any language than noise made from its own signs"),
+        ("Half is content, half is filler", "No trace: the odd word order is spread evenly everywhere"),
+        ("Words moved by a simple rule", "No: all 147 re-orderings tried made the signs flow worse"),
     ]
     tw, th = 680, 90
     for i, (a, b) in enumerate(items):
@@ -352,24 +396,29 @@ def build():
            24, W - 240, fill=SOFT)
     y = top + h4 + 24
 
-    # ---------- 5. what we try next ----------
+    # ---------- 5. running now, and what we try next ----------
     top = y
     steps = [
-        ("Build the writer with no message who leans on the last word", "Round 82"),
-        ("Cut the text up again by other markers, and run the tests again", "Round 72"),
-        ("Fit a key on about 25 signs, scored by word pairs, and check it on the second typed copy", ""),
-        ("Make a list of which label belongs to which drawing", ""),
+        ("Running now: the engine tries about 187,000 ways of cutting, peels the layers, then tries keys, "
+         "on the book and on 20 copies with no message", CYAN),
+        ("Keys: 14 of 16 processor threads, 6 to 7 million key changes a second each. "
+         "Graphics card tested, kept in reserve.", CYAN),
+        ("Found on known answers: the Borg cipher, runs of signs, re-ordered words. "
+         "Not yet found: hidden half, templates", YELLOW),
+        ("Next: a template (a card with holes), one for all pages or a few with a key choosing", MAGENTA),
+        ("Next: a key in word order", MAGENTA),
     ]
-    h5 = 110 + len(steps) * 66 + 10
-    section(c, top, 5, "What we try next", h5)
-    for i, (s, tag) in enumerate(steps):
-        sy = top + 110 + i * 66
-        c.poly([(110, sy), (140, sy + 22), (110, sy + 44)], CYAN)
-        c.text(160, sy + 31, s, 26, False, WHITE)
-        if tag:
-            tx = 160 + text_w(s, 26) + 20
-            c.rect(tx, sy + 4, text_w(tag, 22, True) + 28, 36, stroke=CYAN, sw=2, rx=18)
-            c.text(tx + 14, sy + 30, tag, 22, True, WHITE)
+    blocks = [wrap(s, 26, W - 300) for s, _ in steps]
+    h5 = 110 + sum(len(b) * 36 + 28 for b in blocks) + 60
+    section(c, top, 5, "Running now, and what we try next", h5)
+    sy = top + 110
+    for (s, col), lines in zip(steps, blocks):
+        c.poly([(110, sy), (140, sy + 22), (110, sy + 44)], col)
+        for k, ln in enumerate(lines):
+            c.text(160, sy + 31 + k * 36, ln, 26, False, WHITE)
+        sy += len(lines) * 36 + 28
+    c.circle(125, sy + 14, 7, fill=SOFT)
+    c.text(160, sy + 22, "A list of which label belongs to which drawing", 22, False, SOFT)
     y = top + h5 + 30
 
     # ---------- footer ----------
