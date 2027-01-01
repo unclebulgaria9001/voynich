@@ -21,6 +21,8 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 *The same story as a 54 second video: [docs/what-we-know.mp4](docs/what-we-know.mp4). Made by [tools/diagram/make_diagram.py](tools/diagram/make_diagram.py) and [tools/video/make_video.py](tools/video/make_video.py).*
 
+**Everything on one page:** [everything we tried, and what we know now](docs/everything-tried.png) (made by [tools/diagram/make_everything.py](tools/diagram/make_everything.py)).
+
 **How the text is built**
 
 - The building block is the single sign, not the word. About 25 signs carry the text.

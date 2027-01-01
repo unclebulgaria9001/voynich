@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="4278" viewBox="0 0 1600 4278" font-family="Arial, Helvetica, sans-serif">
+<title>Everything we tried, and what we know now: The Voynich manuscript, 1 January 2027. Not read. No word has a meaning.</title>
+<rect width="1600" height="4278" fill="#0b0e1c"/>
+<text x="800.0" y="78.0" font-size="52" font-weight="bold" fill="#ffffff" text-anchor="middle">Everything we tried, and what we know now</text>
+<text x="800.0" y="124.0" font-size="26" fill="#c9d1ee" text-anchor="middle">The Voynich manuscript, 1 January 2027. Not read. No word has a meaning.</text>
+<rect x="50.0" y="158.0" width="1500.0" height="450.0" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="206.0" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="216.0" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">1</text>
+<text x="142.0" y="218.0" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">The numbers at a glance</text>
+<rect x="90.0" y="242.0" width="340.0" height="146.0" rx="10" fill="#1d275a" stroke="#22d3ee" stroke-width="2"/>
+<text x="110.0" y="298.0" font-size="46" font-weight="bold" fill="#ffffff" text-anchor="start">434</text>
+<text x="110.0" y="330.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">tries listed, one row each</text>
+<text x="110.0" y="356.0" font-size="18" fill="#c9d1ee" text-anchor="start">in our list of every test (TRIED.csv)</text>
+<rect x="450.0" y="242.0" width="340.0" height="146.0" rx="10" fill="#1d275a" stroke="#22d3ee" stroke-width="2"/>
+<text x="470.0" y="298.0" font-size="46" font-weight="bold" fill="#facc15" text-anchor="start">5,726</text>
+<text x="470.0" y="330.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">tests on the book, at least</text>
+<text x="470.0" y="356.0" font-size="18" fill="#c9d1ee" text-anchor="start">a floor, not a total</text>
+<text x="470.0" y="377.0" font-size="18" fill="#c9d1ee" text-anchor="start">(TESTS-LEDGER.md)</text>
+<rect x="810.0" y="242.0" width="340.0" height="146.0" rx="10" fill="#1d275a" stroke="#22d3ee" stroke-width="2"/>
+<text x="830.0" y="298.0" font-size="46" font-weight="bold" fill="#ffffff" text-anchor="start">226</text>
+<text x="830.0" y="330.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">pages of writing</text>
+<text x="830.0" y="356.0" font-size="18" fill="#c9d1ee" text-anchor="start">26,548 places where one word</text>
+<text x="830.0" y="377.0" font-size="18" fill="#c9d1ee" text-anchor="start">follows another in a line</text>
+<rect x="1170.0" y="242.0" width="340.0" height="146.0" rx="10" fill="#1d275a" stroke="#22d3ee" stroke-width="2"/>
+<text x="1190.0" y="298.0" font-size="46" font-weight="bold" fill="#ffffff" text-anchor="start">about 25</text>
+<text x="1190.0" y="330.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">signs carry the text</text>
+<text x="1190.0" y="356.0" font-size="18" fill="#c9d1ee" text-anchor="start">the single sign is the building block</text>
+<text x="90.0" y="428.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">How the listed tries came out, from the words in each row's result (the rows are not written the same way, so these are about):</text>
+<rect x="90.0" y="450.0" width="340.0" height="74.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="111.0,499.0 141.0,499.0 126.0,472.0" fill="#facc15"/>
+<text x="160.0" y="484.0" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="start">about 9</text>
+<text x="160.0" y="510.0" font-size="18" fill="#c9d1ee" text-anchor="start">gave a lead</text>
+<rect x="450.0" y="450.0" width="340.0" height="74.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="486.0" cy="487.0" r="15.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="520.0" y="484.0" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="start">about 63</text>
+<text x="520.0" y="510.0" font-size="18" fill="#c9d1ee" text-anchor="start">found nothing</text>
+<rect x="810.0" y="450.0" width="340.0" height="74.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="831.0" y="472.0" width="30.0" height="30.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="846.0" y="495.2" font-size="22" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="880.0" y="484.0" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="start">about 28</text>
+<text x="880.0" y="510.0" font-size="18" fill="#c9d1ee" text-anchor="start">cannot tell</text>
+<rect x="1170.0" y="450.0" width="340.0" height="74.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="1191.0" y="490.0" width="7.5" height="12.0" rx="0" fill="#c9d1ee"/>
+<rect x="1202.2" y="481.0" width="7.5" height="21.0" rx="0" fill="#c9d1ee"/>
+<rect x="1213.5" y="487.0" width="7.5" height="15.0" rx="0" fill="#c9d1ee"/>
+<text x="1240.0" y="484.0" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="start">about 334</text>
+<text x="1240.0" y="510.0" font-size="18" fill="#c9d1ee" text-anchor="start">checks and steps, numbers only</text>
+<text x="90.0" y="558.0" font-size="20" fill="#c9d1ee" text-anchor="start">Against a pass mark set before the run: 118 passed, 224 did not, 92 had no mark. Most tries were on books we made ourselves, to check our tests before</text>
+<text x="90.0" y="584.0" font-size="20" fill="#c9d1ee" text-anchor="start">using them on the manuscript.</text>
+<rect x="50.0" y="630.0" width="1500.0" height="672.7" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="678.0" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="688.0" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">2</text>
+<text x="142.0" y="690.0" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">Where a message could hide, and where each place stands</text>
+<line x1="144.0" y1="714.0" x2="168.0" y2="738.0" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<line x1="144.0" y1="738.0" x2="168.0" y2="714.0" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<text x="178.0" y="734.0" font-size="20" fill="#ffffff" text-anchor="start">ruled out</text>
+<circle cx="294.0" cy="726.0" r="12.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="316.0" y="734.0" font-size="20" fill="#ffffff" text-anchor="start">nothing found</text>
+<polygon points="463.0,716.4 487.0,716.4 475.0,738.0" fill="#22d3ee"/>
+<text x="497.0" y="734.0" font-size="20" fill="#ffffff" text-anchor="start">unlikely</text>
+<circle cx="600.0" cy="726.0" r="12.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="622.0" y="734.0" font-size="20" fill="#ffffff" text-anchor="start">no trace</text>
+<rect x="721.0" y="714.0" width="24.0" height="24.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="733.0" y="732.6" font-size="18" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="755.0" y="734.0" font-size="20" fill="#ffffff" text-anchor="start">open</text>
+<text x="1510.0" y="734.0" font-size="20" fill="#c9d1ee" text-anchor="end">Only for the ways of hiding we tried.</text>
+<rect x="90.0" y="748.0" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<line x1="110.0" y1="764.0" x2="138.0" y2="792.0" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<line x1="110.0" y1="792.0" x2="138.0" y2="764.0" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<text x="124.0" y="814.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">ruled out</text>
+<text x="162.0" y="781.0" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Every other word, down the columns, first word of each line</text>
+<text x="162.0" y="808.2" font-size="19" fill="#c9d1ee" text-anchor="start">In the plain form only: one code word for each word</text>
+<rect x="805.0" y="748.0" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="839.0" cy="778.0" r="14.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="839.0" y="814.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">nothing</text>
+<text x="877.0" y="781.0" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">First signs of the lines</text>
+<text x="877.0" y="808.2" font-size="19" fill="#c9d1ee" text-anchor="start">Nothing found</text>
+<rect x="90.0" y="834.0" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="124.0" cy="864.0" r="14.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="124.0" y="900.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">nothing</text>
+<text x="162.0" y="867.0" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Labels that come back in the text like names</text>
+<text x="162.0" y="894.2" font-size="19" fill="#c9d1ee" text-anchor="start">Nothing found</text>
+<rect x="805.0" y="834.0" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="825.0,852.8 853.0,852.8 839.0,878.0" fill="#22d3ee"/>
+<text x="839.0" y="900.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">unlikely</text>
+<text x="877.0" y="867.0" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">The whole text, one code word for each word</text>
+<text x="877.0" y="894.2" font-size="19" fill="#c9d1ee" text-anchor="start">It would leave far more word order than the book has</text>
+<rect x="90.0" y="920.0" width="705.0" height="94.7" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="124.0" cy="950.0" r="14.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="124.0" y="986.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">no trace</text>
+<text x="162.0" y="953.0" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Half of the book is content, the rest filler</text>
+<text x="162.0" y="980.2" font-size="19" fill="#c9d1ee" text-anchor="start">The odd word order is even everywhere; the engine misses this on test</text>
+<text x="162.0" y="1004.0" font-size="19" fill="#c9d1ee" text-anchor="start">books</text>
+<rect x="805.0" y="920.0" width="705.0" height="94.7" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="825.0" y="936.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="839.0" y="957.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="839.0" y="986.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="877.0" y="953.0" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">A quarter or a tenth of the book, the rest decoy</text>
+<text x="877.0" y="980.2" font-size="19" fill="#c9d1ee" text-anchor="start">Harder to see: a quarter showed in 30 of 40 test books, a tenth in 10</text>
+<rect x="90.0" y="1024.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="110.0" y="1040.7" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="124.0" y="1062.4" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="124.0" y="1090.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="162.0" y="1057.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">A whole word stands for each letter</text>
+<text x="162.0" y="1084.9" font-size="19" fill="#c9d1ee" text-anchor="start">Showed in 32 of 40 test books</text>
+<rect x="805.0" y="1024.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="825.0" y="1040.7" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="839.0" y="1062.4" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="839.0" y="1090.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="877.0" y="1057.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Very loose word codes, or a language of about 300 words</text>
+<text x="877.0" y="1084.9" font-size="19" fill="#c9d1ee" text-anchor="start">Our finder misses many of them</text>
+<rect x="90.0" y="1110.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="110.0" y="1126.7" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="124.0" y="1148.4" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="124.0" y="1176.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="162.0" y="1143.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Only the rare words</text>
+<text x="162.0" y="1170.9" font-size="19" fill="#c9d1ee" text-anchor="start">Not tested</text>
+<rect x="805.0" y="1110.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="825.0" y="1126.7" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="839.0" y="1148.4" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="839.0" y="1176.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="877.0" y="1143.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">The order of the signs, with the spaces ignored</text>
+<text x="877.0" y="1170.9" font-size="19" fill="#c9d1ee" text-anchor="start">Some forms tested; the engine is searching it now</text>
+<rect x="90.0" y="1196.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="110.0" y="1212.7" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="124.0" y="1234.4" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="124.0" y="1262.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="162.0" y="1229.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Small choices: one sign or another, fancy letters, gap widths</text>
+<text x="162.0" y="1256.9" font-size="19" fill="#c9d1ee" text-anchor="start">Mostly open; one weak lead is explained by a small habit</text>
+<rect x="805.0" y="1196.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="825.0" y="1212.7" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="839.0" y="1234.4" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="839.0" y="1262.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">open</text>
+<text x="877.0" y="1229.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Scrambled before it was written, or a key in the word order</text>
+<text x="877.0" y="1256.9" font-size="19" fill="#c9d1ee" text-anchor="start">Putting words back in order has not worked yet</text>
+<rect x="50.0" y="1324.7" width="1500.0" height="538.0" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="1372.7" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="1382.7" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">3</text>
+<text x="142.0" y="1384.7" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">Kinds of key and cipher tried</text>
+<rect x="90.0" y="1412.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<line x1="110.0" y1="1428.7" x2="138.0" y2="1456.7" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<line x1="110.0" y1="1456.7" x2="138.0" y2="1428.7" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<text x="124.0" y="1478.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">no key</text>
+<text x="162.0" y="1445.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">A fixed table to Latin letters</text>
+<text x="162.0" y="1472.9" font-size="19" fill="#c9d1ee" text-anchor="start">Round 65, planned first, run once: no key in either writing style</text>
+<rect x="805.0" y="1412.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="839.0" cy="1442.7" r="14.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="839.0" y="1478.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">nothing</text>
+<text x="877.0" y="1445.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">One sign for each letter</text>
+<text x="877.0" y="1472.9" font-size="19" fill="#c9d1ee" text-anchor="start">Round 59, five ways of cutting the signs: nothing found</text>
+<rect x="90.0" y="1498.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="124.0" cy="1528.7" r="14.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="124.0" y="1564.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">nothing</text>
+<text x="162.0" y="1531.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Wheels (the key turns as you write)</text>
+<text x="162.0" y="1558.9" font-size="19" fill="#c9d1ee" text-anchor="start">No repeats at a steady distance; test books made this way look wrong</text>
+<rect x="805.0" y="1498.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="825.0,1517.5 853.0,1517.5 839.0,1542.7" fill="#22d3ee"/>
+<text x="839.0" y="1564.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">unlikely</text>
+<text x="877.0" y="1531.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Code books (one code word for each word)</text>
+<text x="877.0" y="1558.9" font-size="19" fill="#c9d1ee" text-anchor="start">Test books made this way do not give the book's figures</text>
+<rect x="90.0" y="1584.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="110.0,1603.5 138.0,1603.5 124.0,1628.7" fill="#22d3ee"/>
+<text x="124.0" y="1650.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">unlikely</text>
+<text x="162.0" y="1617.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Shortened Latin, as clerks wrote it</text>
+<text x="162.0" y="1644.9" font-size="19" fill="#c9d1ee" text-anchor="start">Its words hold 20 times more memory than the book's</text>
+<rect x="805.0" y="1584.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="839.0" cy="1614.7" r="14.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="839.0" y="1650.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">nothing</text>
+<text x="877.0" y="1617.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">A match to a known language</text>
+<text x="877.0" y="1644.9" font-size="19" fill="#c9d1ee" text-anchor="start">No nearer to any language than noise made from the book's own signs</text>
+<rect x="90.0" y="1670.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="110.0,1689.5 138.0,1689.5 124.0,1714.7" fill="#22d3ee"/>
+<text x="124.0" y="1736.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">unlikely</text>
+<text x="162.0" y="1703.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Each letter as a short run of signs</text>
+<text x="162.0" y="1730.9" font-size="19" fill="#c9d1ee" text-anchor="start">Ours remembers one letter back; the book, a whole word</text>
+<rect x="805.0" y="1670.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<line x1="825.0" y1="1686.7" x2="853.0" y2="1714.7" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<line x1="825.0" y1="1714.7" x2="853.0" y2="1686.7" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<text x="839.0" y="1736.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">ruled out</text>
+<text x="877.0" y="1703.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Words re-ordered by a simple rule</text>
+<text x="877.0" y="1730.9" font-size="19" fill="#c9d1ee" text-anchor="start">All 147 re-orderings tried made the signs flow worse</text>
+<rect x="90.0" y="1756.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="124.0" cy="1786.7" r="14.0" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="124.0" y="1822.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">no trace</text>
+<text x="162.0" y="1789.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Content in half the words, filler in the rest</text>
+<text x="162.0" y="1816.9" font-size="19" fill="#c9d1ee" text-anchor="start">No sign of it in the book</text>
+<rect x="805.0" y="1756.7" width="705.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<circle cx="839.0" cy="1786.7" r="14.0" fill="none" stroke="#22d3ee" stroke-width="5"/>
+<text x="839.0" y="1822.7" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">nothing</text>
+<text x="877.0" y="1789.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Sign lists and the margin sign used as keys</text>
+<text x="877.0" y="1816.9" font-size="19" fill="#c9d1ee" text-anchor="start">Rounds 66 and 67: nothing, or cannot tell; no lead</text>
+<rect x="50.0" y="1884.7" width="1500.0" height="480.0" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="1932.7" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="1942.7" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">4</text>
+<text x="142.0" y="1944.7" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">What the onion showed: peel one layer of pattern at a time</text>
+<text x="142.0" y="1982.7" font-size="21" fill="#c9d1ee" text-anchor="start">Numbers are bits of surprise (how hard the next word is to guess), for each word. Lower means more of the text is explained.</text>
+<circle cx="250.0" cy="2174.7" r="130.0" fill="#18204a" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="250.0" cy="2174.7" r="110.0" fill="#1d275a" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="250.0" cy="2174.7" r="90.0" fill="#18204a" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="250.0" cy="2174.7" r="70.0" fill="#1d275a" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="250.0" cy="2174.7" r="52.0" fill="#18204a" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="250.0" cy="2174.7" r="40.0" fill="#e040fb" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="250.0" y="2183.7" font-size="24" font-weight="bold" fill="#0b0e1c" text-anchor="middle">core</text>
+<text x="470.0" y="2034.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">After taking away</text>
+<text x="960.0" y="2034.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Bits of surprise left, for each word</text>
+<text x="470.0" y="2078.7" font-size="21" fill="#ffffff" text-anchor="start">At the start, nothing taken away</text>
+<rect x="960.0" y="2060.7" width="435.6" height="24.0" rx="4" fill="#22d3ee"/>
+<text x="1405.6" y="2080.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">39.6</text>
+<text x="470.0" y="2116.7" font-size="21" fill="#ffffff" text-anchor="start">Which signs are common</text>
+<rect x="960.0" y="2098.7" width="256.3" height="24.0" rx="4" fill="#22d3ee"/>
+<text x="1226.3" y="2118.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">23.3</text>
+<text x="470.0" y="2154.7" font-size="21" fill="#ffffff" text-anchor="start">Each sign leans on the two before it</text>
+<rect x="960.0" y="2136.7" width="126.5" height="24.0" rx="4" fill="#22d3ee"/>
+<text x="1096.5" y="2156.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">11.5</text>
+<text x="470.0" y="2192.7" font-size="21" fill="#ffffff" text-anchor="start">Style, section and page habits</text>
+<rect x="960.0" y="2174.7" width="118.8" height="24.0" rx="4" fill="#22d3ee"/>
+<text x="1088.8" y="2194.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">10.8</text>
+<text x="470.0" y="2230.7" font-size="21" fill="#ffffff" text-anchor="start">Line starts and ends</text>
+<rect x="960.0" y="2212.7" width="117.2" height="24.0" rx="4" fill="#22d3ee"/>
+<text x="1087.2" y="2232.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">10.65</text>
+<text x="470.0" y="2268.7" font-size="21" fill="#ffffff" text-anchor="start">Copying a nearby word</text>
+<rect x="960.0" y="2250.7" width="116.9" height="24.0" rx="4" fill="#22d3ee"/>
+<text x="1086.9" y="2270.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">10.63</text>
+<text x="470.0" y="2306.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">The core nobody has explained</text>
+<rect x="960.0" y="2288.7" width="116.6" height="24.0" rx="0" fill="#e040fb" stroke="#ffffff" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="1086.6" y="2308.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">about 10.6</text>
+<text x="470.0" y="2340.7" font-size="21" fill="#facc15" text-anchor="start">The first two layers take 28 of the 39.6 bits. Everything after that takes about one bit.</text>
+<rect x="50.0" y="2386.7" width="1500.0" height="304.0" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="2434.7" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="2444.7" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">5</text>
+<text x="142.0" y="2446.7" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">What we know now about how the text is built</text>
+<circle cx="118.0" cy="2484.7" r="7.0" fill="#22d3ee"/>
+<text x="138.0" y="2492.7" font-size="21" fill="#ffffff" text-anchor="start">The building block is the single sign, about 25 of them, not the word.</text>
+<circle cx="118.0" cy="2519.7" r="7.0" fill="#22d3ee"/>
+<text x="138.0" y="2527.7" font-size="21" fill="#ffffff" text-anchor="start">The spaces are real boundaries between words.</text>
+<circle cx="118.0" cy="2554.7" r="7.0" fill="#22d3ee"/>
+<text x="138.0" y="2562.7" font-size="21" fill="#ffffff" text-anchor="start">A list of the book's words adds nothing to the sign rule. In readable</text>
+<text x="138.0" y="2590.7" font-size="21" fill="#ffffff" text-anchor="start">books it always does.</text>
+<circle cx="118.0" cy="2616.7" r="7.0" fill="#22d3ee"/>
+<text x="138.0" y="2624.7" font-size="21" fill="#ffffff" text-anchor="start">The two writing styles are one system: same signs, same roles,</text>
+<text x="138.0" y="2652.7" font-size="21" fill="#ffffff" text-anchor="start">different habits.</text>
+<circle cx="838.0" cy="2484.7" r="7.0" fill="#22d3ee"/>
+<text x="858.0" y="2492.7" font-size="21" fill="#ffffff" text-anchor="start">Copying a nearby word explains little: 1.5 to 4 words in 100.</text>
+<circle cx="838.0" cy="2519.7" r="7.0" fill="#22d3ee"/>
+<text x="858.0" y="2527.7" font-size="21" fill="#ffffff" text-anchor="start">Hard pages share a sheet of parchment: the text follows how the</text>
+<text x="858.0" y="2555.7" font-size="21" fill="#ffffff" text-anchor="start">book was made.</text>
+<circle cx="838.0" cy="2581.7" r="7.0" fill="#22d3ee"/>
+<text x="858.0" y="2589.7" font-size="21" fill="#ffffff" text-anchor="start">Labels have partly their own table of signs.</text>
+<rect x="50.0" y="2712.7" width="1500.0" height="475.3" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="2760.7" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="2770.7" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">6</text>
+<text x="142.0" y="2772.7" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">The core find: the end of one word steers the start of the next</text>
+<text x="142.0" y="2810.7" font-size="21" fill="#c9d1ee" text-anchor="start">Real counts from the book. Typed letters stand in for the book's signs; they are not sounds.</text>
+<rect x="142.0" y="2842.7" width="1316.0" height="42.0" rx="6" fill="#1d275a"/>
+<text x="160.0" y="2872.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Word ends with</text>
+<text x="400.0" y="2872.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Next word starts with</text>
+<text x="700.0" y="2872.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">Seen</text>
+<text x="860.0" y="2872.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">By chance</text>
+<text x="1070.0" y="2872.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">How often</text>
+<polygon points="1030.0,2910.7 1040.0,2892.7 1050.0,2910.7" fill="#facc15"/>
+<text x="160.0" y="2912.7" font-size="21" fill="#ffffff" text-anchor="start">y</text>
+<text x="400.0" y="2912.7" font-size="21" fill="#ffffff" text-anchor="start">q</text>
+<text x="700.0" y="2912.7" font-size="21" fill="#ffffff" text-anchor="start">3,085</text>
+<text x="860.0" y="2912.7" font-size="21" fill="#ffffff" text-anchor="start">1,781</text>
+<text x="1070.0" y="2912.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">1.7 times as often</text>
+<line x1="142.0" y1="2925.7" x2="1458.0" y2="2925.7" stroke="#2c3566" stroke-width="1" stroke-linecap="round"/>
+<polygon points="1030.0,2944.7 1040.0,2926.7 1050.0,2944.7" fill="#facc15"/>
+<text x="160.0" y="2946.7" font-size="21" fill="#ffffff" text-anchor="start">r</text>
+<text x="400.0" y="2946.7" font-size="21" fill="#ffffff" text-anchor="start">a</text>
+<text x="700.0" y="2946.7" font-size="21" fill="#ffffff" text-anchor="start">751</text>
+<text x="860.0" y="2946.7" font-size="21" fill="#ffffff" text-anchor="start">232</text>
+<text x="1070.0" y="2946.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">3.2 times as often</text>
+<line x1="142.0" y1="2959.7" x2="1458.0" y2="2959.7" stroke="#2c3566" stroke-width="1" stroke-linecap="round"/>
+<polygon points="1030.0,2978.7 1040.0,2960.7 1050.0,2978.7" fill="#facc15"/>
+<text x="160.0" y="2980.7" font-size="21" fill="#ffffff" text-anchor="start">s</text>
+<text x="400.0" y="2980.7" font-size="21" fill="#ffffff" text-anchor="start">a</text>
+<text x="700.0" y="2980.7" font-size="21" fill="#ffffff" text-anchor="start">254</text>
+<text x="860.0" y="2980.7" font-size="21" fill="#ffffff" text-anchor="start">48</text>
+<text x="1070.0" y="2980.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">5 times as often</text>
+<line x1="142.0" y1="2993.7" x2="1458.0" y2="2993.7" stroke="#2c3566" stroke-width="1" stroke-linecap="round"/>
+<line x1="1028.0" y1="3004.7" x2="1052.0" y2="3004.7" stroke="#e040fb" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="160.0" y="3014.7" font-size="21" fill="#ffffff" text-anchor="start">y</text>
+<text x="400.0" y="3014.7" font-size="21" fill="#ffffff" text-anchor="start">a</text>
+<text x="700.0" y="3014.7" font-size="21" fill="#ffffff" text-anchor="start">98</text>
+<text x="860.0" y="3014.7" font-size="21" fill="#ffffff" text-anchor="start">655</text>
+<text x="1070.0" y="3014.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">one seventh as often (avoided)</text>
+<line x1="142.0" y1="3027.7" x2="1458.0" y2="3027.7" stroke="#2c3566" stroke-width="1" stroke-linecap="round"/>
+<line x1="1028.0" y1="3038.7" x2="1052.0" y2="3038.7" stroke="#e040fb" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="160.0" y="3048.7" font-size="21" fill="#ffffff" text-anchor="start">r</text>
+<text x="400.0" y="3048.7" font-size="21" fill="#ffffff" text-anchor="start">q</text>
+<text x="700.0" y="3048.7" font-size="21" fill="#ffffff" text-anchor="start">208</text>
+<text x="860.0" y="3048.7" font-size="21" fill="#ffffff" text-anchor="start">631</text>
+<text x="1070.0" y="3048.7" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="start">one third as often (avoided)</text>
+<line x1="142.0" y1="3061.7" x2="1458.0" y2="3061.7" stroke="#2c3566" stroke-width="1" stroke-linecap="round"/>
+<text x="142.0" y="3102.7" font-size="21" font-weight="bold" fill="#facc15" text-anchor="start">The whole table is 12 times stronger than with the words of each line shuffled.</text>
+<text x="142.0" y="3134.7" font-size="21" fill="#22d3ee" text-anchor="start">Not new: first seen by Currier, 1976; measured by Smith and Ponzi, 2019. What this project adds: it is spread evenly over the whole book,</text>
+<text x="142.0" y="3162.0" font-size="21" fill="#22d3ee" text-anchor="start">and it is what is left when every other layer is peeled.</text>
+<rect x="50.0" y="3210.0" width="1500.0" height="538.0" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="3258.0" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="3268.0" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">7</text>
+<text x="142.0" y="3270.0" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">New results of 1 January 2027</text>
+<text x="1510.0" y="3270.0" font-size="20" fill="#c9d1ee" text-anchor="end">Not yet in the written pages</text>
+<rect x="90.0" y="3298.0" width="1420.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="143.0" y="3314.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="157.0" y="3335.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="157.0" y="3364.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">too weak</text>
+<text x="228.0" y="3332.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">A writer with no message, who leans on the last word</text>
+<text x="228.0" y="3360.4" font-size="19" fill="#c9d1ee" text-anchor="start">Built, but too weak to be a fair test. So "meaning or habit" is still open.</text>
+<rect x="90.0" y="3384.0" width="1420.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="143.0,3425.2 171.0,3425.2 157.0,3400.0" fill="#facc15"/>
+<text x="157.0" y="3450.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">found if strong</text>
+<text x="228.0" y="3418.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">A key hidden in the choice of the next word, on test books</text>
+<text x="228.0" y="3446.4" font-size="19" fill="#c9d1ee" text-anchor="start">Strong (2 or 4 choices a word): 10 to 12 of 12 books, none of 12 no-message copies. Faint: only with an aimed table.</text>
+<rect x="90.0" y="3470.0" width="1420.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<line x1="143.0" y1="3486.0" x2="171.0" y2="3514.0" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<line x1="143.0" y1="3514.0" x2="171.0" y2="3486.0" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
+<text x="157.0" y="3536.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">not yet</text>
+<text x="228.0" y="3504.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">Putting re-ordered words back</text>
+<text x="228.0" y="3532.4" font-size="19" fill="#c9d1ee" text-anchor="start">Did not work yet: 0 of 12 test books.</text>
+<rect x="90.0" y="3556.0" width="1420.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<polygon points="148.6,3572.0 166.8,3586.0 148.6,3600.0" fill="#22d3ee"/>
+<text x="157.0" y="3622.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">running now</text>
+<text x="228.0" y="3590.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">A fast engine, on the book and 20 no-message copies</text>
+<text x="228.0" y="3618.4" font-size="19" fill="#c9d1ee" text-anchor="start">About 187,000 ways of cutting the text, peel the layers, then keys: 6 to 7 million key changes a second on each of 14 processor threads.</text>
+<rect x="90.0" y="3642.0" width="1420.0" height="76.0" rx="8" fill="#10142a" stroke="#2c3566" stroke-width="2"/>
+<rect x="143.0" y="3674.8" width="7.0" height="11.2" rx="0" fill="#c9d1ee"/>
+<rect x="153.5" y="3666.4" width="7.0" height="19.6" rx="0" fill="#c9d1ee"/>
+<rect x="164.0" y="3672.0" width="7.0" height="14.0" rx="0" fill="#c9d1ee"/>
+<text x="157.0" y="3708.0" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">3 found, 2 not</text>
+<text x="228.0" y="3676.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">The engine on known answers</text>
+<text x="228.0" y="3704.4" font-size="19" fill="#c9d1ee" text-anchor="start">Found: the Borg cipher, runs of signs, re-ordered words. Not found: content hidden in half the words, or a template.</text>
+<rect x="50.0" y="3770.0" width="1500.0" height="300.0" rx="18" fill="#141933" stroke="#2c3566" stroke-width="2"/>
+<circle cx="100.0" cy="3818.0" r="26.0" fill="#22d3ee"/>
+<text x="100.0" y="3828.0" font-size="30" font-weight="bold" fill="#0b0e1c" text-anchor="middle">8</text>
+<text x="142.0" y="3830.0" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="start">Still open, and what is next</text>
+<rect x="102.0" y="3860.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="116.0" y="3881.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="150.0" y="3884.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">Still open:</text>
+<text x="280.0" y="3884.0" font-size="22" fill="#ffffff" text-anchor="start">Meaning or habit: is the word order a message, or a writer leaning on the word just written?</text>
+<rect x="102.0" y="3900.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="116.0" y="3921.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="150.0" y="3924.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">Next:</text>
+<text x="280.0" y="3924.0" font-size="22" fill="#ffffff" text-anchor="start">A template (a card with holes): one for every page, or a few with a key choosing.</text>
+<rect x="102.0" y="3940.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="116.0" y="3961.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="150.0" y="3964.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">Next:</text>
+<text x="280.0" y="3964.0" font-size="22" fill="#ffffff" text-anchor="start">A key in the word order.</text>
+<rect x="102.0" y="3980.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="116.0" y="4001.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="150.0" y="4004.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">Next:</text>
+<text x="280.0" y="4004.0" font-size="22" fill="#ffffff" text-anchor="start">A stronger no-message writer, with the end-to-start habit built in.</text>
+<rect x="102.0" y="4020.0" width="28.0" height="28.0" rx="0" fill="none" stroke="#e040fb" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="116.0" y="4041.7" font-size="21" font-weight="bold" fill="#e040fb" text-anchor="middle">?</text>
+<text x="150.0" y="4044.0" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="start">Next:</text>
+<text x="280.0" y="4044.0" font-size="22" fill="#ffffff" text-anchor="start">One run on the second typed copy, not yet explored, for anything that stands out.</text>
+<rect x="50.0" y="4092.0" width="1500.0" height="150.0" rx="18" fill="#1f1d10" stroke="#facc15" stroke-width="3"/>
+<text x="800.0" y="4142.0" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">Not read. No word has a meaning. AI did this work; no person has checked it.</text>
+<text x="800.0" y="4180.0" font-size="19" fill="#c9d1ee" text-anchor="middle">AI: artificial intelligence. Round: one numbered test run, planned and written down. Test books: books we made, so we know the answer.</text>
+<text x="800.0" y="4210.0" font-size="19" fill="#c9d1ee" text-anchor="middle">Processor thread: one of the parts of a computer chip that work at the same time. Template: a card with holes laid on a table of signs.</text>
+</svg>
