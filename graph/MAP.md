@@ -1,6 +1,6 @@
 # A map of what we know about the Voynich manuscript: map outline
 
-Built from graph.json on 31 December 2026. 1162 things, 2414 links.
+Built from graph.json on 31 December 2026. 1165 things, 2423 links.
 
 Not solved. We cannot tell a cipher from nonsense, and we do not lean either way. AI did this work; no person has checked it.
 
@@ -15,7 +15,7 @@ How to read this. The map is sorted into a few topics; open one at a time below.
 - What others have written (146). Papers, blog posts and forum posts by other people.
 - Pages and look-alike books (170). Pages of the manuscript, and other old books that look a bit like it.
 - The data we measured (30). The texts, counts and photos the tests run on.
-- Work still to do (101). Jobs not yet done, including the ones that need a person.
+- Work still to do (104). Jobs not yet done, including the ones that need a person.
 
 ## The question and the ideas
 
@@ -160,7 +160,7 @@ Jobs not yet done, including the ones that need a person.
 - Build the peel, cut and attack tool (id o-peelattack): Three stages with plug-ins, every combination tried, copies with no message sent down the same path: take a layer out (chains of up to three), chunk what is...
 - The whole search again with each known habit taken out (id o-peeled): Take out paragraph edge lines, copies, the join leaning, tall signs and place on the page, one at a time, and rerun the engine and the 41-language key stage...
 - Round 57: write the answer (id o-round57): Say which kinds of message are ruled out, how firmly, and which stay open.
-- ... and 89 more in this topic. See map.summary.json.
+- ... and 92 more in this topic. See map.summary.json.
 
 ## Open questions and what is next
 
@@ -194,7 +194,6 @@ Tasks marked next:
 - Round 72: runs of signs, spaces ignored (id o-pairs72): A short run of signs stands for a letter, and the spaces do not mark words.
 - Made-up books that borrow nothing from the manuscript, and real old cipher texts (id o-fairbooks): Our made-up books were shaped to look like the manuscript, and we have few real cipher texts to compare with.
 - Count copying fairly (id o-peel2): The first count treated every one-sign change as equally likely.
-- A better writer with no message (id o-writer2): Give the copies paragraphs with harder first and last lines, copying from the line above and the rare-beside-rare tie, then see whether the second style's la...
 - Find the cause of the tall-sign tie between words (id o-tallcause): Does the writer lean toward one tall sign for a stretch of a line, a page or a sheet?
 - A sheet-order method that gets a made-up book right (id o-sheetmethod): The present method recovers too little of a known order.
 - The whole search again with each known habit taken out (id o-peeled): Take out paragraph edge lines, copies, the join leaning, tall signs and place on the page, one at a time, and rerun the engine and the 41-language key stage...

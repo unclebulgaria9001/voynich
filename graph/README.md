@@ -55,13 +55,13 @@ line end, and whether words are picked or changed to fit.
 | Pages and drawings | 151 |
 | Look-alike books | 19 |
 | Data | 30 |
-| Tasks | 101 |
-| **All things** | **1162** |
-| **All links** | **2414** |
+| Tasks | 104 |
+| **All things** | **1165** |
+| **All links** | **2423** |
 
 Findings: 70 well supported, 230 fair, 141 weak, 12 withdrawn. Failed ideas, tests and text makers: 64.
 
-Links: 787 "found by", 643 "uses", 229 "tests", 196 "argues against", 187 "explains", 135 "supports", 122 "still open", 46 "looks like", 41 "repeats", 28 "corrects".
+Links: 787 "found by", 648 "uses", 229 "tests", 196 "argues against", 187 "explains", 135 "supports", 125 "still open", 46 "looks like", 41 "repeats", 29 "corrects".
 <!-- end counts -->
 
 Pages kept back for the last test: the map names the drawing on them, and never their words.

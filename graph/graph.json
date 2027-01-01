@@ -14691,12 +14691,12 @@
    "id": "o-ripple75",
    "kind": "task",
    "name": "Round 75: does the ripple name a language, or lead to a key?",
-   "text": "None is an allowed answer. Two keys, from odd and from even pages, must agree.",
+   "text": "Compare the book's join ripple (how the end of one word leans into the start of the next) against all 62 languages in the library, with a luck control. For the closest few, run both the key search and the word-neighbour likelihood. A close shape only counts if it ends in a key or a named language; otherwise cannot tell. Run with spaces kept and ignored.",
    "where": [
     "ROUNDS68-76.md",
     "NEXT-ROUNDS.md"
    ],
-   "state": "planned"
+   "state": "running now"
   },
   {
    "id": "o-merge76",
@@ -15632,11 +15632,11 @@
    "id": "o-writer2",
    "kind": "task",
    "name": "A better writer with no message",
-   "text": "Give the copies paragraphs with harder first and last lines, copying from the line above and the rare-beside-rare tie, then see whether the second style's last bits go.",
+   "text": "A no-message writer that holds most of the book's habits (runs up to 12 signs, place in word and line, style, nearest sheets, copying a recent word with 0 to 2 changes, how a word's start leans on the sign before). Built and ready. Warning: on Latin it carries about half the repeated word pairs, so its copies could hide a thin message; the real run keeps plain walks beside it.",
    "where": [
     "README.md"
    ],
-   "state": "next"
+   "state": "built, wiring in"
   },
   {
    "id": "t-keys41",
@@ -16141,6 +16141,36 @@
    ],
    "found_by": "us",
    "person_checked": "no"
+  },
+  {
+   "id": "o-wordsnum",
+   "kind": "task",
+   "name": "Run words-as-numbers, code-book and word-classes on the book",
+   "text": "The tools are proved on made-up and library text; the run on the book itself has not finished. Words-as-numbers (does a word stand for a number?) and word-classes (a grammar shape) proved strong; the code-book matcher proved weak, so its book verdict will likely be cannot tell. Run with spaces kept and ignored.",
+   "state": "running now",
+   "where": [
+    "BACKLOG.md"
+   ]
+  },
+  {
+   "id": "o-realrun",
+   "kind": "task",
+   "name": "Run the peel-cut-attack tool on the book",
+   "text": "The full run, once the tool is mended: every peel and cut, the key stage, and the judge, with the copies being the fitted writer AND plain walks together so a thin message cannot hide behind the fitted copies. Held until the drill is mended (beat the strongest of each copy kind, both odd and even sheets, a random-removal control) and the key stage is rerun on the right units.",
+   "state": "held: mending the drill first",
+   "where": [
+    "BACKLOG.md"
+   ]
+  },
+  {
+   "id": "o-keyunits",
+   "kind": "task",
+   "name": "Rerun the key stage on the right units",
+   "text": "An earlier run fed one typed sign as one letter and mixed the labels with the text. Rerun with joined sign-pairs and the running text kept apart from the labels, so a letter written as several signs is properly tried.",
+   "state": "queued",
+   "where": [
+    "BACKLOG.md"
+   ]
   }
  ],
  "links": [
@@ -30627,6 +30657,60 @@
    "type": "still open",
    "to": "o-drift",
    "why": "The missing habits feed the next writer and the drift study."
+  },
+  {
+   "from": "o-ripple75",
+   "type": "uses",
+   "to": "f-ripple-words",
+   "why": "It builds on the ripple we measured."
+  },
+  {
+   "from": "o-ripple75",
+   "type": "uses",
+   "to": "f-join-shape",
+   "why": "It compares the join shape across languages."
+  },
+  {
+   "from": "o-ripple75",
+   "type": "still open",
+   "to": "i-cipher",
+   "why": "It may yet name a language or a key."
+  },
+  {
+   "from": "o-wordsnum",
+   "type": "still open",
+   "to": "i-cipher",
+   "why": "Words may stand for numbers or carry a grammar."
+  },
+  {
+   "from": "o-realrun",
+   "type": "uses",
+   "to": "o-peelattack",
+   "why": "It runs the tool that is being built."
+  },
+  {
+   "from": "o-realrun",
+   "type": "uses",
+   "to": "f-writer-gaps",
+   "why": "It leans on the writer that models the habits."
+  },
+  {
+   "from": "o-realrun",
+   "type": "still open",
+   "to": "f-peel-nothing",
+   "why": "The fuller run that the first one points to."
+  },
+  {
+   "from": "o-keyunits",
+   "type": "corrects",
+   "to": "f-peel-nothing",
+   "why": "It fixes the unit fault in the first run."
+  },
+  {
+   "from": "o-writer2",
+   "type": "uses",
+   "to": "f-writer-gaps",
+   "why": "It is built to close the measured gaps."
   }
  ]
 }

@@ -135,3 +135,9 @@ settings, was run once and found nothing ([SALT-RESULT.md](SALT-RESULT.md)). It 
 4. Add it to [TRIED.csv](TRIED.csv) and the count in [TESTS-LEDGER.md](TESTS-LEDGER.md), whatever it gave.
 5. Held-back leaves are never used for anything on this list. Recipe leaves f99 and f102 are among them. The only plans
    that may open them are [HELDBACK-PLAN.md](HELDBACK-PLAN.md) and [HELDBACK2-PLAN.md](HELDBACK2-PLAN.md).
+
+## Running or held, 2 January 2027 (placeholders in the map)
+
+- **Run words-as-numbers, code-book and word-classes on the book.** Tools proved; the book run has not finished. Running now.
+- **Run the peel-cut-attack tool on the book.** Held until the drill is mended and the key stage is rerun on the right units. The copies will be the fitted writer and plain walks together, so a thin message cannot hide behind the fitted copies.
+- **Rerun the key stage on the right units.** Joined sign-pairs, and the running text kept apart from the labels. Queued.
