@@ -76,6 +76,10 @@ Every method fails at the same wall. The book has two pairs of traits that no ma
 
 So the book reuses whole stretches without a fixed vocabulary. A writer built to do just that is the next one to make.
 
+![The tool: peel, cut, attack. Six numbered parts: what goes in, peel, cut, attack, judge and go round again, and how it runs.](docs/peel-attack-tool.png)
+
+*The picture marks each part "works today" or "being built". Made by `tools/diagram/make_peel_attack.py`.*
+
 **The next tool: peel, cut, attack.** Tests that found nothing on the whole text may only work once the right layers are off, and we have leaned on the spaces too much. So the search is being rebuilt in three stages, with every combination tried and the copies with no message sent down the same path:
 
 1. **Peel:** take out a known layer, alone or in chains of up to three. Paragraph edge lines, copies, the tie between words, tall signs, one style or sheet or scribe, the slow drift of the hand (followed by a filter), what resets at each plant page, the main axes of a table.
@@ -92,7 +96,14 @@ Six standard learning methods are being built in as helpers:
 - a straight-line fit: learn from the results table which combinations tend to find a planted message, and try those first
 - a small neural network: can it tell the book from its copies with no message on pages it has not seen?
 
-**Running now:** labels and plants as fixed points; the same content in both writing styles; whole word for whole word; the cause of the tall-sign tie; sheet order from the main axes of page likeness.
+**No passage says the same thing twice.** A matched pair of passages is the strongest tool for breaking a code, so we searched for one, with marks written first.
+
+- Proof: the same made-up text written in both styles with two different tables is found down to 80 words with the spaces trusted, and down to 20 words sign by sign with the spaces ignored. A passage copied twice in one style is found from 20 words.
+- The book: nothing. No passage in one style lines up with a passage in the other better than in the copies with no message, with the spaces or without. No passage is written twice within a style.
+- Lines that nearly repeat, as in a recipe book with a fixed frame and changing slots, are 150 to 300 times rarer than in six real recipe texts: 9 pairs in the whole book.
+- Not ruled out: copies that are reworded, shortened or reordered; content spread thinly.
+
+**Running now:** labels and plants as fixed points; whole word for whole word; the cause of the tall-sign tie; sheet order from the main axes of page likeness.
 
 AI did all of this. No person has checked it.
 

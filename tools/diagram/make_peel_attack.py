@@ -73,7 +73,7 @@ def onion(c, cx, cy):
     for r, col in zip(radii, shades):
         c.circle(cx, cy, r, fill=col, stroke=CYAN, sw=2)
     # three layers peeling off to the right, each pushed out a little further
-    for i, (a0, a1, push) in enumerate([(-70, -20, 60), (-5, 40, 90), (55, 100, 60)]):
+    for i, (a0, a1, push) in enumerate([(-75, -35, 50), (-25, 15, 80), (25, 60, 50)]):
         mid = math.radians((a0 + a1) / 2)
         ox, oy = push * math.cos(mid), push * math.sin(mid)
         c.poly(band(cx + ox, cy + oy, 160, 182, a0, a1), YELLOW)
@@ -85,7 +85,7 @@ def onion(c, cx, cy):
         tx, ty = bx + 16 * math.cos(mid), by + 16 * math.sin(mid)
         c.poly([(bx + 9 * px, by + 9 * py), (bx - 9 * px, by - 9 * py), (tx, ty)], YELLOW)
     # the gaps the peeled layers left on the onion
-    for a0, a1 in [(-70, -20), (-5, 40), (55, 100)]:
+    for a0, a1 in [(-75, -35), (-25, 15), (25, 60)]:
         c.poly(band(cx, cy, 132, 160, a0, a1), PANEL)
 
 
@@ -177,13 +177,13 @@ def build():
     # ---- 2. peel
     top = y
     y = part_head(c, y, 2, "Peel: take a known layer out", False)
-    c.para(X0 + 106, y - 18, "One layer alone, or chains of up to three layers, one after another.",
+    c.para(X0 + 106, y + 4, "One layer alone, or chains of up to three layers, one after another.",
            TXT, 1300, fill=SOFT)
-    y += 30
+    y += 50
     ocx, ocy = X0 + 250, y + 260
     onion(c, ocx, ocy)
-    c.text(ocx, ocy + 240, "an onion: each layer is a known habit", 21, False, SOFT, "middle")
-    c.text(ocx, ocy + 268, "of the writing, lifted off in turn", 21, False, SOFT, "middle")
+    c.text(ocx, ocy + 250, "an onion: each layer is a known habit", 21, False, SOFT, "middle")
+    c.text(ocx, ocy + 278, "of the writing, lifted off in turn", 21, False, SOFT, "middle")
     layers = [
         "The first and last lines of each paragraph",
         "Copies of the word just before, or the word above",
@@ -200,7 +200,7 @@ def build():
     ly += 46
     for s in layers:
         ly = bullet(c, lx, ly, s, X1 - 40 - lx - 34, mark=YELLOW) + 14
-    y = max(ly, ocy + 290) + 20
+    y = max(ly, ocy + 300) + 20
     c.rect(X0, top, X1 - X0, y - top, stroke=MAGENTA, sw=3, rx=18, dash=(12, 8))
     y += 14
     arrow_down(c, W / 2, y, y + 50, SOFT)
@@ -209,9 +209,9 @@ def build():
     # ---- 3. cut
     top = y
     y = part_head(c, y, 3, "Cut: chunk what is left", True)
-    c.para(X0 + 106, y - 18, "A cut is a yellow bar. Little boxes stand for signs; none of the book's signs is shown.",
+    c.para(X0 + 106, y + 4, "A cut is a yellow bar. Little boxes stand for signs; none of the book's signs is shown.",
            22, 1300, fill=SOFT)
-    y += 40
+    y += 60
     cuts = [
         ("Spaces kept", "kept"), ("Spaces removed", "removed"),
         ("Space as one more sign (the dot)", "sign"), ("Fixed chunks, the same size", "chunks"),
@@ -314,7 +314,7 @@ def build():
 
     # ---- 6. how it runs
     top = y
-    y = part_head(c, y, 6, "How it runs: speed, processor and graphics card", True)
+    y = part_head(c, y, 6, "How it runs: speed, processor and graphics card", True) + 24
     rows = [
         "Written in Rust (a fast programming language). It uses all 16 processor threads "
         "(a thread is one lane of work); each thread takes its next job from one shared queue.",
@@ -329,9 +329,9 @@ def build():
     # speed-up bars for the whole grid of cuts
     c.text(X0 + 50, y + 10, "The whole grid of cuts", 26, True, WHITE)
     y = c.para(X0 + 50, y + 48, "First version: 9.2 minutes on 8 threads. The fast version keeps the first round "
-               "and reuses it (163 MB for the book and 20 copies), so a repeat run is quicker still.",
+               "and reuses it (163 megabytes for the book and 20 copies), so a repeat run is quicker still.",
                22, X1 - X0 - 100, fill=SOFT) + 30
-    bars = [("First version", 1, CYAN, "1 time"), ("Fast version, first run", 5.8, CYAN, "5.8 times faster"),
+    bars = [("First version", 1, CYAN, "the starting point"), ("Fast version, first run", 5.8, CYAN, "5.8 times faster"),
             ("Fast version, repeat run", 17, YELLOW, "17 times faster")]
     lab_w, full = 340, 760
     for label, v, col, txt in bars:
@@ -345,11 +345,11 @@ def build():
     # graphics card box
     gx, gw = X0 + 30, X1 - X0 - 60
     gtop = y
-    c.text(gx + 30, y + 46, "The graphics card (RTX 5060, 8 GB): tested, not yet used", 26, True, WHITE)
+    c.text(gx + 30, y + 46, "The graphics card (RTX 5060, 8 gigabytes of memory)", 26, True, WHITE)
     y += 90
     c.text(gx + 30, y, "Keys scored from count tables, millions a second, on their own:", 22, False, SOFT)
     y += 24
-    gb = [("Graphics card", 4.2, MAGENTA, "4.2 million"), ("One plain Python thread", 0.24, CYAN, "0.24 million")]
+    gb = [("Graphics card", 4.2, MAGENTA, "4.2 million"), ("One thread of plain Python", 0.24, CYAN, "0.24 million")]
     for label, v, col, txt in gb:
         c.text(gx + 30, y + 26, label, 22, False, WHITE)
         L = 700 * v / 4.2
@@ -358,10 +358,10 @@ def build():
         y += 50
     c.text(gx + 330, y + 20, "18 times faster on the card", 22, True, YELLOW)
     y += 50
-    y = c.para(gx + 30, y + 10, "But inside the Rust engine the card path managed 1.1 million, slower than one "
-               "processor thread. So the engine uses the processor today. The card may pay off later, for the new "
-               "attacks that work on big tables.", TXT, gw - 60, fill=WHITE) + 30
-    c.rect(gx, gtop, gw, y - gtop, stroke=MAGENTA, sw=3, rx=14, dash=(10, 6))
+    y = c.para(gx + 30, y + 10, "But inside the Rust engine the card path managed 1.1 million keys a second, slower "
+               "than one processor thread, so the engine uses the processor today. The card is tested, not yet used; "
+               "it may pay off for the new attacks that work on big tables.", TXT, gw - 60, fill=WHITE) + 30
+    c.rect(gx, gtop, gw, y - gtop, stroke=SOFT, sw=2, rx=14, dash=(10, 6))
     y += 30
     c.rect(X0, top, X1 - X0, y - top, stroke=CYAN, sw=3, rx=18)
     y += 40

@@ -15932,7 +15932,7 @@
    "where": [
     "README.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-wordweb",
@@ -15973,6 +15973,49 @@
     "README.md"
    ],
    "state": "next"
+  },
+  {
+   "id": "t-pairs",
+   "kind": "test",
+   "name": "Matched pairs of passages",
+   "text": "A search for the same content written twice: across the two styles by shape only, within a style by the same words, and lines that nearly repeat. Run with the spaces trusted and with them ignored (sign by sign, fixed cuts, a cut before tall signs). Proved on made-up books; marks written before the one read of the book.",
+   "result": "Nothing. No pair beats the copies with no message. Near-repeated lines are very rare.",
+   "tries": 1,
+   "rows": [
+    443
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-no-pairs",
+   "kind": "finding",
+   "name": "No passage is written twice, in one style or across the two",
+   "text": "If the two styles were two tables for the same content, or a passage had been copied, the aligner would have found it at the sizes proved. It did not, with the spaces or without.",
+   "number": "found on made-up text from 80 words with spaces and 20 words sign by sign; on the book 0 pairs above the copies; 100 figures looked at, 7 beat every copy, luck gives about 4",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-no-frames",
+   "kind": "finding",
+   "name": "The book has almost no lines that nearly repeat",
+   "text": "Real recipe books repeat a frame with changing slots. The book has 9 near-repeated pairs of lines in all, too few to measure slots.",
+   "number": "2.3 pairs in 1,000 lines; real recipe texts have 150 to 300 times more",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -30291,6 +30334,48 @@
    "type": "tests",
    "to": "i-nomessage",
    "why": "Can a writer with no message pass the wall?"
+  },
+  {
+   "from": "t-pairs",
+   "type": "tests",
+   "to": "o-pairs",
+   "why": "The run this task asked for."
+  },
+  {
+   "from": "f-no-pairs",
+   "type": "found by",
+   "to": "t-pairs",
+   "why": "The pair search."
+  },
+  {
+   "from": "f-no-frames",
+   "type": "found by",
+   "to": "t-pairs",
+   "why": "The near-repeat search."
+  },
+  {
+   "from": "f-no-pairs",
+   "type": "argues against",
+   "to": "i-cipher",
+   "why": "Two tables for one text would have shown."
+  },
+  {
+   "from": "f-no-frames",
+   "type": "argues against",
+   "to": "i-recipes",
+   "why": "No frames with changing slots on the scale of real recipes."
+  },
+  {
+   "from": "t-pairs",
+   "type": "tests",
+   "to": "q-spaces",
+   "why": "Run with the spaces ignored too."
+  },
+  {
+   "from": "f-no-pairs",
+   "type": "supports",
+   "to": "f-slices-nothing",
+   "why": "One more way in with nothing."
   }
  ]
 }
