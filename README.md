@@ -13,6 +13,49 @@ solution, and it gives no word a meaning. We are stuck, and we would like help: 
 Artificial intelligence (AI) agents planned the work, wrote the code and wrote these pages. **No person has checked the
 results.** It is a hobby project, and nobody here is a Voynich expert.
 
+## Where things stand, 2 January 2027
+
+**Still no key, now in 41 languages and ten new ways of slicing the text.** Two finds about how the book was made came out of it.
+
+**Keys in 41 languages.** The engine's key stage knew four languages. It now has tables for 41.
+
+- Proof first: a message in Arabic, Greek, Basque, Finnish, Manchu, Maori, Swahili and Nahuatl, one sign for one letter, was found in none of 8 made-up books before and in all 8 now. Written as runs of signs it is found in only 3 of 8: a gap that is still open.
+- The book: nothing. Its best figures were 0.29 (the mark was 0.40) and 51 in 100 for odd and even pages agreeing (the mark was 70). The best language changed from cut to cut. The marks were written down before the run.
+- On the same grid as the [120 readable texts](LANGUAGES-ENGINE.md), 63 of the 64 full-size texts score higher than the book, and the book beats none of its copies with no message.
+
+**Ten new slices.** Each was first proved on a made-up book with a message hidden in just that way.
+
+| Slice | Finds a planted message? | On the book |
+|---|---|---|
+| What was changed when a word was copied from nearby | yes, over about 4,000 letters | nothing |
+| Word lengths as a code | yes | nothing |
+| First signs, last signs, middles | yes | nothing |
+| Tall signs only | yes | no language, but a strong order (below) |
+| By scribe, hands 1 to 3 | yes | nothing |
+| Pages in the order of the sheets | yes | no language, but a pattern (below) |
+| Down the page | yes | nothing |
+| Labels against the text of their own page | yes | just under the mark |
+| A card with holes, the same on every page | yes, down to 6 holes a page | nothing |
+| Only the hard words | no | cannot tell |
+
+- **The order the pages are bound in is probably not the order they were written in.** Pages of one sheet are more alike than pages bound next to each other, and bound neighbours are less alike than two random pages of the same gathering.
+- **The tall signs in a line follow each other in a set way** (0.078, against 0.005 or less in every copy with no message; both writing styles). No language shows in it, and our copies lack it.
+- Hands: the five scribes proposed by [Lisa Fagin Davis (2020)](https://doi.org/10.1353/mns.2020.0011), as labelled in the typed copy.
+
+**A second set of slices** followed up the two finds. Nothing stands clear as a language.
+
+- **The book was written sheet by sheet.** The two pages that face each other across a sheet's fold are the most alike, then the outer pair of that sheet, then the front and back of one leaf. Of 400 random re-pairings of leaves, none scored as high. A made-up book written sheet by sheet and then bound shows the same pattern.
+- **Which sheet came after which is not settled.** Our method gets only 1 to 5 of 14 gatherings right on a made-up book. Two gatherings of the real book pass its test. Keys fitted to the text in sheet order: nothing.
+- **Tall signs:** most of the order comes from where they sit on the page. A small tie is left, about 390 bits in the whole book. It runs between words; readable texts show a tie of that size inside words. The cause is not known.
+- **Circle and ring text** (about 2,400 words): nothing. A wider search of the copying changes: nothing, and worse than the narrow one.
+- **Hard words:** content would have to be at least a quarter of the words, in runs, before this test could see it.
+
+**Not ruled out:** a thin message in the copying changes; content scattered among filler made from the same word list; whole words standing for whole words; a key that changes along the line.
+
+**Next:** the cause of the tall-sign tie between words; a sheet-order method that gets a made-up book right; a better writer with no message (paragraphs, copying, tall signs, sheets); the whole search again on the text with each known habit taken out; the run cipher across languages.
+
+AI did all of this. No person has checked it.
+
 ## Where things stand, 1 January 2027
 
 **No key yet.** The engine's first run on the book found nothing that stands out, and that run had blind spots.

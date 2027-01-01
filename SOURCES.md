@@ -542,6 +542,9 @@ The texts are not copied into this repository.
 
 **The end of one word and the start of the next (added 1 January 2027).** Our loop of 31 December 2026 arrived at a finding others made first: [Prescott Currier's papers of 1976](https://www.voynich.nu/extra/curr_main.html) describe limits on which sign may end one word and begin the next, and Emma May Smith and Marco Ponzi measured it in "Glyph combinations across word breaks in the Voynich manuscript", Cryptologia 43(6), 2019 (we read the abstract and [a discussion of it](https://www.voynich.ninja/printthread.php?tid=2808), not the full paper). The idea that a table and a card with holes could make such text with no message is Gordon Rugg's, "An elegant hoax? A possible solution to the Voynich manuscript", Cryptologia 28(1), 2004 (not read; known to us from summaries).
 
+
+**The five scribes.** Lisa Fagin Davis, "How Many Glyphs and How Many Scribes? Digital Paleography and the Voynich Manuscript", Manuscript Studies 5(1), 2020: https://doi.org/10.1353/mns.2020.0011 . We read the abstract and used the hand labels as they stand in the typed copy; we did not check her attributions. Used on 2 January 2027 to slice the text by scribe.
+
 ## Texts in many languages, used to compare with the book
 
 Listed 1 January 2027: 120 texts. We use them only for counts (how letters and words follow one another); none is copied here. More are being added.

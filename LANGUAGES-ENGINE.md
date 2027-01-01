@@ -132,6 +132,18 @@ Bits are per original sign on the even pages. 'Key saving' is the yardstick minu
 | venetian_1453_chronicle_barbaro-constantinople | Indo-European, Romance | letters and spaces | 25324 | small | 0.5734 | -0.0041 to 0.0005 | 5 of 5 | unfused / both / all / page / kept / spaces kept / learned +0 / lines break | short / runs | -0.0748 (-0.5536 to -0.4800) | 0.0035 (0.0631 to 0.8471) | 0.5377 (0.0359 to 0.9626) | 1.5328 |
 | venetian_1530_prose_sanudo-testament-chinazzo | Indo-European, Romance | letters and spaces | 5167 | small | 0.0147 | -0.0038 to -0.0001 | 5 of 5 | unfused / both / all / page / kept / spaces removed / learned +2 / lines run on | italian / one unit | -0.2442 (-0.3388 to -0.2700) | 0.6602 (0.3336 to 0.7788) | 0.9512 (0.2144 to 0.9939) | 0.6164 |
 | vietnamese_1820_verse_truyen-kieu | Austroasiatic | syllables as words (Latin letters) | 22778 | small | 0.1936 | -0.0487 to -0.0424 | 5 of 5 | unfused / both / all / page / kept / spaces kept / none / lines break | german / runs | -0.2121 (-0.9981 to -0.9233) | 0.0611 (0.0548 to 0.1139) | 0.4540 (0.1462 to 0.2502) | 0.3558 |
+| book (this manuscript, copy ZL3b, words as split) | unknown | EVA transliteration | 38974 |  | -0.0010 | -0.0010 to 0.0005 | 0 of 5 | unfused / style2 / all / page / kept / spaces removed / single signs / lines break | italian / runs | -0.3276 (-0.3439 to -0.3015) | 0.1336 (0.0825 to 0.1997) | 0.3290 (0.0231 to 0.3171) | 1.2771 |
+
+
+## The book, run the same way
+
+AI wrote this section. The book went through the door (exploration, all pages, copy ZL3b, words as split), case folded and non-letters dropped as for the texts (1 capitals folded, 481 characters dropped), its own pages, lines, styles and sheets, the same small-grid spec text, the same twin maker, 5 twins and the same fast engine as the 120 texts. Its row is the last row of the table above.
+
+Bits left per sign at each peel layer: start: unit rates: 2.5700; peel: unit given 2 before: 2.3305; peel: unit classes: 2.3224.
+
+Twins' key figures: key saving -0.3439 to -0.3015, over scrambled 0.0825 to 0.1997, odd-even agreement 0.0231 to 0.3171.
+
+Where it sits: the book's best score on this grid is -0.0010, against -0.0010 to 0.0005 for its 5 twins (0 of 5 beaten). Among the 64 full-size texts the best score runs from -0.1903 (classical-chinese_0100bc_history_shiji) to 1.1463; 63 of the 64 score above the book. The nearest full-size texts by best score are sanskrit_1200bc_religion_rigveda-samhita (0.1382), ugaritic_1300bc_inscription_copenhagen-corpus (0.1386), cherokee_1860_religion_new-testament (0.1741). Every full-size text beat all of its twins, the least by 0.1079; the book's margin over its highest twin is -0.0015. Key saving -0.3276 (full-size texts -1.8226 to 0.4482); odd-even agreement 0.3290 (texts 0.0339 to 0.6095); unit ripple 1 on 1.2771 (texts 0.6054 to 2.1709).
 
 ## What the table shows
 

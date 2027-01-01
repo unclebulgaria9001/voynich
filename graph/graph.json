@@ -15626,13 +15626,238 @@
    "where": [
     "README.md"
    ],
-   "state": "next"
+   "state": "done"
   },
   {
    "id": "o-writer2",
    "kind": "task",
    "name": "A better writer with no message",
    "text": "Give the copies paragraphs with harder first and last lines, copying from the line above and the rare-beside-rare tie, then see whether the second style's last bits go.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "t-keys41",
+   "kind": "test",
+   "name": "Keys in 41 languages",
+   "text": "The key stage got tables for 37 more languages from the text library. Planted one-sign keys in eight new languages were found in none before and all after. Marks written before the one run on the book, beside 20 copies with no message.",
+   "result": "Nothing. The book's best figures are under the marks and the best language changes from cut to cut.",
+   "tries": 1,
+   "rows": [
+    440
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "t-slices",
+   "kind": "test",
+   "name": "Ten new slices of the text",
+   "text": "Sub-streams of the book: copying changes, word lengths, parts of words, tall signs, each scribe, sheet order, down the page, labels, a card with holes, hard words. Each proved on a made-up book with a message hidden that way; marks written before the book.",
+   "result": "No slice stands clear. Nine of ten can find their plant; the hard-words slice cannot.",
+   "tries": 1,
+   "rows": [
+    441
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-keys41-nothing",
+   "kind": "finding",
+   "name": "No key in any of 41 languages",
+   "text": "With the key stage able to find a one-sign key in languages from many families, the book still gives nothing, and no single language keeps winning. A message written as runs of signs is found in only some languages, so that stays open.",
+   "number": "best 0.29 against a mark of 0.40; agreement 51 in 100 against 70; planted keys found in 8 of 8 languages, run cipher in 3 of 8",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-book-among-texts",
+   "kind": "finding",
+   "name": "On the same grid the book sits below almost every readable text",
+   "text": "The exact comparison with the 120 texts. The book beats none of its copies with no message; every full-size text beats all of its own.",
+   "number": "63 of 64 full-size texts score higher; only one classical Chinese text is lower",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-slices-nothing",
+   "kind": "finding",
+   "name": "Ten new slices show no language",
+   "text": "A message hidden in the copying changes, the word lengths, one part of each word, one kind of sign, one scribe's pages, the sheet order, the columns, or the holes of a card would have been found if thick enough. None is there.",
+   "number": "a card is found down to 6 holes a page; copying changes need about 4,000 letters; 1,322 figures looked at",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-sheet-order",
+   "kind": "finding",
+   "name": "The binding order is probably not the writing order",
+   "text": "Pages of one sheet are more alike, by shared words and sign tables, than pages bound next to each other. Bound neighbours are less alike than two random pages of the same gathering. Tests that lean on the next page should follow the sheets.",
+   "number": "sheet likeness beats all 20 copies; bound neighbours below all 20",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-tall-order",
+   "kind": "finding",
+   "name": "The tall signs in a line follow each other in a set way",
+   "text": "With every other sign dropped, which tall sign comes next depends on the one before, in both writing styles. No language shows in it. The copies with no message do not have it.",
+   "number": "0.078 against 0.005 or less in every copy",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-sheetorder",
+   "kind": "task",
+   "name": "Run the page-to-page tests again in sheet order",
+   "text": "Work out the likely order the sheets were written in, prove the method on a made-up book written sheet by sheet, then repeat the tests that lean on the next page.",
+   "where": [
+    "README.md"
+   ],
+   "state": "done"
+  },
+  {
+   "id": "t-slices2",
+   "kind": "test",
+   "name": "Second set of slices",
+   "text": "Follow-up of the sheet and tall-sign finds, plus the circle and ring text, a wider search of copying changes, and how much content the hard-words test needs. Each proved on a made-up book; marks written before the book.",
+   "result": "Nothing stands clear as a language. The book was written sheet by sheet; the order of the sheets is not settled.",
+   "tries": 1,
+   "rows": [
+    442
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-sheet-by-sheet",
+   "kind": "finding",
+   "name": "The book was written sheet by sheet",
+   "text": "The two pages facing each other across a sheet's fold are the most alike, then the outer pair of the sheet, then the two sides of one leaf. A made-up book written sheet by sheet and then bound gives the same pattern.",
+   "number": "0 of 400 random re-pairings of leaves score as high as the real sheets",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-sheet-order-open",
+   "kind": "finding",
+   "name": "Which sheet came after which is not settled",
+   "text": "The ordering method recovers too little of a known order on a made-up book to be trusted. Two gatherings of the real book pass its test. Keys fitted in sheet order give nothing.",
+   "number": "1 to 5 of 14 gatherings right on a made-up book; 2 gatherings pass on the book",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-tall-between",
+   "kind": "finding",
+   "name": "A small tall-sign tie between words is left",
+   "text": "Most of the tall-sign order comes from where the signs sit on the page. What is left runs from word to word. Readable texts show a tie of that size inside words instead. The cause is not known.",
+   "number": "0.028 bits a tall sign, about 390 bits in the book, after 0.135 from place",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-circle-nothing",
+   "kind": "finding",
+   "name": "Circle and ring text shows no language",
+   "text": "The text written in circles and rings, taken alone, gives nothing in the key fits. A wider search of the copying changes also gives nothing.",
+   "number": "about 2,400 words",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-hard-needs",
+   "kind": "finding",
+   "name": "How much content the hard-words test can see",
+   "text": "On made-up books, content hidden among filler is seen only when it is at least a quarter of the words and sits in runs, or half if scattered. Thinner content is not ruled out.",
+   "number": "a quarter of the words in runs of 8, or half scattered",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-tallcause",
+   "kind": "task",
+   "name": "Find the cause of the tall-sign tie between words",
+   "text": "Does the writer lean toward one tall sign for a stretch of a line, a page or a sheet? Does it follow the paragraph or the drawing?",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-sheetmethod",
+   "kind": "task",
+   "name": "A sheet-order method that gets a made-up book right",
+   "text": "The present method recovers too little of a known order. Improve it on made-up books until it does, then apply it once.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-peeled",
+   "kind": "task",
+   "name": "The whole search again with each known habit taken out",
+   "text": "Take out paragraph edge lines, copies, the join leaning, tall signs and place on the page, one at a time, and rerun the engine and the 41-language key stage on what is left, with copies peeled the same way.",
    "where": [
     "README.md"
    ],
@@ -29667,6 +29892,180 @@
    "type": "uses",
    "to": "t-grid72",
    "why": "The same engine."
+  },
+  {
+   "from": "t-keys41",
+   "type": "tests",
+   "to": "o-keylangs",
+   "why": "The run this task asked for."
+  },
+  {
+   "from": "f-keys41-nothing",
+   "type": "found by",
+   "to": "t-keys41",
+   "why": "The run's outcome."
+  },
+  {
+   "from": "f-keys41-nothing",
+   "type": "corrects",
+   "to": "f-keystage-blind",
+   "why": "The key stage now sees 41 languages."
+  },
+  {
+   "from": "f-keys41-nothing",
+   "type": "argues against",
+   "to": "i-language",
+   "why": "No language keeps winning."
+  },
+  {
+   "from": "f-keys41-nothing",
+   "type": "still open",
+   "to": "q-keysearch",
+   "why": "The run cipher is found in only some languages."
+  },
+  {
+   "from": "f-book-among-texts",
+   "type": "found by",
+   "to": "t-keys41",
+   "why": "The book on the languages' own grid."
+  },
+  {
+   "from": "f-book-among-texts",
+   "type": "supports",
+   "to": "f-langs-beat-copies",
+   "why": "The rough comparison holds exactly."
+  },
+  {
+   "from": "f-slices-nothing",
+   "type": "found by",
+   "to": "t-slices",
+   "why": "Ten slices."
+  },
+  {
+   "from": "f-slices-nothing",
+   "type": "argues against",
+   "to": "i-decoy",
+   "why": "A card with holes and the other hiding places tried are not there."
+  },
+  {
+   "from": "f-sheet-order",
+   "type": "found by",
+   "to": "t-slices",
+   "why": "The sheet-order slice."
+  },
+  {
+   "from": "f-sheet-order",
+   "type": "still open",
+   "to": "o-sheetorder",
+   "why": "The next-page tests need redoing."
+  },
+  {
+   "from": "f-sheet-order",
+   "type": "supports",
+   "to": "f-core-habits",
+   "why": "Hard pages share a sheet."
+  },
+  {
+   "from": "f-tall-order",
+   "type": "found by",
+   "to": "t-slices",
+   "why": "The tall-signs slice."
+  },
+  {
+   "from": "f-tall-order",
+   "type": "still open",
+   "to": "o-writer2",
+   "why": "The copies lack this habit."
+  },
+  {
+   "from": "f-tall-order",
+   "type": "supports",
+   "to": "i-linemaker",
+   "why": "A habit of the hand along the line."
+  },
+  {
+   "from": "t-slices",
+   "type": "uses",
+   "to": "t-keys41",
+   "why": "The slices were also fitted against the 41 languages."
+  },
+  {
+   "from": "t-slices2",
+   "type": "tests",
+   "to": "o-sheetorder",
+   "why": "The follow-up this task asked for."
+  },
+  {
+   "from": "t-slices2",
+   "type": "uses",
+   "to": "t-slices",
+   "why": "Follows up two finds of the first set."
+  },
+  {
+   "from": "f-sheet-by-sheet",
+   "type": "found by",
+   "to": "t-slices2",
+   "why": "The sheet slice."
+  },
+  {
+   "from": "f-sheet-by-sheet",
+   "type": "supports",
+   "to": "f-sheet-order",
+   "why": "Why bound neighbours are less alike."
+  },
+  {
+   "from": "f-sheet-order-open",
+   "type": "found by",
+   "to": "t-slices2",
+   "why": "The ordering method's proof run."
+  },
+  {
+   "from": "f-sheet-order-open",
+   "type": "still open",
+   "to": "o-sheetmethod",
+   "why": "Needs a better method."
+  },
+  {
+   "from": "f-tall-between",
+   "type": "found by",
+   "to": "t-slices2",
+   "why": "Tall signs with place kept."
+  },
+  {
+   "from": "f-tall-between",
+   "type": "corrects",
+   "to": "f-tall-order",
+   "why": "Most of the order is place on the page."
+  },
+  {
+   "from": "f-tall-between",
+   "type": "still open",
+   "to": "o-tallcause",
+   "why": "Cause unknown."
+  },
+  {
+   "from": "f-circle-nothing",
+   "type": "found by",
+   "to": "t-slices2",
+   "why": "Circle and ring text alone."
+  },
+  {
+   "from": "f-circle-nothing",
+   "type": "supports",
+   "to": "f-slices-nothing",
+   "why": "One more place with nothing."
+  },
+  {
+   "from": "f-hard-needs",
+   "type": "found by",
+   "to": "t-slices2",
+   "why": "Made-up books with known shares of content."
+  },
+  {
+   "from": "f-hard-needs",
+   "type": "still open",
+   "to": "o-peeled",
+   "why": "Thin content needs another way in."
   }
  ]
 }
