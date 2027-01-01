@@ -145,3 +145,21 @@ A second AI model was given everything: the whole typed text, the number graph o
 4. **Keep going round the loop**: take away a layer, look at what is left, choose the next layer from that, until what is left is noise or looks like a language (running).
 5. **Drop**: tests of word order, joining look-alike words, and wheels.
 
+## Going round the loop: 24 turns on the book (exploration)
+
+About 1,770 figures were counted on the book in two loops, so about 90 would look special by luck. Each turn took its idea from what the turn before left over.
+
+| Layer taken away | Bits of surprise left in a word |
+|---|---|
+| Each sign leans on the two before it | 11.5 |
+| The space is a sign like any other | 11.2 |
+| Habits of the style, the page so far and recent signs | 10.8 |
+| Signs that act alike, so memory reaches further | 10.77 |
+| Line starts, line ends and first lines of paragraphs | 10.65 |
+| Copying a nearby word, every change weighted | 10.63 |
+| All other turns together | about 10.6 |
+
+What the loops found is listed at the top of [README.md](README.md). In short: the unit is the single sign; the spaces are real boundaries; no language is nearer than noise from the book's own sign table; and what is unexplained is word order inside a line, about a quarter of a bit a word. Whether that is meaning or a writer's habit is the open question.
+
+![What we know, and what we try next](docs/what-we-know.png)
+

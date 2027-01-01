@@ -17,6 +17,10 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 **Nobody has read this book, and neither have we.** On this day we worked backwards from the book itself: take away one layer of pattern, look at what is left, choose the next layer from that. Details: [OBJECTIVE.md](OBJECTIVE.md). All of it is exploration by AI models, without pass marks, except where a plan is named.
 
+![What we know, and what we try next: the layers peeled off the text, what is left in the core, what is ruled out, the two explanations still standing, and the next steps](docs/what-we-know.png)
+
+*The same story as a 54 second video: [docs/what-we-know.mp4](docs/what-we-know.mp4). Made by [tools/diagram/make_diagram.py](tools/diagram/make_diagram.py) and [tools/video/make_video.py](tools/video/make_video.py).*
+
 **How the text is built**
 
 - The building block is the single sign, not the word. About 25 signs carry the text.
