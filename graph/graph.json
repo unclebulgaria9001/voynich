@@ -16098,6 +16098,49 @@
    "where": [
     "README.md"
    ]
+  },
+  {
+   "id": "t-fablepeel",
+   "kind": "test",
+   "name": "The fullest peel-cut-attack run on the book",
+   "text": "One run through the door, first typed copy only. Five peels, cuts with the spaces kept and ignored, the two styles apart, the labels apart, 22 cuts by rule, 29 combinations through the engine and the 41-language key stage, a no-message writer with every measured habit (20 copies), labels and plant pages as fixed points, drift down the page and sheet, and the main axes of page likeness (eigenvectors). Every tool proved on made-up text; marks written first.",
+   "result": "Nothing stood clear. The book was never above all its copies on any of the 29 combinations. One key cut and the labels alone passed a mark by the letter; both are luck. The writer misses six higher habits: this is the wall, measured.",
+   "tries": 1,
+   "rows": [
+    446
+   ],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-peel-nothing",
+   "kind": "finding",
+   "name": "The fullest search found no message",
+   "text": "Every way of peeling, cutting and keying the book, with the spaces and without, left the book inside its no-message copies. The two marks that passed by the letter are the size luck gives.",
+   "number": "0 of 29 combinations above all copies; 189 of 912 key figures above every twin where luck gives 190",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-writer-gaps",
+   "kind": "finding",
+   "name": "Six higher habits are the wall, measured",
+   "text": "A no-message writer with every habit we had matches the book low down but misses six things higher up: whole-word memory, the third sign back, the first signs of the last word, repeated word pairs, 12-sign stretches written twice, and tall signs tied to their place. These gaps are layers to model, not a message.",
+   "number": "32 of 57 free figures outside the copies where luck gives about 5; biggest gap whole-word memory 0.024 vs 0.0",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
   }
  ],
  "links": [
@@ -30530,6 +30573,60 @@
    "type": "supports",
    "to": "q-pictures",
    "why": "On 9 pages the drawing came first."
+  },
+  {
+   "from": "t-fablepeel",
+   "type": "tests",
+   "to": "q-spaces",
+   "why": "Run with the spaces kept and ignored."
+  },
+  {
+   "from": "f-peel-nothing",
+   "type": "found by",
+   "to": "t-fablepeel",
+   "why": "The full run."
+  },
+  {
+   "from": "f-peel-nothing",
+   "type": "supports",
+   "to": "f-slices-nothing",
+   "why": "One more, wider, way in with nothing."
+  },
+  {
+   "from": "f-peel-nothing",
+   "type": "argues against",
+   "to": "i-cipher",
+   "why": "No key stood up in 41 languages on any cut."
+  },
+  {
+   "from": "f-peel-nothing",
+   "type": "supports",
+   "to": "f-no-labelkey",
+   "why": "Labels alone gave only a luck-sized mark."
+  },
+  {
+   "from": "f-writer-gaps",
+   "type": "found by",
+   "to": "t-fablepeel",
+   "why": "The writer panel."
+  },
+  {
+   "from": "f-writer-gaps",
+   "type": "supports",
+   "to": "f-wall",
+   "why": "The wall, now with the exact habits named."
+  },
+  {
+   "from": "f-writer-gaps",
+   "type": "supports",
+   "to": "i-nomessage",
+   "why": "A writer of habits is getting close, layer by layer."
+  },
+  {
+   "from": "f-writer-gaps",
+   "type": "still open",
+   "to": "o-drift",
+   "why": "The missing habits feed the next writer and the drift study."
   }
  ]
 }

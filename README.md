@@ -56,6 +56,15 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 AI did all of this. No person has checked it.
 
+### Later on 2 January: the fullest search yet on the book, and the wall measured
+
+We ran the whole peel-cut-attack idea on the book in one go: the spaces kept and the spaces ignored, five ways of peeling, the two writing styles apart, the labels apart, 22 cuts by rule, the key stage in 41 languages, and a no-message writer carrying every habit we have measured. Marks were written first; the book was read once through the door.
+
+- Nothing stood clear. On none of 29 combinations did the book score above all its no-message copies. One key cut, and the labels on their own, each passed a mark by the letter; both are the size luck alone gives, and the one that could be checked fell.
+- The no-message writer now matches the book on the lower habits, but still misses on six higher ones: memory of the whole word before, the third sign back, the first signs of the word before, the same pair of words twice, 12-sign stretches written again, and tall signs tied to their place in the line. Those gaps are the wall, measured. They are the next habits to build into the writer, not a message.
+
+AI did all of this. No person has checked it.
+
 ### Later on 2 January: no key on the labels, the writing order from the ink, and a faster map
 
 **No key on the labels.** The short words beside the drawings follow partly their own spelling rules, so we searched them hard: a marker plus a name, a counter or place code, a describing code tied to the drawing, a squeezed form of the text nearby, and more. Each was first proved on made-up labels with a planted key, then every alarm was drilled against many fresh copies that carry the labels' own habits.
