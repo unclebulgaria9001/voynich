@@ -23,6 +23,8 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 **The find in 54 seconds, on the real pages:** [docs/voynich-short.mp4](docs/voynich-short.mp4), a short upright video for a phone. It shows real pairs of neighbouring words cut from the page photographs, with the last sign of one word and the first sign of the next outlined. Images: Beinecke Rare Book and Manuscript Library, Yale University.
 
+**Everything we tried, in 54 seconds:** [docs/voynich-everything-short.mp4](docs/voynich-everything-short.mp4), an upright video for a phone, over the real pages. It moves fast, so pause it on the lists, or read [the same facts on one page](docs/everything-tried.png). Images: Beinecke Rare Book and Manuscript Library, Yale University.
+
 **What our code does, with pictures:** [ENGINE.md](ENGINE.md): cut the text every way, peel the layers, try keys, and compare with 20 copies that hold no message.
 
 **Everything on one page:** [everything we tried, and what we know now](docs/everything-tried.png) (made by [tools/diagram/make_everything.py](tools/diagram/make_everything.py)).
