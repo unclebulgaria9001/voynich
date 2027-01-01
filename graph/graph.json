@@ -15862,6 +15862,117 @@
     "README.md"
    ],
    "state": "next"
+  },
+  {
+   "id": "t-makers9",
+   "kind": "test",
+   "name": "Nine methods of the 1400s on made-up books",
+   "text": "Made-up books only, pass rule written first: 297 books from a syllable cipher, a number code, shorthand, a code book with a letter cipher, a cipher with spaces by rule, a table and card, a self-copier, made-up speech and a stroke alphabet, judged on 14 figures of the real book.",
+   "result": "None matches every figure. Best 5 of 14, or 7 after tuning.",
+   "tries": 0,
+   "rows": [],
+   "where": [
+    "README.md"
+   ],
+   "status": "ok"
+  },
+  {
+   "id": "f-no-maker-matches",
+   "kind": "finding",
+   "name": "No period method tried makes a book like this one",
+   "text": "Methods that keep the plain word as the unit look like a language. Ciphers with spaces placed by rule remember across spaces too strongly. Writers with no message get the habits but invent too many new words.",
+   "number": "best 5 of 14 figures with fixed settings, 7 of 14 after tuning; 297 made-up books",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "f-wall",
+   "kind": "finding",
+   "name": "The wall: whole stretches reused without a fixed vocabulary",
+   "text": "No made-up book had both a small memory of the third sign back and its one-word reach, nor both a word list that adds nothing and 12-sign stretches that repeat often. The book has all four.",
+   "number": "0 of 297 made-up books",
+   "sure": "weak",
+   "status": "ok",
+   "where": [
+    "README.md"
+   ],
+   "found_by": "us",
+   "person_checked": "no"
+  },
+  {
+   "id": "o-peelattack",
+   "kind": "task",
+   "name": "Build the peel, cut and attack tool",
+   "text": "Three stages with plug-ins, every combination tried, copies with no message sent down the same path: take a layer out (chains of up to three), chunk what is left with and without the spaces, then look for a message several ways. Every figure goes into one results table.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-anchors",
+   "kind": "task",
+   "name": "Use the labels and plant pages as fixed points",
+   "text": "Does a label come again in the text of its own page, the facing page or the page of a like drawing? Do jar-page labels point at plant pages? Is the first line of a plant page a name slot? No meanings are given to any word.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-pairs",
+   "kind": "task",
+   "name": "Find passages that say the same thing twice",
+   "text": "The same content in both writing styles, or lines that nearly repeat: a matched pair is the strongest tool for breaking a code. Also run with the spaces not trusted.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-wordweb",
+   "kind": "task",
+   "name": "Match the book's web of words to each language's",
+   "text": "If each word stands for a whole word, the web of which word follows which should pair up with one language's web, with no letters involved. Proved first on library texts with every word swapped for a code number.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-hidden",
+   "kind": "task",
+   "name": "Follow the hand's drift with a filter and keep what is left",
+   "text": "A filter follows each slowly drifting habit; what it cannot predict is the stream to attack. Each plant page is a known change of subject, so what resets there is the subject stream. Two hidden states, filler and content, are fitted too.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-axes",
+   "kind": "task",
+   "name": "Use the main axes of the tables",
+   "text": "Order the sheets by the leading axes of their likeness table; name the axes of page likeness; take the top axes out of the join table as a peel.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
+  },
+  {
+   "id": "o-wallwriter",
+   "kind": "task",
+   "name": "Build a writer aimed at the wall",
+   "text": "Words always spelled the same way, from a stock made by the spelling rule itself, each next word chosen by how its start carries on from the last signs written.",
+   "where": [
+    "README.md"
+   ],
+   "state": "next"
   }
  ],
  "links": [
@@ -30066,6 +30177,120 @@
    "type": "still open",
    "to": "o-peeled",
    "why": "Thin content needs another way in."
+  },
+  {
+   "from": "f-no-maker-matches",
+   "type": "found by",
+   "to": "t-makers9",
+   "why": "The maker-by-figure table."
+  },
+  {
+   "from": "f-wall",
+   "type": "found by",
+   "to": "t-makers9",
+   "why": "The figures no made-up book had together."
+  },
+  {
+   "from": "f-no-maker-matches",
+   "type": "explains",
+   "to": "q-makers",
+   "why": "Not with these nine methods."
+  },
+  {
+   "from": "f-no-maker-matches",
+   "type": "argues against",
+   "to": "i-codebook",
+   "why": "A word-for-word method looks like a language."
+  },
+  {
+   "from": "f-no-maker-matches",
+   "type": "argues against",
+   "to": "i-table",
+   "why": "A table and card leaves no memory."
+  },
+  {
+   "from": "f-wall",
+   "type": "still open",
+   "to": "o-wallwriter",
+   "why": "No writer yet does both."
+  },
+  {
+   "from": "f-wall",
+   "type": "supports",
+   "to": "f-core-habits",
+   "why": "Reuse of stretches is a habit of the hand."
+  },
+  {
+   "from": "t-makers9",
+   "type": "uses",
+   "to": "t-round81",
+   "why": "Builds on the earlier makers."
+  },
+  {
+   "from": "o-peelattack",
+   "type": "tests",
+   "to": "q-keysearch",
+   "why": "The rebuilt search."
+  },
+  {
+   "from": "o-peelattack",
+   "type": "uses",
+   "to": "o-peeled",
+   "why": "Peeling in combination."
+  },
+  {
+   "from": "o-peelattack",
+   "type": "tests",
+   "to": "q-spaces",
+   "why": "Every combination also runs with the spaces not trusted."
+  },
+  {
+   "from": "o-anchors",
+   "type": "tests",
+   "to": "q-crib",
+   "why": "Labels as fixed points."
+  },
+  {
+   "from": "o-anchors",
+   "type": "tests",
+   "to": "i-labels",
+   "why": "Do labels name what is drawn?"
+  },
+  {
+   "from": "o-pairs",
+   "type": "tests",
+   "to": "i-cipher",
+   "why": "A matched pair would show a cipher."
+  },
+  {
+   "from": "o-wordweb",
+   "type": "tests",
+   "to": "i-codebook",
+   "why": "The first proper test of whole word for whole word."
+  },
+  {
+   "from": "o-hidden",
+   "type": "tests",
+   "to": "i-decoy",
+   "why": "Aimed at thin content among filler."
+  },
+  {
+   "from": "o-hidden",
+   "type": "uses",
+   "to": "o-anchors",
+   "why": "Plant pages give the known changes of subject."
+  },
+  {
+   "from": "o-axes",
+   "type": "uses",
+   "to": "o-sheetmethod",
+   "why": "A second way to order the sheets."
+  },
+  {
+   "from": "o-wallwriter",
+   "type": "tests",
+   "to": "i-nomessage",
+   "why": "Can a writer with no message pass the wall?"
   }
  ]
 }

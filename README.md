@@ -56,6 +56,46 @@ results.** It is a hobby project, and nobody here is a Voynich expert.
 
 AI did all of this. No person has checked it.
 
+### Later on 2 January: nine methods of the 1400s, and a tool that peels and attacks
+
+**None of nine period methods makes a book like this one.** This used made-up books only: 297 of them, each about as long as the manuscript, judged on 14 figures we know about the real book. The pass rule was written first.
+
+| Kind of method | Best match, out of 14 | Where it fails |
+|---|---|---|
+| The plain word kept as the unit (syllable cipher, code book with a letter cipher) | 1 | looks like a language, and the book does not |
+| Number code; scribes' shorthand | 3 | too few signs, or a weak tie between words |
+| Cipher with spaces placed by a rule of the signs | 4 | the text remembers across spaces far too strongly |
+| Table and card with holes (Rugg, 2004; see [SOURCES.md](SOURCES.md)) | 2 | no memory at all |
+| Copying and changing earlier words ([Timm and Schinner, 2019](https://doi.org/10.1080/01611194.2019.1596999)) | 5 | far too many near-copies |
+| Made-up speech written by sound | 4 | too many new words |
+
+Every method fails at the same wall. The book has two pairs of traits that no made-up book had together:
+
+1. A small memory of the sign three back that reaches about one word and stops.
+2. A word list that adds nothing, yet stretches of 12 signs that repeat often.
+
+So the book reuses whole stretches without a fixed vocabulary. A writer built to do just that is the next one to make.
+
+**The next tool: peel, cut, attack.** Tests that found nothing on the whole text may only work once the right layers are off, and we have leaned on the spaces too much. So the search is being rebuilt in three stages, with every combination tried and the copies with no message sent down the same path:
+
+1. **Peel:** take out a known layer, alone or in chains of up to three. Paragraph edge lines, copies, the tie between words, tall signs, one style or sheet or scribe, the slow drift of the hand (followed by a filter), what resets at each plant page, the main axes of a table.
+2. **Cut:** chunk what is left, with the spaces kept, removed, treated as one more sign, or replaced by other cuts.
+3. **Attack:** keys in 41 languages, a code-book match against 62 languages with no letters involved, passages that say the same thing twice, words read as numbers, word classes.
+
+Every figure, from the proofs on made-up books and from the real book, goes into one results table for later analysis.
+
+Six standard learning methods are being built in as helpers:
+
+- grouping (k-means): sort pages and lines into groups to attack one at a time
+- nearest neighbours: which readable texts and made-up books is the book closest to?
+- a yes-or-no line and a decision tree: a judge of "message" or "no message", trained on made-up books only and tested on kinds it never saw
+- a straight-line fit: learn from the results table which combinations tend to find a planted message, and try those first
+- a small neural network: can it tell the book from its copies with no message on pages it has not seen?
+
+**Running now:** labels and plants as fixed points; the same content in both writing styles; whole word for whole word; the cause of the tall-sign tie; sheet order from the main axes of page likeness.
+
+AI did all of this. No person has checked it.
+
 ## Where things stand, 1 January 2027
 
 **No key yet.** The engine's first run on the book found nothing that stands out, and that run had blind spots.
